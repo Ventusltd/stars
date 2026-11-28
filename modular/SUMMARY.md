@@ -1,6 +1,6 @@
 # The Modular star
 
-Updated 2026-11-28 10:50 UTC by GitHub Actions. It reads the current code of 95 Ventusltd repositories.
+Updated 2026-11-28 19:06 UTC by GitHub Actions. It reads the current code of 95 Ventusltd repositories.
 
 Every unique line of code has a permanent number. Each file version is stored as its list of line numbers. Functions and classes are numbered as **elements**, and elements with the same logic, ignoring layout and comments, share a numbered **family**. Numbers never change, so a link to line, element or family #N stays valid.
 
@@ -8,13 +8,13 @@ Every unique line of code has a permanent number. Each file version is stored as
 
 | | count |
 |---|---|
-| Unique lines | 489,545 |
-| File versions | 9,070 |
-| Elements (functions and classes) | 35,136 |
-| Families (same logic) | 33,986 |
-| Families written in two or more different files (duplicate work) | 7,562 |
-| Families only copied between versions of one file | 3,008 |
-| Self-contained functions compiled into the library | 767 |
+| Unique lines | 494,620 |
+| File versions | 9,151 |
+| Elements (functions and classes) | 35,552 |
+| Families (same logic) | 34,402 |
+| Families written in two or more different files (duplicate work) | 7,583 |
+| Families only copied between versions of one file | 3,055 |
+| Self-contained functions compiled into the library | 768 |
 
 Check: 300 randomly chosen files were rebuilt from their numbered lines, and all matched GitHub byte for byte.
 
@@ -26,7 +26,7 @@ The same logic written in two or more different files. Copies of one file in tim
 
 | Family | Name | Different files | Places | Repositories | Self-contained | First written | A copy |
 |---|---|---|---|---|---|---|---|
-| #1586 | `invariant` | 49 | 519 | 6 | yes | 2026-08-28 | [code-generator/apps/substation-finder/Ps/202609040229-place-global-search-arrival-identity.js](https://github.com/Ventusltd/code-generator/blob/857ea81244848b1da8fe21fffaed74cab568a3b4/apps/substation-finder/Ps/202609040229-place-global-search-arrival-identity.js#L48-L50) |
+| #1586 | `invariant` | 57 | 531 | 6 | yes | 2026-08-28 | [code-generator/apps/substation-finder/Ps/202609040229-place-global-search-arrival-identity.js](https://github.com/Ventusltd/code-generator/blob/857ea81244848b1da8fe21fffaed74cab568a3b4/apps/substation-finder/Ps/202609040229-place-global-search-arrival-identity.js#L48-L50) |
 | #8770 | `initialBearingDeg` | 15 | 261 | 6 | no | 2026-08-31 | [code-generator/apps/substation-finder/Si/202609062358-substation-intelligence-v9-63.js](https://github.com/Ventusltd/code-generator/blob/857ea81244848b1da8fe21fffaed74cab568a3b4/apps/substation-finder/Si/202609062358-substation-intelligence-v9-63.js#L1766-L1772) |
 | #511 | `distanceKm` | 15 | 258 | 6 | no | 2026-09-01 | [claude/sessions/202609031559-skin-architecture/prototype/engine.js](https://github.com/Ventusltd/claude/blob/df9da02425fdf0c65d11a84f32cd9b3ef927b309/sessions/202609031559-skin-architecture/prototype/engine.js#L35-L41) |
 | #8782 | `(anonymous)` | 12 | 361 | 6 | no | 2026-09-01 | [code-generator/apps/substation-finder/Si/202609062358-substation-intelligence-v9-63.js](https://github.com/Ventusltd/code-generator/blob/857ea81244848b1da8fe21fffaed74cab568a3b4/apps/substation-finder/Si/202609062358-substation-intelligence-v9-63.js#L2104-L2108) |
@@ -44,7 +44,7 @@ The same logic written in two or more different files. Copies of one file in tim
 | #8784 | `index` | 10 | 176 | 6 | no | 2026-09-03 | [code-generator/apps/substation-finder/Si/202609062358-substation-intelligence-v9-63.js](https://github.com/Ventusltd/code-generator/blob/857ea81244848b1da8fe21fffaed74cab568a3b4/apps/substation-finder/Si/202609062358-substation-intelligence-v9-63.js#L1942-L2159) |
 | #144051 | `require` | 9 | 9 | 6 | no | 2026-09-25 | [globalgrid2050-ip-and-mac-addresses/registry.py](https://github.com/Ventusltd/globalgrid2050-ip-and-mac-addresses/blob/2ba77a48351e70648ab8d122c187a87c47d0f6fc/registry.py#L19-L21) |
 | #975 | `sha256` | 67 | 366 | 5 | no | 2026-08-22 | [data-gridatlas/atman/202608291237-verify-live-data-release.py](https://github.com/Ventusltd/data-gridatlas/blob/8bf88da9e210ce9f61dc0398869d3369f3fa2445/atman/202608291237-verify-live-data-release.py#L27-L32) |
-| #8285 | `sha256Hex` | 35 | 363 | 5 | no | 2026-08-29 | [code-generator/apps/substation-finder/Ps/202609040229-place-global-search-arrival-identity.js](https://github.com/Ventusltd/code-generator/blob/857ea81244848b1da8fe21fffaed74cab568a3b4/apps/substation-finder/Ps/202609040229-place-global-search-arrival-identity.js#L114-L117) |
+| #8285 | `sha256Hex` | 43 | 375 | 5 | no | 2026-08-29 | [code-generator/apps/substation-finder/Ps/202609040229-place-global-search-arrival-identity.js](https://github.com/Ventusltd/code-generator/blob/857ea81244848b1da8fe21fffaed74cab568a3b4/apps/substation-finder/Ps/202609040229-place-global-search-arrival-identity.js#L114-L117) |
 | #5168 | `escapeHTML` | 24 | 197 | 5 | yes | 2026-04-03 | [youengineer-code-review/civilisation-atlas-v8/ventus-corev8engine.js](https://github.com/Ventusltd/youengineer-code-review/blob/f86dcb229b40ea774b2b5af049dbdc4b90b476de/civilisation-atlas-v8/ventus-corev8engine.js#L9-L16) |
 | #5609 | `(anonymous)` | 20 | 193 | 5 | no | 2026-04-07 | [code-generator/apps/substation-finder/Si/202609040045-ventus-corev8engine-deep-link-receiver.js](https://github.com/Ventusltd/code-generator/blob/857ea81244848b1da8fe21fffaed74cab568a3b4/apps/substation-finder/Si/202609040045-ventus-corev8engine-deep-link-receiver.js#L126-L131) |
 | #8328 | `(anonymous)` | 16 | 90 | 5 | no | 2026-08-30 | [code-generator/apps/substation-finder/Ps/202609040229-place-global-search-arrival-identity.js](https://github.com/Ventusltd/code-generator/blob/857ea81244848b1da8fe21fffaed74cab568a3b4/apps/substation-finder/Ps/202609040229-place-global-search-arrival-identity.js#L776-L786) |
@@ -63,11 +63,11 @@ These names mean different things in different repositories, so check which vers
 
 | Name | Different versions | Repositories |
 |---|---|---|
+| `load` | 69 | 23 |
 | `build` | 136 | 22 |
-| `check` | 69 | 22 |
-| `load` | 67 | 22 |
+| `check` | 75 | 22 |
 | `__init__` | 65 | 22 |
-| `draw` | 125 | 18 |
+| `draw` | 128 | 18 |
 | `setUp` | 61 | 18 |
 | `fetch` | 49 | 18 |
 | `classify` | 24 | 17 |
@@ -75,16 +75,16 @@ These names mean different things in different repositories, so check which vers
 | `require` | 20 | 17 |
 | `validate` | 37 | 16 |
 | `measure` | 27 | 14 |
-| `start` | 88 | 13 |
-| `close` | 36 | 13 |
+| `start` | 90 | 13 |
+| `close` | 38 | 13 |
 | `walk` | 28 | 13 |
 | `normalise` | 17 | 13 |
-| `refresh` | 45 | 12 |
+| `refresh` | 48 | 12 |
 | `sha256` | 27 | 12 |
 | `write_json` | 20 | 12 |
 | `open` | 60 | 11 |
 | `frame` | 46 | 11 |
-| `step` | 44 | 11 |
+| `step` | 46 | 11 |
 | `inspect` | 30 | 11 |
 | `write` | 26 | 11 |
 | `record` | 24 | 11 |

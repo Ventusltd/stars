@@ -1,37 +1,37 @@
 {
- "generated_utc": "2026-11-28T10:50:09.013Z",
+ "generated_utc": "2026-11-28T19:06:35.469Z",
  "note": "A family uses the families that define a name it needs; hubs are the most used.",
- "families_with_uses": 14209,
+ "families_with_uses": 14542,
  "hubs": [
   {
    "family": 172767,
    "name": "document",
-   "used_by": 2990
+   "used_by": 3040
   },
   {
    "family": 173796,
    "name": "document",
-   "used_by": 2990
+   "used_by": 3040
   },
   {
    "family": 176250,
    "name": "document",
-   "used_by": 2990
+   "used_by": 3040
   },
   {
    "family": 173891,
    "name": "window",
-   "used_by": 1626
+   "used_by": 1647
+  },
+  {
+   "family": 70873,
+   "name": "assert",
+   "used_by": 699
   },
   {
    "family": 1318,
    "name": "state",
    "used_by": 658
-  },
-  {
-   "family": 70873,
-   "name": "assert",
-   "used_by": 628
   },
   {
    "family": 134305,
@@ -86,7 +86,7 @@
   {
    "family": 70695,
    "name": "state",
-   "used_by": 320
+   "used_by": 333
   },
   {
    "family": 164912,
@@ -104,6 +104,21 @@
    "used_by": 297
   },
   {
+   "family": 379,
+   "name": "api",
+   "used_by": 295
+  },
+  {
+   "family": 386,
+   "name": "api",
+   "used_by": 295
+  },
+  {
+   "family": 455,
+   "name": "api",
+   "used_by": 295
+  },
+  {
    "family": 129751,
    "name": "el",
    "used_by": 280
@@ -117,21 +132,6 @@
    "family": 130715,
    "name": "esc",
    "used_by": 268
-  },
-  {
-   "family": 379,
-   "name": "api",
-   "used_by": 261
-  },
-  {
-   "family": 386,
-   "name": "api",
-   "used_by": 261
-  },
-  {
-   "family": 455,
-   "name": "api",
-   "used_by": 261
   },
   {
    "family": 3938,
@@ -226,12 +226,17 @@
   {
    "family": 130544,
    "name": "origin",
-   "used_by": 176
+   "used_by": 179
   },
   {
    "family": 144643,
    "name": "origin",
-   "used_by": 176
+   "used_by": 179
+  },
+  {
+   "family": 775,
+   "name": "root",
+   "used_by": 170
   },
   {
    "family": 136068,
@@ -264,19 +269,14 @@
    "used_by": 162
   },
   {
-   "family": 775,
-   "name": "root",
+   "family": 76405,
+   "name": "byId",
    "used_by": 160
   },
   {
    "family": 164893,
    "name": "cx",
    "used_by": 159
-  },
-  {
-   "family": 76405,
-   "name": "byId",
-   "used_by": 158
   },
   {
    "family": 155195,

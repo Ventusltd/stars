@@ -1,6 +1,6 @@
 # Every unique line of code — Ventusltd public repositories
 
-489,545 unique lines, numbered 1 to 871,992. Generated 2026-11-28T10:52:20.266Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
+494,620 unique lines, numbered 1 to 877,540. Generated 2026-11-28T19:08:31.562Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
 
 ```text
 1	function byId(id) { return document.getElementById(id); }
@@ -489548,4 +489548,5079 @@
 871988	console.log(`PASS ${seen.size} project identities, including ${missingGeometry} without mapped locations; unsupported identities have no legal action.`);
 871991	<details id="pipeline-news"><summary><span class="number">05</span><span class="title">Pipeline News<small>Follow renewable energy projects</small></span></summary><div class="inside"><p>Explore the project register and follow the renewable energy pipeline.</p><a class="launch" href="https://globalgrid2050.com/uk_renewables_pipeline/202611280922/">Open Pipeline News &rarr;</a></div></details>
 871992	<tr data-entity-id="pipeline-news"><th scope="row"><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611280922/">Pipeline News</a><small class="entity-key">pipeline-news</small></th><td><details class="entity-type"><summary>catalogue</summary><p>Intended purpose: Find renewable-energy projects and follow the project pipeline.</p><p>For: project developers, researchers</p></details></td><td>Follow renewable energy projects</td><td><details class="table-versions"><summary>V9.78 · Project A4 reports</summary><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202609082224/">8 September 2026</a><small class="entity-key">202609082224</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611132345/">October 2026 REPD (14 November 2026)</a><small class="entity-key">202611132345</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611140306/">V9.20 · October 2026 REPD (14 November 2026)</a><small class="entity-key">202611140306</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611141017/">V9.21 · October 2026 REPD · live headlines</a><small class="entity-key">202611141017</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611151300/">V9.22 · October 2026 REPD · project signals (known mobile issue)</a><small class="entity-key">202611151300</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611160020/">V9.23 · October 2026 REPD · brief project news notes (known mobile MAP issue)</a><small class="entity-key">202611160020</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611161244/">V9.24 · October 2026 REPD · 1,000 solar project research pilot (0 verified)</a><small class="entity-key">202611161244</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611161757/">V9.28 ? October 2026 REPD ? Headlines and Pipeline</a><small class="entity-key">202611161757</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611162354/">V9.29 - full-width pipeline and Android rotation</a><small class="entity-key">202611162354</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611170147/">V9.30 - data-centre address screening</a><small class="entity-key">202611170147</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611170243/">V9.31 - daily historical system-sell prices</a><small class="entity-key">202611170243</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611170324/">V9.32 - primary planning decision note</a><small class="entity-key">202611170324</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611170512/">V9.33 - reviewed development consent notes</a><small class="entity-key">202611170512</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611171141/">V9.34 - planning dates, year filters and expanded analytics</a><small class="entity-key">202611171141</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611171217/">V9.35 - Operational dates, sorting and year filters</a><small class="entity-key">202611171217</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611171507/">V9.36 - searchable static headlines, up to 100 available</a><small class="entity-key">202611171507</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611171526/">V9.37 - news filters and source provenance</a><small class="entity-key">202611171526</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611171710/">V9.40 - flowing neon headlines with source-qualified grid and document facts</a><small class="entity-key">202611171710</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611171940/">V9.41 - crisp red ticker</a><small class="entity-key">202611171940</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611172355/">V9.42 - mobile MAP handoff</a><small class="entity-key">202611172355</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611180451/">V9.44 - Grid Journey entry and exact Back filters</a><small class="entity-key">202611180451</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611180633/">V9.46 - Energy news context and retained Grid Journey return</a><small class="entity-key">202611180633</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611191418/">V9.56 - Compact register and responsive gauges</a><small class="entity-key">202611191418</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611201709/">V9.57 - REPD project identity correction</a><small class="entity-key">202611201709</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611212308/">V9.58 - Full-screen news reader</a><small class="entity-key">202611212308</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611212340/">V9.59 - Compact non-obscuring news maximise control</a><small class="entity-key">202611212340</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611212344/">V9.60 - Landscape-only REPD analytics and projects</a><small class="entity-key">202611212344</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611220100/">V9.61 - Compact REPD mobile register and landscape density</a><small class="entity-key">202611220100</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611220125/">V9.62 - Project, MW/MWp and MAP prospect scan</a><small class="entity-key">202611220125</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611220220/">V9.63 - A4 project location report with clickable MAP</a><small class="entity-key">202611220220</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611221243/">V9.64 - A3/A4 live REPD HTML table overview</a><small class="entity-key">202611221243</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611221330/">V9.65 - Expanded REPD View with persistent analytics cockpit</a><small class="entity-key">202611221330</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611221500/">V9.66 - Red Expanded REPD with Operator MAP and A4</a><small class="entity-key">202611221500</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611221625/">V9.67 - Native Expanded REPD, all columns and pinch zoom</a><small class="entity-key">202611221625</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611221705/">V9.68 - Landscape REPD reading view</a><small class="entity-key">202611221705</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611221850/">V9.69 - Full-height REPD with MAP after Project</a><small class="entity-key">202611221850</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611221900/">V9.70 - Expanded MAP navigation parity</a><small class="entity-key">202611221900</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611221930/">V9.71 - Simplified REPD expanded-view controls</a><small class="entity-key">202611221930</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611222222/">V9.72 - VICINITY MAP and A4/PDF link parity</a><small class="entity-key">202611222222</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611222330/">V9.73 - Operator, Status and Region MW reports</a><small class="entity-key">202611222330</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611231400/">V9.74 - Technology-filtered Operator MW cockpit</a><small class="entity-key">202611231400</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611231600/">V9.75 - Native REPD Operator, Status and Region filters</a><small class="entity-key">202611231600</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611232245/">V9.76 - Mobile REPD report readability</a><small class="entity-key">202611232245</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611280048/">V9.77 · Legal evidence by REPD project</a><small class="entity-key">202611280048</small></div><div class="release"><span class="release-state">Operative</span><a href="https://globalgrid2050.com/uk_renewables_pipeline/202611280922/">V9.78 · Project A4 reports</a><small class="entity-key">202611280922</small></div></details></td></tr>
+872064	<details id="satnav-concept" open><summary><span class="number">12</span><span class="title">SatNav<small>Field navigation preview</small></span></summary><div class="inside"><p>Place pins on the map and use your phone’s GPS to see the distance and bearing to the next pin.</p><a class="launch" href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-layout-202611281330/">Open SatNav &rarr;</a></div></details>
+872065	<tr data-entity-id="satnav-concept"><th scope="row"><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-layout-202611281330/">SatNav</a><small class="entity-key">satnav-concept</small></th><td><details class="entity-type"><summary>application</summary><p>Intended purpose: Select map pins and use GPS to follow an ordered field plan.</p><p>For: field surveyors, site visitors</p></details></td><td>Field navigation preview</td><td><details class="table-versions"><summary>Site layouts and walking paths preview</summary><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/satnav/scope/">Original SatNav project scope</a><small class="entity-key">20261124-scope</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-waypoints-202611281300/">Multi-pin field map preview</a><small class="entity-key">202611281300</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-survey-202611281318/">Survey map and GPS tracks</a><small class="entity-key">202611281318</small></div><div class="release"><span class="release-state">Operative</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-layout-202611281330/">Site layouts and walking paths preview</a><small class="entity-key">202611281330</small></div></details></td></tr>
+872066	<details id="satnav-concept" open><summary><span class="number">12</span><span class="title">SatNav<small>Field navigation preview</small></span></summary><div class="inside"><p>Tap TO, choose a destination on the map and tap Start walk to see the live distance and bearing.</p><a class="launch" href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-walk-202611281345/">Open SatNav &rarr;</a></div></details>
+872067	<tr data-entity-id="satnav-concept"><th scope="row"><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-walk-202611281345/">SatNav</a><small class="entity-key">satnav-concept</small></th><td><details class="entity-type"><summary>application</summary><p>Intended purpose: Select map pins and use GPS to follow an ordered field plan.</p><p>For: field surveyors, site visitors</p></details></td><td>Field navigation preview</td><td><details class="table-versions"><summary>Start walk field preview</summary><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/satnav/scope/">Original SatNav project scope</a><small class="entity-key">20261124-scope</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-waypoints-202611281300/">Multi-pin field map preview</a><small class="entity-key">202611281300</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-survey-202611281318/">Survey map and GPS tracks</a><small class="entity-key">202611281318</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-layout-202611281330/">Site layouts and walking paths preview</a><small class="entity-key">202611281330</small></div><div class="release"><span class="release-state">Operative</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-walk-202611281345/">Start walk field preview</a><small class="entity-key">202611281345</small></div></details></td></tr>
+872068	<details id="satnav-concept" open><summary><span class="number">12</span><span class="title">SatNav<small>GPS walking and gate testing</small></span></summary><div class="inside"><p>Tap TO, choose a destination on the map and tap Start walk. Choose Road to field to replay the sample gate.</p><a class="launch" href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281550/">Open SatNav &rarr;</a></div></details>
+872069	<tr data-entity-id="satnav-concept"><th scope="row"><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281550/">SatNav</a><small class="entity-key">satnav-concept</small></th><td><details class="entity-type"><summary>application</summary><p>Intended purpose: Select map pins and use GPS to follow an ordered field plan.</p><p>For: field surveyors, site visitors</p></details></td><td>GPS walking and gate testing</td><td><details class="table-versions"><summary>Road-to-field gate pilot</summary><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/satnav/scope/">Original SatNav project scope</a><small class="entity-key">20261124-scope</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-waypoints-202611281300/">Multi-pin field map preview</a><small class="entity-key">202611281300</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-survey-202611281318/">Survey map and GPS tracks</a><small class="entity-key">202611281318</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-layout-202611281330/">Site layouts and walking paths preview</a><small class="entity-key">202611281330</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-walk-202611281345/">Start walk field preview</a><small class="entity-key">202611281345</small></div><div class="release"><span class="release-state">Operative</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281550/">Road-to-field gate pilot</a><small class="entity-key">202611281550</small></div></details></td></tr>
+872070	<details id="satnav-concept" open><summary><span class="number">12</span><span class="title">SatNav<small>GPS walking and gate testing</small></span></summary><div class="inside"><p>Tap TO, choose a destination on the map and tap Start walk. Choose Road to field to replay the sample gate.</p><a class="launch" href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281640/">Open SatNav &rarr;</a></div></details>
+872071	<tr data-entity-id="satnav-concept"><th scope="row"><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281640/">SatNav</a><small class="entity-key">satnav-concept</small></th><td><details class="entity-type"><summary>application</summary><p>Intended purpose: Select map pins and use GPS to follow an ordered field plan.</p><p>For: field surveyors, site visitors</p></details></td><td>GPS walking and gate testing</td><td><details class="table-versions"><summary>Local walking and road-to-field guidance</summary><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/satnav/scope/">Original SatNav project scope</a><small class="entity-key">20261124-scope</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-waypoints-202611281300/">Multi-pin field map preview</a><small class="entity-key">202611281300</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-survey-202611281318/">Survey map and GPS tracks</a><small class="entity-key">202611281318</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-layout-202611281330/">Site layouts and walking paths preview</a><small class="entity-key">202611281330</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-walk-202611281345/">Start walk field preview</a><small class="entity-key">202611281345</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281550/">Road-to-field gate pilot</a><small class="entity-key">202611281550</small></div><div class="release"><span class="release-state">Operative</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281640/">Local walking and road-to-field guidance</a><small class="entity-key">202611281640</small></div></details></td></tr>
+872072	<details id="satnav-concept" open><summary><span class="number">12</span><span class="title">SatNav<small>GPS walking and gate testing</small></span></summary><div class="inside"><p>Tap TO, choose a destination on the map and tap Start walk. Choose Road to field to replay the sample gate.</p><a class="launch" href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281725/">Open SatNav &rarr;</a></div></details>
+872073	<tr data-entity-id="satnav-concept"><th scope="row"><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281725/">SatNav</a><small class="entity-key">satnav-concept</small></th><td><details class="entity-type"><summary>application</summary><p>Intended purpose: Select map pins and use GPS to follow an ordered field plan.</p><p>For: field surveyors, site visitors</p></details></td><td>GPS walking and gate testing</td><td><details class="table-versions"><summary>Local entrance jobs and field walk evidence</summary><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/satnav/scope/">Original SatNav project scope</a><small class="entity-key">20261124-scope</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-waypoints-202611281300/">Multi-pin field map preview</a><small class="entity-key">202611281300</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-survey-202611281318/">Survey map and GPS tracks</a><small class="entity-key">202611281318</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-layout-202611281330/">Site layouts and walking paths preview</a><small class="entity-key">202611281330</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-walk-202611281345/">Start walk field preview</a><small class="entity-key">202611281345</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281550/">Road-to-field gate pilot</a><small class="entity-key">202611281550</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281640/">Local walking and road-to-field guidance</a><small class="entity-key">202611281640</small></div><div class="release"><span class="release-state">Operative</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281725/">Local entrance jobs and field walk evidence</a><small class="entity-key">202611281725</small></div></details></td></tr>
+872115	    # The short phone link follows the same release as the homepage. Earlier
+872116	    # catalogue pins still have the original SatNav section to fall back to.
+872117	    satnav_url = '/#satnav-concept'
+872118	    for entity in config['entities']:
+872119	        if entity['id'] == 'satnav-concept':
+872120	            release = next(row for row in entity['releases'] if row['id'] == entity['operative_release_id'])
+872121	            satnav_url = release['url']
+872122	            if release['status'] != 'available' or not satnav_url.startswith('https://'):
+872123	                raise ValueError('SatNav needs a published HTTPS destination')
+872125	    destination = escape(satnav_url, quote=True)
+872126	    satnav_page = (
+872127	        '<!doctype html>\n<html lang="en"><head><meta charset="utf-8">\n'
+872128	        '<meta name="viewport" content="width=device-width,initial-scale=1">\n'
+872129	        f'<meta http-equiv="refresh" content="0;url={destination}">\n'
+872130	        '<title>Ventus SatNav</title></head>\n'
+872131	        f'<body><p><a href="{destination}">Open Ventus SatNav</a></p></body></html>\n'
+872140	    (ROOT/'satnav').mkdir(exist_ok=True)
+872141	    (ROOT/'satnav/index.html').write_text(satnav_page, encoding='utf-8', newline='\n')
+872147	<details id="satnav-concept" open><summary><span class="number">12</span><span class="title">SatNav<small>GPS walking and gate testing</small></span></summary><div class="inside"><p>Tap TO, choose a destination on the map and tap Start walk. Choose Road to field to replay the sample gate.</p><a class="launch" href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281800/">Open SatNav &rarr;</a></div></details>
+872148	<tr data-entity-id="satnav-concept"><th scope="row"><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281800/">SatNav</a><small class="entity-key">satnav-concept</small></th><td><details class="entity-type"><summary>application</summary><p>Intended purpose: Select map pins and use GPS to follow an ordered field plan.</p><p>For: field surveyors, site visitors</p></details></td><td>GPS walking and gate testing</td><td><details class="table-versions"><summary>Local walks and destination distance</summary><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/satnav/scope/">Original SatNav project scope</a><small class="entity-key">20261124-scope</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-waypoints-202611281300/">Multi-pin field map preview</a><small class="entity-key">202611281300</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-survey-202611281318/">Survey map and GPS tracks</a><small class="entity-key">202611281318</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-layout-202611281330/">Site layouts and walking paths preview</a><small class="entity-key">202611281330</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-walk-202611281345/">Start walk field preview</a><small class="entity-key">202611281345</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281550/">Road-to-field gate pilot</a><small class="entity-key">202611281550</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281640/">Local walking and road-to-field guidance</a><small class="entity-key">202611281640</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281725/">Local entrance jobs and field walk evidence</a><small class="entity-key">202611281725</small></div><div class="release"><span class="release-state">Operative</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281800/">Local walks and destination distance</a><small class="entity-key">202611281800</small></div></details></td></tr>
+872150	/* SatNav compact preview: GridAtlas map, independent endpoints, session-only GPS. */
+872154	  const [maths, { MAX_AGE_MS, fixQuality }, { point }, { validCoordinate }] = await Promise.all([
+872155	    import(new URL('vendor/grid-distance-maths/src/geodesy.mjs', p1)),
+872156	    import(new URL('nav/compass.mjs', p1)),
+872157	    import(new URL('tools/satnav/line/position-overlay.mjs', root)),
+872158	    import(new URL('tools/vicinity/src/model.mjs', root)),
+872162	    body .dashboard { position:fixed!important; inset:0!important; height:100dvh!important; width:100vw!important; padding:0!important; display:block!important; }
+872163	    body #map-container { position:absolute!important; inset:0!important; width:100%!important; height:100%!important; border:0!important; border-radius:0!important; }
+872164	    body .hud-header,body .scada-wrapper,body .podcast-shoutout,body .search-bar-wrapper,body .map-controls,body #btn-fullscreen,body #fs-curtain-tab,body #fs-letterhead { display:none!important; }
+872165	    #satnav-compact { position:fixed; top:max(8px,env(safe-area-inset-top)); left:max(8px,env(safe-area-inset-left)); z-index:10030; display:grid; gap:5px; width:min(210px,calc(100vw - 24px)); color:#e4f7f7; font:13px/1.3 system-ui,sans-serif; }
+872166	    #satnav-compact button { min-height:44px; border:1px solid #367078; border-radius:6px; background:#081820; color:#e4f7f7; text-align:left; padding:6px 9px; font:inherit; touch-action:manipulation; }
+872167	    #satnav-compact button[aria-pressed=true] { outline:2px solid #00ffff; }
+872168	    #satnav-compact button:focus-visible { outline:2px solid white; }
+872169	    #satnav-compact button:disabled { opacity:.55; }
+872170	    #satnav-compact b { display:inline-block; width:45px; color:#68e8f5; }
+872171	    #satnav-gps-row { display:flex; gap:5px; }
+872172	    #satnav-gps-row button { flex:1; text-align:center; }
+872173	    #satnav-status { background:#081820e8; border-radius:4px; padding:3px 6px; margin:0; font-size:11px; overflow-wrap:anywhere; }
+872176	  const panel=document.createElement('section');
+872177	  panel.id='satnav-compact';
+872178	  panel.setAttribute('aria-label','SatNav map selection');
+872179	  panel.innerHTML='<button type="button" id="satnav-from" aria-pressed="false"><b>FROM</b><span>My location</span></button><button type="button" id="satnav-to" aria-pressed="false"><b>TO</b><span>Tap map</span></button><div id="satnav-gps-row"><button type="button" id="satnav-location">My location</button><button type="button" id="satnav-stop" disabled>Stop</button></div><p id="satnav-status" role="status">Loading map</p>';
+872181	  const fromButton=panel.querySelector('#satnav-from'), toButton=panel.querySelector('#satnav-to'), locate=panel.querySelector('#satnav-location'), stop=panel.querySelector('#satnav-stop'), status=panel.querySelector('#satnav-status');
+872182	  let map, source, first=null, end=null, picking=null, fix=null, watch=null, generation=0, useLocation=true, pendingLocation=false, notice='', drawnKey=null;
+872183	  const sourceId='gridatlas-satnav-compact';
+872184	  const layers=[
+872185	    ['accuracy','gps-accuracy','fill',{'fill-color':'#ffdf61','fill-opacity':.22}],
+872186	    ['line','selected-section','line',{'line-color':'#00ffff','line-width':3,'line-opacity':.8}],
+872187	    ['start','start-point','circle',{'circle-color':'#00ffff','circle-radius':6,'circle-stroke-color':'#071820','circle-stroke-width':2}],
+872188	    ['end','destination-point','circle',{'circle-color':'#ff65d5','circle-radius':8,'circle-stroke-color':'#071820','circle-stroke-width':2}],
+872189	    ['gps','measured-gps','circle',{'circle-color':'#ffdf61','circle-radius':7,'circle-stroke-color':'#171100','circle-stroke-width':2}],
+872191	  function features() {
+872193	    if(first)out.push(point('start-point',first));
+872194	    if(end)out.push(point('destination-point',end));
+872195	    const distance=first&&end?maths.distanceKm(...first,...end):null;
+872196	    if(distance>0&&distance<=1)out.push({type:'Feature',properties:{role:'selected-section'},geometry:{type:'LineString',coordinates:[first,end]}});
+872197	    if(fix&&['usable','poor'].includes(fixQuality(fix))&&Date.now()-fix.timestampMs<=MAX_AGE_MS){
+872198	      const at=[fix.longitude,fix.latitude];
+872199	      out.push(point('measured-gps',at));
+872200	      if(fix.accuracyM>0)out.push({type:'Feature',properties:{role:'gps-accuracy'},geometry:{type:'Polygon',coordinates:[maths.geodesicCircle(...at,fix.accuracyM/1000,64)]}});
+872202	    return {out,distance};
+872205	    const {out,distance}=features();
+872206	    const key=JSON.stringify(out);
+872207	    if(map&&source&&map.getSource(sourceId)===source&&key!==drawnKey){source.setData({type:'FeatureCollection',features:out});drawnKey=key;}
+872208	    fromButton.disabled=toButton.disabled=!map;
+872209	    fromButton.querySelector('span').textContent=picking==='from'?'Tap map':useLocation?'My location':first?'Selected point':'Tap map';
+872210	    toButton.querySelector('span').textContent=picking==='to'?'Tap map':end?'Selected point':'Tap map';
+872211	    fromButton.setAttribute('aria-pressed',String(picking==='from'));
+872212	    toButton.setAttribute('aria-pressed',String(picking==='to'));
+872213	    locate.disabled=!map;
+872214	    stop.disabled=watch===null;
+872215	    const parts=[];
+872216	    if(!map)parts.push('Loading map');
+872217	    else if(picking)parts.push('Tap map to set '+picking.toUpperCase());
+872218	    else if(distance!==null)parts.push(distance===0?'Same point':distance>1?'Points selected; practice line limited to 1 km':Math.round(distance*1000)+' m straight line');
+872219	    else parts.push('Select FROM or TO');
+872220	    if(notice)parts.push(notice);
+872221	    if(fix&&['usable','poor'].includes(fixQuality(fix)))parts.push('GPS ±'+Math.round(fix.accuracyM)+' m');
+872222	    const message=parts.join(' · ');
+872223	    if(status.textContent!==message)status.textContent=message;
+872224	  function arm(which){picking=picking===which?null:which;render();}
+872225	  function mapClick(event){
+872226	    if(!picking||!event.lngLat)return;
+872227	    const at=[event.lngLat.lng,event.lngLat.lat];
+872228	    if(!validCoordinate(at))return;
+872229	    if(picking==='from'){first=at;useLocation=false;pendingLocation=false;}else end=at;
+872230	    picking=null;
+872232	  fromButton.onclick=()=>arm('from');toButton.onclick=()=>arm('to');
+872233	  function stopTracking(message){
+872235	    if(watch!==null)navigator.geolocation.clearWatch(watch);
+872236	    watch=null;fix=null;pendingLocation=false;notice=message;render();
+872237	  function applyLocation(){
+872238	    if(!pendingLocation||!fix||!validCoordinate([fix.longitude,fix.latitude]))return;
+872239	    first=[fix.longitude,fix.latitude];useLocation=true;pendingLocation=false;
+872240	    map?.jumpTo({center:first,zoom:Math.max(15,map.getZoom())});
+872241	  locate.onclick=()=>{
+872242	    if(!isSecureContext||!navigator.geolocation){notice='Location needs HTTPS';render();return;}
+872243	    pendingLocation=true;picking=null;notice='Waiting for GPS';
+872244	    if(watch!==null){
+872245	      if(fix&&fixQuality(fix)==='usable'&&Date.now()-fix.timestampMs<=MAX_AGE_MS){applyLocation();notice='';}
+872246	      render();return;
+872247	    const active=++generation;
+872249	      watch=navigator.geolocation.watchPosition(position=>{
+872250	        if(active!==generation)return;
+872251	        const {longitude,latitude,accuracy:accuracyM}=position.coords;
+872252	        fix={longitude,latitude,accuracyM,timestampMs:position.timestamp};
+872253	        if(fixQuality(fix)==='usable'&&Date.now()-fix.timestampMs<=MAX_AGE_MS&&validCoordinate([longitude,latitude])){
+872254	          applyLocation();
+872255	          notice='';
+872256	        }else notice='Waiting for a usable GPS fix';
+872258	      },error=>{
+872259	        if(error.code===1)stopTracking('Location permission denied');
+872260	        else{fix=null;notice='Location unavailable';render();}
+872261	      },{enableHighAccuracy:true,maximumAge:1000,timeout:10000});
+872262	    }catch{stopTracking('Location could not start');}
+872264	  stop.onclick=()=>stopTracking('Location stopped');
+872265	  for(const event of ['click','dblclick','mousedown','pointerdown','touchstart'])panel.addEventListener(event,e=>e.stopPropagation());
+872266	  panel.addEventListener('keydown',e=>{if(e.key==='Escape'){picking=null;render();}});
+872268	    const host=document.fullscreenElement||document.webkitFullscreenElement||document.body;
+872269	    if(panel.parentElement!==host)host.append(panel);
+872270	    const next=window.__GRIDATLAS_V9_MAP__;
+872271	    if(next&&next.getLayer('l-sat')&&next!==map){
+872272	      map?.off('click',mapClick);map=next;source=null;drawnKey=null;map.on('click',mapClick);map.resize();
+872273	    if(map&&!map.getSource(sourceId)){
+872274	      map.addSource(sourceId,{type:'geojson',data:{type:'FeatureCollection',features:[]}});
+872275	      source=map.getSource(sourceId);drawnKey=null;
+872276	      for(const [id,role,type,paint] of layers)map.addLayer({id:sourceId+'-'+id,source:sourceId,type,paint,filter:['==',['get','role'],role]});
+872277	    if(fix&&Date.now()-fix.timestampMs>MAX_AGE_MS){fix=null;notice='GPS fix is stale';}
+872278	  render();refresh();let timer=setInterval(refresh,250);
+872279	  window.addEventListener('pagehide',()=>{clearInterval(timer);stopTracking('Location stopped');});
+872280	  window.addEventListener('pageshow',event=>{if(event.persisted){refresh();timer=setInterval(refresh,250);}});
+872281	}().catch(error=>console.error('SatNav compact preview failed',error));
+872282	/* Add-on for the versioned SatNav maps. Reuses the existing location overlay. */
+872283	void (async function () {
+872284	  const { deviceHeading, compactTargetBearing, formatDegrees } =
+872285	    await import(new URL('tools/satnav/orientation/heading.mjs', root));
+872287	  panel.id = 'field-compass';
+872288	  panel.setAttribute('aria-label', 'Field compass and land access');
+872290	    <div class="field-compass-row">
+872291	      <button id="field-compass-toggle" type="button" aria-pressed="false">Compass</button>
+872292	      <details id="field-land-access">
+872293	        <summary>Land access</summary>
+872294	        <p>Use an existing right of access or obtain permission. You and your organisation must respect restrictions and work safely. Ventus retains its own legal and safety duties.</p>
+872297	    <div id="field-compass-reading"></div>
+872298	    <div id="field-target-bearing"></div>`;
+872299	    #field-compass { position:fixed; z-index:10029; left:max(8px,env(safe-area-inset-left)); bottom:max(27px,calc(env(safe-area-inset-bottom) + 17px)); max-width:calc(100vw - 24px); color:#e4f7f7; font:13px/1.3 system-ui,sans-serif; }
+872300	    #satnav-field-tools > #field-compass { position:static; max-width:none; }
+872301	    .field-compass-row { display:flex; gap:5px; align-items:end; }
+872302	    #field-compass button,#field-compass summary { min-height:44px; box-sizing:border-box; padding:10px 9px; background:#081820; border:1px solid #367078; border-radius:6px; color:inherit; font:inherit; cursor:pointer; touch-action:manipulation; }
+872303	    #field-compass summary { display:flex; align-items:center; }
+872304	    #field-compass button[aria-pressed=true] { outline:2px solid #68e8f5; }
+872305	    #field-compass :focus-visible { outline:2px solid white; }
+872306	    #field-land-access p { position:absolute; left:0; bottom:100%; width:min(250px,calc(100vw - 36px)); padding:10px; border:1px solid #367078; border-radius:6px; background:#081820; }
+872307	    #field-compass-reading:not(:empty),#field-target-bearing:not(:empty) { background:#081820ed; width:fit-content; padding:2px 6px; margin-top:3px; border-radius:4px; font-variant-numeric:tabular-nums; }
+872308	  const toggle = panel.querySelector('#field-compass-toggle');
+872309	  const reading = panel.querySelector('#field-compass-reading');
+872310	  const bearing = panel.querySelector('#field-target-bearing');
+872311	  const access = panel.querySelector('details');
+872312	  const sourceId = 'gridatlas-satnav-compact';
+872313	  let map = null;
+872314	  let enabled = false;
+872316	  let expiry;
+872317	  let discovery;
+872318	  function orientation(event) {
+872319	    if (!enabled) return;
+872320	    const apple = typeof event.webkitCompassHeading === 'number';
+872321	    if (!apple && event.type !== 'deviceorientationabsolute' && event.absolute !== true) return;
+872322	    const angle = window.screen.orientation?.angle ?? window.orientation ?? 0;
+872323	    const heading = deviceHeading(event, angle);
+872324	    clearTimeout(expiry);
+872325	    if (!heading) {
+872326	      reading.textContent = 'Compass unavailable · hold phone level';
+872328	    reading.textContent = 'Heading ' + formatDegrees(heading.degrees) + ' ' + heading.reference;
+872329	    expiry = setTimeout(() => { reading.textContent = 'Waiting for a fresh heading'; }, 10000);
+872330	  function stop(message = '') {
+872331	    enabled = false;
+872332	    window.removeEventListener('deviceorientation', orientation);
+872333	    window.removeEventListener('deviceorientationabsolute', orientation);
+872334	    toggle.setAttribute('aria-pressed', 'false');
+872335	    reading.textContent = message;
+872336	  toggle.addEventListener('click', async () => {
+872337	    if (enabled) { stop(); return; }
+872338	    const api = window.DeviceOrientationEvent;
+872339	    if (!window.isSecureContext || !api) {
+872340	      reading.textContent = 'Phone compass unavailable';
+872341	    const thisRun = ++generation;
+872342	    enabled = true;
+872343	    toggle.setAttribute('aria-pressed', 'true');
+872344	    reading.textContent = 'Waiting for compass';
+872345	      if (typeof api.requestPermission === 'function') {
+872346	        const result = await api.requestPermission(true);
+872347	        if (thisRun !== generation) return;
+872348	        if (result !== 'granted') { stop('Compass permission denied'); return; }
+872350	      window.addEventListener('deviceorientationabsolute', orientation);
+872351	      window.addEventListener('deviceorientation', orientation);
+872352	      expiry = setTimeout(() => { reading.textContent = 'No compass reading · hold phone level'; }, 7000);
+872354	      if (thisRun === generation) stop('Compass permission unavailable');
+872356	  function updateBearing() {
+872357	    const features = map?.getSource(sourceId)?.serialize().data?.features;
+872358	    const text = compactTargetBearing(features);
+872359	    if (bearing.textContent !== text) bearing.textContent = text;
+872360	  function sourceChanged(event) {
+872361	    if (event.sourceId === sourceId) updateBearing();
+872362	  function attachMap() {
+872363	    access.hidden = Boolean(document.getElementById('satnav-access'));
+872364	    const fieldTools = document.getElementById('satnav-field-tools');
+872365	    if (fieldTools) {
+872366	      // Successor maps own the waypoint bearing and the access notice.
+872367	      if (panel.parentElement !== fieldTools) fieldTools.append(panel);
+872368	      bearing.textContent = '';
+872369	      clearInterval(discovery);
+872370	      map?.off('sourcedata', sourceChanged);
+872371	      map = null;
+872372	    const current = window.__GRIDATLAS_V9_MAP__;
+872373	    if (current && current !== map) {
+872374	      map = current;
+872375	      map.on('sourcedata', sourceChanged);
+872376	      updateBearing();
+872378	    if (panel.parentElement !== host) host.append(panel);
+872379	  function resume() {
+872380	    clearInterval(discovery);
+872381	    discovery = setInterval(attachMap, 1000);
+872382	    attachMap();
+872383	  document.addEventListener('satnav:ready', attachMap);
+872384	  // The waypoints panel dispatches this event even when permission is lost.
+872385	  document.addEventListener('satnav:stop', () => stop(), true);
+872386	  // The two-endpoint map has the same Stop button and no custom stop event.
+872387	  document.addEventListener('click', event => {
+872388	    if (event.target.closest?.('#satnav-stop')) stop();
+872390	  document.addEventListener('visibilitychange', () => {
+872391	    if (document.hidden) stop();
+872393	    stop();
+872394	    map?.off('sourcedata', sourceChanged);
+872396	  window.addEventListener('pageshow', event => { if (event.persisted) resume(); });
+872398	    if (event.key === 'Escape' && access.open) { access.open = false; access.querySelector('summary').focus(); }
+872399	  resume();
+872400	})().catch(error => console.error('Field compass failed to initialise', error));
+872401	// Optional cartridge for the versioned waypoint maps. Loading it never stores a plan.
+872402	  if (!/\/atlas\/v\/satnav-[\w.-]+\/(?:index\.html)?$/.test(location.pathname)) return;
+872403	  const hostId = 'satnav-field-tools';
+872404	  let mounted = false;
+872405	  async function attach() {
+872406	    const host = document.getElementById(hostId);
+872407	    const survey = document.getElementById('satnav-compact')?.satnavSurvey;
+872408	    if (mounted || !host || !survey?.getPins) return;
+872410	    document.removeEventListener('satnav:ready', attach);
+872411	      const [{mountOfflinePlan}, maths] = await Promise.all([
+872412	        import(new URL('tools/satnav/field-reliability/offline-plan.mjs', root)),
+872413	        import(new URL('tools/satnav/vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/vendor/grid-distance-maths/src/geodesy.mjs', root)),
+872415	      mountOfflinePlan({container: host, getPins: survey.getPins, maths});
+872416	      const message = document.createElement('p');
+872417	      message.setAttribute('role', 'status');
+872418	      message.textContent = 'Offline plan controls could not load.';
+872420	  document.addEventListener('satnav:ready', attach);
+872421	  await attach();
+872422	}();
+872423	/* GridAtlas waypoint map. Based on the immutable PR113 compact map and GPS lifecycle. */
+872424	  const vendor = new URL('tools/satnav/vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/', root);
+872425	  const [maths, compass, { point }, { createWaypointState }, { createWaypointGuidance }, { assessFieldState }] = await Promise.all([
+872426	    import(new URL('vendor/grid-distance-maths/src/geodesy.mjs', vendor)),
+872427	    import(new URL('nav/compass.mjs', vendor)),
+872428	    import(new URL('tools/satnav/waypoints/state.mjs', root)),
+872429	    import(new URL('tools/satnav/guidance/ordered.mjs', root)),
+872430	    import(new URL('tools/satnav/field-reliability/state.mjs', root)),
+872431	    body .dashboard{position:fixed!important;inset:0!important;height:100dvh!important;width:100vw!important;padding:0!important;display:block!important}
+872432	    body #map-container{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;border:0!important;border-radius:0!important}
+872433	    body .hud-header,body .scada-wrapper,body .podcast-shoutout,body .search-bar-wrapper,body .map-controls,body #btn-fullscreen,body #fs-curtain-tab,body #fs-letterhead{display:none!important}
+872434	    #satnav-compact,#satnav-access{position:fixed;left:max(8px,env(safe-area-inset-left));color:#e4f7f7;font:13px/1.3 system-ui,sans-serif;z-index:10030}
+872435	    #satnav-compact{top:max(8px,env(safe-area-inset-top));width:min(204px,calc(100vw - 20px));display:grid;gap:4px;max-height:calc(100dvh - 68px);overflow:auto;overscroll-behavior:contain}
+872436	    #satnav-compact [hidden],#satnav-compact :empty.satnav-readout,#satnav-field-tools:empty{display:none!important}
+872437	    #satnav-compact button,#satnav-access{background:#081820ed;color:#e4f7f7;border:1px solid #367078;border-radius:6px}
+872438	    #satnav-compact button{min-width:0;min-height:44px;padding:4px 7px;font:inherit;touch-action:manipulation;cursor:pointer}
+872439	    #satnav-compact button:disabled{opacity:.55;cursor:default}
+872440	    #satnav-compact button[aria-pressed=true]{border-color:#67f9ff;box-shadow:inset 0 0 0 1px #67f9ff}
+872441	    #satnav-compact :focus-visible,#satnav-access :focus-visible{outline:2px solid white;outline-offset:-3px}
+872442	    #satnav-compact .satnav-endpoint{text-align:left}
+872443	    #satnav-compact .satnav-endpoint b{display:inline-block;width:43px;color:#68e8f5}
+872444	    #satnav-compact .satnav-row{display:flex;gap:4px}
+872445	    #satnav-compact .satnav-row button{flex:1}
+872446	    #satnav-editor{display:grid;gap:4px;background:#081820ed;padding:4px;border-radius:6px}
+872447	    #satnav-selected,#satnav-limit{margin:2px 3px}
+872448	    #satnav-selected{font-weight:bold}
+872449	    #satnav-limit{font-size:11px;color:#b6d4d6}
+872450	    #satnav-compact .satnav-readout{background:#081820ed;margin:0;padding:3px 6px;border-radius:4px;font-size:12px;overflow-wrap:anywhere}
+872451	    #satnav-guide{color:#8bf7f7}
+872452	    #satnav-access{bottom:max(8px,env(safe-area-inset-bottom));max-width:min(300px,calc(100vw - 110px));font-size:11px}
+872453	    #satnav-access summary{min-height:24px;box-sizing:border-box;padding:4px 7px;cursor:pointer}
+872454	    #satnav-access p{margin:0;padding:2px 8px 7px}
+872455	  panel.id = 'satnav-compact';
+872456	  panel.setAttribute('aria-label', 'SatNav map controls');
+872457	    <button class="satnav-endpoint" type="button" id="satnav-from" aria-pressed="false"><b>FROM</b><span>My location</span></button>
+872458	    <button class="satnav-endpoint" type="button" id="satnav-to" aria-pressed="false"><b>TO</b><span>Tap map</span></button>
+872459	    <div class="satnav-row">
+872460	      <button type="button" id="satnav-add" aria-label="Add a waypoint" aria-pressed="false">+ Pin</button>
+872461	      <button type="button" id="satnav-undo" disabled>Undo</button>
+872462	      <button type="button" id="satnav-edit" aria-controls="satnav-editor" aria-expanded="false" disabled>Edit</button>
+872463	    <button type="button" id="satnav-use-fix" hidden>Place at my GPS fix</button>
+872464	    <div id="satnav-editor" hidden>
+872465	      <div class="satnav-row"><button type="button" id="satnav-prev" aria-label="Previous pin">Previous</button><button type="button" id="satnav-next" aria-label="Next pin">Next</button></div>
+872466	      <p id="satnav-selected"></p>
+872467	      <div class="satnav-row"><button type="button" id="satnav-replace">Move on map</button><button type="button" id="satnav-remove">Delete</button></div>
+872468	      <div class="satnav-row"><button type="button" id="satnav-earlier">Earlier</button><button type="button" id="satnav-later">Later</button></div>
+872469	      <p id="satnav-limit"></p>
+872470	    <div class="satnav-row"><button type="button" id="satnav-location">My location</button><button type="button" id="satnav-stop" disabled>Stop</button></div>
+872471	    <p class="satnav-readout" id="satnav-status" role="status"></p>
+872472	    <p class="satnav-readout" id="satnav-guide" aria-label="Waypoint guidance"></p>
+872473	    <div id="satnav-field-tools"></div>`;
+872474	  const access = document.createElement('details');
+872475	  access.id = 'satnav-access';
+872476	  access.innerHTML = '<summary>Check access before entry</summary><p>Maps do not grant access. You and your organisation must check land rights, restrictions and safe working conditions. Ventus retains its own legal and safety duties.</p>';
+872477	  document.body.append(panel, access);
+872478	  const controls = Object.fromEntries([...panel.querySelectorAll('[id]')].map(el => [el.id.slice(7), el]));
+872479	  const notify = (name, detail) => panel.dispatchEvent(new CustomEvent('satnav:' + name, { detail }));
+872480	  const updateText = (element, value) => { if (element.textContent !== value) element.textContent = value; };
+872481	  const distanceText = metres => metres >= 1000 ? (metres / 1000).toFixed(1) + ' km' : Math.round(metres) + ' m';
+872482	  const bearingText = degrees => (Math.round(degrees) % 360) + '°';
+872483	  const collection = features => ({ type: 'FeatureCollection', features });
+872484	  let state = createWaypointState();
+872485	  let snapshot = state.snapshot();
+872486	  let roles = { from: null, to: null, gpsOrigin: false };
+872487	  let selected = null, picking = null, closed = false;
+872488	  let guidance = createWaypointGuidance(maths, compass);
+872489	  // The model records reversible coordinate edits. Keep matching endpoint roles with each edit.
+872491	  let map = null, fix = null, watch = null, generation = 0, pendingLocation = false;
+872492	  let resumedAt = null, lastFixMs = -Infinity, permissionDenied = false;
+872493	  let notice = '', planData = collection([]), positionData = collection([]);
+872494	  let planDirty = true, positionDirty = true, planDistance = 0, longLegs = 0, dateLineLegs = 0;
+872495	  const planSource = 'gridatlas-satnav-waypoints';
+872496	  const positionSource = 'gridatlas-satnav-position';
+872498	    [positionSource, 'accuracy', 'gps-accuracy', 'fill', {'fill-color':'#ffdf61','fill-opacity':.22}],
+872499	    [planSource, 'line', 'selected-section', 'line', {'line-color':'#00ffff','line-width':3,'line-dasharray':[3,2]}],
+872500	    [planSource, 'via', 'waypoint', 'circle', {'circle-color':'#ffffff','circle-radius':6,'circle-stroke-color':'#006a76','circle-stroke-width':3}],
+872501	    [planSource, 'start', 'start-point', 'circle', {'circle-color':'#00ffff','circle-radius':7,'circle-stroke-color':'#071820','circle-stroke-width':2}],
+872502	    [planSource, 'end', 'destination-point', 'circle', {'circle-color':'#ff65d5','circle-radius':8,'circle-stroke-color':'#071820','circle-stroke-width':2}],
+872503	    [positionSource, 'gps', 'measured-gps', 'circle', {'circle-color':'#ffdf61','circle-radius':7,'circle-stroke-color':'#171100','circle-stroke-width':2}],
+872504	  function refreshGuidance() {
+872505	    let pins = roles.from && snapshot.pins.length > 1 ? snapshot.pins : [];
+872506	    if (closed) pins = [...pins, {id:'return-' + roles.from, coordinate:pins[0].coordinate}];
+872507	    guidance.setRoute(pins);
+872508	  function changePlan() {
+872509	    snapshot = state.snapshot();
+872510	    closed = false;
+872511	    if (!snapshot.pins.some(pin => pin.id === selected)) selected = snapshot.pins[0]?.id ?? null;
+872512	    if (!selected) controls.editor.hidden = true;
+872513	    planDistance = 0;
+872514	    longLegs = 0;
+872515	    dateLineLegs = 0;
+872517	    for (const [i, pin] of snapshot.pins.entries()) {
+872518	      const role = pin.id === roles.from ? 'start-point' : pin.id === roles.to ? 'destination-point' : 'waypoint';
+872519	      const feature = point(role, pin.coordinate);
+872520	      feature.properties.pinId = pin.id;
+872521	      feature.properties.order = i + 1;
+872522	      features.push(feature);
+872523	      if (!i) continue;
+872524	      const previous = snapshot.pins[i - 1].coordinate;
+872525	      const length = maths.distanceKm(...previous, ...pin.coordinate);
+872526	      planDistance += length * 1000;
+872527	      if (length > 1) { longLegs++; continue; }
+872528	      if (Math.abs(previous[0] - pin.coordinate[0]) > 180) { dateLineLegs++; continue; }
+872529	      if (length > 0) features.push({type:'Feature', properties:{role:'selected-section'}, geometry:{type:'LineString',coordinates:[previous,pin.coordinate]}});
+872530	    planData = collection(features);
+872531	    planDirty = true;
+872532	    refreshGuidance();
+872533	    notify('pins', snapshot.pins);
+872534	  function edit(operation) {
+872535	    const before = {...roles};
+872536	    if (!operation()) return false;
+872537	    history.push({roles:before});
+872538	    if (history.length > 256) history.shift();
+872539	    changePlan();
+872541	  function setPin(which, at, fromGps = false) {
+872542	    const replaceId = which === 'replace' ? selected : roles[which];
+872543	    if (replaceId) {
+872544	      return edit(() => {
+872545	        if (!state.replace(replaceId, at)) return false;
+872546	        if (replaceId === roles.from) roles.gpsOrigin = fromGps;
+872549	    return edit(() => {
+872550	      const toIndex = roles.to ? snapshot.pins.length - 1 : snapshot.pins.length;
+872551	      const establishesFrom = which === 'from' || (which === 'add' && !roles.from);
+872552	      const atIndex = establishesFrom ? 0 : which === 'to' ? snapshot.pins.length : toIndex;
+872553	      const id = state.add(at, atIndex);
+872554	      if (establishesFrom) {roles.from = id; roles.gpsOrigin = fromGps;}
+872555	      if (which === 'to') roles.to = id;
+872556	      selected = id;
+872559	  function place(at, fromGps = false) {
+872560	    if (!picking) return;
+872561	    const which = picking;
+872562	    picking = null;
+872563	    if (which === 'from' || (which === 'add' && !roles.from) || (which === 'replace' && selected === roles.from)) pendingLocation = false;
+872564	    try { notice = ''; setPin(which, at, fromGps); }
+872565	    catch (error) { notice = error.message; }
+872566	  function replacePlan(coordinates) {
+872567	    if (!Array.isArray(coordinates) || !coordinates.length || coordinates.length > snapshot.maxPins) throw new RangeError('Choose a plan with 1 to 20,000 pins');
+872568	    const imported = createWaypointState();
+872569	    for (const at of coordinates) imported.add(at); // Validate everything before switching state.
+872570	    const newPins = imported.snapshot().pins;
+872571	    history.length = 0; // A whole-file replacement retains one previous plan.
+872572	    history.push({state, roles:{...roles}});
+872573	    state = imported;
+872574	    roles = {from:newPins[0].id, to:newPins.length > 1 ? newPins.at(-1).id : null, gpsOrigin:false};
+872575	    guidance = createWaypointGuidance(maths, compass);
+872576	    pendingLocation = false;
+872577	    selected = roles.from;
+872578	    notice = '';
+872579	  function undo() {
+872580	    const previous = history.pop();
+872582	    if (previous.state) {
+872583	      state = previous.state;
+872584	      guidance = createWaypointGuidance(maths, compass);
+872585	    } else state.undo();
+872586	    roles = previous.roles;
+872587	  function setFix(next) {
+872588	    fix = next;
+872590	      const at = [next.longitude, next.latitude];
+872591	      features.push(point('measured-gps', at));
+872592	      if (next.accuracyM > 0) features.push({type:'Feature',properties:{role:'gps-accuracy'},geometry:{type:'Polygon',coordinates:[maths.geodesicCircle(...at,next.accuracyM/1000,64)]}});
+872593	    positionData = collection(features);
+872594	    positionDirty = true;
+872595	    notify('fix', next);
+872596	  function fieldState(sample) {
+872597	    return assessFieldState({tracking:watch !== null,hidden:document.hidden,resumedAt,fix:sample,
+872598	      networkOnline:navigator.onLine,permissionDenied}, compass.fixQuality);
+872599	  function refreshSources() {
+872600	    if (!map || !map.getLayer('l-sat')) return;
+872601	    for (const [id, data] of [[planSource,planData],[positionSource,positionData]]) {
+872602	      if (!map.getSource(id)) map.addSource(id, {type:'geojson',data});
+872603	      else if (id === planSource ? planDirty : positionDirty) map.getSource(id).setData(data);
+872604	    for (const [source, key, role, type, paint] of layers) {
+872605	      const id = source + '-' + key;
+872606	      if (!map.getLayer(id)) map.addLayer({id,source,type,paint,filter:['==',['get','role'],role]});
+872607	    planDirty = positionDirty = false;
+872608	  function guidanceText() {
+872609	    const result = guidance.locate(fix, Date.now());
+872610	    if (result.status === 'complete') return 'Arrived at the final pin';
+872611	    if (result.status !== 'guiding' || !Number.isFinite(result.distanceM)) return '';
+872612	    const name = closed && result.targetIndex === snapshot.pins.length ? 'Return to FROM' : 'Pin ' + (result.targetIndex + 1);
+872613	    const parts = [name, distanceText(result.distanceM)];
+872614	    if (Number.isFinite(result.bearingDeg)) parts.push(bearingText(result.bearingDeg) + ' true');
+872615	    if (Number.isFinite(result.remainingM)) parts.push(distanceText(result.remainingM) + ' remaining');
+872616	    if (result.offRoute === true) parts.push('Off planned line');
+872617	    return parts.join(' · ');
+872618	    refreshSources();
+872619	    const count = snapshot.pins.length;
+872620	    controls.from.disabled = controls.to.disabled = controls.location.disabled = !map;
+872621	    controls.add.disabled = !map || count >= snapshot.maxPins;
+872622	    controls.stop.disabled = watch === null;
+872623	    updateText(controls.location, watch !== null ? 'Centre GPS' : roles.from ? 'Start GPS' : 'My location');
+872624	    controls.undo.disabled = !history.length;
+872625	    controls.edit.disabled = !count;
+872626	    controls.edit.setAttribute('aria-expanded', String(!controls.editor.hidden));
+872627	    updateText(controls.from.querySelector('span'), picking === 'from' ? 'Tap map' : roles.from ? (roles.gpsOrigin ? 'GPS fix' : 'Selected point') : 'My location');
+872628	    updateText(controls.to.querySelector('span'), picking === 'to' || !roles.to ? 'Tap map' : 'Selected point');
+872629	    for (const key of ['from','to','add']) controls[key].setAttribute('aria-pressed', String(picking === key));
+872630	    controls['use-fix'].hidden = !picking || compass.fixQuality(fix) !== 'usable';
+872631	    if (!controls.editor.hidden) {
+872632	      const index = snapshot.pins.findIndex(pin => pin.id === selected);
+872633	      updateText(controls.selected, 'Pin ' + (index+1) + ' of ' + count + (selected === roles.from ? ' · FROM' : selected === roles.to ? ' · TO' : ''));
+872634	      updateText(controls.limit, 'Maximum ' + snapshot.maxPins.toLocaleString('en-GB') + ' pins');
+872635	      controls.prev.disabled = index <= 0;
+872636	      controls.next.disabled = index >= count - 1;
+872637	      const via = selected !== roles.from && selected !== roles.to;
+872638	      controls.earlier.disabled = !via || index <= (roles.from ? 1 : 0);
+872639	      controls.later.disabled = !via || index >= count - (roles.to ? 2 : 1);
+872640	    const messages = [];
+872641	    if (!map) messages.push('Loading map');
+872642	    else if (picking) messages.push(picking === 'add' ? 'Tap map to add pin' : picking === 'replace' ? 'Tap map to move pin' : 'Tap map to set ' + picking.toUpperCase());
+872643	    else if (count > 1) messages.push(count + ' pins · ' + distanceText(planDistance) + ' planned');
+872644	    if (longLegs) messages.push('Lines shown for legs up to 1 km');
+872645	    if (dateLineLegs) messages.push('Line omitted at the date line');
+872646	    if (notice) messages.push(notice);
+872647	    if (fieldState(fix).mapAvailability === 'offline-unverified') messages.push('Offline · map coverage unverified');
+872648	    if (fix) {
+872649	      messages.push('GPS ±' + Math.round(fix.accuracyM) + ' m');
+872650	      if (fix.heading !== null && compass.fixQuality(fix) === 'usable') messages.push('GPS course ' + bearingText(fix.heading));
+872651	    updateText(controls.status, messages.join(' · '));
+872652	    updateText(controls.guide, guidanceText());
+872653	  function arm(which) {
+872654	    picking = picking === which ? null : which;
+872655	    if (picking === 'from') pendingLocation = false;
+872657	    if (picking && event.lngLat) {
+872658	      const at = event.lngLat.wrap ? event.lngLat.wrap() : event.lngLat;
+872659	      place([at.lng, at.lat]);
+872660	    } else if (event.point) {
+872661	      const {x,y} = event.point;
+872662	      const ids = ['start','via','end'].map(role => planSource + '-' + role);
+872663	      if (!ids.every(id => map.getLayer(id))) return;
+872664	      const hit = map.queryRenderedFeatures([[x-7,y-7],[x+7,y+7]], {layers:ids})[0];
+872665	      if (hit?.properties?.pinId) { selected = hit.properties.pinId; controls.editor.hidden = false; render(); }
+872666	  for (const name of ['from','to','add','replace']) controls[name].onclick = () => arm(name);
+872667	  controls['use-fix'].onclick = () => {
+872668	    if (compass.fixQuality(fix) === 'usable') place([fix.longitude,fix.latitude], true);
+872669	    else {notice = 'Waiting for a usable GPS fix';render();}
+872670	  controls.undo.onclick = undo;
+872671	  controls.edit.onclick = () => {controls.editor.hidden = !controls.editor.hidden; picking = null; render();};
+872672	  const selectedIndex = () => snapshot.pins.findIndex(pin => pin.id === selected);
+872673	  for (const [name,offset] of [['prev',-1],['next',1]]) controls[name].onclick = () => {
+872674	    selected = snapshot.pins[selectedIndex() + offset].id;
+872675	  for (const [name,offset] of [['earlier',-1],['later',1]]) controls[name].onclick = () => {
+872676	    edit(() => state.move(selected, selectedIndex() + offset));
+872677	  controls.remove.onclick = () => {
+872678	    edit(() => {
+872679	      const removed = selected;
+872680	      state.remove(removed);
+872681	      if (removed === roles.from) { roles.from = null; roles.gpsOrigin = false; pendingLocation = false; }
+872682	      if (removed === roles.to) roles.to = null;
+872686	    lastFixMs = -Infinity;
+872687	    notice = message;
+872688	    setFix(null);
+872689	    notify('stop');
+872690	  function centreOnFix() {
+872691	    if (!pendingLocation || compass.fixQuality(fix) !== 'usable') return;
+872692	    const at = [fix.longitude,fix.latitude];
+872693	    // An imported or hand-picked start belongs to the plan. Starting the GPS
+872694	    // centres the map. Only an empty FROM field takes this first measured fix.
+872695	    try { if (!roles.from) setPin('from', at, true); }
+872696	    catch (error) { notice = error.message; return; }
+872697	    map?.jumpTo({center:at,zoom:Math.max(15,map.getZoom())});
+872698	  controls.location.onclick = () => {
+872699	    if (!isSecureContext || !navigator.geolocation) {notice = 'Location needs HTTPS and device GPS';render();return;}
+872700	    pendingLocation = true;
+872701	    permissionDenied = false;
+872702	    notice = 'Waiting for GPS';
+872703	    if (watch !== null) {
+872704	      if (compass.fixQuality(fix) === 'usable') {notice = '';centreOnFix();}
+872706	    const active = ++generation;
+872708	        if (active !== generation) return;
+872709	        const {longitude,latitude,accuracy:accuracyM,heading,speed} = position.coords;
+872710	        const next = Object.freeze({longitude,latitude,accuracyM,timestampMs:position.timestamp,
+872711	          heading:Number.isFinite(heading) && heading >= 0 && heading < 360 && Number.isFinite(speed) && speed > 0 ? heading : null});
+872712	        const field = fieldState(next);
+872713	        const quality = field.gpsState;
+872714	        if (field.showMeasuredFix) {
+872715	          if (next.timestampMs < lastFixMs) return;
+872716	          lastFixMs = next.timestampMs;
+872717	          setFix(next);
+872718	          notice = quality === 'poor' ? 'Low GPS accuracy' : '';
+872719	          centreOnFix();
+872721	          setFix(null);
+872722	          notice = quality === 'stale' ? 'GPS fix is stale' : 'Waiting for a fresh GPS fix';
+872725	        if (error.code === 1) {permissionDenied = true;stopTracking('Location permission denied');}
+872726	        else {setFix(null); notice = 'Location unavailable'; render();}
+872727	      }, {enableHighAccuracy:true,maximumAge:1000,timeout:10000});
+872728	      notify('watch');
+872729	    } catch {stopTracking('Location could not start');}
+872730	  controls.stop.onclick = () => stopTracking('Location stopped');
+872731	    if (!document.hidden) resumedAt = Date.now();
+872732	      setFix(null);
+872733	      notice = document.hidden ? 'GPS in background' : 'Waiting for a fresh GPS fix';
+872734	  window.addEventListener('offline', render);
+872735	  window.addEventListener('online', render);
+872736	    if (event.key === 'Escape') {picking = null; controls.editor.hidden = true; render();}
+872737	  for (const element of [panel,access]) {
+872738	    for (const name of ['click','dblclick','mousedown','pointerdown','touchstart']) element.addEventListener(name, event => event.stopPropagation());
+872740	    if (panel.parentElement !== host) host.append(panel,access);
+872741	    const next = window.__GRIDATLAS_V9_MAP__;
+872742	    if (next && next.getLayer('l-sat') && next !== map) {
+872743	      map?.off('click',mapClick);
+872744	      map = next;
+872745	      planDirty = positionDirty = true;
+872746	      map.on('click',mapClick);
+872747	      map.resize();
+872748	      notify('map',map);
+872749	    if (fix && compass.fixQuality(fix) === 'stale') {setFix(null);notice = 'GPS fix is stale';}
+872750	  panel.satnavSurvey = Object.freeze({
+872751	    getPins: () => snapshot.pins,
+872752	    getEndpoints: () => [roles.from ? snapshot.pins[0].coordinate : null, roles.to ? snapshot.pins.at(-1).coordinate : null],
+872753	    getMap: () => map,
+872754	    getFix: () => ['usable','poor'].includes(compass.fixQuality(fix)) ? fix : null,
+872755	    isTracking: () => watch !== null,
+872756	    maths,
+872757	    distanceKm: maths.distanceKm,
+872758	    fixQuality: compass.fixQuality,
+872759	    replacePlan,
+872760	    setDestination: at => { const changed = setPin('to', at); picking = null; render(); return changed; },
+872761	    setClosedLoop(enabled) {
+872762	      if (enabled && (!roles.from || snapshot.pins.length < 3 || snapshot.pins.length >= snapshot.maxPins)) return false;
+872763	      const previous = closed;
+872764	      closed = Boolean(enabled);
+872765	      if (closed !== previous) {refreshGuidance();render();}
+872768	  document.dispatchEvent(new Event('satnav:ready'));
+872769	  let timer = setInterval(refresh, 500);
+872770	  window.addEventListener('pagehide', () => {clearInterval(timer); stopTracking('Location stopped');});
+872771	  window.addEventListener('pageshow', event => {if (event.persisted) {refresh();timer = setInterval(refresh, 500);}});
+872772	}().catch(error => {
+872773	  console.error('SatNav waypoint map failed', error);
+872774	  const message = document.createElement('p');
+872775	  message.setAttribute('role','alert');
+872776	  message.textContent = 'SatNav controls could not load. Reload to try again.';
+872777	  document.body.prepend(message);
+872779	/* Add a local field survey to the waypoint map's existing pins and GPS watch. */
+872781	  let mounting = false;
+872782	  async function mount() {
+872783	    const panel = document.getElementById('satnav-compact');
+872784	    const host = panel?.querySelector('#satnav-field-tools');
+872785	    const api = panel?.satnavSurvey;
+872786	    if (!host || !api || mounting) return;
+872787	    mounting = true;
+872788	      const root = new URL('../../../', location.href);
+872789	      const { createFieldSurvey } = await import(new URL('tools/satnav/survey/model.mjs', root));
+872790	      const survey = createFieldSurvey({ fixQuality: api.fixQuality, distanceKm: api.distanceKm });
+872791	      const disclosure = document.createElement('details');
+872792	      disclosure.id = 'satnav-survey';
+872793	      disclosure.innerHTML = '<summary>Field survey</summary><div class="survey-sheet"><div class="survey-actions"><button type="button" data-loop>Close perimeter</button><button type="button" data-record>Record track</button><button type="button" data-stop>Stop track</button><button type="button" data-export>Export GeoJSON</button></div><p data-plan></p><p data-track></p><p data-export-note></p><p data-message role="status"></p></div>';
+872795	      const style = document.createElement('style');
+872796	      style.textContent = '#satnav-survey{border-radius:6px;background:#081820ed;color:#e4f7f7}#satnav-survey summary{padding:10px;cursor:pointer;min-height:40px;box-sizing:border-box}#satnav-survey .survey-sheet{max-height:min(42dvh,19rem);overflow-y:auto;overscroll-behavior:contain;padding:0 6px 5px}#satnav-survey .survey-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}#satnav-survey .survey-actions button{min-height:44px;padding:4px;line-height:1.2}#satnav-survey p{margin:4px 0;font-size:12px}#satnav-survey p:empty{display:none}';
+872797	      document.head.append(style);
+872798	      const loop = disclosure.querySelector('[data-loop]');
+872799	      const record = disclosure.querySelector('[data-record]');
+872800	      const stop = disclosure.querySelector('[data-stop]');
+872801	      const download = disclosure.querySelector('[data-export]');
+872802	      const planText = disclosure.querySelector('[data-plan]');
+872803	      const trackText = disclosure.querySelector('[data-track]');
+872804	      const exportNote = disclosure.querySelector('[data-export-note]');
+872805	      const message = disclosure.querySelector('[data-message]');
+872806	      const sourceId = 'satnav-field-survey';
+872808	        ['area', 'perimeter', 'fill', { 'fill-color': '#a98efa', 'fill-opacity': 0.12 }],
+872809	        ['boundary', 'perimeter', 'line', { 'line-color': '#b59bff', 'line-width': 2, 'line-dasharray': [2, 2] }],
+872810	        ['trail', 'walked-track', 'line', { 'line-color': '#ffa56b', 'line-width': 4 }],
+872811	        ['fix', 'walked-fix', 'circle', { 'circle-radius': 4, 'circle-color': '#ffa56b', 'circle-stroke-color': '#182028', 'circle-stroke-width': 1 }],
+872813	      const errors = {
+872814	        INVALID_VERTEX_COUNT: 'Use 3 to 1,000 boundary pins.',
+872815	        INVALID_COORDINATE: 'Perimeters require points between 85° S and 85° N.',
+872816	        DUPLICATE_VERTEX: 'Move or remove the repeated boundary pin.',
+872817	        SELF_INTERSECTION: 'Reorder the pins so the boundary does not cross itself.',
+872818	        BACKTRACKING_EDGE: 'Move the pin that doubles back along a boundary edge.',
+872819	        DEGENERATE_POLYGON: 'Move a pin so the boundary encloses an area.',
+872820	        UNSUPPORTED_LONGITUDE_SPAN: 'This perimeter crosses the supported longitude range.',
+872822	      let map = null;
+872823	      let drawTimer = null;
+872824	      const length = metres => metres < 1000 ? Math.round(metres) + ' m' : (metres / 1000).toFixed(2) + ' km';
+872825	      function draw() {
+872826	        drawTimer = null;
+872827	        if (!map?.getStyle()?.layers?.length) return;
+872828	        if (!map.getSource(sourceId)) map.addSource(sourceId, { type: 'geojson', data: survey.mapData() });
+872829	        else map.getSource(sourceId).setData(survey.mapData());
+872830	        const before = map.getStyle().layers.find(layer => layer.type === 'circle' && layer.id.includes('satnav') && layer.source !== sourceId)?.id;
+872831	        for (const [suffix, role, type, paint] of layers) {
+872832	          const id = sourceId + '-' + suffix;
+872833	          if (!map.getLayer(id)) map.addLayer({ id, source: sourceId, type, paint, filter: ['==', ['get', 'satnavRole'], role] }, before);
+872834	      function scheduleDraw() {
+872835	        if (drawTimer === null) drawTimer = setTimeout(draw, 500);
+872836	      function attachMap() {
+872837	        const next = api.getMap();
+872838	        if (map !== next) {
+872839	          map?.off('style.load', scheduleDraw);
+872840	          map = next;
+872841	          map?.on('style.load', scheduleDraw);
+872842	        scheduleDraw();
+872843	      function render() {
+872844	        const pins = api.getPins();
+872845	        const polygon = survey.perimeter;
+872846	        loop.disabled = !polygon && pins.length < 3;
+872847	        loop.textContent = polygon ? 'Open perimeter' : 'Close perimeter';
+872848	        loop.setAttribute('aria-pressed', String(!!polygon));
+872849	        record.textContent = { recording: 'Pause track', paused: 'Resume track' }[survey.status] ?? 'Record track';
+872850	        record.disabled = survey.full || !api.isTracking();
+872851	        stop.disabled = !['recording', 'paused'].includes(survey.status);
+872852	        download.disabled = !pins.length && !survey.pointCount;
+872853	        if (polygon) {
+872854	          const area = polygon.areaM2 < 10_000 ? Math.round(polygon.areaM2) + ' m²' : polygon.areaHa.toFixed(2) + ' ha';
+872855	          planText.textContent = 'Planned perimeter ' + length(polygon.perimeterM) + ' · ' + area +
+872856	            (polygon.exceedsFollowerSegmentLimit ? ' · Deviation unavailable on legs over 1 km.' : '');
+872857	        } else planText.textContent = '';
+872858	        const progress = { recording: 'Recording', paused: 'Paused', stopped: 'Stopped' }[survey.status];
+872859	        if (survey.full) trackText.textContent = '20,000 fixes recorded. Export your track.';
+872860	        else if (progress) trackText.textContent = progress + ' · ' + survey.pointCount + (survey.pointCount === 1 ? ' fix · ' : ' fixes · ') + length(survey.distanceM) + ' measured';
+872861	        else trackText.textContent = api.isTracking() ? '' : 'Start GPS to record a track.';
+872862	        exportNote.textContent = survey.pointCount ? 'Export before closing this page.' : '';
+872863	      function applyLoop() {
+872865	          survey.close(api.getPins());
+872866	          if (api.setClosedLoop(true) === false) message.textContent = 'Perimeter drawn. Return guidance unavailable.';
+872868	          survey.reopen();
+872869	          api.setClosedLoop(false);
+872870	          message.textContent = errors[error.message] ?? 'These pins cannot form a perimeter.';
+872871	      loop.onclick = () => {
+872872	        message.textContent = '';
+872873	        if (survey.perimeter) { survey.reopen(); api.setClosedLoop(false); }
+872874	        else applyLoop();
+872875	      record.onclick = () => {
+872876	        if (!api.isTracking()) return;
+872877	        if (survey.status === 'recording') survey.pause();
+872878	        else if (survey.status === 'paused') survey.resume();
+872879	        else survey.start();
+872880	      const stopRecording = () => { survey.stop(); render(); scheduleDraw(); };
+872881	      stop.onclick = stopRecording;
+872882	      download.onclick = () => {
+872883	          const data = survey.exportData(api.getPins());
+872884	          const blob = new Blob([JSON.stringify(data)], { type: 'application/geo+json' });
+872885	          const link = document.createElement('a');
+872886	          link.href = URL.createObjectURL(blob);
+872887	          link.download = 'ventus-survey-' + new Date().toISOString().replace(/[:.]/g, '-') + '.geojson';
+872888	          document.body.append(link);
+872889	          link.click();
+872890	          link.remove();
+872891	          setTimeout(() => URL.revokeObjectURL(link.href), 60_000);
+872892	          message.textContent = '';
+872893	        } catch { message.textContent = 'Export could not be prepared. Your track is still here.'; }
+872894	      panel.addEventListener('satnav:pins', () => {
+872895	        if (survey.perimeter) applyLoop();
+872896	      panel.addEventListener('satnav:fix', event => {
+872897	        if (survey.ingest(event.detail)) { render(); scheduleDraw(); }
+872898	      panel.addEventListener('satnav:watch', render);
+872899	      panel.addEventListener('satnav:stop', stopRecording);
+872900	      panel.addEventListener('satnav:map', attachMap);
+872901	      disclosure.addEventListener('toggle', render);
+872902	      attachMap();
+872904	      console.error('Field survey could not start', error);
+872905	      message.textContent = 'Field survey unavailable.';
+872906	  document.addEventListener('satnav:ready', mount, { once: true });
+872907	  void mount();
+872909	/* Local engineering layouts for the versioned SatNav survey map. */
+872910	  const { readLayout, layoutChoices, walkLayoutChoice, MAX_FILE_BYTES } =
+872911	    await import(new URL('tools/satnav/interchange/layout-import.mjs', root));
+872912	  const sourceId = 'satnav-imported-layout';
+872913	  const mapLayers = [
+872914	    ['perimeters', 'fill', ['==', ['get', 'satnavRole'], 'perimeter'], { 'fill-color': '#8de7ae', 'fill-opacity': 0.13 }],
+872915	    ['design', 'line', ['in', ['get', 'satnavRole'], ['literal', ['planned-route', 'perimeter']]], { 'line-color': '#8de7ae', 'line-width': 3, 'line-dasharray': [3, 2] }],
+872916	    ['waypoints', 'circle', ['==', ['get', 'satnavRole'], 'waypoint'], { 'circle-color': '#8de7ae', 'circle-stroke-color': '#10251b', 'circle-stroke-width': 1, 'circle-radius': 5 }],
+872917	    ['track', 'line', ['==', ['get', 'satnavRole'], 'walked-track'], { 'line-color': '#bb9cff', 'line-width': 3 }],
+872918	    ['fix', 'circle', ['==', ['get', 'satnavRole'], 'walked-fix'], { 'circle-color': '#bb9cff', 'circle-radius': 4 }],
+872920	    const survey = document.querySelector('#satnav-compact')?.satnavSurvey;
+872921	    const host = document.querySelector('#satnav-field-tools');
+872922	    if (!survey || !host || document.getElementById('satnav-layout')) return;
+872923	    const controls = document.createElement('details');
+872924	    controls.id = 'satnav-layout';
+872925	    controls.innerHTML = `
+872926	      <summary>Layouts</summary>
+872927	      <button type="button" data-import>Import layout</button>
+872928	      <input type="file" accept=".json,.geojson,application/json,application/geo+json" aria-label="Local GIS or GeoJSON file" hidden>
+872929	      <input type="search" placeholder="Find a design feature" aria-label="Find a design feature" hidden>
+872930	      <select aria-label="Design feature" hidden></select>
+872931	      <button type="button" data-walk hidden>Use for walk</button>
+872932	      <button type="button" data-show hidden>Show layout on map</button>
+872933	      <button type="button" data-export hidden>Save layout GeoJSON</button>
+872934	      <p role="status" aria-live="polite"></p>`;
+872935	    host.append(controls);
+872936	    const file = controls.querySelector('input[type=file]');
+872937	    const search = controls.querySelector('input[type=search]');
+872938	    const select = controls.querySelector('select');
+872939	    const status = controls.querySelector('[role=status]');
+872940	    const show = controls.querySelector('[data-show]');
+872941	    const walk = controls.querySelector('[data-walk]');
+872942	    const save = controls.querySelector('[data-export]');
+872943	    let layout = null;
+872944	    let choices = [];
+872945	    let filename = '';
+872946	    let request = 0;
+872947	    let map = null;
+872948	    let renderedLayout = null;
+872949	    const panel = document.querySelector('#satnav-compact');
+872950	    function drawLayout() {
+872951	      const nextMap = survey.getMap();
+872952	      if (map !== nextMap) {
+872953	        map?.off('style.load', drawLayout);
+872954	        map = nextMap;
+872955	        renderedLayout = null;
+872956	        map?.on('style.load', drawLayout);
+872957	      if (!map || !layout) return;
+872958	      if (!map.getSource(sourceId)) {
+872959	        if (!map.getLayer('l-sat') && !map.isStyleLoaded()) return;
+872960	        map.addSource(sourceId, { type: 'geojson', data: layout });
+872961	        renderedLayout = layout;
+872962	      } else if (renderedLayout !== layout) {
+872963	        map.getSource(sourceId).setData(layout);
+872964	      for (const [name, type, filter, paint] of mapLayers) {
+872965	        const id = sourceId + '-' + name;
+872966	        if (!map.getLayer(id)) map.addLayer({ id, type, source: sourceId, filter, paint });
+872967	    function listChoices() {
+872968	      const term = search.value.trim().toLowerCase();
+872969	      select.replaceChildren();
+872970	      for (const choice of choices) {
+872971	        if (!choice.label.toLowerCase().includes(term)) continue;
+872972	        const option = document.createElement('option');
+872973	        option.value = String(choice.index);
+872974	        option.textContent = choice.label;
+872975	        select.append(option);
+872976	        if (select.length >= 50) break;
+872977	      select.hidden = select.length === 0;
+872978	      walk.hidden = select.hidden;
+872979	    controls.querySelector('[data-import]').onclick = () => file.click();
+872980	    search.oninput = listChoices;
+872981	    file.onchange = async () => {
+872982	      const selected = file.files[0];
+872983	      file.value = '';
+872984	      if (!selected) return;
+872987	        if (selected.size > MAX_FILE_BYTES) throw Error('Choose a file smaller than 16 MiB.');
+872988	        const next = readLayout(await selected.text());
+872989	        const items = layoutChoices(next);
+872990	        if (active !== request) return;
+872991	        layout = next;
+872992	        choices = items;
+872993	        filename = selected.name;
+872994	        search.hidden = items.length <= 50;
+872995	        search.value = '';
+872996	        listChoices();
+872997	        show.hidden = save.hidden = false;
+872998	        drawLayout();
+872999	        const measured = next.features.filter(f => ['walked-track', 'walked-fix'].includes(f.properties.satnavRole)).length;
+873000	        status.textContent = filename + ' · ' + (next.features.length - measured) + ' design · ' + measured + ' recorded';
+873002	        if (active === request) status.textContent = 'Import failed. ' + error.message;
+873004	    walk.onclick = () => {
+873005	      const chosen = choices.find(item => item.index === Number(select.value));
+873006	        const applied = walkLayoutChoice(survey, layout, chosen);
+873007	        if (applied === false) throw Error('The map could not use this selection.');
+873008	        status.textContent = chosen.label + ' selected for walking.';
+873009	        status.textContent = error.message;
+873010	    show.onclick = () => {
+873011	      drawLayout();
+873012	      let west = 180, east = -180, south = 90, north = -90;
+873013	      for (const { geometry } of layout.features) {
+873014	        const coordinates = geometry.type === 'Point' ? [geometry.coordinates] :
+873015	          geometry.type === 'Polygon' ? geometry.coordinates[0] : geometry.coordinates;
+873016	        for (const [lng, lat] of coordinates) {
+873017	          west = Math.min(west, lng); east = Math.max(east, lng);
+873018	          south = Math.min(south, lat); north = Math.max(north, lat);
+873019	      if (west === east && south === north) map.jumpTo({ center: [west, south], zoom: 16 });
+873020	      else map.fitBounds([[west, south], [east, north]], { padding: 50, duration: 0, maxZoom: 17 });
+873021	    save.onclick = () => {
+873022	      if (!layout) return;
+873023	      const url = URL.createObjectURL(new Blob([JSON.stringify(layout)], { type: 'application/geo+json' }));
+873024	      const download = document.createElement('a');
+873025	      download.href = url;
+873026	      download.download = filename.replace(/\.(geojson|json)$/i, '') + '-layout.geojson';
+873027	      controls.append(download);
+873028	      download.click();
+873029	      download.remove();
+873030	      setTimeout(() => URL.revokeObjectURL(url), 1000);
+873031	    drawLayout();
+873032	    panel.addEventListener('satnav:map', drawLayout);
+873033	    // The walking example is independent of local file parsing and the active GPS watch.
+873034	    import(new URL('tools/satnav/pedestrian-pilot/bristol.mjs', root)).then(({ installBristolFootpaths }) => {
+873035	      const routingHost = document.createElement('div');
+873036	      host.append(routingHost);
+873037	      let pilot = null;
+873038	      let pilotMap = null;
+873039	      function attachPilot() {
+873040	        const nextMap = survey.getMap();
+873041	        if (!nextMap || nextMap === pilotMap) return;
+873042	        pilot?.destroy();
+873043	        pilotMap = nextMap;
+873044	        pilot = installBristolFootpaths({
+873045	          map: nextMap, container: routingHost, maths: survey.maths, getEndpoints: survey.getEndpoints,
+873047	      panel.addEventListener('satnav:map', attachPilot);
+873048	      panel.addEventListener('satnav:pins', () => pilot?.refresh());
+873049	      attachPilot();
+873050	      window.addEventListener('pagehide', () => { pilot?.destroy(); pilot = null; pilotMap = null; });
+873051	      window.addEventListener('pageshow', attachPilot);
+873052	    }).catch(error => console.error('SatNav pedestrian example failed', error));
+873053	  document.addEventListener('satnav:ready', mount);
+873054	  mount();
+873055	}().catch(error => console.error('SatNav layout import failed', error));
+873056	/* Explicit walking on the existing field map. Location is owned by the waypoint cartridge. */
+873057	  const [{createDirectWalk,walkTargets}, compass, {createRouteFollower}] = await Promise.all([
+873058	    import(new URL('tools/satnav/walk/direct.mjs',root)),
+873059	    import(new URL('tools/satnav/vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/nav/compass.mjs',root)),
+873060	    import(new URL('tools/satnav/line/route-follower.mjs',root)),
+873061	    if (mounted || !api) return;
+873064	      #satnav-compact{--satnav-walk-top:max(env(safe-area-inset-top,0px),var(--gridatlas-menu-bar-clear,8px),var(--satnav-measured-menu-bottom,8px));top:var(--satnav-walk-top)!important;max-height:calc(100dvh - var(--satnav-walk-top) - 42px)!important}
+873065	      #gridatlas-menu-bar{z-index:10045!important}
+873066	      body:has(#gridatlas-menu-bar .gm-open) #satnav-compact{visibility:hidden}
+873067	      #satnav-compact #satnav-guide{display:none!important}
+873068	      #satnav-walk-actions{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+873069	      #satnav-walk-actions select{min-height:44px;min-width:0;width:100%;border:1px solid #367078;border-radius:6px;background:#081820;color:#e4f7f7;font:inherit}
+873070	      #satnav-walk-actions #satnav-walk-start{border-color:#60d6d9}
+873071	      #satnav-walk-guidance{background:#081820ed;color:#b2faf7;margin:0;padding:4px 7px;border-radius:4px;font-size:12px;line-height:1.35}
+873072	      #satnav-walk-guidance:empty{display:none}
+873073	      #satnav-walk-source{background:#081820ed;padding:4px 7px;border-radius:4px;font-size:11px}
+873074	      #satnav-walk-source a{color:#8bf7f7}
+873076	    document.head.append(css);
+873078	    row.id = 'satnav-walk-actions';
+873079	    row.innerHTML = '<select id="satnav-walk-mode" aria-label="Guidance mode"><option value="direct">Direct to pin</option><option value="walking">Walking route</option></select><button id="satnav-walk-start" type="button">Start walk</button><button id="satnav-walk-stop" type="button" hidden>Stop walk</button>';
+873080	    const message = document.createElement('p');
+873081	    message.id = 'satnav-walk-guidance';
+873082	    message.setAttribute('role','status');
+873083	    const sourceNote = document.createElement('details');
+873084	    sourceNote.id = 'satnav-walk-source';sourceNote.hidden = true;
+873085	    sourceNote.innerHTML = '<summary>Footpath source and restrictions</summary><span></span> <a target="_blank" rel="noopener">Council closures</a> · <a target="_blank" rel="noopener">Licence</a>';
+873086	    document.getElementById('satnav-to').after(row,message,sourceNote);
+873087	    const start = row.querySelector('#satnav-walk-start'), stop = row.querySelector('#satnav-walk-stop');
+873088	    const mode = row.querySelector('select');
+873089	    const gps = panel.querySelector('#satnav-location'), stopGps = panel.querySelector('#satnav-stop');
+873090	    const choose = () => panel.querySelector('[data-loop]')?.getAttribute('aria-pressed') === 'true';
+873091	    const direct = createDirectWalk(api.maths,compass);
+873092	    const distance = m => m < 1000 ? Math.round(m) + ' m' : (m / 1000).toFixed(2) + ' km';
+873093	    const bearing = n => Math.round(n) % 360 + '° true';
+873094	    const lineId = 'satnav-active-walking-route';
+873095	    let active = false, stopped = false, targets = [], walkingOrigin = null;
+873096	    let routerPromise = null, key = '', request = 0, routeState = 'none', geometry = null, follow = null;
+873097	    let routeMap = null, drawn = null, arrived = false;
+873098	    let observedMenu = null;
+873099	    function clearHeader() {
+873100	      const menu = document.getElementById('gridatlas-menu-bar');
+873101	      if (observedMenu !== menu) {
+873102	        if (observedMenu) menuSize?.unobserve(observedMenu);
+873103	        observedMenu = menu;
+873104	        if (menu) menuSize?.observe(menu);
+873105	      const px = Math.ceil(menu?.getBoundingClientRect().bottom ?? 0) + 8;
+873106	      panel.style.setProperty('--satnav-measured-menu-bottom',px + 'px');
+873107	    const menuSize = typeof ResizeObserver === 'function' ? new ResizeObserver(clearHeader) : null;
+873108	    clearHeader();
+873109	    // The existing GridAtlas bar can mount after the SatNav cartridge.
+873110	    if (!observedMenu) {
+873111	      const discovery = new MutationObserver(() => {clearHeader();if (observedMenu) discovery.disconnect();});
+873112	      discovery.observe(document.body,{subtree:true,childList:true});
+873113	    window.addEventListener('resize',clearHeader);
+873114	    window.visualViewport?.addEventListener('resize',clearHeader);
+873115	    document.addEventListener('fullscreenchange',clearHeader);
+873116	    document.addEventListener('webkitfullscreenchange',clearHeader);
+873117	    panel.addEventListener('click', event => {
+873118	      const control = event.target.closest?.('button');
+873119	      if (control && ['satnav-from','satnav-to','satnav-add','satnav-replace'].includes(control.id)
+873120	          && control.getAttribute('aria-pressed') !== 'true') {
+873121	        const zoom = api.getMap()?.doubleClickZoom;
+873122	        // A deliberate toolbar selection interrupts the previous map tap pair.
+873123	        if (zoom?.isEnabled()) {zoom.disable();zoom.enable();}
+873126	      if (!routeMap?.getLayer('l-sat')) return;
+873127	      let source = routeMap.getSource(lineId);
+873128	      const data = {type:'FeatureCollection',features:geometry ?
+873129	        [{type:'Feature',properties:{kind:'mapped-footpath'},geometry}] : []};
+873130	      if (!source) {routeMap.addSource(lineId,{type:'geojson',data});source = routeMap.getSource(lineId);}
+873131	      else if (drawn !== geometry) source.setData(data);
+873132	      if (!routeMap.getLayer(lineId)) routeMap.addLayer({id:lineId,type:'line',source:lineId,paint:{'line-color':'#77ed91','line-width':5}},
+873133	        routeMap.getLayer('gridatlas-satnav-waypoints-via') ? 'gridatlas-satnav-waypoints-via' : undefined);
+873134	      drawn = geometry;
+873135	    function attachMap() {
+873136	      const next = api.getMap();
+873137	      if (next !== routeMap) {
+873138	        routeMap?.off('style.load',draw);routeMap = next;
+873139	        routeMap?.on('style.load',draw);drawn = null;
+873141	      clearHeader();
+873142	    function clearRoute(status) {
+873143	      routeState = status;geometry = null;follow = null;arrived = false;sourceNote.hidden = true;draw();
+873144	    async function calculate(points, revision) {
+873145	        routerPromise ??= import(new URL('tools/satnav/walk/council/council-router.mjs',root))
+873146	          .then(module => module.loadPedestrianRouter(api.maths)).catch(error => {routerPromise = null;throw error;});
+873147	        const route = await routerPromise;
+873148	        if (request !== revision) return;
+873149	        const coordinates = [];
+873150	        let publication;
+873151	        for (let i = 1; i < points.length; i++) {
+873152	          const result = route(points[i-1],points[i]);
+873153	          if (result.status !== 'mapped') {
+873154	            if (result.reason === 'footpath-data-unavailable') routerPromise = null;
+873155	            clearRoute('unavailable');render();return;
+873157	          publication = result;
+873158	          const leg = result.geometry.coordinates;
+873159	          if (i > 1 && api.maths.distanceKm(...coordinates.at(-1),...leg[0]) > 0.0001) {
+873160	          for (let j = i === 1 ? 0 : 1; j < leg.length; j++) coordinates.push(leg[j]);
+873161	          if (coordinates.length > 20_000) {clearRoute('unavailable');render();return;}
+873162	        geometry = {type:'LineString',coordinates};
+873163	        follow = createRouteFollower(geometry,api.maths);
+873164	        sourceNote.querySelector('span').textContent = publication.attribution + ' ';
+873165	        const [closures,licence] = sourceNote.querySelectorAll('a');
+873166	        closures.href = publication.closureNotices;licence.href = publication.licence;sourceNote.hidden = false;
+873167	        routeState = 'mapped';draw();render();
+873169	        if (request === revision) {clearRoute('unavailable');render();}
+873170	    function syncPlan() {
+873171	      const pins = api.getPins(), [from] = api.getEndpoints();
+873172	      targets = walkTargets(pins,from,choose());
+873173	      direct.setTargets(targets);
+873174	      if (mode.value === 'walking') {
+873175	        const fix = api.getFix();
+873176	        if (!from && !walkingOrigin && compass.fixQuality(fix) === 'usable') walkingOrigin = [fix.longitude,fix.latitude];
+873177	        const origin = from ?? walkingOrigin;
+873178	        const points = origin && targets.length ? [origin,...targets.map(pin => pin.coordinate)] : [];
+873179	        const next = JSON.stringify(points);
+873180	        if (key !== next) {
+873181	          key = next;const revision = ++request;
+873182	          clearRoute(points.length >= 2 ? 'loading' : 'none');
+873183	          if (points.length >= 2) void calculate(points,revision);
+873184	      } else if (key) {key = '';request++;clearRoute('none');}
+873185	    function liveRoute(fix) {
+873186	      const now = Date.now();
+873187	      const projection = follow(fix,now);
+873188	      if (projection.status !== 'ok') return 'Position on mapped path uncertain';
+873189	      if (projection.offRoute) return 'Away from mapped footpath';
+873190	      const end = geometry.coordinates.at(-1);
+873191	      if (projection.remainingM <= 15 && api.maths.distanceKm(fix.longitude,fix.latitude,...end) * 1000 + fix.accuracyM <= 15) arrived = true;
+873192	      if (arrived) return 'Arrived at mapped path end';
+873193	      const next = geometry.coordinates[projection.segmentIndex + 1];
+873194	      const forward = compass.guide(fix,{coordinates:next},now);
+873195	      const parts = [distance(projection.remainingM) + ' remaining'];
+873196	      if (Number.isFinite(forward?.bearingDeg)) parts.push(bearing(forward.bearingDeg));
+873197	      return parts.join(' · ');
+873199	      start.hidden = active;stop.hidden = !active;
+873200	      const isPath = mode.value === 'walking';
+873201	      const label = isPath ? 'Walking route' : 'Direct to pin';
+873203	      if (stopped && !active) text = 'Walk stopped';
+873204	      else if (isPath && routeState === 'unavailable') text = 'Walking route unavailable here · choose Direct to pin';
+873205	      else if (isPath && routeState === 'loading') text = 'Checking mapped footpaths';
+873206	      else if (active) {
+873207	        const sample = api.getFix();
+873208	        const quality = compass.fixQuality(sample);
+873209	        if (!targets.length) text = 'Select TO or add a waypoint';
+873210	        else if (quality !== 'usable') text = label + ' · ' + (quality === 'poor' ? 'Waiting for more accurate GPS' : 'Waiting for a fresh GPS fix');
+873211	        else if (isPath) text = routeState === 'mapped' ? label + ' · ' + liveRoute(sample) + ' · check current access' : 'Waiting for route origin';
+873213	          const guidance = direct.locate(sample);
+873214	          if (guidance.status === 'complete') text = label + ' · Arrived';
+873215	          else if (guidance.status === 'guiding') {
+873216	            const parts = [label,distance(guidance.distanceM)];
+873217	            if (Number.isFinite(guidance.bearingDeg)) parts.push(bearing(guidance.bearingDeg));
+873218	            if (targets.length > 1) parts.push('Waypoint ' + (guidance.targetIndex + 1) + ' of ' + targets.length,distance(guidance.remainingM) + ' remaining');
+873219	            text = parts.join(' · ');
+873220	          } else text = label + ' · Waiting for a fresh GPS fix';
+873221	      } else if (isPath && routeState === 'mapped') text = 'Walking route ready · check current access';
+873222	      if (message.textContent !== text) message.textContent = text;
+873223	    start.onclick = () => {
+873224	      active = true;stopped = false;arrived = false;walkingOrigin = null;direct.restart();
+873225	      // This is the UI's existing user-initiated watch. It freezes a missing
+873226	      // FROM on the first usable fix and preserves an imported or hand-picked FROM.
+873227	      if (!api.isTracking()) gps.click();
+873228	      if (!api.isTracking()) {active = false;stopped = true;}
+873229	      syncPlan();
+873230	    function stopWalk() {
+873231	      active = false;stopped = true;walkingOrigin = null;
+873232	      request++;key = '';clearRoute('none');direct.restart();render();
+873233	    stop.onclick = () => {stopWalk();if (api.isTracking()) stopGps.click();};
+873234	    mode.onchange = () => {walkingOrigin = null;stopped = false;arrived = false;direct.restart();syncPlan();};
+873235	    panel.addEventListener('satnav:fix',() => {
+873236	      if (stopped && !active) {render();return;}
+873237	      if (mode.value === 'walking' && !walkingOrigin && !api.getEndpoints()[0]) syncPlan();
+873238	      else render();
+873239	    panel.addEventListener('satnav:stop',stopWalk);
+873240	    panel.addEventListener('satnav:pins',syncPlan);
+873241	    panel.addEventListener('satnav:map',attachMap);
+873242	    panel.addEventListener('click',event => {if (event.target.closest?.('[data-loop]')) syncPlan();});
+873243	    document.addEventListener('visibilitychange',render);
+873244	    window.addEventListener('online',() => {
+873245	      if (mode.value === 'walking' && routeState === 'unavailable') {routerPromise = null;key = '';syncPlan();}
+873246	    window.addEventListener('pagehide',stopWalk);
+873247	    attachMap();syncPlan();
+873248	  document.addEventListener('satnav:ready',mount);
+873249	}().catch(error => console.error('SatNav walking controls failed',error));
+873250	/* Restore this version's saved design pins to the same map used for a hand-placed walk. */
+873251	void function () {
+873252	  const scope = new URL('./', location.href);
+873253	  const root = new URL('../../../', scope);
+873254	    const host = document.getElementById('satnav-field-tools');
+873255	    if (!host || !survey || mounted) return;
+873256	    document.removeEventListener('satnav:ready', mount);
+873257	      const {mountOfflinePlan} = await import(new URL('tools/satnav/field-reliability/offline-plan.mjs', root));
+873258	      const area = mountOfflinePlan({container: host, getPins: survey.getPins, maths: survey.maths});
+873259	      const [save, forget] = area.querySelectorAll('button');
+873260	      if (save.disabled) return;
+873261	      const status = area.querySelector('[role="status"]');
+873262	      const restore = document.createElement('button');
+873263	      restore.type = 'button';
+873264	      restore.textContent = 'Use saved plan';
+873265	      forget.before(restore, ' ');
+873266	      // Saving and forgetting already lock these controls while the cache is changing.
+873267	      new MutationObserver(() => { restore.disabled = save.disabled; })
+873268	        .observe(save, {attributes: true, attributeFilter: ['disabled']});
+873269	      restore.onclick = async () => {
+873270	        if (save.disabled) return;
+873271	        const previous = survey.getPins();
+873272	        save.disabled = forget.disabled = restore.disabled = true;
+873273	          const key = new URL('__saved-field-plan__', scope);
+873274	          const response = await caches.match(key, {cacheName: 'ventus-satnav-offline-plans-v1'});
+873275	          if (!response) {
+873276	            status.textContent = 'No saved plan for this map.';
+873278	          // The existing offline document stores design coordinates as JSON.
+873279	          // Read its data in an inert template, without loading its offline viewer.
+873280	          const snapshot = document.createElement('template');
+873281	          snapshot.innerHTML = await response.text();
+873282	          const data = snapshot.content.querySelector('script#saved-plan[type="application/json"]');
+873283	          const coordinates = JSON.parse(data?.textContent ?? 'null')?.coordinates;
+873284	          if (!Array.isArray(coordinates) || coordinates.length < 2) throw Error('Invalid saved plan');
+873285	          if (survey.getPins() !== previous) {
+873286	            status.textContent = 'The plan changed. Tap Use saved plan again to replace it.';
+873287	          // replacePlan validates every pin before changing endpoints and notifying walking guidance.
+873288	          survey.replacePlan(coordinates);
+873289	          status.textContent = 'Saved plan loaded · ' + coordinates.length.toLocaleString('en-GB') + ' pins.';
+873290	        } catch {
+873291	          status.textContent = 'Could not load the saved plan.';
+873293	          save.disabled = forget.disabled = restore.disabled = false;
+873294	      message.textContent = 'Saved plan controls could not load.';
+873295	/* The field map covers the ordinary dashboard. Keep its Layers button and expose
+873296	 * the engine's original, synchronised layer controls above the map. */
+873298	    const toggle = document.getElementById('gridatlas-dash-toggle');
+873299	    const dashboard = document.querySelector('.scada-wrapper');
+873301	    if (!toggle || !dashboard || !curtain || !document.getElementById('satnav-compact')) return false;
+873304	      html.satnav-field-layers body:not(.fs-active) .scada-wrapper { display:none!important }
+873305	      html.satnav-field-layers #fs-curtain {
+873306	        display:none!important; position:fixed; top:auto; left:auto;
+873307	        right:max(8px,env(safe-area-inset-right)); bottom:calc(max(12px,env(safe-area-inset-bottom)) + 52px);
+873308	        width:min(380px,calc(100% - max(8px,env(safe-area-inset-left)) - max(8px,env(safe-area-inset-right))));
+873309	        max-height:calc(100dvh - max(var(--gridatlas-menu-bar-clear,42px),env(safe-area-inset-top)) - max(12px,env(safe-area-inset-bottom)) - 60px);
+873310	        padding:10px 12px; overflow:auto; overscroll-behavior:contain;
+873311	        transform:none; transition:none; z-index:10042; border:1px solid #367078; border-radius:6px; background:#081820fa;
+873312	      html.satnav-field-layers.satnav-layers-open #fs-curtain { display:block!important }
+873313	      html.satnav-field-layers #fs-curtain .key-item { min-height:44px; box-sizing:border-box; align-items:center }
+873314	      html.satnav-field-layers #gridatlas-dash-toggle {
+873315	        right:max(12px,env(safe-area-inset-right)); bottom:max(12px,env(safe-area-inset-bottom)); min-height:44px; z-index:10043;
+873318	    root.classList.add('satnav-field-layers');
+873319	    toggle.setAttribute('aria-controls', curtain.id);
+873321	      const fullscreen = document.fullscreenElement || document.webkitFullscreenElement ||
+873322	        document.body.classList.contains('fs-active');
+873323	      const open = fullscreen ? curtain.classList.contains('curtain-open') :
+873324	        dashboard.dataset.gridatlasCollapsed !== '1';
+873325	      root.classList.toggle('satnav-layers-open', open);
+873326	      toggle.setAttribute('aria-expanded', String(open));
+873327	    const changes = new MutationObserver(reflect);
+873328	    changes.observe(dashboard, {attributes:true, attributeFilter:['data-gridatlas-collapsed']});
+873329	    changes.observe(curtain, {attributes:true, attributeFilter:['class']});
+873330	    changes.observe(document.body, {attributes:true, attributeFilter:['class']});
+873331	    document.addEventListener('fullscreenchange', reflect);
+873332	    document.addEventListener('webkitfullscreenchange', reflect);
+873333	    curtain.addEventListener('keydown', event => {
+873334	      if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+873336	        toggle.click();
+873337	        toggle.focus();
+873339	  if (!mount()) {
+873340	    const pending = new MutationObserver(() => { if (mount()) pending.disconnect(); });
+873341	    pending.observe(document.documentElement, {childList:true, subtree:true});
+873342	  const [{createDirectWalk,walkTargets}, compass, {createRouteFollower}, {mountGateControls}] = await Promise.all([
+873343	    import(new URL('tools/satnav/walk/gate/controls.mjs',root)),
+873344	      #satnav-gate-actions{padding:3px 7px;background:#081820ed;color:#b2faf7}
+873345	      #satnav-gate-actions[hidden]{display:none}
+873346	      #satnav-gate-actions button{min-height:44px;padding:4px 8px}
+873347	      #satnav-gate-actions output:not(:empty){display:block;padding:4px 0}
+873348	    const gate = mountGateControls({api, compass, message, start, mode, render});
+873349	      gate.attachMap();
+873350	      if (gate.selected() && (!gate.matchesPlan() || choose())) {
+873351	        mode.value = 'direct';
+873352	        gate.select();
+873353	      if (gate.selected()) text = gate.describe(active, stopped);
+873354	      else if (stopped && !active) text = 'Walk stopped';
+873355	      active = true;stopped = false;arrived = false;walkingOrigin = null;direct.restart();gate.restart();
+873356	      request++;key = '';clearRoute('none');direct.restart();gate.restart();render();
+873357	    mode.onchange = () => {walkingOrigin = null;stopped = false;arrived = false;direct.restart();gate.select();syncPlan();};
+873358	    if (!api.getPins().length && new URLSearchParams(location.search).has('pilot')) {
+873359	      mode.value = 'gate';
+873360	      gate.select();
+873361	    syncPlan();
+873362	      disclosure.innerHTML = '<summary>Field survey</summary><div class="survey-sheet"><div class="survey-actions"><button type="button" data-loop>Close perimeter</button><button type="button" data-record>Record track</button><button type="button" data-stop>Stop track</button><button type="button" data-export>Export GeoJSON</button></div><p data-plan></p><p data-track></p><div data-gate-device hidden><label>Device <input data-device maxlength="80" placeholder="e.g. iPhone 16"></label><label>Safari version <input data-browser maxlength="40" placeholder="If known"></label></div><p data-export-note></p><p data-message role="status"></p></div>';
+873363	      style.textContent = '#satnav-survey{border-radius:6px;background:#081820ed;color:#e4f7f7}#satnav-survey summary{padding:10px;cursor:pointer;min-height:40px;box-sizing:border-box}#satnav-survey .survey-sheet{max-height:min(42dvh,19rem);overflow-y:auto;overscroll-behavior:contain;padding:0 6px 5px}#satnav-survey .survey-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}#satnav-survey .survey-actions button{min-height:44px;padding:4px;line-height:1.2}#satnav-survey p{margin:4px 0;font-size:12px}#satnav-survey p:empty{display:none}#satnav-survey [data-gate-device] label{display:grid;grid-template-columns:6.5em minmax(0,1fr);align-items:center;gap:4px}#satnav-survey [data-gate-device] input{min-width:0;width:100%;box-sizing:border-box;font:inherit}';
+873364	      const gateDevice = disclosure.querySelector('[data-gate-device]');
+873365	        download.disabled = !pins.length && !survey.pointCount && !panel.satnavGateLog?.hasWalks();
+873366	        const gateWalk = panel.satnavGateLog?.hasWalks();
+873367	        gateDevice.hidden = !gateWalk;
+873368	        exportNote.textContent = gateWalk ? 'Export entrance observations before closing this page.' :
+873369	          survey.pointCount ? 'Export before closing this page.' : '';
+873370	          const gateWalk = panel.satnavGateLog?.snapshot(
+873371	            gateDevice.querySelector('[data-device]').value.trim(), gateDevice.querySelector('[data-browser]').value.trim());
+873372	          if (gateWalk) data.gateEvidence = gateWalk;
+873373	  const [{createDirectWalk,walkTargets}, compass, {createRouteFollower}, {mountGateControls}, {prepareGateJob}] = await Promise.all([
+873374	    import(new URL('tools/satnav/walk/gate/jobs/controls.mjs',root)),
+873375	    import(new URL('tools/satnav/walk/gate/jobs/plan.mjs',root)),
+873376	      #satnav-compact .satnav-job-name{display:none}
+873377	      #satnav-compact .satnav-job-endpoint[aria-pressed=false] span{display:none}
+873378	      #satnav-compact .satnav-job-endpoint[aria-pressed=false] .satnav-job-name{display:inline-block;max-width:calc(100% - 46px);vertical-align:middle;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+873379	      #satnav-gate-switch{margin:0;padding:4px 7px;background:#081820ed;color:#b2faf7;font-size:12px}
+873380	    const gate = mountGateControls({api, compass, message, start, mode, render, isActive:() => active});
+873381	    panel.openSatnavGateJob = doc => {
+873382	      const job = prepareGateJob(doc, api.maths, compass);
+873383	      if (active) stop.click();
+873384	      if (choose()) panel.querySelector('[data-loop]').click();
+873385	      stopped = false;
+873386	      walkingOrigin = null;
+873387	      arrived = false;
+873388	      direct.restart();
+873389	      gate.useJob(job);
+873390	      const {name, widthM} = job.plan.gate;
+873391	      return [name + ' · ' + widthM + ' m opening', job.plan.assetName, job.warning].filter(Boolean).join(' · ');
+873392	      if (active) gate.begin();
+873393	    function stopWalk(reason) {
+873394	      gate.end(typeof reason === 'string' ? reason : 'location stopped');
+873395	    stop.onclick = () => {stopWalk('stop walk');if (api.isTracking()) stopGps.click();};
+873396	  const {JOB_SCHEMA} = await import(new URL('tools/satnav/walk/gate/jobs/plan.mjs', root));
+873397	      <button type="button" data-import>Import layout or job</button>
+873398	      <input type="file" accept=".json,.geojson,application/json,application/geo+json" aria-label="Local GIS, GeoJSON or entrance job file" hidden>
+873399	    controls.querySelector('[data-import]').onclick = () => { request++; file.click(); };
+873400	    file.addEventListener('cancel', () => { request++; });
+873401	        const doc = JSON.parse(await selected.text());
+873402	        if (doc?.schema === JOB_SCHEMA) {
+873403	          if (!panel.openSatnavGateJob) throw Error('Walking controls are loading. Open the file again.');
+873404	          const summary = panel.openSatnavGateJob(doc);
+873405	          layout = null;
+873406	          choices = [];
+873407	          search.hidden = select.hidden = walk.hidden = show.hidden = save.hidden = true;
+873408	          map?.getSource(sourceId)?.setData({type:'FeatureCollection', features:[]});
+873409	          renderedLayout = null;
+873410	          status.textContent = summary;
+873412	        const next = readLayout(doc);
+873413	    // Only the built-in replay is temporary. A file the crew opens is their plan.
+873414	    const gateApi = {...api, replacePlan: points => api.replacePlan(points, {example: mode.value === 'gate'})};
+873415	    const gate = mountGateControls({api:gateApi, compass, message, start, mode, render, isActive:() => active});
+873416	      if (gate.selected() && (!gate.matchesPlan() || choose() || (mode.value === 'gate' && !api.isExample()))) {
+873417	        api.leaveExample();
+873418	        if (!targets.length) text = label + ' · Tap TO, then tap your destination on the map';
+873419	            const [, destination] = api.getEndpoints();
+873420	            const parts = [label];
+873421	            if (targets.length > 1) {
+873422	              if (destination) {
+873423	                const metres = api.maths.distanceKm(sample.longitude, sample.latitude, ...destination) * 1000;
+873424	                parts.push(distance(metres) + ' straight to destination');
+873426	              parts.push('Waypoint ' + (guidance.targetIndex + 1) + ' of ' + targets.length, distance(guidance.distanceM) + ' to waypoint');
+873428	              parts.push(distance(guidance.distanceM) + (destination ? ' to destination' : ' to waypoint'));
+873430	            if (targets.length > 1) parts.push(distance(guidance.remainingM) + ' remaining via pins');
+873431	    mode.onchange = () => {
+873432	      walkingOrigin = null;stopped = false;arrived = false;direct.restart();
+873433	      if (!gate.selected()) api.leaveExample();
+873434	  let history = [], localPlan = null;
+873435	    if (localPlan) {
+873436	      // A bad coordinate must leave the preview and the user's plan intact.
+873437	      createWaypointState().add(at);
+873438	      leaveExample();
+873439	      if (which === 'from' || (which === 'add' && !roles.from)) pendingLocation = false;
+873440	      if (which === 'to' && !roles.from && watch !== null && compass.fixQuality(fix) === 'usable') {
+873441	        pendingLocation = false;
+873442	        setPin('from', [fix.longitude, fix.latitude], true);
+873443	  function restoreLocalPlan() {
+873444	    if (!localPlan) return false;
+873445	    ({state, roles, selected, history} = localPlan);
+873446	    localPlan = null;
+873447	    pendingLocation = !roles.from && watch !== null;
+873448	  function leaveExample() {
+873449	    if (restoreLocalPlan()) changePlan();
+873450	  function replacePlan(coordinates, {example = false} = {}) {
+873451	    if (example) {
+873452	      localPlan ??= {state, roles, selected, history};
+873453	      history = [];
+873454	      controls.editor.hidden = true;
+873456	      restoreLocalPlan();
+873457	      history = [{state, roles:{...roles}}];
+873458	    if (localPlan) {leaveExample(); return;}
+873459	    controls.undo.disabled = !localPlan && !history.length;
+873460	    controls.edit.disabled = !count || Boolean(localPlan);
+873461	    } else if (event.point && !localPlan) {
+873462	    leaveExample,
+873463	    isExample: () => Boolean(localPlan),
+873464	// A version registers this worker for its own directory after an explicit save.
+873465	// Only the version entry can fall back to a saved plan. Map tiles and GPS are never cached.
+873466	const entry = new URL(self.registration.scope);
+873467	const savedPlanKey = new URL('__saved-field-plan__', entry).href;
+873468	const cacheName = 'ventus-satnav-offline-plans-v1';
+873469	self.addEventListener('install', event => event.waitUntil(self.skipWaiting()));
+873470	self.addEventListener('activate', event => event.waitUntil(self.clients.claim()));
+873471	async function openPlan(request) {
+873474	    response = await fetch(request);
+873475	    if (response.status < 500) return response;
+873477	    // Offline navigation can still open the user's last explicitly saved copy.
+873478	  const saved = await caches.match(savedPlanKey, {cacheName});
+873479	  return saved || response || new Response('This version has no saved field plan on this device.', {
+873481	    headers: {'Content-Type': 'text/plain; charset=utf-8'},
+873483	self.addEventListener('fetch', event => {
+873484	  if (event.request.mode !== 'navigate' || event.request.method !== 'GET') return;
+873485	  const target = new URL(event.request.url);
+873486	  if (target.origin !== entry.origin) return;
+873487	  if (target.pathname !== entry.pathname && target.pathname !== entry.pathname + 'index.html') return;
+873488	  event.respondWith(openPlan(event.request));
+873489	    // The online entry is only a loader. A cached HTTP 200 for that loader
+873490	    // would conceal a disconnected origin and leave its dependencies unavailable.
+873491	    response = await fetch(request, {cache: 'no-store'});
+873492	"""Compact SatNav acceptance against the real GridAtlas composer."""
+873498	    'LINE_TEST_URL', 'http://127.0.0.1:8873/atlas/v/satnav-compact-202611281237/'
+873501	SOURCE = 'gridatlas-satnav-compact'
+873524	    deny() { for (const { error } of [...watches.values()]) error({code:1}); },
+873569	def check_browser(browser, label, width, height):
+873570	    context = browser.new_context(viewport={'width': width, 'height': height},
+873571	                                  is_mobile=True, has_touch=True)
+873578	    expect(page.locator('#satnav-from')).to_be_enabled(timeout=45000)
+873579	    expect(page.locator('#satnav-to')).to_be_enabled()
+873581	    canvas = page.locator('#map canvas.maplibregl-canvas').first.bounding_box()
+873582	    assert canvas and canvas['width'] * canvas['height'] >= width * height * .85, canvas
+873583	    page.evaluate("window.__GRIDATLAS_V9_MAP__.jumpTo({center: [-1.5, 51.5], zoom: 16})")
+873584	    page.locator('#satnav-to').tap()
+873585	    second = map_canvas_tap(page)
+873586	    page.locator('#satnav-from').tap()
+873587	    first = map_canvas_tap(page, second)
+873588	    found = overlay_roles(page, ['start-point', 'destination-point', SECTION])
+873589	    start = found['start-point']['geometry']['coordinates']
+873590	    end = found['destination-point']['geometry']['coordinates']
+873591	    assert surface_distance(start, first['coordinates']) < 2
+873592	    assert surface_distance(end, second['coordinates']) < 2
+873593	    # GPS denial must not erase either manual endpoint.
+873594	    page.locator('#satnav-location').tap()
+873595	    page.evaluate('window.__lineGpsTest.deny()')
+873596	    found = overlay_roles(page, ['start-point', 'destination-point'])
+873597	    assert found['start-point']['geometry']['coordinates'] == start
+873598	    assert found['destination-point']['geometry']['coordinates'] == end
+873599	    page.evaluate('at => window.__lineGpsTest.emit(at, 8)', start)
+873600	    found = overlay_roles(page, [MEASURED, RING, 'start-point', 'destination-point'])
+873601	    assert found[MEASURED]['geometry']['coordinates'] == start
+873602	    map_canvas_tap(page, second)
+873603	    found = overlay_roles(page, ['start-point', 'destination-point', MEASURED])
+873604	    revised = found['start-point']['geometry']['coordinates']
+873605	    map_canvas_tap(page, first)
+873606	    assert found['start-point']['geometry']['coordinates'] == revised
+873607	    assert page.evaluate('window.__lineGpsTest.records.starts') == [1, 2]
+873609	    next_fix = [start[0] + .0001, start[1]]
+873611	    page.wait_for_function("(at) => window.__GRIDATLAS_V9_MAP__.getSource('gridatlas-satnav-compact').serialize().data.features.some(f => f.properties.role === 'measured-gps' && JSON.stringify(f.geometry.coordinates) === JSON.stringify(at))", arg=next_fix)
+873612	    page.evaluate('at => window.__lineGpsTest.emit(at, 75)', next_fix)
+873613	    overlay_roles(page, [MEASURED, RING])
+873614	    page.evaluate('at => window.__lineGpsTest.emit(at, 8, 12000)', next_fix)
+873615	    overlay_roles(page, ['start-point', 'destination-point'], absent=[MEASURED, RING])
+873616	    page.locator('#satnav-stop').tap()
+873617	    assert page.evaluate('window.__lineGpsTest.records.stops') == [1, 2]
+873619	    print(f'{label} {width}x{height}: real taps, full map, opt-in/denial, endpoint replacement, GPS and Stop passed', flush=True)
+873622	        for engine in os.environ.get('LINE_TEST_BROWSERS', 'chromium,webkit').split(','):
+873623	            options = {'args': ['--enable-webgl', '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader']} if engine == 'chromium' else {}
+873626	                for width, height in [(390, 664), (664, 390)]:
+873627	                    check_browser(browser, engine, width, height)
+873630	"""Touch-test the real GridAtlas compass page, using simulated heading and GPS samples."""
+873633	spec = importlib.util.spec_from_file_location('satnav_compact_browser', HERE / 'compact-browser.py')
+873634	compact = importlib.util.module_from_spec(spec)
+873635	spec.loader.exec_module(compact)
+873636	SITE = os.environ.get('LINE_TEST_URL', 'http://127.0.0.1:8873/atlas/v/satnav-compass-202611281255/')
+873637	SENSOR = """(() => {
+873638	  let answer = 'granted';
+873639	  let resolvePending;
+873641	  const Orientation = window.DeviceOrientationEvent || class extends Event {};
+873642	  if (!window.DeviceOrientationEvent) {
+873643	    Object.defineProperty(window, 'DeviceOrientationEvent', {configurable: true, value: Orientation});
+873644	  Object.defineProperty(Orientation, 'requestPermission', {
+873645	    value(absolute) {
+873646	      requests.push(absolute);
+873647	      return answer === 'pending' ? new Promise(resolve => { resolvePending = resolve; }) : Promise.resolve(answer);
+873648	  window.__fieldSensorTest = {
+873649	    requests,
+873650	    isolate() {
+873651	      for (const type of ['deviceorientation', 'deviceorientationabsolute']) {
+873652	        window.addEventListener(type, event => { if (event.isTrusted) event.stopImmediatePropagation(); }, true);
+873653	    permission(value) { answer = value; },
+873654	    release() { resolvePending('granted'); },
+873655	    sample(type, properties) {
+873656	      const event = new Event(type);
+873657	      for (const [key, value] of Object.entries(properties)) {
+873658	        Object.defineProperty(event, key, {value});
+873659	      window.dispatchEvent(event);
+873660	def initial_bearing(from_point, to_point):
+873661	    lon1, lat1, lon2, lat2 = map(math.radians, [*from_point, *to_point])
+873662	    delta = lon2 - lon1
+873663	    east = math.sin(delta) * math.cos(lat2)
+873664	    north = math.cos(lat1) * math.sin(lat2) - math.sin(lat1) * math.cos(lat2) * math.cos(delta)
+873665	    return math.degrees(math.atan2(east, north)) % 360
+873666	def expect_true_bearing(reading, origin_label, start, end):
+873667	    degree = round(initial_bearing(start, end))
+873668	    # The real geodesy module and the map tap projection can round at a degree boundary.
+873669	    values = '|'.join(f'{(degree + offset) % 360:03d}' for offset in (-1, 0, 1))
+873670	    expect(reading).to_have_text(re.compile(rf'{origin_label} to TO (?:{values})° true'))
+873671	def check_notice(page):
+873672	    notice = page.locator('#field-land-access')
+873673	    summary = notice.locator('summary')
+873674	    expect(summary).to_be_visible()
+873675	    expect(notice.locator('p')).to_be_hidden()
+873676	    summary.tap()
+873677	    expect(notice.locator('p')).to_contain_text(re.compile(r'access.*permission.*restrictions.*work safely', re.I))
+873678	    # The reusable cartridge must defer to a successor map that already supplies its own notice.
+873680	      const sibling = document.createElement('details');
+873681	      sibling.id = 'satnav-access';
+873682	      sibling.innerHTML = '<summary>Check access before entry</summary>';
+873683	      document.body.append(sibling);
+873685	    expect(notice).to_be_hidden()
+873686	    expect(page.locator('#satnav-access summary')).to_be_visible()
+873687	    page.locator('#satnav-access').evaluate('element => element.remove()')
+873688	def sample(page, event_type, **properties):
+873689	    page.evaluate('([type, properties]) => window.__fieldSensorTest.sample(type, properties)',
+873690	                  [event_type, properties])
+873691	def check_heading(page):
+873692	    # The composer replaces the document and clears listeners installed on the loader.
+873693	    page.evaluate("window.__fieldSensorTest.isolate()")
+873694	    toggle = page.locator('#field-compass-toggle')
+873695	    reading = page.locator('#field-compass-reading')
+873696	    angle = page.evaluate('screen.orientation?.angle ?? window.orientation ?? 0')
+873697	    assert page.evaluate('window.__fieldSensorTest.requests') == []
+873698	    page.evaluate("window.__fieldSensorTest.permission('denied')")
+873699	    toggle.tap()
+873700	    expect(reading).to_contain_text(re.compile('permission denied', re.I))
+873701	    expect(toggle).to_have_attribute('aria-pressed', 'false')
+873702	    page.evaluate("window.__fieldSensorTest.permission('granted')")
+873703	    expect(toggle).to_have_attribute('aria-pressed', 'true')
+873704	    assert page.evaluate('window.__fieldSensorTest.requests') == [True, True]
+873705	    before = reading.inner_text()
+873706	    sample(page, 'deviceorientation', alpha=37, beta=0, gamma=0, absolute=False)
+873707	    expect(reading).to_have_text(before)
+873708	    sample(page, 'deviceorientation', webkitCompassHeading=134, webkitCompassAccuracy=4, beta=0, gamma=0)
+873709	    expect(reading).to_have_text(f'Heading {(134 + angle) % 360:03d}° magnetic')
+873710	    sample(page, 'deviceorientation', webkitCompassHeading=57, webkitCompassAccuracy=-1, beta=0, gamma=0)
+873711	    expect(reading).to_contain_text(re.compile('unavailable', re.I))
+873712	    sample(page, 'deviceorientationabsolute', alpha=270, beta=0, gamma=0, absolute=True)
+873713	    expect(reading).to_have_text(f'Heading {(90 + angle) % 360:03d}° sensor')
+873714	def check_viewport(browser, label, width, height):
+873715	    with browser.new_context(viewport={'width': width, 'height': height}, is_mobile=True, has_touch=True) as context:
+873716	        context.add_init_script(compact.GPS_SPY)
+873717	        context.add_init_script(SENSOR)
+873719	        # Heading expiry and Stop must use the same timer implementation.
+873720	        page.clock.install()
+873722	        page.on('pageerror', lambda error: errors.append(str(error)))
+873723	        page.goto(SITE, wait_until='domcontentloaded')
+873724	        page.wait_for_function("window.__GRIDATLAS_V9_MAP__?.getLayer('l-sat')", timeout=90000)
+873725	        expect(page.locator('#satnav-from')).to_be_enabled(timeout=30000)
+873726	        expect(page.locator('#field-compass-toggle')).to_be_visible()
+873727	        canvas = page.locator('#map canvas.maplibregl-canvas').first.bounding_box()
+873728	        assert canvas and canvas['width'] * canvas['height'] >= width * height * .85, canvas
+873729	        check_notice(page)
+873730	        check_heading(page)
+873731	        page.evaluate("window.__GRIDATLAS_V9_MAP__.jumpTo({center: [-1.5, 51.5], zoom: 16})")
+873732	        page.locator('#satnav-to').tap()
+873733	        to_tap = compact.map_canvas_tap(page)
+873734	        page.locator('#satnav-from').tap()
+873735	        from_tap = compact.map_canvas_tap(page, to_tap)
+873736	        overlay = compact.overlay_roles(page, ['start-point', 'destination-point', compact.SECTION])
+873737	        start = overlay['start-point']['geometry']['coordinates']
+873738	        end = overlay['destination-point']['geometry']['coordinates']
+873739	        assert compact.surface_distance(start, from_tap['coordinates']) < 2
+873740	        assert compact.surface_distance(end, to_tap['coordinates']) < 2
+873741	        bearing = page.locator('#field-target-bearing')
+873742	        expect_true_bearing(bearing, 'FROM', start, end)
+873743	        page.locator('#satnav-location').tap()
+873744	        page.evaluate('window.__lineGpsTest.deny()')
+873745	        overlay = compact.overlay_roles(page, ['start-point', 'destination-point'])
+873746	        assert overlay['start-point']['geometry']['coordinates'] == start
+873747	        assert overlay['destination-point']['geometry']['coordinates'] == end
+873748	        page.evaluate('at => window.__lineGpsTest.emit(at, 8)', start)
+873749	        compact.overlay_roles(page, [compact.MEASURED, compact.RING])
+873750	        # Deliberately move away from the line so the live bearing differs from the planned bearing.
+873751	        moved = compact.leg_point(start, end, .5, 50)
+873752	        page.evaluate('at => window.__lineGpsTest.emit(at, 8)', moved)
+873753	        expect_true_bearing(bearing, 'GPS', moved, end)
+873754	        page.evaluate('at => window.__lineGpsTest.emit(at, 75)', moved)
+873755	        expect(bearing).to_contain_text(re.compile('accurate GPS fix', re.I))
+873756	        page.evaluate('at => window.__lineGpsTest.emit(at, 8)', end)
+873757	        expect(bearing).to_contain_text(re.compile('within GPS accuracy', re.I))
+873758	        # A fresh heading has its own expiry, independent of the existing GPS watch.
+873759	        reading = page.locator('#field-compass-reading')
+873760	        sample(page, 'deviceorientation', webkitCompassHeading=15, webkitCompassAccuracy=3)
+873761	        expect(reading).to_contain_text('magnetic')
+873762	        page.clock.fast_forward(10001)
+873763	        expect(reading).to_have_text('Waiting for a fresh heading')
+873764	        assert page.evaluate('window.__lineGpsTest.records') == {'starts': [1, 2], 'stops': [1]}
+873765	        page.locator('#satnav-stop').tap()
+873766	        expect(page.locator('#field-compass-toggle')).to_have_attribute('aria-pressed', 'false')
+873767	        sample(page, 'deviceorientation', webkitCompassHeading=247, webkitCompassAccuracy=2)
+873768	        expect(reading).to_have_text('')
+873769	        assert page.evaluate('window.__lineGpsTest.records.stops') == [1, 2]
+873770	        compact.overlay_roles(page, ['start-point', 'destination-point'], absent=[compact.MEASURED, compact.RING])
+873771	        # The same cartridge subscribes to the successor panel's non-bubbling Stop.
+873772	        page.evaluate("window.__fieldSensorTest.permission('pending')")
+873773	        page.locator('#field-compass-toggle').tap()
+873774	        page.evaluate("""() => {
+873775	          document.querySelector('#satnav-compact').dispatchEvent(new Event('satnav:stop'));
+873776	          window.__fieldSensorTest.release();
+873777	        }""")
+873778	        assert not errors, errors
+873779	        print(f'{label} {width}x{height}: real map taps, access notice, opt-in heading, bearing, accuracy and Stop passed', flush=True)
+873780	            engine = engine.strip()
+873781	            options = {'args': ['--enable-webgl', '--use-gl=angle', '--use-angle=swiftshader',
+873782	                                '--enable-unsafe-swiftshader']} if engine == 'chromium' else {}
+873783	                for size in [(390, 664), (664, 390)]:
+873784	                    check_viewport(browser, engine, *size)
+873786	// Saves the planned pins on this device only, after the user presses Save.
+873787	function fieldPlan(pins, maths) {
+873788	  if (!Array.isArray(pins) || pins.length < 2 || pins.length > 20000) {
+873789	    throw new Error('Choose between 2 and 20,000 plan pins before saving.');
+873790	  const coordinates = pins.map(pin => {
+873791	    const at = pin?.coordinate ?? pin;
+873792	    if (!Array.isArray(at) || at.length !== 2 || !at.every(Number.isFinite)
+873793	        || Math.abs(at[0]) > 180 || Math.abs(at[1]) > 90) {
+873794	      throw new Error('A plan pin has invalid coordinates.');
+873795	    return [at[0], at[1]];
+873796	  let totalM = 0;
+873797	  const legs = coordinates.slice(1).map((to, i) => {
+873798	    const from = coordinates[i];
+873799	    const metres = maths.distanceKm(...from, ...to) * 1000;
+873800	    const bearing = metres > 0 ? maths.initialBearingDeg(...from, ...to) : null;
+873801	    if (!Number.isFinite(metres) || metres < 0 || (bearing !== null && !Number.isFinite(bearing))) {
+873802	      throw new Error('Unable to measure the selected plan.');
+873803	    totalM += metres;
+873804	    return [Math.round(metres), bearing === null ? null : (Math.round(bearing) + 360) % 360];
+873805	  return {coordinates, legs, totalM: Math.round(totalM), savedAt: new Date().toISOString()};
+873806	// This function is embedded in the saved HTML so it can run without a network or dependencies.
+873807	function displayPlan() {
+873808	  const plan = JSON.parse(document.getElementById('saved-plan').textContent);
+873809	  const points = plan.coordinates;
+873810	  const byId = id => document.getElementById(id);
+873811	  const formatDistance = m => m < 1000 ? m + ' m' : (m / 1000).toLocaleString('en-GB', {maximumFractionDigits: 2}) + ' km';
+873812	  const previous = byId('previous'), next = byId('next');
+873813	  let index = 0;
+873814	  let x = points[0][0];
+873815	  const projected = points.map(([lng, lat], i) => {
+873816	    if (i) x += ((lng - points[i - 1][0] + 540) % 360) - 180;
+873817	    return [x, lat];
+873819	  for (const [lng, lat] of projected) {
+873820	    minX = Math.min(minX, lng); maxX = Math.max(maxX, lng);
+873821	    minY = Math.min(minY, lat); maxY = Math.max(maxY, lat);
+873822	  const cos = Math.max(0.000001, Math.cos((minY + maxY) * Math.PI / 360));
+873823	  const scaleX = (maxX - minX) * cos;
+873824	  const scaleY = maxY - minY;
+873825	  const scale = Math.min(scaleX ? 284 / scaleX : Infinity, scaleY ? 150 / scaleY : Infinity);
+873826	  const factor = Number.isFinite(scale) ? scale : 1;
+873827	  const chart = projected.map(([lng, lat]) => [
+873828	    +(160 + (lng - (minX + maxX) / 2) * cos * factor).toFixed(2),
+873829	    +(90 - (lat - (minY + maxY) / 2) * factor).toFixed(2),
+873830	  byId('line').setAttribute('points', chart.map(p => p.join(',')).join(' '));
+873831	  byId('summary').textContent = points.length.toLocaleString('en-GB') + ' pins · ' + formatDistance(plan.totalM) + ' planned';
+873832	  byId('saved-at').textContent = 'Saved ' + new Date(plan.savedAt).toLocaleString('en-GB');
+873833	  function showPin() {
+873834	    const [lng, lat] = points[index], leg = plan.legs[index];
+873835	    byId('pin').textContent = 'Pin ' + (index + 1) + ' of ' + points.length;
+873836	    byId('coordinate').textContent = lat.toFixed(5) + '°, ' + lng.toFixed(5) + '°';
+873837	    byId('leg').textContent = leg
+873838	      ? 'To next pin: ' + formatDistance(leg[0]) + (leg[1] === null ? '' : ' · ' + leg[1] + '° true')
+873839	      : 'Last planned pin';
+873840	    byId('marker').setAttribute('cx', chart[index][0]);
+873841	    byId('marker').setAttribute('cy', chart[index][1]);
+873842	    previous.disabled = index === 0; next.disabled = index === points.length - 1;
+873843	  previous.onclick = () => { if (index > 0) index--; showPin(); };
+873844	  next.onclick = () => { if (index < points.length - 1) index++; showPin(); };
+873845	  byId('reload').onclick = () => location.reload();
+873846	  byId('forget').onclick = async () => {
+873847	      const cache = await caches.open('ventus-satnav-offline-plans-v1');
+873848	      await cache.delete(new URL('__saved-field-plan__', scope));
+873849	      message.textContent = 'Saved plan removed from this device.';
+873850	      document.querySelector('main').replaceChildren(message, byId('reload'));
+873851	      byId('saved-at').textContent = 'Could not remove the saved plan. Try again.';
+873852	  showPin();
+873853	export function offlinePlanDocument(pins, maths) {
+873854	  const data = fieldPlan(pins, maths);
+873855	  // Only validated number pairs, measured legs and our own ISO date reach the data element.
+873856	  return `<!doctype html><html lang="en"><head><meta charset="utf-8">
+873857	<meta name="viewport" content="width=device-width,initial-scale=1"><title>Saved field plan · Ventus SatNav</title>
+873859	*{box-sizing:border-box}body{margin:0;background:#07151a;color:#e4f6f7;font:1rem/1.45 system-ui,sans-serif}
+873860	main{max-width:40rem;margin:auto;padding:1rem}h1{margin:.4rem 0}p{margin:.5rem 0}svg{display:block;width:100%;max-height:38vh;border:1px solid #48777c;border-radius:.5rem;background:#0a2026}
+873861	button{min-height:44px;margin:.2rem .25rem .2rem 0;padding:.35rem .85rem;color:inherit;background:#123239;border:1px solid #56868a;border-radius:.4rem;font:inherit}
+873862	button:focus-visible{outline:2px solid white}button:disabled{opacity:.48}small{color:#b1ced0}footer{margin-top:.8rem}
+873863	</style></head><body><main><h1>Saved field plan</h1><p id="summary"></p>
+873864	<svg viewBox="0 0 320 180" role="img" aria-label="North-up diagram of the planned pins"><polyline id="line" fill="none" stroke="#58d9e3" stroke-width="2.5"/><circle id="marker" r="5.5" fill="#ffdc73" stroke="#07151a" stroke-width="2"/></svg>
+873865	<p><small>Planned straight lines · North up · GPS off</small></p>
+873866	<section aria-live="polite"><strong id="pin"></strong><p id="coordinate"></p><p id="leg"></p></section>
+873867	<button id="previous" type="button">Previous pin</button><button id="next" type="button">Next pin</button>
+873868	<footer><p><small id="saved-at"></small></p><button id="reload" type="button">Reopen live map</button><button id="forget" type="button">Forget saved plan</button>
+873869	<p><small>Check access rights, restrictions and safe working arrangements before entering land.</small></p></footer>
+873870	</main><script type="application/json" id="saved-plan">${JSON.stringify(data)}</script>
+873871	<script>(${displayPlan.toString()})()</script></body></html>`;
+873872	async function activateWorker(scope) {
+873873	  const workerURL = new URL('../satnav-offline-plan-202611281315-worker.js', scope);
+873874	  const previousWorkerURL = new URL('../satnav-offline-plan-20261128-worker.js', scope);
+873875	  const existing = await navigator.serviceWorker.getRegistration(scope);
+873876	  if (existing?.scope === scope.href) {
+873877	    for (const worker of [existing.active, existing.installing, existing.waiting]) {
+873878	      if (worker && worker.scriptURL !== workerURL.href && worker.scriptURL !== previousWorkerURL.href) throw new Error('This version uses a different offline map.');
+873879	    if (existing.active?.state === 'activated' && existing.active.scriptURL === workerURL.href) return;
+873880	  const registration = await navigator.serviceWorker.register(workerURL, {scope: scope.pathname});
+873881	  const worker = registration.installing || registration.waiting || registration.active;
+873882	  if (!worker) throw new Error('Offline access did not start. Try again while online.');
+873883	  if (worker.state === 'activated') return;
+873885	    const finish = () => {
+873886	      if (worker.state === 'activated') { cleanup(); resolve(); }
+873887	      if (worker.state === 'redundant') { cleanup(); reject(new Error('Offline access could not start.')); }
+873888	    const cleanup = () => { clearTimeout(timeout); worker.removeEventListener('statechange', finish); };
+873889	    const timeout = setTimeout(() => { cleanup(); reject(new Error('Offline access timed out. Try again.')); }, 15000);
+873890	    worker.addEventListener('statechange', finish);
+873891	    finish();
+873892	export function mountOfflinePlan({container, getPins, maths}) {
+873893	  if (!/\/atlas\/v\/satnav-[\w.-]+\/$/.test(scope.pathname)) throw new Error('A versioned SatNav entry is required.');
+873894	  const key = new URL('__saved-field-plan__', scope);
+873895	  const area = document.createElement('details');
+873896	  area.innerHTML = '<summary>Offline plan</summary><p>Save selected pins on this device for offline reading.</p><button type="button">Save plan</button> <button type="button">Forget saved plan</button><p role="status"></p>';
+873897	  const [save, forget] = area.querySelectorAll('button');
+873898	  const status = area.querySelector('[role="status"]');
+873899	  container.append(area);
+873900	  if (!window.isSecureContext || !('serviceWorker' in navigator) || !('caches' in window)) {
+873901	    save.disabled = forget.disabled = true;
+873902	    status.textContent = 'Offline saving is unavailable in this browser.';
+873903	    return area;
+873904	  async function change(action) {
+873905	      if (action === 'save') {
+873906	        const html = offlinePlanDocument(getPins(), maths);
+873907	        await activateWorker(scope);
+873908	        const cache = await caches.open(cacheName);
+873909	        await cache.put(key, new Response(html, {headers: {
+873910	          'Content-Type': 'text/html; charset=utf-8',
+873911	          'Content-Security-Policy': "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'",
+873912	          'Cache-Control': 'no-store',
+873913	        }}));
+873914	        status.textContent = 'Saved. Reopen this map address offline to read the plan.';
+873916	        await cache.delete(key);
+873917	        status.textContent = 'Saved plan removed from this device.';
+873918	      status.textContent = error?.message || 'Could not change the saved plan on this device.';
+873920	      save.disabled = forget.disabled = false;
+873921	  save.onclick = () => change('save');
+873922	  forget.onclick = () => change('forget');
+873923	  return area;
+873924	// Pure field-state adapter: no watch, cache, DOM, or permission side effects.
+873925	// Inject pinned SatNav compass fixQuality. resumedAt is the epoch ms of foreground resumption.
+873926	// verifiedOfflineResources must mean an independently verified complete resource set, not navigator.onLine.
+873927	export function assessFieldState({tracking=false,hidden=false,resumedAt=null,fix=null,now=Date.now(),networkOnline=null,verifiedOfflineResources=false,permissionDenied=false}={},fixQuality){
+873928	  if(typeof fixQuality!=="function")throw new TypeError("canonical fixQuality required");
+873929	  if(!Number.isFinite(now)|| (resumedAt!==null&&!Number.isFinite(resumedAt)))throw new TypeError("invalid clock");
+873930	  const offline=networkOnline===false;
+873931	  const mapAvailability=offline?(verifiedOfflineResources===true?"verified-cache":"offline-unverified"):"not-verified";
+873932	  const quality=fixQuality(fix,now);
+873933	  let gpsState;
+873934	  if(permissionDenied)gpsState="denied";
+873935	  else if(!tracking)gpsState="stopped";
+873936	  else if(hidden)gpsState="background";
+873937	  else if(resumedAt!==null&&(!fix||!Number.isFinite(fix.timestampMs)||fix.timestampMs<resumedAt))gpsState="awaiting-resume-fix";
+873938	  else gpsState=quality;
+873939	  return {gpsState,showMeasuredFix:!hidden&&tracking&&!permissionDenied&&["usable","poor"].includes(gpsState),canGuide:gpsState==="usable",mapAvailability};
+873940	// Run with Node; pass a local copy of the exact pinned compass module as first argument.
+873943	import {assessFieldState} from './state.mjs';
+873944	function runTests(assess,quality){
+873945	 const fix={longitude:0,latitude:51,accuracyM:8,timestampMs:10000};
+873946	 const base={tracking:true,fix,now:10500};
+873947	 const cases=[
+873948	 ["usable",{}, "usable",true,true,"not-verified"],
+873949	 ["poor",{fix:{...fix,accuracyM:31}},"poor",true,false,"not-verified"],
+873950	 ["stale",{now:20001},"stale",false,false,"not-verified"],
+873951	 ["future",{now:9999},"stale",false,false,"not-verified"],
+873952	 ["invalid",{fix:{...fix,latitude:91}},"invalid",false,false,"not-verified"],
+873953	 ["missing",{fix:null},"missing",false,false,"not-verified"],
+873954	 ["stopped",{tracking:false},"stopped",false,false,"not-verified"],
+873955	 ["denied",{permissionDenied:true},"denied",false,false,"not-verified"],
+873956	 ["hidden",{hidden:true},"background",false,false,"not-verified"],
+873957	 ["resume old",{resumedAt:10100},"awaiting-resume-fix",false,false,"not-verified"],
+873958	 ["resume fresh",{resumedAt:10000},"usable",true,true,"not-verified"],
+873959	 ["resume poor",{resumedAt:10000,fix:{...fix,accuracyM:31}},"poor",true,false,"not-verified"],
+873960	 ["offline GPS independent",{networkOnline:false},"usable",true,true,"offline-unverified"],
+873961	 ["verified cache",{networkOnline:false,verifiedOfflineResources:true},"usable",true,true,"verified-cache"],
+873962	 ["online not proof",{networkOnline:true,verifiedOfflineResources:true},"usable",true,true,"not-verified"]
+873964	 for(const [name,over,gpsState,showMeasuredFix,canGuide,mapAvailability] of cases){
+873965	 const actual=assess({...base,...over},quality),expected={gpsState,showMeasuredFix,canGuide,mapAvailability};
+873966	 if(JSON.stringify(actual)!==JSON.stringify(expected))throw new Error(name+": "+JSON.stringify(actual));
+873968	 return cases.length;
+873969	if(!process.argv[2])throw new Error('Supply local pinned SatNav nav/compass.mjs path');
+873970	const {fixQuality}=await import(pathToFileURL(resolve(process.argv[2])).href);
+873971	console.log(runTests(assessFieldState,fixQuality)+' field state cases passed');
+873972	import {createRouteFollower} from '../line/route-follower.mjs';
+873973	const MAX_PINS = 20_000;
+873974	const ARRIVAL_RADIUS_M = 15;
+873975	const MAX_FOLLOWER_LEG_M = 1_000;
+873976	function copyPin(pin, ids) {
+873977	  const at = pin?.coordinate;
+873978	  if (typeof pin?.id !== 'string' || !pin.id || ids.has(pin.id)) {
+873979	    throw new RangeError('Waypoints need unique IDs');
+873980	  if (!Array.isArray(at) || at.length !== 2 || !at.every(Number.isFinite)
+873981	      || Math.abs(at[0]) > 180 || Math.abs(at[1]) > 90) {
+873982	    throw new RangeError('Expected WGS84 [longitude, latitude]');
+873983	  ids.add(pin.id);
+873984	  return {id: pin.id, coordinate: [...at]};
+873985	/** Takes the same maths and compass modules used by the SatNav GPS watch. */
+873986	export function createWaypointGuidance(maths, compass) {
+873987	  let route = [];
+873988	  let remainingFromPin = [];
+873990	  let lastSample = -Infinity;
+873991	  let followActiveLeg = null;
+873992	  let deviationLimit = null;
+873993	  function selectLeg() {
+873994	    followActiveLeg = null;
+873995	    deviationLimit = null;
+873996	    if (next === 0 || next >= route.length) return;
+873997	    const from = route[next - 1].coordinate;
+873998	    const to = route[next].coordinate;
+873999	    const length = maths.distanceKm(...from, ...to) * 1000;
+874000	    // The existing local projection takes unwrapped longitude differences.
+874001	    if (Math.abs(from[0] - to[0]) > 180) {
+874002	      deviationLimit = 'antimeridian';
+874003	    } else if (length > MAX_FOLLOWER_LEG_M) {
+874004	      deviationLimit = 'over-1-km';
+874005	    } else if (length > 0) {
+874006	      followActiveLeg = createRouteFollower({type: 'LineString', coordinates: [from, to]}, maths);
+874007	  function setRoute(pins) {
+874008	    if (!Array.isArray(pins) || pins.length > MAX_PINS) throw new RangeError('Too many waypoints');
+874010	    const updated = Array.from(pins, pin => copyPin(pin, ids));
+874011	    const remaining = Array(updated.length).fill(0);
+874012	    for (let i = updated.length - 2; i >= 0; i--) {
+874013	      const metres = maths.distanceKm(...updated[i].coordinate, ...updated[i + 1].coordinate) * 1000;
+874014	      if (!Number.isFinite(metres)) throw new RangeError('Cannot measure this section');
+874015	      remaining[i] = remaining[i + 1] + metres;
+874016	    // Preserve the visited prefix when editing points further along the route.
+874017	    let visited = 0;
+874018	    while (visited < next && visited < updated.length) {
+874019	      const old = route[visited], pin = updated[visited];
+874020	      if (old.id !== pin.id || !old.coordinate.every((value, i) => value === pin.coordinate[i])) break;
+874021	      visited++;
+874022	    route = updated;
+874023	    remainingFromPin = remaining;
+874024	    next = visited;
+874025	    selectLeg();
+874026	  function snapshot(status, quality) {
+874027	    const target = route.length >= 2 ? route[next] : null;
+874029	      status, quality, targetIndex: target ? next : null, targetId: target?.id ?? null,
+874030	      distanceM: null, bearingDeg: null, remainingM: status === 'complete' ? 0 : null,
+874031	      plannedM: remainingFromPin[0] ?? 0,
+874032	      offRoute: null, deviationAvailable: false, deviationLimit: null
+874033	  function locate(fix, now = Date.now()) {
+874034	    const quality = compass.fixQuality(fix, now);
+874035	    if (route.length < 2) return snapshot('draft', quality);
+874036	    if (next >= route.length) return snapshot('complete', quality);
+874037	    if (quality !== 'usable') return snapshot('waiting', quality);
+874038	    if (fix.timestampMs < lastSample) return snapshot('waiting', 'out-of-order');
+874039	    const bearingToNext = () => compass.guide(fix, {coordinates: route[next].coordinate}, now);
+874040	    let guidance = bearingToNext();
+874041	    // A single measured fix may visit one pin. A repaint can never visit another.
+874042	    const fresh = fix.timestampMs > lastSample;
+874043	    lastSample = fix.timestampMs;
+874044	    if (fresh && guidance && guidance.distanceM + guidance.accuracyM <= ARRIVAL_RADIUS_M) {
+874046	      selectLeg();
+874047	      if (next >= route.length) return snapshot('complete', quality);
+874048	      guidance = bearingToNext();
+874049	    if (!Number.isFinite(guidance?.distanceM)) return snapshot('waiting', 'unavailable');
+874050	    // Direct guidance remains available on long legs. The follower's bounded
+874051	    // active-leg projection supplies deviation only where supported.
+874052	    const projectionSafe = followActiveLeg
+874053	      && Math.abs(fix.longitude - route[next - 1].coordinate[0]) <= 180
+874054	      && Math.abs(fix.longitude - route[next].coordinate[0]) <= 180;
+874055	    const leg = projectionSafe ? followActiveLeg(fix, now) : null;
+874056	      ...snapshot('guiding', quality),
+874057	      distanceM: guidance.distanceM, bearingDeg: guidance.bearingDeg,
+874058	      remainingM: guidance.distanceM + remainingFromPin[next],
+874059	      offRoute: leg?.offRoute ?? null, deviationAvailable: leg?.status === 'ok',
+874060	      deviationLimit: followActiveLeg && !projectionSafe ? 'antimeridian' : deviationLimit
+874061	  return {setRoute, locate};
+874064	import {createWaypointGuidance} from './ordered.mjs';
+874065	const stored = '../vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/';
+874066	const root = process.env.SATNAV_COMPASS_ROOT
+874067	  ? pathToFileURL(resolve(process.env.SATNAV_COMPASS_ROOT) + '/')
+874068	  : new URL(stored, import.meta.url);
+874069	const maths = await import(new URL('vendor/grid-distance-maths/src/geodesy.mjs', root));
+874070	const compass = await import(new URL('nav/compass.mjs', root));
+874071	const now = 10_000;
+874072	const start = [-0.1, 51.5];
+874073	const east = maths.destinationPoint(...start, 0.1, 90);
+874074	const north = maths.destinationPoint(...east, 0.1, 0);
+874075	const fix = (at, timestampMs = now, accuracyM = 3) => ({
+874076	  longitude: at[0], latitude: at[1], accuracyM, timestampMs
+874077	const pin = (id, coordinate) => ({id, coordinate});
+874078	const pins = [pin('from', start), pin('middle', east), pin('to', north)];
+874079	function route(points = pins) {
+874080	  const guidance = createWaypointGuidance(maths, compass);
+874081	  guidance.setRoute(points);
+874082	  return guidance;
+874083	function close(actual, expected, tolerance = 0.01) {
+874084	  assert.ok(Math.abs(actual - expected) < tolerance, `${actual} differs from ${expected}`);
+874085	test('the first unvisited pin remains the only target, even at a later pin', () => {
+874086	  const g = route();
+874087	  const atEnd = g.locate(fix(north), now);
+874088	  assert.equal(atEnd.targetId, 'from');
+874089	  assert.equal(atEnd.status, 'guiding');
+874090	  close(atEnd.plannedM, 200);
+874091	  close(atEnd.remainingM, atEnd.distanceM + 200);
+874092	  assert.equal(atEnd.offRoute, null);
+874093	test('an ordered walk uses canonical bearings and distance to the remaining pins', () => {
+874094	  const leg = g.locate(fix(start), now);
+874095	  assert.equal(leg.targetIndex, 1);
+874096	  close(leg.bearingDeg, 90);
+874097	  close(leg.remainingM, 200);
+874098	  assert.equal(leg.offRoute, false);
+874099	  const turn = g.locate(fix(east, now + 1), now + 1);
+874100	  assert.equal(turn.targetId, 'to');
+874101	  close(turn.bearingDeg, 0);
+874102	  close(turn.remainingM, 100);
+874103	  const end = g.locate(fix(north, now + 2), now + 2);
+874104	  assert.equal(end.status, 'complete');
+874105	  assert.equal(end.remainingM, 0);
+874106	  assert.equal(end.bearingDeg, null);
+874107	  assert.equal(end.targetId, null);
+874108	  assert.equal(g.locate(null, now + 3).status, 'complete');
+874109	test('stale, invalid, missing, poor and out-of-order fixes cannot advance', () => {
+874110	  const rejected = [
+874111	    [null, 'missing'], [fix(start, -1), 'stale'], [fix(start, now + 1), 'stale'],
+874112	    [fix([181, 0]), 'invalid'], [fix(start, now, 31), 'poor']
+874113	  for (const [sample, quality] of rejected) {
+874114	    const row = g.locate(sample, now);
+874115	    assert.equal(row.status, 'waiting');
+874116	    assert.equal(row.quality, quality);
+874117	    assert.equal(row.targetIndex, 0);
+874118	    assert.equal(row.bearingDeg, null);
+874119	  g.locate(fix(start), now);
+874120	  const late = g.locate(fix(east, now - 1), now);
+874121	  assert.equal(late.quality, 'out-of-order');
+874122	  assert.equal(late.targetId, 'middle');
+874123	test('the accuracy circle must fit the arrival radius, no false bearing in it', () => {
+874124	  const uncertain = g.locate(fix(start, now, 20), now);
+874125	  assert.equal(uncertain.targetIndex, 0);
+874126	  assert.equal(uncertain.bearingDeg, null);
+874127	  const closeBy = maths.destinationPoint(...start, 0.012, 45);
+874128	  const near = g.locate(fix(closeBy, now + 1, 10), now + 1);
+874129	  assert.equal(near.targetIndex, 0);
+874130	  const ok = g.locate(fix(start, now + 2, 15), now + 2);
+874131	  assert.equal(ok.targetIndex, 1);
+874132	test('an accuracy or clock repaint cannot advance two overlapping pins', () => {
+874133	  const g = route([pin('a', start), pin('b', start), pin('c', north)]);
+874134	  assert.equal(g.locate(fix(start), now).targetId, 'b');
+874135	  assert.equal(g.locate(fix(start), now + 1).targetId, 'b');
+874136	  assert.equal(g.locate(fix(start, now + 1), now + 1).targetId, 'c');
+874137	test('a closed loop cannot finish while its middle waypoint is unvisited', () => {
+874138	  const g = route([pin('A', start), pin('B', east), pin('A-return', start)]);
+874139	  assert.equal(g.locate(fix(start, now + 1), now + 1).targetId, 'B');
+874140	  assert.equal(g.locate(fix(east, now + 2), now + 2).targetId, 'A-return');
+874141	  assert.equal(g.locate(fix(start, now + 3), now + 3).status, 'complete');
+874142	test('deviation is relative to the current leg and respects fix uncertainty', () => {
+874143	  const middle = maths.destinationPoint(...start, 0.05, 90);
+874144	  const offset = maths.destinationPoint(...middle, 0.04, 0);
+874145	  assert.equal(g.locate(fix(offset, now + 1), now + 1).offRoute, true);
+874146	  const lessCertain = g.locate(fix(offset, now + 2, 25), now + 2);
+874147	  assert.equal(lessCertain.offRoute, false);
+874148	test('long and dateline-crossing legs retain compass guidance without a deviation claim', () => {
+874149	  const long = route([pin('a', start), pin('b', maths.destinationPoint(...start, 2, 90))]);
+874150	  const row = long.locate(fix(start), now);
+874151	  close(row.remainingM, 2000);
+874152	  close(row.bearingDeg, 90);
+874153	  assert.equal(row.deviationAvailable, false);
+874154	  assert.equal(row.offRoute, null);
+874155	  assert.equal(row.deviationLimit, 'over-1-km');
+874156	  const dateline = route([pin('a', [179.999, 0]), pin('b', [-179.999, 0])]);
+874157	  const short = dateline.locate(fix([179.999, 0]), now);
+874158	  close(short.remainingM, 222.64, 0.1);
+874159	  assert.equal(short.deviationAvailable, false);
+874160	  assert.equal(short.deviationLimit, 'antimeridian');
+874161	  assert.equal(short.bearingDeg, 90);
+874162	test('a fix across the dateline cannot be projected onto a near-dateline leg', () => {
+874163	  const g = route([pin('A', [179.996, 0]), pin('B', [179.999, 0])]);
+874164	  assert.equal(g.locate(fix([179.996, 0]), now).deviationAvailable, true);
+874165	  const row = g.locate(fix([-179.999, 0], now + 1), now + 1);
+874166	  close(row.remainingM, 222.64, 0.1);
+874167	  close(row.bearingDeg, 270);
+874168	  assert.equal(row.deviationLimit, 'antimeridian');
+874169	test('edits to future pins keep progress and edits to visited pins revisit the first change', () => {
+874170	  g.locate(fix(east, now + 1), now + 1);
+874171	  g.setRoute([...pins, pin('last', start)]);
+874172	  assert.equal(g.locate(null, now).targetId, 'to');
+874173	  g.setRoute([pin('from', start), pin('middle', north), pin('to', start)]);
+874174	  assert.equal(g.locate(null, now).targetId, 'middle');
+874175	  g.setRoute([pin('middle', north), pin('from', start)]);
+874176	test('handles draft routes and rejects invalid or excessive edits atomically', () => {
+874177	  for (const invalid of [
+874178	    [pin('repeat', start), pin('repeat', north)], [pin('a', [181, 0])],
+874179	    [pin('a', [0, Infinity])], Array(20_001).fill(pins[0]), null
+874180	  ]) assert.throws(() => g.setRoute(invalid), RangeError);
+874181	  assert.equal(g.locate(null, now).targetId, 'from');
+874182	  g.setRoute([]);
+874183	  assert.equal(g.locate(null, now).status, 'draft');
+874184	  g.setRoute([pins[0]]);
+874185	  assert.equal(g.locate(fix(start), now).status, 'draft');
+874186	test('route inputs and caller-owned fixes are never mutated', () => {
+874187	  const copied = pins.map(p => pin(p.id, [...p.coordinate]));
+874188	  const current = Object.freeze(fix(start));
+874189	  const g = route(copied);
+874190	  copied[0].coordinate[0] = 180;
+874191	  copied[1].id = 'renamed';
+874192	  const row = g.locate(current, now);
+874193	  assert.equal(row.targetId, 'middle');
+874194	  close(row.remainingM, 200);
+874195	test('20,000 ordered pins can be loaded and located', () => {
+874196	  const many = Array.from({length: 20_000}, (_, i) => pin(String(i), [i * 0.0001, 0]));
+874197	  const g = route(many);
+874198	  const row = g.locate(fix([0, 0]), now);
+874199	  assert.equal(row.targetId, '1');
+874200	  close(row.remainingM, maths.distanceKm(0, 0, 1.9999, 0) * 1000);
+874201	// SV07: pure, explicit local interchange; no GPS, network or financial mutation.
+874202	const SCHEMA = 'ventus.satnav.geojson.v1';
+874203	const MAX = 20000;
+874204	const fail = msg => { throw new TypeError(msg); };
+874206	  if (!Array.isArray(p) || p.length !== 2 || !p.every(Number.isFinite) || Math.abs(p[0]) > 180 || Math.abs(p[1]) > 90) fail('Expected WGS84 [longitude, latitude]');
+874207	  return [...p];
+874208	function points(a, min=0) {
+874209	  if (!Array.isArray(a) || a.length < min || a.length > MAX) fail('Invalid coordinate count');
+874210	  return a.map(point);
+874211	const same = (a,b) => a[0]===b[0] && a[1]===b[1];
+874212	function ring(a) {
+874213	  const r=points(a,4);
+874214	  if (!same(r[0],r.at(-1)) || new Set(r.slice(0,-1).map(p=>p.join(','))).size<3) fail('Expected closed polygon with three distinct vertices');
+874216	function fix(f) {
+874217	  if (!f || !Number.isFinite(f.timestamp) || f.timestamp<0 || !Number.isFinite(f.accuracy) || f.accuracy<0) fail('Invalid measured fix metadata');
+874218	  return {coordinate:point(f.coordinate),timestamp:f.timestamp,accuracy:f.accuracy};
+874219	function track(a) {
+874220	  if(!Array.isArray(a)||a.length>MAX)fail('Invalid track count');
+874221	  const t=a.map(fix);
+874222	  if(t.some((f,i)=>i>0&&f.timestamp<t[i-1].timestamp))fail('Track timestamps not ordered');
+874224	const feature=(role,type,coordinates,props={})=>({type:'Feature',geometry:{type,coordinates},properties:{role,...props}});
+874225	export function exportGeoJSON({pins=[],plannedRoute=null,perimeter=null,walkedTrack=[]}={}) {
+874226	  const features=points(pins).map((p,i)=>feature('waypoint','Point',p,{order:i}));
+874227	  if(plannedRoute!==null)features.push(feature('planned-route','LineString',points(plannedRoute,2)));
+874228	  if(perimeter!==null)features.push(feature('perimeter','Polygon',[ring(perimeter)]));
+874229	  const t=track(walkedTrack);
+874230	  // Separate point features preserve individual GPS fixes, including a single fix.
+874231	  for(const [i,f] of t.entries())features.push(feature('walked-fix','Point',f.coordinate,{order:i,timestamp:f.timestamp,accuracy:f.accuracy}));
+874232	  return {type:'FeatureCollection',schema:SCHEMA,features};
+874233	export function importGeoJSON(doc) {
+874234	  if(!doc||doc.type!=='FeatureCollection'||!Array.isArray(doc.features)||doc.features.length>2*MAX+2)fail('Expected bounded FeatureCollection');
+874235	  if(doc.schema!==undefined&&doc.schema!==SCHEMA)fail('Unsupported schema');
+874236	  const state={pins:[],plannedRoute:null,perimeter:null,walkedTrack:[]};
+874237	  const pins=[], fixes=[];
+874238	  for(const f of doc.features){
+874239	    if(f?.type!=='Feature'||!f.geometry)fail('Invalid feature');
+874240	    const {type,coordinates:c}=f.geometry;
+874241	    const p=f.properties??{};
+874242	    // Untagged standard features: Points are waypoints, never measured GPS fixes.
+874243	    const role=p.role??({Point:'waypoint',LineString:'planned-route',Polygon:'perimeter'}[type]);
+874244	    if(role==='waypoint'&&type==='Point')pins.push({order:p.order??pins.length,value:point(c)});
+874245	    else if(role==='planned-route'&&type==='LineString'&&state.plannedRoute===null)state.plannedRoute=points(c,2);
+874246	    else if(role==='perimeter'&&type==='Polygon'&&Array.isArray(c)&&c.length===1&&state.perimeter===null)state.perimeter=ring(c[0]);
+874247	    else if(role==='walked-fix'&&type==='Point')fixes.push({order:p.order,value:fix({coordinate:c,timestamp:p.timestamp,accuracy:p.accuracy})});
+874248	    else fail('Unsupported, duplicate or ambiguous feature');
+874249	  function ordered(a){if(a.length>MAX)fail('Too many points');a.sort((x,y)=>x.order-y.order);if(a.some((v,i)=>v.order!==i))fail('Invalid point order');return a.map(v=>v.value);}
+874250	  state.pins=ordered(pins);state.walkedTrack=track(ordered(fixes));
+874252	export function importGisRouteSnapshot(snapshot){
+874253	  if(snapshot?.schema!=='ventus.gis-route.v1'||snapshot.status!=='available'||snapshot.committed!==true||snapshot.route?.geometry?.type!=='LineString')fail('GIS route is not committed and available');
+874254	  const route=points(snapshot.route.geometry.coordinates,2);
+874255	  // Original manual route geometry is authoritative. Never modify source pins or financial metadata.
+874256	  return {pins:route.map(p=>[...p]),plannedRoute:route,perimeter:null,walkedTrack:[]};
+874257	import {exportGeoJSON,importGeoJSON,importGisRouteSnapshot} from './geojson-interchange.mjs';
+874258	const a=[-0.3,51.5],b=[-0.31,51.51],c=[-0.32,51.5];
+874259	const data={pins:[a,b,c],plannedRoute:[a,b,c],perimeter:[a,b,c,a],walkedTrack:[{coordinate:b,timestamp:1000,accuracy:5},{coordinate:c,timestamp:2000,accuracy:8}]};
+874260	const raw=(type,coordinates,properties={})=>({type:'FeatureCollection',features:[{type:'Feature',geometry:{type,coordinates},properties}]});
+874261	test('full roundtrip retains independent planned and measured geometry',()=>assert.deepEqual(importGeoJSON(exportGeoJSON(data)),data));
+874262	test('one recorded fix survives',()=>assert.deepEqual(importGeoJSON(exportGeoJSON({walkedTrack:[data.walkedTrack[0]]})).walkedTrack,[data.walkedTrack[0]]));
+874263	test('untagged point is never measured GPS',()=>assert.deepEqual(importGeoJSON(raw('Point',a)).walkedTrack,[]));
+874264	test('generic line becomes planned route',()=>assert.deepEqual(importGeoJSON(raw('LineString',[a,b])).plannedRoute,[a,b]));
+874265	test('reject invalid coordinate and open polygon',()=>{assert.throws(()=>exportGeoJSON({pins:[[181,0]]}));assert.throws(()=>exportGeoJSON({perimeter:[a,b,c,b]}));});
+874266	test('reject unsupported holes rather than discard them',()=>assert.throws(()=>importGeoJSON(raw('Polygon',[[a,b,c,a],[a,b,c,a]]))));
+874267	test('reject bad GPS metadata and reverse time',()=>{assert.throws(()=>exportGeoJSON({walkedTrack:[{coordinate:a,timestamp:1,accuracy:-1}]}));assert.throws(()=>exportGeoJSON({walkedTrack:[...data.walkedTrack].reverse()}));});
+874268	test('reject duplicate waypoint order',()=>{const d=exportGeoJSON({pins:[a,b]});d.features[1].properties.order=0;assert.throws(()=>importGeoJSON(d));});
+874269	test('committed GIS route copied, source not mutated',()=>{const snap={schema:'ventus.gis-route.v1',status:'available',committed:true,route:{geometry:{type:'LineString',coordinates:[a,b]},properties:{export_cable_length_km:42}}};const before=JSON.stringify(snap);const out=importGisRouteSnapshot(snap);out.pins[0][0]=0;assert.deepEqual(out.plannedRoute,[a,b]);assert.equal(JSON.stringify(snap),before);});
+874270	test('editing, unavailable and uncommitted snapshots rejected',()=>{for(const status of ['editing','unavailable','invalid','ambiguous'])assert.throws(()=>importGisRouteSnapshot({schema:'ventus.gis-route.v1',status,committed:true}));assert.throws(()=>importGisRouteSnapshot({schema:'ventus.gis-route.v1',status:'available',committed:false}));});
+874271	test('export strips unrelated private properties',()=>assert.equal(JSON.stringify(exportGeoJSON({...data,account:'secret'})).includes('secret'),false));
+874272	// Local 2D WGS84 interchange only; no network, legal access, engineering accuracy or route calculation.
+874273	// Source: GIS SLD read-only ventus.gis-route.v1 snapshot contract.
+874274	export function normaliseGeoJSON(input) {
+874275	  const data=typeof input==="string"?JSON.parse(input):input;
+874276	  const fail=message=>{throw Error(message);};
+874277	  const MAX=20000;
+874279	  const point=p=>{
+874280	    if(!Array.isArray(p)||p.length!==2||!p.every(Number.isFinite)||Math.abs(p[0])>180||Math.abs(p[1])>90)fail("INVALID_WGS84_COORDINATE");
+874281	    if(++count>MAX)fail("COORDINATE_LIMIT");
+874282	    return p.slice();
+874283	  const line=(p,min)=>{
+874284	    if(!Array.isArray(p)||p.length<min||p.length>MAX)fail("INVALID_COORDINATE_SEQUENCE");
+874285	    return p.map(point);
+874286	  const feature=f=>{
+874287	    if(f?.type!=="Feature"||!f.geometry)fail("INVALID_FEATURE");
+874288	    const {type,coordinates}=f.geometry;
+874289	    const source=f.properties??{};
+874290	    if(typeof source!=="object"||Array.isArray(source))fail("INVALID_PROPERTIES");
+874291	    const role=source.satnavRole??({Point:"waypoint",LineString:"planned-route",Polygon:"perimeter"}[type]);
+874292	    const expected={"waypoint":"Point","planned-route":"LineString","perimeter":"Polygon","walked-track":"LineString"};
+874293	    if(!Object.hasOwn(expected,role)||expected[role]!==type)fail("UNSUPPORTED_GEOMETRY_OR_ROLE");
+874294	    let geometry,properties={satnavRole:role};
+874295	    if(typeof source.name==="string")properties.name=source.name.slice(0,200);
+874296	    if(type==="Point")geometry={type,coordinates:point(coordinates)};
+874297	    else if(type==="LineString")geometry={type,coordinates:line(coordinates,2)};
+874299	      if(!Array.isArray(coordinates)||coordinates.length!==1)fail("ONLY_SINGLE_RING_SUPPORTED");
+874300	      const ring=line(coordinates[0],4);
+874301	      const first=ring[0],last=ring[ring.length-1];
+874302	      if(first[0]!==last[0]||first[1]!==last[1])fail("RING_NOT_CLOSED");
+874303	      if(new Set(ring.slice(0,-1).map(p=>JSON.stringify(p))).size<3)fail("RING_TOO_FEW_DISTINCT_POINTS");
+874304	      geometry={type,coordinates:[ring]};
+874305	    if(role==="walked-track"){
+874306	      for(const key of ["timestampMs","accuracyM"]){
+874307	        if(source[key]===undefined)continue;
+874308	        const values=source[key];
+874309	        if(!Array.isArray(values)||values.length!==geometry.coordinates.length||values.some(x=>x!==null&&(!Number.isFinite(x)||x<0)))fail("INVALID_TRACK_METADATA");
+874310	        if(key==="timestampMs"){
+874311	          let last=-Infinity;
+874312	          for(const t of values){if(t===null)continue;if(t<last)fail("NON_MONOTONIC_TRACK_TIMESTAMPS");last=t;}
+874313	        properties[key]=values.slice();
+874314	    const result={type:"Feature",geometry,properties};
+874315	    if(typeof f.id==="string"&&f.id.length<=200)result.id=f.id;
+874317	  let features;
+874318	  if(data?.type==="FeatureCollection")features=data.features;
+874319	  else if(data?.type==="Feature")features=[data];
+874320	  else if(["Point","LineString","Polygon"].includes(data?.type))features=[{type:"Feature",geometry:data}];
+874321	  else fail("UNSUPPORTED_GEOJSON");
+874322	  if(!Array.isArray(features)||features.length>MAX)fail("FEATURE_LIMIT");
+874323	  const output=features.map(feature);
+874324	  const ids=output.filter(f=>f.id!==undefined).map(f=>f.id);
+874325	  if(new Set(ids).size!==ids.length)fail("DUPLICATE_FEATURE_ID");
+874326	  return {type:"FeatureCollection",features:output};
+874327	export function fromGisSnapshot(snapshot){
+874328	  if(snapshot?.schema!=="ventus.gis-route.v1"||snapshot.status!=="available"||snapshot.route?.geometry?.type!=="LineString")throw Error("GIS_ROUTE_UNAVAILABLE");
+874329	  const route={type:"Feature",geometry:snapshot.route.geometry,properties:{satnavRole:"planned-route"}};
+874330	  return normaliseGeoJSON(route);
+874331	export function exportGeoJSON(input){return JSON.stringify(normaliseGeoJSON(input),null,2);}
+874332	import { normaliseGeoJSON, fromGisSnapshot, exportGeoJSON } from "./geojson.mjs";
+874333	function runTests(normaliseGeoJSON,fromGisSnapshot,exportGeoJSON){
+874334	  const eq=(a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error("ASSERT_EQUAL");};
+874335	  const reject=(fn,msg)=>{try{fn();}catch(e){if(e.message===msg)return;throw e;}throw Error("EXPECTED "+msg);};
+874336	  const f=(type,coordinates,properties={})=>({type:"Feature",geometry:{type,coordinates},properties});
+874337	  const coords=[[-0.3,51.5],[-0.31,51.51]];
+874338	  const track=f("LineString",coords,{satnavRole:"walked-track",timestampMs:[100,200],accuracyM:[5,null],untrusted:"discard"});
+874339	  const route=f("LineString",coords,{name:"Cable design"});
+874340	  const perimeter=f("Polygon",[[[0,0],[1,0],[1,1],[0,0]]]);
+874341	  const point=f("Point",coords[0]);
+874342	  const collection={type:"FeatureCollection",features:[point,route,perimeter,track]};
+874343	  const tests=[
+874344	    ()=>eq(normaliseGeoJSON(collection).features.map(x=>x.properties.satnavRole),["waypoint","planned-route","perimeter","walked-track"]),
+874345	    ()=>eq(normaliseGeoJSON(exportGeoJSON(collection)),normaliseGeoJSON(collection)),
+874346	    ()=>eq(normaliseGeoJSON(track).features[0].properties,{satnavRole:"walked-track",timestampMs:[100,200],accuracyM:[5,null]}),
+874347	    ()=>{const a=normaliseGeoJSON(collection);a.features[0].geometry.coordinates[0]=9;eq(point.geometry.coordinates[0],-0.3);},
+874348	    ()=>eq(fromGisSnapshot({schema:"ventus.gis-route.v1",status:"available",route}).features[0].geometry,route.geometry),
+874349	    ()=>reject(()=>fromGisSnapshot({schema:"ventus.gis-route.v1",status:"editing",route}),"GIS_ROUTE_UNAVAILABLE"),
+874350	    ()=>reject(()=>normaliseGeoJSON(f("Point",[181,0])),"INVALID_WGS84_COORDINATE"),
+874351	    ()=>reject(()=>normaliseGeoJSON(f("Point",[0,NaN])),"INVALID_WGS84_COORDINATE"),
+874352	    ()=>reject(()=>normaliseGeoJSON(f("Point",[0,0,10])),"INVALID_WGS84_COORDINATE"),
+874353	    ()=>reject(()=>normaliseGeoJSON(f("Polygon",[[[0,0],[1,0],[1,1],[0,1]]])),"RING_NOT_CLOSED"),
+874354	    ()=>reject(()=>normaliseGeoJSON(f("Polygon",[[[0,0],[1,0],[1,0],[0,0]]])),"RING_TOO_FEW_DISTINCT_POINTS"),
+874355	    ()=>reject(()=>normaliseGeoJSON(f("Polygon",[perimeter.geometry.coordinates[0],perimeter.geometry.coordinates[0]])),"ONLY_SINGLE_RING_SUPPORTED"),
+874356	    ()=>reject(()=>normaliseGeoJSON(f("Point",[0,0],{satnavRole:"walked-track"})),"UNSUPPORTED_GEOMETRY_OR_ROLE"),
+874357	    ()=>reject(()=>normaliseGeoJSON(f("LineString",coords,{satnavRole:"walked-track",timestampMs:[200,100]})),"NON_MONOTONIC_TRACK_TIMESTAMPS"),
+874358	    ()=>reject(()=>normaliseGeoJSON(f("LineString",coords,{satnavRole:"walked-track",accuracyM:[5]})),"INVALID_TRACK_METADATA"),
+874359	    ()=>reject(()=>normaliseGeoJSON(f("LineString",coords,{satnavRole:"walked-track",accuracyM:[-1,2]})),"INVALID_TRACK_METADATA"),
+874360	    ()=>eq(normaliseGeoJSON(f("LineString",coords,{satnavRole:"walked-track"})).features[0].properties,{satnavRole:"walked-track"}),
+874361	    ()=>reject(()=>normaliseGeoJSON({type:"FeatureCollection",features:[{...point,id:"a"},{...point,id:"a"}]}),"DUPLICATE_FEATURE_ID"),
+874362	    ()=>reject(()=>normaliseGeoJSON(f("LineString",Array.from({length:20001},()=>[0,0]))),"INVALID_COORDINATE_SEQUENCE"),
+874363	    ()=>eq(normaliseGeoJSON({type:"Point",coordinates:[0,0]}).features[0].properties,{satnavRole:"waypoint"}),
+874364	    ()=>reject(()=>normaliseGeoJSON(f("Point",[0,0],{satnavRole:"__proto__"})),"UNSUPPORTED_GEOMETRY_OR_ROLE"),
+874365	  tests.forEach((t,i)=>{try{t();}catch(e){throw Error(`Test ${i+1}: ${e.message}`);}});
+874366	  return tests.length;
+874367	console.log(`${runTests(normaliseGeoJSON,fromGisSnapshot,exportGeoJSON)} tests passed`);
+874368	"""Exercise local layout import, edit, export and failure recovery on the V4 map."""
+874370	SATNAV = Path(__file__).resolve().parents[1]
+874371	GPS_SPY = runpy.run_path(str(SATNAV / "compact-browser.py"))["GPS_SPY"]
+874372	SITE = os.environ.get("LINE_TEST_URL", "http://127.0.0.1:8873/atlas/v/satnav-layout-202611281330/")
+874373	A, B, C = [-2.605, 51.45], [-2.606, 51.451], [-2.607, 51.45]
+874374	def feature(kind, coords, **properties):
+874375	    return {"type": "Feature", "geometry": {"type": kind, "coordinates": coords}, "properties": properties}
+874376	def local_file(input_element, data):
+874377	    input_element.set_input_files({
+874378	        "name": "field.geojson", "mimeType": "application/geo+json",
+874379	        "buffer": json.dumps(data).encode(),
+874381	def check_browser(browser, name, width, height):
+874382	    with browser.new_context(viewport={"width": width, "height": height}, is_mobile=True, has_touch=True) as context:
+874383	        context.add_init_script(GPS_SPY)
+874384	        leaks = []
+874385	        marker = "SV07-local-roundtrip-probe"
+874386	        page.on("request", lambda req: leaks.append(req.url) if marker in (req.url + (req.post_data or "")) else None)
+874387	        page.goto(SITE, wait_until="domcontentloaded")
+874388	        locate = page.locator("#satnav-location")
+874389	        expect(locate).to_be_enabled(timeout=45000)
+874390	        locate.tap()
+874391	        page.evaluate("at => window.__lineGpsTest.emit(at, 5)", A)
+874392	        survey = "document.querySelector('#satnav-compact').satnavSurvey"
+874393	        page.wait_for_function(survey + ".getFix() !== null")
+874394	        panel = page.locator("#satnav-layout")
+874395	        panel.locator("summary").tap()
+874396	        picker = panel.locator("input[type=file]")
+874397	        walk = panel.get_by_role("button", name="Use for walk")
+874398	        status = panel.get_by_role("status")
+874399	        data = {"type": "FeatureCollection", "features": [
+874400	            feature("LineString", [A, B], satnavRole="planned-route", name=marker),
+874401	            feature("Point", C, satnavRole="waypoint", name="Design pole"),
+874402	            feature("Point", A, satnavRole="walked-fix", timestampMs=1000, accuracyM=5),
+874403	            feature("LineString", [B, C], satnavRole="walked-track", timestampMs=[2000, 3000], accuracyM=[4, 4]),
+874405	        local_file(picker, data)
+874406	        expect(status).to_contain_text("2 design · 2 recorded")
+874407	        page.wait_for_function("""() => {
+874408	            const map = window.__GRIDATLAS_V9_MAP__;
+874409	            const features = map?.getSource('satnav-imported-layout')?.serialize()?.data?.features;
+874410	            return features?.length === 4 && map.getLayer('satnav-imported-layout-design') &&
+874411	                   map.getLayer('satnav-imported-layout-fix');
+874412	        assert panel.locator("select option").count() == 2
+874413	        assert page.evaluate(survey + ".getEndpoints()") == [A, None]
+874414	        panel.get_by_role("combobox").select_option(label=marker)
+874415	        walk.tap()
+874416	        assert page.evaluate(survey + ".getEndpoints()") == [A, B]
+874417	        panel.get_by_role("combobox").select_option(label="Design pole")
+874418	        assert page.evaluate(survey + ".getEndpoints()") == [A, C]
+874419	        assert page.evaluate("window.__lineGpsTest.records") == {"starts": [1], "stops": []}
+874420	        with page.expect_download() as export:
+874421	            panel.get_by_role("button", name="Save layout GeoJSON").tap()
+874422	        assert json.loads(export.value.path().read_text()) == data
+874423	        invalid = {**data, "crs": {"type": "name", "properties": {"name": "EPSG:27700"}}}
+874424	        local_file(picker, invalid)
+874425	        expect(status).to_contain_text("Import failed")
+874426	        assert page.evaluate("window.__GRIDATLAS_V9_MAP__.getSource('satnav-imported-layout').serialize().data") == data
+874427	        local_file(picker, data["features"][2])
+874428	        expect(status).to_contain_text("0 design · 1 recorded")
+874429	        expect(walk).to_be_hidden()
+874430	        panel.get_by_role("button", name="Show layout on map").tap()
+874431	        centre = page.evaluate("window.__GRIDATLAS_V9_MAP__.getCenter().toArray()")
+874432	        assert all(abs(x-y) < 0.00001 for x, y in zip(centre, A)), centre
+874433	        local_file(picker, {"schema": "ventus.gis-route.v1", "status": "available", "committed": True,
+874434	                            "route": feature("LineString", [C, B], type="export_cable"), "pins": []})
+874435	        expect(status).to_contain_text("1 design · 0 recorded")
+874436	        assert page.evaluate(survey + ".getEndpoints()") == [C, B]
+874437	        native_fixture = Path(__file__).parent / "fixtures/native-gis-sld.geojson"
+874438	        native = json.loads(native_fixture.read_text())
+874439	        cable = next(f["geometry"]["coordinates"] for f in native["features"] if f["properties"]["type"] == "export_cable")
+874440	        picker.set_input_files(native_fixture)
+874441	        expect(status).to_contain_text("15 design · 0 recorded")
+874442	        options = panel.locator("select option").all_text_contents()
+874443	        assert options[0] == "Export cable 1" and "33 kV collector trunk 1" in options and "33 kV block branch 2" in options, options
+874444	        assert all("Ordered waypoints" not in item for item in options)
+874445	        assert page.evaluate(survey + ".getPins().map(pin => pin.coordinate)") == cable
+874446	        with page.expect_download() as native_export:
+874447	        converted = json.loads(native_export.value.path().read_text())
+874448	        assert {f["properties"]["gisRole"] for f in converted["features"] if "gisRole" in f["properties"]} == {"collector_trunk", "block_branch"}
+874449	        assert "fin_total_capex_gbp" not in json.dumps(converted)
+874450	        local_file(picker, converted)
+874451	        expect(status).to_contain_text("field.geojson · 15 design")
+874452	        assert panel.locator("select option").all_text_contents() == options
+874453	        page.locator("#satnav-stop").tap()
+874454	        assert page.evaluate("window.__lineGpsTest.records") == {"starts": [1], "stops": [1]}
+874455	        assert not leaks, leaks
+874456	        print(f"{name} {width}×{height}: GIS import, layout selection, GPS continuity, role separation, "
+874457	              "GeoJSON download and failed-import recovery passed", flush=True)
+874459	    with sync_playwright() as driver:
+874460	        for engine in os.environ.get("LINE_TEST_BROWSERS", "chromium,webkit").split(","):
+874461	            options = {"args": ["--enable-webgl", "--use-gl=angle", "--use-angle=swiftshader",
+874462	                                "--enable-unsafe-swiftshader"]} if engine == "chromium" else {}
+874463	            with getattr(driver, engine).launch(**options) as browser:
+874464	                for viewport in [(390, 664), (664, 390)]:
+874465	                    check_browser(browser, engine, *viewport)
+874466	import { readSurveyLayout, editableCoordinates, GIS_TYPES, RADIAL_NAMES } from '../survey/interchange.mjs';
+874468	  importGeoJSON as readLegacySurvey,
+874469	  exportGeoJSON as writeLegacySurvey,
+874470	} from './geojson-interchange.mjs';
+874471	export const MAX_FILE_BYTES = 16 * 1024 * 1024;
+874472	const MAX_COORDINATES = 64000;
+874473	const MAX_ROUTE_PINS = 20000;
+874474	const WGS84 = new Set(['OGC:CRS84', 'URN:OGC:DEF:CRS:OGC:1.3:CRS84', 'EPSG:4326', 'URN:OGC:DEF:CRS:EPSG::4326']);
+874475	const ROLE_NAMES = {
+874476	  waypoint: 'Waypoint', 'planned-route': 'Planned line', perimeter: 'Perimeter',
+874477	  'walked-track': 'Recorded track', 'walked-fix': 'Recorded fix',
+874479	function checkReferenceSystem(value) {
+874480	  if (!value?.crs) return;
+874481	  const name = value.crs.properties?.name;
+874482	  if (value.crs.type !== 'name' || typeof name !== 'string' || !WGS84.has(name.toUpperCase())) {
+874483	    throw Error('Convert the layout to WGS84 longitude and latitude before importing.');
+874484	// Preserve an engineering layer label when the GIS exporter only supplies its type.
+874485	function sourceFeature(feature, nativeLayout = false) {
+874486	  if (feature?.type !== 'Feature' || !feature.geometry) throw Error('Each layout feature needs a geometry.');
+874487	  checkReferenceSystem(feature);
+874488	  checkReferenceSystem(feature.geometry);
+874489	  const props = feature.properties ?? {};
+874490	  if (typeof props !== 'object' || Array.isArray(props)) throw Error('Invalid feature properties.');
+874491	  const known = Object.hasOwn(GIS_TYPES, props.type);
+874492	  const extra = {};
+874493	  const hasName = typeof props.name === 'string' && props.name.trim();
+874494	  if (typeof props.label === 'string' && props.label.trim() && !hasName) extra.name = props.label.trim().slice(0, 200);
+874495	  if (nativeLayout && !known && feature.geometry.type === 'LineString' && !props.satnavRole && !props.role) {
+874496	    extra.gisReferenceOnly = true;
+874497	  return { ...feature, properties: { ...props, ...extra } };
+874498	function readFeatures(doc) {
+874499	  checkReferenceSystem(doc);
+874500	  if (doc?.schema === 'ventus.gis-route.v1') {
+874501	    checkReferenceSystem(doc.route);
+874502	    checkReferenceSystem(doc.route?.geometry);
+874503	    const [route] = readSurveyLayout(doc).features;
+874504	    route.properties.type = 'export_cable';
+874505	    const name = doc.route.properties?.name;
+874506	    if (typeof name === 'string' && name.trim()) route.properties.name = name.trim().slice(0, 200);
+874507	    return [route];
+874508	  if (doc?.schema === 'ventus.satnav.geojson.v1') {
+874509	    if (!Array.isArray(doc.features) || doc.features.length > MAX_COORDINATES) throw Error('Too many features.');
+874510	    for (const feature of doc.features) {
+874511	      checkReferenceSystem(feature);
+874512	      checkReferenceSystem(feature?.geometry);
+874513	      if (feature?.properties?.satnavRole !== undefined && feature.properties.satnavRole !== feature.properties.role) {
+874514	        throw Error('A survey feature has conflicting roles.');
+874515	    return writeLegacySurvey(readLegacySurvey(doc)).features;
+874516	  if (doc?.schema !== undefined) throw Error('Unsupported layout schema.');
+874517	  if (doc?.type === 'FeatureCollection') return doc.features;
+874518	  if (doc?.type === 'Feature') return [doc];
+874519	  if (['Point', 'LineString', 'Polygon'].includes(doc?.type)) return [{ type: 'Feature', geometry: doc }];
+874520	  throw Error('Choose a GeoJSON layout or a GIS SLD route snapshot.');
+874521	export function readLayout(input) {
+874522	  const doc = typeof input === 'string' ? JSON.parse(input) : input;
+874523	  const features = readFeatures(doc);
+874524	  if (!Array.isArray(features) || !features.length || features.length > MAX_COORDINATES) {
+874525	    throw Error('The layout is empty or exceeds the feature limit.');
+874526	  const nativeLayout = features.some(f => Object.hasOwn(GIS_TYPES, f?.properties?.type));
+874527	  const result = readSurveyLayout({ type: 'FeatureCollection', features: features.map(f => sourceFeature(f, nativeLayout)) });
+874529	  for (const { geometry } of result.features) {
+874530	    const coordinates = geometry.coordinates;
+874531	    count += geometry.type === 'Point' ? 1 : geometry.type === 'Polygon' ? coordinates[0].length : coordinates.length;
+874532	    if (count > MAX_COORDINATES) throw Error('The layout exceeds 64,000 coordinates.');
+874534	export function layoutChoices(layout) {
+874535	  const choices = [];
+874537	  const pins = [];
+874538	  const counts = Object.create(null);
+874539	  const nativeLayout = layout.features.some(f => Object.hasOwn(GIS_TYPES, f.properties.type));
+874540	  for (const [index, feature] of layout.features.entries()) {
+874541	    const {satnavRole:role, type, gisRole, gisReferenceOnly} = feature.properties;
+874542	    if (role === 'walked-track' || role === 'walked-fix' || gisReferenceOnly) continue;
+874543	    const sourceLabel = Object.hasOwn(GIS_TYPES, type) ? GIS_TYPES[type][1] : '';
+874544	    const kind = Object.hasOwn(RADIAL_NAMES, gisRole) ? RADIAL_NAMES[gisRole] :
+874545	      sourceLabel || (nativeLayout && role === 'waypoint' ? 'Site point' : ROLE_NAMES[role]);
+874546	    counts[kind] = (counts[kind] ?? 0) + 1;
+874547	    const label = feature.properties.name?.trim() || kind + ' ' + counts[kind];
+874548	    const target = type === 'export_cable' ? cables : choices;
+874549	    target.push({index, label, role});
+874550	    if (role === 'waypoint' && !nativeLayout) pins.push(index);
+874551	  if (pins.length > 1 && pins.length <= MAX_ROUTE_PINS) {
+874552	    choices.unshift({ index: -1, label: 'Ordered waypoints (' + pins.length + ')', role: 'waypoints', pins });
+874553	  return cables.concat(choices);
+874554	export function walkLayoutChoice(survey, layout, choice) {
+874555	  if (!choice) throw Error('Select a design feature for the walk.');
+874556	  if (choice.role === 'waypoints') {
+874557	    if (layout.features.some(f => Object.hasOwn(GIS_TYPES, f.properties.type))) throw Error('Select a design line or individual site point.');
+874558	    const coordinates = choice.pins.map(index => {
+874559	      const pin = layout.features[index];
+874560	      if (pin?.properties.satnavRole !== 'waypoint') throw Error('Invalid waypoint selection.');
+874561	      return [...pin.geometry.coordinates];
+874562	    return survey.replacePlan(coordinates);
+874563	  const selected = layout.features[choice.index];
+874564	  const role = selected?.properties.satnavRole;
+874565	  const points = editableCoordinates(selected);
+874566	  if (!points) throw Error('Choose a design feature for the walk.');
+874567	  if (role === 'waypoint') return survey.setDestination(points[0]);
+874568	  if (role === 'perimeter') points.push([...points[0]]);
+874569	  return survey.replacePlan(points);
+874571	import { readLayout, layoutChoices, walkLayoutChoice } from './layout-import.mjs';
+874572	import { exportGeoJSON as legacySurvey } from './geojson-interchange.mjs';
+874573	const A = [-1.1, 52], B = [-1.101, 52.001], C = [-1.102, 52];
+874574	const feature = (type, coordinates, properties = {}) => ({ type: 'Feature', geometry: { type, coordinates }, properties });
+874575	const collection = (...features) => ({ type: 'FeatureCollection', features });
+874576	const snapshot = {
+874577	  schema: 'ventus.gis-route.v1', status: 'available', committed: true, pins: [{ financialOnly: true }],
+874578	  route: feature('LineString', [A, B], {type: 'export_cable', export_cable_length_km: 0.14, measurement_method: 'manual'}),
+874579	const fix = (coords, timestampMs) => feature('Point', coords, { satnavRole: 'walked-fix', timestampMs, accuracyM: 4 });
+874580	test('reads the GIS snapshot route and preserves the finance model', () => {
+874581	  const original = structuredClone(snapshot);
+874582	  const result = readLayout(snapshot);
+874583	  assert.deepEqual(result.features[0], feature('LineString',[A,B],{satnavRole:'planned-route', type:'export_cable'}));
+874584	  result.features[0].geometry.coordinates[0][0] = 0;
+874585	  assert.deepEqual(snapshot, original);
+874586	  for (const status of ['empty','editing','ambiguous','invalid','unavailable']) {
+874587	    assert.throws(() => readLayout({ ...snapshot, status }));
+874588	test('walks the export cable in a full GIS SLD engineering file without connecting equipment points', () => {
+874589	  const equipments = Array.from({length: 52}, () => feature('Point', C, {type: 'central_inverter'}));
+874590	  const data = collection(
+874591	    ...equipments,
+874592	    feature('Point', A, {type: 'poi', selected_substation_name: 'Test grid node'}),
+874593	    feature('LineString', [B, C], {type: '33kv_radial', role: 'collector_trunk'}),
+874594	    feature('LineString', [A, B], {type: '33kv_radial', role: 'block_branch'}),
+874595	    feature('Point', C, {type: 'export_cable_pin', pin_index: 1, committed_to_route: true}),
+874596	    feature('Polygon', [[A, B, C, A]], {type: 'array_boundary', fin_total_capex_gbp: 100}),
+874597	    feature('LineString', [A, C, B], {type: 'export_cable', routed_by_pins: true}),
+874598	    fix(B, 100),
+874600	  const before = structuredClone(data);
+874601	  const result = readLayout(data);
+874602	  const choices = layoutChoices(result);
+874603	  assert.equal(choices[0].label, 'Export cable 1');
+874604	  assert.equal(choices.some(c => c.role === 'waypoints'), false);
+874605	  const names = choices.map(c => c.label);
+874606	  for (const label of ['Test grid node', 'Central inverter 52', '33 kV collector trunk 1',
+874607	           '33 kV block branch 1', 'Cable pin 1', 'Array boundary 1']) assert.ok(names.includes(label));
+874608	  let selected;
+874609	  walkLayoutChoice({replacePlan: points => { selected = points; }}, result, choices[0]);
+874610	  assert.deepEqual(selected, [A, C, B]);
+874611	  assert.deepEqual(readLayout(JSON.stringify(result)), result);
+874612	  assert.deepEqual(data, before);
+874613	  assert.ok(!JSON.stringify(result).includes('fin_total_capex_gbp'));
+874614	test('recognised GIS electrical roles cannot promote a measured track or bypass other role checks', () => {
+874615	  const measured = feature('LineString', [A, B], {
+874616	    type: '33kv_radial', role: 'collector_trunk', satnavRole: 'walked-track',
+874617	    timestampMs: [5, 8],
+874618	  assert.deepEqual(layoutChoices(readLayout(measured)), []);
+874619	  for (const props of [
+874620	    {type: '33kv_radial', role: 'walked-track', satnavRole: 'planned-route'},
+874621	    {type: 'export_cable', role: 'collector_trunk'},
+874622	    {type: '33kv_radial', role: 'unrecognised'},
+874623	  ]) assert.throws(() => readLayout(feature('LineString', [A, B], props)));
+874624	test('round-trips a financial sandbox drawing exported by the native pinned scripts', () => {
+874625	  // Synthetic controls, two central inverter blocks and one committed cable pin.
+874626	  // gis-sld-v5-drawing.js fd8e16f and gis-sld-v5-export.js 619f4f9, release 202609052024.
+874627	  const raw = JSON.parse(readFileSync(new URL('./fixtures/native-gis-sld.geojson', import.meta.url), 'utf8'));
+874628	  const cable = raw.features.find(f=>f.properties.type === 'export_cable');
+874629	  assert.equal(raw.features.length, 15);
+874630	  const result = readLayout(raw);
+874631	  assert.deepEqual(choices[0], {index:2, label:'Export cable 1', role:'planned-route'});
+874632	  assert.ok(choices.some(c=>c.label === '33 kV collector trunk 1'));
+874633	  assert.ok(choices.some(c=>c.label === '33 kV block branch 2'));
+874634	  assert.ok(choices.some(c=>c.label === 'Central inverter 2'));
+874635	  assert.equal(choices.some(c=>c.role === 'waypoints'), false);
+874636	  let plan;
+874637	  walkLayoutChoice({replacePlan: points=>{plan=points;}},result,choices[0]);
+874638	  assert.deepEqual(plan,cable.geometry.coordinates);
+874639	  assert.deepEqual(readLayout(JSON.stringify(result)),result);
+874640	  raw.features.push(feature('LineString',[A,C],{type:'33kv_projection_only'}),feature('Point',B));
+874641	  const extended = readLayout(raw);
+874642	  assert.equal(layoutChoices(extended).some(c=>c.index === 15 || c.role === 'waypoints'),false);
+874643	  assert.throws(()=>walkLayoutChoice({},extended,{index:15}),/design/);
+874644	test('ordered waypoints, selected cable and perimeter become plans; individual point changes TO', () => {
+874645	  const layout = readLayout(collection(feature('Point', A, { name: 'Start' }), feature('Point', B),
+874646	    feature('LineString', [B,C]), feature('Polygon', [[A,B,C,A]])));
+874647	  const choices = layoutChoices(layout);
+874648	  const applied = [];
+874649	  const survey = { setDestination: p => applied.push(['to',p]), replacePlan: p => applied.push(['plan',p]) };
+874650	  for (const i of [0,1,3,4]) walkLayoutChoice(survey, layout, choices[i]);
+874651	  assert.deepEqual(applied, [['plan',[A,B]],['to',A],['plan',[B,C]],['plan',[A,B,C,A]]]);
+874652	  applied[1][1][0] = 0;
+874653	  assert.deepEqual(layout.features[0].geometry.coordinates, A);
+874654	test('retains separate recorded segments and exact singletons through a GeoJSON round trip', () => {
+874655	  const survey = collection(feature('LineString',[A,B],{satnavRole:'planned-route',name:'Cable'}),
+874656	    feature('LineString',[A,B],{satnavRole:'walked-track',timestampMs:[100,102],accuracyM:[4,5]}),
+874657	    fix(C,150));
+874658	  const actual = readLayout(survey);
+874659	  assert.deepEqual(readLayout(JSON.stringify(actual)), survey);
+874660	  assert.deepEqual(layoutChoices(actual).map(c=>c.label),['Cable']);
+874661	  for (const index of [1,2]) assert.throws(() => walkLayoutChoice({},actual,{index}), /design/);
+874662	  assert.deepEqual(layoutChoices(readLayout(fix(C,150))), []);
+874663	test('imports original ordered-fix survey codec without promoting fixes to design points', () => {
+874664	  const file = legacySurvey({ pins:[A,B], plannedRoute:[A,B], walkedTrack:[
+874665	    { coordinate:A, timestamp:10, accuracy:3 }, { coordinate:C, timestamp:20, accuracy:4 },
+874667	  file.features.reverse();
+874668	  const got = readLayout(file);
+874669	  assert.deepEqual(got.features.map(f=>f.properties.satnavRole),['waypoint','waypoint','planned-route','walked-fix','walked-fix']);
+874670	  assert.deepEqual(got.features[3], feature('Point',A,{ satnavRole:'walked-fix',timestampMs:10,accuracyM:3,order:0 }));
+874671	  assert.deepEqual(readLayout(JSON.stringify(got)), got);
+874672	test('rejects ambiguous or invalid geometry, roles, IDs, measurement and reference systems', () => {
+874673	  const item = feature('Point', A);
+874674	  const projected = {type:'name',properties:{name:'EPSG:27700'}};
+874675	  for (const file of [
+874676	    feature('Point',[1,100]),
+874677	    feature('Polygon',[[A,B,C,A],[A,B,C,A]]),
+874678	    collection({...item,id:4},{...item,id:4}),
+874679	    feature('Point',A,{ satnavRole:'waypoint',role:'walked-fix',timestamp:1,accuracy:4 }),
+874680	    feature('Point',A,{ satnavRole:'walked-fix',accuracyM:-1 }),
+874681	    feature('LineString',[A,B],{ satnavRole:'walked-track',timestampMs:[20,10],accuracyM:[1,1] }),
+874682	    { ...item, crs:projected }, {...snapshot, route:{...snapshot.route,crs:projected}},
+874683	    { ...item,geometry:{...item.geometry,crs:projected}},
+874684	    { type:'FeatureCollection',features:[] }, {type:'GeometryCollection',geometries:[]},
+874685	  ]) assert.throws(() => readLayout(file));
+874686	  assert.deepEqual(readLayout({...item,crs:{type:'name',properties:{name:'OGC:CRS84'}}}), readLayout(item));
+874687	test('a measured fix with unknown accuracy remains a recorded point', () => {
+874688	  const recorded = readLayout(feature('Point', A, { role: 'walked-fix', timestamp: 230 }));
+874689	  assert.deepEqual(recorded.features[0].properties, {satnavRole:'walked-fix',timestampMs:230});
+874690	  assert.deepEqual(layoutChoices(recorded), []);
+874691	test('orders source pins by explicit order and a singleton by its global recorded sample index', () => {
+874692	  const data = collection(feature('Point',B,{role:'waypoint',order:1}),feature('Point',A,{role:'waypoint',order:0}),
+874693	    feature('LineString',[A,B],{role:'walked-track'}),feature('Point',C,{role:'walked-fix',order:2,timestamp:40,accuracy:3}));
+874694	  assert.deepEqual(result.features.slice(0,2).map(f=>f.geometry.coordinates),[A,B]);
+874695	  assert.deepEqual(result.features[3].properties, {satnavRole:'walked-fix',order:2,timestampMs:40,accuracyM:3});
+874696	test('labels the separate GIS export cable and radial circuit for selection', () => {
+874697	  const result = readLayout(collection(feature('LineString',[A,B],{type:'export_cable'}),
+874698	    feature('LineString',[B,C],{type:'33kv_radial'})));
+874699	  assert.deepEqual(layoutChoices(result).map(choice=>choice.label), ['Export cable 1','33 kV radial 1']);
+874700	test('supports the full 20,000-pin design, its line and 20,000 recorded positions together', () => {
+874701	  const route = Array.from({length:20000},(_,i)=>[i/1000,50]);
+874702	  const track = feature('LineString',route,{satnavRole:'walked-track'});
+874703	  const pins = route.map(at => feature('Point', at));
+874704	  const layout = readLayout(collection(...pins,feature('LineString',route),track));
+874705	  assert.equal(layout.features.length,20002);
+874706	  assert.throws(() => readLayout(collection(...layout.features, track)), /20,000/);
+874707	"""Exercise the offline plan module and worker in a real browser against a local origin."""
+874713	from shutil import copyfile
+874715	from threading import Event, Thread
+874717	CARTRIDGE = "atlas/modules/202611281256-satnav-offline-plan.js"
+874718	MODULE = "tools/satnav/field-reliability/offline-plan.mjs"
+874719	PINNED = "tools/satnav/vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/vendor/grid-distance-maths/src/geodesy.mjs"
+874720	WORKER = "atlas/v/satnav-offline-plan-202611281315-worker.js"
+874721	PREVIOUS_WORKER = "atlas/v/satnav-offline-plan-20261128-worker.js"
+874722	CACHE = "ventus-satnav-offline-plans-v1"
+874723	VERSIONS = ("satnav-field-test-a", "satnav-field-test-b")
+874724	PLAN_A = [[0, 0], [0.001, 0], [0.001, 0.001]]
+874725	PLAN_B = [[5, 10], [5, 10.001]]
+874726	PRIVATE_FIX = "test-private-measured-fix"
+874727	# The fixture supplies only the waypoint map's documented handoff. The installed
+874728	# cartridge, module, worker and pinned maths run unmodified inside each browser.
+874729	FIXTURE = """<!doctype html><html lang="en"><meta charset="utf-8"><title>Live plan</title>
+874730	<section id="satnav-compact"><div id="satnav-field-tools"></div></section>
+874731	<script src="/atlas/modules/202611281256-satnav-offline-plan.js"></script>
+874733	  window.pins = [];
+874734	  document.getElementById('satnav-compact').satnavSurvey = {
+874735	    getPins: () => window.pins,
+874736	    getFix: () => { throw new Error('Offline plan must not read measured position'); },
+874737	</script></html>"""
+874739	def test_site(geodesy):
+874740	    with TemporaryDirectory() as directory:
+874742	        for path in (CARTRIDGE, MODULE, WORKER, PREVIOUS_WORKER, PINNED):
+874743	            destination = root / path
+874745	            copyfile(geodesy if path == PINNED else ROOT / path, destination)
+874746	        for version in VERSIONS:
+874747	            folder = root / "atlas/v" / version
+874748	            folder.mkdir()
+874749	            (folder / "index.html").write_text(FIXTURE, encoding="utf-8")
+874750	        (root / "sample-tile.pbf").write_bytes(b"test basemap tile")
+874751	        unavailable = Event()
+874752	        class Handler(SimpleHTTPRequestHandler):
+874753	            def log_message(self, *args):
+874755	            def end_headers(self):
+874756	                # Pages can keep its small HTML loader fresh after the network
+874757	                # goes away. The worker still needs to detect a disconnected origin.
+874758	                entry = self.path.split("?", 1)[0]
+874759	                self.send_header("Cache-Control", "public, max-age=600" if entry.endswith(("/", "/index.html")) else "no-store")
+874760	                super().end_headers()
+874762	                if unavailable.is_set():
+874763	                    self.close_connection = True
+874764	                    self.connection.shutdown(socket.SHUT_RDWR)
+874766	                super().do_GET()
+874767	        with ThreadingHTTPServer(("127.0.0.1", 0), partial(Handler, directory=directory)) as server:
+874768	            thread = Thread(target=server.serve_forever, daemon=True)
+874770	                yield f"http://127.0.0.1:{server.server_port}", unavailable
+874773	def scopes_and_keys(page):
+874774	    return page.evaluate("""async name => {
+874775	      const registrations = await navigator.serviceWorker.getRegistrations();
+874776	      const items = (await caches.keys()).includes(name) ? await (await caches.open(name)).keys() : [];
+874778	        scopes: registrations.map(r => r.scope).sort(),
+874779	        keys: items.map(key => key.url).sort(),
+874780	        local: localStorage.length, session: sessionStorage.length,
+874781	    }""", CACHE)
+874782	def set_pins(page, points):
+874783	    page.evaluate("(pins) => window.pins = pins", [
+874784	        {"id": str(i), "coordinate": at, "ignoredMetadata": PRIVATE_FIX}
+874785	        for i, at in enumerate(points)
+874787	def save(page, pins):
+874788	    set_pins(page, pins)
+874789	    page.get_by_role("button", name="Save plan", exact=True).click()
+874790	    expect(page.get_by_role("status")).to_contain_text("Saved. Reopen", timeout=20000)
+874791	def expect_plan(page, url, expected):
+874792	    response = page.goto(url, wait_until="domcontentloaded", timeout=20000)
+874793	    assert response is not None and response.status == 200
+874794	    expect(page.get_by_role("heading", name="Saved field plan")).to_be_visible()
+874795	    stored = json.loads(page.locator("#saved-plan").text_content())
+874796	    assert stored["coordinates"] == expected
+874797	    assert set(stored) == {"coordinates", "legs", "totalM", "savedAt"}
+874798	    assert PRIVATE_FIX not in page.content()
+874799	    expect(page.locator("#pin")).to_have_text(f"Pin 1 of {len(expected)}")
+874800	    expect(page.locator("#previous")).to_be_disabled()
+874801	    return stored
+874802	def exercise(browser, origin, unavailable):
+874803	    urls = [f"{origin}/atlas/v/{name}/" for name in VERSIONS]
+874804	    keys = [url + "__saved-field-plan__" for url in urls]
+874805	    context = browser.new_context(viewport={"width": 390, "height": 664}, has_touch=True)
+874807	        pages = [context.new_page(), context.new_page()]
+874808	        for page, url in zip(pages, urls):
+874809	            page.goto(url)
+874810	            page.get_by_text("Offline plan", exact=True).click()
+874811	        assert scopes_and_keys(pages[0]) == {"scopes": [], "keys": [], "local": 0, "session": 0}
+874812	        # Upgrading a previously saved version must take over its original scope.
+874813	        legacy_url = f"{origin}/{PREVIOUS_WORKER}"
+874814	        pages[1].evaluate("url => navigator.serviceWorker.register(url, {scope: './'}).then(() => navigator.serviceWorker.ready).then(() => true)", legacy_url)
+874815	        save(pages[0], PLAN_A)
+874816	        save(pages[1], PLAN_B)
+874817	        pages[1].wait_for_function("url => navigator.serviceWorker.controller?.scriptURL === url",
+874818	                                   arg=f"{origin}/{WORKER}")
+874819	        # Ordinary basemap fetches, unread GPS and unrelated metadata never enter the cache.
+874820	        assert pages[0].evaluate("async () => (await fetch('/sample-tile.pbf')).ok")
+874821	        assert scopes_and_keys(pages[0]) == {"scopes": urls, "keys": keys, "local": 0, "session": 0}
+874822	        set_pins(pages[0], [[200, 0], [0, 1]])
+874823	        pages[0].get_by_role("button", name="Save plan", exact=True).click()
+874824	        expect(pages[0].get_by_role("status")).to_contain_text("invalid coordinates")
+874825	        assert scopes_and_keys(pages[0])["keys"] == keys
+874826	        # Drop all origin connections in both engines. Chromium also supports offline
+874827	        # emulation during navigation. The WebKit inspector switch cancels even
+874828	        # navigation handled by a worker returning a constant, before fetch fires.
+874829	        unavailable.set()
+874830	        pages[0].reload(wait_until="domcontentloaded")
+874831	        expect(pages[0].get_by_role("heading", name="Saved field plan")).to_be_visible()
+874832	        fresh = context.new_page()
+874833	        expect_plan(fresh, urls[0], PLAN_A)
+874834	        if browser.browser_type.name == "chromium":
+874835	            context.set_offline(True)
+874836	        plan = expect_plan(fresh, urls[0] + "index.html?field=1", PLAN_A)
+874837	        assert plan["legs"] == [[111, 90], [111, 0]] and plan["totalM"] == 223
+874838	        expect(fresh.locator("#coordinate")).to_have_text("0.00000°, 0.00000°")
+874839	        expect(fresh.locator("#leg")).to_contain_text("111 m · 90° true")
+874840	        fresh.locator("#next").click()
+874841	        expect(fresh.locator("#coordinate")).to_have_text("0.00000°, 0.00100°")
+874842	        expect(fresh.locator("#leg")).to_contain_text("111 m · 0° true")
+874843	        expect(fresh.locator("#leg")).to_have_text("Last planned pin")
+874844	        expect(fresh.locator("#next")).to_be_disabled()
+874845	        fresh.locator("#previous").click()
+874846	        expect(fresh.locator("#pin")).to_have_text("Pin 2 of 3")
+874847	        second = context.new_page()
+874848	        expect_plan(second, urls[1], PLAN_B)
+874849	        second.locator("#forget").click()
+874850	        expect(second.get_by_text("Saved plan removed from this device.")).to_be_visible()
+874851	        assert scopes_and_keys(second)["keys"] == [keys[0]]
+874852	        empty = second.goto(urls[1], wait_until="domcontentloaded")
+874853	        assert empty is not None and empty.status == 503
+874854	        expect(second.locator("body")).to_contain_text("no saved field plan")
+874855	        # When the connection returns, the live page wins even with a saved copy.
+874856	            context.set_offline(False)
+874857	        unavailable.clear()
+874858	        fresh.reload()
+874859	        expect(fresh).to_have_title("Live plan")
+874860	        fresh.get_by_text("Offline plan", exact=True).click()
+874861	        fresh.get_by_role("button", name="Forget saved plan").click()
+874862	        expect(fresh.get_by_role("status")).to_contain_text("removed")
+874863	        assert scopes_and_keys(fresh)["keys"] == []
+874865	        context.close()
+874867	    parser.add_argument("browser", choices=("chromium", "webkit"))
+874868	    parser.add_argument("--executable", help="Optional path to a local browser binary")
+874869	    parser.add_argument("--geodesy", type=Path, default=ROOT / PINNED,
+874870	                        help="Canonical geodesy.mjs from the pinned SatNav release")
+874872	    if not args.geodesy.is_file():
+874873	        parser.error("Pass --geodesy with the pinned SatNav geodesy.mjs or run from the integrated waypoint checkout")
+874874	    with test_site(args.geodesy) as (origin, unavailable), sync_playwright() as playwright:
+874875	        options = {"executable_path": args.executable} if args.executable else {}
+874876	        browser = getattr(playwright, args.browser).launch(**options)
+874878	            exercise(browser, origin, unavailable)
+874879	            print(f"{args.browser}: explicit save, offline reload/new tab, bearings, isolation, invalid edits and forget passed")
+874881	            browser.close()
+874882	import { distanceKm, initialBearingDeg } from '../vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/vendor/grid-distance-maths/src/geodesy.mjs';
+874883	import { MAX_ACCURACY_M } from '../vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/nav/compass.mjs';
+874884	const radians = Math.PI / 180;
+874885	const normalise = degrees => (degrees % 360 + 360) % 360;
+874886	export function formatDegrees(degrees) {
+874887	  return String(Math.round(normalise(degrees)) % 360).padStart(3, '0') + '°';
+874888	// Project the screen's top edge onto the horizontal plane using the W3C
+874889	// intrinsic Z-X'-Y'' rotation. A vertical top edge has no horizontal heading.
+874890	export function deviceHeading(event, screenAngle = 0) {
+874891	  if (!Number.isFinite(screenAngle)) return null;
+874892	  const beta = (Number.isFinite(event.beta) ? event.beta : 0) * radians;
+874893	  const gamma = (Number.isFinite(event.gamma) ? event.gamma : 0) * radians;
+874894	  const angle = screenAngle * radians;
+874895	  const east = Math.cos(gamma) * Math.sin(angle);
+874896	  const north = Math.sin(beta) * Math.sin(gamma) * Math.sin(angle) + Math.cos(beta) * Math.cos(angle);
+874897	  if (Math.hypot(east, north) < 0.15) return null;
+874898	  const screenOffset = Math.atan2(east, north) / radians;
+874899	  if (typeof event.webkitCompassHeading === 'number') {
+874900	    const heading = event.webkitCompassHeading;
+874901	    const accuracy = event.webkitCompassAccuracy;
+874902	    if (!Number.isFinite(heading) || heading < 0 || heading > 360) return null;
+874903	    if (accuracy != null && (!Number.isFinite(accuracy) || accuracy < 0)) return null;
+874904	    // WebKit reports the magnetic bearing of the device's top in portrait.
+874905	    // The portrait edge points backwards if the phone is held upside down.
+874906	    const portraitOffset = Math.cos(beta) < 0 ? 180 : 0;
+874907	    return { degrees: normalise(heading + screenOffset - portraitOffset), reference: 'magnetic' };
+874908	  if (!(event.absolute === true || event.type === 'deviceorientationabsolute')) return null;
+874909	  if (!Number.isFinite(event.alpha) || event.alpha < 0 || event.alpha > 360) return null;
+874910	  return { degrees: normalise(screenOffset - event.alpha), reference: 'sensor' };
+874911	// The V1 source contains the two manually selected endpoints, a measured
+874912	// marker and an accuracy circle generated by the same canonical maths. Read
+874913	// only those published roles; never open another location watch.
+874914	export function compactTargetBearing(features) {
+874915	  if (!Array.isArray(features)) return '';
+874916	  const roles = new Map(features.map(feature => [feature.properties?.role, feature.geometry]));
+874917	  const to = roles.get('destination-point')?.coordinates;
+874918	  const measured = roles.get('measured-gps')?.coordinates;
+874919	  const from = measured ?? roles.get('start-point')?.coordinates;
+874920	  if (!from || !to) return '';
+874921	  const distanceM = 1000 * distanceKm(...from, ...to);
+874922	  const edge = roles.get('gps-accuracy')?.coordinates?.[0]?.[0];
+874923	  const accuracyM = measured && edge ? 1000 * distanceKm(...measured, ...edge) : 0;
+874924	  if (measured && accuracyM > MAX_ACCURACY_M + 0.001) return 'Bearing awaiting an accurate GPS fix';
+874925	  if (measured && distanceM <= accuracyM + 0.001) return 'TO within GPS accuracy';
+874926	  if (distanceM < 0.001) return 'FROM and TO coincide';
+874927	  const deltaLon = normalise(to[0] - from[0]);
+874928	  if (Math.abs(deltaLon - 180) < 1e-9 && Math.abs(to[1] + from[1]) < 1e-9) return 'Bearing undetermined';
+874929	  return (measured ? 'GPS to TO ' : 'FROM to TO ') + formatDegrees(initialBearingDeg(...from, ...to)) + ' true';
+874930	import { geodesicCircle } from '../vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/vendor/grid-distance-maths/src/geodesy.mjs';
+874931	import { compactTargetBearing, deviceHeading, formatDegrees } from './heading.mjs';
+874932	const point = (role, coordinates) => ({ properties: { role }, geometry: { type: 'Point', coordinates } });
+874933	const start = [-1, 51];
+874934	const destination = [-1, 51.005];
+874935	const end = point('destination-point', destination);
+874936	test('calibrated WebKit compass reports magnetic bearings in both orientations', () => {
+874937	  const event = { webkitCompassHeading: 350, webkitCompassAccuracy: 9 };
+874938	  assert.deepEqual(deviceHeading(event), { degrees: 350, reference: 'magnetic' });
+874939	  assert.deepEqual(deviceHeading(event, 90), { degrees: 80, reference: 'magnetic' });
+874940	  assert.equal(deviceHeading({ ...event, webkitCompassAccuracy: -1 }), null);
+874941	  assert.equal(deviceHeading({ ...event, webkitCompassHeading: -1 }), null);
+874942	test('absolute orientation uses the screen top and ignores relative or vertical readings', () => {
+874943	  const event = { absolute: true, alpha: 90, beta: 0, gamma: 0 };
+874944	  assert.equal(deviceHeading(event).degrees, 270);
+874945	  assert.equal(deviceHeading(event, 90).degrees, 0);
+874946	  assert.equal(deviceHeading({ ...event, absolute: false }), null);
+874947	  assert.equal(deviceHeading({ ...event, alpha: null }), null);
+874948	  assert.equal(deviceHeading({ ...event, beta: 90 }), null);
+874949	  assert.equal(formatDegrees(359.9), '000°');
+874950	test('planned and current target bearings identify their origin', () => {
+874951	  assert.equal(compactTargetBearing([]), '');
+874952	  assert.equal(compactTargetBearing([end, point('start-point', start)]), 'FROM to TO 000° true');
+874953	  assert.equal(compactTargetBearing([end, point('measured-gps', start)]), 'GPS to TO 000° true');
+874954	  assert.equal(compactTargetBearing([end, point('measured-gps', destination)]), 'TO within GPS accuracy');
+874955	  assert.equal(compactTargetBearing([end, point('start-point', destination)]), 'FROM and TO coincide');
+874956	  assert.equal(compactTargetBearing([point('start-point', [0, 1]), point('destination-point', [180, -1])]), 'Bearing undetermined');
+874957	test('the existing measured accuracy ring controls bearing availability', () => {
+874958	  const measured = point('measured-gps', start);
+874959	  function radius(metres) {
+874960	    return { properties: { role: 'gps-accuracy' }, geometry: { type: 'Polygon', coordinates: [geodesicCircle(...start, metres / 1000, 64)] } };
+874961	  assert.equal(compactTargetBearing([end, measured, radius(30)]), 'GPS to TO 000° true');
+874962	  assert.equal(compactTargetBearing([end, measured, radius(31)]), 'Bearing awaiting an accurate GPS fix');
+874963	  assert.equal(compactTargetBearing([point('destination-point', [-1, 51.00002]), measured, radius(10)]), 'TO within GPS accuracy');
+874964	"""Touch acceptance against the combined V4 GridAtlas map and Bristol footpath data."""
+874965	SITE = os.environ.get('LINE_TEST_URL', 'http://127.0.0.1:8873/atlas/v/satnav-layout-202611281330/')
+874966	def features(page, count):
+874967	    return page.wait_for_function("""count => {
+874968	      const data = window.__GRIDATLAS_V9_MAP__?.getSource('satnav-bristol-footpaths')?.serialize()?.data;
+874969	      return data?.features?.length === count ? data.features : null;
+874970	    }""", arg=count, timeout=20000).json_value()
+874971	def tap_endpoint(page, field, coordinates):
+874972	    page.locator('#satnav-' + field).tap()
+874973	    point = page.evaluate("""coordinates => {
+874975	      map.easeTo({center: coordinates, zoom: 17, duration: 0, offset: [.32 * box.width, .18 * box.height]});
+874976	      const target = map.project(coordinates);
+874977	      const x = Math.round(box.left + target.x), y = Math.round(box.top + target.y);
+874978	      return {x, y, onMap: document.elementFromPoint(x, y) === canvas};
+874979	    }""", coordinates)
+874980	    assert point['onMap'], point
+874981	    page.touchscreen.tap(point['x'], point['y'])
+874982	    context = browser.new_context(viewport={'width': width, 'height': height}, is_mobile=True, has_touch=True)
+874983	        panel = page.locator('#satnav-bristol')
+874984	        summary = panel.locator('summary')
+874985	        summary.wait_for(state='visible', timeout=60000)
+874986	        summary.tap()
+874987	        result = panel.get_by_role('status')
+874988	        example = panel.get_by_role('button', name='Show example')
+874989	        page.route('**/bristol-footpaths.geojson', lambda request: request.fulfill(status=503), times=1)
+874990	        example.tap()
+874991	        expect(result).to_contain_text('could not be loaded')
+874992	        expect(result).to_contain_text('578 m')
+874993	        expect(result).to_contain_text('Current access is unverified')
+874994	        shown = features(page, 12)
+874995	        paths = {f['properties']['ROUTE_CODE']: f['geometry']['coordinates']
+874996	                 for f in shown if 'ROUTE_CODE' in f['properties']}
+874997	        assert len(paths) == 11
+874998	        expect(panel.locator('.footpath-brief')).to_be_visible()
+874999	        expect(panel.locator('.footpath-brief')).to_have_text('Example · BCC/21 · 578 m · access unverified')
+875000	        features(page, 12)
+875001	        panel.get_by_role('button', name='Route FROM to TO').tap()
+875002	        expect(result).to_contain_text('Select FROM and TO')
+875003	        features(page, 11)
+875004	        tap_endpoint(page, 'from', paths['BCC/21/10'][0])
+875005	        tap_endpoint(page, 'to', paths['BCC/21/30'][-1])
+875006	        expect(result).to_contain_text('FROM to TO · BCC/21')
+875007	        drawn = features(page, 12)
+875008	        route = next(f for f in drawn if f['properties'].get('role') == 'mapped-footpath')
+875009	        assert len(route['geometry']['coordinates']) > 10
+875010	        tap_endpoint(page, 'to', paths['BCC/38/30'][-1])
+875011	        expect(panel.locator('.footpath-brief')).to_have_text('Coverage only · no mapped route')
+875012	        expect(result).to_contain_text('No mapped connection')
+875013	        west, north = paths['BCC/21/10'][0]
+875014	        tap_endpoint(page, 'from', [west - .004, north])
+875015	        expect(result).to_contain_text('Route unavailable')
+875016	        panel.get_by_role('button', name='Clear footpaths').tap()
+875017	        features(page, 0)
+875018	        expect(result).to_have_text('')
+875019	        print(f'{label} {width}×{height} passed Bristol example, pins, source retry, coverage, disconnection and clear')
+875020	    with sync_playwright() as pw:
+875021	            options = {'args': ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader']} if engine == 'chromium' else {}
+875022	            browser = getattr(pw, engine).launch(**options)
+875023	                for dimensions in [(390, 664), (664, 390)]:
+875024	                    check_browser(browser, engine, *dimensions)
+875025	import {createBristolFootpathRouter} from '../pedestrian/mapped-footpaths.mjs';
+875026	const bundleUrl = new URL('../pedestrian/bristol-footpaths.geojson', import.meta.url);
+875027	const sourceId = 'satnav-bristol-footpaths';
+875028	const coverageLayer = sourceId + '-coverage';
+875029	const routeLayer = sourceId + '-route';
+875030	const empty = {type: 'FeatureCollection', features: []};
+875031	const unavailable = {
+875032	  'invalid-point': 'Select FROM and TO on the highlighted footpaths.',
+875033	  'outside-coverage': 'Route unavailable. Select both pins within 12 m of a highlighted Bristol footpath.',
+875034	  'no-mapped-connection': 'Route unavailable. No mapped connection joins these pins in this extract.',
+875035	  'ambiguous-tap': 'Route unavailable. Select a point away from a crossing or overlapping paths.',
+875036	  'same-position': 'Both pins select the same place on the footpath.',
+875037	  'excluded-section': 'Route unavailable. A section is excluded.',
+875038	export function installBristolFootpaths({map, container, maths, getEndpoints}) {
+875039	  style.textContent = `#satnav-bristol{border-radius:6px;background:#081820ed;color:#e4f7f7}
+875040	    #satnav-bristol summary{padding:8px;min-height:40px;box-sizing:border-box;cursor:pointer}
+875041	    #satnav-bristol .footpath-brief{display:block;font-size:11px;color:#c9edce}
+875042	    #satnav-bristol[open] .footpath-brief,#satnav-bristol .footpath-brief[hidden]{display:none}
+875043	    #satnav-bristol p,#satnav-bristol small{display:block;margin:0;padding:3px 7px 7px}
+875044	    #satnav-bristol a{color:#8bf7f7}#satnav-bristol button{margin:2px 0 2px 4px}`;
+875045	  const details = document.createElement('details');
+875046	  details.id = 'satnav-bristol';
+875047	  details.innerHTML = `<summary>Bristol footpaths<span class="footpath-brief" aria-live="polite" hidden></span></summary>
+875048	    <p>Coverage is limited to council paths BCC/21, BCC/25 and BCC/38. Check signs and current restrictions before walking.</p>
+875049	    <button type="button" data-bristol="example">Show example</button>
+875050	    <button type="button" data-bristol="pins">Route FROM to TO</button>
+875051	    <button type="button" data-bristol="clear" hidden>Clear footpaths</button>
+875052	    <p role="status" class="footpath-result"></p>
+875053	    <small>Contains public sector information from <a href="https://www.arcgis.com/home/item.html?id=3716eccf257a423f939a2bf6da435c5c" target="_blank" rel="noopener noreferrer">Bristol City Council</a> licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener noreferrer">Open Government Licence v3.0</a>.</small>`;
+875054	  container.append(style, details);
+875055	  const message = details.querySelector('[role="status"]');
+875056	  const brief = details.querySelector('.footpath-brief');
+875057	  const clear = details.querySelector('[data-bristol="clear"]');
+875058	  let bundle, calculate, example, loading;
+875059	  let mode = null, lastPins = null, displayed = empty, paintedSource, paintedData;
+875060	  let revision = 0, painting = false;
+875062	    if (painting || (!mode && !paintedSource)) return;
+875063	    if (!map.getLayer('l-sat') && !map.isStyleLoaded()) return;
+875064	    painting = true;
+875065	      if (!map.getSource(sourceId)) map.addSource(sourceId, {type: 'geojson', data: displayed});
+875066	      const source = map.getSource(sourceId);
+875067	      const marker = map.getStyle().layers.find(layer => layer.type === 'circle' && layer.id.includes('satnav'))?.id;
+875068	      if (!map.getLayer(coverageLayer)) {
+875069	        map.addLayer({id: coverageLayer, source: sourceId, type: 'line',
+875070	          filter: ['has', 'ROUTE_CODE'], paint: {'line-color': '#e7d4ff', 'line-width': 4, 'line-dasharray': [2, 1]}}, marker);
+875071	      if (!map.getLayer(routeLayer)) {
+875072	        map.addLayer({id: routeLayer, source: sourceId, type: 'line',
+875073	          filter: ['==', ['get', 'role'], 'mapped-footpath'],
+875074	          paint: {'line-color': '#93f16d', 'line-width': 5}}, marker);
+875075	      if (source !== paintedSource || displayed !== paintedData) source.setData(displayed);
+875076	      paintedSource = source;
+875077	      paintedData = displayed;
+875078	      painting = false;
+875079	  function showResult(result) {
+875080	    const features = [...bundle.features];
+875081	    if (result.status === 'mapped') {
+875082	      features.push({type: 'Feature', properties: {role: 'mapped-footpath'}, geometry: result.geometry});
+875083	      const prefix = mode === 'example' ? 'Example' : 'FROM to TO';
+875084	      message.textContent = `${prefix} · ${result.route} · ${Math.round(result.distanceM)} m on the mapped path. Current access is unverified.`;
+875085	      brief.textContent = `${prefix} · ${result.route} · ${Math.round(result.distanceM)} m · access unverified`;
+875086	      if (Math.max(result.fromOffsetM, result.toOffsetM) >= 0.5) {
+875087	        message.textContent += ` Pins are ${Math.round(result.fromOffsetM)} m and ${Math.round(result.toOffsetM)} m from the path.`;
+875088	      message.textContent = unavailable[result.reason] || 'A mapped pedestrian route is unavailable.';
+875089	      brief.textContent = 'Coverage only · no mapped route';
+875090	    brief.hidden = false;
+875091	    displayed = {type: 'FeatureCollection', features};
+875093	    if (mode !== 'pins' || !calculate) return;
+875094	    const pins = getEndpoints() || [];
+875095	    const key = JSON.stringify(pins);
+875096	    if (key === lastPins) return;
+875097	    lastPins = key;
+875098	    showResult(calculate(pins[0], pins[1]));
+875100	    const response = await fetch(bundleUrl);
+875101	    if (!response.ok) throw new Error('Footpaths unavailable');
+875103	    const route = createBristolFootpathRouter(data, maths);
+875104	    const points = code => data.features.find(f => f.properties.ROUTE_CODE === code).geometry.coordinates;
+875105	    const sample = route(points('BCC/21/10')[0], points('BCC/21/30').at(-1));
+875106	    if (sample.status !== 'mapped') throw new Error('Footpath example unavailable');
+875107	    bundle = data;
+875108	    calculate = route;
+875109	    example = sample;
+875110	  async function select(next) {
+875111	    const selected = ++revision;
+875112	    mode = next;
+875113	    lastPins = null;
+875114	    clear.hidden = false;
+875115	    if (!calculate) {
+875116	      message.textContent = 'Loading Bristol footpaths…';
+875117	        loading ??= load().finally(() => { loading = null; });
+875118	        await loading;
+875119	        if (selected === revision) message.textContent = 'Bristol footpaths could not be loaded. Try again when connected.';
+875121	    if (selected !== revision) return;
+875122	    if (mode === 'pins') {
+875124	    showResult(example);
+875125	    const points = bundle.features.flatMap(feature => feature.geometry.coordinates);
+875126	    const lngs = points.map(p => p[0]), lats = points.map(p => p[1]);
+875127	    map.fitBounds([[Math.min(...lngs), Math.min(...lats)], [Math.max(...lngs), Math.max(...lats)]],
+875128	      {padding: 35, maxZoom: 17, duration: 0});
+875129	  function hide() {
+875130	    revision++;
+875131	    mode = null;
+875132	    displayed = empty;
+875133	    clear.hidden = true;
+875134	    message.textContent = '';
+875135	    brief.hidden = true;
+875136	    brief.textContent = '';
+875137	  details.querySelector('[data-bristol="example"]').onclick = () => select('example');
+875138	  details.querySelector('[data-bristol="pins"]').onclick = () => select('pins');
+875139	  clear.onclick = hide;
+875140	  details.addEventListener('toggle', () => { if (!details.open && loading) hide(); });
+875141	  map.on('style.load', paint);
+875142	  map.on('idle', paint);
+875143	  return {refresh, destroy() {
+875144	    map.off('style.load', paint);
+875145	    map.off('idle', paint);
+875146	    if (map.getLayer(routeLayer)) map.removeLayer(routeLayer);
+875147	    if (map.getLayer(coverageLayer)) map.removeLayer(coverageLayer);
+875148	    if (map.getSource(sourceId)) map.removeSource(sourceId);
+875149	    details.remove();
+875150	    style.remove();
+875151	  }};
+875152	// The Bristol extract has section IDs and shapes but no cross-path junction IDs.
+875153	const COUNCIL_LAYER = 'https://maps2.bristol.gov.uk/server2/rest/services/ext/ll_transport/MapServer/0';
+875154	const SNAP_M = 12;
+875155	const same = (a, b) => a[0] === b[0] && a[1] === b[1];
+875156	const valid = p => Array.isArray(p) && p.length === 2 && p.every(Number.isFinite)
+875157	  && Math.abs(p[0]) <= 180 && Math.abs(p[1]) <= 90;
+875158	const unavailable = reason => ({ status: 'unavailable', reason });
+875159	function readSections(collection) {
+875160	  if (collection?.type !== 'FeatureCollection' || collection.source?.url !== COUNCIL_LAYER
+875161	      || !Array.isArray(collection.features) || collection.features.length > 2000) {
+875162	    throw new Error('Invalid Bristol footpath source');
+875163	  const routes = new Map();
+875165	  let pointCount = 0;
+875166	  for (const feature of collection.features) {
+875167	    const props = feature?.properties;
+875168	    if (props?.STATUS !== 'FP' || feature.geometry?.type !== 'LineString') continue;
+875169	    const match = /^(BCC\/[0-9A-Z]+)\/(\d+)$/.exec(props.ROUTE_CODE);
+875171	    const [, route, digits] = match;
+875172	    const sequence = Number(digits);
+875173	    const key = route + '/' + sequence;
+875174	    if (seen.has(key)) throw new Error('Duplicate footpath section');
+875176	    const points = feature.geometry.coordinates;
+875177	    pointCount += points?.length || 0;
+875178	    if (pointCount > 20000 || !Array.isArray(points) || points.length < 2 || !points.every(valid)) {
+875179	      throw new Error('Invalid footpath geometry');
+875180	    if (!routes.has(route)) routes.set(route, []);
+875181	    routes.get(route).push({ route, code: props.ROUTE_CODE, sequence, points: points.map(p => [...p]) });
+875182	  return routes;
+875183	function consecutive(a, b) {
+875184	  return a && b && b.sequence === a.sequence + 10;
+875185	function chainsFor(routes, maths) {
+875186	  const chains = [];
+875187	  for (const sections of routes.values()) {
+875188	    sections.sort((a, b) => a.sequence - b.sequence);
+875189	    let chain, last;
+875190	    for (const [i, section] of sections.entries()) {
+875191	      let points = section.points;
+875192	      const first = points[0], end = points.at(-1);
+875193	      if (consecutive(sections[i - 1], section) && (same(last, first) || same(last, end))) {
+875194	        if (same(last, end)) points = [...points].reverse();
+875195	        chain = { route: section.route, segments: [], lengthM: 0 };
+875196	        chains.push(chain);
+875197	        const next = sections[i + 1];
+875198	        if (consecutive(section, next)
+875199	            && (same(first, next.points[0]) || same(first, next.points.at(-1)))) {
+875200	          points = [...points].reverse();
+875201	      for (let j = 1; j < points.length; j++) {
+875202	        const a = points[j - 1], b = points[j];
+875203	        if (same(a, b)) continue;
+875204	        const lengthM = maths.distanceKm(...a, ...b) * 1000;
+875205	        if (!Number.isFinite(lengthM) || lengthM <= 0 || lengthM > 1000) throw new Error('Unsupported footpath segment');
+875206	        chain.segments.push({ a, b, first: j === 1, last: j === points.length - 1,
+875207	          code: section.code, startM: chain.lengthM, lengthM });
+875208	        chain.lengthM += lengthM;
+875209	      last = points.at(-1);
+875210	  return chains;
+875211	function locate(point, chains, maths) {
+875212	  if (!valid(point)) return unavailable('invalid-point');
+875214	  for (const chain of chains) {
+875215	    for (const seg of chain.segments) {
+875216	      const hit = maths.distanceToSegmentKm(...point, ...seg.a, ...seg.b);
+875217	      const offsetM = hit.km * 1000;
+875218	      if (offsetM <= SNAP_M) {
+875219	        let junction = null;
+875220	        if (seg.first && hit.t === 0) junction = seg.a;
+875221	        if (seg.last && hit.t === 1) junction = seg.b;
+875222	        hits.push({ chain, offsetM, point: junction ?? hit.foot, junction, atM: seg.startM + hit.t * seg.lengthM });
+875223	  hits.sort((a, b) => a.offsetM - b.offsetM);
+875224	  const best = hits[0];
+875225	  if (!best) return unavailable('outside-coverage');
+875226	  const positions = new Map();
+875227	  for (const h of hits) {
+875228	    if (h.offsetM > best.offsetM + 1) break;
+875229	    const prior = positions.get(h.chain);
+875230	    if (prior && Math.abs(h.atM - prior.atM) > 3) return unavailable('ambiguous-tap');
+875231	    if (!prior) positions.set(h.chain, h);
+875232	  // A tap on a shared section endpoint can belong to either recorded path.
+875233	  // Intersecting or closely parallel shapes elsewhere provide no junction evidence.
+875234	  if (positions.size > 1 && [...positions.values()].some(h =>
+875235	    !best.junction || !h.junction || !same(h.junction, best.junction))) return unavailable('ambiguous-tap');
+875236	  return { positions };
+875237	// The caller supplies the pinned Ventus distanceKm/distanceToSegmentKm functions.
+875238	// Pins select positions on the mapped line. The measured GPS fix stays independent.
+875239	export function createBristolFootpathRouter(collection, maths) {
+875240	  const chains = chainsFor(readSections(collection), maths);
+875241	  return function route(from, to, excludedSections = []) {
+875242	    if (!Array.isArray(excludedSections) || !excludedSections.every(x => typeof x === 'string')) {
+875243	      return unavailable('invalid-closures');
+875244	    const blocked = new Set(excludedSections);
+875245	    const fromHits = locate(from, chains, maths);
+875246	    if (fromHits.status) return fromHits;
+875247	    const toHits = locate(to, chains, maths);
+875248	    if (toHits.status) return toHits;
+875249	    const shared = [...fromHits.positions.keys()].filter(chain => toHits.positions.has(chain));
+875250	    if (!shared.length) return unavailable('no-mapped-connection');
+875251	    if (shared.length > 1) return unavailable('ambiguous-tap');
+875252	    const start = fromHits.positions.get(shared[0]), finish = toHits.positions.get(shared[0]);
+875253	    const reverse = finish.atM < start.atM;
+875254	    const [lo, hi] = reverse ? [finish, start] : [start, finish];
+875255	    if (hi.atM - lo.atM < 0.01) return unavailable('same-position');
+875256	    const coordinates = [[...lo.point]];
+875257	    const sectionCodes = [];
+875258	    for (const seg of lo.chain.segments) {
+875259	      const endM = seg.startM + seg.lengthM;
+875260	      if (endM <= lo.atM || seg.startM >= hi.atM) continue;
+875261	      if (blocked.has(seg.code)) return unavailable('excluded-section');
+875262	      if (sectionCodes.at(-1) !== seg.code) sectionCodes.push(seg.code);
+875263	      if (endM < hi.atM) coordinates.push([...seg.b]);
+875264	    coordinates.push([...hi.point]);
+875265	    if (reverse) {
+875266	      coordinates.reverse();
+875267	      sectionCodes.reverse();
+875268	      status: 'mapped',
+875269	      route: start.chain.route,
+875270	      sectionCodes,
+875271	      geometry: { type: 'LineString', coordinates },
+875272	      distanceM: hi.atM - lo.atM,
+875273	      fromOffsetM: start.offsetM,
+875274	      toOffsetM: finish.offsetM,
+875275	      currentAccess: 'unverified',
+875276	      source: COUNCIL_LAYER,
+875279	import { createBristolFootpathRouter } from './mapped-footpaths.mjs';
+875280	const revision = '8e91b07d8312acca5bcaef43e839f06a3b1d642a';
+875281	const upstream = 'https://raw.githubusercontent.com/Ventusltd/grid-distance-maths/' + revision + '/src/geodesy.mjs';
+875282	const bytes = process.env.SATNAV_GEODESY_FILE
+875283	  ? await readFile(process.env.SATNAV_GEODESY_FILE)
+875284	  : Buffer.from(await (await fetch(upstream)).arrayBuffer());
+875285	const blob = createHash('sha1').update('blob ' + bytes.length + '\0').update(bytes).digest('hex');
+875286	assert.equal(blob, '5a0320ca6db05273fae14f786b20223b088bc60b');
+875287	const maths = await import('data:text/javascript;base64,' + bytes.toString('base64'));
+875288	const bundle = JSON.parse(await readFile(new URL('bristol-footpaths.geojson', import.meta.url)));
+875289	const route = createBristolFootpathRouter(bundle, maths);
+875290	const source = code => bundle.features.find(f => f.properties.ROUTE_CODE === code).geometry.coordinates;
+875291	const endpoints = (first, last) => [source(first)[0], source(last).at(-1)];
+875292	const route21 = endpoints('BCC/21/10', 'BCC/21/30');
+875293	const route25 = endpoints('BCC/25/10', 'BCC/25/50');
+875294	const route38 = endpoints('BCC/38/10', 'BCC/38/30');
+875295	const section = (code, coords, status = 'FP') => ({ type: 'Feature',
+875296	  properties: { ROUTE_CODE: code, STATUS: status }, geometry: { type: 'LineString', coordinates: coords } });
+875297	const synthetic = features => createBristolFootpathRouter({ ...bundle, features }, maths);
+875298	for (const [id, points, expectedM, count] of [
+875299	  ['BCC/21', route21, 578.2, 3], ['BCC/25', route25, 1276.4, 5], ['BCC/38', route38, 342.0, 3],
+875301	  test(id + ' follows the mapped geometry in both directions', () => {
+875302	    const forward = route(...points), backward = route(points[1], points[0]);
+875303	    assert.equal(forward.status, 'mapped');
+875304	    assert.equal(forward.route, id);
+875305	    assert.equal(forward.currentAccess, 'unverified');
+875306	    assert.ok(Math.abs(forward.distanceM - expectedM) < 2);
+875307	    assert.equal(forward.sectionCodes.length, count);
+875308	    assert.deepEqual(backward.sectionCodes, [...forward.sectionCodes].reverse());
+875309	    assert.deepEqual(backward.geometry.coordinates, [...forward.geometry.coordinates].reverse());
+875310	    assert.deepEqual(forward.geometry.coordinates[0], points[0]);
+875311	    assert.deepEqual(forward.geometry.coordinates.at(-1), points[1]);
+875312	    const sum = forward.geometry.coordinates.slice(1).reduce((total, b, i) =>
+875313	      total + maths.distanceKm(...forward.geometry.coordinates[i], ...b) * 1000, 0);
+875314	    assert.ok(Math.abs(sum - forward.distanceM) < 0.01);
+875315	    assert.ok(forward.distanceM > maths.distanceKm(...points[0], ...points[1]) * 1000 + 2);
+875316	test('clipping within an original segment excludes off-path taps from geometry', () => {
+875317	  const [a, b] = source('BCC/21/10');
+875318	  const interp = t => a.map((v, i) => v + t * (b[i] - v));
+875319	  const from = interp(0.3), to = interp(0.7);
+875320	  from[1] += 0.00002;
+875321	  const before = [...from];
+875322	  const answer = route(from, to);
+875323	  assert.equal(answer.status, 'mapped');
+875324	  assert.ok(answer.fromOffsetM > 0 && answer.fromOffsetM < 3);
+875325	  assert.notDeepEqual(answer.geometry.coordinates[0], from);
+875326	  assert.equal(answer.geometry.coordinates.length, 2);
+875327	  assert.deepEqual(from, before);
+875328	test('coverage, separate routes and identical selections have explicit outcomes', () => {
+875329	  assert.equal(route([0, 0], route21[0]).reason, 'outside-coverage');
+875330	  assert.equal(route([NaN, 52], route21[0]).reason, 'invalid-point');
+875331	  assert.equal(route(route21[0], route38[1]).reason, 'no-mapped-connection');
+875332	  assert.equal(route(route21[0], route21[0]).reason, 'same-position');
+875333	test('supplied closure blocks only journeys which use that section', () => {
+875334	  assert.equal(route(...route21, ['BCC/21/20']).reason, 'excluded-section');
+875335	  assert.equal(route(...route21, ['BCC/25/30']).status, 'mapped');
+875336	  assert.equal(route(...route21, null).reason, 'invalid-closures');
+875337	  const coords = source('BCC/21/10');
+875338	  assert.equal(route(coords[0], coords.at(-1), ['BCC/21/20']).status, 'mapped');
+875339	const a = [-2.63,51.50], b = [-2.629,51.50], c = [-2.628,51.50], d = [-2.627,51.50];
+875340	test('unknown access and missing section prevent traversing the gap', () => {
+875341	  const go = synthetic([section('BCC/X/10',[a,b]),section('BCC/X/20',[b,c],'FPS'),section('BCC/X/30',[c,d])]);
+875342	  assert.equal(go(a,d).reason, 'no-mapped-connection');
+875343	test('sections with a geographic gap cannot be traversed', () => {
+875344	  const go = synthetic([section('BCC/X/10',[a,b]),section('BCC/X/20',[c,d])]);
+875345	test('an interior line crossing cannot create a mapped pedestrian junction', () => {
+875346	  const p=[-2.6285,51.50], south=[p[0],p[1]-.001], north=[p[0],p[1]+.001];
+875347	  const go=synthetic([section('BCC/X/10',[a,d]),section('BCC/Y/10',[south,north])]);
+875348	  assert.equal(go(p,north).reason,'ambiguous-tap');
+875349	  assert.equal(go(a,north).reason,'no-mapped-connection');
+875350	test('source order and feature orientation do not set the walking direction', () => {
+875351	  const go=synthetic([section('BCC/X/20',[b,c]),section('BCC/X/10',[b,a])]);
+875352	  assert.deepEqual(go(a,c).geometry.coordinates,[a,b,c]);
+875353	test('snapshot validation and output do not corrupt input or future routes', () => {
+875354	  assert.throws(() => createBristolFootpathRouter({...bundle, source:{url:'unknown'}},maths));
+875355	  assert.throws(() => synthetic([section('BCC/X/10',[a,b]),section('BCC/X/10',[c,d])]));
+875356	  assert.throws(() => synthetic([section('BCC/X/10',[a,[Infinity,51.50]])]));
+875357	  const first=route(...route21);
+875358	  first.geometry.coordinates[1][0]=0;
+875359	  assert.notEqual(route(...route21).geometry.coordinates[1][0],0);
+875360	// SV05: Pure local field-perimeter adapter; no GPS, routing or access authority.
+875361	// Source: atlas/parts/202609060254-ventus-corev8engine-polyzone-grabbable.js
+875362	// blob bd3287c17a42bf0bf08b1b75f1d023a5d53795ea. Inject canonical distanceKm.
+875363	// Local simple rings only, <=1000 vertices, latitudes within ±85°, no antimeridian.
+875364	export function buildPerimeter(vertices, maths) {
+875365	  const fail = code => { throw new Error(code); };
+875366	  if (!Array.isArray(vertices) || vertices.length < 3 || vertices.length > 1001) fail("INVALID_VERTEX_COUNT");
+875367	  const valid = p => Array.isArray(p) && p.length === 2 && p.every(Number.isFinite) && Math.abs(p[0]) <= 180 && Math.abs(p[1]) <= 85;
+875368	  if (!vertices.every(valid)) fail("INVALID_COORDINATE");
+875369	  if (typeof maths?.distanceKm !== "function") fail("MISSING_DISTANCE_MATHS");
+875370	  const same = (a,b) => a[0] === b[0] && a[1] === b[1];
+875371	  const pts = vertices.map(p => p.slice());
+875372	  if (same(pts[0],pts.at(-1))) pts.pop();
+875373	  if (pts.length < 3 || pts.length > 1000) fail("INVALID_VERTEX_COUNT");
+875374	  if (new Set(pts.map(p => p.join(","))).size !== pts.length) fail("DUPLICATE_VERTEX");
+875375	  const lons = pts.map(p => p[0]);
+875376	  if (Math.max(...lons)-Math.min(...lons) >= 180) fail("UNSUPPORTED_LONGITUDE_SPAN");
+875377	  const cross = (a,b,c) => (b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]);
+875378	  const on = (a,b,c) => Math.min(a[0],b[0])<=c[0] && c[0]<=Math.max(a[0],b[0]) && Math.min(a[1],b[1])<=c[1] && c[1]<=Math.max(a[1],b[1]);
+875379	  const hit = (a,b,c,d) => {
+875380	    const x=cross(a,b,c), y=cross(a,b,d), z=cross(c,d,a), w=cross(c,d,b);
+875381	    return (x===0&&on(a,b,c))||(y===0&&on(a,b,d))||(z===0&&on(c,d,a))||(w===0&&on(c,d,b))||(Math.sign(x)*Math.sign(y)<0&&Math.sign(z)*Math.sign(w)<0);
+875382	  const n=pts.length;
+875383	  for(let i=0;i<n;i++){
+875384	    const a=pts[(i+n-1)%n],b=pts[i],c=pts[(i+1)%n];
+875385	    if(cross(a,b,c)===0 && ((a[0]-b[0])*(c[0]-b[0])+(a[1]-b[1])*(c[1]-b[1])>0)) fail("BACKTRACKING_EDGE");
+875386	  for(let i=0;i<n;i++)for(let j=i+2;j<n;j++){
+875387	    if(i===0&&j===n-1) continue;
+875388	    if(hit(pts[i],pts[(i+1)%n],pts[j],pts[(j+1)%n])) fail("SELF_INTERSECTION");
+875389	  // Adapted from GridAtlas polyzone _zoneDrawCalcArea: spherical area,
+875390	  // same 6378.137 km radius, subtract constant terms to reduce cancellation.
+875391	  const rad=Math.PI/180, R=6378.137, sin0=Math.sin(pts[0][1]*rad);
+875392	  let sum=0, perimeterM=0, exceedsFollowerSegmentLimit=false;
+875393	    const a=pts[i],b=pts[(i+1)%n];
+875394	    const km=maths.distanceKm(...a,...b);
+875395	    if(!Number.isFinite(km)||km<=0) fail("INVALID_EDGE_DISTANCE");
+875396	    perimeterM+=km*1000;
+875397	    if(km>1) exceedsFollowerSegmentLimit=true;
+875398	    sum+=(b[0]-a[0])*rad*((Math.sin(a[1]*rad)-sin0)+(Math.sin(b[1]*rad)-sin0));
+875399	  const areaM2=Math.abs(sum)*R*R*500000;
+875400	  if(!Number.isFinite(areaM2)||areaM2<=0) fail("DEGENERATE_POLYGON");
+875401	  const closed=()=>[...pts.map(p=>p.slice()),pts[0].slice()];
+875402	  return {perimeterM,areaM2,areaHa:areaM2/10000,polygon:{type:"Polygon",coordinates:[closed()]},plannedWalk:{type:"LineString",coordinates:closed()},exceedsFollowerSegmentLimit,approximate:true,plannedOnly:true};
+875403	import {buildPerimeter} from './perimeter.mjs';
+875404	function runTests(build) {
+875405	  const rad=Math.PI/180,R=6378.137;
+875406	  const maths={distanceKm(a,b,c,d){const h=Math.sin((d-b)*rad/2)**2+Math.cos(b*rad)*Math.cos(d*rad)*Math.sin((c-a)*rad/2)**2;return 2*R*Math.asin(Math.sqrt(Math.min(1,h)));}};
+875407	  const p=[[0,0],[0.001,0],[0.001,0.001],[0,0.001]], original=JSON.stringify(p);
+875408	  let passed=0;
+875409	  const check=(v,m)=>{if(!v)throw Error(m);passed++;};
+875410	  const rejects=(v,code)=>{let got;try{build(v,maths)}catch(e){got=e.message;}check(got===code,`expected ${code}, got ${got}`);};
+875411	  const a=build(p,maths),b=build([...p,p[0]],maths),c=build([...p].reverse(),maths);
+875412	  check(a.plannedWalk.coordinates.length===5,"closure count");
+875413	  check(JSON.stringify(a.plannedWalk.coordinates[0])===JSON.stringify(a.plannedWalk.coordinates.at(-1)),"return to start");
+875414	  check(Math.abs(a.perimeterM-445.278)<0.01,"known equatorial perimeter");
+875415	  check(Math.abs(a.areaM2-12392.029)<0.1,"known equatorial area");
+875416	  check(a.areaM2===b.areaM2&&a.perimeterM===b.perimeterM,"normalise existing closure");
+875417	  check(Math.abs(a.areaM2-c.areaM2)<1e-6,"orientation independent area");
+875418	  check(JSON.stringify(p)===original,"input immutable");
+875419	  a.polygon.coordinates[0][0][0]=50;
+875420	  check(a.plannedWalk.coordinates[0][0]===0&&p[0][0]===0,"outputs independent");
+875421	  check(!a.exceedsFollowerSegmentLimit&&a.plannedOnly&&a.approximate,"planned semantics");
+875422	  check(build([[0,0],[0.02,0],[0.02,0.02],[0,0.02]],maths).exceedsFollowerSegmentLimit,"long leg flag");
+875423	  rejects([[0,0],[1,1],[0,1],[1,0]],"SELF_INTERSECTION");
+875424	  rejects([[0,0],[1,0],[0,0],[0,1]],"DUPLICATE_VERTEX");
+875425	  rejects([[0,0],[1,0],[0.5,0],[0,1]],"BACKTRACKING_EDGE");
+875426	  rejects([[179,0],[-179,0],[-179,1]],"UNSUPPORTED_LONGITUDE_SPAN");
+875427	  rejects([[0,0],[1,0],[1,90]],"INVALID_COORDINATE");
+875428	  rejects([[0,0],[1,0]],"INVALID_VERTEX_COUNT");
+875429	  rejects([[0,0],[1,0],[2,0]],"BACKTRACKING_EDGE");
+875430	  return passed;
+875431	console.log(`${runTests(buildPerimeter)} perimeter assertions passed`);
+875432	"""Test the actual survey controls and local download using simulated device fixes."""
+875433	GPS_SPY = runpy.run_path(str(Path(__file__).resolve().parents[1] / 'compact-browser.py'))['GPS_SPY']
+875434	SITE = os.environ.get('SURVEY_TEST_URL', 'http://127.0.0.1:8873/atlas/v/satnav-survey-202611281318/')
+875435	def check(browser, label, width, height):
+875436	    context = browser.new_context(viewport={'width': width, 'height': height}, is_mobile=True,
+875437	                                  has_touch=True, accept_downloads=True)
+875438	        page.goto(SITE, wait_until='domcontentloaded', timeout=60000)
+875439	        scope = page.locator('#satnav-survey')
+875440	        expect(page.locator('#satnav-from')).to_be_enabled(timeout=60000)
+875441	        expect(scope.locator('summary')).to_be_visible(timeout=15000)
+875442	        scope.locator('summary').tap()
+875443	        expect(scope.get_by_role('button', name='Record track')).to_be_disabled()
+875444	        assert page.evaluate('window.__lineGpsTest.records.starts') == []
+875445	        page.evaluate('window.__lineGpsTest.emit([0, 51], 6)')
+875446	        page.evaluate("""() => document.querySelector('#satnav-compact').satnavSurvey.replacePlan(
+875447	            [[0,51], [.001,51], [.001,51.001]])""")
+875448	        scope.get_by_role('button', name='Close perimeter').tap()
+875449	        expect(scope.locator('[data-plan]')).to_contain_text('Planned perimeter')
+875450	        scope.get_by_role('button', name='Record track').tap()
+875451	        page.evaluate('window.__lineGpsTest.emit([0,51], 4)')
+875452	        expect(scope.locator('[data-track]')).to_contain_text('1 fix')
+875453	        page.evaluate('window.__lineGpsTest.emit([0.0001,51], 5)')
+875454	        expect(scope.locator('[data-track]')).to_contain_text('2 fixes')
+875455	        scope.get_by_role('button', name='Pause track').tap()
+875456	        page.evaluate('window.__lineGpsTest.emit([.5,51], 5)')
+875457	        scope.get_by_role('button', name='Resume track').tap()
+875458	        page.evaluate('window.__lineGpsTest.emit([.001,51], 6)')
+875459	        expect(scope.locator('[data-track]')).to_contain_text('3 fixes')
+875460	        page.evaluate('window.__lineGpsTest.emit([.8,51], 75)')
+875461	        page.evaluate('window.__lineGpsTest.emit([.0011,51], 9)')
+875462	        expect(scope.locator('[data-track]')).to_contain_text('4 fixes')
+875463	        expect(scope.locator('[data-track]')).to_contain_text('Stopped')
+875464	        assert page.evaluate('window.__lineGpsTest.records') == {'starts': [1], 'stops': [1]}
+875465	        with page.expect_download(timeout=10000) as event:
+875466	            scope.get_by_role('button', name='Export GeoJSON').tap()
+875467	        download = event.value
+875468	        assert download.suggested_filename.endswith('.geojson')
+875469	        data = json.loads(Path(download.path()).read_text())
+875470	        roles = [f['properties']['satnavRole'] for f in data['features']]
+875471	        assert roles.count('waypoint') == 3 and roles.count('perimeter') == 1
+875472	        assert roles.count('walked-track') == 1 and roles.count('walked-fix') == 2
+875473	        measured = next(f for f in data['features'] if f['properties']['satnavRole'] == 'walked-track')
+875474	        assert measured['geometry']['coordinates'] == [[0,51],[.0001,51]]
+875475	        assert measured['properties']['accuracyM'] == [4,5]
+875476	        assert measured['properties']['timestampMs'][1] > measured['properties']['timestampMs'][0]
+875477	        page.wait_for_function("""() => window.__GRIDATLAS_V9_MAP__.getSource('satnav-field-survey')
+875478	            ?.serialize().data.features.filter(f => f.properties.satnavRole === 'walked-fix').length === 2""")
+875479	        scope.get_by_role('button', name='Open perimeter').tap()
+875480	        expect(scope.locator('[data-plan]')).to_be_empty()
+875481	        # The follower bounds lateral deviation on long legs. Ordered compass guidance still returns to FROM.
+875482	        long_ring = [[0, 51], [.02, 51], [.02, 51.001]]
+875483	        guidance = page.locator('#satnav-guide')
+875484	        page.evaluate('at => window.__lineGpsTest.emit(at, 3)', long_ring[0])
+875485	        page.evaluate("pins => document.querySelector('#satnav-compact').satnavSurvey.replacePlan(pins)", long_ring)
+875486	        expect(scope.locator('[data-plan]')).to_contain_text('Deviation unavailable on legs over 1 km')
+875487	        for point, expected_target in zip(long_ring, ['Pin 2', 'Pin 3', 'Return to FROM']):
+875488	            page.evaluate('at => window.__lineGpsTest.emit(at, 3)', point)
+875489	            expect(guidance).to_contain_text(expected_target)
+875490	        expect(guidance).to_contain_text('true')
+875491	        expect(guidance).to_contain_text('remaining')
+875492	        expect(guidance).to_have_text('Arrived at the final pin')
+875493	        print(f'{label} {width}×{height} · perimeter, watch, pause, gaps, actual GeoJSON download passed', flush=True)
+875494	        for engine in os.environ.get('SURVEY_BROWSERS', 'chromium,webkit').split(','):
+875497	                options['args'] = ['--enable-webgl', '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader']
+875498	                if os.environ.get('CHROMIUM_PATH'):
+875499	                    options['executable_path'] = os.environ['CHROMIUM_PATH']
+875500	                for dimensions in [(390,664), (664,390)]:
+875501	                    check(browser, engine, *dimensions)
+875502	// Bridge the two Ventus GeoJSON encodings without promoting measured fixes to design.
+875503	import { fromGisSnapshot, normaliseGeoJSON } from '../interchange/geojson.mjs';
+875504	const MAX_COORDINATES = 20000;
+875505	const roles = new Set(['waypoint', 'planned-route', 'perimeter', 'walked-track', 'walked-fix']);
+875506	const defaultRole = { Point: 'waypoint', LineString: 'planned-route', Polygon: 'perimeter' };
+875507	export const GIS_TYPES = {
+875508	  export_cable: ['LineString', 'Export cable'],
+875509	  '33kv_radial': ['LineString', '33 kV radial'],
+875510	  export_cable_pin: ['Point', 'Cable pin'],
+875511	  poi: ['Point', 'Grid connection'],
+875512	  private_sub: ['Point', 'Customer substation'],
+875513	  string_substation: ['Point', 'String substation'],
+875514	  central_inverter: ['Point', 'Central inverter'],
+875515	  bess_compound: ['Point', 'BESS compound'],
+875516	  array_boundary: ['Polygon', 'Array boundary'],
+875517	  skid_footprint: ['Polygon', 'Skid footprint'],
+875518	  central_footprint: ['Polygon', 'Central inverter footprint'],
+875519	  bess_footprint: ['Polygon', 'BESS footprint'],
+875520	export const RADIAL_NAMES = {
+875521	  collector_trunk: '33 kV collector trunk',
+875522	  block_branch: '33 kV block branch',
+875523	const geographicReferences = new Set([
+875524	  'EPSG:4326', 'OGC:CRS84', 'urn:ogc:def:crs:OGC:1.3:CRS84', 'urn:ogc:def:crs:EPSG::4326',
+875526	function featuresOf(data) {
+875527	  if (data?.type === 'FeatureCollection') return data.features;
+875528	  if (data?.type === 'Feature') return [data];
+875529	  if (Object.hasOwn(defaultRole, data?.type)) return [{type: 'Feature', geometry: data}];
+875530	  throw new Error('Expected a GeoJSON point, line, polygon or feature collection');
+875531	function sampleProperty(properties, key, legacyKey) {
+875532	  if (properties[key] !== undefined && properties[legacyKey] !== undefined &&
+875533	      properties[key] !== properties[legacyKey]) {
+875534	    throw new Error('Conflicting measured fix metadata');
+875535	  const value = properties[key] === undefined ? properties[legacyKey] : properties[key];
+875536	  if (value !== undefined && value !== null && (!Number.isFinite(value) || value < 0)) {
+875537	    throw new Error('Invalid measured fix metadata');
+875539	function countCoordinates(feature) {
+875540	  const geometry = feature.geometry;
+875541	  if (geometry.type === 'Point') return 1;
+875542	  if (geometry.type === 'Polygon') return geometry.coordinates[0].length;
+875543	  return geometry.coordinates.length;
+875544	function normaliseFeature(feature) {
+875545	  if (feature?.type !== 'Feature' || !feature.geometry) throw new Error('Invalid GeoJSON feature');
+875546	  const properties = feature.properties ?? {};
+875547	  if (typeof properties !== 'object' || Array.isArray(properties)) throw new Error('Invalid feature properties');
+875548	  const gisType = Object.hasOwn(GIS_TYPES, properties.type) ? properties.type : null;
+875549	  if (gisType && GIS_TYPES[gisType][0] !== feature.geometry.type) throw new Error('GIS feature type and geometry disagree');
+875550	  const electricalRole = gisType === '33kv_radial' && Object.hasOwn(RADIAL_NAMES, properties.role);
+875551	  const navigationRole = electricalRole ? undefined : properties.role;
+875552	  const role = properties.satnavRole ?? navigationRole ?? defaultRole[feature.geometry.type];
+875553	  if (!roles.has(role)) throw new Error('Unsupported feature role or geometry');
+875554	  if (properties.satnavRole != null && navigationRole != null && properties.satnavRole !== navigationRole) {
+875555	    throw new Error('Conflicting planned and measured feature roles');
+875556	  // The existing validator handles bounds, 2D coordinates, ring closure and track arrays.
+875557	  // A single received fix is still measured even when it has no adjacent line segment.
+875558	  const baseRole = role === 'walked-fix' ? 'waypoint' : role;
+875559	  const [result] = normaliseGeoJSON({
+875560	    ...feature,
+875561	    properties: {...properties, satnavRole: baseRole},
+875562	  }).features;
+875563	  if (Number.isFinite(feature.id)) result.id = feature.id;
+875564	  result.properties.satnavRole = role;
+875565	  if (gisType && !['walked-fix', 'walked-track'].includes(role)) {
+875566	    result.properties.type = gisType;
+875567	    const radial = electricalRole ? properties.role : properties.gisRole;
+875568	    if (gisType === '33kv_radial' && Object.hasOwn(RADIAL_NAMES, radial)) result.properties.gisRole = radial;
+875569	    if (!result.properties.name && ['poi', 'private_sub'].includes(gisType) && typeof properties.selected_substation_name === 'string') {
+875570	      result.properties.name = properties.selected_substation_name.trim().slice(0, 200);
+875571	  if (properties.gisReferenceOnly === true) result.properties.gisReferenceOnly = true;
+875572	  if (role === 'walked-fix') {
+875573	    const timestamp = sampleProperty(properties, 'timestampMs', 'timestamp');
+875574	    const accuracy = sampleProperty(properties, 'accuracyM', 'accuracy');
+875575	    if (timestamp !== undefined) result.properties.timestampMs = timestamp;
+875576	    if (accuracy !== undefined) result.properties.accuracyM = accuracy;
+875577	  if ((role === 'walked-fix' || role === 'waypoint') && properties.order !== undefined) {
+875578	    if (!Number.isSafeInteger(properties.order) || properties.order < 0) throw new Error('Invalid point order');
+875579	    result.properties.order = properties.order;
+875580	function validatePointOrder(features, role) {
+875581	  const points = features.filter(feature => feature.properties.satnavRole === role);
+875582	  if (!points.some(feature => feature.properties.order !== undefined)) return;
+875583	  const ordered = [...points].sort((a, b) => a.properties.order - b.properties.order);
+875584	  if (ordered.some((feature, index) => feature.properties.order !== index)) throw new Error('Invalid point order');
+875585	    let previous = -Infinity;
+875586	    for (const feature of ordered) {
+875587	      const time = feature.properties.timestampMs;
+875588	      if (time == null) continue;
+875589	      if (time < previous) throw new Error('Measured fix times are out of order');
+875590	      previous = time;
+875591	  for (let i = 0; i < features.length; i++) {
+875592	    if (features[i].properties.satnavRole === role) features[i] = ordered[index++];
+875593	function validateMeasuredOrder(features) {
+875594	  if (!features.some(feature => feature.properties.satnavRole === 'walked-track')) {
+875595	    validatePointOrder(features, 'walked-fix');
+875597	  // The first V3 exporter counted all samples; its successor counted isolated fixes.
+875598	  // Both encodings retain segment order in the FeatureCollection.
+875599	  let sampleIndex = 0;
+875600	  let singletonIndex = 0;
+875601	  let globalOrder = true;
+875602	  let singletonOrder = true;
+875603	  for (const {geometry, properties} of features) {
+875604	    if (properties.satnavRole === 'walked-track') sampleIndex += geometry.coordinates.length;
+875605	    if (properties.satnavRole !== 'walked-fix') continue;
+875606	    if (properties.order !== undefined) {
+875607	      globalOrder = globalOrder && properties.order === sampleIndex;
+875608	      singletonOrder = singletonOrder && properties.order === singletonIndex;
+875609	      if (!globalOrder && !singletonOrder) throw new Error('Invalid measured sample order');
+875610	    sampleIndex++;
+875611	    singletonIndex++;
+875612	export function readSurveyLayout(input) {
+875613	  const data = typeof input === 'string' ? JSON.parse(input) : input;
+875614	  if (data?.schema === 'ventus.gis-route.v1') return fromGisSnapshot(data);
+875615	  if (data?.crs != null && !geographicReferences.has(data.crs?.properties?.name)) {
+875616	    throw new Error('Reproject the layout to WGS84 longitude and latitude before importing');
+875617	  const features = featuresOf(data);
+875618	  // SV02 pins and SV06 recorded fixes have independent limits. The V3 exporter
+875619	  // can include both, the planned line repeating the pins, and a closed perimeter.
+875620	  if (!Array.isArray(features) || features.length > 4 * MAX_COORDINATES) throw new Error('GeoJSON feature limit exceeded');
+875623	  const result = features.map(feature => {
+875624	    const clean = normaliseFeature(feature);
+875625	    const role = clean.properties.satnavRole;
+875626	    const group = role === 'walked-fix' ? 'walked-track' : role;
+875627	    const count = (counts.get(group) ?? 0) + countCoordinates(clean);
+875628	    if (count > MAX_COORDINATES) throw new Error('GeoJSON limit is 20,000 coordinates per layer');
+875629	    counts.set(group, count);
+875630	    if (clean.id !== undefined && ids.has(clean.id)) throw new Error('Duplicate GeoJSON feature ID');
+875631	    if (clean.id !== undefined) ids.add(clean.id);
+875632	    return clean;
+875633	  validatePointOrder(result, 'waypoint');
+875634	  validateMeasuredOrder(result);
+875635	  return {type: 'FeatureCollection', features: result};
+875636	// Only explicitly planned geometry can replace the route in the map editor.
+875637	export function editableCoordinates(feature) {
+875638	  const clean = normaliseFeature(feature);
+875639	  if (clean.properties.gisReferenceOnly) return null;
+875640	  switch (clean.properties.satnavRole) {
+875641	    case 'waypoint': return [clean.geometry.coordinates];
+875642	    case 'planned-route': return clean.geometry.coordinates;
+875643	    case 'perimeter': return clean.geometry.coordinates[0].slice(0, -1);
+875645	import {editableCoordinates, readSurveyLayout} from './interchange.mjs';
+875646	const a = [-0.1, 51.50], b = [-0.11, 51.51], c = [-0.10, 51.51];
+875647	const feature = (type, coordinates, properties = {}) => ({type: 'Feature', geometry: {type, coordinates}, properties});
+875648	const collection = (...features) => ({type: 'FeatureCollection', features});
+875649	const legacyFix = (point, order, timestamp) => feature('Point', point, {role: 'walked-fix', accuracy: 3, timestamp, order});
+875650	test('legacy GPS fix roundtrips as a single measured sample, separate from editable pins', () => {
+875651	  const data = {...collection(legacyFix(a, 0, 10500), feature('Point', b, {role: 'waypoint', order: 0})), schema:'ventus.satnav.geojson.v1'};
+875652	  const parsed = readSurveyLayout(data);
+875653	  assert.deepEqual(parsed.features[0].properties, {satnavRole:'walked-fix', accuracyM:3, timestampMs:10500, order:0});
+875654	  assert.equal(editableCoordinates(parsed.features[0]), null);
+875655	  assert.deepEqual(editableCoordinates(parsed.features[1]), [b]);
+875656	  assert.deepEqual(readSurveyLayout(JSON.stringify(parsed)), parsed);
+875657	test('canonical recorded lines and singleton fixes remain separate across a recording break', () => {
+875658	    feature('LineString', [a,b], {satnavRole:'planned-route'}),
+875659	    feature('LineString', [b,c], {satnavRole:'walked-track', accuracyM:[2,5], timestampMs:[27000,28000]}),
+875660	    feature('Point', a, {satnavRole:'walked-fix', accuracyM:7, timestampMs:45000}),
+875661	  const actual = readSurveyLayout(JSON.stringify(data));
+875662	  assert.deepEqual(actual, data);
+875663	  assert.deepEqual(actual.features.map(editableCoordinates), [[a,b], null, null]);
+875664	test('singleton track with unknown sample metadata keeps it absent or explicitly null', () => {
+875665	  const data=collection(feature('Point',a,{satnavRole:'walked-fix', timestampMs:null}));
+875666	  assert.deepEqual(readSurveyLayout(data),data);
+875667	test('editing accepts only line, perimeter and waypoint roles, preserving a separate source', () => {
+875668	  const polygon = feature('Polygon', [[a,b,c,a]], {role:'perimeter', name:'Site perimeter'});
+875669	  const vertices = editableCoordinates(polygon);
+875670	  assert.deepEqual(vertices,[a,b,c]);
+875671	  vertices[0][0]=0;
+875672	  assert.deepEqual(polygon.geometry.coordinates,[[a,b,c,a]]);
+875673	  assert.equal(editableCoordinates(feature('LineString',[a,b],{role:'walked-track'})),null);
+875674	  assert.deepEqual(editableCoordinates(feature('LineString',[a,b])),[a,b]);
+875675	test('legacy explicit order controls pin sequence and measured time sequence', () => {
+875676	  const ordered = readSurveyLayout(collection(
+875677	    legacyFix(c,1,20000), feature('Point',b,{role:'waypoint',order:1}),
+875678	    legacyFix(b,0,10000), feature('Point',a,{role:'waypoint',order:0}),
+875680	  assert.deepEqual(ordered.features.map(f=>f.geometry.coordinates), [b,a,c,b]);
+875681	  assert.throws(()=>readSurveyLayout(collection(legacyFix(a,0,200),legacyFix(b,1,100))),/time/);
+875682	  assert.throws(()=>readSurveyLayout(collection(legacyFix(a,0,100),legacyFix(b,0,200))),/order/);
+875683	test('ambiguous role and metadata are rejected without interpreting measurements as designs', () => {
+875684	  assert.throws(()=>readSurveyLayout(feature('Point',a,{role:'walked-fix',satnavRole:'waypoint'})),/Conflicting/);
+875685	  assert.throws(()=>readSurveyLayout(feature('LineString',[a,b],{role:'walked-fix'})),/ROLE/);
+875686	  assert.throws(()=>readSurveyLayout(feature('Point',a,{role:'unrecognised'})),/Unsupported/);
+875687	  assert.throws(()=>readSurveyLayout(feature('Point',a,{role:'walked-fix',timestamp:100,timestampMs:200})),/Conflicting/);
+875688	  assert.throws(()=>readSurveyLayout(feature('Point',a,{role:'walked-fix',accuracy:-1})),/metadata/);
+875689	test('read-only committed GIS SLD routes import without financial metadata', () => {
+875690	  const geometry={type:'LineString',coordinates:[a,b]};
+875691	  const snapshot={schema:'ventus.gis-route.v1',status:'available',committed:true,pins:[],route:{geometry},originalLengthKm:0.4};
+875692	  const parsed = readSurveyLayout(snapshot);
+875693	  assert.deepEqual(editableCoordinates(parsed.features[0]),[a,b]);
+875694	  assert.equal(parsed.features[0].properties.originalLengthKm,undefined);
+875695	  assert.throws(()=>readSurveyLayout({...snapshot,status:'editing'}),/UNAVAILABLE/);
+875696	test('cross-feature cap, geographic coordinates, ring and duplicate IDs are validated', () => {
+875697	  const first=feature('Point',a), second=feature('Point',b);
+875698	  const long=feature('LineString',Array.from({length:20000},()=>a));
+875699	  assert.throws(()=>readSurveyLayout(collection(long,feature('LineString',[a,b]))),/20,000/);
+875700	  assert.throws(()=>readSurveyLayout(collection({...first,id:1},{...second,id:1})),/Duplicate/);
+875701	  assert.throws(()=>readSurveyLayout({...collection(first),crs:{properties:{name:'EPSG:27700'}}}),/WGS84/);
+875702	  assert.throws(()=>readSurveyLayout(feature('Point',[40,91])),/WGS84/);
+875703	  assert.throws(()=>readSurveyLayout(feature('Polygon',[[a,b,c,b]])),/CLOSED/);
+875704	test('V3 singleton order counts the preceding samples in retained track segments', () => {
+875705	  const line = feature('LineString',[a,b],{satnavRole:'walked-track',role:'walked-track',timestampMs:[10,20],accuracyM:[3,4]});
+875706	  const point = feature('Point', c, {satnavRole:'walked-fix',role:'walked-fix',timestamp:30,timestampMs:30,accuracy:2,accuracyM:2,order:2});
+875707	  const result=readSurveyLayout(collection(line,point));
+875708	  assert.equal(result.features[1].properties.order,2);
+875709	  assert.deepEqual(result.features.map(editableCoordinates),[null,null]);
+875710	  assert.deepEqual(readSurveyLayout(JSON.stringify(result)),result);
+875711	  const successorFile=collection(line,{...point,properties:{...point.properties,order:0}});
+875712	  assert.equal(readSurveyLayout(successorFile).features[1].properties.order,0);
+875713	  assert.throws(()=>readSurveyLayout(collection(line,{...point,properties:{...point.properties,order:1}})),/order/);
+875714	test('a full field recording can be imported together with its independent design', () => {
+875715	  const points=Array.from({length:20000},(_,i)=>[a[0]-i/100000000,a[1]]);
+875716	  const pins=points.map((p,i)=>feature('Point',p,{role:'waypoint',order:i}));
+875717	  const design=feature('LineString',points,{role:'planned-route'});
+875718	  const trace=feature('LineString',points,{satnavRole:'walked-track'});
+875719	  const combined=readSurveyLayout(collection(...pins,design,trace));
+875720	  assert.equal(combined.features.length,20002);
+875721	  assert.equal(editableCoordinates(combined.features.at(-1)),null);
+875722	  assert.throws(()=>readSurveyLayout(collection(trace,legacyFix(a,0,45000))),/20,000/);
+875723	import { normaliseGeoJSON } from '../interchange/geojson.mjs';
+875724	import { buildPerimeter } from '../perimeter/perimeter.mjs';
+875725	import { createTrackRecorder } from '../track/recorder.mjs';
+875726	const pointLimit = 20_000;
+875727	const maxGapMs = 10_000;
+875728	function feature(id, role, geometry, properties = {}) {
+875729	  return { type: 'Feature', id, geometry, properties: { satnavRole: role, ...properties } };
+875730	function trackFeature(segment, index) {
+875731	  const id = 'measured-' + (index + 1);
+875732	  const coordinate = fix => [fix.longitude, fix.latitude];
+875733	  if (segment.length === 1) {
+875734	    const [fix] = segment;
+875735	    return feature(id, 'walked-fix', { type: 'Point', coordinates: coordinate(fix) }, {
+875736	      accuracyM: fix.accuracyM, timestampMs: fix.timestampMs,
+875737	  return feature(id, 'walked-track', { type: 'LineString', coordinates: segment.map(coordinate) }, {
+875738	    accuracyM: segment.map(fix => fix.accuracyM),
+875739	    timestampMs: segment.map(fix => fix.timestampMs),
+875740	export function createFieldSurvey({ fixQuality, distanceKm }) {
+875741	  let recorder = null;
+875742	  let status = 'idle';
+875743	  let distanceM = 0;
+875744	  let previousFix = null;
+875745	  let lastTimestamp = -Infinity;
+875746	  const finishedSegments = [];
+875747	  let perimeter = null;
+875749	    if (recorder || pointCount >= pointLimit) return false;
+875750	    recorder = createTrackRecorder({ fixQuality, maxGapMs, maxPoints: pointLimit - pointCount });
+875751	    recorder.start();
+875752	    status = 'recording';
+875753	    previousFix = null;
+875754	  function pause() {
+875755	    if (!recorder?.pause()) return false;
+875756	    status = 'paused';
+875757	    if (!recorder?.resume()) return false;
+875758	  function stop() {
+875759	    if (!recorder) return false;
+875760	    recorder.stop();
+875761	    finishedSegments.push(...recorder.snapshot().segments);
+875763	    status = 'stopped';
+875764	  function ingest(fix, now = Date.now()) {
+875765	    if (status !== 'recording') return false;
+875766	    // A resumed watch may redeliver its last fix after the previous recording stopped.
+875767	    if (Number.isFinite(fix?.timestampMs) && fix.timestampMs <= lastTimestamp && fixQuality(fix, now) === 'usable') return false;
+875768	    const result = recorder.ingest(fix, now);
+875769	    if (!result.accepted) {
+875770	      if (result.reason !== 'nonmonotonic') previousFix = null;
+875772	    if (previousFix && fix.timestampMs - previousFix.timestampMs <= maxGapMs) {
+875773	      distanceM += distanceKm(previousFix.longitude, previousFix.latitude, fix.longitude, fix.latitude) * 1000;
+875774	    previousFix = { longitude: fix.longitude, latitude: fix.latitude, timestampMs: fix.timestampMs };
+875775	    lastTimestamp = fix.timestampMs;
+875776	    pointCount++;
+875777	    if (pointCount === pointLimit) stop();
+875778	  function close(pins) {
+875779	    const candidate = buildPerimeter(pins.map(pin => pin.coordinate), { distanceKm });
+875780	    perimeter = candidate;
+875781	    return perimeter;
+875782	  function reopen() {
+875783	    perimeter = null;
+875784	  function measuredFeatures() {
+875785	    const active = recorder ? recorder.snapshot().segments : [];
+875786	    return finishedSegments.concat(active).map(trackFeature);
+875787	  function mapData() {
+875788	    const features = measuredFeatures();
+875789	    if (perimeter) features.push(feature('boundary', 'perimeter', perimeter.polygon));
+875791	  function exportData(pins) {
+875792	    const features = pins.map(pin => feature('pin-' + pin.id, 'waypoint', { type: 'Point', coordinates: pin.coordinate }));
+875793	    if (pins.length >= 2) {
+875794	      const line = perimeter?.plannedWalk ?? { type: 'LineString', coordinates: pins.map(pin => pin.coordinate) };
+875795	      features.push(feature('design-line', 'planned-route', line));
+875796	    features.push(...mapData().features);
+875797	    // Each form has its own 20k capacity. A full recording can coexist with a full plan.
+875798	    // The interchange adapter validates known roles. Its single-fix extension retains
+875799	    // the measured role and recorder-validated metadata on genuinely isolated points.
+875800	    const checked = features.map(f => f.properties.satnavRole === 'walked-fix' ? f : normaliseGeoJSON(f).features[0]);
+875801	    return { type: 'FeatureCollection', features: checked };
+875803	    start, pause, resume, stop, ingest, close, reopen, mapData, exportData,
+875804	    get status() { return status; },
+875805	    get pointCount() { return pointCount; },
+875806	    get distanceM() { return distanceM; },
+875807	    get full() { return pointCount === pointLimit; },
+875808	    get perimeter() { return perimeter; },
+875809	import { distanceKm } from '../vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/vendor/grid-distance-maths/src/geodesy.mjs';
+875810	import { fixQuality } from '../vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/nav/compass.mjs';
+875811	import { createFieldSurvey } from './model.mjs';
+875812	const create = () => createFieldSurvey({ fixQuality, distanceKm });
+875813	const fix = (longitude, timestampMs, accuracyM = 4) => ({ longitude, latitude: 51, timestampMs, accuracyM });
+875814	const pins = [[0,51], [0.001,51], [0.001,51.001]].map((coordinate, id) => ({ id, coordinate }));
+875815	const get = (data, role) => data.features.filter(f => f.properties.satnavRole === role);
+875816	test('a planned boundary closes once, produces measured units and reopens without changing the design pins', () => {
+875817	  const survey = create();
+875818	  const polygon = survey.close(pins);
+875819	  assert.equal(polygon.polygon.coordinates[0].length, 4);
+875820	  assert.ok(polygon.perimeterM > 300 && polygon.perimeterM < 325);
+875821	  assert.ok(polygon.areaM2 > 3800 && polygon.areaM2 < 4000);
+875822	  assert.equal(polygon.exceedsFollowerSegmentLimit, false);
+875823	  const data = survey.exportData(pins);
+875824	  assert.equal(get(data, 'waypoint').length, 3);
+875825	  assert.deepEqual(get(data, 'perimeter')[0].geometry.coordinates[0], get(data, 'planned-route')[0].geometry.coordinates);
+875826	  survey.reopen();
+875827	  const open = survey.exportData(pins);
+875828	  assert.equal(get(open, 'perimeter').length, 0);
+875829	  assert.equal(get(open, 'planned-route')[0].geometry.coordinates.length, 3);
+875830	  assert.equal(survey.pointCount, 0);
+875831	test('paused, poor, lost, stale and interrupted recordings preserve every genuine segment and its metadata', () => {
+875832	  assert.equal(survey.ingest(fix(0,900), 900), false);
+875833	  survey.start();
+875834	  survey.ingest(fix(0,1000), 1000);
+875835	  survey.ingest(fix(0.001,1500,7), 1500);
+875836	  survey.pause();
+875837	  assert.equal(survey.ingest(fix(0.002,2000), 2000), false);
+875838	  survey.resume();
+875839	  survey.ingest(fix(0.5,2500), 2500);
+875840	  assert.equal(survey.ingest(fix(0.51,3000,31), 3000), false);
+875841	  survey.ingest(fix(0.52,3500), 3500);
+875842	  assert.equal(survey.ingest(null, 3700), false);
+875843	  survey.ingest(fix(0.53,4000), 4000);
+875844	  assert.equal(survey.ingest(fix(0.54,4500), 17000), false);
+875845	  survey.ingest(fix(0.55,17500), 17500);
+875846	  survey.stop();
+875847	  assert.equal(survey.ingest(fix(0.56,18000), 18000), false);
+875848	  assert.equal(survey.ingest(fix(0.55,17500), 18000), false);
+875849	  survey.ingest(fix(0.57,18500), 18500);
+875850	  survey.ingest(fix(0.58,30000), 30000);
+875851	  const data = survey.exportData([]);
+875852	  assert.equal(survey.pointCount, 8);
+875853	  assert.equal(get(data, 'walked-track').length, 1);
+875854	  assert.equal(get(data, 'walked-fix').length, 6);
+875855	  assert.deepEqual(get(data, 'walked-track')[0].properties.timestampMs, [1000, 1500]);
+875856	  assert.deepEqual(get(data, 'walked-track')[0].properties.accuracyM, [4, 7]);
+875857	  assert.equal(get(data, 'walked-fix')[0].properties.timestampMs, 2500);
+875858	  assert.equal(get(data, 'walked-fix')[0].properties.accuracyM, 4);
+875859	  assert.equal(survey.distanceM, distanceKm(0, 51, 0.001, 51) * 1000);
+875860	  assert.equal(get(data, 'waypoint').length, 0);
+875861	test('invalid rings do not change pins and long boundary legs are identified', () => {
+875862	  assert.throws(() => survey.close(pins.slice(0, 2)), /INVALID_VERTEX_COUNT/);
+875863	  assert.throws(() => survey.close([pins[0], pins[1], pins[0]]), /INVALID_VERTEX_COUNT/);
+875864	  const long = survey.close([pins[0], pins[1], { id: 7, coordinate: [0.02, 51.01] }]);
+875865	  assert.equal(long.exceedsFollowerSegmentLimit, true);
+875866	test('20,000 accepted fixes remain exportable with a plan and repeated starts keep the previous data', () => {
+875867	  for (let session = 0; session < 2; session++) {
+875868	    survey.start();
+875869	    for (let i = 0; i < 10_000; i++) {
+875870	      const t = 1 + i + session * 10_000;
+875871	      survey.ingest(fix(i / 1_000_000, t), t);
+875872	    survey.stop();
+875873	  assert.equal(survey.full, true);
+875874	  assert.equal(survey.start(), false);
+875875	  assert.deepEqual(get(data, 'walked-track').map(f => f.geometry.coordinates.length), [10_000, 10_000]);
+875876	// Session-only measured GPS recorder; inject pinned compass.fixQuality.
+875877	// No browser GPS watch, storage, upload, interpolation or access inference.
+875878	// Pause, rejected quality and signal gaps create separate segments.
+875879	export function createTrackRecorder({fixQuality,maxGapMs=10000,maxPoints=20000}={}){
+875880	  if(typeof fixQuality!=="function"||!Number.isFinite(maxGapMs)||maxGapMs<=0||!Number.isSafeInteger(maxPoints)||maxPoints<1)throw new TypeError("INVALID_TRACK_CONFIG");
+875881	  let status="idle",segments=[],count=0,lastTimestamp=null,split=true,rejected=0;
+875882	  const snapshot=()=>({schema:"ventus.satnav-track.v1",status,pointCount:count,rejected,segments:segments.map(s=>s.map(p=>({...p}))),kind:"measured_gps",accessStatus:"unverified"});
+875883	  function start(){if(status!=="idle")return false;status="recording";return true;}
+875884	  function pause(){if(status!=="recording")return false;status="paused";split=true;return true;}
+875885	  function resume(){if(status!=="paused")return false;status="recording";split=true;return true;}
+875886	  function stop(){if(!["recording","paused"].includes(status))return false;status="stopped";return true;}
+875887	  function ingest(fix,now=Date.now()){
+875888	    if(status!=="recording")return {accepted:false,reason:status};
+875889	    if(count>=maxPoints){stop();return {accepted:false,reason:"capacity"};}
+875890	    const quality=fixQuality(fix,now);
+875891	    if(quality!=="usable"){rejected++;split=true;return {accepted:false,reason:quality};}
+875892	    const {longitude,latitude,accuracyM,timestampMs}=fix;
+875893	    if(![longitude,latitude,accuracyM,timestampMs,now].every(Number.isFinite)||Math.abs(longitude)>180||Math.abs(latitude)>90||accuracyM<0||timestampMs>now){rejected++;split=true;return {accepted:false,reason:"invalid"};}
+875894	    if(lastTimestamp!==null&&timestampMs<=lastTimestamp){rejected++;return {accepted:false,reason:"nonmonotonic"};}
+875895	    if(split||lastTimestamp===null||timestampMs-lastTimestamp>maxGapMs)segments.push([]);
+875896	    segments[segments.length-1].push({longitude,latitude,accuracyM,timestampMs});count++;lastTimestamp=timestampMs;split=false;
+875897	    if(count===maxPoints)stop();
+875898	    return {accepted:true,reason:"usable"};
+875899	  return Object.freeze({start,pause,resume,stop,ingest,snapshot});
+875900	import {createTrackRecorder} from './recorder.mjs';
+875901	function runTests(createTrackRecorder,assert){
+875902	  const fixQuality=(f,n)=>!f?"missing":!Number.isFinite(f.longitude)?"invalid":n-f.timestampMs<0||n-f.timestampMs>10000?"stale":f.accuracyM>30?"poor":"usable";
+875903	  const fix=(t,accuracyM=5,longitude=-0.3)=>({longitude,latitude:51.5,accuracyM,timestampMs:t});
+875904	    ["explicit opt-in",()=>{const r=createTrackRecorder({fixQuality});assert(!r.ingest(fix(1),1).accepted);assert(r.start());assert(r.ingest(fix(2),2).accepted);assert(r.snapshot().pointCount===1)}],
+875905	    ["pause/resume gap",()=>{const r=createTrackRecorder({fixQuality});r.start();r.ingest(fix(1),1);r.pause();assert(!r.ingest(fix(2),2).accepted);r.resume();r.ingest(fix(3),3);assert(r.snapshot().segments.length===2)}],
+875906	    ["poor and stale fixes split",()=>{const r=createTrackRecorder({fixQuality});r.start();r.ingest(fix(1),1);assert(r.ingest(fix(2,31),2).reason==="poor");assert(r.ingest(fix(3),20000).reason==="stale");r.ingest(fix(4),4);assert(r.snapshot().segments.length===2);assert(r.snapshot().rejected===2)}],
+875907	    ["missing and invalid fixes",()=>{const r=createTrackRecorder({fixQuality});r.start();assert(!r.ingest(null,1).accepted);assert(!r.ingest(fix(2,5,181),2).accepted);assert(r.snapshot().pointCount===0)}],
+875908	    ["signal gap",()=>{const r=createTrackRecorder({fixQuality});r.start();r.ingest(fix(1),1);r.ingest(fix(10002),10002);assert(r.snapshot().segments.length===2)}],
+875909	    ["duplicate or out-of-order",()=>{const r=createTrackRecorder({fixQuality});r.start();r.ingest(fix(2),2);assert(!r.ingest(fix(2),2).accepted);assert(!r.ingest(fix(1),2).accepted);assert(r.snapshot().pointCount===1)}],
+875910	    ["stop rejects later callbacks",()=>{const r=createTrackRecorder({fixQuality});r.start();r.ingest(fix(1),1);r.stop();assert(!r.ingest(fix(2),2).accepted);assert(!r.resume());assert(!r.start());assert(r.snapshot().status==="stopped")}],
+875911	    ["immutable snapshot boundary and exact measured coordinates",()=>{const r=createTrackRecorder({fixQuality});r.start();const f=fix(1);r.ingest(f,1);f.longitude=0;const s=r.snapshot();s.segments[0][0].longitude=1;assert(r.snapshot().segments[0][0].longitude===-0.3)}],
+875912	    ["capacity bound",()=>{const r=createTrackRecorder({fixQuality,maxPoints:2});r.start();r.ingest(fix(1),1);r.ingest(fix(2),2);assert(r.snapshot().status==="stopped");assert(!r.ingest(fix(3),3).accepted);assert(r.snapshot().pointCount===2)}],
+875913	    ["independent recorder sessions",()=>{const a=createTrackRecorder({fixQuality}),b=createTrackRecorder({fixQuality});a.start();a.ingest(fix(1),1);assert(b.snapshot().pointCount===0)}]
+875914	  for(const [name,test] of tests){try{test()}catch(e){throw Error(name+": "+e.message)}}
+875915	  return tests.map(([name])=>name);
+875916	console.log(runTests(createTrackRecorder,assert).length+' tests passed');
+875917	// Local, fixed council extracts. No endpoint or GPS fix is sent to a provider.
+875918	import { createBristolFootpathRouter, createMappedFootpathRouter } from './mapped-footpaths.mjs';
+875919	const SURREY_PAGE = 'https://www.surreycc.gov.uk/culture-and-leisure/countryside/management/footpaths-byways-and-bridleways/rights-of-way/open-data';
+875920	const BRISTOL_NOTICES = 'https://www.bristol.gov.uk/residents/streets-travel/highways/roadworks-road-closures-and-temporary-traffic-regulation-orders-ttros/temporary-traffic-regulation-order-ttros-notices';
+875921	const SURREY_ARCHIVE_HASH = 'e2ad1dfaecb0e522172af916f3ebbd4fde8c606fdb87f142a696c6bce97f6fdf';
+875922	const packs = [
+875923	  ['bristol', 'bristol-footpaths.geojson', '4b2b7af898c7e1cb617af7266e31bea960c22a4fc5e3fe08fcbe6e09338dcfd6'],
+875924	  ['mickleham', 'mickleham-footpaths-20260907.geojson', '10d9167fa8a38809a33dd77e30b1731af938d17f236e5231a61f3a12f393280c'],
+875926	function readMicklehamSections(pack) {
+875927	  if (pack?.schema !== 'ventus.surrey-footpath-pack.v1' || pack.type !== 'FeatureCollection'
+875928	      || pack.source !== SURREY_PAGE || pack.archiveSha256 !== SURREY_ARCHIVE_HASH
+875929	      || !Array.isArray(pack.features) || pack.features.length > 39) {
+875930	    throw new Error('Invalid Mickleham footpath source');
+875931	  const chains = new Map();
+875932	  for (const feature of pack.features) {
+875934	    if (p?.accessCode !== '01' || feature.geometry?.type !== 'LineString') continue;
+875935	    if (!Number.isSafeInteger(feature.id) || ids.has(feature.id) || !/^\d+[A-Z]?$/.test(p.footpath)
+875936	        || !/^j\d+$/.test(p.chain) || !Number.isSafeInteger(p.position) || p.position < 0
+875937	        || typeof p.forward !== 'boolean' || !Array.isArray(points) || points.length < 2) {
+875938	      throw new Error('Invalid Mickleham footpath section');
+875939	    ids.add(feature.id);
+875940	    pointCount += points.length;
+875941	    if (pointCount > 20000 || !points.every(at => Array.isArray(at) && at.length === 2 && at.every(Number.isFinite)
+875942	        && at[0] > -0.5 && at[0] < 0 && at[1] > 51 && at[1] < 52)) throw new Error('Invalid Mickleham geometry');
+875943	    // Chain IDs and positions come from exact original British National Grid
+875944	    // endpoints on this numbered path. Separate components keep separate IDs.
+875945	    const key = p.footpath + '/' + p.chain;
+875946	    if (!chains.has(key)) chains.set(key, []);
+875947	    const coords = points.map(at => [...at]);
+875948	    chains.get(key).push({
+875949	      route: 'Mickleham FP ' + p.footpath, code: 'Mickleham/' + feature.id,
+875950	      sequence: p.position * 10, points: p.forward ? coords : coords.reverse(),
+875951	export function createPedestrianRouter({ bristol, mickleham }, maths) {
+875953	  if (bristol) providers.push({
+875954	    route: createBristolFootpathRouter(bristol, maths), attribution: bristol.source.attribution,
+875955	    licence: bristol.source.licence, coverage: bristol.source.coverage, closureNotices: BRISTOL_NOTICES,
+875956	  if (mickleham) providers.push({
+875957	    route: createMappedFootpathRouter(readMicklehamSections(mickleham), maths, SURREY_PAGE),
+875958	    attribution: mickleham.attribution, licence: mickleham.licence,
+875959	    coverage: 'Mickleham public footpaths, 7 September 2026', closureNotices: mickleham.closureNotices,
+875960	  return function findFootpath(from, to, excludedSections = []) {
+875961	    for (const { route, ...publication } of providers) {
+875962	      const result = route(from, to, excludedSections);
+875963	      if (result.status === 'mapped') return { ...result, ...publication };
+875964	      if (result.reason !== 'outside-coverage') return result;
+875965	    return { status: 'unavailable', reason: providers.length ? 'outside-coverage' : 'footpath-data-unavailable' };
+875966	/** Read static site assets. A missing or corrupt pack does not disable other areas. */
+875967	export async function loadPedestrianRouter(maths) {
+875968	  const loaded = await Promise.allSettled(packs.map(async ([name, file, expected]) => {
+875969	    const response = await fetch(new URL(file, import.meta.url), { credentials: 'omit' });
+875970	    if (!response.ok) throw new Error('Footpath data unavailable');
+875971	    const bytes = await response.arrayBuffer();
+875972	    const hash = await crypto.subtle.digest('SHA-256', bytes);
+875973	    const actual = [...new Uint8Array(hash)].map(n => n.toString(16).padStart(2, '0')).join('');
+875974	    if (actual !== expected) throw new Error('Footpath data differs from the published extract');
+875975	    return [name, JSON.parse(new TextDecoder().decode(bytes))];
+875977	  const available = Object.fromEntries(loaded.filter(result => result.status === 'fulfilled').map(result => result.value));
+875978	  return createPedestrianRouter(available, maths);
+875979	  return createMappedFootpathRouter(readSections(collection), maths, COUNCIL_LAYER);
+875980	// A source-specific reader must have verified foot access, chain membership
+875981	// and section order before passing its mapped sections to the shared clipper.
+875982	export function createMappedFootpathRouter(sections, maths, source) {
+875983	  const chains = chainsFor(sections, maths);
+875984	      source,
+875985	"""Check the normal phone map and its automatic Bristol routing in both engines."""
+875989	from runpy import run_path
+875991	ROOT = HERE.parents[3]
+875992	gate = run_path(str(HERE.parent / 'gate/browser.py'))
+875993	tap_endpoint = run_path(str(ROOT / 'tools/satnav/pedestrian-pilot/bristol-browser.py'))['tap_endpoint']
+875994	ENTRY = '/atlas/v/satnav-road-to-field-202611281640/'
+875995	def check(browser, url, width, height):
+875996	    with browser.new_context(viewport={'width': width, 'height': height}, is_mobile=True, has_touch=True) as ctx:
+875997	        ctx.route('**/*', functools.partial(gate['network'], host=urlsplit(url).hostname, broken_road=False))
+875998	        page = ctx.new_page()
+876000	        page.on('request', lambda request: requests.append(urlsplit(request.url).path))
+876001	        page.goto(url, wait_until='commit')
+876002	        page.wait_for_function("document.querySelector('#satnav-layout') && document.querySelector('#satnav-walk-mode') && document.querySelector('#satnav-compact')?.satnavSurvey?.getMap()?.getLayer('l-sat')", timeout=60000)
+876003	        expect(page.locator('#satnav-bristol')).to_have_count(0)
+876004	        mode = page.locator('#satnav-walk-mode')
+876005	        expect(mode).to_have_value('direct')
+876006	        paths = json.loads((HERE / 'bristol-footpaths.geojson').read_bytes())['features']
+876007	        lines = {f['properties']['ROUTE_CODE']: f['geometry']['coordinates'] for f in paths}
+876008	        tap_endpoint(page, 'from', lines['BCC/21/10'][0])
+876009	        tap_endpoint(page, 'to', lines['BCC/21/30'][-1])
+876010	        mode.select_option('walking')
+876011	        guide = page.locator('#satnav-walk-guidance')
+876012	        expect(guide).to_contain_text('Walking route ready', timeout=15000)
+876013	        source = page.locator('#satnav-walk-source')
+876014	        source.locator('summary').tap()
+876015	        expect(source).to_contain_text('Bristol City Council')
+876016	        tap_endpoint(page, 'to', [-0.1276, 51.5072])
+876017	        expect(guide).to_contain_text('Walking route unavailable here')
+876018	        expect(source).to_be_hidden()
+876019	        assert not any(path.endswith('/pedestrian-pilot/bristol.mjs') for path in requests)
+876020	        assert any(path.endswith('/walk/council/bristol-footpaths.geojson') for path in requests)
+876021	        print(f'{browser.browser_type.name} {width}×{height}: public map, Bristol routing, attribution and coverage passed', flush=True)
+876022	    server = ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(gate['QuietHandler'], directory=ROOT))
+876023	    threading.Thread(target=server.serve_forever, daemon=True).start()
+876024	        url = os.environ.get('SATNAV_TEST_URL', f'http://127.0.0.1:{server.server_port}{ENTRY}')
+876025	        with sync_playwright() as pw:
+876026	            for engine in os.environ.get('LINE_TEST_BROWSERS', 'chromium,webkit').split(','):
+876027	                options = {}
+876028	                if engine == 'chromium':
+876029	                    options['args'] = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-webgl', '--enable-unsafe-swiftshader']
+876030	                    if os.environ.get('CHROMIUM_PATH'):
+876031	                        options['executable_path'] = os.environ['CHROMIUM_PATH']
+876032	                with getattr(pw, engine).launch(**options) as browser:
+876033	                    for size in ((390, 664), (664, 390)):
+876034	                        check(browser, url, *size)
+876037	import {createWaypointGuidance} from '../guidance/ordered.mjs';
+876038	const samePin = (a, b) => a?.id === b?.id && a.coordinate.every((n, i) => n === b.coordinate[i]);
+876039	// FROM is a saved design point. Direct guidance starts at the live measured
+876040	// position and targets the first VIA or TO. The final return leg is explicit.
+876041	export function walkTargets(pins, from, loop) {
+876042	  const targets = from ? pins.slice(1) : pins.slice();
+876043	  if (loop && from && pins.length >= 3) targets.push({id:'return-' + pins[0].id,coordinate:from});
+876044	  return targets;
+876045	export function createDirectWalk(maths, compass) {
+876046	  let ordered = createWaypointGuidance(maths, compass);
+876047	  let targets = [], arrived = false, lastTimestamp = -Infinity;
+876048	  function setTargets(next) {
+876049	    if (next.length === targets.length && next.every((pin, i) => samePin(pin, targets[i]))) return;
+876050	    const singleChanged = next.length === 1 || targets.length === 1;
+876051	    targets = next;
+876052	    if (singleChanged) {arrived = false; lastTimestamp = -Infinity;}
+876053	    ordered.setRoute(targets);
+876054	  function restart() {
+876055	    arrived = false;
+876056	    lastTimestamp = -Infinity;
+876057	    ordered = createWaypointGuidance(maths, compass);
+876058	    if (!targets.length) return {status:'choose'};
+876059	    if (quality !== 'usable') return {status:'waiting',quality};
+876060	    if (targets.length > 1) return ordered.locate(fix,now);
+876061	    if (fix.timestampMs < lastTimestamp) return {status:'waiting',quality:'out-of-order'};
+876062	    const metrics = compass.guide(fix,{coordinates:targets[0].coordinate},now);
+876063	    if (!metrics) return {status:'waiting'};
+876064	    if (fix.timestampMs > lastTimestamp && metrics.distanceM + fix.accuracyM <= 15) arrived = true;
+876065	    return arrived ? {status:'complete'} : {status:'guiding', targetIndex:0,
+876066	      distanceM:metrics.distanceM,remainingM:metrics.distanceM,bearingDeg:metrics.bearingDeg};
+876067	  return {setTargets,restart,locate};
+876068	import * as compass from '../vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/nav/compass.mjs';
+876069	import * as maths from '../vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/vendor/grid-distance-maths/src/geodesy.mjs';
+876070	import {createDirectWalk,walkTargets} from './direct.mjs';
+876071	const origin = {id:'start',coordinate:[-1.5,51.5]};
+876072	const north = metres => [origin.coordinate[0],origin.coordinate[1] + metres / (maths.R_ATLAS * 1000) * 180 / Math.PI];
+876073	const destination = {id:'end',coordinate:north(63)};
+876074	const fix = (coordinate, timestampMs, accuracyM = 4) => ({longitude:coordinate[0],latitude:coordinate[1],accuracyM,timestampMs});
+876075	test('the measured approach can shorten or lengthen while the fixed plan stays at 63 m',() => {
+876076	  const walk = createDirectWalk(maths,compass);
+876077	  walk.setTargets(walkTargets([origin,destination],origin.coordinate,false));
+876078	  for (const [i,metres] of [0,28,14].entries()) {
+876079	    const result = walk.locate(fix(north(metres),1000+i),1000+i);
+876080	    assert.equal(result.status,'guiding');
+876081	    assert.equal(Math.round(result.distanceM),63-metres);
+876082	    assert.equal(Math.round(result.bearingDeg),0);
+876083	  assert.equal(walk.locate(fix(destination.coordinate,1020,60),1020).status,'waiting');
+876084	  assert.equal(walk.locate(fix(destination.coordinate,1000),15000).status,'waiting');
+876085	  assert.equal(walk.locate(fix(north(53),15001,8),15001).status,'guiding');
+876086	  assert.equal(walk.locate(fix(destination.coordinate,15002),15002).status,'complete');
+876087	  assert.equal(Math.round(maths.distanceKm(...origin.coordinate,...destination.coordinate)*1000),63);
+876088	test('TO first, GPS origin capture, destination replacement and restart',() => {
+876089	  walk.setTargets(walkTargets([destination],null,false));
+876090	  assert.equal(walk.locate(null,1000).status,'waiting');
+876091	  assert.equal(walk.locate(fix(destination.coordinate,1001),1001).status,'complete');
+876092	  assert.equal(walk.locate(fix(origin.coordinate,1002),1002).status,'complete');
+876093	  walk.setTargets([{...destination,coordinate:north(100)}]);
+876094	  assert.equal(Math.round(walk.locate(fix(origin.coordinate,1003),1003).distanceM),100);
+876095	  walk.restart();
+876096	  assert.equal(walk.locate(null,1004).status,'waiting');
+876097	  assert.equal(walk.locate(fix(origin.coordinate,1005),1005).status,'guiding');
+876098	test('multiple pins and a perimeter visit ordered targets before returning to FROM',() => {
+876099	  const via = {id:'via',coordinate:north(28)};
+876100	  walk.setTargets(walkTargets([origin,via,destination],origin.coordinate,true));
+876101	  assert.equal(walk.locate(fix(origin.coordinate,101),101).targetId,via.id);
+876102	  assert.equal(walk.locate(fix(via.coordinate,102),102).targetId,destination.id);
+876103	  assert.equal(walk.locate(fix(destination.coordinate,103),103).targetId,'return-start');
+876104	  assert.equal(walk.locate(fix(origin.coordinate,104),104).status,'complete');
+876105	  walk.setTargets(walkTargets([origin],origin.coordinate,false));
+876106	  assert.equal(walk.locate(fix(origin.coordinate,105),105).status,'choose');
+876107	"""Gate acceptance through the isolated GridAtlas phone map with synthetic GPS."""
+876109	HELPERS = run_path(str(ROOT / 'tools/satnav/waypoint-browser.py'))
+876110	PILOT = '/atlas/v/satnav-gate-pilot/?pilot'
+876111	MAP = 'window.__GRIDATLAS_V9_MAP__'
+876112	GATE = [-1.5, 51.5]
+876114	    def log_message(self, *_):
+876116	def point(east, north):
+876117	    return [GATE[0] + east / (111319.49 * math.cos(math.radians(GATE[1]))),
+876118	            GATE[1] + north / 111319.49]
+876119	def emit(page, east, north, accuracy=4):
+876120	    at = point(east, north)
+876121	    HELPERS['emit_fix'](page, at, accuracy)
+876122	    HELPERS['measured'](page, at)
+876123	def network(route, host, broken_road):
+876124	    url = urlsplit(route.request.url)
+876125	    if broken_road and url.path.endswith('/pilot/road.json'):
+876126	        return route.fulfill(status=503, body='Road fixture unavailable')
+876127	    if url.hostname == host or url.scheme in ('blob', 'data'):
+876128	        return route.continue_()
+876129	    if url.hostname == 'cdn.jsdelivr.net' and '/maplibre-gl@3.6.2/dist/' in url.path:
+876130	        directory = os.environ.get('MAPLIBRE_DIST')
+876131	        if directory:
+876132	            return route.fulfill(path=Path(directory) / Path(url.path).name,
+876133	                                 headers={'Access-Control-Allow-Origin': '*'})
+876134	    if url.path.endswith('/style.json'):
+876135	        return route.fulfill(json={'version': 8, 'sources': {}, 'layers': [
+876136	            {'id': 'background', 'type': 'background', 'paint': {'background-color': '#18232b'}}]},
+876137	            headers={'Access-Control-Allow-Origin': '*'})
+876138	    return route.abort()
+876139	def check_baseline(browser, engine, base):
+876140	    with browser.new_context(viewport={'width': 390, 'height': 664}, is_mobile=True, has_touch=True) as ctx:
+876141	        ctx.add_init_script(HELPERS['GPS_SPY'])
+876142	        ctx.route('**/*', functools.partial(network, host=urlsplit(base).hostname, broken_road=False))
+876143	        page.goto(base, wait_until='commit')
+876144	        page.wait_for_function("document.querySelector('#satnav-compact')?.satnavSurvey?.getMap()?.getLayer('l-sat') && document.querySelector('#satnav-walk-start')", timeout=60000)
+876145	        for control, at in [('from',point(-60,0)), ('to',point(0,60)), ('add',GATE)]:
+876146	            page.locator('#satnav-' + control).tap()
+876147	            pixel = HELPERS['clear_map_pixel'](page, 14)
+876148	            page.evaluate("""([at,x,y]) => {
+876149	              const m=window.__GRIDATLAS_V9_MAP__, r=m.getCanvas().getBoundingClientRect();
+876150	              m.easeTo({center:at,zoom:18,offset:[x-r.left-r.width/2,y-r.top-r.height/2],duration:0});
+876151	            }""", [at,pixel['x'],pixel['y']])
+876152	            page.touchscreen.tap(pixel['x'],pixel['y'])
+876153	        planned = HELPERS['pins'](page, 3)
+876154	        assert HELPERS['surface_distance'](GATE, planned[1]['at']) < 1
+876155	        page.locator('#satnav-walk-start').tap()
+876156	        emit(page, -60, 0)
+876157	        expect(guide).to_contain_text('Waypoint 1 of 2')
+876158	        emit(page, 0, -8)
+876159	        expect(guide).to_contain_text('Waypoint 2 of 2')
+876160	        page.locator('#satnav-walk-stop').tap()
+876161	        print(f'{engine} baseline · FROM, TO and + Pin reproduced the 8 m false advance', flush=True)
+876162	def check(browser, engine, width, height, url, broken_road=False):
+876163	        ctx.route('**/*', functools.partial(network, host=urlsplit(url).hostname, broken_road=broken_road))
+876164	        page.wait_for_function("document.querySelector('#satnav-compact')?.satnavSurvey?.getMap()?.getLayer('l-sat') && document.querySelector('#satnav-start-field')", timeout=60000)
+876165	        start, stop = page.locator('#satnav-walk-start'), page.locator('#satnav-walk-stop')
+876166	        guide, manual = page.locator('#satnav-walk-guidance'), page.locator('#satnav-start-field')
+876167	        initial = HELPERS['pins'](page, 3)
+876168	        assert initial[-1]['at'] == [-1.4995671, 51.5002695]
+876169	        if broken_road:
+876170	            expect(guide).to_contain_text('Saved road unavailable')
+876171	            manual.tap()
+876172	            emit(page, 0, 12)
+876173	            expect(guide).to_contain_text('Field · Straight line · Turning pin')
+876174	            emit(page, 0, 30)
+876175	            expect(guide).to_contain_text('Pilot asset')
+876176	            assert HELPERS['pins'](page, 3) == initial
+876177	            stop.tap()
+876178	            print(f'{engine} {width}×{height} · HTTP 503 kept the field plan available', flush=True)
+876180	        expect(guide).to_contain_text('63 m saved driving route · 60 m field')
+876181	        assert page.evaluate(MAP + ".getSource('satnav-saved-road').serialize().data.features[0].geometry.coordinates.length") == 5
+876182	        page.get_by_role('button', name='Replay gate checks').tap()
+876183	        expect(page.locator('#satnav-gate-actions output')).to_have_text(
+876184	            '8 m beside gate → Road · Through gate → Field · Uncertain crossing → Road')
+876185	        start.tap()
+876186	        for x in (-20, -8, 0, 8, 20):
+876187	            emit(page, x, -8)
+876188	            expect(guide).to_contain_text('Road · Pilot gate')
+876189	            if x == 0:
+876190	                expect(guide).to_contain_text('8 m to entrance')
+876191	                expect(manual).to_have_text('Start field leg')
+876192	        controls = page.locator('#gridatlas-dash-toggle')
+876193	        controls.tap()
+876194	        layer = page.locator('#fs-curtain input[data-layer-id="400"]')
+876195	        initial_layer = layer.is_checked()
+876196	        layer.tap()
+876197	        assert layer.is_checked() != initial_layer
+876198	        expect(guide).to_contain_text('Road · Pilot gate')
+876199	        assert page.evaluate('window.__lineGpsTest.records.starts') == [1]
+876200	        stop.tap()
+876201	        expect(guide).to_have_text('Walk stopped')
+876202	        # Starting the road leg while GPS is already on must reuse that watch.
+876203	        emit(page, 0, -20)
+876204	        emit(page, 0, -12)
+876205	        before = page.evaluate("""() => {
+876206	          const m=window.__GRIDATLAS_V9_MAP__; window.originalGateMap=m;
+876207	          window.originalGatePosition=m.getSource('gridatlas-satnav-position');
+876208	          return m.getZoom();
+876209	        emit(page, 0, 0)
+876210	        emit(page, 0, 12)
+876211	        expect(guide).to_contain_text('Field · Straight line · Turning pin')
+876212	        expect(guide).to_contain_text('48 m remaining')
+876213	        emit(page, 0, 30)
+876214	        expect(guide).to_contain_text('Pilot asset')
+876215	        emit(page, 30, 30)
+876216	        expect(guide).to_contain_text('Arrived at Pilot asset')
+876217	        assert page.evaluate("""() => {
+876218	          const m=window.__GRIDATLAS_V9_MAP__;
+876219	          return m===window.originalGateMap && window.originalGatePosition===m.getSource('gridatlas-satnav-position')
+876220	            && m.getPaintProperty('gridatlas-satnav-position-gps','circle-color')==='#ffdf61';
+876221	        assert abs(page.evaluate(MAP + '.getZoom()') - before) < 1e-5
+876222	        assert HELPERS['pins'](page, 3) == initial
+876223	        emit(page, 0, 0, 9)
+876224	        expect(page.locator('#satnav-gate-actions')).to_contain_text('Entrance nearby · Start field leg')
+876225	        manual.tap()
+876226	        expect(guide).to_contain_text('Field · Straight line')
+876227	        page.evaluate('at => window.__waypointSample(at,0,0)', GATE)
+876228	        HELPERS['measured'](page, None)
+876229	        assert page.evaluate('window.__lineGpsTest.records') == {'starts':[1,2,3], 'stops':[1,2,3]}
+876230	        page.locator('#satnav-walk-mode').select_option('direct')
+876231	        expect(page.locator('#satnav-gate-actions')).to_be_hidden()
+876232	        expect(guide).to_contain_text('Direct to pin')
+876233	        print(f'{engine} {width}×{height} · roadside, confirmed, ambiguous, Layers, marker, zoom, original TO, Stop and direct walk passed', flush=True)
+876234	    server = ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(QuietHandler, directory=ROOT))
+876235	        url = os.environ.get('GATE_TEST_URL', f'http://127.0.0.1:{server.server_port}{PILOT}')
+876236	                    options['args'] = ['--use-gl=angle','--use-angle=swiftshader','--enable-webgl','--enable-unsafe-swiftshader']
+876237	                    print(f'{engine} {browser.version}', flush=True)
+876238	                    check_baseline(browser, engine, f'http://127.0.0.1:{server.server_port}/atlas/v/satnav-walk-202611281345/')
+876239	                    for size in ((390,664), (664,390)):
+876240	                        check(browser, engine, *size, url)
+876241	                    check(browser, engine, 390, 664, url, broken_road=True)
+876242	import {createGateHandoff} from './handoff.mjs';
+876243	import {pilot} from './pilot/plan.mjs';
+876244	import {replayGateChecks} from './pilot/replay.mjs';
+876245	const roadURL = new URL('./pilot/road.json', import.meta.url);
+876246	const coordinates = [pilot.gate.centre, ...pilot.fieldPins.map(pin => pin.coordinate)];
+876247	const sourceId = 'satnav-saved-road';
+876248	const metres = value => Math.round(value) + ' m';
+876249	export function mountGateControls({api, compass, message, start, mode, render}) {
+876250	  const gate = createGateHandoff(pilot, api.maths, compass);
+876251	  mode.add(new Option('Road to field · Pilot asset', 'gate'));
+876253	  actions.id = 'satnav-gate-actions';
+876254	  actions.hidden = true;
+876255	  const context = document.createElement('span');
+876256	  const manual = document.createElement('button');
+876257	  manual.type = 'button';
+876258	  manual.id = 'satnav-start-field';
+876259	  const replay = document.createElement('button');
+876260	  replay.type = 'button';
+876261	  replay.textContent = 'Replay gate checks';
+876262	  const findings = document.createElement('output');
+876263	  findings.setAttribute('aria-live', 'polite');
+876264	  actions.append(context, manual, replay, findings);
+876265	  message.after(actions);
+876266	  const selected = () => mode.value === 'gate';
+876267	  let revision = 0, roadStatus = 'idle', savedRoad = null, geometry = null, map = null, framePending = false;
+876268	  replay.onclick = () => {
+876269	    if (!savedRoad) return;
+876270	    findings.textContent = replayGateChecks(savedRoad, api.maths, compass).map(({label, leg}) =>
+876271	      label + ' → ' + (leg === 'road' ? 'Road' : 'Field')).join(' · ');
+876272	  function framePlan() {
+876273	    if (!framePending || !map) return;
+876275	    if (api.isTracking()) return;
+876276	    const bounds = [pilot.roadStart, ...coordinates].reduce(([sw, ne], [x, y]) =>
+876277	      [[Math.min(sw[0], x), Math.min(sw[1], y)], [Math.max(ne[0], x), Math.max(ne[1], y)]],
+876278	      [[180, 90], [-180, -90]]);
+876279	    map.fitBounds(bounds, {padding:55, maxZoom:17, duration:0});
+876281	    if (!map?.getLayer('l-sat')) return;
+876282	    const data = {type:'FeatureCollection', features:geometry && selected()
+876283	      ? [{type:'Feature', properties:{method:'Saved driving route'}, geometry}] : []};
+876284	    const source = map.getSource(sourceId);
+876285	    if (source) source.setData(data);
+876286	    else if (data.features.length) map.addSource(sourceId, {type:'geojson', data});
+876287	    if (data.features.length && !map.getLayer(sourceId)) {
+876288	      map.addLayer({id:sourceId, type:'line', source:sourceId,
+876289	        paint:{'line-color':'#78adff', 'line-width':5}}, map.getLayer('gridatlas-satnav-waypoints-via') ? 'gridatlas-satnav-waypoints-via' : undefined);
+876290	    const next = api.getMap();
+876291	    if (next === map) return;
+876292	    map?.off('style.load', draw);
+876293	    map = next;
+876294	    map?.on('style.load', draw);
+876295	    framePlan();
+876297	  async function loadRoad(epoch) {
+876298	      const response = await fetch(roadURL);
+876299	      if (!response.ok) throw new Error('Saved road unavailable');
+876300	      const saved = await response.json();
+876301	      if (epoch !== revision) return;
+876302	      if (!gate.setRoad(saved)) throw new Error('Saved road endpoint mismatch');
+876303	      roadStatus = 'ready';
+876304	      savedRoad = saved;
+876305	      geometry = saved.response.routes[0].geometry;
+876306	      roadStatus = 'unavailable';
+876307	  function select() {
+876308	    gate.restart();
+876309	    gate.setRoad(null);
+876310	    geometry = null;
+876311	    savedRoad = null;
+876312	    framePending = selected();
+876313	    findings.textContent = '';
+876314	    actions.hidden = true;
+876315	    if (!selected()) return;
+876316	    roadStatus = 'loading';
+876317	    api.replacePlan(coordinates);
+876318	    void loadRoad(revision);
+876319	  function matchesPlan() {
+876320	    const pins = api.getPins();
+876321	    return pins.length === coordinates.length && pins.every((pin, i) =>
+876322	      pin.coordinate.every((value, j) => value === coordinates[i][j]));
+876323	  manual.onclick = () => {
+876324	    if (!start.hidden) start.click();
+876325	    if (start.hidden && gate.startField()) render();
+876326	  function describe(active, stopped) {
+876327	    const result = gate.locate(active ? api.getFix() : null);
+876328	    const onRoad = result.leg === 'road';
+876329	    const offer = onRoad && result.agreed && !result.locked &&
+876330	      (!active || result.nearby || roadStatus === 'unavailable');
+876331	    replay.hidden = active || roadStatus !== 'ready';
+876332	    if (active) findings.textContent = '';
+876333	    actions.hidden = !offer;
+876334	    context.textContent = active && result.nearby ? 'Entrance nearby · ' : '';
+876335	    manual.textContent = active ? 'Start field leg' : 'Start on foot';
+876336	    if (!active && stopped) return 'Walk stopped';
+876337	    if (!onRoad) {
+876338	      const label = 'Field · Straight line';
+876339	      if (result.status === 'complete') return label + ' · Arrived at ' + pilot.assetName;
+876340	      if (result.status !== 'guiding') return label + ' · Waiting for accurate, fresh GPS';
+876341	      const bearing = Number.isFinite(result.bearingDeg) ? ' · ' + (Math.round(result.bearingDeg) % 360) + '° true' : '';
+876342	      return label + ' · ' + result.target + bearing + ' · ' + metres(result.remainingM) + ' remaining';
+876343	    if (result.locked) return 'Gate locked · Choose another entrance';
+876344	    if (!result.agreed) return 'Choose entrance';
+876345	    const parts = ['Road · ' + result.target];
+876346	    if (roadStatus === 'loading') parts.push('Loading saved road');
+876347	    else if (!result.roadAvailable) parts.push('Saved road unavailable');
+876348	    else if (!active) parts.push(metres(result.roadLengthM) + ' saved driving route');
+876349	    else if (result.quality !== 'usable') parts.push('Waiting for accurate, fresh GPS');
+876350	    else if (result.roadRemainingM !== null) parts.push(metres(result.roadRemainingM) + ' road remaining');
+876351	    else parts.push('Position on saved road uncertain');
+876352	    if (Number.isFinite(result.gateDistanceM)) parts.push(metres(result.gateDistanceM) + ' to entrance');
+876353	    parts.push(metres(result.fieldLengthM) + ' field');
+876354	    if (!active) parts.push('Synthetic pilot');
+876355	  return {selected, select, matchesPlan, attachMap, describe, restart: gate.restart};
+876356	import {createDirectWalk} from '../direct.mjs';
+876357	import {createRouteFollower} from '../../line/route-follower.mjs';
+876358	const NEAR_GATE_M = 35;
+876359	const MAX_GAP_MS = 6000;
+876360	const SNAP_TOLERANCE_M = 2;
+876361	const validPoint = p => Array.isArray(p) && p.length === 2 && p.every(Number.isFinite)
+876362	export function createGateHandoff(plan, maths, compass) {
+876363	  const gate = plan.gate;
+876364	  const metres = (a, b) => maths.distanceKm(...a, ...b) * 1000;
+876365	  const field = createDirectWalk(maths, compass);
+876366	  field.setTargets(plan.fieldPins);
+876367	  const pins = [gate.centre, ...plan.fieldPins.map(pin => pin.coordinate)];
+876368	  const fieldLengthM = pins.slice(1).reduce((sum, at, i) => sum + metres(pins[i], at), 0);
+876369	  const axis = validPoint(gate.fieldSide) && metres(gate.centre, gate.fieldSide) >= 3
+876370	    ? maths.initialBearingDeg(...gate.centre, ...gate.fieldSide) : null;
+876371	  function position(at) {
+876372	    const distance = metres(gate.centre, at);
+876373	    const angle = (maths.initialBearingDeg(...gate.centre, ...at) - axis) * Math.PI / 180;
+876374	    return {along: distance * Math.cos(angle), across: distance * Math.sin(angle), distance};
+876375	  let route = null, roadLengthM = null, leg = 'road', lastTime = -Infinity;
+876376	  let stage = 'approach', enteredBy = null;
+876377	  function setRoad(saved) {
+876378	    route = null;
+876379	    roadLengthM = null;
+876380	    stage = 'approach';
+876381	    const response = saved?.response;
+876382	    const geometry = response?.routes?.[0]?.geometry;
+876383	    const coords = geometry?.coordinates;
+876384	    const snaps = response?.waypoints;
+876385	    if (!gate.agreed || !validPoint(gate.roadside) || saved?.gateId !== gate.id ||
+876386	        response?.code !== 'Ok' || !Array.isArray(coords) || coords.length < 2 ||
+876387	        !Array.isArray(snaps) || snaps.length !== 2) return false;
+876388	    const endpoints = [plan.roadStart, gate.roadside];
+876389	    const tips = [coords[0], coords.at(-1)];
+876390	    if (!endpoints.every((at, i) => validPoint(at) && validPoint(tips[i]) && validPoint(snaps[i]?.location)
+876391	        && metres(at, tips[i]) <= SNAP_TOLERANCE_M && metres(at, snaps[i].location) <= SNAP_TOLERANCE_M)) return false;
+876392	      route = createRouteFollower(geometry, maths);
+876393	    roadLengthM = coords.slice(1).reduce((sum, at, i) => sum + metres(coords[i], at), 0);
+876394	  function enterField(reason) {
+876395	    if (leg !== 'road' || !gate.agreed || gate.locked) return false;
+876396	    leg = 'field';
+876397	    enteredBy = reason;
+876398	    field.restart();
+876399	    leg = 'road';
+876400	    enteredBy = null;
+876401	    lastTime = -Infinity;
+876402	  const roadEnd = validPoint(gate.roadside) && axis !== null ? position(gate.roadside) : null;
+876403	  function observe(at, fix) {
+876404	    const p = position(at);
+876405	    if (!route || axis === null || !Number.isFinite(gate.widthM) || gate.widthM <= 0 ||
+876406	        !roadEnd || roadEnd.along >= -1 || roadEnd.distance > NEAR_GATE_M || Math.abs(roadEnd.across) > gate.widthM / 2 ||
+876407	        p.distance > NEAR_GATE_M || Math.abs(p.across) + fix.accuracyM > gate.widthM / 2) {
+876408	      stage = 'approach';
+876409	    const uncertainty = Math.max(1, fix.accuracyM);
+876410	    if (p.along < -uncertainty) stage = 'roadside';
+876411	    else if (Math.abs(p.along) <= uncertainty) {
+876412	      if (stage === 'roadside') stage = 'opening';
+876413	      if (stage === 'opening' && p.along >= uncertainty + 2) {
+876414	        enterField('crossing');
+876415	        stage = 'approach';
+876416	      } else if (stage !== 'opening') stage = 'approach';
+876417	    const at = fix ? [fix.longitude, fix.latitude] : null;
+876418	    const fresh = quality === 'usable';
+876419	    const nearby = validPoint(at) && ['usable', 'poor'].includes(quality) && metres(gate.centre, at) <= NEAR_GATE_M;
+876420	    let sampleQuality = quality;
+876421	    if (!fresh) stage = 'approach';
+876422	    if (Number.isFinite(fix?.timestampMs) && fix.timestampMs <= now) {
+876423	      if (fix.timestampMs < lastTime) {
+876424	        sampleQuality = 'out-of-order';
+876425	      } else if (fix.timestampMs > lastTime) {
+876426	        if (fix.timestampMs - lastTime > MAX_GAP_MS) stage = 'approach';
+876427	        lastTime = fix.timestampMs;
+876428	        if (fresh && leg === 'road' && gate.agreed && !gate.locked) observe(at, fix);
+876429	    const measured = sampleQuality === 'usable';
+876430	    if (leg === 'field') {
+876431	      const result = measured ? field.locate(fix, now) : {status:'waiting'};
+876432	      const target = plan.fieldPins[result.targetIndex ?? 0];
+876433	      return {leg, enteredBy, quality: sampleQuality, status: result.status, target: target?.name,
+876434	        remainingM: result.status === 'complete' ? 0 : result.remainingM, bearingDeg: result.bearingDeg};
+876435	    const projection = measured && route ? route(fix, now) : null;
+876436	    return {leg, quality: sampleQuality, nearby, target: gate.name, roadAvailable: Boolean(route),
+876437	      roadLengthM, roadRemainingM: projection?.status === 'ok' && !projection.offRoute ? projection.remainingM : null,
+876438	      gateDistanceM: measured ? metres(at, gate.centre) : null, fieldLengthM,
+876439	      locked: Boolean(gate.locked), agreed: Boolean(gate.agreed)};
+876440	  return {locate, setRoad, startField: () => enterField('manual'), restart};
+876442	import * as maths from '../../vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/vendor/grid-distance-maths/src/geodesy.mjs';
+876443	import * as compass from '../../vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/nav/compass.mjs';
+876444	const road = JSON.parse(readFileSync(new URL('./pilot/road.json', import.meta.url)));
+876445	const gate = pilot.gate.centre;
+876446	const point = (east, north) => [gate[0] + east / 111319.49 / Math.cos(gate[1] * Math.PI / 180),
+876447	  gate[1] + north / 111319.49];
+876448	const fix = (east, north, accuracyM, timestampMs) => {
+876449	  const [longitude, latitude] = point(east, north);
+876450	  return {longitude, latitude, accuracyM, timestampMs};
+876451	function session(plan = pilot, saved = road) {
+876452	  const walk = createGateHandoff(plan, maths, compass);
+876453	  const available = walk.setRoad(saved);
+876454	  let time = 1000;
+876455	  const step = (east, north, accuracy = 4) => {
+876456	    time += 1000;
+876457	    return walk.locate(fix(east, north, accuracy, time), time);
+876458	  return {walk, step, available};
+876459	test('locally routed approach ends at the selected roadside and preserves the bent driving distance', () => {
+876460	  const {step, available} = session();
+876461	  assert.equal(available, true);
+876462	  const start = step(-60, -8);
+876463	  assert.equal(start.leg, 'road');
+876464	  assert.equal(start.target, 'Pilot gate');
+876465	  assert.equal(Math.round(start.roadRemainingM), 63);
+876466	  assert.equal(Math.round(start.fieldLengthM), 60);
+876467	  assert.ok(start.roadLengthM > maths.distanceKm(...pilot.roadStart, ...pilot.gate.roadside) * 1000 + 2);
+876468	test('the 8 m pass at ±4 m stays on the road before, alongside and after the entrance', () => {
+876469	  const {step} = session();
+876470	  for (const east of [-20, -8, 0, 8, 20]) {
+876471	    const r = step(east, -8);
+876472	    assert.equal(r.leg, 'road');
+876473	    assert.equal(r.target, 'Pilot gate');
+876474	    if (east === 0) { assert.equal(r.nearby, true); assert.equal(Math.round(r.gateDistanceM), 8); }
+876475	test('a fresh roadside, opening and onwards sequence switches once and follows the original field pins', () => {
+876476	  const {step, walk} = session();
+876477	  assert.equal(step(0, -12).leg, 'road');
+876478	  assert.equal(step(0, 0).leg, 'road');
+876479	  const r = step(0, 12);
+876480	  assert.equal(r.enteredBy, 'crossing');
+876481	  assert.equal(r.target, 'Turning pin');
+876482	  assert.equal(Math.round(r.remainingM), 48);
+876483	  assert.equal(walk.startField(), false);
+876484	  const detour = step(0, -4);
+876485	  assert.ok(detour.remainingM > r.remainingM);
+876486	  assert.equal(step(0, 30).target, 'Pilot asset');
+876487	  assert.equal(step(30, 30).status, 'complete');
+876488	test('a crossing wider than the known opening stays on road until manually started', () => {
+876489	  step(0, -12); step(0, 0, 9);
+876490	  assert.equal(r.leg, 'road');
+876491	  assert.equal(r.nearby, true);
+876492	  assert.equal(walk.startField(), true);
+876493	  assert.equal(step(0, 13).enteredBy, 'manual');
+876494	test('wrong-road and parallel crossings outside the agreed opening cannot qualify', () => {
+876495	  for (const path of [[[8,-12],[8,0],[8,12]], [[-12,6], [0,6], [12,6]], [[0,12],[0,0],[0,-12]],
+876496	    [[0,-12],[0,12]], [[0,-12],[14,0],[0,12]], [[0,-12],[0,0],[0,-12],[0,12]]]) {
+876497	    const {step} = session();
+876498	    for (const [east, north] of path) assert.equal(step(east, north).leg, 'road', JSON.stringify(path));
+876499	test('stale, weak, missing, out-of-order, duplicate and gapped observations cannot complete a crossing', () => {
+876501	    [fix(0,0,4,2000), 13000], [fix(0,0,75,2000), 2000], [null, 2000],
+876502	    [fix(0,0,4,999), 2000], [fix(0,0,4,1000), 1000], [fix(0,0,4,14000), 2000],
+876503	    [fix(0,0,4,8000), 8000],
+876504	  for (const [sample, now] of invalid) {
+876505	    const {walk} = session();
+876506	    walk.locate(fix(0,-12,4,1000),1000);
+876507	    assert.equal(walk.locate(sample, now).leg, 'road');
+876508	    const end = Math.max(now, 2000) + 1000;
+876509	    assert.equal(walk.locate(fix(0,12,4,end),end).leg, 'road');
+876510	  step(0, -12);
+876511	  const r = step(0, -8, 75);
+876512	  assert.equal(r.quality, 'poor');
+876513	  assert.equal(r.roadRemainingM, null);
+876514	test('an uncertain pass can recover using a later fresh sequence back through the agreed opening', () => {
+876515	  step(0,-12); step(0,0,75); assert.equal(step(0,12).leg,'road');
+876516	  step(0,-12); step(0,0); assert.equal(step(0,12).enteredBy,'crossing');
+876517	test('without an oriented opening only deliberate field start is possible', () => {
+876518	  const plan = structuredClone(pilot);
+876519	  delete plan.gate.fieldSide;
+876520	  delete plan.gate.widthM;
+876521	  const {step, walk} = session(plan);
+876522	  step(0,-12); step(0,0); assert.equal(step(0,12).leg,'road');
+876523	  assert.equal(walk.startField(),true);
+876524	test('a locked entrance or unconfirmed choice between two gates cannot start a field leg', () => {
+876525	  for (const gate of [{...pilot.gate,locked:true}, {...pilot.gate,agreed:false}]) {
+876526	    const {step, walk} = session({...pilot,gate});
+876527	    step(0,-12); step(0,0); assert.equal(step(0,12).leg,'road');
+876528	    assert.equal(walk.startField(),false);
+876529	test('wrong endpoint, other gate, disconnected track and missing road preserve the field-only plan', () => {
+876530	  const wrong = structuredClone(road);
+876531	  wrong.response.routes[0].geometry.coordinates[wrong.response.routes[0].geometry.coordinates.length - 1] = point(0,6);
+876532	  const wrongSnap = structuredClone(road);
+876533	  wrongSnap.response.waypoints[1].location = point(0,6);
+876534	  for (const saved of [null, {...road,gateId:'other'}, wrong, wrongSnap, {response:{code:'NoRoute'}}]) {
+876535	    const {step,walk,available} = session(pilot,saved);
+876536	    assert.equal(available,false);
+876537	    assert.equal(walk.startField(),true);
+876538	    assert.equal(step(0,30).target,'Pilot asset');
+876539	test('restart discards an incomplete crossing and any prior field arrival', () => {
+876540	  const {step,walk} = session();
+876541	  step(0,-12); step(0,0); walk.restart();
+876542	  assert.equal(step(0,12).leg,'road');
+876543	  step(0,30); assert.equal(step(30,30).status,'complete');
+876544	  assert.equal(step(30,30).leg,'road');
+876545	"""Load two jobs through the phone UI and replay a visit to the second entrance."""
+876547	GATE = run_path(str(HERE.parent / 'browser.py'))
+876548	HELPERS = GATE['HELPERS']
+876549	ENTRY = '/atlas/v/satnav-road-to-field-202611281725/'
+876550	JOB = json.loads((HERE / 'south-meadow-fictional.json').read_text())
+876551	def load(page, doc):
+876552	    layout = page.locator('#satnav-layout')
+876553	    if layout.get_attribute('open') is None:
+876554	        layout.locator('summary').tap()
+876555	    with page.expect_file_chooser() as opened:
+876556	        layout.get_by_role('button', name='Import layout or job').tap()
+876557	    opened.value.set_files({'name': 'local-entrance.json', 'mimeType': 'application/json',
+876558	                            'buffer': json.dumps(doc).encode()})
+876559	    return layout.get_by_role('status')
+876560	def position(x, y):
+876561	    lng, lat = JOB['gate']['centre']
+876562	    return [lng + x / (111319.49 * math.cos(math.radians(lat))), lat + y / 111319.49]
+876563	def check(browser, width, height, url):
+876564	    with browser.new_context(viewport={'width':width, 'height':height}, is_mobile=True, has_touch=True) as ctx:
+876565	        ctx.route('**/*', functools.partial(GATE['network'], host=urlsplit(url).hostname, broken_road=False))
+876566	        page.on('request', lambda request: requests.append((request.method, request.url)))
+876567	        page.wait_for_function("document.querySelector('#satnav-compact')?.openSatnavGateJob && document.querySelector('#satnav-layout') && window.__GRIDATLAS_V9_MAP__?.getLayer('l-sat')", timeout=60000)
+876568	        start = page.locator('#satnav-walk-start')
+876569	        stop = page.locator('#satnav-walk-stop')
+876570	        manual = page.locator('#satnav-start-field')
+876571	        layout = page.locator('#satnav-layout')
+876572	        mode.select_option('gate')
+876573	        expect(guide).to_contain_text('63 m saved driving route')
+876574	        saved_road = "window.__GRIDATLAS_V9_MAP__.getSource('satnav-saved-road').serialize().data.features"
+876575	        previous_road = page.evaluate(saved_road)
+876576	        expect(load(page, JOB)).to_contain_text('Meadow Gate · 12 m opening · Meadow pump')
+876577	        expect(mode).to_have_value('job')
+876578	        expect(page.locator('#satnav-to .satnav-job-name')).to_be_visible()
+876579	        expect(page.locator('#satnav-to .satnav-job-name')).to_have_text('Meadow pump')
+876580	        expect(page.locator('#satnav-from .satnav-job-name')).to_have_text('Meadow Gate')
+876581	        new_pins = HELPERS['pins'](page, 3, initial)
+876582	        coords = [JOB['gate']['centre']] + [p['coordinate'] for p in JOB['fieldPins']]
+876583	        assert [p['at'] for p in new_pins] == coords
+876584	        assert all(a['at'] != b['at'] for a, b in zip(initial, new_pins))
+876585	        new_road = page.evaluate(saved_road)
+876586	        assert new_road != previous_road and new_road[0]['geometry'] == JOB['savedRoad']['response']['routes'][0]['geometry']
+876587	        assert page.evaluate('''at => {
+876588	          const m=window.__GRIDATLAS_V9_MAP__, el=m.getCanvas(), r=el.getBoundingClientRect(), px=m.project(at);
+876589	          return document.elementFromPoint(px.x + r.left, px.y + r.top) === el;
+876590	        }''', JOB['gate']['centre'])
+876591	        expect(page.get_by_role('button', name='Replay gate checks')).to_be_hidden()
+876592	        invalid = deepcopy(JOB)
+876593	        del invalid['gate']['widthM']
+876594	        expect(load(page, invalid)).to_contain_text('measured opening width')
+876595	        with page.expect_file_chooser() as cancelled:
+876596	            layout.get_by_role('button', name='Import layout or job').tap()
+876597	        cancelled.value.set_files([])
+876598	        assert HELPERS['pins'](page, 3) == new_pins and page.evaluate(saved_road) == new_road
+876599	        expect(guide).to_contain_text('Road · Meadow Gate')
+876600	        def emit(x, y, accuracy=3, age=0):
+876601	            HELPERS['emit_fix'](page, position(x, y), accuracy, age)
+876602	            if not age:
+876603	                HELPERS['measured'](page, position(x, y))
+876604	        for x in (16, 0, -16):
+876605	            emit(x, 8)
+876606	            expect(guide).to_contain_text('Road · Meadow Gate')
+876607	                expect(guide).to_contain_text('0 m road remaining · 8 m to entrance')
+876608	        emit(0, 12)
+876609	        emit(0, 0, 9)
+876610	        emit(0, -13)
+876611	        emit(0, 0)
+876612	        page.evaluate('''() => {
+876613	          for (const hidden of [true, false]) {
+876614	            Object.defineProperty(document, 'hidden', {configurable:true, value:hidden});
+876615	            document.dispatchEvent(new Event('visibilitychange'));
+876616	          delete document.hidden;
+876617	        }''')
+876618	        emit(0, 0, age=20000)
+876619	        expect(guide).to_contain_text('Field · Straight line · Willow turn')
+876620	        expect(page.locator('#satnav-gate-switch')).to_contain_text('Automatic switch')
+876621	        emit(0, -30)
+876622	        expect(guide).to_contain_text('Meadow pump')
+876623	        for road, warning in [(None, 'Saved road unavailable for Meadow Gate'),
+876624	                              ({**JOB['savedRoad'], 'gateId':'wrong'}, 'Check the saved driving approach to Meadow Gate')]:
+876625	            expect(load(page, {**JOB, 'savedRoad':road})).to_contain_text(warning)
+876626	            assert page.evaluate(saved_road) == []
+876627	            assert HELPERS['pins'](page, 3) == new_pins
+876628	            layout.locator('summary').tap()
+876629	            emit(0, -13)
+876630	            expect(guide).to_contain_text('Field · Straight line · Willow turn')
+876631	            expect(page.locator('#satnav-gate-switch')).to_contain_text('Manual field start')
+876632	        survey = page.locator('#satnav-survey')
+876633	        survey.locator('summary').tap()
+876634	        survey.locator('[data-device]').fill('Replay handset')
+876635	        survey.locator('[data-browser]').fill('Replay engine')
+876636	        with page.expect_download() as exported:
+876637	            survey.get_by_role('button', name='Export GeoJSON').tap()
+876638	        evidence = json.loads(exported.value.path().read_bytes())['gateEvidence']
+876639	        assert evidence['generation'] == page.evaluate('window.__GRIDATLAS_ATLAS__.generation')
+876640	        assert evidence['device'] == 'Replay handset' and evidence['safariVersion'] == 'Replay engine'
+876641	        assert evidence['planned'][0]['gate']['widthM'] == 12
+876642	        assert evidence['planned'][0]['savedRoad'] == new_road[0]['geometry']
+876643	        assert len(evidence['walks']) == 6 and not evidence['truncated']
+876644	        switches = [[e['source'] for e in walk['events'] if e['event'] == 'field-switch'] for walk in evidence['walks']]
+876645	        assert switches == [[], [], ['automatic'], [], ['manual'], ['manual']], switches
+876646	        resumed = next(e for e in evidence['walks'][2]['events'] if e['event'] == 'page-visible')
+876647	        assert 'Road · Meadow Gate' in resumed['guidance'] and 'fresh GPS' in resumed['guidance']
+876648	        observations = [e for e in evidence['walks'][0]['events'] if e['event'] == 'observation' and e['measured']]
+876649	        assert len(observations) == 3
+876650	        assert all(e['leg'] == 'road' and e['target'] == 'Meadow Gate' and e['accuracyM'] == 3 for e in observations)
+876651	        assert round(observations[1]['roadRemainingM']) == 0 and round(observations[1]['entranceDistanceM']) == 8
+876652	        assert observations[1]['gapMs'] == observations[1]['fixTimeMs'] - observations[0]['fixTimeMs']
+876653	        assert evidence['planned'][0]['gate']['centre'] != observations[1]['measured']
+876654	        assert all(walk['events'][-1]['event'] == 'end' for walk in evidence['walks'])
+876655	        for walk in evidence['walks'][-2:]:
+876656	            assert any(e['event'] == 'start-on-foot' and e['source'] == 'manual' for e in walk['events'])
+876657	        records = page.evaluate('window.__lineGpsTest.records')
+876658	        assert records['starts'] == records['stops'] and len(records['starts']) == 6
+876659	        assert not any(method != 'GET' or 'Meadow' in path or 'south-opening' in path or 'local-entrance.json' in path
+876660	                       for method, path in requests)
+876661	        print(f'{browser.browser_type.name} {width}×{height}: opposite-side import, cancel, named targets, both distances, three gate cases, stale GPS, restart, field fallback and exported switch evidence passed', flush=True)
+876662	    with ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(GATE['QuietHandler'], directory=GATE['ROOT'])) as server:
+876663	        threading.Thread(target=server.serve_forever, daemon=True).start()
+876664	        url = f'http://127.0.0.1:{server.server_port}' + os.environ.get('SATNAV_JOB_ENTRY', ENTRY)
+876665	                        check(browser, *size, url)
+876666	import {createGateHandoff} from '../handoff.mjs';
+876667	import {createGateLog} from './observations.mjs';
+876668	import {pilot} from '../pilot/plan.mjs';
+876669	import {replayGateChecks} from '../pilot/replay.mjs';
+876670	const roadURL = new URL('../pilot/road.json', import.meta.url);
+876671	export function mountGateControls({api, compass, message, start, mode, render, isActive}) {
+876672	  let imported = null, plan = pilot, gate = null, coordinates = [];
+876673	  const panel = document.getElementById('satnav-compact');
+876674	  const log = createGateLog(window.__GRIDATLAS_ATLAS__.generation, navigator.userAgent, navigator.platform);
+876675	  panel.satnavGateLog = log;
+876676	  let startedAt = 0;
+876677	  const jobOption = new Option('', 'job');
+876678	  const isJob = () => mode.value === 'job' && imported !== null;
+876679	  const endpoints = ['from', 'to'].map(id => {
+876680	    const name = document.createElement('strong');
+876681	    name.className = 'satnav-job-name';
+876682	    document.querySelector('#satnav-' + id).append(name);
+876683	    return name;
+876684	  const switchNote = document.createElement('p');
+876685	  switchNote.id = 'satnav-gate-switch';
+876686	  switchNote.setAttribute('role', 'status');
+876687	  switchNote.hidden = true;
+876688	  message.after(switchNote, actions);
+876689	  const selected = () => mode.value === 'gate' || isJob();
+876690	    if (api.isTracking() && !isJob()) return;
+876691	    const bounds = [plan.roadStart, plan.gate.roadside, plan.gate.fieldSide, ...(geometry?.coordinates ?? []), ...coordinates].reduce(([sw, ne], [x, y]) =>
+876692	    let padding = 55;
+876693	    if (isJob()) {
+876694	      const canvas = map.getCanvas().getBoundingClientRect();
+876696	      const header = document.getElementById('gridatlas-menu-bar')?.getBoundingClientRect();
+876697	      const left = Math.ceil(panelBox.right - canvas.left) + 12;
+876698	      const top = Math.max(16, Math.ceil((header?.bottom ?? canvas.top) - canvas.top) + 12);
+876699	      if (canvas.width - left > 64 && canvas.height - top > 90) {
+876700	        padding = {left, top, right:16, bottom:55};
+876701	    map.fitBounds(bounds, {padding, maxZoom:17, duration:0});
+876702	  function begin(action = 'start-walk') {
+876703	    gate?.restart();
+876704	    startedAt = Date.now();
+876705	    if (selected()) log.start(plan, geometry, action);
+876706	    log.stop('changed plan or mode');
+876707	    switchNote.hidden = true;
+876708	    plan = isJob() ? imported.plan : pilot;
+876709	    gate = isJob() ? imported.model : createGateHandoff(plan, api.maths, compass);
+876710	    coordinates = [plan.gate.centre, ...plan.fieldPins.map(pin => pin.coordinate)];
+876711	    for (const [i, label] of endpoints.entries()) {
+876712	      label.textContent = isJob() ? [plan.gate.name, plan.assetName][i] : '';
+876713	      label.parentElement.classList.toggle('satnav-job-endpoint', isJob());
+876714	    roadStatus = isJob() ? (imported.warning ? 'unavailable' : 'ready') : 'loading';
+876715	    geometry = isJob() ? imported.geometry : null;
+876716	    if (isActive()) begin('select-guidance');
+876717	    if (!isJob()) void loadRoad(revision);
+876718	  function useJob(job) {
+876719	    imported = job;
+876720	    jobOption.textContent = 'Road to field · ' + job.plan.assetName;
+876721	    if (!jobOption.parentElement) mode.add(jobOption);
+876722	    mode.value = 'job';
+876723	    select();
+876724	    const action = start.hidden ? 'start-field-leg' : 'start-on-foot';
+876725	    if (start.hidden) {
+876726	      log.append(action, {source:'manual'});
+876727	      if (gate.startField()) render();
+876728	    let fix = active ? api.getFix() : null;
+876729	    if (fix && fix.timestampMs < startedAt) fix = null;
+876730	    const result = gate.locate(fix);
+876731	    if (active) log.observe(fix, result, plan.assetName);
+876732	    if (!active || onRoad || !isJob()) switchNote.hidden = true;
+876733	    else if (switchNote.hidden) {
+876734	      const automatic = result.enteredBy === 'crossing';
+876735	      const when = new Date(automatic && fix ? fix.timestampMs : Date.now());
+876736	      const clock = when.toLocaleTimeString([], {hour:'2-digit', minute:'2-digit', second:'2-digit', hour12:false});
+876737	      switchNote.textContent = (automatic ? 'Automatic switch' : 'Manual field start') + ' · ' + clock + ' · ' + plan.gate.name;
+876738	      switchNote.hidden = false;
+876739	    replay.hidden = isJob() || active || roadStatus !== 'ready';
+876740	      if (result.status === 'complete') return label + ' · Arrived at ' + plan.assetName;
+876741	    if (result.locked) return plan.gate.name + ' locked · Choose another entrance';
+876742	    else if (!result.roadAvailable) parts.push(isJob() ? imported.warning : 'Saved road unavailable');
+876743	    if (!active && !isJob()) parts.push('Synthetic pilot');
+876744	    if (isJob() && plan.synthetic) parts.push('Fictional job');
+876745	    log.append(document.hidden ? 'page-hidden' : 'page-visible', {source:'browser', guidance:message.textContent});
+876746	    const control = event.target.closest?.('#satnav-compact button, #satnav-compact summary, #gridatlas-dash-toggle, #fs-curtain input[data-layer-id]');
+876747	    if (!control || [start, manual].includes(control)) return;
+876748	    log.append('tap', {source:'manual', control:control.id || control.dataset.layerId || control.textContent.trim().slice(0,80)});
+876749	  function end(reason) {
+876750	    log.stop(reason);
+876751	  return {selected, select, useJob, matchesPlan, attachMap, describe, begin, end};
+876752	// Observations are held only for this page and included in an explicit survey export.
+876753	export function createGateLog(generation, userAgent, platform) {
+876754	  const plans = [], sessions = [], planIds = new Map();
+876755	  let session = null, lastFixTime = null, lastState = null, seenLeg = null;
+876756	  let count = 0, truncated = false;
+876757	  function append(event, data = {}) {
+876758	    if (!session) return;
+876759	    if (count >= 20000) { truncated = true; return; }
+876760	    session.events.push({timeMs:Date.now(), event, ...data});
+876761	    count++;
+876762	  function start(plan, road, action) {
+876763	    if (!planIds.has(plan)) {
+876764	      planIds.set(plan, plans.length);
+876765	      plans.push({gate:plan.gate, assetName:plan.assetName, roadStart:plan.roadStart, savedRoad:road,
+876766	        fieldPins:plan.fieldPins, synthetic:plan.synthetic === true || plan.source?.startsWith('Synthetic') === true});
+876767	    session = {planIndex:planIds.get(plan), events:[]};
+876768	    sessions.push(session);
+876769	    lastFixTime = null;
+876770	    lastState = null;
+876771	    seenLeg = 'road';
+876772	    append(action, {source:'manual', leg:'road', target:plan.gate.name});
+876773	  function observe(fix, result, assetName) {
+876774	    const state = {
+876775	      leg:result.leg, target:result.status === 'complete' ? assetName : result.target ?? null,
+876776	      quality:result.quality, status:result.status ?? null, roadRemainingM:result.roadRemainingM ?? null,
+876777	      entranceDistanceM:result.gateDistanceM ?? null, fieldRemainingM:result.remainingM ?? null,
+876778	    if (result.leg !== seenLeg) {
+876779	      seenLeg = result.leg;
+876780	      append('field-switch', {source:result.enteredBy === 'crossing' ? 'automatic' : 'manual',
+876781	        fixTimeMs:fix?.timestampMs ?? null, ...state});
+876782	    // Rendering may run several times for one GPS observation.
+876783	    if (lastState && lastState.fix === fix && lastState.leg === result.leg) return;
+876784	    lastState = {fix, leg:result.leg};
+876785	    const time = fix?.timestampMs;
+876786	    const gapMs = Number.isFinite(time) && lastFixTime !== null ? time - lastFixTime : null;
+876787	    if (Number.isFinite(time)) lastFixTime = time;
+876788	    append('observation', {fixTimeMs:time ?? null, gapMs, measured:fix ? [fix.longitude, fix.latitude] : null,
+876789	      accuracyM:fix?.accuracyM ?? null, ...state});
+876790	  function stop(reason) {
+876791	    append('end', {reason});
+876792	    session = null;
+876793	  function snapshot(device, safariVersion) {
+876794	    if (!sessions.length) return null;
+876795	    const safari = /Version\/([\d.]+).*Safari\//.exec(userAgent);
+876796	    return {schema:'ventus.satnav.gate-evidence.v1', generation, device:device || platform || null,
+876797	      safariVersion:safariVersion || (safari && !/CriOS|FxiOS|EdgiOS/.test(userAgent) ? safari[1] : null),
+876798	      userAgent, planned:plans, walks:sessions, truncated};
+876799	  return {start, observe, append, stop, snapshot, hasWalks:() => sessions.length > 0};
+876800	export const JOB_SCHEMA = 'ventus.satnav.gate-job.v1';
+876801	function label(value, field) {
+876802	  if (typeof value !== 'string' || !value.trim()) throw Error('Missing ' + field + '.');
+876803	  if (value.length > 200) throw Error('Shorten ' + field + ' to 200 characters.');
+876804	  return value.trim();
+876805	function point(value, field) {
+876806	  if (!Array.isArray(value) || value.length !== 2 || !value.every(Number.isFinite) ||
+876807	      Math.abs(value[0]) > 180 || Math.abs(value[1]) > 90) {
+876808	    throw Error('Check ' + field + '. Use [longitude, latitude] in WGS84.');
+876809	  return value.slice();
+876810	// A missing job item rejects the import. An explicitly unavailable or wrong
+876811	// approach leaves a complete, named field plan which can be started on foot.
+876812	export function prepareGateJob(doc, maths, compass) {
+876813	  if (doc?.schema !== JOB_SCHEMA) throw Error('Choose a SatNav entrance job.');
+876814	  const input = doc.gate;
+876815	  if (!input) throw Error('Missing agreed entrance.');
+876816	  const gate = {
+876817	    id: label(input.id, 'entrance reference'),
+876818	    name: label(input.name, 'entrance name'),
+876819	    centre: point(input.centre, 'entrance centre'),
+876820	    roadside: point(input.roadside, 'roadside arrival point'),
+876821	    fieldSide: point(input.fieldSide, 'point inside the field'),
+876822	    widthM: input.widthM,
+876823	    agreed: input.agreed === true,
+876824	    locked: input.locked ?? false,
+876825	  if (!gate.agreed) throw Error('Confirm the agreed entrance for ' + gate.name + '.');
+876826	  if (typeof gate.locked !== 'boolean') throw Error('Check the locked status of ' + gate.name + '.');
+876827	  if (!Number.isFinite(gate.widthM) || gate.widthM <= 0) throw Error('Enter the measured opening width in metres for ' + gate.name + '.');
+876828	  if (maths.distanceKm(...gate.centre, ...gate.fieldSide) * 1000 < 3) throw Error('Place the field-side point at least 3 m inside ' + gate.name + '.');
+876829	  const roadStart = point(doc.roadStart, 'start of the saved driving approach');
+876830	  const assetName = label(doc.assetName, 'asset name');
+876831	  if (!Array.isArray(doc.fieldPins) || !doc.fieldPins.length || doc.fieldPins.length >= 20000) {
+876832	    throw Error('Provide 1 to 19,999 ordered field pins ending at ' + assetName + '.');
+876833	  const ids = new Set([gate.id]);
+876834	  const fieldPins = doc.fieldPins.map((pin, index) => {
+876835	    const field = 'field pin ' + (index + 1);
+876836	    const id = label(pin?.id, field + ' reference');
+876837	    if (ids.has(id)) throw Error('Use a unique reference for ' + field + '.');
+876838	    ids.add(id);
+876839	    return {id, name:label(pin.name, field + ' name'), coordinate:point(pin.coordinate, field)};
+876840	  if (fieldPins.at(-1).name !== assetName) throw Error('The last field pin must be the destination, ' + assetName + '.');
+876841	  if (!Object.hasOwn(doc, 'savedRoad')) throw Error('Missing saved driving approach. Supply savedRoad, or null for a field-only job.');
+876842	  const plan = {gate, assetName, roadStart, fieldPins, synthetic:doc.synthetic === true};
+876843	  const model = createGateHandoff(plan, maths, compass);
+876844	  const bearing = maths.initialBearingDeg(...gate.centre, ...gate.fieldSide);
+876845	  const roadsideBearing = maths.initialBearingDeg(...gate.centre, ...gate.roadside);
+876846	  const offset = maths.distanceKm(...gate.centre, ...gate.roadside) * 1000;
+876847	  const angle = (roadsideBearing - bearing) * Math.PI / 180;
+876848	  const besideGate = offset <= 35 && offset * Math.cos(angle) < -1 && Math.abs(offset * Math.sin(angle)) <= gate.widthM / 2;
+876849	  let warning = '';
+876850	  if (doc.savedRoad === null) warning = 'Saved road unavailable for ' + gate.name;
+876851	  else if (!besideGate || !model.setRoad(doc.savedRoad)) warning = 'Check the saved driving approach to ' + gate.name;
+876852	  const geometry = !warning ? doc.savedRoad.response.routes[0].geometry : null;
+876853	  return {plan, model, geometry, warning};
+876854	import * as maths from '../../../vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/vendor/grid-distance-maths/src/geodesy.mjs';
+876855	import * as compass from '../../../vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/nav/compass.mjs';
+876856	import {createPedestrianRouter} from '../../council/council-router.mjs';
+876857	import {prepareGateJob} from './plan.mjs';
+876858	const read = path => JSON.parse(readFileSync(new URL(path, import.meta.url)));
+876859	const job = read('./south-meadow-fictional.json');
+876860	const open = (doc = job) => prepareGateJob(doc, maths, compass);
+876861	for (const [field, change, message] of [
+876862	  ['entrance', j => delete j.gate, /agreed entrance/],
+876863	  ['opening', j => delete j.gate.widthM, /measured opening width/],
+876864	  ['roadside', j => delete j.gate.roadside, /roadside arrival/],
+876865	  ['field side', j => j.gate.fieldSide = j.gate.centre, /inside Meadow Gate/],
+876866	  ['agreement', j => j.gate.agreed = false, /Confirm the agreed/],
+876867	  ['road start', j => delete j.roadStart, /start of the saved/],
+876868	  ['saved road', j => delete j.savedRoad, /Missing saved driving/],
+876869	  ['pins', j => j.fieldPins = [], /ordered field pins/],
+876870	  ['pin coordinates', j => j.fieldPins[0].coordinate = [null, 3], /field pin 1/],
+876871	  ['duplicate pin', j => j.fieldPins[0].id = j.fieldPins[1].id, /unique reference/],
+876872	  ['destination', j => j.fieldPins.reverse(), /last field pin/],
+876873	  test('identifies incomplete ' + field, () => {
+876874	    const copy = structuredClone(job);
+876875	    change(copy);
+876876	    assert.throws(() => open(copy), message);
+876877	for (const [why, change] of [
+876878	  ['unavailable', j => j.savedRoad = null],
+876879	  ['external URL', j => j.savedRoad = 'https://example.invalid/road.json'],
+876880	  ['another gate', j => j.savedRoad.gateId = 'other'],
+876881	  ['wrong road end', j => j.savedRoad.response.routes[0].geometry.coordinates[3] = j.gate.fieldSide],
+876882	  ['wrong side of the boundary', j => j.gate.fieldSide = j.gate.roadside],
+876883	  test(why + ' road preserves the named field job', () => {
+876884	    const {model, geometry, warning} = open(copy);
+876885	    assert.match(warning, /Meadow Gate/);
+876886	    assert.equal(geometry, null);
+876887	    assert.equal(model.locate(null).roadAvailable, false);
+876888	    assert.equal(model.startField(), true);
+876889	    assert.equal(model.locate(null).target, 'Willow turn');
+876890	test('opposite-side job keeps both distances, targets and switch reasons', () => {
+876891	  const {model, warning} = open();
+876892	  assert.equal(warning, '');
+876893	  function step(coordinates, accuracyM = 3) {
+876894	    const [longitude, latitude] = coordinates;
+876895	    return model.locate({longitude, latitude, accuracyM, timestampMs:time}, time);
+876896	  const gate = job.gate;
+876897	  const beside = step(gate.roadside);
+876898	  assert.equal(beside.target, 'Meadow Gate');
+876899	  assert.equal(Math.round(beside.roadRemainingM), 0);
+876900	  assert.equal(Math.round(beside.gateDistanceM), 8);
+876901	  assert.equal(step([gate.roadside[0] + .0002, gate.roadside[1]]).leg, 'road');
+876902	  model.restart();
+876903	  step(gate.roadside);
+876904	  step(gate.centre, 9);
+876905	  assert.equal(step(gate.fieldSide).leg, 'road');
+876906	  step(gate.centre);
+876907	  const crossed = step(gate.fieldSide);
+876908	  assert.equal(crossed.enteredBy, 'crossing');
+876909	  assert.equal(crossed.target, 'Willow turn');
+876910	  assert.equal(step(job.fieldPins[0].coordinate).target, 'Meadow pump');
+876911	  assert.equal(step(job.fieldPins[1].coordinate).status, 'complete');
+876912	test('BCC/21 still follows three connected sections and London is outside coverage', () => {
+876913	  const bristol = read('../../council/bristol-footpaths.geojson');
+876914	  const route = createPedestrianRouter({bristol}, maths);
+876915	  const coords = code => bristol.features.find(f => f.properties.ROUTE_CODE === code).geometry.coordinates;
+876916	  const start = coords('BCC/21/10')[0], end = coords('BCC/21/30').at(-1);
+876917	  const result = route(start, end);
+876918	  assert.equal(result.status, 'mapped');
+876919	  assert.ok(Math.abs(result.distanceM - 578) < 1, String(result.distanceM));
+876920	  assert.match(result.attribution, /Bristol City Council/);
+876921	  assert.equal(route(start, [-0.1276, 51.5072]).reason, 'outside-coverage');
+876922	// Illustrative coordinates and opening, designed for replay. No surveyed access is asserted.
+876923	export const pilot = {
+876924	  "assetName": "Pilot asset",
+876925	  "source": "Synthetic job plan, 28 November 2026",
+876926	  "roadStart": [
+876927	    -1.5008658,
+876928	    51.4999281
+876930	  "gate": {
+876931	    "id": "pilot-gate",
+876932	    "name": "Pilot gate",
+876933	    "agreed": true,
+876934	    "locked": false,
+876935	    "centre": [
+876936	      -1.5,
+876937	      51.5
+876939	    "roadside": [
+876940	      51.4999281
+876941	    "fieldSide": [
+876942	      51.5001258
+876943	    "widthM": 12
+876945	  "fieldPins": [
+876947	      "id": "turn",
+876948	      "name": "Turning pin",
+876949	      "coordinate": [
+876950	        -1.5,
+876951	        51.5002695
+876953	      "id": "asset",
+876954	      "name": "Pilot asset",
+876955	        -1.4995671,
+876957	import {pilot} from './plan.mjs';
+876958	// Off-site phone replay. Its fixes stay inside separate model instances.
+876959	export function replayGateChecks(saved, maths, compass) {
+876960	  const cases = [
+876961	    ['8 m beside gate', [[-15,-8,4], [0,-8,4], [15,-8,4]]],
+876962	    ['Through gate', [[0,-12,4], [0,0,4], [0,12,4]]],
+876963	    ['Uncertain crossing', [[0,-12,4], [0,0,9], [0,12,4]]],
+876964	  return cases.map(([label, samples]) => {
+876965	    const model = createGateHandoff(pilot, maths, compass);
+876966	    model.setRoad(saved);
+876968	    for (const [i, [east, north, accuracyM]] of samples.entries()) {
+876969	      const across = maths.destinationPoint(...pilot.gate.centre, Math.abs(east) / 1000, east < 0 ? 270 : 90);
+876970	      const [longitude, latitude] = maths.destinationPoint(...across, Math.abs(north) / 1000, north < 0 ? 180 : 0);
+876971	      const timestampMs = 1000 + i * 1000;
+876972	      result = model.locate({longitude, latitude, accuracyM, timestampMs}, timestampMs);
+876973	    return {label, leg:result.leg};
+876974	"""Exercise the actual field-map Layers control while direct guidance is active."""
+876975	compact = run_path(str(Path(__file__).resolve().parents[1] / 'compact-browser.py'))
+876976	SITE = os.environ.get('WALK_TEST_URL', 'http://127.0.0.1:8873/atlas/v/satnav-walk-202611281345/')
+876977	def check(browser, engine, width, height):
+876978	    with browser.new_context(viewport={'width': width, 'height': height},
+876979	                             is_mobile=True, has_touch=True) as context:
+876980	        context.add_init_script(compact['GPS_SPY'])
+876981	        page.goto(SITE, wait_until='domcontentloaded', timeout=90000)
+876982	        page.wait_for_function("""() => document.querySelector('#gridatlas-menu-bar') &&
+876983	            document.querySelector('#satnav-compact')?.satnavSurvey?.getMap()?.getLayer('l-400') &&
+876984	            document.querySelectorAll('#fs-curtain-keys input[data-layer-id]').length >= 40""",
+876985	                               timeout=90000)
+876986	        expect(start).to_be_visible()
+876987	        gap = page.evaluate("""() => document.querySelector('#satnav-from').getBoundingClientRect().top
+876988	            - document.querySelector('#gridatlas-menu-bar').getBoundingClientRect().bottom""")
+876989	        assert gap >= 7, gap
+876990	        target = compact['map_canvas_tap'](page)['coordinates']
+876991	        page.evaluate('at => window.__lineGpsTest.emit(at, 4)', [target[0], target[1] - .00057])
+876992	        guidance = page.locator('#satnav-walk-guidance')
+876993	        expect(guidance).to_contain_text('Direct to pin')
+876994	        expect(guidance).to_contain_text('° true')
+876995	        before = guidance.inner_text()
+876996	        button = page.locator('#gridatlas-dash-toggle')
+876997	        panel = page.locator('#fs-curtain')
+876998	        expect(button).to_have_attribute('aria-expanded', 'false')
+876999	        button.tap()
+877000	        expect(panel).to_be_visible()
+877001	        expect(button).to_have_attribute('aria-expanded', 'true')
+877002	        layer = panel.locator('input[data-layer-id="400"]')
+877003	        source = page.locator('#scada-ui-container input[data-layer-id="400"]')
+877004	        original = layer.is_checked()
+877005	        assert layer.is_checked() == source.is_checked() == (not original)
+877006	        page.wait_for_function("""state => window.__GRIDATLAS_V9_MAP__.getLayoutProperty('l-400','visibility') === state""",
+877007	                               arg='none' if original else 'visible')
+877008	        page.evaluate('at => window.__lineGpsTest.emit(at, 4)', [target[0], target[1] - .00032])
+877009	        expect(guidance).not_to_have_text(before)
+877010	        expect(panel).to_be_hidden()
+877011	        assert layer.is_checked() == (not original)
+877012	                               arg='visible' if original else 'none')
+877013	        expect(guidance).to_have_text('Walk stopped')
+877014	        print(f'{engine} {width}×{height}: {gap:g}px header gap, 400 kV switched both ways, '
+877015	              'layer panel reopened, live guidance updated, one GPS watch started and cleared.', flush=True)
+877016	        for name in os.environ.get('LINE_TEST_BROWSERS', 'chromium,webkit').split(','):
+877017	            options = {'args': ['--use-gl=angle', '--use-angle=swiftshader', '--enable-webgl',
+877018	                                '--enable-unsafe-swiftshader']} if name == 'chromium' else {}
+877019	            browser = getattr(playwright, name).launch(**options)
+877020	                    check(browser, name, *viewport)
+877021	"""Exercise the switch from the fictional entrance to a personal walk with synthetic GPS."""
+877022	gate = run_path(str(HERE / 'gate/browser.py'))
+877023	helpers = gate['HELPERS']
+877024	tap = run_path(str(HERE.parent / 'pedestrian-pilot/bristol-browser.py'))['tap_endpoint']
+877025	ENTRY = '/atlas/v/satnav-road-to-field-202611281800/'
+877026	def check(browser, size, url):
+877027	    with browser.new_context(viewport=dict(zip(('width', 'height'), size)), is_mobile=True, has_touch=True) as ctx:
+877028	        ctx.add_init_script(helpers['GPS_SPY'])
+877029	        ctx.route('**/*', functools.partial(gate['network'], host='127.0.0.1', broken_road=False))
+877030	        page.goto(url + '?pilot', wait_until='commit')
+877031	        page.wait_for_function("window.__GRIDATLAS_V9_MAP__?.getLayer('l-sat') && document.querySelector('#satnav-start-field')", timeout=60_000)
+877032	        sample = helpers['pins'](page, 3)
+877033	        gps, local_to = page.evaluate("""() => {
+877034	          const api = document.querySelector('#satnav-compact').satnavSurvey;
+877035	          const turningPin = api.getPins()[1].coordinate;
+877036	          return [77.84, 77.20].map(km => api.maths.destinationPoint(...turningPin, km, 85.1));
+877037	        helpers['emit_fix'](page, gps, 7)
+877038	        helpers['measured'](page, gps)
+877039	        tap(page, 'to', local_to)
+877040	        local = helpers['pins'](page, 2)
+877041	        assert local[0]['at'] == gps and local[0]['role'] == 'start-point'
+877042	        assert helpers['surface_distance'](local[1]['at'], local_to) < 2
+877043	        expect(guide).to_contain_text(re.compile(r'63[89] m to destination|64[012] m to destination'))
+877044	        expect(guide).not_to_contain_text('Waypoint')
+877045	        expect(page.locator('#satnav-status')).not_to_contain_text(' km')
+877046	        # A waypoint explicitly chosen by the user must still be followed.
+877047	        tap(page, 'add', sample[1]['at'])
+877048	        personal = helpers['pins'](page, 3)
+877049	        expect(guide).to_contain_text('straight to destination')
+877050	        expect(guide).to_contain_text('77.84 km to waypoint')
+877051	        expect(guide).to_contain_text('155.04 km remaining via pins')
+877052	        assert helpers['pins'](page, 3, personal) == sample
+877053	        mode.select_option('direct')
+877054	        assert helpers['pins'](page, 3, sample) == personal
+877055	        page.locator('#satnav-undo').tap()
+877056	        assert helpers['pins'](page, 2) == local
+877057	        expect(guide).not_to_contain_text(' km')
+877058	        # No location permission or GPS observation yet. Cancelling an edit
+877059	        # leaves the replay visible. Committing a personal TO drops its pins.
+877060	        page.reload(wait_until='commit')
+877061	        assert helpers['pins'](page, 3) == sample
+877062	        assert helpers['pins'](page, 0) == []
+877063	        solo = helpers['pins'](page, 1)
+877064	        assert solo[0]['role'] == 'destination-point'
+877065	        assert helpers['pins'](page, 2)[0]['at'] == gps
+877066	        expect(guide).to_contain_text('m to destination')
+877067	        print(f'{browser.browser_type.name} {size}: local destination, intentional via, restored plan and fresh GPS passed', flush=True)
+877068	    with ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(gate['QuietHandler'], directory=gate['ROOT'])) as server:
+877070	                options = {'args': ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader']} if engine == 'chromium' else {}
+877071	                if engine == 'chromium' and os.environ.get('CHROMIUM_PATH'):
+877072	                with getattr(playwright, engine).launch(**options) as browser:
+877073	                        check(browser, size, url)
+877074	"""Start the same walk from map taps, the device's saved plan and a native file import."""
+877075	helpers = run_path(str(Path(__file__).resolve().parents[1] / "waypoint-browser.py"))
+877076	SITE = os.environ.get("LINE_TEST_URL", "http://127.0.0.1:8873/atlas/v/satnav-walk-202611281345/")
+877077	SURVEY = "document.querySelector('#satnav-compact').satnavSurvey"
+877078	def open_map(page):
+877079	    page.goto(SITE, wait_until="domcontentloaded")
+877080	    page.wait_for_function("!!window.__GRIDATLAS_V9_MAP__?.getLayer('l-sat')", timeout=60000)
+877081	    expect(page.locator("#satnav-walk-start")).to_be_visible(timeout=30000)
+877082	    page.wait_for_function(SURVEY + ".getMap() === window.__GRIDATLAS_V9_MAP__")
+877083	def disclosure(page, name):
+877084	    summary = page.locator("summary").filter(has_text=re.compile(rf"^{re.escape(name)}$"))
+877085	    area = summary.locator("..")
+877086	    if not area.evaluate("el => el.open"):
+877088	def direct(page, metres, bearing):
+877089	    distances = "|".join(str(i) for i in range(metres - 2, metres + 3))
+877090	    bearings = "|".join(str(i % 360) for i in range(bearing - 2, bearing + 3))
+877091	    expect(page.locator("#satnav-walk-guidance")).to_have_text(
+877092	        re.compile(rf"Direct to pin · (?:{distances}) m · (?:{bearings})° true")
+877093	def feature(kind, coordinates, role, **properties):
+877094	    return {"type": "Feature", "geometry": {"type": kind, "coordinates": coordinates},
+877095	            "properties": {"satnavRole": role, **properties}}
+877096	def check_browser(engine, name, width, height):
+877097	    options = {"args": ["--enable-webgl", "--use-gl=angle", "--use-angle=swiftshader",
+877098	                        "--enable-unsafe-swiftshader"]} if name == "chromium" else {}
+877099	    # An ephemeral WebKit context discards its cache when its last tab closes.
+877100	    with TemporaryDirectory() as profile, engine.launch_persistent_context(
+877101	        profile, viewport={"width": width, "height": height}, is_mobile=True, has_touch=True, **options
+877102	    ) as context:
+877103	        context.add_init_script(helpers["GPS_SPY"])
+877104	        open_map(page)
+877105	        page.evaluate("window.__GRIDATLAS_V9_MAP__.jumpTo({center:[-1.5,51.5],zoom:17}); void 0")
+877106	        helpers["place"](page, "from", 16)
+877107	        helpers["pins"](page, 1)
+877108	        helpers["place"](page, "to", 9)
+877109	        helpers["pins"](page, 2)
+877110	        plan = page.evaluate(SURVEY + ".getEndpoints()")
+877111	        start, end = plan
+877112	        south = [end[0], end[1] - 63 / 111195]
+877113	        start_button = page.get_by_role("button", name="Start walk", exact=True)
+877114	        stop_button = page.get_by_role("button", name="Stop walk", exact=True)
+877115	        start_button.tap()
+877116	        helpers["emit_fix"](page, south, accuracy=4)
+877117	        direct(page, 63, 0)
+877118	        offline = disclosure(page, "Offline plan")
+877119	        offline.get_by_role("button", name="Save plan", exact=True).tap()
+877120	        expect(offline.get_by_role("status")).to_contain_text("Saved.", timeout=25000)
+877121	        assert page.evaluate(SURVEY + ".getEndpoints()") == plan
+877122	        stop_button.tap()
+877123	        # Reopen the same address in this device context, with no in-memory plan.
+877124	        page.close()
+877125	        assert page.evaluate(SURVEY + ".getEndpoints()") == [None, None]
+877126	        restore = offline.get_by_role("button", name="Use saved plan")
+877127	        restore.tap()
+877128	        expect(offline.get_by_role("status")).to_contain_text("Saved plan loaded · 2 pins")
+877129	        assert page.evaluate("window.__lineGpsTest.records.starts") == []
+877130	        helpers["emit_fix"](page, end, accuracy=4)
+877131	        expect(page.locator("#satnav-walk-guidance")).to_contain_text("Arrived")
+877132	        east = [end[0] + 100 / (111195 * math.cos(math.radians(end[1]))), end[1]]
+877133	        record = [east[0] + .002, east[1] + .002]
+877134	            feature("LineString", [start, east], "planned-route", name="Design walk"),
+877135	            feature("Point", record, "walked-fix", accuracyM=4, timestampMs=1000),
+877136	            feature("LineString", [south, record], "walked-track", accuracyM=[4, 4], timestampMs=[2000, 3000]),
+877137	        layout = disclosure(page, "Layouts")
+877138	        with page.expect_file_chooser() as picker:
+877139	            layout.get_by_role("button", name="Import layout").tap()
+877140	        picker.value.set_files({"name": "walk.geojson", "mimeType": "application/geo+json",
+877141	                                "buffer": json.dumps(data).encode()})
+877142	        expect(layout.get_by_role("status")).to_contain_text("1 design · 2 recorded")
+877143	        expect(layout.get_by_role("combobox").locator("option")).to_have_text(["Design walk"])
+877144	        layout.get_by_role("button", name="Use for walk").tap()
+877145	        assert page.evaluate(SURVEY + ".getEndpoints()") == [start, east]
+877146	        direct(page, 100, 90)
+877147	        helpers["measured"](page, end)
+877148	        offline.get_by_role("button", name="Forget saved plan").tap()
+877149	        expect(offline.get_by_role("status")).to_contain_text("removed")
+877150	        expect(offline.get_by_role("status")).to_contain_text("No saved plan")
+877151	        assert page.evaluate("window.__lineGpsTest.records") == {"starts": [1, 2], "stops": [1, 2]}
+877152	        print(f"{name} {width}×{height}: hand-placed, restored and imported starts passed; "
+877153	              "old arrival replaced by 100 m east; recorded features excluded; all watches cleared.", flush=True)
+877154	            for size in [(390, 664), (664, 390)]:
+877155	                check_browser(getattr(driver, engine), engine, *size)
+877156	"""Touch and GPS regression for the composed GridAtlas waypoint map."""
+877157	from playwright.sync_api import TimeoutError as PlaywrightTimeout, expect, sync_playwright
+877158	# V1 and V2 use the same geolocation contract and independent distance oracle.
+877159	compact = run_path(str(Path(__file__).with_name('compact-browser.py')))
+877160	GPS_SPY = compact['GPS_SPY'] + ''';
+877161	  const gps = navigator.geolocation;
+877162	  const watch = gps.watchPosition.bind(gps);
+877163	  let lastHandler;
+877164	  gps.watchPosition = (success, error, options) => {
+877165	    lastHandler = success;
+877166	    return watch(success, error, options);
+877167	  // A browser may deliver an already-queued callback after clearWatch.
+877168	  window.__waypointSample = ([longitude, latitude], heading, speed) => lastHandler({
+877169	    coords:{longitude, latitude, accuracy:5, heading, speed}, timestamp:Date.now()
+877170	})()'''
+877171	surface_distance = compact['surface_distance']
+877172	SITE = os.environ.get('LINE_TEST_URL', 'http://127.0.0.1:8873/atlas/v/satnav-waypoints-202611281300/')
+877173	PLANNED = 'gridatlas-satnav-waypoints'
+877174	POSITION = 'gridatlas-satnav-position'
+877175	READ_PINS = '''({source, count, previous}) => {
+877176	  const data = window.__GRIDATLAS_V9_MAP__.getSource(source)?.serialize()?.data;
+877177	  if (!Array.isArray(data?.features)) return null;
+877178	  const points = data.features.filter(f => f.geometry.type === 'Point' &&
+877179	    ['start-point', 'waypoint', 'destination-point'].includes(f.properties.role));
+877180	  const pins = points.map(f => ({id:f.properties.pinId, role:f.properties.role, at:f.geometry.coordinates}));
+877181	  if (count != null && pins.length !== count) return null;
+877182	  if (previous && JSON.stringify(previous) === JSON.stringify(pins)) return null;
+877183	  return pins;
+877185	def pins(page, count=None, previous=None):
+877186	        return page.wait_for_function(READ_PINS, arg={'source': PLANNED, 'count': count,
+877187	                                      'previous': previous}, timeout=10000).json_value()
+877188	    except PlaywrightTimeout as error:
+877189	        observed = page.evaluate(READ_PINS, {'source': PLANNED})
+877190	        status = page.locator('#satnav-status').inner_text()
+877191	        raise AssertionError(f'Expected {count} pins, saw {observed}. Map status {status!r}') from error
+877192	def clear_map_pixel(page, cell, used=()):
+877193	    """Find a visible canvas pixel near the chosen grid cell, outside controls."""
+877194	    return page.wait_for_function('''({cell,used}) => {
+877195	      const canvas = map.getCanvas(), rect = canvas.getBoundingClientRect();
+877196	      const xs = [.22, .32, .42, .52, .62, .72, .82, .91], ys = [.48, .58, .68, .78, .88];
+877197	      const preferred = [xs[cell % xs.length], ys[Math.floor(cell / xs.length) % ys.length]];
+877198	      const candidates = xs.flatMap(x => ys.map(y => [x,y]));
+877199	      candidates.sort((a,b) => Math.hypot(a[0]-preferred[0],a[1]-preferred[1]) -
+877200	                                  Math.hypot(b[0]-preferred[0],b[1]-preferred[1]));
+877201	      for (const [fx,fy] of candidates) {
+877202	        const x = Math.round(rect.left + rect.width*fx), y = Math.round(rect.top + rect.height*fy);
+877203	        if (used.some(([px,py]) => Math.hypot(px-x,py-y) < 8)) continue;
+877204	        const previous = used[used.length-1];
+877205	        if (previous && Math.hypot(previous[0]-x,previous[1]-y) < 90) continue;
+877206	        if (document.elementFromPoint(x,y) === canvas) {
+877207	          return {x,y,at:map.unproject([x-rect.left,y-rect.top]).toArray()};
+877208	    }''', arg={'cell':cell, 'used':used}, timeout=15000).json_value()
+877209	def place(page, control, cell, used=None):
+877210	    page.locator('#satnav-' + control).tap()
+877211	    pixel = clear_map_pixel(page, cell, used or ())
+877212	    page.touchscreen.tap(pixel['x'], pixel['y'])
+877213	    if used is not None:
+877214	        used.append([pixel['x'], pixel['y']])
+877215	    return pixel['at']
+877216	def emit_fix(page, at, accuracy=5, age=0):
+877217	    page.evaluate('args => window.__lineGpsTest.emit(...args)', [at, accuracy, age])
+877218	def measured(page, at):
+877219	    page.wait_for_function('''({source,at,missing}) => {
+877220	      const features = window.__GRIDATLAS_V9_MAP__.getSource(source)?.serialize()?.data?.features;
+877221	      if (!Array.isArray(features)) return false;
+877222	      const fix = features.find(f => f.properties.role === 'measured-gps');
+877223	      const ring = features.some(f => f.properties.role === 'gps-accuracy');
+877224	      return missing ? !fix && !ring : ring && JSON.stringify(fix?.geometry.coordinates) === JSON.stringify(at);
+877225	    }''', arg={'source': POSITION, 'at': at, 'missing': at is None}, timeout=10000)
+877226	def check_bearing(page, planned, at):
+877227	    page.evaluate('at => window.__waypointSample(at, 77, 1.3)', at)
+877228	    expect(page.locator('#satnav-status')).to_contain_text('GPS course 77°')
+877229	    guide = page.locator('#satnav-guide')
+877230	    expect(guide).to_contain_text('remaining')
+877231	    match = re.search(r'Pin (\d+) · (\d+) m · (\d+)° true', guide.inner_text())
+877232	    assert match, guide.inner_text()
+877233	    index, metres, degrees = map(int, match.groups())
+877234	    end = planned[index - 1]['at']
+877235	    lon1, lat1, lon2, lat2 = map(math.radians, [*at, *end])
+877236	    east = math.sin(lon2 - lon1) * math.cos(lat2)
+877237	    north = math.cos(lat1) * math.sin(lat2) - math.sin(lat1) * math.cos(lat2) * math.cos(lon2 - lon1)
+877238	    expected = math.degrees(math.atan2(east, north)) % 360
+877239	    assert abs((degrees - expected + 180) % 360 - 180) <= 1
+877240	    assert abs(surface_distance(at, end) - metres) < 2
+877241	    page.evaluate('at => window.__waypointSample(at, 77, 0)', at)
+877242	    expect(page.locator('#satnav-status')).not_to_contain_text('GPS course')
+877243	def check_map_gestures(page, expected):
+877244	    map_object = 'window.__GRIDATLAS_V9_MAP__'
+877245	    assert page.evaluate(f'{map_object}.dragPan.isEnabled() && {map_object}.touchZoomRotate.isEnabled()')
+877246	    pixel = clear_map_pixel(page, 13)
+877247	    centre = page.evaluate(f'{map_object}.getCenter().toArray()')
+877248	    page.mouse.move(pixel['x'], pixel['y'])
+877249	    page.mouse.down()
+877250	    page.mouse.move(pixel['x'] - 40, pixel['y'] - 16, steps=5)
+877251	    page.mouse.up()
+877252	    page.wait_for_function('at => !window.__GRIDATLAS_V9_MAP__.isMoving() && Math.abs(window.__GRIDATLAS_V9_MAP__.getCenter().lng-at[0])>1e-6', arg=centre)
+877253	    assert pins(page, len(expected)) == expected
+877254	        page.wait_for_function("window.__GRIDATLAS_V9_MAP__?.getLayer('l-sat')", timeout=60000)
+877255	        expect(page.locator('#satnav-from')).to_be_enabled(timeout=45000)
+877256	        assert canvas and canvas['width'] * canvas['height'] >= width * height * .85
+877257	        page.evaluate('() => { window.__GRIDATLAS_V9_MAP__.jumpTo({center:[-1.50,51.50],zoom:17}); }')
+877258	        first = place(page, 'from', 16)
+877259	        last = place(page, 'to', 9)
+877260	        original = pins(page, 2)
+877261	        assert [p['role'] for p in original] == ['start-point', 'destination-point']
+877262	        assert surface_distance(first, original[0]['at']) < 2
+877263	        assert surface_distance(last, original[-1]['at']) < 2
+877264	        assert pins(page, 2) == original
+877265	        gps_start = [first[0] + .0003, first[1] + .0002]
+877266	        emit_fix(page, gps_start)
+877267	        measured(page, gps_start)
+877268	        assert pins(page, 2) == original, 'Start GPS replaced the planned FROM'
+877269	        manual = place(page, 'from', 14)
+877270	        current = pins(page, 2)
+877271	        assert surface_distance(manual, current[0]['at']) < 2
+877272	        assert current[-1] == original[-1]
+877273	        check_bearing(page, current, [manual[0] + .001, manual[1] + .001])
+877274	        # Each point uses an actual tap on the canvas. TO must stay at the end.
+877275	        tapped = []
+877276	        for i in range(12):
+877277	            before = current
+877278	            coordinate = place(page, 'add', i, tapped)
+877279	            current = pins(page, len(before) + 1)
+877280	            assert current[:-2] == before[:-1] and current[-1] == before[-1]
+877281	            assert current[-2]['role'] == 'waypoint'
+877282	            assert surface_distance(coordinate, current[-2]['at']) < 2
+877283	        assert len({p['id'] for p in current}) == len(current)
+877284	        assert pins(page, len(before)) == before
+877285	        # A pin dropped at the measured fix remains fixed when the walker moves.
+877286	        at = [first[0] + .00013, first[1] + .00011]
+877287	        emit_fix(page, at)
+877288	        measured(page, at)
+877289	        page.locator('#satnav-add').tap()
+877290	        page.locator('#satnav-use-fix').tap()
+877291	        current = pins(page, len(before) + 1)
+877292	        assert current[-2]['at'] == at
+877293	        moved = [at[0] + .00018, at[1]]
+877294	        emit_fix(page, moved)
+877295	        measured(page, moved)
+877296	        assert pins(page, len(current)) == current
+877297	        # Replacing an endpoint preserves the IDs and positions of all other pins.
+877298	        previous = current
+877299	        endpoint = place(page, 'to', 17)
+877300	        current = pins(page, len(previous), previous)
+877301	        assert current[:-1] == previous[:-1] and current[-1]['id'] == previous[-1]['id']
+877302	        assert surface_distance(endpoint, current[-1]['at']) < 2
+877303	        assert pins(page, len(previous), current) == previous
+877304	        # Editing, reordering and removing are exercised through the on-map editor.
+877305	        current = previous
+877306	        page.locator('#satnav-edit').tap()
+877307	        selected = page.locator('#satnav-selected')
+877308	        number = int(re.search(r'Pin (\d+) of', selected.inner_text()).group(1))
+877309	        for _ in range(abs(5 - number)):
+877310	            page.locator('#satnav-next' if number < 5 else '#satnav-prev').tap()
+877311	        expect(selected).to_contain_text('Pin 5 of')
+877312	        expect(page.locator('#satnav-earlier')).to_be_enabled()
+877313	        before_ids = [p['id'] for p in current]
+877314	        page.locator('#satnav-earlier').tap()
+877315	        reordered = pins(page, len(current), current)
+877316	        after_ids = [p['id'] for p in reordered]
+877317	        assert sorted(after_ids) == sorted(before_ids)
+877318	        assert sum(a != b for a, b in zip(before_ids, after_ids)) == 2
+877319	        assert pins(page, len(current), reordered) == current
+877320	        if not page.locator('#satnav-remove').is_visible():
+877321	            page.locator('#satnav-edit').tap()
+877322	        page.locator('#satnav-remove').tap()
+877323	        removed = pins(page, len(current) - 1)
+877324	        assert len(set(before_ids) - {p['id'] for p in removed}) == 1
+877325	        if page.locator('#satnav-remove').is_visible():
+877326	        check_map_gestures(page, current)
+877327	        assert page.evaluate('window.__lineGpsTest.records') == {'starts':[1, 2], 'stops':[1]}
+877328	        emit_fix(page, moved, age=15000)
+877329	        measured(page, None)
+877330	        page.evaluate('at => window.__waypointSample(at, 77, 1.3)', at)
+877331	        print(f'{name} {width}x{height}: 14 ordered map pins, undo, edit, GPS, pan and Stop passed', flush=True)
+877332	                    check_browser(browser, engine, *size)
+877333	/* SV02 isolated waypoint state. Adapted ordered add/pop behaviour from Ventusltd/gis-sld-sandbox release 202609052024 gis-sld-v5-ui.js and frozen snapshot convention from src/gis-sld/route-state.js. No GPS, distance, route legality, DOM or network dependencies. */
+877334	export function createWaypointState({maxPins=20000,maxUndo=256}={}) {
+877335	  if(!Number.isSafeInteger(maxPins)||maxPins<2||!Number.isSafeInteger(maxUndo)||maxUndo<1)throw new RangeError('Invalid limits');
+877336	  const pins=[],history=[]; let nextId=1;
+877337	  const coordinate=at=>{
+877338	    if(!Array.isArray(at)||at.length!==2||!Number.isFinite(at[0])||!Number.isFinite(at[1])||Math.abs(at[0])>180||Math.abs(at[1])>90)throw new RangeError('Expected WGS84 [longitude, latitude]');
+877339	    return Object.freeze([...at]);
+877340	  const indexOf=id=>{const i=pins.findIndex(p=>p.id===id);if(i<0)throw new RangeError('Unknown waypoint');return i;};
+877341	  const checkIndex=(i,max)=>{if(!Number.isInteger(i)||i<0||i>max)throw new RangeError('Invalid waypoint index');};
+877342	  const record=fn=>{history.push(fn);if(history.length>maxUndo)history.shift();};
+877343	  const snapshot=()=>Object.freeze({schema:'ventus.satnav-waypoints.v1',status:pins.length>=2?'ready':pins.length?'draft':'empty',pins:Object.freeze(pins.slice()),canUndo:history.length>0,maxPins});
+877344	  const add=(at,index=pins.length)=>{
+877345	    checkIndex(index,pins.length);if(pins.length>=maxPins)throw new RangeError('Waypoint limit reached');
+877346	    const position=coordinate(at);
+877347	    const pin=Object.freeze({id:'wp-'+nextId++,coordinate:position});
+877348	    pins.splice(index,0,pin);record(()=>pins.splice(index,1));return pin.id;
+877349	  const replace=(id,at)=>{
+877350	    const i=indexOf(id),position=coordinate(at),old=pins[i];
+877351	    if(old.coordinate.every((v,j)=>v===position[j]))return false;
+877352	    pins[i]=Object.freeze({id,coordinate:position});record(()=>{pins[i]=old;});return true;
+877353	  const remove=id=>{
+877354	    const i=indexOf(id),old=pins[i];pins.splice(i,1);record(()=>pins.splice(i,0,old));return true;
+877355	  const move=(id,to)=>{
+877356	    const from=indexOf(id);checkIndex(to,pins.length-1);if(from===to)return false;
+877357	    const [pin]=pins.splice(from,1);pins.splice(to,0,pin);
+877358	    record(()=>{pins.splice(to,1);pins.splice(from,0,pin);});return true;
+877359	  const undo=()=>{const inverse=history.pop();if(!inverse)return false;inverse();return true;};
+877360	  return Object.freeze({add,replace,remove,move,undo,snapshot});
+877361	import { createWaypointState } from './state.mjs';
+877362	function runTests(createWaypointState) {
+877363	  const eq=(a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw new Error('Expected '+JSON.stringify(b)+'; got '+JSON.stringify(a));};
+877364	  const reject=fn=>{let caught=false;try{fn();}catch(e){caught=e instanceof RangeError;}if(!caught)throw new Error('Expected RangeError');};
+877365	  const test=(name,fn)=>{fn();count++;};
+877366	  test('empty draft ready and ordered ids',()=>{const s=createWaypointState();eq(s.snapshot().status,'empty');s.add([0,0]);eq(s.snapshot().status,'draft');s.add([1,1]);eq(s.snapshot().status,'ready');eq(s.snapshot().pins.map(p=>p.id),['wp-1','wp-2']);});
+877367	  test('insert before destination',()=>{const s=createWaypointState();const a=s.add([0,0]),b=s.add([2,2]),c=s.add([1,1],1);eq(s.snapshot().pins.map(p=>p.id),[a,c,b]);s.undo();eq(s.snapshot().pins.map(p=>p.id),[a,b]);});
+877368	  test('replace stable identity and opposite endpoint',()=>{const s=createWaypointState();const a=s.add([0,0]),b=s.add([1,1]);s.replace(a,[2,2]);eq(s.snapshot().pins,[{id:a,coordinate:[2,2]},{id:b,coordinate:[1,1]}]);s.undo();eq(s.snapshot().pins[0].coordinate,[0,0]);});
+877369	  test('remove restore same id',()=>{const s=createWaypointState();const a=s.add([0,0]),b=s.add([1,1]);s.remove(a);eq(s.snapshot().status,'draft');s.undo();eq(s.snapshot().pins.map(p=>p.id),[a,b]);});
+877370	  test('move both directions and undo',()=>{const s=createWaypointState();const a=s.add([0,0]),b=s.add([1,1]),c=s.add([2,2]);s.move(a,2);eq(s.snapshot().pins.map(p=>p.id),[b,c,a]);s.move(a,0);eq(s.snapshot().pins.map(p=>p.id),[a,b,c]);s.undo();s.undo();eq(s.snapshot().pins.map(p=>p.id),[a,b,c]);});
+877371	  test('invalid edits atomic',()=>{const s=createWaypointState();const a=s.add([0,0]);const before=s.snapshot();for(const at of [[181,0],[0,91],[NaN,0],[0,0,0],null])reject(()=>s.add(at));reject(()=>s.replace(a,[0,Infinity]));reject(()=>s.move(a,1));reject(()=>s.remove('missing'));reject(()=>s.add([1,1],-1));eq(s.snapshot(),before);});
+877372	  test('snapshot immutable and no input alias',()=>{const s=createWaypointState(),at=[0,0];s.add(at);const snap=s.snapshot();at[0]=7;s.add([1,1]);eq(snap.pins.length,1);eq(snap.pins[0].coordinate,[0,0]);if(!Object.isFrozen(snap)||!Object.isFrozen(snap.pins)||!Object.isFrozen(snap.pins[0])||!Object.isFrozen(snap.pins[0].coordinate))throw Error('Not frozen');});
+877373	  test('no-op not recorded',()=>{const s=createWaypointState();const a=s.add([0,0]);eq(s.replace(a,[0,0]),false);eq(s.move(a,0),false);eq(s.undo(),true);eq(s.snapshot().status,'empty');eq(s.undo(),false);});
+877374	  test('ids never recycled on undo',()=>{const s=createWaypointState();const a=s.add([0,0]);s.undo();if(s.add([0,0])===a)throw Error('Recycled id');});
+877375	  test('capacity and undo bound',()=>{const s=createWaypointState({maxPins:2,maxUndo:1});s.add([0,0]);s.add([1,1]);reject(()=>s.add([2,2]));eq(s.undo(),true);eq(s.undo(),false);eq(s.snapshot().pins.length,1);});
+877376	  test('many pins and independent instances',()=>{const s=createWaypointState(),other=createWaypointState();for(let i=0;i<1000;i++)s.add([i/1000,51]);eq(s.snapshot().pins.length,1000);eq(other.snapshot().pins.length,0);for(let i=0;i<256;i++)eq(s.undo(),true);eq(s.snapshot().pins.length,744);eq(s.undo(),false);});
+877377	  test('mixed action undo',()=>{const s=createWaypointState();const a=s.add([0,0]),b=s.add([1,1]),c=s.add([2,2]);const before=s.snapshot().pins;s.move(c,0);s.replace(b,[3,3]);s.remove(a);s.add([4,4],1);for(let i=0;i<4;i++)eq(s.undo(),true);eq(s.snapshot().pins,before);});
+877379	console.log(`${runTests(createWaypointState)} waypoint cases passed`);
+877380	"""Read-only exhaustive command/sense audit; no package execution.
+877381	Usage: python audit_resolution.py /path/to/vedic-checkout --out receipt.json
+877382	Use --projection only for a reduced fixture; never confuse it with full checkout.
+877384	def audit(root, output, projection=False):
+877385	    def digest(path):
+877386	        return hashlib.sha256(path.read_bytes()).hexdigest()
+877387	    compiler = root / 'tools/semantic_compiler.py'
+877388	    dictionary = root / 'data/dictionary.json'
+877389	    registry = root / 'data/command-execution-bindings.json'
+877390	    report = {'schema': 'satnav02.vedic-resolution-audit.v1',
+877391	              'mode': 'PROJECTED_FIXTURE' if projection else 'CHECKOUT',
+877392	              'sha256': {str(p.relative_to(root)): digest(p) for p in (compiler, dictionary, registry)},
+877393	              'stages': {}, 'failures': []}
+877395	        tmp = output.with_suffix(output.suffix + '.tmp')
+877396	        tmp.write_text(json.dumps(report, indent=2, sort_keys=True) + '\n', encoding='utf-8')
+877397	        tmp.replace(output)
+877399	    spec = importlib.util.spec_from_file_location('semantic_compiler', compiler)
+877400	    mod = importlib.util.module_from_spec(spec)
+877401	    spec.loader.exec_module(mod)
+877402	    rows = json.loads(dictionary.read_text(encoding='utf-8'))
+877403	    reg = json.loads(registry.read_text(encoding='utf-8'))
+877404	    ids = [r['gg_id'] for r in rows['entries']]
+877405	    if len(set(ids)) != len(ids) or not set(reg['bindings']) <= set(ids):
+877406	        raise ValueError('Invalid input identities')
+877407	    # Independent oracle: index declared names, not compiler matching logic.
+877409	    for row in rows['entries']:
+877410	        ident = row['gg_id']
+877411	        for name in [row['word'], *row.get('aliases', []), *reg['bindings'].get(ident, {}).get('aliases', [])]:
+877412	            key = ' '.join(name.lower().split())
+877413	            names.setdefault(key, set()).add(ident)
+877414	    report['entries'] = len(ids)
+877415	    report['unique_phrases'] = len(names)
+877416	    report['bindings'] = len(reg['bindings'])
+877417	    report['ambiguities'] = {k: sorted(v) for k, v in names.items() if len(v) > 1}
+877418	    report['stages']['index'] = 'PASS'
+877419	    counts = {'pass': 0, 'fail': 0, 'expected_resolution': 0, 'expected_refusal': 0}
+877420	    for key in sorted(names):
+877421	        for phrase in (key, '  ' + '   '.join(key.upper().split()) + '  '):
+877422	            for sense in [None, *ids]:
+877423	                eligible = names[key] if sense is None else names[key] & {sense}
+877424	                if len(eligible) == 1:
+877425	                    expected = next(iter(eligible))
+877426	                    counts['expected_resolution'] += 1
+877428	                    expected = 'AMBIGUOUS_COMMAND' if eligible else 'UNKNOWN_COMMAND'
+877429	                    counts['expected_refusal'] += 1
+877431	                    actual = mod.resolve(phrase, rows, reg, sense)['command_id']
+877432	                except mod.Refusal as exc:
+877433	                    actual = str(exc)
+877434	                if expected == actual:
+877435	                    counts['pass'] += 1
+877436	                    counts['fail'] += 1
+877437	                    report['failures'].append({'phrase': phrase, 'sense': sense, 'expected': expected, 'actual': actual})
+877438	        report['stages']['matrix'] = dict(counts, last_phrase=key)
+877440	    report['status'] = 'PASS' if counts['fail'] == 0 else 'FAIL'
+877443	    p.add_argument('root', type=Path)
+877445	    p.add_argument('--projection', action='store_true')
+877447	    result = audit(args.root, args.out, args.projection)
+877448	    print(json.dumps({k: v for k, v in result.items() if k != 'failures'}, indent=2))
+877449	    raise SystemExit(result['status'] != 'PASS')
+877450	// SATNAV-05 independent test receipt. Node 22; no dependencies.
+877451	 // Prepare a temporary directory containing this file and nav/app.mjs from:
+877452	 // https://github.com/Ventusltd/satnav/blob/9698781539e549deaa6ecaa4a2b34610c1f9fd29/nav/app.mjs
+877453	 // Verify git hash-object nav/app.mjs = 9ae118926d62b1bc8741ae73235e79a9e29378d1.
+877454	 // In that temporary directory ONLY, stub nav/place.mjs:
+877455	 // export function parseDestination(){return null;}
+877456	 // and nav/compass.mjs:
+877457	 // export function fixQuality(fix){return fix?'usable':'missing';}
+877458	 // export function guide(){return null;}
+877459	 // Run node 2026-11-28-privacy-lifecycle.test.mjs
+877460	 // Result 28 Nov: 8/8. Mock DOM, mock geolocation, synthetic (0,0).
+877461	 // Not a browser, real GPS, routing, geodesy, network privacy or handset test.
+877462	const elements=new Map(), docEvents={},winEvents={},watchers=[],cleared=[];
+877463	const el=id=>{if(!elements.has(id))elements.set(id,{style:{},addEventListener(){}});return elements.get(id);};
+877464	globalThis.document={getElementById:el,addEventListener:(n,f)=>docEvents[n]=f,hidden:false};
+877465	globalThis.window={addEventListener:(n,f)=>winEvents[n]=f};
+877466	globalThis.location={search:''};globalThis.isSecureContext=true;
+877467	Object.defineProperty(globalThis,'navigator',{value:{geolocation:{watchPosition(ok,err){watchers.push({ok,err});return watchers.length-1;},clearWatch(i){cleared.push(i);}}},configurable:true});
+877468	globalThis.setInterval=()=>0;
+877469	await import('./nav/app.mjs');
+877470	const fix={coords:{longitude:0,latitude:0,accuracy:5,heading:null,speed:null},timestamp:Date.now()};
+877471	let count=0;function test(name,fn){try{fn();console.log('PASS',name);count++;}catch(e){console.log('FAIL',name,e.message);process.exitCode=1;}}
+877472	test('No watch on module initialization',()=>assert.equal(watchers.length,0));
+877473	el('start').onclick();test('Explicit Start opens one watch',()=>assert.equal(watchers.length,1));
+877474	el('start').onclick();test('Repeated Start does not open a second watch',()=>assert.equal(watchers.length,1));
+877475	watchers[0].ok(fix);test('Simulated position appears after opt-in',()=>assert.match(el('position').textContent,/Position 0\.00000, 0\.00000/));
+877476	el('stop').onclick();test('Stop clears watch and displayed position',()=>{assert.deepEqual(cleared,[0]);assert.equal(el('position').textContent,'Position unavailable');assert.equal(el('stop').disabled,true);});
+877477	watchers[0].ok(fix);test('Late callback after Stop cannot restore position',()=>assert.equal(el('position').textContent,'Position unavailable'));
+877478	el('start').onclick();watchers[1].err({code:1});test('Permission denial clears watch and resets controls',()=>{assert.deepEqual(cleared,[0,1]);assert.equal(el('status').textContent,'Location permission denied');assert.equal(el('start').disabled,false);});
+877479	el('start').onclick();watchers[2].ok(fix);winEvents.pagehide();test('Pagehide clears watch and displayed position',()=>{assert.deepEqual(cleared,[0,1,2]);assert.equal(el('position').textContent,'Position unavailable');});
+877480	console.log(count+'/8 passed');
+877481	"""SATNAV-05: replay existing mock lifecycle test on pinned inputs.
+877482	Usage: python privacy_runner.py APP TEST RECEIPT
+877483	Obtain APP and TEST from the immutable GitHub links in the accompanying receipt.
+877484	No network, no dependency installation, no product writes. Node 22 required.
+877485	Interrupted runs retain the last completed stage; rerun from the start.
+877491	PINS = ('9ae118926d62b1bc8741ae73235e79a9e29378d1',
+877492	        'ffed1b7e523aff3cc0c448646f15a50deb3cb6a6')
+877493	def blob(data):
+877494	    return hashlib.sha1(f'blob {len(data)}\0'.encode() + data).hexdigest()
+877495	def run(app, test, output):
+877496	    report = {'status': 'IN_PROGRESS', 'stages': [], 'runs': [],
+877497	              'scope': 'mock DOM/geolocation; stubbed place and compass; not handset or browser acceptance'}
+877498	        tmp.write_text(json.dumps(report, indent=2) + '\n')
+877499	    def stage(name, **details):
+877500	        report['stages'].append({'name': name, **details})
+877501	        inputs = [app.read_bytes(), test.read_bytes()]
+877502	        identities = [blob(data) for data in inputs]
+877503	        stage('identity', actual=identities, expected=list(PINS),
+877504	              sha256=[hashlib.sha256(data).hexdigest() for data in inputs])
+877505	        if tuple(identities) != PINS:
+877506	            raise ValueError('Input identity mismatch; execution refused')
+877507	        version = subprocess.check_output(['node', '--version'], text=True, timeout=5).strip()
+877508	        if not version.startswith('v22.'):
+877509	            raise ValueError('Node 22 required')
+877510	        stage('runtime', node=version, python=sys.version.split()[0])
+877512	            root = pathlib.Path(temp)
+877513	            nav = root / 'nav'
+877514	            nav.mkdir()
+877515	            (nav / 'app.mjs').write_bytes(inputs[0])
+877516	            (root / 'test.mjs').write_bytes(inputs[1])
+877517	            (nav / 'place.mjs').write_text('export function parseDestination(){return null;}\n')
+877518	            (nav / 'compass.mjs').write_text("export function fixQuality(fix){return fix?'usable':'missing';}\nexport function guide(){return null;}\n")
+877519	            stage('isolated_fixture', dependencies='two explicit stubs')
+877520	            for i in range(3):
+877521	                start = time.monotonic()
+877522	                result = subprocess.run(['node', 'test.mjs'], cwd=root, capture_output=True,
+877523	                                        text=True, timeout=10)
+877524	                passes = re.findall(r'^PASS (.+)$', result.stdout, re.M)
+877525	                good = (result.returncode == 0 and len(passes) == len(set(passes)) == 8
+877526	                        and '8/8 passed' in result.stdout.splitlines())
+877527	                report['runs'].append({'run': i+1, 'passed': len(passes), 'cases': passes,
+877528	                                       'returncode': result.returncode, 'stderr': result.stderr,
+877529	                                       'elapsed_ms': round((time.monotonic()-start)*1000, 2), 'ok': good})
+877530	                save()
+877531	                if not good:
+877532	                    raise RuntimeError('Lifecycle replay failed')
+877533	        report['status'] = 'PASS'
+877535	        report['status'] = 'FAIL'
+877537	    return report['status'] == 'PASS'
+877538	    if len(sys.argv) != 4:
+877540	    sys.exit(0 if run(*(pathlib.Path(arg) for arg in sys.argv[1:])) else 1)
 ```
