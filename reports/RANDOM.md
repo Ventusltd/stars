@@ -1,47 +1,47 @@
-# The Random star — 150 links by chance, seed `2026-11-28`
+# The Random star — 150 links by chance, seed `2026-11-29`
 
 No logic. Pairs drawn at random from every node the other stars drew (1129 in the pool), joined with a random kind and a random weight. None of it is a finding. It exists because a mind that only follows evidence never trips over anything, and sometimes tripping is how a wire is found. Regenerated with the same seed, it gives the same links; a new day, new chance.
 
-- #8493 auditProjectRows —COULD_REPLACE (0.877)→ #3411 consistency
-- #2926 indexed —RHYMES_WITH (0.757)→ #1686 carried
-- #8471 edit —ENTANGLED_MAYBE (0.478)→ #3384 testcode/promise
-- #4674 encode —MIGHT_TOUCH (0.191)→ Si
-- #1686 carried —MIGHT_TOUCH (0.643)→ #3754 createCanonicalProjectControls
-- Si(202609040047) —COULD_REPLACE (0.179)→ #15 testcode/renderStats
-- repo crm —ENTANGLED_MAYBE (0.582)→ #3880 repdUpdatedTimestamp
-- #1686 carried —RHYMES_WITH (0.903)→ #3839 regionalRows
-- #20 drawTrench —COULD_REPLACE (0.709)→ #1524 pipelinenews/promise
-- #8 computeLayout —REMINDS_OF (0.24)→ Ug uk-gazetteer-flyto
-- #3384 globalgrid2050/promise —RHYMES_WITH (0.494)→ #1524 pipelinenews/promise
-- Ss(202609080837) —RHYMES_WITH (0.564)→ #3799 indexNewsItems
-- #3789 formatCapacityV9_2 —MIGHT_TOUCH (0.169)→ Cc connection-capacity.js
-- #13 renderStatus —WHAT_IF (0.648)→ #1220 initMap
-- #8436 overlap —COULD_REPLACE (0.991)→ #3610 testcode/onChange
-- #3800 signalLabel —MIGHT_TOUCH (0.797)→ sld-sandbox: Error: grid-scope requires the geodesy module
-- Ss(202609032315) —RHYMES_WITH (0.076)→ #3408 nearestTransmission
-- #3384 globalgrid2050/promise —WHAT_IF (0.756)→ #3610 testcode/onChange
-- #3822 bindNewspaperV9_5_1 —REMINDS_OF (0.699)→ #3384 globalgrid2050/promise
-- #3610 gridatlas/onChange —RHYMES_WITH (0.537)→ #352 sweep
-- #3610 gridatlas/onChange —RHYMES_WITH (0.677)→ #1524 globalgrid2050/promise
-- #1524 globalgrid2050/promise —COULD_REPLACE (0.703)→ Ie interconnector-economics.js
-- #1524 pipelinenews/promise —ENTANGLED_MAYBE (0.238)→ repo testcode
-- #1524 globalgrid2050/promise —MIGHT_TOUCH (0.699)→ #6161 item
-- #3384 testcode/promise —COULD_REPLACE (0.511)→ #3384 testcode/promise
-- #1524 pipelinenews/promise —RHYMES_WITH (0.294)→ #3610 globalgrid2050/onChange
-- #3810 refreshProjects —WHAT_IF (0.762)→ #4272 preparePage
-- #30 globalgrid2050/debounce —REMINDS_OF (0.052)→ Si(202609031751)
-- #3403 scope —MIGHT_TOUCH (0.055)→ Gc geo-core.js
-- #3412 stringStats —COULD_REPLACE (0.814)→ #3384 testcode/promise
-- #3610 testcode/onChange —WHAT_IF (0.119)→ #346 fetcher
-- #1524 globalgrid2050/promise —COULD_REPLACE (0.211)→ Ss(202609031809)
-- Si(202609050301) —COULD_REPLACE (0.258)→ #3610 gridatlas/onChange
-- #1524 pipelinenews/promise —ENTANGLED_MAYBE (0.448)→ #15 testcode/renderStats
-- #15 testcode/renderStats —WHAT_IF (0.652)→ #8398 tool
-- #3610 testcode/onChange —ENTANGLED_MAYBE (0.473)→ Gs geo-shapes.js
-- #3411 consistency —REMINDS_OF (0.729)→ #15 testcode/renderStats
-- #3610 globalgrid2050/onChange —ENTANGLED_MAYBE (0.165)→ Si(202609030109)
-- #3384 testcode/promise —MIGHT_TOUCH (0.661)→ #3384 testcode/promise
-- #3610 globalgrid2050/onChange —ENTANGLED_MAYBE (0.719)→ #3810 refreshProjects
+- #8391 buildNavigationRegistry —MIGHT_TOUCH (0.973)→ #1220 initMap
+- #4313 readJson —REMINDS_OF (0.509)→ #1677 selectTechnology
+- #8421 function —REMINDS_OF (0.824)→ #3610 testcode/onChange
+- #8297 header —COULD_REPLACE (0.829)→ #1524 pipelinenews/promise
+- #3734 fetchJson —WHAT_IF (0.774)→ Si(202609032005)
+- #5439 title —ENTANGLED_MAYBE (0.161)→ #8297 header
+- #3811 canonicalItem —MIGHT_TOUCH (0.603)→ #3384 globalgrid2050/promise
+- Si(202609032315) —ENTANGLED_MAYBE (0.328)→ #1504 csvCell
+- #3409 physicalInputs —REMINDS_OF (0.904)→ #3384 globalgrid2050/promise
+- #3262 startCableRouteMode —ENTANGLED_MAYBE (0.541)→ #4646 relation
+- #537 query —RHYMES_WITH (0.347)→ #1222 showPopup
+- #3813 signalForProjectV9_5_1 —WHAT_IF (0.469)→ #1676 writeDeepLink
+- #3384 testcode/promise —REMINDS_OF (0.806)→ #3360 sharedDuckDBRuntime
+- #1542 select —REMINDS_OF (0.556)→ #1524 globalgrid2050/promise
+- #1197 migrateFinanceUnitsToWp —RHYMES_WITH (0.31)→ Si(202609031809)
+- #3610 testcode/onChange —ENTANGLED_MAYBE (0.495)→ #3579 ratings
+- #3789 formatCapacityV9_2 —ENTANGLED_MAYBE (0.147)→ #3610 globalgrid2050/onChange
+- #15 globalgrid2050/renderStats —RHYMES_WITH (0.315)→ Ss(202609041954)
+- #3806 payloadTime —MIGHT_TOUCH (0.186)→ #4674 encode
+- #4316 readJson —RHYMES_WITH (0.186)→ #1464 sha256Hex
+- #1232 updateSelectedSubstationDisplay —REMINDS_OF (0.915)→ #3384 testcode/promise
+- #4299 fetchImpl —WHAT_IF (0.439)→ A airports
+- #43 cable-trench-or-drill/onChange —MIGHT_TOUCH (0.292)→ Ss(202609042123)
+- repo spiders —COULD_REPLACE (0.339)→ Hr HIT_RADIUS_EDGE_PX
+- R railways —RHYMES_WITH (0.027)→ Ss(202609080430)
+- #3384 testcode/promise —ENTANGLED_MAYBE (0.332)→ #15 globalgrid2050/renderStats
+- #30 globalgrid2050/debounce —RHYMES_WITH (0.925)→ #3384 gridatlas/promise
+- #5490 pair —ENTANGLED_MAYBE (0.814)→ #1524 globalgrid2050/promise
+- Si(202609040219) —MIGHT_TOUCH (0.545)→ Ss(202609080850)
+- Si(202609051525) —WHAT_IF (0.538)→ #3827 renderNews
+- Ss(202609031751) —WHAT_IF (0.516)→ #7851 available
+- #15 testcode/renderStats —ENTANGLED_MAYBE (0.522)→ #1200 renderFinance
+- #3709 fetchRelease —REMINDS_OF (0.007)→ repo unnamed-02
+- #8336 publishes —ENTANGLED_MAYBE (0.996)→ #3610 gridatlas/onChange
+- #8492 isRetiredReceiver —REMINDS_OF (0.315)→ #1524 globalgrid2050/promise
+- #4942 sourceId —REMINDS_OF (0.951)→ #3384 testcode/promise
+- Ss(202609032222) —RHYMES_WITH (0.469)→ #4569 success
+- #3409 physicalInputs —MIGHT_TOUCH (0.085)→ #3384 testcode/promise
+- #4037 cloneVisiblePrinterUi —WHAT_IF (0.625)→ #15 globalgrid2050/renderStats
+- #1524 globalgrid2050/promise —WHAT_IF (0.095)→ #4052 globalgrid2050/handle
 
 ## For the Spider
-`random/graph.json` — 170 nodes, 150 edges. Fly it when you want to get lost on purpose.
+`random/graph.json` — 184 nodes, 150 edges. Fly it when you want to get lost on purpose.
