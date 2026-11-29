@@ -1,6 +1,6 @@
 # Sense of the code universe
 
-Generated 2026-11-29T00:49:51.957Z. 142 nodes, 627 edges, 93.2 KB.
+Generated 2026-11-29T09:24:16.838Z. 142 nodes, 627 edges, 93.2 KB.
 
 This graph is not a list of files. It is globalgrid2050 architecture development's code read in an order that makes sense, so the FOCUS list on the
 Spider dashboard reads as a narrative from the whole to the parts:
