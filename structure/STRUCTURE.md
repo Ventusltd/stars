@@ -1,7 +1,7 @@
 # Structure of globalgrid2050 architecture development
 
-Updated 2026-11-29 09:24 UTC by GitHub Actions. Top-down: globalgrid2050 architecture development, its repositories, the categories of the periodic table, the named blocks with their interdependencies, and the canonical modules of the engine in the engine graph's own order.
-The same structure, card by card, is `structure/graph.json` (126 KB, 139 cards, 446 links), registered for the Spider dashboard as **Structure of globalgrid2050 architecture development**. Amber is a block whose value is not yet settled; grey has no function inside yet.
+Updated 2026-11-29 18:16 UTC by GitHub Actions. Top-down: globalgrid2050 architecture development, its repositories, the categories of the periodic table, the named blocks with their interdependencies, and the canonical modules of the engine in the engine graph's own order.
+The same structure, card by card, is `structure/graph.json` (126 KB, 139 cards, 445 links), registered for the Spider dashboard as **Structure of globalgrid2050 architecture development**. Amber is a block whose value is not yet settled; grey has no function inside yet.
 
 ## Repositories (44)
 
@@ -13,7 +13,7 @@ flowchart TD
   classDef live fill:#12304a,stroke:#58a6ff,color:#e6edf3
   classDef off fill:#21262d,stroke:#6b7280,color:#9aa3b5
   estate["globalgrid2050 architecture development"]:::ok
-  n_Ventusltd_ventus_grid_engine["ventus-grid-engine · 22 blocks"]:::ok
+  n_Ventusltd_ventus_grid_engine["ventus-grid-engine · 23 blocks"]:::ok
   estate --> n_Ventusltd_ventus_grid_engine
   n_Ventusltd_globalgrid2050["globalgrid2050 · 21 blocks"]:::ok
   estate --> n_Ventusltd_globalgrid2050
@@ -211,8 +211,6 @@ flowchart LR
   n_block_Ss --> n_block_Tp
   n_block_Ss --> n_block_Gn
   n_block_Ss --> n_block_Dc
-  n_block_Ss --> n_block_D
-  n_block_Ss --> n_block_Dt
   n_block_Ss --> n_block_Si
   n_block_Ss --> n_block_Ln
   n_block_Si --> n_block_Pr

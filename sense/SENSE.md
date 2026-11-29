@@ -1,11 +1,11 @@
 # Sense of the code universe
 
-Generated 2026-11-29T09:24:16.838Z. 142 nodes, 627 edges, 93.2 KB.
+Generated 2026-11-29T18:15:58.438Z. 142 nodes, 625 edges, 93.1 KB.
 
 This graph is not a list of files. It is globalgrid2050 architecture development's code read in an order that makes sense, so the FOCUS list on the
 Spider dashboard reads as a narrative from the whole to the parts:
 
-1. **The code universe** — 28,280 distinct functions, 779 numbered blocks.
+1. **The code universe** — 28,280 distinct functions, 777 numbered blocks.
 2. **What the code is for** — 11 purposes, each containing the blocks that serve it.
 3. **The blocks** — 63 named blocks (constants, engines, cartridges, layers, apps, tools), wired by *depends-on*
    so a reader can walk from a purpose to a part to what that part needs.
@@ -28,7 +28,7 @@ Spider dashboard reads as a narrative from the whole to the parts:
 
 - `contains`: 179
 - `concerns`: 12
-- `depends-on`: 156
+- `depends-on`: 154
 - `should-import`: 72
 - `seen-together`: 202
 - `mixed-evidence`: 6
