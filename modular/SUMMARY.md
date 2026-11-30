@@ -1,6 +1,6 @@
 # The Modular star
 
-Updated 2026-11-29 18:14 UTC by GitHub Actions. It reads the current code of 95 Ventusltd repositories.
+Updated 2026-11-30 00:43 UTC by GitHub Actions. It reads the current code of 97 Ventusltd repositories.
 
 Every unique line of code has a permanent number. Each file version is stored as its list of line numbers. Functions and classes are numbered as **elements**, and elements with the same logic, ignoring layout and comments, share a numbered **family**. Numbers never change, so a link to line, element or family #N stays valid.
 
@@ -8,17 +8,17 @@ Every unique line of code has a permanent number. Each file version is stored as
 
 | | count |
 |---|---|
-| Unique lines | 494,620 |
-| File versions | 9,151 |
-| Elements (functions and classes) | 35,552 |
-| Families (same logic) | 34,402 |
-| Families written in two or more different files (duplicate work) | 7,583 |
+| Unique lines | 495,011 |
+| File versions | 9,163 |
+| Elements (functions and classes) | 35,607 |
+| Families (same logic) | 34,457 |
+| Families written in two or more different files (duplicate work) | 7,596 |
 | Families only copied between versions of one file | 3,055 |
-| Self-contained functions compiled into the library | 768 |
+| Self-contained functions compiled into the library | 770 |
 
 Check: 300 randomly chosen files were rebuilt from their numbered lines, and all matched GitHub byte for byte.
 
-History walked: 9,365 of 9,365 commits across 95 repositories (95 complete). Each run continues where the last one stopped.
+History walked: 9,371 of 9,371 commits across 97 repositories (97 complete). Each run continues where the last one stopped.
 
 ## Work already done more than once
 
@@ -63,17 +63,17 @@ These names mean different things in different repositories, so check which vers
 
 | Name | Different versions | Repositories |
 |---|---|---|
+| `build` | 137 | 23 |
 | `load` | 69 | 23 |
-| `build` | 136 | 22 |
+| `__init__` | 66 | 23 |
 | `check` | 75 | 22 |
-| `__init__` | 65 | 22 |
+| `setUp` | 62 | 19 |
+| `fetch` | 50 | 19 |
 | `draw` | 128 | 18 |
-| `setUp` | 61 | 18 |
-| `fetch` | 49 | 18 |
+| `validate` | 38 | 17 |
 | `classify` | 24 | 17 |
 | `verify` | 22 | 17 |
 | `require` | 20 | 17 |
-| `validate` | 37 | 16 |
 | `measure` | 27 | 14 |
 | `start` | 90 | 13 |
 | `close` | 38 | 13 |

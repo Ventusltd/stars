@@ -1,5 +1,5 @@
 {
- "next": 2499,
+ "next": 2505,
  "auto": {
   "chatgpt-audits:automation/{stamp}-five-hour-study/run_study.py": 64,
   "chatgpt-audits:automation/{stamp}-overnight-swarm/assemble_controller.py": 65,
@@ -2435,6 +2435,12 @@
   "gridatlas:tools/satnav/waypoint-browser.py": 2495,
   "gridatlas:tools/satnav/waypoints/state.mjs": 2496,
   "neural-link-between-agents:SESSIONS/SATNAV-02/audit_resolution.py": 2497,
-  "neural-link-between-agents:SESSIONS/SATNAV-05/privacy_runner.py": 2498
+  "neural-link-between-agents:SESSIONS/SATNAV-05/privacy_runner.py": 2498,
+  "compass:upstream/tools/satnav/line/route-follower.mjs": 2499,
+  "compass:upstream/tools/satnav/line/position-overlay.mjs": 2500,
+  "compass:upstream/tools/satnav/orientation/heading.mjs": 2501,
+  "compass:src/compass.mjs": 2502,
+  "opensea:scripts/build_marine.py": 2503,
+  "opensea:tests/test_marine.py": 2504
  }
 }

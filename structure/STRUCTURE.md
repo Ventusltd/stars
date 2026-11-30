@@ -1,9 +1,9 @@
 # Structure of globalgrid2050 architecture development
 
-Updated 2026-11-29 18:16 UTC by GitHub Actions. Top-down: globalgrid2050 architecture development, its repositories, the categories of the periodic table, the named blocks with their interdependencies, and the canonical modules of the engine in the engine graph's own order.
-The same structure, card by card, is `structure/graph.json` (126 KB, 139 cards, 445 links), registered for the Spider dashboard as **Structure of globalgrid2050 architecture development**. Amber is a block whose value is not yet settled; grey has no function inside yet.
+Updated 2026-11-30 00:45 UTC by GitHub Actions. Top-down: globalgrid2050 architecture development, its repositories, the categories of the periodic table, the named blocks with their interdependencies, and the canonical modules of the engine in the engine graph's own order.
+The same structure, card by card, is `structure/graph.json` (126 KB, 140 cards, 449 links), registered for the Spider dashboard as **Structure of globalgrid2050 architecture development**. Amber is a block whose value is not yet settled; grey has no function inside yet.
 
-## Repositories (44)
+## Repositories (45)
 
 ```mermaid
 flowchart TD
@@ -57,6 +57,8 @@ flowchart TD
   estate --> n_Ventusltd_youengineer_code_review
   n_Ventusltd_cable_trench_or_drill["cable-trench-or-drill · 1 blocks"]:::ok
   estate --> n_Ventusltd_cable_trench_or_drill
+  n_Ventusltd_compass["compass · 1 blocks"]:::ok
+  estate --> n_Ventusltd_compass
   n_Ventusltd_cvaa["cvaa · 1 blocks"]:::ok
   estate --> n_Ventusltd_cvaa
   n_Ventusltd_data_centres_gb["data-centres-gb · 1 blocks"]:::ok
@@ -211,6 +213,8 @@ flowchart LR
   n_block_Ss --> n_block_Tp
   n_block_Ss --> n_block_Gn
   n_block_Ss --> n_block_Dc
+  n_block_Ss --> n_block_D
+  n_block_Ss --> n_block_Dt
   n_block_Ss --> n_block_Si
   n_block_Ss --> n_block_Ln
   n_block_Si --> n_block_Pr

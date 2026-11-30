@@ -1,6 +1,6 @@
 # Every unique line of code — Ventusltd public repositories
 
-494,620 unique lines, numbered 1 to 877,540. Generated 2026-11-29T18:16:05.685Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
+495,011 unique lines, numbered 1 to 878,805. Generated 2026-11-30T00:45:23.741Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
 
 ```text
 1	function byId(id) { return document.getElementById(id); }
@@ -494623,4 +494623,395 @@
 877537	    return report['status'] == 'PASS'
 877538	    if len(sys.argv) != 4:
 877540	    sys.exit(0 if run(*(pathlib.Path(arg) for arg in sys.argv[1:])) else 1)
+877543	const pins=JSON.parse(fs.readFileSync('upstream/source-pins.json','utf8'));
+877544	for (const p of pins.files) {
+877545	 const b=fs.readFileSync(p.local);
+877546	 const sha=createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
+877547	 if(sha!==p.blob) throw new Error('SOURCE_BLOB_MISMATCH '+p.local+' '+sha+' expected '+p.blob);
+877548	 console.log('VERIFIED',p.repo,p.commit,p.path,sha);
+877550	console.log(pins.files.length+' exact upstream Git blobs verified');
+877552	// New adapter; all historical source modules remain byte-identical.
+877553	import { guide, fixQuality } from '../upstream/tools/satnav/vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/nav/compass.mjs';
+877554	import * as maths from '../upstream/tools/satnav/vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/vendor/grid-distance-maths/src/geodesy.mjs';
+877555	import { deviceHeading } from '../upstream/tools/satnav/orientation/heading.mjs';
+877556	import { createRouteFollower } from '../upstream/tools/satnav/line/route-follower.mjs';
+877557	import { createPositionOverlay } from '../upstream/tools/satnav/line/position-overlay.mjs';
+877558	export { deviceHeading, fixQuality };
+877559	export const MODEL = 'historical-grid-distance-maths/R_ATLAS';
+877560	export const MAX_BATCH = 10000;
+877561	const valid = p => Array.isArray(p) && p.length === 2 && p.every(Number.isFinite) && Math.abs(p[0])<=180 && Math.abs(p[1])<=90;
+877562	function modeOf(mode) {
+877563	  if (!['observed','simulated','replay'].includes(mode)) throw new Error('INVALID_POSITION_SOURCE');
+877564	  return mode;
+877565	function ambiguous(from,to) {
+877566	  const delta = ((to[0]-from[0])%360+360)%360;
+877567	  return Math.abs(from[1])===90 || (Math.abs(delta-180)<1e-9 && Math.abs(from[1]+to[1])<1e-9) ||
+877568	    (Math.abs(to[1])===90 && Math.abs(from[1]+to[1])<1e-9);
+877569	export function evaluate({mode,fix,target,nowMs}) {
+877570	  modeOf(mode);
+877571	  if (!Number.isFinite(nowMs)) throw new Error('EXPLICIT_CLOCK_REQUIRED');
+877572	  const status = fixQuality(fix,nowMs);
+877573	  const result = {mode,status,model:MODEL,reference:'true-geographic',trackingOnly:true,accessStatus:'unverified',guidance:null};
+877574	  if (status!=='usable') return result;
+877575	  if (!valid(target?.coordinates)) return {...result,status:'invalid_target'};
+877576	  const g = guide(fix,target,nowMs);
+877577	  if (g && ambiguous([fix.longitude,fix.latitude],target.coordinates)) {
+877578	    return {...result,status:'bearing_undetermined',guidance:{...g,bearingDeg:null}};
+877580	  return {...result,guidance:g};
+877581	export function simulateStep({longitude,latitude,distanceM,bearingDeg,timestampMs,accuracyM=0}) {
+877582	  if(!valid([longitude,latitude])||!Number.isFinite(distanceM)||distanceM<0||distanceM>100000||
+877583	    !Number.isFinite(bearingDeg)||bearingDeg<0||bearingDeg>=360||!Number.isFinite(timestampMs)||
+877584	    !Number.isFinite(accuracyM)||accuracyM<0) throw new Error('INVALID_SIMULATION_STEP');
+877585	  if (Math.abs(latitude)===90 && distanceM>0) throw new Error('POLAR_HEADING_UNDEFINED');
+877586	  const at=distanceM===0?[longitude,latitude]:maths.destinationPoint(longitude,latitude,distanceM/1000,bearingDeg);
+877587	  if (!valid(at)) throw new Error('INVALID_SIMULATED_RESULT');
+877588	  return {mode:'simulated',fix:{longitude:at[0],latitude:at[1],accuracyM,timestampMs}};
+877589	export function evaluateBatch(requests) {
+877590	  if(!Array.isArray(requests)||requests.length>MAX_BATCH) throw new Error('BATCH_LIMIT');
+877591	  return requests.map(evaluate);
+877592	export function tracking(geometry) {
+877593	  const locate=createRouteFollower(geometry,maths);
+877594	  return ({mode,fix,nowMs})=>{
+877595	    modeOf(mode);
+877596	    if (!Number.isFinite(nowMs)) throw new Error('EXPLICIT_CLOCK_REQUIRED');
+877597	    return {...locate(fix,nowMs),mode,model:MODEL,trackingOnly:true,accessStatus:'unverified'};
+877599	export function overlay(coordinates) {
+877600	  const locate=createPositionOverlay(coordinates,maths);
+877601	    const out=locate(fix,nowMs);
+877602	    // Historical overlay uses measured-gps labels: never display simulated data as observed.
+877603	    return {mode,model:MODEL,metrics:{...out.metrics,mode,trackingOnly:true,accessStatus:'unverified'},
+877604	      features:out.features.map(f=>({...f,properties:{...f.properties,positionSource:mode,
+877605	        role:mode==='observed'?f.properties.role:({'measured-gps':mode+'-position','gps-accuracy':mode+'-accuracy'}[f.properties.role]??f.properties.role)}}))};
+877608	import { evaluate, evaluateBatch, simulateStep, tracking, overlay, deviceHeading } from '../src/compass.mjs';
+877609	const now=100000;
+877610	const fix={longitude:0,latitude:0,accuracyM:3,timestampMs:now};
+877611	const target={coordinates:[1,0]};
+877612	const request=mode=>({mode,fix,target,nowMs:now});
+877613	test('same physical mathematics for all position sources',()=>{
+877614	 const a=evaluate(request('observed')),b=evaluate(request('simulated')),c=evaluate(request('replay'));
+877615	 assert.deepEqual(a.guidance,b.guidance);assert.deepEqual(a.guidance,c.guidance);
+877616	 assert.equal(b.mode,'simulated');assert.equal(a.guidance.bearingDeg,90);
+877617	 assert.ok(Math.abs(a.guidance.distanceM-111319.490793)<0.001);
+877619	test('stale poor invalid and missing fixes do not guide',()=>{
+877620	 for (const [f,status] of [[null,'missing'],[{...fix,timestampMs:now-10001},'stale'],[{...fix,accuracyM:31},'poor'],[{...fix,longitude:181},'invalid']]){
+877621	  const a=evaluate({...request('simulated'),fix:f});assert.equal(a.status,status);assert.equal(a.guidance,null);
+877623	test('within uncertainty and antipodal bearing suppressed',()=>{
+877624	 assert.equal(evaluate({...request('observed'),target:{coordinates:[0,0]}}).guidance.bearingDeg,null);
+877625	 assert.equal(evaluate({...request('simulated'),target:{coordinates:[180,0]}}).status,'bearing_undetermined');
+877626	test('explicit mode and clock, invalid target',()=>{
+877627	 assert.throws(()=>evaluate(request('unknown')),/INVALID_POSITION_SOURCE/);
+877628	 assert.throws(()=>evaluate({...request('simulated'),nowMs:undefined}),/EXPLICIT_CLOCK_REQUIRED/);
+877629	 assert.equal(evaluate({...request('simulated'),target:{coordinates:[181,0]}}).status,'invalid_target');
+877630	test('simulated step round trip and dateline',()=>{
+877631	 const step=simulateStep({longitude:179.999,latitude:0,distanceM:1000,bearingDeg:90,timestampMs:now});
+877632	 assert.equal(step.mode,'simulated');assert.ok(step.fix.longitude<0);
+877633	 const a=evaluate({mode:step.mode,fix:step.fix,target:{coordinates:[179.999,0]},nowMs:now});
+877634	 assert.ok(Math.abs(a.guidance.distanceM-1000)<0.001);
+877635	 assert.equal(a.guidance.bearingDeg,270);
+877636	test('bounded deterministic 10000-agent calculation',()=>{
+877637	 const requests=Array.from({length:10000},(_,i)=>({mode:'simulated',fix:{...fix,longitude:i/10000},target,nowMs:now}));
+877638	 const out=evaluateBatch(requests);assert.equal(out.length,10000);
+877639	 assert.ok(out.every(x=>x.mode==='simulated'&&x.status==='usable'&&x.guidance.bearingDeg===90));
+877640	 assert.deepEqual(out,evaluateBatch(requests));
+877641	 assert.throws(()=>evaluateBatch([...requests,requests[0]]),/BATCH_LIMIT/);
+877642	test('route tracking and overlay distinguish physical and synthetic positions',()=>{
+877643	 const coordinates=[[0,0],[0.001,0],[0.002,0]];
+877644	 const req={mode:'simulated',fix:{...fix,longitude:0.0005},nowMs:now};
+877645	 const a=tracking({type:'LineString',coordinates})(req);assert.equal(a.status,'ok');assert.equal(a.mode,'simulated');
+877646	 const b=overlay(coordinates)(req);
+877647	 assert.ok(b.features.some(f=>f.properties.role==='simulated-position'));
+877648	 assert.ok(!b.features.some(f=>f.properties.role==='measured-gps'));
+877649	test('device heading reference remains explicit',()=>{
+877650	 assert.equal(deviceHeading({webkitCompassHeading:90,beta:0,gamma:0},0).reference,'magnetic');
+877651	 assert.equal(deviceHeading({alpha:270,absolute:true,beta:0,gamma:0},0).reference,'sensor');
+877652	  // The historical direct formula may return an unwrapped longitude.
+877653	  at[0]=((at[0]+180)%360+360)%360-180;
+877654	"""Bounded OSM seamark PBF ingestion and versioned GridAtlas data export."""
+877666	import osmium
+877668	ATTR = "© OpenStreetMap contributors"
+877669	LICENSE = "https://opendatacommons.org/licenses/odbl/1-0/"
+877670	SAFETY = "Community reference data only; not for marine navigation."
+877671	COLS = "osm_type, osm_id, osm_version, seamark_type, name, tags_json, geometry_json, geometry_state, member_json, region"
+877672	DDL = """CREATE TABLE features (
+877673	 osm_type VARCHAR NOT NULL, osm_id BIGINT NOT NULL, osm_version INTEGER NOT NULL,
+877674	 seamark_type VARCHAR NOT NULL, name VARCHAR, tags_json VARCHAR NOT NULL,
+877675	 geometry_json VARCHAR, geometry_state VARCHAR NOT NULL, member_json VARCHAR,
+877676	 region VARCHAR NOT NULL)"""
+877680	    path.write_text(canonical(value) + "\n", encoding="utf-8")
+877681	def checksum(path, algorithm="sha256"):
+877683	        return hashlib.file_digest(f, algorithm).hexdigest()
+877685	    if not (math.isfinite(lon) and math.isfinite(lat) and -180 <= lon <= 180 and -90 <= lat <= 90):
+877687	    return [lon, lat]
+877688	def location(loc):
+877689	    return point(loc.lon, loc.lat) if loc.valid() else None
+877690	def line_geometry(coords):
+877691	    if len(coords) < 2 or any(p is None for p in coords):
+877692	        return None, "missing_coordinates"
+877693	    if any(abs(a[0]-b[0]) > 180 for a,b in zip(coords, coords[1:])):
+877694	        return None, "antimeridian_unresolved"
+877695	    if len({tuple(p) for p in coords}) < 2:
+877696	        return None, "degenerate_line"
+877697	    return {"type":"LineString","coordinates":coords}, "resolved"
+877698	class Reader(osmium.SimpleHandler):
+877699	    def __init__(self, db, region):
+877701	        self.db, self.region, self.rows = db, region, []
+877702	    def flush(self):
+877703	        if self.rows:
+877704	            self.db.executemany("INSERT INTO features VALUES (?,?,?,?,?,?,?,?,?,?)", self.rows)
+877705	            self.rows.clear()
+877706	    def emit(self, obj, kind, geom, state, members=None):
+877707	        tags = dict(obj.tags)
+877708	        seamark = tags.get("seamark:type")
+877709	        if not seamark:
+877711	        if obj.id <= 0 or obj.version < 1:
+877712	            raise ValueError("invalid source identity/version")
+877713	        self.rows.append((kind, obj.id, obj.version, seamark, tags.get("name"), canonical(tags),
+877714	                          canonical(geom) if geom else None, state,
+877715	                          canonical(members) if members is not None else None, self.region))
+877716	        if len(self.rows) >= 2000:
+877717	            self.flush()
+877718	    def node(self, obj):
+877719	        if "seamark:type" not in obj.tags:
+877720	        p = location(obj.location)
+877721	        self.emit(obj, "node", {"type":"Point","coordinates":p} if p else None,
+877722	                  "resolved" if p else "missing_coordinates")
+877723	    def way(self, obj):
+877724	        geom, state = line_geometry([location(n.location) for n in obj.nodes])
+877725	        self.emit(obj, "way", geom, state)
+877726	    def relation(self, obj):
+877727	        members = [{"type":m.type,"ref":m.ref,"role":m.role} for m in obj.members]
+877728	        self.emit(obj, "relation", None, "relation_unresolved", members)
+877729	def ingest(db, path, region):
+877730	    reader = Reader(db, region)
+877731	    reader.apply_file(str(path), locations=True, idx="flex_mem")
+877732	    reader.flush()
+877733	    validate(db, "features", region=region)
+877734	def validate(db, table, region=None):
+877735	    # table names are internal constants, never source strings.
+877736	    if table not in ("features","stitched"):
+877737	        raise ValueError("invalid table")
+877738	    where = " WHERE region=?" if region is not None else ""
+877739	    args = [region] if region is not None else []
+877740	    n, unique = db.execute(f"SELECT count(*),count(DISTINCT (osm_type,osm_id)) FROM {table}"+where,args).fetchone()
+877741	    if n == 0 or n != unique:
+877742	        raise ValueError(f"empty or duplicate source identities: {table} {region}")
+877743	    invalid = db.execute(f"SELECT count(*) FROM {table}"+where+
+877744	        (" AND " if where else " WHERE ")+"((geometry_json IS NULL) <> (geometry_state <> 'resolved'))",args).fetchone()[0]
+877746	        raise ValueError("geometry state mismatch")
+877748	def stitch(db):
+877749	    db.execute("""CREATE TEMP VIEW newest AS SELECT * FROM features
+877750	     QUALIFY osm_version=max(osm_version) OVER(PARTITION BY osm_type,osm_id)""")
+877751	    conflicts = db.execute("""SELECT osm_type,osm_id FROM newest
+877752	     GROUP BY osm_type,osm_id HAVING count(DISTINCT tags_json)>1
+877753	       OR count(DISTINCT member_json)>1 OR count(DISTINCT geometry_json)>1 LIMIT 1""").fetchone()
+877754	    if conflicts:
+877755	        raise ValueError(f"same-version source conflict: {conflicts}")
+877756	    db.execute("""CREATE TABLE stitched AS SELECT * FROM newest
+877757	     QUALIFY row_number() OVER(PARTITION BY osm_type,osm_id
+877758	     ORDER BY (geometry_json IS NOT NULL) DESC, region, geometry_state)=1""")
+877759	    return validate(db,"stitched")
+877760	def fetch(url, dest):
+877761	    # Bounded public extract downloads; never use public map tile or Overpass scraping.
+877762	    subprocess.run(["curl","--fail","--location","--retry","2","--max-time","600",
+877763	                    "--max-filesize","500000000","--silent","--show-error","-o",str(dest),url],check=True)
+877764	def acquire(region, url, work):
+877765	    src = work / (region+".osm.pbf")
+877766	    md5 = work / (region+".md5")
+877767	    fetch(url+".md5",md5)
+877768	    fetch(url,src)
+877769	    expected = md5.read_text(encoding="ascii").split()[0].lower()
+877770	    if not re.fullmatch(r"[0-9a-f]{32}",expected) or checksum(src,"md5") != expected:
+877771	        raise ValueError("provider checksum mismatch; retry on next build")
+877772	    timestamp = subprocess.check_output(["osmium","fileinfo","-g","header.option.osmosis_replication_timestamp",str(src)],text=True).strip()
+877773	    filtered = work / (region+"-filtered.osm.pbf")
+877774	    subprocess.run(["osmium","tags-filter",str(src),"nwr/seamark:type","-o",str(filtered)],check=True)
+877775	    return filtered, {"region":region,"url":url,"provider_md5":expected,
+877776	                      "source_sha256":checksum(src),"source_bytes":src.stat().st_size,
+877777	                      "replication_timestamp":timestamp or None}
+877778	def asset(path, root):
+877779	    size = path.stat().st_size
+877780	    if size > 10_000_000:
+877781	        raise ValueError("pilot asset exceeds 10 MB; partition before publication")
+877782	    return {"path":path.relative_to(root).as_posix(),"bytes":size,"sha256":checksum(path)}
+877783	def export(db, table, name, snapshot, root, region=None):
+877784	    where = " WHERE region=?" if region else ""
+877785	    params = [region] if region else []
+877786	    expected = validate(db,table,region)
+877787	    query = f"SELECT {COLS} FROM {table}"+where+" ORDER BY osm_type, osm_id"
+877788	    pq = snapshot / (name+".parquet")
+877789	    gj = snapshot / (name+".geojson")
+877790	    # SQL COPY uses a locally generated, validated path, escaped as a literal.
+877791	    dest = str(pq).replace("'","''")
+877792	    if region:
+877793	        if not re.fullmatch(r"[a-z0-9-]+",region):
+877794	            raise ValueError("invalid region")
+877795	        copyquery = query.replace("region=?","region='"+region+"'")
+877797	        copyquery = query
+877798	    db.execute(f"COPY ({copyquery}) TO '{dest}' (FORMAT PARQUET, COMPRESSION ZSTD)")
+877799	    n,u = db.execute("SELECT count(*),count(DISTINCT (osm_type,osm_id)) FROM read_parquet(?)",[str(pq)]).fetchone()
+877800	    if n != expected or u != expected:
+877801	        raise ValueError("Parquet read-back count/identity mismatch")
+877802	    # Compare the full typed rows in both directions, not just count.
+877803	    for left,right in [(copyquery,"SELECT "+COLS+" FROM read_parquet(?)"),
+877804	                       ("SELECT "+COLS+" FROM read_parquet(?)",copyquery)]:
+877805	        if db.execute(f"SELECT count(*) FROM (({left}) EXCEPT ALL ({right}))",[str(pq)]).fetchone()[0]:
+877806	            raise ValueError("Parquet read-back data mismatch")
+877809	    resolved_ids = set()
+877810	    for kind,oid,version,stype,title,tags,geometry,state,members,source_region in db.execute(query,params).fetchall():
+877811	        counts[state] = counts.get(state,0)+1
+877814	        fid = f"{kind}/{oid}"
+877815	        resolved_ids.add(fid)
+877816	        features.append({"type":"Feature","id":fid,"geometry":json.loads(geometry),
+877817	            "properties":{"osm_type":kind,"osm_id":oid,"osm_version":version,
+877818	                          "seamark_type":stype,"name":title,"region":source_region}})
+877819	    write_json(gj,{"type":"FeatureCollection","attribution":ATTR,"license":LICENSE,
+877820	                   "warning":SAFETY,"features":features})
+877821	    readback = json.loads(gj.read_text(encoding="utf-8"))
+877822	    ids = [f["id"] for f in readback["features"]]
+877823	    if set(ids)!=resolved_ids or len(ids)!=len(resolved_ids) or len(ids)!=counts.get("resolved",0):
+877824	        raise ValueError("GeoJSON read-back mismatch")
+877825	    return {"rows":expected,"geometry_states":counts,"parquet":asset(pq,root),"geojson":asset(gj,root)}
+877826	def build(regions, snapshot_id, root, registry):
+877827	    if not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9-]{0,79}",snapshot_id):
+877828	        raise ValueError("invalid snapshot ID")
+877829	    if len(set(regions)) != len(regions) or not regions or len(regions)>4:
+877830	        raise ValueError("choose one to four distinct pilot regions")
+877831	    if any(r not in registry or not re.fullmatch(r"[a-z0-9-]+",r) for r in regions):
+877832	        raise ValueError("unknown region")
+877833	    snapshot = root / "data" / "versions" / snapshot_id
+877834	    snapshot.mkdir(parents=True,exist_ok=False)
+877835	    manifest = {"schema":"opensea.manifest.v1","snapshot":snapshot_id,
+877836	                "created_utc":datetime.now(timezone.utc).isoformat(),
+877837	                "scope":"regional OSM seamark:type features only; not worldwide coverage",
+877838	                "crs":"OGC:CRS84","attribution":ATTR,"licence":LICENSE,
+877839	                "copyright":"https://www.openstreetmap.org/copyright","warning":SAFETY,
+877840	                "regions":[]}
+877841	    with tempfile.TemporaryDirectory() as tmp, duckdb.connect() as db:
+877842	        db.execute(DDL)
+877843	        for region in regions:
+877844	            path, source = acquire(region,registry[region]["url"],Path(tmp))
+877845	            ingest(db,path,region)
+877846	            manifest["regions"].append({**source,**export(db,"features",region,snapshot,root,region)})
+877847	        stitch(db)
+877848	        manifest["union"] = export(db,"stitched","union",snapshot,root)
+877849	    write_json(snapshot/"manifest.json",manifest)
+877850	    pointer = root/"data"/"current.json"
+877851	    staging = pointer.with_suffix(".tmp")
+877852	    write_json(staging,manifest)
+877853	    staging.replace(pointer)
+877854	    print(json.dumps(manifest,indent=2,ensure_ascii=False))
+877857	    p.add_argument("--region",action="append",required=True)
+877858	    p.add_argument("--snapshot",required=True)
+877859	    p.add_argument("--out",type=Path,required=True)
+877861	    registry = json.loads((ROOT/"config/regions.json").read_text())["regions"]
+877862	    build(a.region,a.snapshot,a.out.resolve(),registry)
+877867	sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
+877868	import build_marine as m
+877869	FIXTURE = """<?xml version="1.0" encoding="UTF-8"?>
+877870	<osm version="0.6" generator="test">
+877871	 <node id="1" version="1" lat="50.7" lon="-1.3"><tag k="seamark:type" v="buoy_lateral"/></node>
+877872	 <node id="2" version="1" lat="50.8" lon="-1.2"/>
+877873	 <node id="3" version="1" lat="50.9" lon="-1.1"/>
+877874	 <way id="4" version="2"><nd ref="2"/><nd ref="3"/><tag k="seamark:type" v="cable_submarine"/></way>
+877875	 <relation id="5" version="1"><member type="way" ref="4" role="outer"/><tag k="seamark:type" v="restricted_area"/></relation>
+877876	</osm>"""
+877877	class MarineTests(unittest.TestCase):
+877879	        self.db=duckdb.connect()
+877880	        self.db.execute(m.DDL)
+877881	        self.tmp=tempfile.TemporaryDirectory()
+877882	        self.root=Path(self.tmp.name)
+877883	        self.source=self.root/"test.osm"
+877884	        self.source.write_text(FIXTURE)
+877885	        m.ingest(self.db,self.source,"a")
+877889	    def test_ingest_and_relation(self):
+877890	        self.assertEqual(m.validate(self.db,"features","a"),3)
+877891	        self.assertEqual(self.db.execute("SELECT geometry_state FROM features WHERE osm_type='relation'").fetchone()[0],"relation_unresolved")
+877892	        self.assertEqual(self.db.execute("SELECT count(*) FROM features WHERE geometry_json IS NOT NULL").fetchone()[0],2)
+877893	    def test_round_trip(self):
+877894	        snap=self.root/"data"/"versions"/"test"
+877895	        snap.mkdir(parents=True)
+877896	        receipt=m.export(self.db,"features","a",snap,self.root,"a")
+877897	        self.assertEqual(receipt["rows"],3)
+877898	        self.assertEqual(len(json.loads((snap/"a.geojson").read_text())["features"]),2)
+877899	        self.assertEqual(receipt["parquet"]["sha256"],m.checksum(snap/"a.parquet"))
+877900	    def test_region_stitch(self):
+877901	        m.ingest(self.db,self.source,"b")
+877902	        self.assertEqual(m.stitch(self.db),3)
+877903	    def test_conflict(self):
+877904	        self.db.execute("UPDATE features SET tags_json='{}' WHERE region='b' AND osm_id=1")
+877905	        with self.assertRaisesRegex(ValueError,"source conflict"):
+877906	            m.stitch(self.db)
+877907	    def test_newer_version(self):
+877908	        self.db.execute("UPDATE features SET osm_version=2 WHERE region='b' AND osm_id=1")
+877909	        m.stitch(self.db)
+877910	        self.assertEqual(self.db.execute("SELECT osm_version FROM stitched WHERE osm_id=1").fetchone()[0],2)
+877911	    def test_prefer_resolved(self):
+877912	        self.db.execute("UPDATE features SET geometry_json=NULL,geometry_state='missing_coordinates' WHERE region='a' AND osm_id=4")
+877913	        self.assertEqual(self.db.execute("SELECT region FROM stitched WHERE osm_id=4").fetchone()[0],"b")
+877914	    def test_duplicate_identity(self):
+877915	        with self.assertRaisesRegex(ValueError,"duplicate"):
+877916	            m.ingest(self.db,self.source,"a")
+877917	    def test_coordinate_guards(self):
+877918	        self.assertIsNone(m.point(float("nan"),0))
+877919	        self.assertIsNone(m.point(181,0))
+877920	        self.assertEqual(m.line_geometry([[179,0],[-179,0]])[1],"antimeridian_unresolved")
+877921	        self.assertEqual(m.line_geometry([[0,0],None])[1],"missing_coordinates")
+877922	        self.assertEqual(m.line_geometry([[0,0],[0,0]])[1],"degenerate_line")
+878031	      if(row.application?.teleprint_url)detail.append(link('Full application source (TXT)',row.application.teleprint_url));
+878280	                        # SatNav intentionally launches the working field application, not the source file.
+878281	                        # Keep independent exact-source checks below for every row.
+878282	                        expected = {
+878283	                            e["gg_id"]: (
+878284	                                "https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281800/"
+878285	                                if paged and e["estate_group"] == "SatNav" else e["application"]["url"]
+878286	                            )
+878287	                            for e in entries
+878485	# Owner-reviewed SatNav contracts; exact receipts are reproduced by the existing admission gate.
+878486	SATNAV_CONTRACTS = tuple(
+878487	    {key: value for key, value in candidate.items() if key != "policy_receipt"}
+878488	    for candidate in json.loads((ROOT / "data/satnav-source-contracts.json").read_bytes())["records"]
+878489	EXPLICIT_CONTRACTS = (LIGHTNING_CONTRACT, SOLAR_LOOP_AREA_CONTRACT, FIND_CAPABILITY_CONTRACT, *SATNAV_CONTRACTS)
+878600	            # Presentation mapping only; preserve permanent source-admission replay.
+878601	            if e["estate_group"] == "SatNav":
+878602	                app = {**app, "name": "SatNav",
+878603	                       "url": "https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281800/",
+878604	                       "instructions": "Open the field application. Exact command source and full teleprint are separate; application launch is not an executable VEDIC binding.",
+878605	                       "teleprint_url": "https://raw.githubusercontent.com/Ventusltd/satnav/ae4496f947086cca02e54a2ddb9bda572672214b/teleprint/satnav-source-20261129.txt"}
+878612	            detail.append({**e,"patterns":patterns,**({"application":app} if app else {})})
+878731	# Narrow immutable exception: this reviewed exported function has a regex literal,
+878732	# and its module contains an HTML template literal. Do not relax the generic checker.
+878733	SATNAV_OFFLINE_SOURCE = {
+878734	    "commit": "2cc9238caaeeac87de71187e9eae3c7823277d38",
+878735	    "blob": "47497dbdc4416d4b90905372f466f72da3164a74",
+878736	    "path": "tools/satnav/field-reliability/offline-plan.mjs",
+878737	    "first": 137,
+878738	    "last": 179
+878739	# The pinned gate module contains division expressions unsupported by the generic
+878740	# conservative lexical checker. Its reviewed function is the unique final declaration.
+878741	SATNAV_GATE_SOURCE = {
+878742	    "blob": "d10d92161c141e360eccf25e3d3221c476fb9503",
+878743	    "path": "tools/satnav/walk/gate/handoff.mjs",
+878744	    "first": 10,
+878745	    "last": 122
+878751	    if source == SATNAV_OFFLINE_SOURCE and symbol == "mountOfflinePlan":
+878752	        lines = javascript_text(raw).splitlines()
+878753	        declaration = "export function mountOfflinePlan({container, getPins, maths}) {"
+878754	        if (len(lines) != source["last"] or lines[source["first"] - 1] != declaration
+878755	                or lines[-1] != "}" or lines.count(declaration) != 1):
+878756	            raise ValueError("offline plan span differs from reviewed immutable declaration")
+878757	        verify_javascript_syntax(raw)
+878758	    if source == SATNAV_GATE_SOURCE and symbol == "createGateHandoff":
+878759	        declaration = "export function createGateHandoff(plan, maths, compass) {"
+878760	            raise ValueError("gate handoff span differs from reviewed immutable declaration")
+878794	    def test_satnav_application_and_precise_code_are_separate(self):
+878796	        idx=json.loads(files[INDEX])
+878797	        satnav=[e for e in idx["entries"] if e["estate_group"]=="SatNav"]
+878798	        self.assertEqual(len(satnav),11)
+878799	        for row in satnav:
+878800	            self.assertEqual(row["launch"],["SatNav","https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281800/"])
+878801	            self.assertTrue(row["code_sources"])
+878802	            detail=next(e for e in json.loads(files[row["page"]])["entries"] if e["gg_id"]==row["gg_id"])
+878803	            self.assertIn("teleprint/satnav-source-20261129.txt",detail["application"]["teleprint_url"])
+878804	            self.assertEqual(detail["application"]["state"],"RELATED_APPLICATION_RUNTIME_UNVERIFIED")
+878805	        self.assertEqual({e["number"] for e in satnav},{62,63,64,65,*range(96,103)})
 ```
