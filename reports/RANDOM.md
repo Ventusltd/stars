@@ -1,47 +1,47 @@
-# The Random star — 150 links by chance, seed `2026-11-30`
+# The Random star — 150 links by chance, seed `2026-12-01`
 
 No logic. Pairs drawn at random from every node the other stars drew (1129 in the pool), joined with a random kind and a random weight. None of it is a finding. It exists because a mind that only follows evidence never trips over anything, and sometimes tripping is how a wire is found. Regenerated with the same seed, it gives the same links; a new day, new chance.
 
-- #8299 writeSourceCodeBundle —ENTANGLED_MAYBE (0.726)→ #4076 reset
-- #3810 refreshProjects —WHAT_IF (0.55)→ #5889 authority
-- #3384 globalgrid2050/promise —RHYMES_WITH (0.571)→ #3384 globalgrid2050/promise
-- #3384 globalgrid2050/promise —ENTANGLED_MAYBE (0.747)→ Si(202609030156)
-- #5885 groupFor —RHYMES_WITH (0.789)→ #3384 globalgrid2050/promise
-- Ss(202609030059) —ENTANGLED_MAYBE (0.433)→ #43 cable-trench-or-drill/onChange
-- #3384 testcode/promise —MIGHT_TOUCH (0.471)→ #1524 pipelinenews/promise
-- #4538 nearest —ENTANGLED_MAYBE (0.652)→ #1677 selectTechnology
-- #3610 testcode/onChange —WHAT_IF (0.236)→ #15 globalgrid2050/renderStats
-- #4568 outcome —MIGHT_TOUCH (0.482)→ #3610 gridatlas/onChange
-- #4035 assertStableGeometry —WHAT_IF (0.935)→ #3707 loadCanonicalProjectsV9_1
-- #8492 isRetiredReceiver —RHYMES_WITH (0.095)→ #3610 gridatlas/onChange
-- #4569 success —MIGHT_TOUCH (0.276)→ #537 query
-- repo gridatlas —WHAT_IF (0.731)→ #3610 globalgrid2050/onChange
-- #3610 testcode/onChange —MIGHT_TOUCH (0.774)→ Si(202609050238)
-- #3384 globalgrid2050/promise —COULD_REPLACE (0.11)→ repo data-gridatlas
-- #5440 panel —WHAT_IF (0.929)→ #3610 testcode/onChange
-- #1175 getCentralInverterDcMwdc —COULD_REPLACE (0.682)→ Ss(202609030128)
-- #6589 nearest_substations —MIGHT_TOUCH (0.316)→ #1524 pipelinenews/promise
-- #3790 formatLargestV9_2 —MIGHT_TOUCH (0.952)→ Ss(202609030234)
-- #8552 compute —REMINDS_OF (0.596)→ #14 renderIssues
-- #3384 globalgrid2050/promise —WHAT_IF (0.04)→ #3769 buildAtlasV8Url
-- #4035 assertStableGeometry —MIGHT_TOUCH (0.059)→ Ss(202609032041)
-- #3384 testcode/promise —MIGHT_TOUCH (0.164)→ #3610 globalgrid2050/onChange
-- #3610 testcode/onChange —ENTANGLED_MAYBE (0.324)→ #3384 globalgrid2050/promise
-- #4843 envelope —RHYMES_WITH (0.703)→ #3610 testcode/onChange
-- #3384 globalgrid2050/promise —REMINDS_OF (0.693)→ repo pipelinenews
-- Si(202609040337) —COULD_REPLACE (0.432)→ Ug
-- #1524 pipelinenews/promise —REMINDS_OF (0.786)→ Po power-factor.js
-- #1524 globalgrid2050/promise —COULD_REPLACE (0.742)→ #19 drawFormation
-- Si(202609041945) —WHAT_IF (0.822)→ #1524 globalgrid2050/promise
-- repo crm —ENTANGLED_MAYBE (0.05)→ #1222 showPopup
-- #3812 indexNewsItems —COULD_REPLACE (0.067)→ #4870 savePdf
-- #3384 globalgrid2050/promise —MIGHT_TOUCH (0.657)→ #3384 globalgrid2050/promise
-- #3810 refreshProjects —RHYMES_WITH (0.774)→ #3384 testcode/promise
-- #1463 installStyles —WHAT_IF (0.297)→ #1230 renderTechSummary
-- #1524 pipelinenews/promise —WHAT_IF (0.523)→ #3812 indexNewsItems
-- #1524 globalgrid2050/promise —WHAT_IF (0.343)→ #4035 assertStableGeometry
-- Sp streaming-parquet-bridge —RHYMES_WITH (0.925)→ #3610 globalgrid2050/onChange
-- #3384 globalgrid2050/promise —MIGHT_TOUCH (0.865)→ #4035 assertStableGeometry
+- #3384 testcode/promise —ENTANGLED_MAYBE (0.102)→ #1231 renderBenchmark
+- #1230 renderTechSummary —MIGHT_TOUCH (0.014)→ #3610 gridatlas/onChange
+- #5246 finding —MIGHT_TOUCH (0.022)→ #1209 intVal
+- #3610 globalgrid2050/onChange —RHYMES_WITH (0.306)→ #3384 testcode/promise
+- #3610 globalgrid2050/onChange —RHYMES_WITH (0.999)→ Si(202609051526)
+- #15 testcode/renderStats —COULD_REPLACE (0.79)→ #3738 classifyRegionalV9_7
+- #3384 testcode/promise —REMINDS_OF (0.865)→ #4317 readText
+- #1677 selectTechnology —REMINDS_OF (0.891)→ #3610 gridatlas/onChange
+- #4312 readText —COULD_REPLACE (0.345)→ Ss(202609012155)
+- #3829 fetchPayload —COULD_REPLACE (0.538)→ #8421 function
+- repo spiders —REMINDS_OF (0.481)→ #1199 computeFinance
+- #8398 tool —MIGHT_TOUCH (0.142)→ #3817 validPayload
+- #3610 globalgrid2050/onChange —ENTANGLED_MAYBE (0.552)→ #3384 testcode/promise
+- #3799 indexNewsItems —COULD_REPLACE (0.801)→ #1529 invariant
+- #3811 canonicalItem —WHAT_IF (0.5)→ #3834 drawRegional
+- #1529 invariant —RHYMES_WITH (0.771)→ Ss(202609050244)
+- #3384 globalgrid2050/promise —COULD_REPLACE (0.751)→ #3610 gridatlas/onChange
+- Si(202609032315) —ENTANGLED_MAYBE (0.07)→ #3413 centralStats
+- repo gridatlas —RHYMES_WITH (0.923)→ repo grid-distance-maths
+- #3384 globalgrid2050/promise —ENTANGLED_MAYBE (0.348)→ repo claude
+- #3610 gridatlas/onChange —RHYMES_WITH (0.998)→ #6847 cell
+- #190 replay —ENTANGLED_MAYBE (0.505)→ #1687 visible
+- #3610 gridatlas/onChange —ENTANGLED_MAYBE (0.231)→ Ss(202609040337)
+- #3610 globalgrid2050/onChange —ENTANGLED_MAYBE (0.115)→ #8391 buildNavigationRegistry
+- #1684 clearWider —MIGHT_TOUCH (0.713)→ repo teleprinter
+- #4870 savePdf —ENTANGLED_MAYBE (0.145)→ #4282 assertContained
+- #3800 signalLabel —RHYMES_WITH (0.499)→ #1542 select
+- #4312 readText —WHAT_IF (0.207)→ #3820 renderNews
+- #2926 indexed —REMINDS_OF (0.682)→ #3384 globalgrid2050/promise
+- Si(202609040134) —ENTANGLED_MAYBE (0.579)→ El electrification-demand.js
+- #3827 renderNews —COULD_REPLACE (0.057)→ #3813 signalForProjectV9_5_1
+- Ri REPD_IDS —RHYMES_WITH (0.457)→ #4870 savePdf
+- Si(202609040403) —RHYMES_WITH (0.352)→ #5246 finding
+- #3705 round2 —WHAT_IF (0.707)→ #3764 hasValidatedModel
+- #3610 testcode/onChange —COULD_REPLACE (0.237)→ #1817 doRadiusAreaMeasure
+- #1524 globalgrid2050/promise —REMINDS_OF (0.627)→ #1209 intVal
+- #3384 globalgrid2050/promise —COULD_REPLACE (0.227)→ #3411 consistency
+- #3610 testcode/onChange —WHAT_IF (0.543)→ #3384 testcode/promise
+- #8492 isRetiredReceiver —WHAT_IF (0.976)→ #1524 pipelinenews/promise
+- Si(202609051526) —MIGHT_TOUCH (0.568)→ #4052 globalgrid2050/handle
 
 ## For the Spider
-`random/graph.json` — 157 nodes, 150 edges. Fly it when you want to get lost on purpose.
+`random/graph.json` — 177 nodes, 150 edges. Fly it when you want to get lost on purpose.
