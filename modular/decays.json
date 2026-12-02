@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T12:11:03.723Z",
+ "generated_utc": "2026-12-02T11:16:26.153Z",
  "note": "Chemistry decay messages resolved to the numbered lines that contain them and the families that throw them.",
  "decays": [
   {
@@ -118,6 +118,10 @@
     {
      "family": 177561,
      "name": "(anonymous) in 202611222130-sld-without-layout.js"
+    },
+    {
+     "family": 180606,
+     "name": "(anonymous) in 202612020205-secondary-neon-engine.js"
     }
    ]
   },
@@ -419,6 +423,10 @@
     {
      "family": 177561,
      "name": "(anonymous) in 202611222130-sld-without-layout.js"
+    },
+    {
+     "family": 180606,
+     "name": "(anonymous) in 202612020205-secondary-neon-engine.js"
     }
    ]
   }

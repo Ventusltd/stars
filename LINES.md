@@ -1,6 +1,6 @@
 # Every unique line of code — Ventusltd public repositories
 
-495,011 unique lines, numbered 1 to 878,805. Generated 2026-12-01T12:13:08.104Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
+497,795 unique lines, numbered 1 to 897,979. Generated 2026-12-02T11:18:31.319Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
 
 ```text
 1	function byId(id) { return document.getElementById(id); }
@@ -495014,4 +495014,2788 @@
 878803	            self.assertIn("teleprint/satnav-source-20261129.txt",detail["application"]["teleprint_url"])
 878804	            self.assertEqual(detail["application"]["state"],"RELATED_APPLICATION_RUNTIME_UNVERIFIED")
 878805	        self.assertEqual({e["number"] for e in satnav},{62,63,64,65,*range(96,103)})
+878811	"""Retrieve official SSEN CKAN resource without authentication; fail closed."""
+878825	RESOURCE = "336d9720-353c-49d3-8415-11e1cf4a85b9"
+878826	HOST = "https://ckan-prod.sse.datopian.com/api/3/action/"
+878827	CATALOGUE = "https://data.ssen.co.uk/dataset/ssen-substation-data"
+878828	REQUIRED = {"owner_name", "type", "class", "number", "status", "data_confidence",
+878829	            "fence_type", "operating_area", "locality", "location_x_m",
+878830	            "location_y_m", "location_x_mm", "location_y_mm"}
+878831	def request(action, **params):
+878832	    url = HOST + action + "?" + urllib.parse.urlencode(params)
+878833	    for attempt in range(4):
+878835	            req = urllib.request.Request(url, headers={"Accept": "application/json",
+878836	                "User-Agent": "Ventus-DataGridGB/1.0 (public-data acquisition)"})
+878838	                result = json.load(response)
+878839	            if not result.get("success"):
+878840	                raise RuntimeError(f"CKAN rejected {action}: {result.get('error')}")
+878841	            return result["result"]
+878842	        except urllib.error.HTTPError as e:
+878843	            if e.code not in (429, 500, 502, 503, 504) or attempt == 3:
+878845	        except (urllib.error.URLError, TimeoutError):
+878847	        time.sleep(2 ** attempt)
+878850	        info = request("resource_show", id=RESOURCE)
+878851	        if info.get("id") != RESOURCE:
+878852	            raise RuntimeError("Resource metadata identity mismatch")
+878853	        return {k: info.get(k) for k in
+878854	                ("id", "name", "last_modified", "datastore_last_updated", "hash", "sha256", "url", "package_id")}
+878856	        if e.code not in (401, 403, 404):
+878858	        return {"id": RESOURCE, "metadata_unavailable_http": e.code}
+878865	    parser.add_argument("--output", required=True, type=pathlib.Path)
+878867	    out = args.output
+878869	        raise RuntimeError("Refusing to overwrite output")
+878871	    first = request("datastore_search", resource_id=RESOURCE, limit=1, sort="_id asc")
+878872	    fields = first["fields"]
+878873	    names = [f["id"] for f in fields]
+878874	    if len(names) != len(set(names)) or not REQUIRED.issubset(names) or "_id" not in names:
+878875	        raise RuntimeError(f"Unexpected provider schema: {names}")
+878876	    expected = first["total"]
+878877	    if not isinstance(expected, int) or not 0 < expected <= 2_000_000 or first.get("total_was_estimated"):
+878878	        raise RuntimeError("No exact bounded positive total")
+878879	    print(f"SSEN source rows reported: {expected}", flush=True)
+878880	    with tempfile.TemporaryDirectory() as work:
+878881	        raw = pathlib.Path(work) / "records.ndjson"
+878883	        previous = -1
+878884	        with raw.open("w", encoding="utf-8", newline="\n") as file:
+878885	            offset = 0
+878886	            while offset < expected:
+878887	                page = request("datastore_search", resource_id=RESOURCE, limit=5000, offset=offset, sort="_id asc")
+878888	                if page.get("total") != expected or page.get("total_was_estimated") or page["fields"] != fields:
+878889	                    raise RuntimeError("Source changed during retrieval")
+878890	                records = page["records"]
+878891	                if not records or len(records) > expected-offset:
+878892	                    raise RuntimeError("Incomplete pagination")
+878893	                for record in records:
+878894	                    if set(record) != set(names):
+878895	                        raise RuntimeError("Record schema changed")
+878896	                    identity = record["_id"]
+878897	                    if not isinstance(identity, int) or identity <= previous or identity in seen:
+878898	                        raise RuntimeError("Invalid, repeated or unordered CKAN identity")
+878899	                    previous = identity
+878900	                    seen.add(identity)
+878901	                    file.write(json.dumps(record, ensure_ascii=False, allow_nan=False, sort_keys=True, separators=(",", ":")) + "\n")
+878902	                offset += len(records)
+878903	                if offset % 25000 == 0 or offset == expected:
+878904	                    print(f"Fetched {offset}/{expected}", flush=True)
+878906	        final = request("datastore_search", resource_id=RESOURCE, limit=1, sort="_id asc")
+878908	        if before != after or final["total"] != expected or final["fields"] != fields or final["records"] != first["records"]:
+878909	            raise RuntimeError("Source changed during capture")
+878910	        if len(seen) != expected:
+878911	            raise RuntimeError("Row closure failed")
+878912	        # Use explicit CKAN types, preserving text IDs and leading zeros.
+878913	        sqltypes = {"int": "BIGINT", "int4": "BIGINT", "int8": "BIGINT", "integer": "BIGINT",
+878914	                    "bigint": "BIGINT", "numeric": "DOUBLE", "float": "DOUBLE",
+878915	                    "float8": "DOUBLE", "double": "DOUBLE", "double precision": "DOUBLE",
+878916	                    "text": "VARCHAR", "string": "VARCHAR", "varchar": "VARCHAR",
+878917	                    "bool": "BOOLEAN", "boolean": "BOOLEAN", "timestamp": "VARCHAR",
+878918	                    "date": "VARCHAR"}
+878919	        columns = {}
+878920	        for field in fields:
+878921	            kind = field["type"].lower()
+878922	            if kind not in sqltypes:
+878923	                raise RuntimeError(f"Unrecognised CKAN type: {kind}")
+878924	            columns[field["id"]] = sqltypes[kind]
+878925	        db = duckdb.connect()
+878926	        db.execute("SET threads=1")
+878927	        db.execute("CREATE TABLE source AS SELECT * FROM read_json(?, format='newline_delimited', columns=?)", [str(raw), columns])
+878928	        count, unique, unplaced = db.execute(
+878929	            "SELECT count(*), count(DISTINCT _id), count(*) FILTER (WHERE location_x_m IS NULL OR location_y_m IS NULL OR NOT isfinite(location_x_m) OR NOT isfinite(location_y_m)) FROM source").fetchone()
+878930	        if count != expected or unique != expected:
+878931	            raise RuntimeError("Parquet input row closure failed")
+878932	        # Spatial locality only; source CRS is not inferred by this acquisition.
+878933	        out.mkdir(parents=True)
+878934	        parquet = out / "ssen_substations.parquet"
+878935	        ordered = """SELECT * FROM source ORDER BY
+878936	            floor(location_x_m / 10000) NULLS LAST,
+878937	            floor(location_y_m / 10000) NULLS LAST, _id"""
+878938	        db.execute("COPY (" + ordered + ") TO '" + str(parquet).replace("'", "''") +
+878939	                   "' (FORMAT PARQUET, COMPRESSION ZSTD, ROW_GROUP_SIZE 8192)")
+878940	        actual = db.execute("SELECT count(*), count(DISTINCT _id) FROM read_parquet(?)", [str(parquet)]).fetchone()
+878941	        if actual != (expected, expected):
+878942	            raise RuntimeError("Written Parquet closure failed")
+878943	        # Full bidirectional row comparison verifies no changed/dropped data.
+878944	        mismatches = db.execute(
+878945	            "SELECT count(*) FROM ((SELECT * FROM source EXCEPT ALL SELECT * FROM read_parquet(?)) UNION ALL (SELECT * FROM read_parquet(?) EXCEPT ALL SELECT * FROM source))",
+878946	            [str(parquet), str(parquet)]).fetchone()[0]
+878947	        if mismatches:
+878948	            raise RuntimeError("Parquet contents differ from source")
+878949	        owners = db.execute("SELECT owner_name,count(*) FROM source GROUP BY 1 ORDER BY 1").fetchall()
+878950	        manifest = {"schema": "data-grid-gb.ssen-substations.v1",
+878951	            "publisher": "SSEN Distribution", "catalogue": CATALOGUE,
+878952	            "resource_id": RESOURCE, "api": HOST + "datastore_search",
+878953	            "licence": "CC BY 4.0", "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+878954	            "retrieved_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
+878955	            "source_metadata": before, "source_fields": fields, "source_rows": expected,
+878956	            "distinct_ckan_rows": unique, "unplaced_or_nonfinite_rows": unplaced,
+878957	            "owner_counts": owners, "source_ndjson_sha256": sha(raw),
+878958	            "coordinate_note": "Original provider X/Y metre and millimetre coordinates; CRS not independently confirmed.",
+878959	            "row_order": "10km source-coordinate cells, then CKAN _id",
+878960	            "acquisition_note": "Ordered pagination and beginning/end checks; no transaction-wide snapshot guarantee from CKAN.",
+878961	            "artifacts": [{"path": parquet.name, "bytes": parquet.stat().st_size, "sha256": sha(parquet)}],
+878962	            "verification": {"row_count": actual[0], "distinct_ids": actual[1], "bidirectional_difference_rows": mismatches}}
+878963	        (out / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+878964	        print(json.dumps(manifest, ensure_ascii=False), flush=True)
+878967	/* Native ukConfig extension, pinned UKPN transformer archive. No synthetic data. */
+878970	  const W = window;
+878971	  const ID = 'ukpn_secondary', ROUTE = '/gridatlas/ukpn-secondary-sites.map-ready';
+878972	  const ARCHIVE = 'https://raw.githubusercontent.com/Ventusltd/data-grid-gb/2502549fed826106c70865047a540a170dd68919/ukpn-secondary/ukpn-secondary-site-transformers.zip';
+878973	  const SHA = 'c75933d86f4872a5f54712c0a945c283bb9038323a2ae9567df51ba3ce1b75c5';
+878974	  const SOURCE = 'UK Power Networks secondary site transformers';
+878975	  // Published, immutable Parquet derivatives; source ZIP remains the independent oracle.
+878976	  const DATA = 'https://raw.githubusercontent.com/Ventusltd/data-grid-gb/1fd3185a258f528768ca9137b721e6ec65ea3551/ukpn-secondary/202612010912/';
+878977	  const MAP_FILE = 'grid_ukpn_secondary.parquet', DETAIL_FILE = 'ukpn_transformers.parquet';
+878978	  const pins = {
+878979	    [MAP_FILE]: {bytes:870439,sha:'32cb071845049e6955421baa31d59799f5e4c8a24d07271cca01f3833f644991'},
+878980	    [DETAIL_FILE]: {bytes:3930813,sha:'3c55aeebd0a92cee6fc53d4a13a99de3faf431565832c4dce1e513599fcf0c7e'}
+878982	  const metrics = W.__GRIDATLAS_UKPN_DATA__ = {mapRequests:0,detailRequests:0,mapMs:null,detailMs:null,mapRows:null,sharedRuntime:false};
+878983	  async function sharedDatabase() {
+878984	    // The immutable bridge starts the one page-wide runtime after 400 kV readiness.
+878985	    // Do not instantiate another worker or WASM heap here.
+878986	    const until=performance.now()+30000;
+878987	    while(!W.__GRIDATLAS_DUCKDB_RUNTIME__?.promise && performance.now()<until)
+878988	      await new Promise(resolve=>W.setTimeout(resolve,50));
+878989	    const held=W.__GRIDATLAS_DUCKDB_RUNTIME__;
+878990	    if(!held?.promise)throw Error('UKPN shared DuckDB runtime unavailable');
+878991	    const {database}=await held.promise;
+878992	    metrics.sharedRuntime=true;
+878993	    return database;
+878995	  async function registerPinned(database,name) {
+878996	    const pin=pins[name];
+878997	    if(name===MAP_FILE)metrics.mapRequests++;else metrics.detailRequests++;
+878998	    const response=await previousFetch(DATA+name,{cache:'force-cache',redirect:'error',credentials:'omit',signal:AbortSignal.timeout(30000)});
+878999	    if(!response.ok)throw Error('UKPN Parquet HTTP '+response.status);
+879000	    const bytes=new Uint8Array(await response.arrayBuffer());
+879001	    const digest=[...new Uint8Array(await W.crypto.subtle.digest('SHA-256',bytes))].map(n=>n.toString(16).padStart(2,'0')).join('');
+879002	    if(bytes.byteLength!==pin.bytes||digest!==pin.sha)throw Error('UKPN Parquet integrity mismatch: '+name);
+879003	    await database.registerFileBuffer(name,bytes);
+879004	  let registeredDetails=null;
+879005	  async function detailsFor(site) {
+879006	    const start=performance.now(), database=await sharedDatabase();
+879007	    // Only acquire the full transformer register after a real high-zoom card selection.
+879008	    // Query one exact FLOC; never add the entire register to MapLibre properties.
+879009	    registeredDetails ||= registerPinned(database,DETAIL_FILE).catch(error=>{registeredDetails=null;throw error;});
+879010	    await registeredDetails;
+879011	    const connection=await database.connect();
+879013	      const escaped=String(site).replaceAll("'","''");
+879014	      const table=await connection.query("SELECT feature_json FROM read_parquet('"+DETAIL_FILE+"') WHERE site_id = '"+escaped+"' ORDER BY source_row");
+879015	      const scalar=v=>typeof v==='number'&&Number.isFinite(v)||typeof v==='string'&&v.trim()?v:null;
+879016	      const distinct=new Map();
+879017	      for(const raw of table.toArray()){
+879018	        const row=typeof raw.toJSON==='function'?raw.toJSON():raw;
+879019	        const p=JSON.parse(String(row.feature_json)).properties;
+879020	        if(p.secondarysitefunctionallocation!==site)throw Error('UKPN detail identity mismatch');
+879021	        const detail=[p.transformerfunctionallocation,scalar(p.primarywinding),scalar(p.secondarywinding),scalar(p.onanrating),scalar(p.opvolts)];
+879022	        distinct.set(JSON.stringify(detail),detail);
+879024	      metrics.detailMs=performance.now()-start;
+879025	      return [...distinct.values()];
+879026	    } finally {await connection.close();}
+879028	    if (raw?.type !== 'FeatureCollection' || raw.features?.length !== 74719)
+879029	      throw Error('UKPN source row count mismatch');
+879030	    const sites = new Map(), transformers = new Set();
+879031	    let points = 0;
+879032	    for (const f of raw.features) {
+879033	      const p = f.properties || {}, site = p.secondarysitefunctionallocation;
+879034	      if (typeof site !== 'string' || !site || typeof p.transformerfunctionallocation !== 'string' ||
+879035	          !['EPN','SPN','LPN'].includes(p.dno)) throw Error('UKPN identity invalid');
+879036	      transformers.add(p.transformerfunctionallocation);
+879037	      let s = sites.get(site);
+879038	      if (!s) {s = {site, dno:p.dno, coords:null, ids:new Set(), voltages:new Set(), details:new Map()}; sites.set(site,s);}
+879039	      if (s.dno !== p.dno) throw Error('UKPN conflicting network');
+879040	      s.ids.add(p.transformerfunctionallocation);
+879041	      // Retain distinct published values, not an arbitrary winner for duplicate FLOCs.
+879042	      const detail=[p.transformerfunctionallocation,scalar(p.primarywinding),scalar(p.secondarywinding),scalar(p.onanrating),scalar(p.opvolts)];
+879043	      s.details.set(JSON.stringify(detail),detail);
+879044	      if (typeof p.primarywinding === 'number' && p.primarywinding > 0) s.voltages.add(p.primarywinding);
+879045	      if (f.geometry === null) continue;
+879046	      const c = f.geometry?.coordinates;
+879047	      if (f.geometry?.type !== 'Point' || !Array.isArray(c) || c.length !== 2 ||
+879048	          !c.every(Number.isFinite) || c[0] < -11 || c[0] > 3 || c[1] < 49.5 || c[1] > 61.5)
+879049	        throw Error('UKPN invalid point');
+879051	      if (s.coords && (s.coords[0] !== c[0] || s.coords[1] !== c[1])) throw Error('UKPN conflicting site points');
+879052	      s.coords = c;
+879054	    const features = [...sites.values()].filter(s=>s.coords).sort((a,b)=>a.site < b.site ? -1 : a.site > b.site ? 1 : 0).map(s=>({
+879055	      type:'Feature', id:s.site, geometry:{type:'Point',coordinates:s.coords},
+879056	      properties:{name:s.site, type:'Secondary substation (transformer register)', operator:'UK Power Networks ('+s.dno+')',
+879057	        voltage:[...s.voltages].sort((a,b)=>a-b).map(v=>v+' kV primary').join(', '),
+879058	        transformer_count:s.ids.size, ukpn_transformers:JSON.stringify([...s.details.values()]), source:'UK Power Networks secondary site transformers', asset_class:'secondary_substation'}
+879060	    if (sites.size !== 56309 || features.length !== 54558 || points !== 56685 || transformers.size !== 74712)
+879061	      throw Error('UKPN source closure mismatch');
+879062	    return {type:'FeatureCollection',features};
+879063	  async function unpack(bytes) {
+879064	    const v = new DataView(bytes);
+879065	    if (bytes.byteLength !== 2068796 || v.getUint32(0,true) !== 0x04034b50 ||
+879066	        v.getUint16(6,true) !== 0 || v.getUint16(8,true) !== 8 ||
+879067	        v.getUint32(18,true) !== 2068618 || v.getUint32(22,true) !== 33070781)
+879068	      throw Error('UKPN archive structure mismatch');
+879069	    const start = 30 + v.getUint16(26,true) + v.getUint16(28,true);
+879070	    const stream = new Blob([bytes.slice(start,start+2068618)]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+879071	    const raw = await new Response(stream).arrayBuffer();
+879072	    if (raw.byteLength !== 33070781) throw Error('UKPN unpacked size mismatch');
+879073	    return normalize(JSON.parse(new TextDecoder().decode(raw)));
+879074	  function extend(options) {
+879075	    if (!Array.isArray(options.config)) throw Error('GridAtlas ukConfig absent');
+879076	    if (options.config.flatMap(g=>g.layers).some(l=>l.id===ID)) return options;
+879077	    let found = false;
+879078	    const layer = {id:ID,label:'Secondary subs (UKPN)',color:'#35e6bb',type:'point',
+879079	      radius:['interpolate',['linear'],['zoom'],14,3,18,8],url:ROUTE,minzoom:14,preload:false};
+879080	    const config = options.config.map(g=>{
+879081	      if (!g.layers.some(l=>l.id==='11kv')) return g;
+879082	      found=true; return {...g,layers:[...g.layers.map(l=>l.id==='11kv'?{...l,minzoom:13,preload:false,label:'11 kV (OSM - quarantined)'}:l),layer]};
+879084	    if (!found) throw Error('GridAtlas UK topology group absent');
+879085	    return {...options,config};
+879086	  // Gate native checkbox activation before the native handler can enqueue work.
+879087	  // No second map, network queue or source is created. MapLibre still owns rendering.
+879088	  function installZoomGate() {
+879089	    const doc=W.document;
+879090	    if (!doc) return null;
+879092	    const deferred=new Set();
+879093	    const controls=id=>[...doc.querySelectorAll('input[data-layer-id="'+id+'"]')];
+879094	    const main=()=>doc.querySelector('#scada-ui-container input[data-layer-id="'+ID+'"]');
+879095	    const eligible=()=>!!map && map.getZoom()>=14 && !!main()?.checked;
+879096	    const note=(input,message)=>{
+879097	      const label=input.closest('label');
+879098	      if (!label) return;
+879099	      let hint=label.querySelector('[data-ukpn-zoom-hint]');
+879100	      if (!hint) {
+879101	        hint=doc.createElement('small'); hint.dataset.ukpnZoomHint='1';
+879102	        hint.style.cssText='font-size:10px;color:#aaa;display:block;white-space:normal';
+879103	        label.appendChild(hint);
+879104	      hint.textContent=message;
+879105	      hint.hidden=!message;
+879106	      hint.style.display=message?'block':'none';
+879108	    function sync() {
+879109	      for (const input of controls('11kv')) {
+879110	        input.checked=false;input.disabled=true;
+879111	        note(input,'Historical OSM; not verified UKPN data');
+879112	      for (const input of controls(ID)) note(input,input.checked && (!map || map.getZoom()<14)?'Zoom in to view (14+)':'');
+879113	      if (deferred.has(ID) && eligible()) {
+879114	        deferred.delete(ID);
+879115	        main().dispatchEvent(new W.Event('change',{bubbles:true}));
+879116	    // Extend only the native popup that the immutable engine already opened.
+879117	    // No second popup, map, or competing click-selection path.
+879118	    function augmentPopup() {
+879119	      const popup=map?.getContainer().querySelector('.maplibregl-popup-content');
+879120	      if (!popup) return;
+879121	      const heading=popup.querySelector('b');
+879122	      if (!heading || !popup.textContent.includes('Secondary substation (transformer register)')) return;
+879123	      if (map.getZoom()<14 || !main()?.checked) {W._closePopupKeepShape?.();return;}
+879124	      const feature=map.getSource('src-'+ID)?.serialize().data?.features?.find(f=>f.id===heading.textContent);
+879125	      if (!feature) return;
+879126	      let card=popup.querySelector('[data-ukpn-detail]');
+879127	      if (!card) {
+879128	        card=doc.createElement('section');card.dataset.ukpnDetail='1';
+879129	        card.style.cssText='font:12px/1.4 monospace;color:#ddd;background:#000;padding:6px;max-height:min(32vh,180px);overflow:auto;overflow-wrap:anywhere';
+879130	        card.setAttribute('aria-label','UKPN substation information');
+879131	        popup.appendChild(card);
+879132	      const detailLevel=map.getZoom()>=16?'full':'summary';
+879133	      if (card.dataset.level===detailLevel && card.dataset.site===feature.id) return;
+879134	      card.dataset.level=detailLevel;card.dataset.site=feature.id;
+879135	      card.replaceChildren();
+879136	      const line=(label,value)=>{
+879137	        const item=doc.createElement('div');item.textContent=label+': '+(value??'Not supplied');card.appendChild(item);
+879139	      const p=feature.properties;
+879140	      line('Transformer count',p.transformer_count);
+879141	      line('Location',feature.geometry.coordinates.map(v=>v.toFixed(6)).join(', ')+' (longitude, latitude)');
+879142	      if (detailLevel==='full') {
+879143	        const detailBox=doc.createElement('div');
+879144	        detailBox.textContent='Loading transformer records…';card.appendChild(detailBox);
+879145	        const current=()=>card.isConnected && card.dataset.level==='full' && card.dataset.site===feature.id && detailBox.isConnected && map.getZoom()>=16 && main()?.checked;
+879146	        detailsFor(feature.id).then(details=>{
+879147	          if(!current())return;
+879148	          if(new Set(details.map(row=>row[0])).size!==p.transformer_count)throw Error('UKPN transformer count mismatch');
+879149	          detailBox.replaceChildren();
+879150	          const add=(label,value)=>{const item=doc.createElement('div');item.textContent=label+': '+(value??'Not supplied');detailBox.appendChild(item);};
+879151	          const groups=new Map();
+879152	          for(const row of details){if(!groups.has(row[0]))groups.set(row[0],[]);groups.get(row[0]).push(row);}
+879153	          for(const [id,rows] of groups){
+879154	            add('Transformer FLOC',id);
+879155	            if(rows.length>1)add('Source records','Conflicting published values retained');
+879156	            for(const [,primary,secondary,rating,operating] of rows){
+879157	              add('Primary winding (source value)',primary);
+879158	              add('Secondary winding (source value)',secondary);
+879159	              add('ONAN rating (source value)',rating);
+879160	              add('Operating voltage (source value)',operating);
+879163	        }).catch(error=>{if(current())detailBox.textContent='Transformer details unavailable: '+String(error.message||error);});
+879164	      } else line('Transformer details','Zoom to 16 or higher');
+879165	      const credit=doc.createElement('a');
+879166	      credit.href='https://ukpowernetworks.opendatasoft.com/explore/assets/ukpn-secondary-site-transformers/';
+879167	      credit.target='_blank';credit.rel='noopener noreferrer';credit.style.color='#7eead0';
+879168	      credit.textContent='UK Power Networks · 27 Nov 2025 · CC BY 4.0';
+879169	      card.appendChild(credit);
+879170	      line('Interpretation','Installed ratings are not available capacity');
+879171	    function bindMap() {
+879172	      if (map) return;
+879173	      map=W.__GRIDATLAS_V9_MAP__ || null;
+879174	      if (map) {map.on('load',sync);map.on('zoomend',()=>{sync();augmentPopup();});map.on('click',()=>W.setTimeout(augmentPopup,0));sync();}
+879175	    doc.addEventListener('change',event=>{
+879176	      const input=event.target,id=input?.dataset?.layerId;
+879177	      if (id==='11kv') {
+879178	        event.stopImmediatePropagation();sync();return;
+879179	      if (id!==ID) return;
+879180	      bindMap();
+879181	      if (!input.checked) {deferred.delete(ID);for(const c of controls(ID))c.checked=false;sync();augmentPopup();return;}
+879182	      if (!map || map.getZoom()<14) {
+879184	        for(const c of controls(ID))c.checked=true;
+879185	        deferred.add(ID);sync();
+879186	      } else {deferred.delete(ID);sync();}
+879188	    let frames=0;
+879189	    function attach() {bindMap();if(!map && ++frames<1200)W.requestAnimationFrame(attach);}
+879191	    return {canAcquire:eligible, defer(){if(main()?.checked)deferred.add(ID);W.setTimeout(sync,0);}};
+879192	  let zoomGate=null;
+879193	  const originalInit = W.initVentusMap;
+879194	  if (typeof originalInit !== 'function') throw Error('GridAtlas native init unavailable');
+879195	  W.initVentusMap = function(options) {zoomGate=installZoomGate();return originalInit.call(this,extend(options));};
+879196	  const previousFetch = W.fetch.bind(W);
+879197	  let pending = null;
+879199	    const started=performance.now(), database=await sharedDatabase();
+879200	    await registerPinned(database,MAP_FILE);
+879201	    let connection;
+879202	      connection=await database.connect();
+879203	      const table=await connection.query("SELECT feature_id, geometry_json, properties_json FROM read_parquet('"+MAP_FILE+"') ORDER BY feature_index");
+879204	      const features=table.toArray().map(raw=>{
+879205	        const id=String(row.feature_id), geometry=JSON.parse(String(row.geometry_json)), properties=JSON.parse(String(row.properties_json));
+879206	        if(!id||properties.name!==id||geometry.type!=='Point'||!geometry.coordinates?.every(Number.isFinite))throw Error('UKPN map row invalid');
+879207	        return {type:'Feature',id,geometry,properties};
+879209	      if(features.length!==54558||new Set(features.map(f=>f.id)).size!==54558)throw Error('UKPN map closure mismatch');
+879210	      metrics.mapRows=features.length;metrics.mapMs=performance.now()-started;
+879211	      return {type:'FeatureCollection',features};
+879213	      try {if(connection)await connection.close();} finally {await database.dropFile(MAP_FILE);}
+879214	  W.fetch = async function(input,init) {
+879215	    const url = new URL(typeof input==='string'?input:input.url||input.href,W.location.href);
+879216	    if (url.origin!==W.location.origin || url.pathname!==ROUTE) return previousFetch(input,init);
+879217	    if (init?.signal?.aborted) throw new DOMException('Aborted','AbortError');
+879218	    // Recheck at native queue acquisition, in case zoom or visibility changed while queued.
+879219	    if (zoomGate && !zoomGate.canAcquire()) {zoomGate.defer();throw new DOMException('UKPN acquisition deferred until zoom 14','AbortError');}
+879220	    // Headers first, as in the streaming Parquet bridge; native hydrateLayer owns the UI.
+879221	    return new Response(new ReadableStream({start(controller){
+879222	      pending ||= load().finally(()=>{pending=null;});
+879223	      pending.then(fc=>{controller.enqueue(new TextEncoder().encode(JSON.stringify(fc)));controller.close();},
+879224	        error=>controller.error(error));
+879225	    }}),{headers:{'Content-Type':'application/geo+json','X-GridAtlas-Data-Plane':'PINNED_UKPN_PARQUET'}});
+879226	  W.__GRIDATLAS_MODULES__ ||= {};
+879227	  W.__GRIDATLAS_MODULES__.ukpnSecondary = Object.freeze({normalize,unpack,extend,archive:ARCHIVE,sha256:SHA,source:SOURCE});
+879229	/* Interface-owned selected asset card. No menu mutation. */
+879230	  const W=window, doc=W.document, ID='ukpn_secondary';
+879231	  const data=W.__GRIDATLAS_MODULES__?.ukpnSecondary;
+879232	  if(!data)throw Error('UKPN data adapter must load before card');
+879233	  let map=null;
+879234	  const visible=()=>map?.getLayer('l-'+ID) && map.getLayoutProperty('l-'+ID,'visibility')==='visible';
+879235	      if (map.getZoom()<7 || !visible()) {W._closePopupKeepShape?.();return;}
+879236	        const current=()=>card.isConnected && card.dataset.level==='full' && card.dataset.site===feature.id && detailBox.isConnected && map.getZoom()>=16 && visible();
+879237	        data.detailsFor(feature.id).then(details=>{
+879238	  let frames=0;
+879239	  function attach(){
+879240	    map=W.__GRIDATLAS_V9_MAP__ || null;
+879241	    if(!map){if(++frames<1200)W.requestAnimationFrame(attach);return;}
+879242	    map.on('zoomend',augmentPopup);
+879243	    map.on('click',()=>W.setTimeout(augmentPopup,0));
+879245	      radius:['interpolate',['linear'],['zoom'],7,1,9,1.5,12,2.5,14,4,16,6,18,8],url:ROUTE,minzoom:7,acquireMinZoom:7,preload:false};
+879246	      found=true; return {...g,layers:[...g.layers.map(l=>l.id==='11kv'?{...l,minzoom:7,acquireMinZoom:7,preload:false,label:'11 kV (OSM)',radius:['interpolate',['linear'],['zoom'],7,1,9,1.5,12,2.5,14,4,16,6,18,8]}:l),layer]};
+879247	  W.initVentusMap = function(options) {return originalInit.call(this,extend(options));};
+879248	  W.__GRIDATLAS_MODULES__.ukpnSecondary = Object.freeze({normalize,unpack,extend,detailsFor,archive:ARCHIVE,sha256:SHA,source:SOURCE});
+880135	    // Interface-owned acquisition policy. Native controls remain the sole selection owner.
+880136	    const regionalSelected = new Set();
+880137	    function regionalEligible(layerId) {
+880138	        const threshold = getLayerConfig(layerId)?.acquireMinZoom;
+880139	        return threshold === undefined || (regionalSelected.has(layerId) && map.getZoom() >= threshold);
+880141	        if (getLayerConfig(layerId)?.acquireMinZoom !== undefined) {
+880142	            if (isVisible) regionalSelected.add(layerId); else regionalSelected.delete(layerId);
+880151	        if (isVisible && layerId !== '400' && regionalEligible(layerId)) hydrateLayer(layerId);
+880225	        if (!state || state.loaded || state.loading || !regionalEligible(layerId)) return;
+880230	                // Selection and zoom can change while waiting for a shared queue slot.
+880231	                if (!regionalEligible(layerId)) { state.loading = false; updateUIState(layerId, 'WAIT'); return; }
+880283	        for (const layerId of regionalSelected) {
+880284	            if (regionalEligible(layerId)) hydrateLayer(layerId);
+882434	  var EXPECTED_ENGINE_LAYERS = 61;
+882436	  var EXPECTED_LAYER_CONTROLS = 64;
+882510	        && unique.has('engine:ukpn_secondary')
+883845	    state.failure = 'menu not installed: expected 61 engine + 3 Pipeline News layer controls; found '
+886026	dcc=(m,r,n=15,o={})=>{let p=r.p,project=!!o.project,secondary=project&&p.origin_kind==='ukpn-secondary',w=DMW(p),c=cd(m,project?'Vicinity':'Data centre',secondary?'Secondary substation vicinity (screening)':project?'Project vicinity (screening)':'Data centre (screening)',{open:1,hh:1,foot:'Vicinity only. Not connection, route or capacity assessment.'}),h=c.head,dv=c.det,st=DST[r.t],sr=p.sources||[];
+886028	 L(h,secondary?`${NM(r)} · UKPN secondary ${cs(p.site_id)}`:project?`${NM(r)} · REPD ${cs(p.repd_ref)}`:`${NM(r)} · ${unk(r.op)?'operator not listed':cs(r.op)}`,'color:#e9dcff;font-weight:bold;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis','record');
+886029	 L(h,secondary?'UKPN transformer register · installed ratings are not available capacity':project?`${cs(p.technology||'Technology not stated')} · ${p.capacity_mw>0?N(p.capacity_mw)+' MW registered':'MW not stated'}`:MWL(w),'color:#9fb3ba;white-space:nowrap;overflow:hidden;text-overflow:ellipsis','record');
+886031	 L(dv,secondary?'UKPN secondary substation vicinity. Distances are straight-line; connectivity and capacity unknown.':project?'REPD project vicinity. Distances are straight-line; connectivity and capacity unknown.':DHEAD,'color:#c9b3ff;margin-top:4px');
+886068	 c.sm.textContent=`${c.r.p.origin_kind==='ukpn-secondary'?'Secondary vicinity':c.project?'Project vicinity':'Data centre'} · ${c.k?pl(c.k.length,'substation'):'…'}, ${c.P?pl(c.P.length,'REPD site'):'…'} within 40 km, ${c.cv?c.cv.length:'…'} conventional listed · details`;cpos()},
+886138	   try{let u=URL.createObjectURL(new Blob([dsv(c)],{type:'text/csv'})),a=el('a');a.href=u;a.download=`${c.r.p.origin_kind==='ukpn-secondary'?'secondary':'datacentre'}-vicinity-${GEN}-${String(c.r.p.id||'site').replace(/[^A-Za-z0-9_-]/g,'').slice(0,40)}.csv`;ap(document.body,a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4e3)}catch(e){note('csv: '+msg(e))}};
+886141	  [r.p.origin_kind==='ukpn-secondary'?'UKPN secondary':c.project?'REPD project':'data centre',0,NM(r),id,r.p.origin_kind==='ukpn-secondary'?'secondary substation':c.project?cs(r.p.technology||'not stated'):'data centre',sl,'','',r.p.origin_kind==='ukpn-secondary'?'not stated':c.project?(r.p.capacity_mw||'not stated'):M(w.it),r.p.origin_kind==='ukpn-secondary'?'not stated':c.project?'registered MW':'IT load',0,x,y,'site',r.p.origin_kind==='ukpn-secondary'?'UKPN transformer register':c.project?'PipelineNews map origin':r.dc?'data-centre dataset':'OpenStreetMap',r.p.origin_kind==='ukpn-secondary'?'CC BY 4.0':c.project?'REPD (DESNZ)':'ODbL 1.0','']];
+886146	 let s=[`# GridAtlas ${r.p.origin_kind==='ukpn-secondary'?'UKPN secondary':c.project?'REPD project':'data-centre'} vicinity sheet · generation ${GEN} · site ${id} ${NM(r).replace(/[\r\n]/g,' ')} · point ${x},${y} · ${new Date().toISOString()}`,'# Straight-line distances from the site point. Not cable routes, capacity, headroom, connection offers or feasibility.',
+886147	  r.p.origin_kind==='ukpn-secondary'?'# Origin: UKPN secondary transformer register; no connection or available capacity inferred.':c.project?'# REPD project context from PipelineNews MAP URL; MW does not establish connection capacity.':`# Site: IT load ${w.it!=null?w.it+' MW':'not stated'} · grid connection ${w.gc!=null?w.gc+' MW':'not stated'}. Never added together. A pipeline entry is not a commitment.`,'# MW columns are installed capacity as each source states it, not export or connection capacity. "not stated" is unknown, not zero.',
+886197	function openSecondaryVicinity(input){
+886198	 const site=typeof input?.site==='string'?input.site.trim():'',at=input?.at;
+886199	 if(!site||site.length>180||!Array.isArray(at)||at.length!==2||!at.every(Number.isFinite)||at[0]<-11||at[0]>3||at[1]<49.5||at[1]>61.5)return false;
+886200	 const source=map.getSource('src-ukpn_secondary');
+886201	 const feature=source?.serialize()?.data?.features?.find(f=>String(f.id)===site);
+886202	 if(!feature||feature.geometry?.type!=='Point'||feature.geometry.coordinates.some((v,i)=>v!==at[i]))return false;
+886203	 const centre=map.getCenter(),cam={center:[centre.lng,centre.lat],zoom:map.getZoom()};
+886204	 const record={id:'ukpn:'+site,site_id:site,origin_kind:'ukpn-secondary',sources:[],status:'unknown'};
+886205	 dcc(map,{k:'c',t:'un',dc:0,n:site,op:'UK Power Networks',a:at.slice(),p:record},15,{project:true,cam});
+886232	NS.ukOfftakers=Object.freeze({schema:S.schema,generation:GEN,state:S,install:ins,setOn:so,openProjectVicinity,openSecondaryVicinity});
+886260	     if(p.origin_kind==='ukpn-secondary')return{title:card.r?.n||'Selected secondary substation',kind:'UKPN secondary (origin)',
+886261	       source:'UK Power Networks transformer register · CC BY 4.0',
+886262	       rows:[['Distance','0 km straight line (origin)'],['UKPN site reference',safely(p.site_id)],['Interpretation','Installed ratings are not available capacity']],
+886324	   card.setAttribute('aria-label',card.r?.p?.origin_kind==='ukpn-secondary'?'Secondary substation vicinity asset browser':'Project vicinity asset browser');
+890199	    const secondary = direction === 'from-secondary';
+890200	    const lineOK = setSourceData(map, SRC, { type: 'FeatureCollection', features: lines });
+890201	    const nodeOK = setSourceData(map, SRC_NODES, { type: 'FeatureCollection', features: nodes });
+890202	    if (secondary) {
+890203	      if (!lineOK || !nodeOK) { clearLinks(); return false; }
+890204	      startAnimation(map);
+890205	      link.links_drawn = links.length;
+890206	      link.last_selection = {name, tech: null, direction, count: links.length,
+890207	        nearest_km: links.length ? Number(links[0].km.toFixed(3)) : null,
+890208	        nearest_name: links[0]?.name || null};
+890209	      return true; // no REPD receipt, declared connection, project pin or project card
+891123	    // V9.202: same native quick chips are available on wide screens too.
+891377	    // Secondary assets share the native renderer but are not REPD projects.
+891378	    link.drawSecondaryLinks = ({site, origin, nodes} = {}) => {
+891379	      const validPoint = p => Array.isArray(p) && p.length===2 && p.every(Number.isFinite) && Math.abs(p[0])<=180 && Math.abs(p[1])<=90;
+891380	      const card = map.getContainer().querySelector('[data-ukpn-detail][data-site]');
+891381	      if (typeof site !== 'string' || card?.dataset.site !== site || !validPoint(origin) || !Array.isArray(nodes) || !nodes.length || nodes.length>5) return false;
+891382	      const feature = map.getSource('src-ukpn_secondary')?.serialize()?.data?.features?.find(f => String(f.id)===site);
+891383	      if (feature?.geometry?.type!=='Point' || feature.geometry.coordinates.some((v,i)=>v!==origin[i])) return false;
+891384	      if (!nodes.every(n=>validPoint(n.at)&&Number.isFinite(n.km)&&n.km>0&&Number.isFinite(n.kv)&&n.kv>=33)) return false;
+891385	      clearLinks(); clearScope(); lastSelection=null; currentPolicy=null;
+891386	      const links = nodes.map(n=>({name:String(n.name),at:n.at.slice(),km:n.km,kv:[n.kv]}));
+891387	      return drawLinks(map, origin.slice(), site, null, links, 'from-secondary', null) === true;
+891388	    link.clearSecondaryLinks = site => {
+891389	      if (link.last_selection?.direction==='from-secondary' && (!site || link.last_selection.name===site)) clearLinks();
+893367	/* Unified GridAtlas/SatNav candidate. Derived from the immutable 2 km convergence cartridge; native shell geometry stays owned by GridAtlas. */
+893371	  let installUnifiedLayerSearch = null;
+893372	  void import(new URL('atlas/modules/unified-layer-search-ui.mjs', root)).then(module => {installUnifiedLayerSearch=module.installUnifiedLayerSearch;}).catch(error => console.error('Optional Layers search unavailable; native Layers retained',error));
+893373	  const [maths, compass, { point }, { createWaypointState }, { createWaypointGuidance }, { assessFieldState }, { classifyDirectLeg, directLegGeometry, reconcileNavigationLayers, prepareAssetDestination, rankHigherVoltage }, {validateDestinationLeg}] = await Promise.all([
+893378	    import(new URL('tools/satnav/guidance/ordered-convergence-2km.mjs', root)),
+893380	    import(new URL('tools/satnav/guidance/convergence-2km.mjs', root)),
+893381	    import(new URL('atlas/modules/unified-destination-contract.mjs', root)),
+893384	    #satnav-toggle{position:fixed;right:var(--satnav-dock-right,12px);bottom:var(--satnav-dock-bottom,112px);z-index:10031;min-height:44px;padding:6px 12px;background:#081820ed;color:#e4f7f7;border:1px solid #367078;border-radius:6px;font:600 13px system-ui,sans-serif;cursor:pointer}
+893385	    #satnav-toggle:focus-visible{outline:2px solid white;outline-offset:2px}
+893386	    #satnav-compact[hidden],#satnav-access[hidden]{display:none!important}
+893388	    #satnav-compact{left:auto;right:var(--satnav-dock-right,12px);bottom:var(--satnav-panel-bottom,166px);width:min(260px,calc(100vw - 20px));display:grid;gap:4px;max-height:min(45dvh,max(64px,var(--satnav-panel-height,240px)));overflow:auto;overscroll-behavior:contain}
+893389	    #gridatlas-mobile-tray[data-satnav-dock]{position:fixed!important;top:auto!important;left:auto!important;right:var(--satnav-dock-right,12px)!important;bottom:var(--satnav-tray-bottom,60px)!important;z-index:10029!important;display:flex!important;gap:4px;pointer-events:auto;width:max-content!important;max-width:calc(100vw - 20px)}
+893432	    <details id="satnav-infrastructure"><summary>Infrastructure layers</summary>
+893433	      <div class="satnav-row"><button type="button" id="satnav-osm11" aria-pressed="false" disabled>11 kV (OSM)</button></div>
+893434	      <div class="satnav-row"><button type="button" id="satnav-ukpn" aria-pressed="false" disabled>UKPN secondary</button></div>
+893435	      <p class="satnav-readout" id="satnav-layer-status" role="status"></p>
+893442	  toggle.id = 'satnav-toggle';
+893444	  toggle.setAttribute('aria-controls', panel.id);
+893445	  let panelOpen = false;
+893446	  function setPanelOpen(open) {
+893447	    panelOpen = Boolean(open);
+893448	    panel.hidden = access.hidden = !panelOpen;
+893449	    toggle.setAttribute('aria-expanded', String(panelOpen));
+893450	    if (!panelOpen) picking = null; // cancel an uncommitted map-pick, never stop GPS or change the route
+893452	  toggle.addEventListener('click', () => setPanelOpen(!panelOpen));
+893453	  panel.hidden = access.hidden = true;
+893454	  toggle.setAttribute('aria-expanded', 'false');
+893455	  toggle.textContent = 'SATNAV';
+893456	  document.body.append(toggle, panel, access);
+893471	  let followCamera = false, layerSearch = null;
+893472	  const pauseFollow = () => { if (followCamera) { followCamera = false; render(); } };
+893505	      const leg = classifyDirectLeg(maths, previous, pin.coordinate);
+893506	      planDistance += leg.metres;
+893507	      if (leg.status === 'over-limit') { longLegs++; continue; }
+893508	      if (leg.status === 'antimeridian') { dateLineLegs++; continue; }
+893509	      const geometry = directLegGeometry(maths, previous, pin.coordinate);
+893510	      if (geometry) features.push({type:'Feature', properties:{role:'selected-section'}, geometry});
+893603	    // Keep the separately owned mapped-footpath line above infrastructure too.
+893604	    // One ordering owner avoids two timers fighting over the last layer.
+893605	    const navigationOrder = layers.map(([source,key]) => source + '-' + key);
+893606	    if (map.getLayer('satnav-active-walking-route')) navigationOrder.splice(2,0,'satnav-active-walking-route');
+893607	    reconcileNavigationLayers(map, navigationOrder);
+893612	    if (result.status === 'over-limit') return 'Direct leg exceeds 2 km · choose a nearer waypoint or destination';
+893620	  // The compact interface delegates selection to the existing native controls.
+893621	  // Never create a second infrastructure source or independently toggle visibility.
+893622	  const nativeLayers = [['osm11','11kv'],['ukpn','ukpn_secondary']];
+893623	  function nativeLayer(id) {
+893624	    return document.querySelector('#scada-ui-container input[data-layer-id="'+id+'"]');
+893625	  function syncInfrastructureControls() {
+893626	    for (const [key,id] of nativeLayers) {
+893627	      const input = nativeLayer(id), button = controls[key];
+893628	      button.disabled = !map || !input || input.disabled || !map.getLayer('l-'+id);
+893629	      button.setAttribute('aria-pressed',String(Boolean(input?.checked)));
+893630	    const available = nativeLayers.filter(([key]) => !controls[key].disabled).length;
+893631	    const deferred = nativeLayers.filter(([key,id]) => !controls[key].disabled && controls[key].getAttribute('aria-pressed') === 'true' && map.getZoom() < (map.getLayer('l-'+id).minzoom ?? 0));
+893632	    updateText(controls['layer-status'], !available ? 'Infrastructure unavailable in this composition'
+893633	      : deferred.length ? 'Selected layers appear at zoom '+Math.min(...deferred.map(([,id])=>map.getLayer('l-'+id).minzoom))+' or higher'
+893634	      : available < nativeLayers.length ? 'Some layers are unavailable in this composition' : '');
+893635	  for (const [key,id] of nativeLayers) controls[key].onclick = () => {
+893636	    const input = nativeLayer(id);
+893637	    if (!map || !input || input.disabled || !map.getLayer('l-'+id)) return;
+893638	    input.click();
+893639	    syncInfrastructureControls();
+893646	    updateText(controls.location, watch !== null ? (followCamera ? 'Following GPS' : 'Resume follow') : roles.from ? 'Start GPS' : 'My location');
+893667	    if (longLegs) messages.push('Direct leg exceeds 2 km · add a nearer waypoint or destination');
+893675	    const guide = guidanceText();
+893676	    updateText(controls.guide, guide);
+893677	    updateText(toggle, panelOpen ? 'HIDE SATNAV' : watch !== null ? 'SATNAV · GPS active' : 'SATNAV');
+893678	    toggle.setAttribute('aria-label', panelOpen ? 'Hide SatNav controls' : watch !== null ? 'Show SatNav controls, GPS active' : 'Show SatNav controls');
+893679	    if (!panelOpen && watch !== null && guide) toggle.title = guide;
+893680	    else toggle.removeAttribute('title');
+893715	    followCamera = false;
+893721	    if ((!pendingLocation && !followCamera) || compass.fixQuality(fix) !== 'usable') return;
+893722	    const first = pendingLocation;
+893726	    try { if (first && !roles.from) setPin('from', at, true); }
+893728	    map?.jumpTo({center:at});
+893732	    followCamera = true;
+893769	    if (event.key === 'Escape') {event.stopPropagation(); picking = null; controls.editor.hidden = true; setPanelOpen(false); toggle.focus();}
+893770	  for (const element of [toggle,panel,access]) {
+893772	  // This is an interface-owned extension of the selected UKPN card.
+893773	  // No second popup, map, GPS watch, fabricated REPD identity or data fetch.
+893774	  function installAssetActions() {
+893775	    const card = map?.getContainer().querySelector('[data-ukpn-detail][data-site]');
+893776	    if (!card || card.querySelector('[data-satnav-asset-actions]')) return;
+893777	    const site = card.dataset.site;
+893778	    const actions = document.createElement('section');
+893779	    actions.dataset.satnavAssetActions = '1';
+893780	    const current = () => card.isConnected && actions.isConnected && card.dataset.site === site;
+893781	    const output = document.createElement('div');
+893782	    output.setAttribute('role','status');
+893783	    const button = (label, run) => {
+893784	      const el = document.createElement('button');
+893785	      el.type = 'button'; el.textContent = label;
+893786	      el.style.cssText = 'min-height:44px;display:block;width:100%;margin:3px 0';
+893787	      el.addEventListener('click', event => {
+893788	        if (current()) run();
+893789	      return el;
+893790	    const selectedOrigin = () => {
+893791	      const source = map.getSource('src-ukpn_secondary');
+893792	      const feature = source?.serialize()?.data?.features?.find(f => String(f.id) === site);
+893793	      return feature?.geometry?.type === 'Point' ? feature.geometry.coordinates : null;
+893794	    let gridRequest = 0;
+893795	    const neon = () => window.__GRIDATLAS_NEON_LINKS__;
+893796	    const clean = new MutationObserver(() => {if (!card.isConnected || card.dataset.site!==site) {++gridRequest;neon()?.clearSecondaryLinks?.(site);clean.disconnect();}});
+893797	    clean.observe(map.getContainer(),{childList:true,subtree:true,attributes:true,attributeFilter:['data-site']});
+893798	    actions.append(button('Ventus Grid Engine', async () => {
+893799	      const request = ++gridRequest;
+893800	      const valid = () => current() && request === gridRequest;
+893801	      output.replaceChildren();
+893802	      neon()?.clearSecondaryLinks?.();
+893803	      const origin = selectedOrigin();
+893804	      if (!origin) { output.textContent = 'Selected asset unavailable'; return; }
+893805	      const originalCamera = [map.getCenter().lng,map.getCenter().lat,map.getZoom(),map.getBearing(),map.getPitch()];
+893806	      output.textContent = 'Loading higher-voltage substations…';
+893807	      // Use the existing Grid Engine acquisition boundary, not a second dataset.
+893808	        window.__GRIDATLAS_NEON_LINKS__?.enableSubstationLayer?.();
+893809	        const deadline = Date.now() + 60000;
+893810	        let nodes = [];
+893811	        while (valid()) {
+893812	          const engine = window.__GRIDATLAS_NEON_LINKS__;
+893813	          const distance = typeof engine?.measure?.distanceKm === 'function'
+893814	            ? (...args) => engine.measure.distanceKm(...args)
+893815	            : typeof globalThis.VentusGridCompute?.distanceKm === 'function'
+893816	              ? (...args) => globalThis.VentusGridCompute.distanceKm(...args) : null;
+893817	          if (engine?.substations?.length && distance) nodes = rankHigherVoltage(engine.substations, origin, distance);
+893818	          if (nodes.length || Date.now() >= deadline) break;
+893819	          await new Promise(resolve => setTimeout(resolve,250));
+893820	        if (!valid()) return;
+893821	        if (!nodes.length) { output.textContent = 'No qualifying higher-voltage sites loaded; try again'; return; }
+893822	        const ok = neon()?.drawSecondaryLinks?.({site,origin,nodes});
+893823	        renderGridNodes(nodes, origin, valid);
+893824	        if (!ok) output.prepend('Neon geometry unavailable; retry. ');
+893825	        else if (watch === null && [map.getCenter().lng,map.getCenter().lat,map.getZoom(),map.getBearing(),map.getPitch()].every((v,i)=>v===originalCamera[i])) {
+893826	          const points=[origin,...nodes.map(n=>n.at)];
+893827	          const bounds=[[Math.min(...points.map(p=>p[0])),Math.min(...points.map(p=>p[1]))],[Math.max(...points.map(p=>p[0])),Math.max(...points.map(p=>p[1]))]];
+893828	          map.fitBounds(bounds,{padding:Math.min(56,Math.floor(innerWidth/6),Math.floor(innerHeight/6)),maxZoom:13,duration:300});
+893829	        if (valid()) output.textContent = 'Grid Engine unavailable; try again';
+893830	    }), button('Vicinity', () => {
+893831	      ++gridRequest;
+893832	      const engine = window.__GRIDATLAS_MODULES__?.ukOfftakers;
+893833	      if (!origin || typeof engine?.openSecondaryVicinity !== 'function') {
+893834	        output.textContent = 'Secondary Vicinity is not available in this composition'; return;
+893835	      if (!engine.openSecondaryVicinity({site,at:origin})) {
+893836	        output.textContent = 'Vicinity not ready; try again'; return;
+893837	      notice = 'Vicinity opened for '+site;
+893838	    }), output);
+893839	    function renderGridNodes(nodes, origin, valid) {
+893840	      output.textContent = 'Mapped substations ≥33 kV · straight-line screening, not proven electrical connections or access.';
+893841	      if (!nodes.length) { output.append(' No qualifying sites found.'); return; }
+893842	      for (const node of nodes) {
+893844	        row.textContent = node.name + ' · ' + node.kv + ' kV · ' + node.km.toFixed(2) + ' km from selected secondary';
+893845	        row.append(button('Use this destination', () => {
+893846	          if (!valid()) return;
+893847	          const result = prepareAssetDestination(maths, fix, node.at, watch !== null, fieldState(fix).gpsState);
+893848	          if (!result.ok) { notice = result.reason; render(); return; }
+893849	          replacePlan(result.coordinates);
+893850	          notice = 'Destination: ' + node.name;
+893851	          render();
+893853	        output.append(row);
+893854	    card.append(actions);
+893857	    if (panel.parentElement !== host || toggle.parentElement !== host) host.append(toggle,panel,access);
+893858	    const mapBounds = window.__GRIDATLAS_V9_MAP__?.getContainer()?.getBoundingClientRect();
+893859	    const layers = document.getElementById('gridatlas-dash-toggle')?.getBoundingClientRect();
+893860	    const tray = document.getElementById('gridatlas-mobile-tray');
+893861	    const mapBottom = Math.min(innerHeight,mapBounds?.bottom ?? innerHeight);
+893862	    const right = Math.max(12,innerWidth-Math.min(innerWidth,mapBounds?.right ?? innerWidth)+8);
+893863	    const layerAtBottom = layers?.height>0 && layers.top>innerHeight/2;
+893864	    const trayBottom = Math.max(12,innerHeight-mapBottom+8,layerAtBottom?innerHeight-layers.top+6:0);
+893865	    const put = (el,key,value) => {const v=Math.round(value)+'px';if(el.style.getPropertyValue(key)!==v)el.style.setProperty(key,v);};
+893866	      if (tray.parentElement!==host) host.appendChild(tray);
+893867	      if (!tray.hasAttribute('data-satnav-dock')) tray.setAttribute('data-satnav-dock','');
+893868	      put(tray,'--satnav-dock-right',right);put(tray,'--satnav-tray-bottom',trayBottom);
+893869	    const trayHeight = Math.max(44,tray?.getBoundingClientRect().height||44);
+893870	    const toggleBottom = trayBottom+trayHeight+6;
+893871	    put(toggle,'--satnav-dock-right',right);put(toggle,'--satnav-dock-bottom',toggleBottom);
+893872	    const panelBottom = toggleBottom+Math.max(44,toggle.getBoundingClientRect().height)+6;
+893873	    put(panel,'--satnav-dock-right',right);put(panel,'--satnav-panel-bottom',panelBottom);
+893874	    put(panel,'--satnav-panel-height',Math.max(64,innerHeight-panelBottom-Math.max(48,mapBounds?.top??0)-8));
+893878	      map?.off('dragstart',pauseFollow);
+893882	      map.on('dragstart',pauseFollow);
+893886	    installAssetActions();
+893887	    if (!layerSearch && installUnifiedLayerSearch) {
+893888	      try {layerSearch = installUnifiedLayerSearch(document);}
+893889	      catch(error){installUnifiedLayerSearch=null;console.error('Optional Layers search unavailable; native Layers retained',error);}
+893896	    isPanelOpen: () => panelOpen,
+893897	    setPanelOpen,
+893905	    isFollowing: () => followCamera,
+893906	    transferSearchDestination(handle) {
+893907	      const at = handle?.at;
+893908	      if (!map || localPlan) return {ok:false,reason:'Return to your own plan first'};
+893909	      if (watch !== null) {
+893910	        const result = prepareAssetDestination(maths,fix,at,true,fieldState(fix).gpsState);
+893911	        if (!result.ok) return result;
+893912	        replacePlan(result.coordinates);
+893913	        const pins = snapshot.pins.map(pin=>pin.coordinate);
+893914	        if (roles.to) pins.pop();
+893915	        const previous = pins.at(-1) || null;
+893916	        const result = validateDestinationLeg(previous,at,(a,b)=>maths.distanceKm(...a,...b));
+893917	        if (previous && classifyDirectLeg(maths,previous,at).status !== 'ok') return {ok:false,reason:'Unsupported direct leg'};
+893918	        if (!setPin('to',at)) return {ok:false,reason:'Destination unchanged'};
+893919	      picking = null; notice = 'Destination: ' + handle.label; setPanelOpen(true);
+893920	      return {ok:true};
+893940	    import(new URL('tools/satnav/walk/direct-convergence-2km.mjs',root)),
+894129	          else if (guidance.status === 'over-limit') text = label + ' · Direct leg exceeds 2 km · choose a nearer waypoint or destination';
+894181	  const [maths, compass, { point }, { createWaypointState }, { createWaypointGuidance }, { assessFieldState }, { classifyDirectLeg, directLegGeometry, reconcileNavigationLayers, prepareAssetDestination, rankHigherVoltage }] = await Promise.all([
+894195	    #satnav-toggle{position:fixed;left:max(8px,env(safe-area-inset-left));top:var(--satnav-anchor,100px);z-index:10031;min-height:44px;padding:6px 12px;background:#081820ed;color:#e4f7f7;border:1px solid #367078;border-radius:6px;font:600 13px system-ui,sans-serif;cursor:pointer}
+894196	    #satnav-compact{top:calc(var(--satnav-anchor,100px) + 48px);width:min(260px,calc(100vw - 20px));display:grid;gap:4px;max-height:min(45dvh,max(64px,calc(100dvh - var(--satnav-anchor,100px) - 56px)));overflow:auto;overscroll-behavior:contain}
+894197	    const search = document.querySelector('.search-bar-wrapper');
+894198	    const bounds = search?.getBoundingClientRect();
+894199	    const anchor = Math.max(8, bounds?.height ? bounds.bottom + 6 : 0, menu?.height ? menu.bottom + 6 : 0, mapBounds?.top ?? 0);
+894200	    const top = Math.min(anchor, Math.max(8, innerHeight - 120)) + 'px';
+894201	    for (const el of [toggle,panel]) if (el.style.getPropertyValue('--satnav-anchor') !== top) el.style.setProperty('--satnav-anchor',top);
+894202	// GridAtlas V9.201 — synchronous search ownership; no DOM, GPS or network side effects.
+894203	export function createDestinationGate() {
+894204	  let epoch = 0;
+894205	  let input = null;
+894206	  let request = null;
+894207	  let accepted = new Map();
+894208	  function invalidate() {
+894209	    epoch += 1;
+894210	    input = null;
+894211	    request = null;
+894212	    accepted = new Map();
+894213	  function onInput(query) {
+894214	    invalidate();
+894215	    if (typeof query !== 'string') throw new TypeError('query must be a string');
+894216	    input = Object.freeze({epoch, query: query.trim()});
+894217	    return input;
+894218	  function beginRequest(ticket) {
+894219	    if (ticket !== input || !input?.query) return null;
+894220	    request = Object.freeze({epoch, query: input.query});
+894221	    return request;
+894222	  function publish(ticket, results) {
+894223	    if (!request || ticket !== request) return null;
+894224	    if (!Array.isArray(results)) throw new TypeError('results must be an array');
+894225	    const next = new Map();
+894226	    for (const item of results) {
+894227	      if (typeof item?.id !== 'string' || !item.id.trim() || next.has(item.id))
+894228	        throw new TypeError('result identities must be nonempty and unique');
+894229	      if (!validDestinationCoordinate(item.at)) throw new RangeError('invalid destination coordinate');
+894230	      const handle = Object.freeze({
+894231	        id: item.id,
+894232	        at: Object.freeze([...item.at]),
+894233	        label: typeof item.label === 'string' ? item.label : item.id,
+894234	        provider: typeof item.provider === 'string' ? item.provider : null,
+894235	        precision: typeof item.precision === 'string' ? item.precision : null,
+894236	        epoch
+894237	      next.set(item.id, handle);
+894238	    accepted = next;
+894239	    return Object.freeze([...next.values()]);
+894240	  // Caller must supply a synchronous, atomic controller operation. A rejected
+894241	  // operation must not mutate navigation state or GPS ownership.
+894242	  function transfer(handle, commit) {
+894243	    if (!handle || accepted.get(handle.id) !== handle)
+894244	      return Object.freeze({ok:false, reason:'stale-result'});
+894245	    if (typeof commit !== 'function') throw new TypeError('commit must be a function');
+894246	    const outcome = commit(handle);
+894247	    if (outcome?.then) throw new TypeError('destination commit must be synchronous');
+894248	    if (outcome?.ok !== true) return Object.freeze({ok:false, reason:outcome?.reason || 'destination-rejected'});
+894249	    return Object.freeze({ok:true});
+894250	  return Object.freeze({onInput, beginRequest, publish, invalidate, transfer});
+894251	export function validDestinationCoordinate(at) {
+894252	  return Array.isArray(at) && at.length === 2 &&
+894253	    at.every(n => typeof n === 'number' && Number.isFinite(n)) &&
+894254	    Math.abs(at[0]) <= 180 && Math.abs(at[1]) <= 90;
+894255	export function validateDestinationLeg(previous, destination, distanceKm) {
+894256	  if (!validDestinationCoordinate(destination) ||
+894257	      (previous !== null && !validDestinationCoordinate(previous)))
+894258	    return Object.freeze({ok:false, reason:'invalid-coordinate'});
+894259	  if (previous === null) return Object.freeze({ok:true, km:null});
+894260	  if (typeof distanceKm !== 'function') throw new TypeError('distanceKm must be a function');
+894261	  const km = distanceKm(previous, destination);
+894262	  if (!Number.isFinite(km) || km < 0) return Object.freeze({ok:false, reason:'invalid-distance'});
+894263	  return Object.freeze(km <= 2 ? {ok:true, km} : {ok:false, reason:'over-limit', km});
+894264	// Metadata only: no DOM, network or map ownership. Agent 2 supplies native registry and external selectedIds.
+894265	// Shift decimal digits exactly, avoiding binary rounding in V-to-kV conversion.
+894266	function canonicalVoltage(quantity, unit) {
+894267	  const [whole, fraction = ''] = quantity.split('.');
+894268	  const digits = whole + fraction;
+894269	  const point = whole.length - (unit === 'v' ? 3 : 0);
+894270	  const padded = point <= 0 ? '0.' + '0'.repeat(-point) + digits
+894271	    : point >= digits.length ? digits + '0'.repeat(point - digits.length)
+894272	    : digits.slice(0, point) + '.' + digits.slice(point);
+894273	  const [integer, decimal = ''] = padded.split('.');
+894274	  const tail = decimal.replace(/0+$/, '');
+894275	  return (integer.replace(/^0+(?=\d)/, '') || '0') + (tail ? '.' + tail : '') + 'kv';
+894276	export function normalizeLayerText(value) {
+894277	  return String(value ?? '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase()
+894278	    .replace(/(?<!\d)\.(?!\d)|(?<=\d)\.(?!\d)/g, ' ')
+894279	    .replace(/(\d+(?:\.\d+)?|\.\d+)\s*(?:[-‐‑‒–—]\s*)?(kv|v)\b/g, (_, n, unit) => canonicalVoltage(n, unit))
+894280	    .replace(/(?<!\d)\.|\.(?!\d)/g, ' ')
+894281	    .replace(/[^\p{L}\p{N}.]+/gu, ' ').trim().replace(/\s+/g, ' ');
+894282	export function createLayerCatalogue(initial = []) {
+894284	  let sorted = [];
+894285	  const cmp = (a,b) => a < b ? -1 : a > b ? 1 : 0;
+894286	  function register(entries) {
+894287	    if (!Array.isArray(entries)) throw new TypeError('Expected metadata array');
+894288	    const batch = new Map();
+894289	    for (const raw of entries) {
+894290	      if (!raw || typeof raw.id !== 'string' || !raw.id.trim() || typeof raw.label !== 'string' || !raw.label.trim()) throw new TypeError('Stable id and label required');
+894291	      const id = raw.id.trim();
+894292	      if (batch.has(id)) throw new Error(`Duplicate layer id: ${id}`);
+894293	      const aliases = raw.aliases ?? [];
+894294	      if (!Array.isArray(aliases) || aliases.some(a => typeof a !== 'string')) throw new TypeError('Aliases must be strings');
+894295	      const record = {id, label:raw.label.trim(), aliases:Object.freeze([...aliases])};
+894296	      for (const key of ['category','technology','voltage','region','operator','availability']) {
+894297	        if (raw[key] != null) {
+894298	          if (typeof raw[key] !== 'string') throw new TypeError(`${key} must be text`);
+894299	          record[key] = raw[key];
+894300	      Object.freeze(record);
+894301	      const name = normalizeLayerText(record.label), machine = normalizeLayerText(id);
+894302	      const terms = [name,machine,...aliases.map(normalizeLayerText),...['category','technology','voltage','region','operator','availability'].map(k => normalizeLayerText(record[k]))].filter(Boolean);
+894303	      const tokens = [...new Set(terms.join(' ').split(' '))];
+894304	      batch.set(id,{record,name,machine,terms,tokens});
+894305	    for (const [id,entry] of batch) records.set(id,entry);
+894306	    sorted = [...records.values()].sort((a,b)=>cmp(a.name,b.name)||cmp(a.record.id,b.record.id));
+894307	    return records.size;
+894308	  function remove(id) {
+894309	    if (!records.delete(id)) return false;
+894310	    sorted = sorted.filter(x=>x.record.id!==id);
+894311	  function search(query = '', {page=1,pageSize=100,selectedOnly=false,selectedIds=new Set()} = {}) {
+894312	    if (!Number.isSafeInteger(page)||page<1||!Number.isSafeInteger(pageSize)||pageSize<1||pageSize>100) throw new RangeError('page >= 1 and pageSize 1..100 required');
+894313	    if (!Number.isSafeInteger((page-1)*pageSize)) throw new RangeError('Page offset too large');
+894314	    if (!selectedIds || typeof selectedIds.has !== 'function') throw new TypeError('Read-only selectedIds.has required');
+894315	    const q = normalizeLayerText(query), parts = q.split(' ').filter(Boolean);
+894316	    // Complete voltage tokens are constraints, not fuzzy text.
+894317	    const voltages = parts.filter(p => /^\d+(?:\.\d+)?kv$/.test(p));
+894318	    const buckets = [[],[],[],[],[]];
+894319	    for (const entry of sorted) {
+894320	      if (selectedOnly && !selectedIds.has(entry.record.id)) continue;
+894321	      if (!voltages.every(v => entry.tokens.includes(v))) continue;
+894322	      let rank = 4;
+894323	      if (q) {
+894324	        if (entry.machine===q || entry.name===q) rank=0;
+894325	        else if (entry.name.startsWith(q)||entry.machine.startsWith(q)) rank=1;
+894326	        else if (entry.terms.some(t=>t===q)) rank=2;
+894327	        else if (parts.every(p=>entry.tokens.some(t=>t.startsWith(p)))) rank=3;
+894328	        else if (!parts.every(p=>entry.tokens.some(t=>t.includes(p)))) continue;
+894329	      buckets[rank].push(entry.record);
+894330	    const total = buckets.reduce((n,b)=>n+b.length,0);
+894331	    let skip = (page-1)*pageSize;
+894332	    for (const bucket of buckets) {
+894333	      if (skip>=bucket.length) {skip-=bucket.length;continue;}
+894334	      rows.push(...bucket.slice(skip,skip+pageSize-rows.length));
+894335	      skip=0;
+894336	      if (rows.length===pageSize) break;
+894337	    return {total,page,pageSize,rows};
+894338	  register(initial);
+894339	  return Object.freeze({register,remove,search,get size(){return records.size;}});
+894340	// G201-06: additive search projection over the existing native Grid menu.
+894341	// No layer is hydrated here. Native proxy inputs retain their original listeners.
+894342	import {createLayerCatalogue} from './unified-layer-catalogue.mjs';
+894343	const installations = new WeakMap();
+894344	const selector = 'input[type="checkbox"][data-layer-id],input[type="checkbox"][data-pn-layer]';
+894345	const proxySelector = '.gm-layer[data-gridatlas-layer-key]';
+894346	const tidy = text => String(text || '').replace(/\s+/g,' ').trim();
+894347	export function installUnifiedLayerSearch(doc = document) {
+894348	  if (installations.has(doc)) return installations.get(doc);
+894349	  const host = doc.getElementById('scada-ui-container');
+894350	  const panel = doc.querySelector('.gm-panel-grid');
+894351	  const head = panel?.querySelector('.gm-panel-head');
+894352	  const body = panel?.querySelector('.gm-panel-body');
+894353	  if (!host || !head || !body) return null;
+894354	  function inventory() {
+894355	    const native = new Map(), proxies = new Map(), entries = [];
+894356	    for (const input of host.querySelectorAll(selector)) {
+894357	      const engine = input.getAttribute('data-layer-id');
+894358	      const key = engine ? 'engine:'+engine : 'pipeline:'+input.getAttribute('data-pn-layer');
+894359	      const label = input.closest('label');
+894360	      const span = label?.querySelector('[data-base-label],[data-pn-label],span');
+894361	      const stable = tidy(span?.getAttribute('data-base-label') || span?.textContent || label?.textContent || key);
+894362	      const name = stable.replace(/\s+\[(?:WAIT|LOAD|OK|FAIL)[^\]]*\]\s*$/i,'');
+894363	      if (native.has(key) || !name) return null;
+894364	      native.set(key,input);
+894365	      const category = tidy(input.closest('.key-group')?.querySelector('.key-title')?.textContent);
+894366	      const aliases = /(^|[:_\-])ukpn($|[:_\-])/i.test(key) ? ['UKPN','UK Power Networks'] : [];
+894367	      entries.push({id:key,label:name,category,aliases});
+894368	    for (const row of body.querySelectorAll(proxySelector)) {
+894369	      const key = row.getAttribute('data-gridatlas-layer-key');
+894370	      if (!native.has(key) || proxies.has(key)) return null;
+894371	      proxies.set(key,row);
+894372	    if (!native.size || native.size !== proxies.size) return null;
+894373	    return {native,proxies,entries};
+894374	  let data = inventory();
+894375	  if (!data) return null; // never conceal an incomplete native menu
+894376	  let index = createLayerCatalogue(data.entries), page=1, disposed=false;
+894377	  const ui=doc.createElement('section'); ui.id='unified-layer-search';
+894378	  ui.setAttribute('aria-label','Search infrastructure layers');
+894379	  const make=(tag,text)=>{const e=doc.createElement(tag); if(text)e.textContent=text; return e;};
+894380	  const query=make('input'); query.type='search'; query.placeholder='Search layers'; query.setAttribute('aria-label','Search layers');
+894381	  const button=text=>{const e=make('button',text);e.type='button';return e;};
+894382	  const clear=button('Clear'), prev=button('Previous'), next=button('Next');
+894383	  const selected=make('input'); selected.type='checkbox';
+894384	  const selectedLabel=make('label'); selectedLabel.append(selected,doc.createTextNode(' Selected only'));
+894385	  const count=make('span'); count.setAttribute('role','status'); count.setAttribute('aria-live','polite');
+894386	  const line=make('div'); line.className='unified-layer-search-line'; line.append(query,clear);
+894387	  const controls=make('div'); controls.className='unified-layer-search-line'; controls.append(selectedLabel,count);
+894388	  const pager=make('div'); pager.className='unified-layer-search-line'; pager.append(prev,next);
+894389	  ui.append(line,controls,pager);
+894390	  // Search controls are not native menu commands. Keep the existing Grid
+894391	  // panel open on Clear, filter, and pagination; native proxy clicks are untouched.
+894392	  ui.addEventListener('click',event=>event.stopPropagation());
+894393	  const style=make('style'); style.textContent=`
+894394	    #unified-layer-search{padding:4px 0;color:inherit;font:inherit}
+894395	    #unified-layer-search .unified-layer-search-line{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+894396	    #unified-layer-search input[type=search]{min-width:0;flex:1;min-height:44px;font-size:16px;color:inherit;background:#071418;border:1px solid #4a8b96;padding:4px 8px}
+894397	    #unified-layer-search button{width:auto;min-height:44px;flex:0 0 auto}
+894398	    #unified-layer-search label{min-height:44px;display:flex;align-items:center;cursor:pointer}
+894399	    #unified-layer-search [role=status]{flex:1;text-align:right}
+894400	    .gm-panel-grid .gm-layer[data-unified-layer-filtered]{display:none!important}
+894401	    #unified-layer-search [hidden]{display:none!important}`;
+894402	  function clearProjection() {for(const row of data.proxies.values()) row.removeAttribute('data-unified-layer-filtered');}
+894403	    if (disposed) return null;
+894404	    const start=doc.defaultView.performance.now();
+894405	    const selectedIds=new Set([...data.native].filter(([,input])=>input.checked).map(([key])=>key));
+894406	    const options={page,pageSize:100,selectedOnly:selected.checked,selectedIds};
+894407	    let result=index.search(query.value,options);
+894408	    const pages=Math.max(1,Math.ceil(result.total/100));
+894409	    if(page>pages){page=pages;result=index.search(query.value,{...options,page});}
+894410	    const visible=new Set(result.rows.map(r=>r.id));
+894411	    for(const [key,row] of data.proxies) row.toggleAttribute('data-unified-layer-filtered',!visible.has(key));
+894412	    if(doc.activeElement?.closest?.('[data-unified-layer-filtered]'))query.focus();
+894413	    count.textContent=result.total+' of '+index.size+' layers';
+894414	    prev.disabled=page===1;next.disabled=page===pages;pager.hidden=pages===1;
+894415	    ui.dataset.page=String(page);ui.dataset.total=String(result.total);
+894416	    ui.dataset.searchRenderMs=String(doc.defaultView.performance.now()-start);
+894417	  function resetPage(){page=1;render();}
+894419	    const latest=inventory();
+894420	    if(!latest){clearProjection();ui.hidden=true;return null;}
+894421	    clearProjection();data=latest;index=createLayerCatalogue(data.entries);ui.hidden=false;return render();
+894422	  query.addEventListener('input',resetPage);
+894423	  clear.addEventListener('click',()=>{query.value='';resetPage();query.focus();});
+894424	  selected.addEventListener('change',resetPage);
+894425	  prev.addEventListener('click',()=>{page=Math.max(1,page-1);render();});
+894426	  next.addEventListener('click',()=>{page++;render();});
+894427	  function onNativeChange(){if(!panel.hidden)render();}
+894428	  doc.addEventListener('change',onNativeChange);
+894429	  const observer=new doc.defaultView.MutationObserver(()=>{if(!panel.hidden)refresh();});
+894430	  observer.observe(panel,{attributes:true,attributeFilter:['hidden']});
+894431	  head.append(ui); (doc.head||doc.documentElement).append(style);
+894432	  const api=Object.freeze({render,refresh,dispose(){
+894433	    if(disposed)return;disposed=true;observer.disconnect();doc.removeEventListener('change',onNativeChange);
+894434	    clearProjection();ui.remove();style.remove();installations.delete(doc);
+894436	  installations.set(doc,api); render(); return api;
+894437	/* V9.201 candidate derivative; original 202611132345 native gazetteer remains byte-identical. */
+894474	  let destinationGate = null;
+894475	  void import(new URL('../../../atlas/modules/unified-destination-contract.mjs', location.href)).then(module => {destinationGate=module.createDestinationGate();}).catch(error => console.error('SatNav destination integration unavailable',error));
+894476	  function invalidateSearch() {
+894477	    ++activeQuerySerial; clearTimeout(debounceTimer); debounceTimer=null; destinationGate?.invalidate();
+894841	  function renderResults(repdResults, resultsEl, ukResults = [], globalResults = [], ticket = null) {
+894842	    const renderSerial = activeQuerySerial;
+894843	    const current = () => renderSerial === activeQuerySerial;
+894851	    const candidates = [...repdResults,...ukResults,...globalResults].filter(hasSafeMapPoint);
+894852	    const handles = ticket && destinationGate ? destinationGate.publish(ticket,candidates.map((r,i)=>({id:'search:'+i,at:[r.longitude,r.latitude],label:r.name||r.label,provider:r.provider||'REPD',precision:r.kind||'project'}))) : null;
+894853	    const byResult = new Map(candidates.map((r,i)=>[r,handles?.[i]]));
+894854	    function appendTransfer(result) {
+894855	      const handle = byResult.get(result); if (!handle) return;
+894856	      const button = document.createElement('button'); button.type='button';
+894857	      button.textContent='Use as SatNav destination';
+894858	      if (result.kind === 'postcode' || result.kind === 'postcode_district') {
+894859	        const precision=document.createElement('small'); precision.textContent='Approximate postcode location; check the actual entrance.'; resultsEl.append(precision);
+894860	      button.style.cssText='min-height:44px;width:100%;background:#10252a;color:#aef8ff;border:1px solid #467781;cursor:pointer';
+894861	      const status = document.createElement('div'); status.setAttribute('role','status');
+894862	      button.addEventListener('click',event=>{
+894863	        event.preventDefault();event.stopPropagation();
+894864	        if (!current()) return;
+894865	        const survey=document.getElementById('satnav-compact')?.satnavSurvey;
+894866	        const outcome=destinationGate.transfer(handle,h=>survey?.transferSearchDestination(h)||{ok:false,reason:'SatNav not ready'});
+894867	        if (!outcome.ok) {status.textContent=outcome.reason;return;}
+894868	        invalidateSearch();resultsEl.style.display='none';
+894869	      resultsEl.append(button,status);
+894878	        invalidateSearch();
+894882	      appendTransfer(result);
+894896	          if (!current()) return;
+894897	          invalidateSearch();
+894901	        appendTransfer(result);
+894906	    debounceTimer=null;
+894909	    const ticket = destinationGate?.beginRequest(destinationGate.onInput(query));
+894914	      const lanes = await Promise.allSettled([
+894920	      const names = ['REPD project','UK location','Global location'];
+894921	      const failed = lanes.flatMap((lane,i) => lane.status==='rejected' ? [names[i]] : []);
+894922	      lanes.forEach((lane,i)=>{if(lane.status==='rejected')state.failures.push({query,lane:names[i],message:String(lane.reason?.message||lane.reason)});});
+894923	      const [results,ukLocations,rawGlobalLocations]=lanes.map(lane=>lane.status==='fulfilled'?lane.value:[]);
+894925	      renderResults(results, resultsEl, ukLocations, globalLocations,ticket);
+894926	      if (failed.length) {
+894927	        const warning=document.createElement('div'); warning.className='search-no-results'; warning.setAttribute('role','status');
+894928	        warning.textContent=failed.join(', ')+' search unavailable; results from available sources only.';
+894929	        if(!results.length&&!ukLocations.length&&!globalLocations.length) resultsEl.replaceChildren(warning);
+894930	        else resultsEl.append(warning);
+894931	      if (!ticket && (results.length||ukLocations.length||globalLocations.length)) {
+894932	        const warning=document.createElement('div');warning.className='search-no-results';warning.textContent='SatNav transfer not ready; retry search to transfer a destination.';resultsEl.append(warning);
+895110	      invalidateSearch();
+895111	      resultsEl.style.display='none';
+895125	    document.addEventListener('pointerdown',event=>{
+895126	      if (!resultsEl.contains(event.target) && event.target!==input && event.target!==button && !button.contains(event.target)) {
+895127	        if (debounceTimer!==null || resultsEl.style.display!=='none') {invalidateSearch();resultsEl.style.display='none';}
+895131	  window.addEventListener('DOMContentLoaded', async () => {
+895277	step('regional-interface-contract', ['node', '--test', 'tools/secondary/regional-interface.test.mjs']);
+895278	// Candidate SatNav proof is part of the existing mandatory gate, not a
+895279	// tenth active workflow. Once present it runs on every PR.
+895280	if (fs.existsSync(path.join(ROOT, 'tools/satnav/guidance/convergence-2km.test.mjs'))) {
+895281	  step('satnav-convergence-geometry', ['node','--test','tools/satnav/guidance/convergence-2km.test.mjs']);
+895282	  step('satnav-convergence-preview-syntax', ['node','--check','tools/satnav/guidance/convergence-preview.mjs']);
+895283	  for (const file of ['waypoint-map','gate-walk']) {
+895284	    step('satnav-convergence-' + file + '-syntax', ['node','--check','atlas/modules/satnav-convergence-2km-' + file + '.js']);
+895543	"""V9.201 additive change gate. Run from a full Git checkout of the exact candidate.
+895544	Complements (does not replace) tools/twin/preserve.mjs and browser regressions.
+895548	BASE = 'a31234b180c991509e81621dc12d67c051ac6a59'
+895549	REGISTER = 'tools/ci/unified-authorised-changes.json'
+895550	PROTECTED = ('atlas/v/', 'atlas/releases/', 'atlas/cartridges/', 'data/')
+895551	POINTERS = {'atlas/current.json', 'atlas/index.html'}
+895553	    return subprocess.check_output(['git', '-C', str(root), *args])
+895554	def paths(root, rev):
+895555	    return set(git(root, 'ls-tree', '-r', '--name-only', '-z', rev).decode().split('\0')[:-1])
+895556	def check(root, base, head, register):
+895558	    if register.get('baseline') != base:
+895559	        raise ValueError('register baseline mismatch')
+895560	    rules = register['paths']
+895561	    for path, rule in rules.items():
+895562	        if rule.get('status') not in ('A', 'M') or not rule.get('purpose', '').strip():
+895563	            raise ValueError(f'invalid authorisation: {path}')
+895564	    git(root, 'merge-base', '--is-ancestor', base, head)
+895565	    raw = git(root, 'diff', '--name-status', '--no-renames', '-z', base, head).decode().split('\0')[:-1]
+895566	    if len(raw) % 2:
+895567	        raise ValueError('malformed diff')
+895568	    changed = list(zip(raw[::2], raw[1::2]))
+895569	    for status, path in changed:
+895570	        print(f'{status}\t{path}')
+895571	        if path in POINTERS or (status != 'A' and path.startswith(PROTECTED)):
+895572	            errors.append(f'protected path: {path}')
+895573	        if status not in ('A', 'M') or rules.get(path, {}).get('status') != status:
+895574	            errors.append(f'unauthorised {status}: {path}')
+895575	    before, after = paths(root, base), paths(root, head)
+895576	    def workflows(items):
+895577	        return {p for p in items if p.startswith('.github/workflows/') and p.endswith(('.yml', '.yaml'))}
+895578	    if len(workflows(before)) != 9 or workflows(before) != workflows(after):
+895579	        errors.append('nine-workflow identity not preserved')
+895580	    # Mode changes to existing files are not authorised by text edits.
+895581	    summary = git(root, 'diff', '--summary', '--no-renames', base, head).decode()
+895582	    if any(line.lstrip().startswith('mode change ') for line in summary.splitlines()):
+895583	        errors.append('existing file mode changed')
+895584	    return changed, errors
+895585	    root = Path(git(Path.cwd(), 'rev-parse', '--show-toplevel').decode().strip())
+895586	    head = git(root, 'rev-parse', 'HEAD').decode().strip()
+895587	    register = json.loads(git(root, 'show', f'{head}:{REGISTER}'))
+895588	    changed, errors = check(root, BASE, head, register)
+895589	    print(f'Baseline {BASE}; candidate {head}; {len(changed)} changed paths')
+895591	        print('FAIL:', error)
+895594	    print('PASS: authorised path delta, protected pointers, nine workflow identities')
+895595	    print('Historical SHA-256 and behavioural checks remain separate mandatory gates.')
+895607	const approved195=['202611222130','202611222325','202611222343','202611280016','202612010912'].includes(live.generation)&&['pipeline-vicinity-button','uk-offtakers-overlay'].every(id=>{
+895645	assert.ok(['202611222000','202611222130','202611222325','202611222343','202611280016','202612010912'].includes(live.generation),'live must be V9.194 or verified V9.195');
+895677	assert.ok(['202611222000','202611222130','202611222325','202611222343','202611280016','202612010912'].includes(live.generation),'live must be V9.194 or approved V9.195');
+895727	}else if(live.generation==='202612010912'){
+895728	 assert.deepEqual(live.cartridge_order,[...current.cartridge_order,'ukpn-secondary-substations']);
+895729	 assert.equal(addition.id,'ukpn-secondary-substations');
+895730	 assert.equal(crypto.createHash('sha256').update(read('atlas/modules/202612010912-ukpn-secondary-substations.js')).digest('hex'),addition.sha256);
+895780	// Identical harness copied into the pinned ZIP worktree and run on the same
+895781	// runner as Parquet. Cold = fresh browser context; warm = reload of that
+895782	// context (cache eligible, not proof of a cache hit). No production writes.
+895783	const engine=process.env.UKPN_BROWSER==='webkit'?'webkit':'chromium';
+895784	const mode=process.env.UKPN_BENCH_MODE;
+895785	assert.ok(['zip','parquet'].includes(mode));
+895786	const output=process.env.UKPN_BENCH_OUTPUT;
+895787	assert.ok(output);
+895790	const rows=[];
+895791	const url='http://127.0.0.1:'+server.address().port+'/atlas/v/202612010912/';
+895793	  for(const viewport of [{width:393,height:852},{width:852,height:393}]){
+895794	    const context=await browser.newContext({viewport,isMobile:true,hasTouch:true,reducedMotion:'reduce'});
+895795	      const page=await context.newPage();
+895796	      const cdp=engine==='chromium'?await context.newCDPSession(page):null;
+895797	      const memory=async()=>cdp?await cdp.send('Runtime.getHeapUsage'):null;
+895798	      let requests=[];
+895799	      page.on('request',req=>{
+895800	        const p=new URL(req.url()).pathname;
+895801	        if(/(?:ukpn-secondary-site-transformers\.zip|grid_ukpn_secondary\.parquet|ukpn_transformers\.parquet)$/.test(p))requests.push(p.split('/').at(-1));
+895802	      for(const cache of ['cold-context','same-context-reload']){
+895803	        requests=[];
+895804	        const start=performance.now();
+895805	        if(cache==='cold-context')await page.goto(url,{waitUntil:'domcontentloaded',timeout:90000});
+895806	        else await page.reload({waitUntil:'domcontentloaded',timeout:90000});
+895807	        await page.waitForFunction(()=>window.__GRIDATLAS_V9_MAP__?.getLayer('l-ukpn_secondary')&&document.querySelector('#scada-ui-container input[data-layer-id="ukpn_secondary"]')&&window.__GRIDATLAS_V9_MAP__.getSource('src-400')&&window.__GRIDATLAS_V9_MAP__.isSourceLoaded('src-400'),null,{timeout:120000});
+895808	        const startupMs=performance.now()-start;
+895809	        const heapStartup=await memory();
+895810	        assert.deepEqual(requests,[],'UKPN acquired before opt-in');
+895811	        await page.evaluate(()=>window.__GRIDATLAS_V9_MAP__.jumpTo({center:[-0.1276,51.5072],zoom:14}));
+895812	        const activated=performance.now();
+895813	        await page.locator('#scada-ui-container input[data-layer-id="ukpn_secondary"]').evaluate(el=>el.click());
+895814	        await page.waitForFunction(()=>window.__GRIDATLAS_V9_MAP__.getSource('src-ukpn_secondary')?.serialize().data?.features?.length===54558,null,{timeout:120000});
+895815	        const hydrationMs=performance.now()-activated;
+895816	        const heapHydrated=await memory();
+895817	        const expected=mode==='zip'?'ukpn-secondary-site-transformers.zip':'grid_ukpn_secondary.parquet';
+895818	        assert.deepEqual(requests,[expected]);
+895819	        const site=await page.evaluate(()=>{
+895820	          const map=window.__GRIDATLAS_V9_MAP__, f=map.getSource('src-ukpn_secondary').serialize().data.features[0];
+895821	          map.jumpTo({center:f.geometry.coordinates,zoom:16});
+895822	          return f.id;
+895823	        await page.waitForFunction(()=>window.__GRIDATLAS_V9_MAP__.queryRenderedFeatures({layers:['l-ukpn_secondary']}).length>0,null,{timeout:60000});
+895824	        const click=await page.evaluate(()=>{
+895825	          const map=window.__GRIDATLAS_V9_MAP__, f=map.queryRenderedFeatures({layers:['l-ukpn_secondary']})[0];
+895826	          const p=map.project(f.geometry.coordinates),r=map.getCanvas().getBoundingClientRect();
+895827	          return {x:r.left+p.x,y:r.top+p.y};
+895828	        const selected=performance.now();
+895829	        await page.mouse.click(click.x,click.y);
+895830	        await page.waitForFunction(()=>document.querySelector('[data-ukpn-detail][data-level="full"]')?.textContent.includes('ONAN rating'),null,{timeout:60000});
+895831	        const detailsMs=performance.now()-selected;
+895832	        const selectedSite=await page.locator('[data-ukpn-detail]').getAttribute('data-site');
+895833	        const heapDetails=await memory();
+895834	        assert.deepEqual(requests,mode==='zip'?[expected]:[expected,'ukpn_transformers.parquet']);
+895835	        for(const zoom of [6,11,13,14,15,16,18,6,14,16,18,13,16]){
+895836	          await page.evaluate(z=>window.__GRIDATLAS_V9_MAP__.jumpTo({zoom:z}),zoom);
+895837	          if(zoom<14)await page.waitForFunction(()=>window.__GRIDATLAS_V9_MAP__.queryRenderedFeatures({layers:['l-ukpn_secondary']}).length===0);
+895838	        const heapAfterCycles=await memory();
+895839	        const dataPlane=await page.evaluate(()=>window.__GRIDATLAS_UKPN_DATA__??null);
+895840	        rows.push({engine,mode,viewport,cache,site,selectedSite,startupMs,hydrationMs,detailsMs,heapStartup,heapHydrated,heapDetails,heapAfterCycles,dataPlane,requests:[...requests],mapPayloadBytes:mode==='zip'?2068796:870439,detailPayloadBytes:mode==='zip'?0:3930813,physicalSafari:false});
+895841	        console.log('UKPN PAIRED SAMPLE '+JSON.stringify(rows.at(-1)));
+895842	    }finally{await context.close();}
+895844	  fs.writeFileSync(output,JSON.stringify(rows,null,2)+'\n');
+895846	  await new Promise(resolve=>server.close(resolve));
+895847	assert.equal(rows.length,4);
+895849	import {inflateRawSync} from 'node:zlib';
+895850	const source=fs.readFileSync(new URL('../../atlas/modules/202612010912-ukpn-secondary-substations.js',import.meta.url),'utf8');
+895852	const original=[{group:'Topology (GeoJSON)',layers:[{id:'11kv'},{id:'subs'}]}];
+895853	const window={initVentusMap:o=>{config=o.config;},fetch:()=>{},location:{href:'https://ventusltd.github.io/gridatlas/atlas/',origin:'https://ventusltd.github.io'}};
+895854	vm.runInNewContext(source,{window,Map,Set,URL});
+895855	const api=window.__GRIDATLAS_MODULES__.ukpnSecondary;
+895856	window.initVentusMap({config:original});
+895857	assert.equal(config[0].layers.length,3);
+895858	assert.equal(original[0].layers.length,2);
+895859	assert.equal(config[0].layers[2].id,'ukpn_secondary');
+895860	assert.equal(config[0].layers[2].preload,false);
+895861	assert.equal(config[0].layers[2].minzoom,14);
+895862	assert.equal(config[0].layers[0].minzoom,13);
+895863	assert.equal(config[0].layers[0].preload,false);
+895864	assert.match(config[0].layers[0].label,/quarantined/);
+895865	assert.throws(()=>api.extend({config:[]}));
+895866	assert.throws(()=>api.normalize({type:'FeatureCollection',features:[]}));
+895867	const r=await fetch(api.archive,{signal:AbortSignal.timeout(30000)});
+895868	assert.equal(r.ok,true);
+895869	const b=Buffer.from(await r.arrayBuffer());
+895870	assert.equal(createHash('sha256').update(b).digest('hex'),api.sha256);
+895871	assert.equal(b.length,2068796);
+895872	const start=30+b.readUInt16LE(26)+b.readUInt16LE(28);
+895873	const raw=JSON.parse(inflateRawSync(b.subarray(start,start+b.readUInt32LE(18))).toString('utf8'));
+895874	const fc=api.normalize(raw);
+895875	assert.equal(fc.features.length,54558);
+895876	assert.equal(new Set(fc.features.map(f=>f.id)).size,54558);
+895877	assert.ok(fc.features.every(f=>f.geometry.type==='Point'));
+895878	assert.ok(fc.features.every(f=>!Object.hasOwn(f.properties,'capacity')));
+895879	const rawBySite=new Map();
+895880	for(const f of raw.features){
+895881	  const p=f.properties;
+895882	  if(!rawBySite.has(p.secondarysitefunctionallocation))rawBySite.set(p.secondarysitefunctionallocation,new Set());
+895883	  rawBySite.get(p.secondarysitefunctionallocation).add(p.transformerfunctionallocation);
+895884	let count=0;
+895885	for(const f of fc.features){
+895886	  const details=JSON.parse(f.properties.ukpn_transformers);
+895887	  assert.equal(new Set(details.map(d=>d[0])).size,f.properties.transformer_count);
+895888	  assert.equal(f.properties.transformer_count,rawBySite.get(f.id).size);
+895889	  assert.ok(details.every(d=>rawBySite.get(f.id).has(d[0])&&d.length===5));
+895890	  count+=details.length;
+895891	assert.ok(count>=54558);
+895892	console.log('UKPN native config and real archive: 17 baseline assertions plus all-site transformer identity/detail checks passed.');
+895893	const candidate=JSON.parse(fs.readFileSync(new URL('../../atlas/v/202612010912/current.json',import.meta.url),'utf8'));
+895894	const predecessor=JSON.parse(fs.readFileSync(new URL('../../atlas/v/202611222343/current.json',import.meta.url),'utf8'));
+895896	assert.deepEqual(candidate.cartridge_order,[...predecessor.cartridge_order,'ukpn-secondary-substations']);
+895897	assert.equal(createHash('sha256').update(source).digest('hex'),candidate.cartridges.at(-1).sha256);
+895898	assert.equal(fs.readFileSync(new URL('../secondary/src/202612010912-native-layer.js',import.meta.url),'utf8'),source);
+895899	console.log('PASS exact predecessor pins and deterministic source bytes');
+895900	const out='work/ukpn-'+engine;
+895902	const receipts=[];
+895903	const archive='/grid_ukpn_secondary.parquet';
+895904	const transformer='/ukpn_transformers.parquet';
+895905	const oldArchive='/ukpn-secondary-site-transformers.zip';
+895907	    let downloads=0, bytes=0, detailDownloads=0, zipDownloads=0;
+895908	    page.on('request',r=>{const p=new URL(r.url()).pathname;if(p.endsWith(archive)) downloads++;if(p.endsWith(transformer))detailDownloads++;if(p.endsWith(oldArchive))zipDownloads++;});
+895909	    const cdp=engine==='chromium'?await context.newCDPSession(page):null;
+895910	    const memory=async()=>cdp?await cdp.send('Runtime.getHeapUsage'):null;
+895911	    page.on('response',r=>{if(new URL(r.url()).pathname.endsWith(archive)) bytes=Number(r.headers()['content-length'])||0;});
+895912	    const began=Date.now();
+895913	    await page.goto('http://127.0.0.1:'+server.address().port+'/atlas/v/202612010912/',{waitUntil:'domcontentloaded',timeout:90000});
+895914	    await page.waitForFunction(()=>window.__GRIDATLAS_V9_MAP__?.getLayer('l-ukpn_secondary')&&document.querySelector('#scada-ui-container input[data-layer-id="ukpn_secondary"]')&&document.querySelector('#fs-curtain-keys input[data-layer-id="ukpn_secondary"]'),null,{timeout:120000});
+895915	    await page.waitForFunction(()=>window.__GRIDATLAS_V9_MAP__?.getSource('src-400')&&window.__GRIDATLAS_V9_MAP__.isSourceLoaded('src-400'),null,{timeout:120000});
+895916	    const startupMs=Date.now()-began;
+895917	    const heapStartup=await memory();
+895918	    assert.equal(detailDownloads,0);assert.equal(zipDownloads,0);
+895919	    const normal=page.locator('#scada-ui-container input[data-layer-id="ukpn_secondary"]');
+895920	    const full=page.locator('#fs-curtain-keys input[data-layer-id="ukpn_secondary"]');
+895921	    assert.equal(await normal.isChecked(),false);
+895922	    assert.equal(await full.isChecked(),false);
+895923	    assert.equal(downloads,0,'secondary data must not be fetched at startup');
+895924	    assert.equal(await page.evaluate(()=>window.__GRIDATLAS_V9_MAP__.getLayer('l-ukpn_secondary').minzoom),14);
+895925	    const zoomTo=zoom=>page.evaluate(z=>window.__GRIDATLAS_V9_MAP__.jumpTo({zoom:z}),zoom);
+895926	    assert.equal(await page.evaluate(()=>window.__GRIDATLAS_V9_MAP__.getLayer('l-11kv').minzoom),13);
+895927	    assert.equal(await page.locator('#scada-ui-container input[data-layer-id="11kv"]').isDisabled(),true);
+895928	    await zoomTo(13.99);
+895929	    await normal.evaluate(el=>el.click());
+895930	    assert.equal(await full.isChecked(),true,'deferred mirrored control');
+895931	    await page.waitForFunction(()=>document.querySelector('#scada-ui-container [data-ukpn-zoom-hint]') && [...document.querySelectorAll('#scada-ui-container [data-ukpn-zoom-hint]')].some(x=>x.textContent.includes('Zoom in to view')));
+895932	    await page.waitForTimeout(350);
+895933	    assert.equal(downloads,0,'enabled below threshold must not fetch');
+895934	    await zoomTo(14);
+895935	    assert.equal(downloads,0,'disabled layer must not fetch upon reaching threshold');
+895936	    await full.evaluate(el=>el.click());
+895937	    assert.equal(await normal.isChecked(),true,'deferred fullscreen mirrored control');
+895938	    assert.equal(downloads,0);
+895939	    const activated=Date.now();
+895940	    await page.waitForFunction(()=>window.__GRIDATLAS_V9_MAP__.getSource('src-ukpn_secondary').serialize().data?.features?.length===54558,null,{timeout:120000});
+895941	    const hydrationMs=Date.now()-activated;
+895942	    const heapHydrated=await memory();
+895943	    assert.equal(downloads,1);assert.equal(detailDownloads,0);assert.equal(zipDownloads,0);
+895944	    assert.equal(await page.evaluate(()=>window.__GRIDATLAS_UKPN_DATA__.sharedRuntime),true);
+895946	      const map=window.__GRIDATLAS_V9_MAP__;
+895947	      const first=map.getSource('src-ukpn_secondary').serialize().data.features[0];
+895948	      map.jumpTo({center:first.geometry.coordinates,zoom:16});
+895949	    await page.waitForFunction(()=>window.__GRIDATLAS_V9_MAP__.queryRenderedFeatures({layers:['l-ukpn_secondary']}).length>0,null,{timeout:60000});
+895950	    // Click a real rendered feature through the browser, not through a DOM toggle.
+895951	    const click=await page.evaluate(()=>{
+895952	      const map=window.__GRIDATLAS_V9_MAP__, f=map.queryRenderedFeatures({layers:['l-ukpn_secondary']})[0];
+895953	      const p=map.project(f.geometry.coordinates), rect=map.getCanvas().getBoundingClientRect();
+895954	      return {x:rect.left+p.x,y:rect.top+p.y};
+895955	    await page.mouse.click(click.x,click.y);
+895956	    await page.waitForFunction(()=>document.querySelector('[data-ukpn-detail][data-level="full"]'),null,{timeout:15000});
+895957	    const detail=page.locator('[data-ukpn-detail]');
+895958	    assert.match(await detail.innerText(),/Transformer count/);
+895959	    await page.waitForFunction(()=>document.querySelector('[data-ukpn-detail]')?.textContent.includes('ONAN rating'),null,{timeout:60000});
+895960	    assert.match(await detail.innerText(),/ONAN rating/);
+895961	    assert.equal(detailDownloads,1);assert.equal(zipDownloads,0);
+895962	    const heapDetails=await memory();
+895963	    assert.match(await detail.innerText(),/CC BY 4.0/);
+895964	    await zoomTo(15);
+895965	    await page.waitForFunction(()=>document.querySelector('[data-ukpn-detail][data-level="summary"]'));
+895966	    assert.doesNotMatch(await detail.innerText(),/ONAN rating/);
+895967	    await page.waitForFunction(()=>!document.querySelector('[data-ukpn-detail]'));
+895968	    await page.waitForFunction(()=>window.__GRIDATLAS_V9_MAP__.queryRenderedFeatures({layers:['l-ukpn_secondary']}).length===0);
+895969	    assert.equal(downloads,1);
+895970	    await zoomTo(16);
+895971	    await page.waitForFunction(()=>window.__GRIDATLAS_V9_MAP__.queryRenderedFeatures({layers:['l-ukpn_secondary']}).length>0);
+895972	    assert.equal(downloads,1,'zoom revisit must reuse validated native source');
+895973	    for(const z of [6,11,13,14,15,16,18,6,14,16,18,13,16]){
+895974	      await zoomTo(z);
+895975	      if(z<14)await page.waitForFunction(()=>window.__GRIDATLAS_V9_MAP__.queryRenderedFeatures({layers:['l-ukpn_secondary']}).length===0);
+895976	      assert.equal(downloads,1,'zoom cycle must not reacquire archive');
+895977	    await page.evaluate(()=>window.enterFullscreen());
+895978	    await page.waitForFunction(()=>document.body.classList.contains('fs-active'));
+895979	    await page.evaluate(()=>document.getElementById('fs-curtain-tab').click());
+895980	    assert.equal(await page.evaluate(()=>window.__GRIDATLAS_V9_MAP__.getLayoutProperty('l-ukpn_secondary','visibility')),'none');
+895981	    assert.equal(await normal.isChecked(),true);
+895982	    assert.equal(downloads,1,'repeat activation must not reacquire archive');
+895983	    assert.equal(await page.evaluate(()=>window.__GRIDATLAS_V9_MAP__.getLayoutProperty('l-ukpn_secondary','visibility')),'visible');
+895984	    await page.screenshot({path:out+'/'+viewport.width+'.png'});
+895985	    const heapAfterCycles=await memory();
+895986	    const dataPlane=await page.evaluate(()=>window.__GRIDATLAS_UKPN_DATA__);
+895987	    receipts.push({viewport,startupMs,hydrationMs,downloads,parquetContentLength:bytes,detailDownloads,zipDownloads,dataPlane,heapStartup,heapHydrated,heapDetails,heapAfterCycles,memoryScope:cdp?'Chromium page JS/V8 heap only; excludes complete worker/GPU/OS footprint':'Unavailable in WebKit',rendered:true,mirroredControls:true,transformerCard:true,zoomCycle:true,physicalSafari:false});
+895989	  console.log('UKPN browser PASS '+JSON.stringify(receipts));
+895991	  fs.writeFileSync(out+'/receipt.json',JSON.stringify(receipts,null,2));
+895992	import {prove} from '../secondary/owner-test-proof.mjs';
+895993	prove('202612012117','substation-intelligence');
+895994	prove('202612012117','ukpn-secondary-card');
+895995	prove('202612012117','ukpn-secondary-substations');
+895996	prove('202612012118','satnav-start-walk');
+895997	prove('202612012118','satnav-waypoint-map');
+895998	prove('202612012118','uk-offtakers-overlay');
+895999	prove('202612012118','vicinity-focus');
+896000	// V9.201 proof for the inherited shallow-checkout cartridge gate.
+896004	const root=resolve(import.meta.dirname,'../..'), generation='202612020056';
+896005	const read=p=>readFileSync(resolve(root,p)), json=p=>JSON.parse(read(p));
+896006	const route='atlas/v/'+generation, m=json(route+'/current.json');
+896007	const old=json('atlas/v/202612012118/current.json'), ledger=json('atlas/manifests/'+generation+'-composition.json');
+896008	assert.equal(m.generation,generation);
+896009	assert.equal(m.composition_version,'v9.201');
+896010	assert.equal(m.owner_test_mode,'unified');
+896011	assert.equal(m.source_revisions.integration,'b3fd4a69c282dfb18cfc3c7777a9b83e6f118131');
+896012	assert.deepEqual(m.shell,old.shell);
+896013	assert.deepEqual(read(route+'/index.html'),read('atlas/v/202612012118/index.html'));
+896014	const pointer=read('atlas/current.json');
+896015	assert.equal(createHash('sha1').update('blob '+pointer.length+'\0').update(pointer).digest('hex'),'7b4174dfeafaa7cd80df215e070a77deee7a1e1a');
+896016	assert.deepEqual(m.cartridge_order,old.cartridge_order.filter(id=>id!=='satnav-field-layers'));
+896017	assert.equal(m.cartridges.length,17);
+896018	assert.equal(new Set(m.cartridges.map(c=>c.id)).size,17);
+896019	const changed=new Map([['satnav-waypoint-map','../../modules/satnav-unified-waypoint-map-agent1.js'],['uk-gazetteer-flyto','../../modules/unified-native-gazetteer.js']]);
+896020	const digest=(p,c)=>{const b=read(p);assert.equal(b.length,c.bytes,p+' bytes');assert.equal(createHash('sha256').update(b).digest('hex'),c.sha256,p+' hash');return b;};
+896021	for(const c of m.cartridges){
+896022	  const prior=old.cartridges.find(p=>p.id===c.id);
+896023	  assert.ok(prior,c.id);
+896024	  if(changed.has(c.id)){
+896025	    assert.equal(c.path,changed.get(c.id));
+896026	    for(const key of ['id','slot','after','replace_script','type'])assert.equal(c[key],prior[key]);
+896027	    new vm.Script(digest(resolve(root,route,c.path),c).toString('utf8'));
+896028	  }else {assert.deepEqual(c,prior,c.id+' inherited descriptor');digest(resolve(root,route,c.path),c);}
+896029	  const entry=ledger.cartridges.find(e=>e.id===c.id);
+896030	  assert.ok(entry,c.id+' ledger');
+896031	  assert.equal(resolve(root,'atlas',entry.path),resolve(root,route,c.path));
+896032	  for(const k of ['sha256','bytes','slot','after','replace_script','type'])assert.equal(entry[k],c[k]);
+896033	for(const k of ['generation','composition_version','composition_id','owner_test_mode','source_revisions','cartridge_order','runtime_dependency_pins'])assert.deepEqual(ledger[k],m[k]);
+896034	assert.equal(m.runtime_dependency_pins.length,12);
+896035	assert.equal(new Set(m.runtime_dependency_pins.map(p=>p.path)).size,12);
+896036	for(const p of old.runtime_dependency_pins)assert.deepEqual(m.runtime_dependency_pins.find(q=>q.path===p.path),p);
+896037	for(const p of m.runtime_dependency_pins)digest(p.path,p);
+896038	execFileSync(process.execPath,['--test','tools/proofs/unified-destination-contract.test.mjs','tools/proofs/unified-layer-catalogue.test.mjs','tools/proofs/unified-catalogue-independent.test.mjs'],{cwd:root,stdio:'inherit'});
+896039	console.log('PASS V9.201 generation proof: exact inherited descriptors, 17 cartridge hashes, 12 runtime pins, ledger, unchanged production and router; destination/catalogue tests passed.');
+896040	const root=resolve(import.meta.dirname,'../..'),g='202612020205',old='202612020056',route='atlas/v/'+g;
+896041	const read=p=>readFileSync(resolve(root,p)),json=p=>JSON.parse(read(p));
+896042	const m=json(route+'/current.json'),p=json('atlas/v/'+old+'/current.json'),l=json('atlas/manifests/'+g+'-composition.json');
+896043	assert.equal(m.generation,g);assert.equal(m.previous_generation,old);assert.equal(m.composition_version,'v9.202');
+896044	assert.equal(m.source_revisions.integration,'8bd31a454250c00dcda7906ea4c429bc1b13c334');
+896045	assert.deepEqual(m.cartridge_order,p.cartridge_order);assert.deepEqual(m.shell,p.shell);assert.deepEqual(m.runtime_dependency_pins,p.runtime_dependency_pins);
+896046	assert.deepEqual(read(route+'/index.html'),read('atlas/v/'+old+'/index.html'));
+896047	const changed=new Set(['sld-sandbox','satnav-waypoint-map']);
+896048	const verify=(file,e)=>{const b=read(file);assert.equal(b.length,e.bytes,file);assert.equal(createHash('sha256').update(b).digest('hex'),e.sha256,file);return b;};
+896049	 const before=p.cartridges.find(x=>x.id===c.id);assert.ok(before);
+896050	 if(!changed.has(c.id))assert.deepEqual(c,before);
+896051	 else {for(const k of ['id','slot','after','replace_script','type'])assert.equal(c[k],before[k]);assert.equal(c.generation,g);}
+896052	 const b=verify(resolve(root,route,c.path),c);
+896053	 if(changed.has(c.id))new vm.Script(b.toString());
+896054	 const e=l.cartridges.find(x=>x.id===c.id);assert.equal(resolve(root,'atlas',e.path),resolve(root,route,c.path));assert.equal(e.sha256,c.sha256);assert.equal(e.bytes,c.bytes);
+896055	for(const e of m.runtime_dependency_pins)verify(e.path,e);
+896056	for(const k of ['generation','composition_version','composition_id','source_revisions','cartridge_order','runtime_dependency_pins'])assert.deepEqual(l[k],m[k]);
+896057	console.log('PASS V9.202: two new versioned derivatives, all 17 cartridge and 12 runtime pins, immutable router, unchanged production pointer and predecessor descriptors');
+896058	const out='work/regional-interface-'+engine;
+896059	  for(const viewport of [{width:393,height:852},{width:852,height:393},{width:1280,height:900}]){
+896060	    const context=await browser.newContext({viewport,isMobile:viewport.width<1000,hasTouch:viewport.width<1000,reducedMotion:'reduce'});
+896061	    const base='http://127.0.0.1:'+server.address().port;
+896062	    const diagnostics=[];
+896063	    let stage='V9.197 baseline';
+896064	    page.on('pageerror',error=>diagnostics.push({stage,event:'pageerror',message:error.message}));
+896065	    page.on('console',message=>{if(message.type()==='error')diagnostics.push({stage,event:'console',message:message.text()});});
+896066	    page.on('requestfailed',request=>diagnostics.push({stage,event:'requestfailed',url:request.url(),message:request.failure()?.errorText}));
+896067	    const capture=async(label)=>{
+896068	      const state=await page.evaluate(()=>({url:location.href,generation:window.__GRIDATLAS_ATLAS__?.generation,router:document.body?.dataset.gridatlasRouter,loader:document.querySelector('#gridatlas-loader')?.textContent,menus:[...document.querySelectorAll('#gridatlas-menu-bar .gm-panel')].map(n=>n.id),controls:[...document.querySelectorAll('#scada-ui-container input[data-layer-id]')].map(n=>({id:n.dataset.layerId,disabled:n.disabled,checked:n.checked})),ukpnLayer:!!window.__GRIDATLAS_V9_MAP__?.getLayer('l-ukpn_secondary'),zoomHints:document.querySelectorAll('[data-ukpn-zoom-hint]').length}));
+896069	      fs.writeFileSync(out+'/'+viewport.width+'-'+label+'.json',JSON.stringify({stage,state,diagnostics},null,2));
+896070	      await page.screenshot({path:out+'/'+viewport.width+'-'+label+'.png',timeout:15000});
+896071	    const readMenu=()=>page.evaluate(()=>({menus:[...document.querySelectorAll('#gridatlas-menu-bar .gm-panel')].map(n=>n.id),controls:[...document.querySelectorAll('#scada-ui-container input[data-layer-id]')].filter(n=>n.dataset.layerId!=='ukpn_secondary').map(n=>[n.dataset.layerId,n.disabled]),search:!!document.querySelector('#search-input')}));
+896072	    // Compare the working release and candidate by real menu interactions, not
+896073	    // merely by the presence of hidden panels. Platform boundaries are labelled.
+896074	    const verifyFileAndMenus=async()=>{
+896075	      const titles=page.locator('#gridatlas-menu-bar .gm-title');
+896076	      const names=await titles.allTextContents();
+896077	      assert.deepEqual(names,['File','Edit','View','Scope','Grid','About']);
+896078	      const open=async(name)=>{
+896079	        const title=page.getByRole('button',{name,exact:true}).and(titles);
+896080	        assert.equal(await title.count(),1);
+896081	        if(await title.getAttribute('aria-expanded')!=='true')await title.click();
+896082	        const panelId=await title.getAttribute('aria-controls');
+896083	        const panel=page.locator('#'+panelId);
+896084	        assert.equal(await title.getAttribute('aria-expanded'),'true');
+896085	        assert.equal(await panel.isVisible(),true);
+896086	        assert.equal(await panel.getAttribute('aria-labelledby'),await title.getAttribute('id'));
+896087	        assert.equal(await page.locator('#gridatlas-menu-bar .gm-panel:not([hidden])').count(),1);
+896088	        const bounds=await panel.evaluate(el=>{
+896089	          const r=el.getBoundingClientRect();
+896090	          return {x:r.x,y:r.y,right:r.right,bottom:r.bottom,width:r.width,height:r.height,vw:innerWidth,vh:innerHeight};
+896091	        assert.ok(bounds.width>0&&bounds.height>0&&bounds.x>=-1&&bounds.y>=-1&&bounds.right<=bounds.vw+1&&bounds.bottom<=bounds.vh+1, name+' panel outside viewport '+JSON.stringify(bounds));
+896092	        return {title,panel};
+896093	      const closed=async(title,panel)=>{
+896094	        assert.equal(await title.getAttribute('aria-expanded'),'false');
+896095	        assert.equal(await panel.isVisible(),false);
+896096	      for(const name of names){
+896097	        const {title,panel}=await open(name);
+896098	        await title.click();
+896099	        await closed(title,panel);
+896100	        await open(name);
+896101	        await title.focus();
+896103	      const ids=['gridatlas-export-print','gridatlas-export-pdf','gridatlas-export-image','gridatlas-teleprint-pdf','gridatlas-teleprint-source'];
+896104	      for(const id of ids)await page.locator('#'+id).waitFor({state:'attached',timeout:60000});
+896105	      const {panel}=await open('File');
+896106	      const controls=await panel.evaluate((el,ids)=>[...el.querySelectorAll('button')].filter(b=>ids.includes(b.id)).map(b=>({id:b.id,label:b.textContent.trim(),disabled:b.disabled})),ids);
+896107	      assert.equal(controls.length,ids.length);
+896108	      assert.ok(controls.every(c=>c.label&&!c.disabled));
+896109	      // The OS print dialog is the mocked boundary; production click handler,
+896110	      // capture preparation and afterprint cleanup remain active.
+896111	      await page.evaluate(()=>{
+896112	        window.__regionalPrintCalls=0;
+896113	        window.print=()=>{window.__regionalPrintCalls++;window.dispatchEvent(new Event('afterprint'));};
+896114	      await panel.locator('#gridatlas-export-print').click();
+896115	      await page.waitForFunction(()=>window.__regionalPrintCalls===1,null,{timeout:30000});
+896116	      assert.equal(await page.evaluate(()=>document.body.classList.contains('gridatlas-print-raster')),false);
+896117	      // Menu actions close via a zero-delay document listener. Wait for that
+896118	      // transition, rather than opening against the outgoing panel.
+896119	      const fileTitle=page.getByRole('button',{name:'File',exact:true}).and(titles);
+896120	      const waitFileClosed=()=>page.waitForFunction(()=>[...document.querySelectorAll('#gridatlas-menu-bar .gm-title')].find(el=>el.textContent==='File')?.getAttribute('aria-expanded')==='false');
+896121	      await waitFileClosed();
+896122	      // Let speculative source collection finish before checking the shared
+896123	      // status element. Its asynchronous receipt must not overwrite PDF status.
+896124	      await page.waitForFunction(()=>document.querySelector('#gridatlas-teleprint-status')?.textContent.startsWith('Source ready'),null,{timeout:120000});
+896125	      // Override the property on Navigator itself, not a potentially ephemeral
+896126	      // native MediaDevices wrapper. Preserve the boundary on both engines.
+896127	        window.__regionalCaptureCalls=0;
+896128	        const deny=async()=>{window.__regionalCaptureCalls++;throw new DOMException('Permission denied','NotAllowedError');};
+896129	        Object.defineProperty(navigator,'mediaDevices',{configurable:true,value:{getDisplayMedia:deny}});
+896130	        if(navigator.mediaDevices.getDisplayMedia!==deny)throw new Error('capture boundary installation failed');
+896131	      await open('File');
+896132	      await page.locator('#gridatlas-teleprint-pdf').click();
+896133	      await page.waitForFunction(()=>window.__regionalCaptureCalls===1&&document.querySelector('#gridatlas-teleprint-status')?.textContent.includes('Screen capture was not allowed'),null,{timeout:30000});
+896134	      assert.equal(await page.evaluate(()=>window.__regionalCaptureCalls),1);
+896135	      assert.equal(await fileTitle.getAttribute('aria-expanded'),'false');
+896136	      // Real source delivery: compare downloaded bytes to the app's own panel.
+896137	      const downloadWait=page.waitForEvent('download',{timeout:120000});
+896138	      await page.locator('#gridatlas-teleprint-source').click();
+896139	      const download=await downloadWait;
+896140	      const source=fs.readFileSync(await download.path(),'utf8');
+896141	      assert.match(download.suggestedFilename(),/\.txt$/i);
+896142	      assert.ok(source.length>10000,'source delivery unexpectedly small');
+896143	      const copy=page.locator('[data-teleprint="copy"]');
+896144	      await copy.waitFor({state:'visible',timeout:30000});
+896145	      const sourceBox=copy.locator('../..');
+896146	      assert.equal(await sourceBox.locator('textarea').inputValue(),source.replace(/\r\n?/g,'\n'));
+896147	      await sourceBox.getByRole('button',{name:'Close',exact:true}).click();
+896148	      return {names,controls,printBoundary:'mocked window.print',pdfBoundary:'mocked permission denial',sourceBytes:Buffer.byteLength(source),sourceDelivery:'real download equals panel'};
+896149	    await page.goto(base+'/atlas/v/202611222343/',{waitUntil:'domcontentloaded',timeout:90000});
+896150	    await page.waitForFunction(()=>document.querySelectorAll('#gridatlas-menu-bar .gm-panel').length===6 && document.querySelector('#scada-ui-container input[data-layer-id="11kv"]'),null,{timeout:120000});
+896151	    const baseline=await readMenu();
+896152	    const baselineFile=await verifyFileAndMenus();
+896153	    await capture('v9197');
+896154	    stage='V9.198 historical comparison';
+896155	    await page.goto(base+'/atlas/v/202612010912/',{waitUntil:'domcontentloaded',timeout:90000});
+896156	    // V9.198 is the known defective comparator, not the interface oracle.
+896157	    // Require its genuine native layer/control readiness (the inherited UKPN test),
+896158	    // then record the actual menu state even when it differs from V9.197.
+896159	    await capture('v9198');
+896160	    const historicalMenu=await readMenu();
+896161	    stage='corrected candidate';
+896162	    await page.goto('http://127.0.0.1:'+server.address().port+ (process.env.UKPN_TEST_ROUTE || '/atlas/v/regional-interface-ci/'),{waitUntil:'domcontentloaded',timeout:90000});
+896163	    await page.waitForFunction(()=>document.querySelectorAll('#gridatlas-menu-bar .gm-panel').length===6,null,{timeout:120000});
+896164	    const candidateMenu=await readMenu();
+896165	    await capture('candidate-initial');
+896166	    assert.deepEqual(candidateMenu,baseline,'existing native controls and menus differ from V9.197');
+896167	    const candidateFile=await verifyFileAndMenus();
+896168	    assert.deepEqual(candidateFile.controls,baselineFile.controls,'File control identities, order or labels changed');
+896169	    assert.equal(await page.locator('[data-ukpn-zoom-hint]').count(),0);
+896170	    assert.equal(await page.evaluate(()=>window.__GRIDATLAS_V9_MAP__.getLayer('l-ukpn_secondary').minzoom),7);
+896171	    assert.equal(await page.evaluate(()=>window.__GRIDATLAS_V9_MAP__.getLayer('l-11kv').minzoom),7);
+896172	    assert.equal(await page.locator('#scada-ui-container input[data-layer-id="11kv"]').isDisabled(),false);
+896173	    await zoomTo(6.99);
+896174	    await zoomTo(7);
+896175	    const historical=page.locator('#scada-ui-container input[data-layer-id="11kv"]');
+896176	    await historical.evaluate(el=>el.click());
+896177	    assert.equal(await historical.isChecked(),true);
+896178	    await page.waitForFunction(()=>window.__GRIDATLAS_V9_MAP__.getSource('src-11kv').serialize().data?.features?.length>0,null,{timeout:120000});
+896179	    assert.equal(await page.evaluate(()=>window.__GRIDATLAS_V9_MAP__.getLayoutProperty('l-11kv','visibility')),'visible');
+896180	    // Pick a genuinely clickable rendered feature, not a clipped or UI-covered
+896181	    // point from an arbitrary tile. Keep the real browser mouse and identity check.
+896182	    const click=await page.waitForFunction(()=>{
+896183	      const map=window.__GRIDATLAS_V9_MAP__, canvas=map.getCanvas();
+896184	      const rect=canvas.getBoundingClientRect();
+896185	      const candidates=map.queryRenderedFeatures({layers:['l-ukpn_secondary']});
+896186	      for(const f of candidates){
+896187	        const p=map.project(f.geometry.coordinates);
+896188	        const x=rect.left+p.x,y=rect.top+p.y;
+896189	        if(x<rect.left+8||x>rect.right-8||y<rect.top+8||y>rect.bottom-8||
+896190	           x<8||x>innerWidth-8||y<8||y>innerHeight-8)continue;
+896191	        if(document.elementFromPoint(x,y)!==canvas)continue;
+896192	        const hit=map.queryRenderedFeatures(p,{layers:['l-ukpn_secondary']})[0];
+896193	        if(hit?.properties?.name!==f.properties.name)continue;
+896194	        return {x,y,site:f.properties.name,rendered:candidates.length};
+896195	    },null,{timeout:60000}).then(handle=>handle.jsonValue());
+896196	    fs.writeFileSync(out+'/'+viewport.width+'-secondary-click.json',JSON.stringify(click,null,2));
+896197	    assert.equal(await detail.getAttribute('data-site'),click.site,'selected native feature identity');
+896198	      if(z<7)await page.waitForFunction(()=>window.__GRIDATLAS_V9_MAP__.queryRenderedFeatures({layers:['l-ukpn_secondary']}).length===0);
+896199	    receipts.push({viewport,startupMs,hydrationMs,downloads,parquetContentLength:bytes,detailDownloads,zipDownloads,dataPlane,heapStartup,heapHydrated,heapDetails,heapAfterCycles,memoryScope:cdp?'Chromium page JS/V8 heap only; excludes complete worker/GPU/OS footprint':'Unavailable in WebKit',rendered:true,mirroredControls:true,transformerCard:true,zoomCycle:true,physicalSafari:false,baselineFile,candidateFile,baselineMenu:baseline,historicalMenu,candidateMenu});
+896200	    } catch(error) {
+896201	      console.error('REGIONAL ACCEPTANCE FAILURE '+JSON.stringify({stage,viewport,message:error.message}));
+896202	      await capture('failure').catch(captureError=>console.error('Failure capture: '+captureError.message));
+896203	    } finally {await context.close();}
+896204	// G201-06: independent acceptance oracle; run with Node, no browser or network.
+896205	let networkCalls = 0;
+896206	const originalFetch = globalThis.fetch;
+896207	globalThis.fetch = () => { networkCalls++; throw new Error('Metadata search attempted a download'); };
+896208	const {createLayerCatalogue} = await import('../../atlas/modules/unified-layer-catalogue.mjs');
+896211	function check(name, fn) {
+896212	  try { fn(); passed++; } catch (error) { failures.push({name, message:error.message}); }
+896214	  {id:'engine:11',label:'UKPN 11 kV',voltage:'11 kV',aliases:['UK Power Networks']},
+896215	  {id:'engine:211',label:'UKPN 211 kV',voltage:'211 kV'},
+896216	  {id:'engine:33',label:'33 kV distribution',voltage:'33 kV'},
+896217	  {id:'engine:133',label:'133 kV distribution',voltage:'133 kV'},
+896218	  {id:'engine:4',label:'4 kV transformer',voltage:'4 kV'},
+896219	  {id:'engine:lv',label:'400 V transformer',voltage:'400 V'},
+896220	  {id:'engine:low',label:'0.11 kV',voltage:'0.11 kV'},
+896221	  {id:'engine:hyphen',label:'11-kV feeder'},
+896222	  {id:'engine:kva',label:'11 kVA transformer'},
+896223	  {id:'engine:400',label:'400-kV transmission'},
+896224	  {id:'engine:1400',label:'1400 kV transmission'},
+896225	  {id:'pipeline:11',label:'Pipeline news',aliases:['UKPN']}
+896226	const index = createLayerCatalogue(fixture);
+896227	const ids = (q, options) => index.search(q,options).rows.map(r=>r.id).sort();
+896228	const expect = (q, expected) => check('query '+q,()=>assert.deepEqual(ids(q),expected.slice().sort()));
+896229	expect('33 kV',['engine:33']);
+896230	expect('11 kV',['engine:11','engine:hyphen']);
+896231	expect('11000 V',['engine:11','engine:hyphen']);
+896232	expect('11-kV',['engine:11','engine:hyphen']);
+896233	expect('UKPN 11 kV',['engine:11']);
+896234	expect('4 kV',['engine:4']);
+896235	expect('400 V',['engine:lv']);
+896236	expect('0.4 kV',['engine:lv']);
+896237	expect('0.11 kV',['engine:low']);
+896238	expect('400 kV',['engine:400']);
+896239	expect('UKPN.',['engine:11','engine:211','pipeline:11']);
+896240	expect('UK Power Networks',['engine:11']);
+896241	expect('former',['engine:4','engine:lv','engine:kva']);
+896242	check('exact id precedes other ranks',()=>assert.equal(index.search('engine:11').rows[0].id,'engine:11'));
+896243	check('selection is live external state, not filtered projection',()=>{
+896244	  const selected = new Set(['engine:33','pipeline:11']);
+896245	  assert.deepEqual(ids('UKPN',{selectedOnly:true,selectedIds:selected}),['pipeline:11']);
+896246	  assert.deepEqual([...selected],['engine:33','pipeline:11']);
+896247	  assert.deepEqual(ids('',{selectedOnly:true,selectedIds:selected,pageSize:1,page:2}),['pipeline:11']);
+896248	  selected.delete('pipeline:11'); selected.add('engine:211');
+896249	  assert.deepEqual(ids('UKPN',{selectedOnly:true,selectedIds:selected}),['engine:211']);
+896250	check('caller metadata mutation cannot alter indexed aliases',()=>{
+896251	  const source={id:'test:immutable',label:'Original',aliases:['Stable']};
+896252	  index.register([source]); source.aliases[0]='Changed'; source.label='Changed';
+896253	  const row=index.search('Stable').rows[0];
+896254	  assert.equal(row.label,'Original'); assert.ok(Object.isFrozen(row.aliases));
+896255	  assert.equal(index.search('Changed').total,0);
+896256	check('10,000 identities are exhaustive and pages are bounded',()=>{
+896257	  const rows=Array.from({length:10000},(_,i)=>({id:'engine:'+String(i).padStart(5,'0'),label:'Asset '+String(i).padStart(5,'0')}));
+896258	  const large=createLayerCatalogue(rows), seen=new Set();
+896259	  for(let page=1;page<=100;page++){
+896260	    const result=large.search('',{page}); assert.equal(result.total,10000); assert.equal(result.rows.length,100);
+896261	    for(const row of result.rows){assert.ok(!seen.has(row.id));seen.add(row.id);}
+896262	  assert.deepEqual([...seen],rows.map(row=>row.id));
+896263	  assert.equal(large.search('',{page:101}).rows.length,0);
+896264	  assert.throws(()=>large.search('',{pageSize:101}),RangeError);
+896265	check('zero fetch calls during metadata import, register and search',()=>assert.equal(networkCalls,0));
+896266	globalThis.fetch=originalFetch;
+896267	console.log(JSON.stringify({passed,failed:failures.length,failures,networkCalls},null,2));
+896269	import {createDestinationGate, validDestinationCoordinate, validateDestinationLeg} from '../../atlas/modules/unified-destination-contract.mjs';
+896270	function runTests(check, throws) {
+896271	  const a = createDestinationGate();
+896272	  const b = createDestinationGate();
+896273	  const data = {id:'repd:1018',at:[-.4,51.55],label:'Site',provider:'REPD',precision:'project'};
+896274	  let calls=0;
+896275	  const commit = () => {calls++; return {ok:true};};
+896276	  const first = a.onInput(' A ');
+896277	  check(first.query==='A','trim query');
+896278	  const ra = a.beginRequest(first);
+896279	  const firstHandle = a.publish(ra,[data])[0];
+896280	  check(Object.isFrozen(firstHandle) && Object.isFrozen(firstHandle.at),'frozen handle');
+896281	  data.at[0]=1;
+896282	  check(firstHandle.at[0]===-.4,'copy coordinates');
+896283	  check(firstHandle.provider==='REPD' && firstHandle.precision==='project','retain provenance');
+896284	  const second = a.onInput('B');
+896285	  check(a.transfer(firstHandle,commit).reason==='stale-result','invalidate synchronously before debounce');
+896286	  check(a.publish(ra,[data])===null,'reject delayed A');
+896287	  check(a.beginRequest(first)===null,'reject stale input');
+896288	  check(a.beginRequest(b.onInput('B'))===null,'reject foreign input');
+896289	  const rb=a.beginRequest(second);
+896290	  const third=a.onInput('A');
+896291	  const rc=a.beginRequest(third);
+896292	  check(a.publish(rb,[data])===null,'A-B-A rejects B');
+896293	  check(a.publish(ra,[data])===null,'A-B-A rejects original A');
+896294	  const same=a.beginRequest(third);
+896295	  check(a.publish(rc,[data])===null,'retry invalidates old request');
+896296	  const handles=a.publish(same,[data,{id:'address:2',at:[0,0]}]);
+896297	  check(handles.length===2 && Object.isFrozen(handles),'immutable result batch');
+896298	  check(a.transfer({...handles[0]},commit).reason==='stale-result','reject fabricated result');
+896299	  check(a.transfer(handles[0],()=>({ok:false,reason:'poor-fix'})).reason==='poor-fix','propagate controller refusal');
+896300	  check(calls===0,'no invocation for stale results');
+896301	  throws(()=>a.publish(same,[data,data]),'reject duplicate identities');
+896302	  throws(()=>a.publish(same,[{id:'invalid',at:[181,0]}]),'reject invalid coordinates');
+896303	  check(a.transfer(handles[0],commit).ok && calls===1,'valid transfer exactly once');
+896304	  check(a.transfer(handles[1],commit).reason==='stale-result' && calls===1,'consume result batch');
+896305	  const escape=a.beginRequest(a.onInput('postcode'));
+896306	  a.invalidate();
+896307	  check(a.publish(escape,[data])===null,'Escape/dismissal cancels request');
+896308	  check(a.beginRequest(a.onInput(' '))===null,'empty query no request');
+896309	  check(!validDestinationCoordinate([NaN,0]) && !validDestinationCoordinate([0,Infinity]),'nonfinite coordinates');
+896310	  check(!validDestinationCoordinate(['0',0]) && !validDestinationCoordinate([0,91]),'type and latitude');
+896311	  check(!validDestinationCoordinate([0,0,0]) && validDestinationCoordinate([180,-90]),'coordinate arity and bounds');
+896312	  check(validateDestinationLeg(null,[0,0],()=>{throw Error('unexpected');}).ok,'destination only when no predecessor');
+896313	  check(validateDestinationLeg([0,0],[1,1],()=>2).ok,'2 km inclusive');
+896314	  check(validateDestinationLeg([0,0],[1,1],()=>2.000001).reason==='over-limit','over 2 km');
+896315	  check(validateDestinationLeg([0,0],[1,1],()=>NaN).reason==='invalid-distance','invalid distance');
+896316	  check(validateDestinationLeg([0,0],[1,1],()=>-1).reason==='invalid-distance','negative distance');
+896317	  check(validateDestinationLeg([0,0],[0,100],()=>0).reason==='invalid-coordinate','invalid destination');
+896319	runTests((ok,label)=>{assert.ok(ok,label); count++;},(fn,label)=>{assert.throws(fn,undefined,label); count++;});
+896320	console.log(`${count} destination-contract assertions passed`);
+896321	import {createLayerCatalogue,normalizeLayerText} from '../../atlas/modules/unified-layer-catalogue.mjs';
+896322	function runCatalogueChecks(createLayerCatalogue,normalizeLayerText) {
+896323	  let checks=0;
+896324	  function eq(actual,expected,message) {
+896325	    checks++;
+896326	    if(JSON.stringify(actual)!==JSON.stringify(expected)) throw new Error(`${message}: ${JSON.stringify(actual)} != ${JSON.stringify(expected)}`);
+896327	  function throws(fn,message) {checks++;let caught=false;try{fn()}catch{caught=true}if(!caught)throw new Error(message);}
+896328	  const id = r => r.rows.map(x=>x.id);
+896329	  const selected = new Set(['secondary']);
+896330	  const catalogue=createLayerCatalogue([
+896331	    {id:'secondary',label:'UKPN secondary substations',voltage:'11 kV',aliases:['UK Power Networks'],category:'Distribution'},
+896332	    {id:'11kv',label:'11kV network',voltage:'11000 V',category:'Distribution'},
+896333	    {id:'solar',label:'Solar farms',category:'Renewables'},
+896334	    {id:'tx',label:'400 kV transmission',category:'Transmission'},
+896335	    {id:'a',label:'Same name'},{id:'b',label:'Same name'}
+896336	  eq(normalizeLayerText(' 11 kV / 11000 V / 11kV '),'11kv 11kv 11kv','voltage aliases');
+896337	  eq(id(catalogue.search('11000 V')),id(catalogue.search('11kV')),'equivalent voltage searches');
+896338	  eq(id(catalogue.search('11 kV')),['11kv','secondary'],'rank');
+896339	  eq(id(catalogue.search('UKPN 11kv')),['secondary'],'cross-field tokens');
+896340	  eq(id(catalogue.search('uk power networks')),['secondary'],'alias');
+896341	  eq(id(catalogue.search('same name')),['a','b'],'deterministic duplicate labels');
+896342	  eq(catalogue.search('nonexistent').total,0,'no results');
+896343	  eq(id(catalogue.search('',{selectedOnly:true,selectedIds:selected})),['secondary'],'selected-only');
+896344	  catalogue.search('solar',{selectedOnly:true,selectedIds:selected});
+896345	  eq([...selected],['secondary'],'selection unchanged');
+896346	  eq(catalogue.search('',{page:3,pageSize:2}).rows.length,2,'pagination');
+896347	  eq(catalogue.search('',{page:4,pageSize:2}).rows.length,0,'out of range page');
+896348	  throws(()=>catalogue.search('',{pageSize:101}),'page bound');
+896349	  throws(()=>catalogue.register([{id:'x',label:'X'},{id:'x',label:'Y'}]),'duplicate registration');
+896350	  throws(()=>catalogue.register([{id:'x',label:'X'},{id:'y',label:''}]),'atomic invalid registration');
+896351	  eq(catalogue.size,6,'atomic registration unchanged');
+896352	  catalogue.register([{id:'late',label:'Late arrival',operator:'UKPN'}]);
+896353	  eq(id(catalogue.search('late')),['late'],'late registration');
+896354	  catalogue.register([{id:'late',label:'Renamed'}]);
+896355	  eq(catalogue.search('late arrival').total,0,'stale metadata removed');
+896356	  eq(id(catalogue.search('renamed')),['late'],'metadata updated');
+896357	  eq(catalogue.remove('late'),true,'remove');
+896358	  eq(catalogue.search('renamed').total,0,'removed');
+896359	  eq(Object.isFrozen(catalogue.search('solar').rows[0]),true,'immutable row');
+896360	  // Independent adversarial oracle: complete voltage tokens must never fuzzy-match.
+896361	  const voltages=createLayerCatalogue([
+896362	    {id:'lv',label:'400 V LV'},
+896363	    {id:'4',label:'4 kV'},
+896364	    {id:'11',label:'11-kV',operator:'UKPN'},
+896365	    {id:'211',label:'211 kV',operator:'UKPN'},
+896366	    {id:'33',label:'33 kV'},
+896367	    {id:'133',label:'133 kV'},
+896368	    {id:'400',label:'400 kV'},
+896369	    {id:'1400',label:'1400 kV'},
+896370	    {id:'low',label:'0.11 kV'},
+896371	    {id:'power',label:'11 kVA transformer'},
+896372	    {id:'mixed',label:'33/11 kV substation',voltage:'33 kV / 11 kV'},
+896373	    {id:'fraction',label:'333.3 V'}
+896374	  const sortedIds=q=>id(voltages.search(q)).sort();
+896375	  for(const q of ['11 kV','11000 V','11kV','11-kV','11–kV','11 kV.','011.00 kV'])
+896376	    eq(sortedIds(q),['11','mixed'],'exact '+q);
+896377	  eq(sortedIds('UKPN. 11 kV'),['11'],'mixed punctuation and voltage');
+896378	  eq(sortedIds('33 kV'),['33','mixed'],'33 not 133');
+896379	  eq(sortedIds('4 kV'),['4'],'4 not 400 V');
+896380	  eq(sortedIds('400 kV'),['400'],'400 not 1400 kV');
+896381	  eq(sortedIds('400 V'),['lv'],'400 V equivalence');
+896382	  eq(sortedIds('.4 kV'),['lv'],'leading decimal');
+896383	  eq(sortedIds('0.4kV'),['lv'],'decimal');
+896384	  eq(sortedIds('110 V'),['low'],'small decimal');
+896385	  eq(sortedIds('0.3333 kV'),['fraction'],'fractional V exact conversion');
+896386	  eq(sortedIds('33 kV 11 kV'),['mixed'],'multiple complete voltage constraints');
+896387	  eq(sortedIds('transform'),['power'],'ordinary text prefix');
+896388	  eq(sortedIds('nsform'),['power'],'ordinary text substring');
+896389	  eq(sortedIds('UKPN.'),['11','211'],'trailing punctuation');
+896390	  eq(Object.isFrozen(catalogue.search('solar').rows[0].aliases),true,'immutable aliases');
+896391	  throws(()=>catalogue.search('',{page:Number.MAX_SAFE_INTEGER,pageSize:100}),'unsafe offset');
+896392	  const benchmarks=[];
+896393	  for(const n of [1000,5000,10000]){
+896394	    const fixture=Array.from({length:n},(_,i)=>({id:`layer-${String(i).padStart(5,'0')}`,label:`Asset ${String(i).padStart(5,'0')}`,category:i%2?'Transmission':'Distribution',operator:i%5?'Other':'UKPN',voltage:i%3?'400 kV':'11 kV',aliases:[`sector ${i%7}`]}));
+896395	    const start=Date.now(), index=createLayerCatalogue(fixture), buildMs=Date.now()-start;
+896396	    const expected=fixture.filter((_,i)=>i%5===0&&i%3===0).map(x=>x.id);
+896397	    const actual=[];
+896398	    for(let page=1;page<=Math.ceil(expected.length/100);page++){
+896399	      const r=index.search('ukpn 11000v',{page});
+896400	      eq(r.total,expected.length,`oracle count ${n}`);
+896401	      actual.push(...id(r));
+896402	    eq(actual,expected,`oracle identities ${n}`);
+896403	    eq(index.search('').total,n,'total');
+896404	    eq(index.search('').rows.length,100,'bounded page');
+896405	    const times=[];
+896406	    const queries=['','ukpn 11kv','distribution','sector 5','400kv','asset 00001','not a real layer'];
+896407	    for(let i=0;i<70;i++){const before=Date.now();index.search(queries[i%queries.length]);times.push(Date.now()-before);}
+896408	    times.sort((a,b)=>a-b);
+896409	    benchmarks.push({entries:n,buildMs,p95QueryMs:times[Math.ceil(times.length*.95)-1],samples:times.length});
+896410	  return {checks,benchmarks};
+896411	console.log(JSON.stringify(runCatalogueChecks(createLayerCatalogue,normalizeLayerText),null,2));
+896412	// Build an isolated, disposable CI composition; never change production or a released generation.
+896416	const root=fileURLToPath(new URL('../../',import.meta.url));
+896417	const base=resolve(root,'atlas/v/202612012118');
+896418	const [generation,sourceSha]=process.argv.slice(2);
+896419	const numbered=generation!==undefined;
+896420	if(numbered){assert.match(generation,/^\d{12}$/);assert.match(sourceSha||'',/^[a-f0-9]{40}$/);}
+896421	const out=resolve(root,'atlas/v',generation||'satnav-unified-agent1-ci');
+896422	const read=p=>readFileSync(p);
+896424	const manifest=JSON.parse(read(resolve(base,'current.json')));
+896425	assert.equal(manifest.composition_version,'v9.200');
+896426	assert.equal(manifest.generation,'202612012118');
+896427	const old=manifest.cartridges.find(c=>c.id==='satnav-waypoint-map');
+896428	assert.ok(old);
+896429	const modulePath='../../modules/satnav-unified-waypoint-map-agent1.js';
+896430	const bytes=read(resolve(out,modulePath));
+896431	Object.assign(old,{path:modulePath,sha256:sha(bytes),bytes:bytes.length,source:'Agent 1 unified shell derivative'});
+896432	// Reuse native search via a new derivative; never modify the historical cartridge.
+896433	const search=manifest.cartridges.find(c=>c.id==='uk-gazetteer-flyto');
+896434	assert.ok(search);
+896435	const searchPath='../../modules/unified-native-gazetteer.js';
+896436	const searchBytes=read(resolve(out,searchPath));
+896437	Object.assign(search,{path:searchPath,sha256:sha(searchBytes),bytes:searchBytes.length,source:'V9.201 native gazetteer derivative'});
+896438	// Dynamic ES modules are pinned dependencies, not classic-script cartridges.
+896439	for(const path of ["atlas/modules/unified-layer-catalogue.mjs","atlas/modules/unified-layer-search-ui.mjs","atlas/modules/unified-destination-contract.mjs","tools/satnav/vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/vendor/grid-distance-maths/src/geodesy.mjs","tools/satnav/vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/nav/compass.mjs","tools/satnav/line/position-overlay.mjs","tools/satnav/waypoints/state.mjs","tools/satnav/field-reliability/state.mjs","tools/satnav/line/route-follower.mjs"]){
+896440	 const b=read(resolve(root,path));
+896441	 assert.ok(!manifest.runtime_dependency_pins.some(p=>p.path===path));
+896442	 manifest.runtime_dependency_pins.push({path,sha256:sha(b),bytes:b.length});
+896443	// The standalone field curtain hijacks the native dashboard. In unified mode
+896444	// retain the original GridAtlas dashboard and fullscreen layer bridge.
+896445	assert.ok(manifest.cartridge_order.includes('satnav-field-layers'));
+896446	manifest.cartridges=manifest.cartridges.filter(c=>c.id!=='satnav-field-layers');
+896447	manifest.cartridge_order=manifest.cartridge_order.filter(id=>id!=='satnav-field-layers');
+896448	const seen=new Set();
+896449	for(const id of manifest.cartridge_order){
+896450	 const entry=manifest.cartridges.find(c=>c.id===id);
+896451	 assert.ok(entry&&!seen.has(id),id);
+896452	 if(entry.slot==='after-cartridge')assert.ok(seen.has(entry.after),id+' anchor');
+896453	 const b=read(resolve(out,entry.path));
+896454	 assert.equal(sha(b),entry.sha256,id+' SHA-256');
+896455	 if(entry.bytes!==undefined)assert.equal(b.length,entry.bytes,id+' bytes');
+896456	 seen.add(id);
+896457	for(const pin of manifest.runtime_dependency_pins||[]){
+896458	 const b=read(resolve(root,pin.path));
+896459	 assert.equal(sha(b),pin.sha256,pin.path);
+896460	 assert.equal(b.length,pin.bytes,pin.path);
+896461	manifest.generation='satnav-unified-agent1-ci';
+896462	manifest.previous_generation='202612012118';
+896463	manifest.composition_id='satnav-unified-agent1-ci';
+896464	manifest.composition_note='Unpublished Agent 1 integration test; original native shell and collapsible SatNav.';
+896465	manifest.owner_test_mode='ci-only';
+896466	delete manifest.composition_manifest;
+896467	if(numbered){
+896468	 for(const c of [old,search]){c.generation=generation;c.version='v9.201';if(c.assembled_from){c.historical_assembled_from=c.assembled_from;delete c.assembled_from;}}
+896469	 ((m,g,ref)=>{Object.assign(m,{generation:g,previous_generation:"202612012118",composition_id:g+"-gridatlas-v9.201",composition_version:"v9.201",composition_note:"Unified GridAtlas/SatNav owner-test candidate; production pointer unchanged.",owner_test_mode:"unified",composition_manifest:"../../manifests/"+g+"-composition.json",source_revisions:{...m.source_revisions,integration:ref}});return m;})(manifest,generation,sourceSha);
+896470	 const ledger=((m,g)=>{const l=JSON.parse(JSON.stringify(m),(k,x)=>typeof x==="string"&&x.startsWith("../../")?(x.slice(6).startsWith("../")?x.slice(6):"./"+x.slice(6)):x);return Object.assign(l,{parent_generation:"202612012118",version:"v9.201",note:"Owner-test candidate; production pointer unchanged.",acceptance:{status:"pending_exact_revision_browser_acceptance",physical_iphone_safari:"unverified",full_application_copies_created:0},candidate_status:"CI_PENDING",cut_at_utc:g.slice(0,4)+"-"+g.slice(4,6)+"-"+g.slice(6,8)+"T"+g.slice(8,10)+":"+g.slice(10,12)+":00Z"});})(manifest,generation);
+896471	 const ledgerPath=resolve(root,'atlas/manifests',generation+'-composition.json');
+896472	 assert.ok(!existsSync(out)&&!existsSync(ledgerPath),'Refusing to overwrite existing release');
+896473	 writeFileSync(ledgerPath,JSON.stringify(ledger,null,1)+'\n',{flag:'wx'});
+896474	assert.ok(!existsSync(out),'Refusing to overwrite existing candidate');
+896476	writeFileSync(resolve(out,'index.html'),read(resolve(base,'index.html')));
+896477	writeFileSync(resolve(out,'current.json'),JSON.stringify(manifest,null,1)+'\n');
+896478	console.log('Verified '+seen.size+' cartridge hashes and created '+out);
+896479	"""Combined regional/SatNav browser acceptance; uses the existing GPS boundary spy."""
+896483	compact = run_path(str(Path(__file__).resolve().parent / 'compact-browser.py'))
+896484	SITE = os.environ.get('WALK_TEST_URL', 'http://127.0.0.1:8873/atlas/v/satnav-convergence-ci/')
+896485	READY = """() => {
+896486	 const s=document.querySelector('#satnav-compact')?.satnavSurvey;
+896487	 return s?.getMap()?.getLayer('l-ukpn_secondary') && s.getMap().getLayer('l-11kv')
+896488	 && !document.querySelector('#satnav-ukpn').disabled && !document.querySelector('#satnav-osm11').disabled;
+896489	}"""
+896490	LINE = """() => {
+896491	 const m=window.__GRIDATLAS_V9_MAP__, id='gridatlas-satnav-waypoints-line';
+896492	 const layer=m?.getLayer(id), order=m?.getStyle().layers.map(l=>l.id) || [];
+896493	 const data=m?.getSource('gridatlas-satnav-waypoints')?.serialize().data;
+896494	 return !!layer && m.getLayoutProperty(id,'visibility')!=='none'
+896495	 && data?.features?.some(f=>f.properties.role==='selected-section')
+896496	 && order.indexOf(id)>order.indexOf('l-ukpn_secondary')
+896497	 && order.indexOf(id)>order.indexOf('l-11kv');
+896498	def check_asset_actions(page):
+896499	    # Actual UKPN source and Grid Engine; GPS is the sole simulated sensor.
+896501	      const m=window.__GRIDATLAS_V9_MAP__;
+896502	      const first=m.getSource('src-ukpn_secondary').serialize().data.features[0];
+896503	      m.jumpTo({center:first.geometry.coordinates,zoom:16.1});
+896504	      // Centre can be obscured by the compact SatNav controls on mobile.
+896505	      // Move the real point into an exposed canvas area, without hiding UI.
+896506	      const c=m.getCanvas(),r=c.getBoundingClientRect(),p=m.project(first.geometry.coordinates);
+896507	      const free=[];
+896508	      for(const fx of [.8,.7,.9,.6,.5])for(const fy of [.5,.65,.35,.8,.2]){
+896509	        const x=r.width*fx,y=r.height*fy;
+896510	        if(document.elementFromPoint(r.left+x,r.top+y)===c)free.push({x,y});
+896511	      if(!free.length)throw Error('No exposed map canvas for UKPN selection');
+896512	      m.panBy([p.x-free[0].x,p.y-free[0].y],{duration:0});
+896514	    # Do not pre-enable Grid Engine data: the real button must acquire it.
+896515	    print('UKPN selection geometry:',page.evaluate("""() => {const m=window.__GRIDATLAS_V9_MAP__,c=m.getCanvas(),r=c.getBoundingClientRect();return {zoom:m.getZoom(),center:m.getCenter().toArray(),canvas:[r.x,r.y,r.width,r.height],visibility:m.getLayoutProperty('l-ukpn_secondary','visibility'),source:m.getSource('src-ukpn_secondary').serialize().data.features.length};}"""),flush=True)
+896516	    hit=page.wait_for_function("""() => {
+896517	      const m=window.__GRIDATLAS_V9_MAP__,c=m.getCanvas(),r=c.getBoundingClientRect();
+896518	      if(m.isMoving())return false;
+896519	      for(const f of m.queryRenderedFeatures({layers:['l-ukpn_secondary']})){
+896520	        const p=m.project(f.geometry.coordinates),x=r.left+p.x,y=r.top+p.y;
+896521	        if(x<8||y<8||x>innerWidth-8||y>innerHeight-8||document.elementFromPoint(x,y)!==c)continue;
+896522	        if(m.queryRenderedFeatures(p,{layers:['l-ukpn_secondary']})[0]?.properties?.name!==f.properties.name)continue;
+896523	        return {x,y,site:f.properties.name};
+896524	    }""",timeout=60000).json_value()
+896525	    page.mouse.click(hit['x'],hit['y'])
+896526	    card=page.locator('[data-ukpn-detail][data-site]')
+896527	    expect(card).to_have_attribute('data-site',hit['site'],timeout=15000)
+896528	    actions=card.locator('[data-satnav-asset-actions]')
+896529	    engine=actions.get_by_role('button',name='Ventus Grid Engine',exact=True)
+896530	    expect(engine).to_be_visible(timeout=15000)
+896531	    engine.click()
+896532	    picks=actions.get_by_role('button',name='Use this destination',exact=True)
+896533	    expect(picks.first).to_be_visible(timeout=90000)
+896534	    target=page.evaluate("""site => {
+896535	      const s=document.querySelector('#satnav-compact').satnavSurvey;
+896536	      const m=s.getMap(),e=window.__GRIDATLAS_NEON_LINKS__;
+896537	      const f=m.getSource('src-ukpn_secondary').serialize().data.features.find(f=>String(f.id)===site);
+896538	      const origin=f.geometry.coordinates;
+896539	      const distance=typeof e.measure?.distanceKm==='function' ? (...args)=>e.measure.distanceKm(...args) : (...args)=>globalThis.VentusGridCompute.distanceKm(...args);
+896540	      return e.substations.filter(n=>n.at?.length===2 && n.at.every(Number.isFinite) && n.kv?.some?.(v=>Number.isFinite(v)&&v>=33))
+896541	        .map(n=>({name:String(n.name||'Unnamed mapped substation'),at:n.at,km:distance(...origin,...n.at)}))
+896542	        .filter(n=>Number.isFinite(n.km)&&n.km>0).sort((a,b)=>a.km-b.km||a.name.localeCompare(b.name))[0];
+896543	    }""",hit['site'])
+896544	    assert target and target['km']>0
+896545	    expect(picks.first.locator('..')).to_contain_text(target['name'])
+896546	    get_plan="document.querySelector('#satnav-compact').satnavSurvey.getEndpoints()"
+896547	    previous=page.evaluate(get_plan)
+896548	    # Real destination; simulated pedestrian position approximately 111 m away.
+896549	    near=[target['at'][0],target['at'][1]+.001]
+896550	    page.evaluate("at=>window.__lineGpsTest.emit(at,75)",near)
+896551	    picks.first.click()
+896552	    assert page.evaluate(get_plan)==previous
+896553	    assert page.evaluate('window.__lineGpsTest.records')=={'starts':[1],'stops':[]}
+896554	    page.evaluate("at=>window.__lineGpsTest.emit(at,4)",near)
+896555	    page.wait_for_function("""at=>JSON.stringify(document.querySelector('#satnav-compact').satnavSurvey.getEndpoints())===JSON.stringify(at)""",
+896556	                           arg=[near,target['at']],timeout=15000)
+896557	    page.wait_for_function(LINE,timeout=15000)
+896558	    assert page.evaluate("document.querySelector('#satnav-compact').satnavSurvey.isTracking()")
+896559	    actions.get_by_role('button',name='Vicinity',exact=True).click()
+896560	    vicinity=page.get_by_role('group',name='Selected vicinity asset')
+896561	    expect(vicinity).to_contain_text('UKPN secondary',timeout=60000)
+896562	    expect(vicinity).to_contain_text(hit['site'])
+896563	    assert page.evaluate(get_plan)==[near,target['at']]
+896564	    print('Real UKPN card, Grid Engine destination transfer and secondary Vicinity: PASS',flush=True)
+896565	def check(browser, engine, viewport):
+896566	    with browser.new_context(viewport=viewport, is_mobile=True, has_touch=True) as ctx:
+896567	        ctx.add_init_script(compact['GPS_SPY'])
+896568	        page=ctx.new_page()
+896569	        page.goto(SITE,wait_until='domcontentloaded',timeout=90000)
+896570	        page.wait_for_function(READY,timeout=120000)
+896572	          const s=document.querySelector('#satnav-compact').satnavSurvey;
+896573	          s.getMap().jumpTo({center:[-0.4,51.55],zoom:12});
+896574	          s.replacePlan([[-0.4,51.55],[-0.4,51.555]]);
+896577	        page.evaluate("window.__lineGpsTest.emit([-0.4,51.5505],4)")
+896578	        guidance=page.locator('#satnav-walk-guidance')
+896579	        expect(guidance).to_contain_text('Direct to pin',timeout=15000)
+896580	        page.wait_for_function(LINE,timeout=15000)
+896581	        before=guidance.inner_text()
+896582	        page.locator('#satnav-infrastructure summary').tap()
+896583	        for key, native in [('ukpn','ukpn_secondary'),('osm11','11kv')]:
+896584	            control=page.locator('#satnav-'+key)
+896585	            checkbox=page.locator('#scada-ui-container input[data-layer-id="'+native+'"]')
+896586	            if checkbox.is_checked():
+896587	                control.tap()
+896588	            control.tap()
+896589	            expect(control).to_have_attribute('aria-pressed','true')
+896590	            assert checkbox.is_checked()
+896591	            page.wait_for_function("""id => window.__GRIDATLAS_V9_MAP__.getSource('src-'+id)
+896592	                ?.serialize().data?.features?.length>0""",arg=native,timeout=120000)
+896593	            page.wait_for_function(LINE,timeout=15000)
+896594	            assert page.evaluate('window.__lineGpsTest.records') == {'starts':[1],'stops':[]}
+896595	            assert page.evaluate("document.querySelector('#satnav-compact').satnavSurvey.isTracking()")
+896596	            page.evaluate("window.__lineGpsTest.emit([-0.4,51.551],4)")
+896597	            expect(guidance).to_contain_text('Direct to pin')
+896599	        for key,native in [('osm11','11kv'),('ukpn','ukpn_secondary')]:
+896600	            page.locator('#satnav-'+key).tap()
+896601	            assert not page.locator('#scada-ui-container input[data-layer-id="'+native+'"]').is_checked()
+896602	        page.locator('#satnav-ukpn').tap()
+896603	        check_asset_actions(page)
+896604	        page.locator('#satnav-walk-stop').evaluate('el=>el.click()')
+896605	        assert page.evaluate('window.__lineGpsTest.records') == {'starts':[1],'stops':[1]}
+896606	        print(f'{engine} {viewport}: combined candidate, native layer hydration, protected direct line and one GPS watch PASS',flush=True)
+896609	        for name in os.environ.get('LINE_TEST_BROWSERS','chromium,webkit').split(','):
+896610	            options={'args':['--use-gl=angle','--use-angle=swiftshader','--enable-webgl','--enable-unsafe-swiftshader']} if name=='chromium' else {}
+896611	            browser=getattr(p,name).launch(**options)
+896613	                for viewport in [{'width':393,'height':852},{'width':852,'height':393}]:
+896614	                    check(browser,name,viewport)
+896618	// Direct navigation is not a pedestrian route or evidence of access.
+896619	export const MAX_DIRECT_LEG_M = 2000;
+896620	export const DIRECT_LEG_EPSILON_M = 0.000001;
+896621	export function classifyDirectLeg(maths, from, to) {
+896622	  const metres = maths.distanceKm(...from, ...to) * 1000;
+896623	  if (!Number.isFinite(metres) || metres < 0) throw new RangeError('Invalid direct leg');
+896624	  if (metres > MAX_DIRECT_LEG_M + DIRECT_LEG_EPSILON_M) return {metres, status:'over-limit'};
+896625	  if (Math.abs(from[0] - to[0]) > 180) return {metres, status:'antimeridian'};
+896626	  return {metres, status:metres === 0 ? 'coincident' : 'ok'};
+896627	// The existing route follower accepts at most 1000 m per segment. Use at
+896628	// most four geodesic subdivisions, not additional user-visible waypoints.
+896629	export function directLegGeometry(maths, from, to) {
+896630	  const leg = classifyDirectLeg(maths, from, to);
+896631	  if (leg.status !== 'ok') return null;
+896632	  const count = Math.ceil(leg.metres / 750);
+896633	  const bearing = maths.initialBearingDeg(...from, ...to);
+896634	  const coordinates = [[...from]];
+896635	  for (let i = 1; i < count; i++) {
+896636	    coordinates.push(maths.destinationPoint(...from, leg.metres / 1000 * i / count, bearing));
+896637	  coordinates.push([...to]);
+896638	  for (let i = 1; i < coordinates.length; i++) {
+896639	    const a = coordinates[i-1], b = coordinates[i];
+896640	    if (Math.abs(a[0]-b[0]) > 180 || maths.distanceKm(...a,...b) > 1) return null;
+896641	  return {type:'LineString', coordinates};
+896642	// Only navigation-owned layers are moved. Do not mutate infrastructure
+896643	// visibility, source data, GPS, route state or map identity.
+896644	export function reconcileNavigationLayers(map, ids) {
+896645	  if (!ids.every(id => map.getLayer(id))) return false;
+896647	    if (map.getLayoutProperty(id,'visibility') === 'none') map.setLayoutProperty(id,'visibility','visible');
+896648	  const order = map.getStyle()?.layers?.map(layer => layer.id) ?? [];
+896649	  const tail = order.slice(-ids.length);
+896650	  if (ids.every((id,i) => tail[i] === id)) return false;
+896651	  for (const id of ids) map.moveLayer(id);
+896653	// Asset transfers are deliberate, atomic and based on a fresh measured origin.
+896654	// Do not change the existing plan when a proposed destination is unsupported.
+896655	export function prepareAssetDestination(maths, fix, at, tracking, quality) {
+896656	  const valid = p => Array.isArray(p) && p.length === 2 && p.every(Number.isFinite)
+896657	    && Math.abs(p[0]) <= 180 && Math.abs(p[1]) <= 90;
+896658	  if (!valid(at)) return {ok:false, reason:'Invalid destination coordinates'};
+896659	  if (!tracking || quality !== 'usable' || !fix || !valid([fix.longitude,fix.latitude]))
+896660	    return {ok:false,reason:'Start GPS and wait for a fresh, accurate fix'};
+896661	  const from = [fix.longitude,fix.latitude];
+896662	  const leg = classifyDirectLeg(maths,from,at);
+896663	  if (leg.status !== 'ok') return {ok:false,reason:leg.status === 'over-limit'
+896664	    ? 'Direct leg exceeds 2 km; choose a nearer waypoint' : 'No supported direct leg',metres:leg.metres};
+896665	  return {ok:true,coordinates:[from,[...at]],metres:leg.metres};
+896666	// Read the existing Grid Engine payload and calculator; do not infer topology.
+896667	export function rankHigherVoltage(nodes, origin, distanceKm, minimumKv = 33, limit = 5) {
+896668	  if (!Array.isArray(nodes) || typeof distanceKm !== 'function') return [];
+896669	  if (!valid(origin)) return [];
+896670	  return nodes.flatMap(node => {
+896671	    if (!node || !valid(node.at)) return [];
+896672	    const kv = Array.isArray(node.kv) ? node.kv.filter(Number.isFinite) : [];
+896673	    if (!kv.some(v => v >= minimumKv)) return [];
+896674	    const km = distanceKm(...origin,...node.at);
+896675	    if (!Number.isFinite(km) || km <= 0) return [];
+896676	    return [{name:String(node.name || 'Unnamed mapped substation'),at:[...node.at],kv:Math.max(...kv),km}];
+896677	  }).sort((a,b)=>a.km-b.km || a.name.localeCompare(b.name)).slice(0,limit);
+896680	import {classifyDirectLeg,directLegGeometry,reconcileNavigationLayers,prepareAssetDestination,rankHigherVoltage} from './convergence-2km.mjs';
+896681	import {createWaypointGuidance} from './ordered-convergence-2km.mjs';
+896682	import {createDirectWalk} from '../walk/direct-convergence-2km.mjs';
+896683	const from = [-0.4,51.55];
+896684	const to = metres => maths.destinationPoint(...from,metres/1000,90);
+896685	for (const m of [999,1000,1001,1999,2000,2001]) {
+896686	  test('direct-leg boundary '+m+' m',()=>{
+896687	    const end=to(m), leg=classifyDirectLeg(maths,from,end);
+896688	    assert.ok(Math.abs(leg.metres-m)<0.000001);
+896689	    assert.equal(leg.status,m<=2000?'ok':'over-limit');
+896690	    const g=directLegGeometry(maths,from,end);
+896691	    if(m>2000){assert.equal(g,null);return;}
+896692	    assert.deepEqual(g.coordinates[0],from);
+896693	    assert.deepEqual(g.coordinates.at(-1),end);
+896694	    assert.ok(g.coordinates.length<=4);
+896695	    for(let i=1;i<g.coordinates.length;i++) assert.ok(maths.distanceKm(...g.coordinates[i-1],...g.coordinates[i])<=1);
+896696	test('coincident and antimeridian legs are not drawn incorrectly',()=>{
+896697	  assert.equal(classifyDirectLeg(maths,from,from).status,'coincident');
+896698	  assert.equal(directLegGeometry(maths,from,from),null);
+896699	  assert.equal(classifyDirectLeg(maths,[179.999,0],[-179.999,0]).status,'antimeridian');
+896700	  assert.equal(directLegGeometry(maths,[179.999,0],[-179.999,0]),null);
+896701	const compass={fixQuality:()=> 'usable',guide:(fix,target)=>({distanceM:maths.distanceKm(fix.longitude,fix.latitude,...target.coordinates)*1000,accuracyM:fix.accuracyM,bearingDeg:0})};
+896702	const fix=(at,timestampMs)=>({longitude:at[0],latitude:at[1],accuracyM:3,timestampMs});
+896703	test('2 km ordered leg retains deviation capability and does not falsely arrive',()=>{
+896704	  const walk=createWaypointGuidance(maths,compass);
+896705	  walk.setRoute([{id:'a',coordinate:from},{id:'b',coordinate:to(2000)}]);
+896706	  assert.equal(walk.locate(fix(from,1000),1000).status,'guiding');
+896707	  const mid=walk.locate(fix(to(1000),2000),2000);
+896708	  assert.equal(mid.status,'guiding');
+896709	  assert.equal(mid.deviationAvailable,true);
+896710	  assert.ok(Math.abs(mid.distanceM-1000)<0.001);
+896711	  assert.equal(walk.locate(fix(to(2000),3000),3000).status,'complete');
+896712	test('direct single destination rejects 2001 m and permits 2000 m',()=>{
+896713	  const walk=createDirectWalk(maths,compass);
+896714	  walk.setTargets([{id:'b',coordinate:to(2001)}]);
+896715	  assert.equal(walk.locate(fix(from,1000),1000).status,'over-limit');
+896716	  walk.setTargets([{id:'b',coordinate:to(2000)}]);
+896717	  assert.equal(walk.locate(fix(from,2000),2000).status,'guiding');
+896718	test('reconcile restores navigation visibility and ordering, then is idempotent',()=>{
+896719	  let order=['accuracy','line','gps','secondary','vicinity'],moves=0;
+896720	  const visibility={line:'none'};
+896721	  const map={getLayer:id=>order.includes(id),getStyle:()=>({layers:order.map(id=>({id}))}),
+896722	    getLayoutProperty:id=>visibility[id],setLayoutProperty:(id,k,v)=>visibility[id]=v,
+896723	    moveLayer:id=>{moves++;order=order.filter(x=>x!==id).concat(id);}};
+896724	  assert.equal(reconcileNavigationLayers(map,['accuracy','line','gps']),true);
+896725	  assert.deepEqual(order,['secondary','vicinity','accuracy','line','gps']);
+896726	  assert.equal(visibility.line,'visible');
+896727	  assert.equal(reconcileNavigationLayers(map,['accuracy','line','gps']),false);
+896728	  assert.equal(moves,3);
+896729	  order.push('late-11kv');
+896730	  assert.deepEqual(order,['secondary','vicinity','late-11kv','accuracy','line','gps']);
+896731	test('unsupported planned intermediate leg cannot arrive even after a GPS jump',()=>{
+896732	  walk.setTargets([{id:'a',coordinate:from},{id:'b',coordinate:to(2001)},{id:'c',coordinate:to(2500)}]);
+896733	  const first=walk.locate(fix(from,1000),1000);
+896734	  assert.equal(first.status,'over-limit');
+896735	  assert.equal(first.targetId,'b');
+896736	  for(const time of [2000,2000,3000]){
+896737	    const receipt=walk.locate(fix(to(2001),time),time);
+896738	    assert.equal(receipt.status,'over-limit');
+896739	    assert.equal(receipt.targetId,'b');
+896740	test('multiple valid legs may exceed 2 km in total without false arrival',()=>{
+896741	  walk.setTargets([{id:'a',coordinate:from},{id:'b',coordinate:to(1500)},{id:'c',coordinate:to(3000)}]);
+896742	  assert.equal(walk.locate(fix(from,1000),1000).targetId,'b');
+896743	  assert.equal(walk.locate(fix(to(1500),2000),2000).targetId,'c');
+896744	  assert.equal(walk.locate(fix(to(3000),3000),3000).status,'complete');
+896745	test('over-limit GPS sample rejects an older apparent arrival',()=>{
+896746	  assert.equal(walk.locate(fix(from,2000),2000).status,'over-limit');
+896747	  assert.equal(walk.locate(fix(to(2001),1000),2000).status,'waiting');
+896748	  assert.equal(walk.locate(fix(to(2001),3000),3000).status,'complete');
+896749	test('asset destination requires fresh active GPS and preserves input',()=>{
+896750	  const sample=fix(from,1000), at=to(2000);
+896751	  const before=JSON.stringify({sample,at});
+896752	  for(const quality of ['stale','poor','missing']) assert.equal(prepareAssetDestination(maths,sample,at,true,quality).ok,false);
+896753	  assert.equal(prepareAssetDestination(maths,sample,at,false,'usable').ok,false);
+896754	  assert.equal(prepareAssetDestination(maths,sample,[181,0],true,'usable').ok,false);
+896755	  assert.equal(prepareAssetDestination(maths,sample,from,true,'usable').ok,false);
+896756	  assert.equal(prepareAssetDestination(maths,sample,to(2001),true,'usable').ok,false);
+896757	  const selected=prepareAssetDestination(maths,sample,at,true,'usable');
+896758	  assert.equal(selected.ok,true);
+896759	  assert.deepEqual(selected.coordinates,[from,at]);
+896760	  assert.notEqual(selected.coordinates[1],at);
+896761	  assert.equal(JSON.stringify({sample,at}),before);
+896762	test('higher voltage ranking uses supplied calculator and filters invalid or low voltage nodes',()=>{
+896763	  const nodes=[{name:'far',at:to(1800),kv:[132]},{name:'near',at:to(300),kv:[11,33]},
+896764	    {name:'secondary',at:to(100),kv:[11]},{name:'bad',at:[Infinity,0],kv:[400]},
+896765	    {name:'same',at:from,kv:[33]},{name:'other',at:to(800),kv:[66]}];
+896766	  const ranked=rankHigherVoltage(nodes,from,(...p)=>{calls++;return maths.distanceKm(...p)},33,2);
+896767	  assert.deepEqual(ranked.map(x=>x.name),['near','other']);
+896768	  assert.equal(ranked[0].kv,33);
+896769	  assert.equal(calls,4);
+896770	  assert.deepEqual(rankHigherVoltage(null,from,maths.distanceKm),[]);
+896771	  assert.deepEqual(rankHigherVoltage(nodes,[181,0],maths.distanceKm),[]);
+896772	import {buildSecondaryVicinity} from './secondary-vicinity.mjs';
+896773	test('secondary Vicinity derives from immutable source pins and preserves the existing project entry',()=>{
+896774	  const {engine,focus}=buildSecondaryVicinity();
+896775	  assert.match(engine,/openProjectVicinity,openSecondaryVicinity/);
+896776	  assert.match(focus,/UKPN secondary \(origin\)/);
+896777	  assert.match(engine,/UKPN transformer register/);
+896778	  assert.match(engine,/CC BY 4\.0/);
+896779	  assert.doesNotThrow(()=>new vm.Script(engine));
+896780	  assert.doesNotThrow(()=>new vm.Script(focus));
+896781	test('secondary Vicinity accepts only the actual selected UKPN source feature and preserves map camera',()=>{
+896782	  const {engine}=buildSecondaryVicinity();
+896783	  const start=engine.indexOf('function openSecondaryVicinity(');
+896784	  const end=engine.indexOf('function initProjectSwipe(',start);
+896785	  assert.ok(start>=0&&end>start);
+896786	  const calls=[], at=[-0.4,51.55];
+896787	  const map={getSource:id=>id==='src-ukpn_secondary'?{serialize:()=>({data:{features:[{id:'UKPN-A',geometry:{type:'Point',coordinates:at}}]}})}:null,
+896788	    getCenter:()=>({lng:-0.5,lat:51.6}),getZoom:()=>16};
+896789	  const context={mh:()=>map,NS:{gridScope:{scope:()=>[]}},W:{__GRIDATLAS_NEON_LINKS__:{enableSubstationLayer:()=>{}}},
+896790	    dcc:(...args)=>calls.push(args)};
+896791	  vm.createContext(context);
+896792	  vm.runInContext(engine.slice(start,end),context);
+896793	  const open=context.openSecondaryVicinity;
+896794	  for(const input of [null,{}, {site:'',at},{site:'made-up',at},{site:'UKPN-A',at:[-0.3,51.55]},{site:'UKPN-A',at:[Infinity,51.55]}]) assert.equal(open(input),false);
+896795	  assert.equal(calls.length,0);
+896796	  assert.equal(open({site:'UKPN-A',at}),true);
+896797	  assert.equal(calls.length,1);
+896798	  const [usedMap,record,,options]=calls[0];
+896799	  assert.equal(usedMap,map);
+896800	  assert.equal(record.p.id,'ukpn:UKPN-A');
+896801	  assert.equal(record.p.site_id,'UKPN-A');
+896802	  assert.equal(record.p.origin_kind,'ukpn-secondary');
+896803	  assert.equal('repd_ref' in record.p,false);
+896804	  assert.deepEqual(JSON.parse(JSON.stringify(options.cam)),{center:[-0.5,51.6],zoom:16});
+896805	  assert.notEqual(record.a,at);
+896806	// Disposable combined candidate. Run regional-preview.mjs first in a checkout
+896807	// containing both PRs. Does not publish or mutate the immutable releases.
+896808	const regional='atlas/v/regional-interface-ci';
+896809	const route='atlas/v/satnav-convergence-ci';
+896810	const historical='atlas/v/satnav-road-to-field-202611281725';
+896811	const live=fs.readFileSync('atlas/current.json');
+896813	const readManifest=dir=>JSON.parse(fs.readFileSync(dir+'/current.json','utf8'));
+896814	const candidate=readManifest(regional), walking=readManifest(historical);
+896815	assert.equal(candidate.composition_version,'regional-interface-ci','corrected regional candidate required');
+896816	assert.equal(walking.generation,'202611281725','unexpected SatNav predecessor');
+896817	assert.ok(candidate.cartridge_order.includes('ukpn-secondary-card'));
+896818	assert.ok(!fs.existsSync(route),'refusing to overwrite an existing preview');
+896819	const generation=new Date().toISOString().replace(/[-:T]/g,'').slice(0,12);
+896820	const built=buildSecondaryVicinity();
+896821	fs.mkdirSync(route);
+896822	  fs.copyFileSync(regional+'/index.html',route+'/index.html',fs.constants.COPYFILE_EXCL);
+896823	  function pin(entry,filename,bytes) {
+896824	    fs.writeFileSync(route+'/'+filename,bytes,{flag:'wx'});
+896825	    const next={...entry,path:'./'+filename,generation,sha256:sha(bytes),bytes:bytes.length};
+896826	    for(const k of ['assembled_from','contract','proof','byte_budget'])delete next[k];
+896827	    return next;
+896828	  function verify(dir,entry) {
+896829	    const bytes=fs.readFileSync(path.resolve(dir,entry.path));
+896830	    assert.equal(sha(bytes),entry.sha256,entry.id+' predecessor hash mismatch');
+896832	  const expectedReplacements=new Set(['uk-offtakers-overlay','vicinity-focus']);
+896833	  candidate.cartridges=candidate.cartridges.map(entry=>{
+896834	    const bytes=verify(regional,entry);
+896835	    if(entry.id==='uk-offtakers-overlay') {
+896836	      expectedReplacements.delete(entry.id);
+896837	      return pin(entry,'secondary-vicinity-engine.js',Buffer.from(built.engine));
+896838	    if(entry.id==='vicinity-focus') {
+896839	      return pin(entry,'secondary-vicinity-focus.js',Buffer.from(built.focus));
+896840	    if(entry.path.startsWith('./'))return pin(entry,path.basename(entry.path),bytes);
+896841	    return entry;
+896842	  assert.equal(expectedReplacements.size,0);
+896843	  const ids=walking.cartridge_order.filter(id=>id.startsWith('satnav-'));
+896844	  assert.equal(ids.length,7);
+896845	  let after='ukpn-secondary-card';
+896846	  for(const id of ids) {
+896847	    const original=walking.cartridges.find(c=>c.id===id);
+896848	    assert.ok(original && !candidate.cartridge_order.includes(id));
+896849	    verify(historical,original);
+896850	    let entry={...original,after};
+896851	    if(id==='satnav-waypoint-map'||id==='satnav-start-walk'){
+896852	      const name=id==='satnav-waypoint-map'?'waypoint-map':'gate-walk';
+896853	      entry=pin(entry,'satnav-'+name+'.js',fs.readFileSync('atlas/modules/satnav-convergence-2km-'+name+'.js'));
+896854	    candidate.cartridges.push(entry);
+896855	    candidate.cartridge_order.push(id);
+896856	    after=id;
+896857	  candidate.previous_generation=candidate.generation;
+896858	  candidate.generation=generation;
+896859	  candidate.composition_id=generation+'-satnav-convergence-ci';
+896860	  candidate.composition_version='satnav-convergence-ci';
+896861	  delete candidate.composition_manifest;
+896862	  assert.equal(new Set(candidate.cartridge_order).size,candidate.cartridge_order.length);
+896863	  assert.equal(candidate.cartridges.length,candidate.cartridge_order.length);
+896864	  for(const entry of candidate.cartridges)verify(route,entry);
+896865	  fs.writeFileSync(route+'/current.json',JSON.stringify(candidate,null,1)+'\n',{flag:'wx'});
+896866	  assert.deepEqual(fs.readFileSync('atlas/current.json'),live);
+896867	  console.log('SATNAV CONVERGENCE CI '+JSON.stringify({route,generation,productionUnchanged:true,
+896868	    cartridges:candidate.cartridges.map(({id,sha256,after})=>({id,sha256,after}))}));
+896870	  fs.rmSync(route,{recursive:true,force:true});
+896875	import {classifyDirectLeg, directLegGeometry, MAX_DIRECT_LEG_M, DIRECT_LEG_EPSILON_M} from './convergence-2km.mjs';
+896898	    const leg = classifyDirectLeg(maths, from, to);
+896899	    if (leg.status === 'over-limit') deviationLimit = 'over-2-km';
+896900	    else if (leg.status === 'antimeridian') deviationLimit = 'antimeridian';
+896901	    else if (leg.status === 'ok') {
+896902	      const geometry = directLegGeometry(maths, from, to);
+896903	      if (geometry) followActiveLeg = createRouteFollower(geometry, maths);
+896904	      else deviationLimit = 'geometry-unavailable';
+896941	    const unsupported = () => deviationLimit === 'over-2-km' ||
+896942	      guidance?.distanceM > MAX_DIRECT_LEG_M + DIRECT_LEG_EPSILON_M;
+896943	    const limitReceipt = () => ({
+896944	      ...snapshot('over-limit', quality), distanceM: guidance?.distanceM ?? null,
+896945	      deviationLimit: 'over-2-km'
+896946	    // An unsupported planned leg cannot be completed by a GPS jump or a
+896947	    // repaint. Check before advancement and again for the newly active leg.
+896948	    if (unsupported()) return limitReceipt();
+896954	      if (unsupported()) return limitReceipt();
+896968	// Candidate-only transformation of the two immutable V9.197 Vicinity modules.
+896969	// Reuses the existing 30/30/30 engine, swipe, CSV and map. Never invents a REPD ID.
+896970	const pins = [
+896972	    "path": "atlas/modules/202611222000-uk-offtakers-overlay.js",
+896973	    "sha256": "badb2745d6e339d0d863e6369ad76139f9d3690e98bf4153ab849154ead38a46"
+896974	    "path": "atlas/modules/202611222130-vicinity-focus.js",
+896975	    "sha256": "8ea2546b2a1fab3007d3b7a81aa509baae323051b888afd252edb6bc4726f14e"
+896976	const engineEdits = [
+896978	    "project=!!o.project,w=DMW(p)",
+896979	    "project=!!o.project,secondary=project&&p.origin_kind==='ukpn-secondary',w=DMW(p)"
+896981	    "project?'Project vicinity (screening)':'Data centre (screening)'",
+896982	    "secondary?'Secondary substation vicinity (screening)':project?'Project vicinity (screening)':'Data centre (screening)'"
+896983	    "project?`${NM(r)} · REPD ${cs(p.repd_ref)}`",
+896984	    "secondary?`${NM(r)} · UKPN secondary ${cs(p.site_id)}`:project?`${NM(r)} · REPD ${cs(p.repd_ref)}`"
+896985	    "project?`${cs(p.technology||'Technology not stated')} · ${p.capacity_mw>0?N(p.capacity_mw)+' MW registered':'MW not stated'}`",
+896986	    "secondary?'UKPN transformer register · installed ratings are not available capacity':project?`${cs(p.technology||'Technology not stated')} · ${p.capacity_mw>0?N(p.capacity_mw)+' MW registered':'MW not stated'}`"
+896987	    "project?'REPD project vicinity. Distances are straight-line; connectivity and capacity unknown.':DHEAD",
+896988	    "secondary?'UKPN secondary substation vicinity. Distances are straight-line; connectivity and capacity unknown.':project?'REPD project vicinity. Distances are straight-line; connectivity and capacity unknown.':DHEAD"
+896989	    "${c.project?'Project vicinity':'Data centre'}",
+896990	    "${c.r.p.origin_kind==='ukpn-secondary'?'Secondary vicinity':c.project?'Project vicinity':'Data centre'}"
+896991	    "a.download=`datacentre-vicinity-${GEN}-",
+896992	    "a.download=`${c.r.p.origin_kind==='ukpn-secondary'?'secondary':'datacentre'}-vicinity-${GEN}-"
+896993	    "[(c.project?'REPD project':'data centre'),0,NM(r),id,c.project?cs(r.p.technology||'not stated'):'data centre',sl,'','',c.project?(r.p.capacity_mw||'not stated'):M(w.it),c.project?'registered MW':'IT load',0,x,y,'site',c.project?'PipelineNews map origin':r.dc?'data-centre dataset':'OpenStreetMap',c.project?'REPD (DESNZ)':'ODbL 1.0','']",
+896994	    "[r.p.origin_kind==='ukpn-secondary'?'UKPN secondary':c.project?'REPD project':'data centre',0,NM(r),id,r.p.origin_kind==='ukpn-secondary'?'secondary substation':c.project?cs(r.p.technology||'not stated'):'data centre',sl,'','',r.p.origin_kind==='ukpn-secondary'?'not stated':c.project?(r.p.capacity_mw||'not stated'):M(w.it),r.p.origin_kind==='ukpn-secondary'?'not stated':c.project?'registered MW':'IT load',0,x,y,'site',r.p.origin_kind==='ukpn-secondary'?'UKPN transformer register':c.project?'PipelineNews map origin':r.dc?'data-centre dataset':'OpenStreetMap',r.p.origin_kind==='ukpn-secondary'?'CC BY 4.0':c.project?'REPD (DESNZ)':'ODbL 1.0','']"
+896995	    "${c.project?'REPD project':'data-centre'} vicinity sheet",
+896996	    "${r.p.origin_kind==='ukpn-secondary'?'UKPN secondary':c.project?'REPD project':'data-centre'} vicinity sheet"
+896997	    "c.project?'# REPD project context from PipelineNews MAP URL; MW does not establish connection capacity.'",
+896998	    "r.p.origin_kind==='ukpn-secondary'?'# Origin: UKPN secondary transformer register; no connection or available capacity inferred.':c.project?'# REPD project context from PipelineNews MAP URL; MW does not establish connection capacity.'"
+896999	    "function initProjectSwipe(map,card){",
+897000	    "function openSecondaryVicinity(input){\n const site=typeof input?.site==='string'?input.site.trim():'',at=input?.at;\n if(!site||site.length>180||!Array.isArray(at)||at.length!==2||!at.every(Number.isFinite)||at[0]<-11||at[0]>3||at[1]<49.5||at[1]>61.5)return false;\n const map=mh();if(!map||!NS.gridScope||typeof NS.gridScope.scope!=='function')return false;\n const source=map.getSource('src-ukpn_secondary');\n const feature=source?.serialize()?.data?.features?.find(f=>String(f.id)===site);\n if(!feature||feature.geometry?.type!=='Point'||feature.geometry.coordinates.some((v,i)=>v!==at[i]))return false;\n try{W.__GRIDATLAS_NEON_LINKS__?.enableSubstationLayer?.()}catch(_){}\n const centre=map.getCenter(),cam={center:[centre.lng,centre.lat],zoom:map.getZoom()};\n const record={id:'ukpn:'+site,site_id:site,origin_kind:'ukpn-secondary',sources:[],status:'unknown'};\n dcc(map,{k:'c',t:'un',dc:0,n:site,op:'UK Power Networks',a:at.slice(),p:record},15,{project:true,cam});\n return true;\n}\nfunction initProjectSwipe(map,card){"
+897001	    "setOn:so,openProjectVicinity});",
+897002	    "setOn:so,openProjectVicinity,openSecondaryVicinity});"
+897004	const focusEdits = [
+897005	    "     return{title:card.r?.n||'Selected REPD project',kind:'REPD project (origin)',",
+897006	    "     if(p.origin_kind==='ukpn-secondary')return{title:card.r?.n||'Selected secondary substation',kind:'UKPN secondary (origin)',\n       source:'UK Power Networks transformer register · CC BY 4.0',\n       rows:[['Distance','0 km straight line (origin)'],['UKPN site reference',safely(p.site_id)],['Interpretation','Installed ratings are not available capacity']],\n       index:'origin',count:s.entries?.length||0};\n     return{title:card.r?.n||'Selected REPD project',kind:'REPD project (origin)',"
+897007	    "card.setAttribute('aria-label','Project vicinity asset browser');",
+897008	    "card.setAttribute('aria-label',card.r?.p?.origin_kind==='ukpn-secondary'?'Secondary substation vicinity asset browser':'Project vicinity asset browser');"
+897009	function patch(source,edits) {
+897010	  for (const [from,to] of edits) {
+897011	    if (source.split(from).length!==2) throw Error('Vicinity anchor mismatch: '+from.slice(0,100));
+897012	    source=source.replace(from,to);
+897015	export function buildSecondaryVicinity(root=new URL('../../../',import.meta.url)) {
+897016	  const originals=pins.map(({path,sha256})=>{
+897017	    const bytes=readFileSync(new URL(path,root));
+897018	    if(createHash('sha256').update(bytes).digest('hex')!==sha256)throw Error('Vicinity predecessor integrity mismatch: '+path);
+897020	  return {engine:patch(originals[0],engineEdits),focus:patch(originals[1],focusEdits)};
+897021	"""Real unified composition: native search, independent panel and GPS state."""
+897022	root = Path(__file__).resolve().parent
+897023	compact = run_path(str(root / 'compact-browser.py'))
+897024	convergence = run_path(str(root / 'convergence-browser.py'))
+897025	site = os.getenv('UNIFIED_TEST_URL', 'http://127.0.0.1:8873/atlas/v/satnav-unified-agent1-ci/')
+897026	out = Path('work/unified-agent1')
+897028	def check(browser, name, width, height):
+897029	    with browser.new_context(viewport={'width':width,'height':height},
+897030	                             is_mobile=width<900,has_touch=width<900) as ctx:
+897032	        page.goto(site, wait_until='domcontentloaded', timeout=90000)
+897033	        page.wait_for_function(convergence['READY'], timeout=120000)
+897034	        toggle = page.locator('#satnav-toggle')
+897035	        panel = page.locator('#satnav-compact')
+897036	        search = page.locator('#search-input')
+897037	        expect(toggle).to_be_visible()
+897038	        expect(search).to_be_visible()
+897040	        expect(toggle).to_have_attribute('aria-expanded','false')
+897041	        assert page.evaluate('window.__lineGpsTest.records') == {'starts':[],'stops':[]}
+897042	            window.__unifiedTestMap=window.__GRIDATLAS_V9_MAP__;
+897043	            window.__unifiedTestMap.jumpTo({center:[-.4,51.55],zoom:12});
+897044	        # Deterministic provider fixture; the actual native gazetteer and SatNav
+897045	        # controller run in the browser, not a mocked transfer implementation.
+897046	        page.route('https://api.postcodes.io/postcodes/HA46AA', lambda route: route.fulfill(
+897047	            json={'result': {'postcode':'HA4 6AA','longitude':-.4,'latitude':51.555,
+897048	                             'admin_district':'Hillingdon'}}))
+897049	        search.fill('HA4 6AA')
+897050	        search.press('Enter')
+897051	        transfer = page.get_by_role('button',name='Use as SatNav destination',exact=True)
+897052	        # The REPD lane can also return matching projects; select the UK result action.
+897053	        uk = page.locator('#search-results .search-result-item[data-location-kind="postcode"]')
+897054	        expect(uk).to_be_visible(timeout=120000)
+897055	        uk.locator('xpath=following-sibling::button[1]').click()
+897057	        assert page.evaluate("document.querySelector('#satnav-compact').satnavSurvey.getEndpoints()") == [None,[-.4,51.555]]
+897058	        toggle.click()
+897059	        # Grid menu uses its original proxy controls; the search projection must
+897060	        # preserve the entire underlying checkbox inventory and selection.
+897061	        grid = page.locator('#gridatlas-menu-bar .gm-title').filter(has_text='Grid')
+897062	        grid.click()
+897063	        layer_search=page.get_by_role('searchbox',name='Search layers')
+897064	        expect(layer_search).to_be_visible(timeout=30000)
+897065	        selection = """() => [...document.querySelectorAll('#scada-ui-container input[type=checkbox][data-layer-id],#scada-ui-container input[type=checkbox][data-pn-layer]')].map(x=>[x.getAttribute('data-layer-id')||x.getAttribute('data-pn-layer'),x.checked])"""
+897066	        native_before=page.evaluate(selection)
+897067	        assert len(native_before)==64, native_before
+897068	        for query in ['UKPN','11 kV']:
+897069	            layer_search.fill(query)
+897070	            assert int(page.locator('#unified-layer-search').get_attribute('data-total'))>0
+897071	            assert page.evaluate(selection)==native_before
+897072	        page.locator('#unified-layer-search').get_by_role('button',name='Clear',exact=True).click()
+897073	        assert page.evaluate(selection)==native_before
+897074	        expect(layer_search).to_be_hidden()
+897075	        page.screenshot(path=str(out/f'{name}-{width}x{height}-default.png'))
+897076	        expect(toggle).to_have_attribute('aria-expanded','true')
+897077	            document.querySelector('#satnav-compact').satnavSurvey.replacePlan([[-.4,51.55],[-.4,51.555]]);
+897078	        page.locator('#satnav-walk-start').click()
+897079	        page.evaluate("window.__lineGpsTest.emit([-.4,51.5505],4)")
+897080	        page.wait_for_function(convergence['LINE'],timeout=15000)
+897082	          const s=document.querySelector('#satnav-compact').satnavSurvey,m=s.getMap();
+897083	          return {pins:s.getPins(),center:m.getCenter().toArray(),zoom:m.getZoom(),bearing:m.getBearing()};
+897084	        page.screenshot(path=str(out/f'{name}-{width}x{height}-open.png'))
+897085	        expect(toggle).to_contain_text('GPS active')
+897086	        page.evaluate("window.__lineGpsTest.emit([-.4,51.551],4)")
+897087	        assert page.evaluate('window.__lineGpsTest.records') == {'starts':[1],'stops':[]}
+897088	        assert page.evaluate("""() => window.__unifiedTestMap===window.__GRIDATLAS_V9_MAP__
+897089	          && document.querySelector('#satnav-compact').satnavSurvey.getMap()===window.__unifiedTestMap""")
+897090	        assert page.evaluate("document.querySelector('#satnav-compact').satnavSurvey.getPins()") == before['pins']
+897091	        assert page.evaluate("window.__unifiedTestMap.getZoom()") == before['zoom']
+897092	        assert page.evaluate("window.__unifiedTestMap.getBearing()") == before['bearing']
+897093	        page.locator('#satnav-walk-stop').click()
+897094	        print(f'{name} {width}x{height}: native search, collapsed controls, retained map and plan, one watch PASS',flush=True)
+897095	        for name in os.getenv('LINE_TEST_BROWSERS','chromium,webkit').split(','):
+897096	            opts={'args':['--use-gl=angle','--use-angle=swiftshader','--enable-webgl','--enable-unsafe-swiftshader']} if name=='chromium' else {}
+897097	            browser=getattr(p,name).launch(**opts)
+897098	                for width,height in [(393,852),(852,393),(1440,900)]:
+897099	                    check(browser,name,width,height)
+897100	"""Exact-composition GPS movement regression; only the GPS sensor is simulated."""
+897102	GPS_SPY = run_path(str(ROOT / 'compact-browser.py'))['GPS_SPY']
+897103	CONVERGENCE = run_path(str(ROOT / 'convergence-browser.py'))
+897104	LINE = CONVERGENCE['LINE']
+897105	SITE = os.environ['UNIFIED_TEST_URL']
+897106	OUT = Path('work/unified-gps-movement')
+897108	FIX_AT = """at => {
+897109	 const m = window.__GRIDATLAS_V9_MAP__;
+897110	 const src = m?.getSource('gridatlas-satnav-position');
+897111	 const data = src?.serialize()?.data;
+897112	 const f = data?.features?.find(f => f.properties.role === 'measured-gps');
+897113	 return JSON.stringify(f?.geometry.coordinates) === JSON.stringify(at);
+897114	NO_FIX = """() => {
+897115	 const data = window.__GRIDATLAS_V9_MAP__.getSource('gridatlas-satnav-position')?.serialize()?.data;
+897116	 return Array.isArray(data?.features) && !data.features.some(f => f.properties.role === 'measured-gps');
+897117	PLAN = "document.querySelector('#satnav-compact').satnavSurvey.getPins()"
+897118	WATCH = 'window.__lineGpsTest.records'
+897121	                             is_mobile=width < 900, has_touch=width < 900) as ctx:
+897122	        ctx.add_init_script(GPS_SPY)
+897124	        page.wait_for_function(CONVERGENCE['READY'], timeout=120000)
+897125	        expect(toggle).to_be_visible(timeout=120000)
+897126	        assert page.evaluate(WATCH) == {'starts': [], 'stops': []}
+897127	          const s = document.querySelector('#satnav-compact').satnavSurvey;
+897128	          window.__movementMap = s.getMap();
+897129	          s.getMap().jumpTo({center:[-.4,51.55],zoom:16,bearing:20});
+897130	          s.replacePlan([[-.4,51.55],[-.4,51.555]]);
+897131	        first, second, third = [-.4,51.5505], [-.4,51.551], [-.4,51.5515]
+897132	        page.evaluate('at => window.__lineGpsTest.emit(at,4)', first)
+897133	        page.wait_for_function(FIX_AT, arg=first, timeout=15000)
+897134	        page.wait_for_function(LINE, timeout=15000)
+897135	        pins = page.evaluate(PLAN)
+897138	        initial_guidance = guidance.inner_text()
+897139	        for fix in (second, third):
+897140	            page.evaluate('at => window.__lineGpsTest.emit(at,4)', fix)
+897141	            page.wait_for_function(FIX_AT, arg=fix, timeout=15000)
+897142	            page.wait_for_function(LINE, timeout=15000)
+897143	            assert page.evaluate(WATCH) == {'starts': [1], 'stops': []}
+897144	            assert page.evaluate(PLAN) == pins
+897145	            assert page.evaluate('window.__movementMap === window.__GRIDATLAS_V9_MAP__')
+897146	        page.screenshot(path=str(OUT / f'{engine}-{width}x{height}-hidden.png'))
+897147	        expect(guidance).not_to_have_text(initial_guidance)
+897148	        assert page.evaluate(WATCH) == {'starts': [1], 'stops': [1]}
+897149	        page.wait_for_function(NO_FIX, timeout=15000)
+897150	        assert page.evaluate(PLAN) == pins
+897151	        print(f'{engine} {width}x{height}: moving GPS coordinates, hidden-panel guidance, plan/map identity, stop PASS', flush=True)
+897152	        for engine in os.getenv('LINE_TEST_BROWSERS', 'chromium,webkit').split(','):
+897153	            opts = {'args': ['--use-gl=angle', '--use-angle=swiftshader', '--enable-webgl', '--enable-unsafe-swiftshader']} if engine == 'chromium' else {}
+897154	            browser = getattr(p, engine).launch(**opts)
+897155	                for width, height in [(393,852),(852,393),(1440,900)]:
+897156	                    check(browser, engine, width, height)
+897157	"""V9.202: actual native secondary geometry and responsive control bounds."""
+897158	root=Path(__file__).resolve().parent
+897159	ready=run_path(str(root/'convergence-browser.py'))['READY']
+897160	site=os.environ['UNIFIED_TEST_URL']
+897161	out=Path('work/v9202-neon-dock');out.mkdir(parents=True,exist_ok=True)
+897162	def check(browser,name,width,height):
+897163	    with browser.new_context(viewport={'width':width,'height':height},is_mobile=width<900,has_touch=width<900) as ctx:
+897164	        page.goto(site,wait_until='domcontentloaded',timeout=90000)
+897165	        page.wait_for_function(ready,timeout=120000)
+897166	        toggle=page.locator('#satnav-toggle')
+897167	        tray=page.locator('#gridatlas-mobile-tray')
+897168	        expect(toggle).to_be_visible(timeout=30000)
+897169	        expect(tray).to_be_visible(timeout=30000)
+897170	        page.wait_for_function("""() => {const a=document.querySelector('#satnav-toggle').getBoundingClientRect(),b=document.querySelector('#gridatlas-mobile-tray').getBoundingClientRect(),l=document.querySelector('#gridatlas-dash-toggle').getBoundingClientRect();return a.bottom<=b.top+1&&a.right>=innerWidth/2&&b.right>=innerWidth/2&&b.right<=innerWidth&&a.height>=44&&(b.bottom<=l.top+1||b.top>=l.bottom-1||b.right<=l.left||b.left>=l.right)}""",timeout=20000)
+897171	        page.evaluate("""() => {const m=window.__GRIDATLAS_V9_MAP__;m.jumpTo({center:[0.1,51.5],zoom:12});const box=document.querySelector('#scada-ui-container input[data-layer-id="ukpn_secondary"]');if(!box.checked)box.click()}""")
+897172	        page.wait_for_function("""() => window.__GRIDATLAS_V9_MAP__.getSource('src-ukpn_secondary')?.serialize().data?.features?.length===54558""",timeout=120000)
+897173	        page.evaluate("""() => {const m=window.__GRIDATLAS_V9_MAP__;const f=m.getSource('src-ukpn_secondary').serialize().data.features.find(f=>Math.abs(f.geometry.coordinates[0])<0.3&&Math.abs(f.geometry.coordinates[1]-51.5)<0.1);m.jumpTo({center:f.geometry.coordinates,zoom:13})}""")
+897174	        hit=page.wait_for_function("""() => {const m=window.__GRIDATLAS_V9_MAP__,c=m.getCanvas(),r=c.getBoundingClientRect();for(const f of m.queryRenderedFeatures({layers:['l-ukpn_secondary']})){const p=m.project(f.geometry.coordinates),x=p.x+r.left,y=p.y+r.top;if(document.elementFromPoint(x,y)!==c)continue;if(m.queryRenderedFeatures(p,{layers:['l-ukpn_secondary']})[0]?.properties?.name!==f.properties.name)continue;return {x,y,site:f.properties.name}}return false}""",timeout=60000).json_value()
+897175	        page.mouse.click(hit['x'],hit['y'])
+897176	        card=page.locator('[data-ukpn-detail][data-site]')
+897177	        expect(card).to_have_attribute('data-site',hit['site'],timeout=20000)
+897178	        card.get_by_role('button',name='Ventus Grid Engine',exact=True).click()
+897179	        page.wait_for_function("""() => {const e=window.__GRIDATLAS_NEON_LINKS__,m=window.__GRIDATLAS_V9_MAP__,lines=m.getSource('gridatlas-neon-links')?.serialize().data?.features,nodes=m.getSource('gridatlas-neon-nodes')?.serialize().data?.features;return e.last_selection?.direction==='from-secondary'&&lines?.length>0&&nodes?.length===lines.length&&m.getLayer('l-neon-core')&&m.getLayoutProperty('l-neon-core','visibility')!=='none'}""",timeout=90000)
+897180	        geometry=page.evaluate("""() => {const m=window.__GRIDATLAS_V9_MAP__,e=window.__GRIDATLAS_NEON_LINKS__,lines=m.getSource('gridatlas-neon-links').serialize().data.features,nodes=m.getSource('gridatlas-neon-nodes').serialize().data.features;return {name:e.last_selection.name,lines,nodes}}""")
+897181	        assert geometry['name']==hit['site']
+897182	        assert 1<=len(geometry['lines'])<=5
+897183	        assert all(f['geometry']['type']=='LineString' and len(f['geometry']['coordinates'])==2 and f['properties']['km']>0 for f in geometry['lines'])
+897184	        assert all(int(n['properties']['label'].split(' · ')[-1].split()[0])>=33 for n in geometry['nodes'])
+897185	        page.screenshot(path=str(out/f'{name}-{width}x{height}.png'))
+897186	        page.evaluate("window._closePopupKeepShape?.()")
+897187	        page.wait_for_function("""() => !window.__GRIDATLAS_NEON_LINKS__.links_drawn""",timeout=15000)
+897188	        print(f'{name} {width}x{height}: native secondary neon geometry and lower-right dock PASS',flush=True)
+897189	            b=getattr(p,name).launch(**opts)
+897190	                for w,h in [(393,852),(852,393),(1440,900)]:check(b,name,w,h)
+897191	            finally:b.close()
+897192	// G201-07: additive independent release verification; no writes or network.
+897193	function verifyManifest(m, read, expected) {
+897194	  const need=(ok,msg)=>{if(!ok)throw Error(msg)};
+897195	  const hash=/^[a-f0-9]{64}$/;
+897196	  need(m.schema==='gridatlas.current.v2' && m.architecture==='IMMUTABLE_SHELL_PLUS_HASHED_CARTRIDGES','schema/architecture');
+897197	  need(m.generation===expected.generation,'generation mismatch');
+897198	  need(m.composition_version===expected.version,'version mismatch');
+897199	  if(expected.sourceSha){
+897200	    need(m.source_revisions?.integration===expected.sourceSha,'integration source revision mismatch');
+897201	    need(m.owner_test_mode==='unified','not a unified owner-test composition');
+897202	    need(m.composition_id===`${m.generation}-gridatlas-${m.composition_version}`,'composition identity mismatch');
+897203	  need(Array.isArray(m.cartridges)&&Array.isArray(m.cartridge_order),'registry missing');
+897204	  const ids=m.cartridges.map(c=>c.id),order=m.cartridge_order;
+897205	  need(ids.length>0&&ids.every(id=>typeof id==='string'&&id.length>0),'invalid ID');
+897206	  need(new Set(ids).size===ids.length,'duplicate registry ID');
+897207	  need(new Set(order).size===order.length,'duplicate order ID');
+897208	  need(order.length===ids.length&&order.every(id=>ids.includes(id)),'registry/order mismatch');
+897209	  const seen=new Set(), replacements=new Set(),paths=new Set(), receipts=[];
+897210	  const check=(entry,kind)=>{
+897211	    need(typeof entry.path==='string'&&entry.path.length>0,kind+' path');
+897212	    need(hash.test(entry.sha256||''),kind+' hash declaration');
+897213	    need(Number.isSafeInteger(entry.bytes)&&entry.bytes>=0,kind+' byte declaration');
+897214	    const actual=read(entry.path,kind);
+897215	    need(actual.sha256===entry.sha256,kind+' SHA-256 mismatch');
+897216	    need(actual.bytes===entry.bytes,kind+' byte count mismatch');
+897217	    receipts.push({kind,path:entry.path,...actual});
+897218	  for(const id of order){
+897219	    const c=m.cartridges.find(e=>e.id===id);
+897220	    need(c.type==='script',id+' type');
+897221	    if(c.slot==='replace-script'){
+897222	      need(typeof c.replace_script==='string'&&expected.shellScripts.includes(c.replace_script),id+' missing shell replacement');
+897223	      need(!replacements.has(c.replace_script),id+' duplicate replacement');
+897224	      replacements.add(c.replace_script);
+897225	    }else need(c.slot==='after-cartridge'&&seen.has(c.after),id+' invalid anchor');
+897226	    need(!paths.has(c.path),id+' duplicate cartridge path');
+897227	    paths.add(c.path);check(c,'cartridge:'+id);seen.add(id);
+897228	  need(Array.isArray(m.runtime_dependency_pins),'runtime pins missing');
+897229	  const pinPaths=new Set();
+897230	  for(const pin of m.runtime_dependency_pins){
+897231	    need(!pinPaths.has(pin.path),'duplicate runtime pin');
+897232	    pinPaths.add(pin.path);check(pin,'runtime');
+897233	  for(const pin of expected.requiredPins)need(pinPaths.has(pin),'missing inherited runtime pin '+pin);
+897234	  return receipts;
+897235	// Independent release gate. Run only from a complete Git checkout:
+897236	// node tools/satnav/verify-unified-release.mjs <generation> <source-commit>
+897237	// Source commit is the reviewed assembly input, not the self-referential packaging commit.
+897238	import {readFileSync,realpathSync} from 'node:fs';
+897239	import {resolve,relative,dirname,isAbsolute,sep} from 'node:path';
+897240	const root=realpathSync(fileURLToPath(new URL('../../',import.meta.url)));
+897241	const baseline='a31234b180c991509e81621dc12d67c051ac6a59';
+897242	const predecessor='202612012118';
+897243	if(!/^\d{12}$/.test(generation||'')||! /^[a-f0-9]{40}$/.test(sourceSha||''))throw Error('Usage: verify-unified-release.mjs <12-digit generation> <40-hex assembly source SHA>');
+897244	const digest=b=>({bytes:b.length,sha256:createHash('sha256').update(b).digest('hex')});
+897245	const git=(...args)=>execFileSync('git',args,{cwd:root,maxBuffer:32*1024*1024});
+897246	const blob=(rev,path)=>git('show',rev+':'+path);
+897247	const same=(a,b,label)=>{if(!a.equals(b))throw Error(label+' differs from pinned bytes')};
+897248	git('merge-base','--is-ancestor',baseline,sourceSha);
+897249	git('merge-base','--is-ancestor',sourceSha,'HEAD');
+897250	const route=resolve(root,'atlas/v',generation);
+897251	function local(base,path){
+897252	  if(typeof path!=='string'||!path||isAbsolute(path)||/[\\\\?#:%]/.test(path))throw Error('Unsafe local path '+path);
+897253	  const p=realpathSync(resolve(base,path)), rel=relative(root,p);
+897254	  if(rel==='..'||rel.startsWith('..'+sep)||isAbsolute(rel))throw Error('Path escapes repository '+path);
+897255	  return {p,rel:rel.split(sep).join('/')};
+897256	const manifest=JSON.parse(readFileSync(resolve(route,'current.json'),'utf8'));
+897257	const old=JSON.parse(blob(baseline,'atlas/v/'+predecessor+'/current.json'));
+897258	const shell=local(route,manifest.shell.index);
+897259	const historicalShell=local(resolve(root,'atlas/v',predecessor),old.shell.index);
+897260	if(shell.rel!==historicalShell.rel||manifest.shell.release_id!==old.shell.release_id)throw Error('Unexpected shell identity');
+897261	if(local(route,manifest.shell.base).p!==dirname(shell.p))throw Error('Shell base/index mismatch');
+897262	const shellBytes=readFileSync(shell.p);
+897263	same(shellBytes,blob(baseline,shell.rel),'immutable shell');
+897264	const router=readFileSync(resolve(route,'index.html'));
+897265	same(router,blob(baseline,'atlas/v/'+predecessor+'/index.html'),'versioned router');
+897266	same(readFileSync(resolve(root,'atlas/current.json')),blob(baseline,'atlas/current.json'),'production pointer');
+897267	const shellScripts=[...shellBytes.toString('utf8').matchAll(/<script\b[^>]*\bsrc=["']([^"']+)["'][^>]*>/gi)].map(m=>m[1].split('/').pop());
+897268	const receipts=verifyManifest(manifest,(path,kind)=>{
+897269	  const f=local(kind==='runtime'?root:route,path);
+897270	  const bytes=readFileSync(f.p);
+897271	  same(bytes,blob(sourceSha,f.rel),kind+' assembly source');
+897272	  return digest(bytes);
+897273	},{generation,version:'v9.201',sourceSha,shellScripts,requiredPins:old.runtime_dependency_pins.map(p=>p.path)});
+897274	const ledger=local(route,manifest.composition_manifest);
+897275	const record=JSON.parse(readFileSync(ledger.p,'utf8'));
+897276	for(const key of ['generation','composition_version','composition_id','owner_test_mode','source_revisions','cartridge_order','runtime_dependency_pins']){
+897277	  if(JSON.stringify(record[key])!==JSON.stringify(manifest[key]))throw Error('Composition ledger mismatch: '+key);
+897278	if(record.cartridges.length!==manifest.cartridges.length)throw Error('Ledger registry length');
+897279	for(const c of manifest.cartridges){
+897280	  const matches=record.cartridges.filter(e=>e.id===c.id);
+897281	  if(matches.length!==1)throw Error('Ledger identity '+c.id);
+897282	  const e=matches[0];
+897283	  if(e.sha256!==c.sha256||e.bytes!==c.bytes||e.slot!==c.slot||e.after!==c.after||e.replace_script!==c.replace_script||local(resolve(root,'atlas'),e.path).p!==local(route,c.path).p)throw Error('Ledger entry mismatch '+c.id);
+897284	console.log(JSON.stringify({status:'PASS',generation,sourceSha,head:git('rev-parse','HEAD').toString().trim(),shell:digest(shellBytes),router:digest(router),manifest:digest(readFileSync(resolve(route,'current.json'))),ledger:digest(readFileSync(ledger.p)),receipts},null,2));
+897285	import {createWaypointGuidance} from '../guidance/ordered-convergence-2km.mjs';
+897286	import {MAX_DIRECT_LEG_M,DIRECT_LEG_EPSILON_M} from '../guidance/convergence-2km.mjs';
+897309	    if (targets.length > 1) {
+897310	      const result = ordered.locate(fix,now);
+897311	      if (result.status === 'guiding' && (result.distanceM > MAX_DIRECT_LEG_M + DIRECT_LEG_EPSILON_M || result.deviationLimit === 'over-2-km')) return {...result,status:'over-limit'};
+897316	    if (!arrived && metrics.distanceM > MAX_DIRECT_LEG_M + DIRECT_LEG_EPSILON_M) {
+897317	      lastTimestamp = fix.timestampMs;
+897318	      return {status:'over-limit',distanceM:metrics.distanceM};
+897324	"""Real-source network twin: two builds, independent SQL and legacy comparison.
+897325	Outputs are temporary, not production publication.
+897328	ARCHIVE = 'https://raw.githubusercontent.com/Ventusltd/data-grid-gb/2502549fed826106c70865047a540a170dd68919/ukpn-secondary/ukpn-secondary-site-transformers.zip'
+897329	OLD = 'https://raw.githubusercontent.com/Ventusltd/data-gridatlas/8bf88da9e210ce9f61dc0398869d3369f3fa2445/202608291237-data-gridatlas/data/partitions/grid_11kv_ukpn.parquet'
+897330	def acquire(url, dest, size, sha):
+897331	    start=time.monotonic()
+897332	    with urllib.request.urlopen(url,timeout=60) as response:
+897333	        data=response.read(size+1)
+897334	    if len(data)!=size or hashlib.sha256(data).hexdigest()!=sha:
+897335	        raise ValueError('Pinned input size or hash mismatch')
+897336	    dest.write_bytes(data)
+897337	    return round(time.monotonic()-start,3)
+897338	    parser=argparse.ArgumentParser()
+897339	    parser.add_argument('--work',type=Path,required=True)
+897340	    work=parser.parse_args().work.resolve()
+897341	    work.mkdir(parents=True,exist_ok=True)
+897342	    archive=work/'source.zip'
+897343	    old=work/'historical.parquet'
+897344	    download_seconds=acquire(ARCHIVE,archive,2068796,'c75933d86f4872a5f54712c0a945c283bb9038323a2ae9567df51ba3ce1b75c5')
+897345	    acquire(OLD,old,1738387,'dc6af1cce4c78a211c634ceb6928d9179e2a787e1e43714b6528ac1987b79fef')
+897346	    compiler=Path(__file__).with_name('import_ukpn.py')
+897347	    builds=[]
+897348	    timings=[]
+897349	    for name in ('build-a','build-b'):
+897350	        out=work/name
+897351	        start=time.monotonic()
+897352	        subprocess.run([sys.executable,str(compiler),str(archive),'--output',str(out)],check=True)
+897353	        timings.append(round(time.monotonic()-start,3))
+897354	        builds.append(out)
+897355	    files=sorted(p.name for p in builds[0].iterdir())
+897356	    assert files==sorted(p.name for p in builds[1].iterdir())
+897357	    for name in files:
+897358	        assert (builds[0]/name).read_bytes()==(builds[1]/name).read_bytes(), name
+897359	    db=duckdb.connect()
+897360	    for table,file in [('tx',builds[0]/'ukpn_transformers.parquet'),('sites',builds[0]/'ukpn_sites.parquet'),('legacy',old)]:
+897361	        db.execute("CREATE TABLE "+table+" AS SELECT * FROM read_parquet(?)",[str(file)])
+897362	    assert db.execute('SELECT count(*),count(DISTINCT transformer_id),count(DISTINCT site_id),count(longitude) FROM tx').fetchone()==(74719,74712,56309,56685)
+897363	    assert db.execute('SELECT count(*),count(longitude) FROM sites').fetchone()==(56309,54558)
+897364	    dup=db.execute("""SELECT count(*), coalesce(sum(n-1),0),
+897365	      count(*) FILTER (WHERE sites>1),count(*) FILTER (WHERE variants>1)
+897366	      FROM (SELECT transformer_id,count(*) n,count(DISTINCT site_id) sites,
+897367	       count(DISTINCT feature_json) variants FROM tx GROUP BY transformer_id HAVING count(*)>1)""").fetchone()
+897368	    assert dup[1]==7
+897369	    old_count=db.execute('SELECT count(*) FROM legacy').fetchone()[0]
+897370	    assert old_count==15126
+897371	    db.execute("""CREATE TABLE legacy_points AS SELECT
+897372	      feature_id, json_extract_string(properties_json,'$.name') AS name,
+897373	      json_extract_string(properties_json,'$.operator') AS operator,
+897374	      json_extract_string(properties_json,'$.voltage') AS voltage,
+897375	      try_cast(json_extract(geometry_json,'$.coordinates[0]') AS DOUBLE) AS lon,
+897376	      try_cast(json_extract(geometry_json,'$.coordinates[1]') AS DOUBLE) AS lat
+897377	      FROM legacy""")
+897378	    matches=db.execute("""SELECT count(*) FROM legacy_points l WHERE EXISTS
+897379	      (SELECT 1 FROM sites s WHERE round(l.lon,6)=round(s.longitude,6)
+897380	        AND round(l.lat,6)=round(s.latitude,6))""").fetchone()[0]
+897381	    id_matches=db.execute("""SELECT count(*) FROM legacy_points l WHERE EXISTS
+897382	      (SELECT 1 FROM sites s WHERE l.feature_id=s.site_id OR l.name=s.site_id)""").fetchone()[0]
+897383	    estimates=db.execute("""SELECT count(*) FILTER (WHERE lower(coalesce(operator,'')) LIKE '%est%'),
+897384	       count(*) FILTER (WHERE lower(coalesce(voltage,'')) LIKE '%est%'),
+897385	       count(*) FILTER (WHERE feature_id IS NULL) FROM legacy_points""").fetchone()
+897386	    receipt=dict(source_download_seconds=download_seconds, compiler_seconds=timings,
+897387	      deterministic_files=files, duplicate_identifier_groups=dup[0], excess_rows=int(dup[1]),
+897388	      duplicate_groups_crossing_sites=dup[2], duplicate_groups_with_distinct_records=dup[3],
+897389	      legacy_rows=old_count, legacy_coordinate_matches_6dp=matches, legacy_exact_identity_matches=id_matches,
+897390	      legacy_estimated_operator_rows=estimates[0],legacy_estimated_voltage_rows=estimates[1],
+897391	      legacy_missing_feature_id_rows=estimates[2],
+897392	      interpretation='Coordinate coincidence is not proof of identity. Historical partition remains quarantined.')
+897393	    (work/'audit.json').write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf-8')
+897394	    print('UKPN DATA AUDIT '+json.dumps(receipt,sort_keys=True))
+897395	const out=process.argv[process.argv.indexOf('--out')+1];
+897396	if(!process.argv.includes('--out')||!out)throw Error('usage: build.mjs --out PATH');
+897397	const source=fs.readFileSync(new URL('./src/202612010912-native-layer.js',import.meta.url));
+897398	new vm.Script(source.toString('utf8'));
+897399	fs.writeFileSync(out,source,{flag:'wx'});
+897400	"""Compile the pinned UKPN source into the existing GridAtlas Parquet contract.
+897401	Source rows are preserved; map points are grouped by exact secondary site FLOC.
+897402	Requires duckdb. Run in a working directory, not an immutable shell.
+897405	SHA = 'c75933d86f4872a5f54712c0a945c283bb9038323a2ae9567df51ba3ce1b75c5'
+897406	SOURCE = 'grid_ukpn_secondary'
+897407	def read_source(path):
+897408	    if hashlib.sha256(path.read_bytes()).hexdigest() != SHA:
+897409	        raise ValueError('source archive hash mismatch')
+897410	    with zipfile.ZipFile(path) as z:
+897411	        raw = json.loads(z.read('ukpn-secondary-site-transformers.geojson'))
+897412	    assert raw['type'] == 'FeatureCollection' and len(raw['features']) == 74719
+897413	    return raw['features']
+897414	def compile_sites(rows):
+897415	    sites = defaultdict(list)
+897417	    for f in rows:
+897419	        site, tx = p['secondarysitefunctionallocation'], p['transformerfunctionallocation']
+897420	        assert site and tx and p['dno'] in ('EPN','SPN','LPN')
+897421	        ids.add(tx)
+897422	        sites[site].append(f)
+897423	    assert len(sites) == 56309 and len(ids) == 74712
+897424	    mapped = []
+897425	    points = 0
+897426	    for site, group in sorted(sites.items()):
+897427	        coords = set()
+897428	        dnos = {f['properties']['dno'] for f in group}
+897429	        assert len(dnos) == 1
+897430	        for f in group:
+897431	            g = f['geometry']
+897432	            if g is None:
+897434	            c = g['coordinates']
+897435	            assert g['type'] == 'Point' and len(c) == 2 and all(math.isfinite(x) for x in c)
+897436	            assert -11 <= c[0] <= 3 and 49.5 <= c[1] <= 61.5
+897437	            coords.add(tuple(c))
+897439	        assert len(coords) <= 1
+897440	        if not coords:
+897442	        voltage = sorted({f['properties']['primarywinding'] for f in group
+897443	                          if isinstance(f['properties']['primarywinding'], (int,float))
+897444	                          and f['properties']['primarywinding'] > 0})
+897445	        p = dict(name=site, type='Secondary substation (transformer register)',
+897446	                 operator='UK Power Networks ('+next(iter(dnos))+')',
+897447	                 voltage=', '.join(f'{v:g} kV primary' for v in voltage),
+897448	                 transformer_count=len({f['properties']['transformerfunctionallocation'] for f in group}),
+897449	                 source='UK Power Networks secondary site transformers',asset_class='secondary_substation')
+897450	        mapped.append(dict(type='Feature',id=site,geometry=dict(type='Point',coordinates=list(next(iter(coords)))),properties=p))
+897451	    assert len(mapped) == 54558 and points == 56685
+897452	    return mapped
+897454	    p.add_argument('archive',type=Path)
+897455	    p.add_argument('--output',type=Path,required=True)
+897457	    rows = read_source(a.archive)
+897458	    mapped = compile_sites(rows)
+897459	    a.output.mkdir(parents=True,exist_ok=True)
+897460	    j=lambda x: json.dumps(x,ensure_ascii=True,separators=(',',':'))
+897461	    geo = a.output/'grid_ukpn_secondary.geojson'
+897462	    geo.write_text(j(dict(type='FeatureCollection',features=mapped))+'\n',encoding='utf-8')
+897463	    db.execute("SET threads=1")
+897464	    db.execute("""CREATE TABLE layer AS SELECT
+897465	      unnest(?::VARCHAR[]) AS source_id, unnest(?::BIGINT[]) AS feature_index,
+897466	      unnest(?::VARCHAR[]) AS feature_id, unnest(?::VARCHAR[]) AS geometry_json,
+897467	      unnest(?::VARCHAR[]) AS properties_json""", [
+897468	        [SOURCE]*len(mapped), list(range(len(mapped))), [f['id'] for f in mapped],
+897469	        [j(f['geometry']) for f in mapped], [j(f['properties']) for f in mapped]])
+897470	    def export(query, name):
+897471	        target=a.output/name
+897472	        escaped=str(target).replace("'","''")
+897473	        db.execute(f"COPY ({query}) TO '{escaped}' (FORMAT PARQUET, COMPRESSION ZSTD)")
+897475	    out=export('SELECT * FROM layer ORDER BY feature_index','grid_ukpn_secondary.parquet')
+897476	    assert db.execute('SELECT count(*),count(distinct feature_id) FROM layer').fetchone()==(54558,54558)
+897477	    props=[f['properties'] for f in rows]
+897478	    db.execute("""CREATE TABLE transformers AS SELECT
+897479	      unnest(?::BIGINT[]) AS source_row, unnest(?::VARCHAR[]) AS feature_json,
+897480	      unnest(?::VARCHAR[]) AS site_id, unnest(?::VARCHAR[]) AS transformer_id,
+897481	      unnest(?::VARCHAR[]) AS dno, unnest(?::DOUBLE[]) AS longitude,
+897482	      unnest(?::DOUBLE[]) AS latitude""", [
+897483	        list(range(len(rows))), [j(f) for f in rows],
+897484	        [p['secondarysitefunctionallocation'] for p in props],
+897485	        [p['transformerfunctionallocation'] for p in props], [p['dno'] for p in props],
+897486	        [f['geometry']['coordinates'][0] if f['geometry'] is not None else None for f in rows],
+897487	        [f['geometry']['coordinates'][1] if f['geometry'] is not None else None for f in rows]])
+897488	    rawout=export('SELECT * FROM transformers ORDER BY source_row','ukpn_transformers.parquet')
+897489	    db.execute("""CREATE TABLE sites AS SELECT site_id, min(dno) AS dno,
+897490	       count(*) AS source_records, count(DISTINCT transformer_id) AS transformer_count,
+897491	       min(longitude) AS longitude, min(latitude) AS latitude
+897492	       FROM transformers GROUP BY site_id""")
+897493	    sitesout=export('SELECT * FROM sites ORDER BY site_id','ukpn_sites.parquet')
+897494	    counts=db.execute("""SELECT count(*), count(DISTINCT transformer_id),
+897495	       count(DISTINCT site_id), count(longitude) FROM transformers""").fetchone()
+897496	    site_counts=db.execute('SELECT count(*), count(longitude) FROM sites').fetchone()
+897497	    assert counts==(74719,74712,56309,56685)
+897498	    assert site_counts==(56309,54558)
+897499	    assert db.execute('SELECT count(*) FROM sites WHERE longitude IS NULL AND latitude IS NULL').fetchone()[0]==1751
+897500	    assert db.execute('SELECT count(*) FROM transformers t ANTI JOIN sites s USING (site_id)').fetchone()[0]==0
+897501	    manifest=dict(schema='gridatlas.ukpn-secondary.v1', source_sha256=SHA,
+897502	      source_revision='2502549fed826106c70865047a540a170dd68919',
+897503	      source_url='https://ukpowernetworks.opendatasoft.com/explore/assets/ukpn-secondary-site-transformers/',
+897504	      source_updated='2025-11-27', acquisition_date='2026-12-01',
+897505	      licence='CC BY 4.0', attribution='UK Power Networks, UK Power Networks Secondary Site Transformers, 27 November 2025',
+897506	      transformation='Source records retained in original order; exact FLOC group; no coordinate inference; deduplicate map sites, preserve null locations and raw attributes; installed ratings are not headroom.',
+897507	      duckdb_version=duckdb.__version__, source_rows=counts[0], distinct_transformers=counts[1],
+897508	      distinct_sites=counts[2], point_rows=counts[3], map_rows=site_counts[1],
+897509	      unplaced_sites=site_counts[0]-site_counts[1],
+897510	      artifacts=[dict(path=x.name,bytes=x.stat().st_size,sha256=hashlib.sha256(x.read_bytes()).hexdigest())
+897511	        for x in (geo,out,rawout,sitesout)])
+897512	    (a.output/'manifest.json').write_text(j(manifest)+'\n',encoding='utf-8')
+897513	    print(j(manifest))
+897514	// Rebuild and verify each cut cartridge and its preview manifest.
+897515	import {buildRegional} from './regional-interface.mjs';
+897516	import {buildSecondaryVicinity} from '../satnav/guidance/secondary-vicinity.mjs';
+897517	export function prove(g,id) {
+897518	  const m=JSON.parse(fs.readFileSync('atlas/manifests/'+g+'-composition.json','utf8'));
+897519	  const p=JSON.parse(fs.readFileSync('atlas/v/'+g+'/current.json','utf8'));
+897520	  const copy={...m};for(const k of ['parent_generation','version','cut_at_utc','note','acceptance','candidate_status'])delete copy[k];
+897521	  assert.deepEqual(p,JSON.parse(JSON.stringify(copy,null,1).replace(/": "(\.\/|\.\.\/)/g,'": "../../')));
+897522	  assert.equal(m.previous_generation,'202611222343');
+897523	  assert.equal(new Set(m.cartridge_order).size,m.cartridges.length);
+897524	  for(const c of m.cartridges){const b=fs.readFileSync('atlas/'+c.path.slice(2));assert.equal(sha(b),c.sha256,c.id);assert.equal(b.length,c.bytes,c.id);}
+897525	  for(const d of m.runtime_dependency_pins||[]){const b=fs.readFileSync(d.path);assert.equal(sha(b),d.sha256,d.path);assert.equal(b.length,d.bytes);}
+897526	  const entry=m.cartridges.find(c=>c.id===id);assert.equal(entry.generation,g);
+897527	  let expected;
+897528	  if(['substation-intelligence','ukpn-secondary-substations','ukpn-secondary-card'].includes(id)){const b=buildRegional();expected=b[{'substation-intelligence':'engine','ukpn-secondary-substations':'data','ukpn-secondary-card':'card'}[id]];}
+897529	  if(['uk-offtakers-overlay','vicinity-focus'].includes(id)){const b=buildSecondaryVicinity();expected=b[id==='uk-offtakers-overlay'?'engine':'focus'];}
+897530	  if(expected!==undefined)assert.equal(fs.readFileSync('atlas/'+entry.path.slice(2),'utf8'),expected);
+897531	  console.log('PASS '+g+' '+id+' exact source, manifest and cartridge hashes');
+897532	// Source-only candidate; immutable V9.198 inputs remain unchanged.
+897533	// Generate replacement native engine plus separate data/card modules.
+897535	function replaceOnce(s, a, b) {
+897536	  if (!s.includes(a) || s.indexOf(a) !== s.lastIndexOf(a)) throw Error("Expected one source anchor: " + a.slice(0,100));
+897537	  return s.replace(a,b);
+897538	export function patchNativeEngine(s) {
+897539	  s=replaceOnce(s,"    function handleLayerToggle(layerId, isVisible) {",`    // Interface-owned acquisition policy. Native controls remain the sole selection owner.
+897540	        }`);
+897541	  s=replaceOnce(s,"if (isVisible && layerId !== '400') hydrateLayer(layerId);","if (isVisible && layerId !== '400' && regionalEligible(layerId)) hydrateLayer(layerId);");
+897542	  s=replaceOnce(s,"if (!state || state.loaded || state.loading) return;","if (!state || state.loaded || state.loading || !regionalEligible(layerId)) return;");
+897543	  s=replaceOnce(s,"                let features = await fetchAndParseGeoJSON(layerConfig.url);",`                // Selection and zoom can change while waiting for a shared queue slot.
+897544	                let features = await fetchAndParseGeoJSON(layerConfig.url);`);
+897545	  s=replaceOnce(s,"    map.on('load', () => {\n        buildDOM();",`    map.on('zoomend', () => {
+897546	        buildDOM();`);
+897547	  // The historical menu inventory deliberately fails closed. Register precisely
+897548	  // the one authorised additional layer; preserve all six menus and uniqueness.
+897549	  s=replaceOnce(s,"var EXPECTED_ENGINE_LAYERS = 60;","var EXPECTED_ENGINE_LAYERS = 61;");
+897550	  s=replaceOnce(s,"var EXPECTED_LAYER_CONTROLS = 63;","var EXPECTED_LAYER_CONTROLS = 64;");
+897551	  s=replaceOnce(s,"        && unique.size === EXPECTED_LAYER_CONTROLS","        && unique.has('engine:ukpn_secondary')\n        && unique.size === EXPECTED_LAYER_CONTROLS");
+897552	  s=replaceOnce(s,"menu not installed: expected 60 engine + 3 Pipeline News layer controls; found ","menu not installed: expected 61 engine + 3 Pipeline News layer controls; found ");
+897554	export function splitSecondaryAdapter(s) {
+897555	  s=replaceOnce(s,"radius:['interpolate',['linear'],['zoom'],14,3,18,8],url:ROUTE,minzoom:14,preload:false","radius:['interpolate',['linear'],['zoom'],7,1,9,1.5,12,2.5,14,4,16,6,18,8],url:ROUTE,minzoom:7,acquireMinZoom:7,preload:false");
+897556	  s=replaceOnce(s,"{...l,minzoom:13,preload:false,label:'11 kV (OSM - quarantined)'}","{...l,minzoom:7,acquireMinZoom:7,preload:false,label:'11 kV (OSM)',radius:['interpolate',['linear'],['zoom'],7,1,9,1.5,12,2.5,14,4,16,6,18,8]}");
+897557	  const start=s.indexOf("  // Gate native checkbox activation"), end=s.indexOf("  const previousFetch = W.fetch.bind(W);");
+897558	  const cardStart=s.indexOf("    function augmentPopup() {"), cardEnd=s.indexOf("    function bindMap() {",cardStart);
+897559	  if (!(start>=0 && start<cardStart && cardStart<cardEnd && cardEnd<end)) throw Error("Unexpected predecessor card boundaries");
+897560	  let popup=s.slice(cardStart,cardEnd);
+897561	  popup=replaceOnce(popup,"map.getZoom()<14 || !main()?.checked","map.getZoom()<7 || !visible()");
+897562	  popup=replaceOnce(popup,"map.getZoom()>=16 && main()?.checked","map.getZoom()>=16 && visible()");
+897563	  popup=replaceOnce(popup,"detailsFor(feature.id)","data.detailsFor(feature.id)");
+897564	  s=s.slice(0,start)+`  const originalInit = W.initVentusMap;
+897565	`+s.slice(end);
+897566	  s=replaceOnce(s,"    // Recheck at native queue acquisition, in case zoom or visibility changed while queued.\n    if (zoomGate && !zoomGate.canAcquire()) {zoomGate.defer();throw new DOMException('UKPN acquisition deferred until zoom 14','AbortError');}\n","");
+897567	  s=replaceOnce(s,"{normalize,unpack,extend,archive:ARCHIVE,sha256:SHA,source:SOURCE}","{normalize,unpack,extend,detailsFor,archive:ARCHIVE,sha256:SHA,source:SOURCE}");
+897568	  const card=`/* Interface-owned selected asset card. No menu mutation. */
+897569	${popup}
+897571	  assertDataBoundary(s);
+897572	  return {data:s,card};
+897573	export function assertDataBoundary(source) {
+897574	  // Narrow diagnostic: not a sandbox or a substitute for browser tests.
+897575	  if (/\b(?:document|querySelector(?:All)?|stopImmediatePropagation|stopPropagation|addEventListener|dispatchEvent)\b|\.\s*(?:checked|disabled|style|innerHTML|appendChild|replaceChildren)\b/.test(source)) throw Error("Data adapter contains protected DOM/control operations");
+897576	// Derive from the exact assembled engine selected by V9.197 and V9.198,
+897577	// not the older immutable shell script. Otherwise the regional replacement
+897578	// silently removes the substation intelligence and all carried modules.
+897579	export function readPinnedEngine(){
+897580	  const atlas=new URL('../../atlas/',import.meta.url);
+897581	  const manifest=JSON.parse(fs.readFileSync(new URL('manifests/202612010912-composition.json',atlas),'utf8'));
+897582	  const entry=manifest.cartridges.find(c=>c.id==='substation-intelligence');
+897583	  if(entry?.path!=='./cartridges/202609062358-substation-intelligence-v9-63.js' || entry.sha256!=='d94b0de50deddac77643325b10fbe490ce44b8c406dbc6c67e6e7cadbdaa8ec6' || entry.replace_script!=='ventus-corev8engine.js') throw Error('Unexpected V9.198 engine pin');
+897584	  const bytes=fs.readFileSync(new URL(entry.path,atlas));
+897585	  if(createHash('sha256').update(bytes).digest('hex')!==entry.sha256) throw Error('Predecessor engine integrity mismatch');
+897586	  return bytes.toString('utf8');
+897587	export function buildRegional(){
+897588	  const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');
+897589	  const engine=patchNativeEngine(readPinnedEngine());
+897590	  const {data,card}=splitSecondaryAdapter(read('./src/202612010912-native-layer.js'));
+897591	  for(const source of [engine,data,card])new vm.Script(source);
+897592	  return {engine,data,card};
+897593	if(process.argv[1] && import.meta.url===pathToFileURL(path.resolve(process.argv[1])).href){
+897594	  const dir=process.argv[2];if(!dir)throw Error('usage: node tools/secondary/regional-interface.mjs OUTPUT_DIRECTORY');
+897595	  const built=buildRegional();fs.mkdirSync(dir,{recursive:true});
+897596	  for(const [name,source] of Object.entries(built))fs.writeFileSync(path.join(dir,name+'.js'),source,{flag:'wx'});
+897598	import {buildRegional,assertDataBoundary,patchNativeEngine,readPinnedEngine} from './regional-interface.mjs';
+897599	const {engine,data,card}=buildRegional();
+897600	test('historical menu interference is rejected; new adapter is DOM-free',()=>{
+897601	  assert.throws(()=>assertDataBoundary(fs.readFileSync(new URL('./src/202612010912-native-layer.js',import.meta.url),'utf8')));
+897602	  assert.doesNotThrow(()=>assertDataBoundary(data));
+897603	  assert.doesNotMatch(card,/stopImmediatePropagation|dispatchEvent|\.checked\s*=|\.disabled\s*=/);
+897604	test('native registration preserves unrelated rows, both opt-in at zoom 7',()=>{
+897605	  const W={fetch(){},initVentusMap:o=>o};
+897606	  vm.runInNewContext(data,{window:W});
+897607	  const unrelated={id:'400',label:'400 kV'};
+897608	  const old={id:'11kv',label:'11kV (UKPN)',color:'#ff00ff',url:'historical.geojson'};
+897609	  const original={config:[{group:'Grid',layers:[unrelated,old]}]};
+897610	  const result=W.initVentusMap(original);
+897611	  const [a,b,c]=result.config[0].layers;
+897612	  assert.equal(a,unrelated);assert.equal(original.config[0].layers.length,2);
+897613	  assert.equal(b.url,old.url);assert.equal(b.color,old.color);
+897614	  assert.equal(c.id,'ukpn_secondary');assert.notEqual(c.color,b.color);
+897615	  for(const l of [b,c]){assert.equal(l.minzoom,7);assert.equal(l.acquireMinZoom,7);assert.equal(l.preload,false);}
+897616	  assert.equal(W.initVentusMap(result),result);
+897617	test('engine patch refuses unrecognised baseline',()=>assert.throws(()=>patchNativeEngine('invalid')));
+897618	test('regional engine preserves the exact assembled production predecessor outside the acquisition section',()=>{
+897619	  const predecessor=readPinnedEngine();
+897620	  const start='    function handleLayerToggle(layerId, isVisible) {';
+897621	  const end="    map.on('load', () => {\n        buildDOM();";
+897622	  assert.ok(predecessor.includes('substation-intelligence-v9-63'));
+897623	  assert.ok(predecessor.includes('202609031958-menu-bar.js'));
+897624	  assert.ok(predecessor.includes('202609051624-teleprint-controls.js'));
+897625	  const before=predecessor.indexOf(start), after=predecessor.indexOf(end);
+897626	  assert.ok(before>=0&&after>before);
+897627	  assert.ok(engine.startsWith(predecessor.slice(0,before)));
+897628	  // Only the explicit inventory contract may change after the acquisition section.
+897629	  const restored=engine.replace('var EXPECTED_ENGINE_LAYERS = 61;','var EXPECTED_ENGINE_LAYERS = 60;')
+897630	    .replace('var EXPECTED_LAYER_CONTROLS = 64;','var EXPECTED_LAYER_CONTROLS = 63;')
+897631	    .replace("        && unique.has('engine:ukpn_secondary')\n",'')
+897632	    .replace('menu not installed: expected 61 engine + 3 Pipeline News layer controls; found ','menu not installed: expected 60 engine + 3 Pipeline News layer controls; found ');
+897633	  assert.ok(restored.endsWith(predecessor.slice(after)));
+897634	  assert.match(engine,/var EXPECTED_ENGINE_LAYERS = 61;/);
+897635	  assert.match(engine,/var EXPECTED_LAYER_CONTROLS = 64;/);
+897636	  assert.match(engine,/unique\.has\('engine:ukpn_secondary'\)/);
+897637	  assert.equal(engine,patchNativeEngine(predecessor));
+897638	function harness(){
+897639	  let zoom=6.99,requests=[],queue=[],visibility=new Map(),events=new Map();
+897640	  const cfg=new Map([['11kv',{url:'old',acquireMinZoom:7}],['ukpn_secondary',{url:'new',acquireMinZoom:7}],['solar',{url:'solar'}]]);
+897641	  const states=Object.fromEntries([...cfg.keys()].map(id=>[id,{loaded:false,loading:false}]));
+897642	  const map={getZoom:()=>zoom,getLayer:id=>id.endsWith('-glow')?null:{},setLayoutProperty:(id,k,v)=>visibility.set(id,v),getSource:()=>({setData(){}}),on:(id,fn)=>events.set(id,fn)};
+897643	  const start=engine.indexOf('    const regionalSelected = new Set();');
+897644	  const end=engine.indexOf('    // ── Map Load',start);
+897645	  const zStart=engine.indexOf("    map.on('zoomend', () => {",end);
+897646	  const zEnd=engine.indexOf("    map.on('load', () => {",zStart);
+897647	  assert.ok(start>=0&&end>start&&zStart>end&&zEnd>zStart);
+897648	  const context={map,layerConfigById:cfg,RUNTIME_STATE:states,statusMode:false,_visibleInteractiveIds:[],_visibleHoverIds:[],REPD_IDS:[],TRANSIT_IDS:[],TRANSIT_SOURCE_MAP:{},updateUIState(){},console,networkQueue:{add:fn=>new Promise((resolve,reject)=>queue.push(()=>fn().then(resolve,reject)))},fetchAndParseGeoJSON:async url=>{requests.push(url);return [{properties:{}}]}};
+897649	  const control=vm.runInNewContext(engine.slice(start,end)+engine.slice(zStart,zEnd)+';({toggle:handleLayerToggle})',context);
+897650	  return {requests,states,visibility,toggle:control.toggle,zoom(v){zoom=v;events.get('zoomend')();},async drain(){while(queue.length)await queue.shift()();}};
+897651	test('independent selection below zoom 7, simultaneous load, cache across zoom',async()=>{
+897652	  const h=harness();h.toggle('11kv',true);h.toggle('ukpn_secondary',true);await h.drain();
+897653	  assert.deepEqual(h.requests,[]);h.zoom(7);await h.drain();
+897654	  assert.deepEqual(h.requests,['old','new']);h.zoom(6.99);h.zoom(7);await h.drain();
+897655	  assert.deepEqual(h.requests,['old','new']);h.toggle('11kv',false);
+897656	  assert.equal(h.visibility.get('l-11kv'),'none');assert.equal(h.visibility.get('l-ukpn_secondary'),'visible');
+897657	test('deselection before threshold and queue-time eligibility changes',async()=>{
+897658	  const h=harness();h.toggle('11kv',true);h.toggle('11kv',false);h.zoom(7);await h.drain();
+897659	  assert.deepEqual(h.requests,[]);h.toggle('ukpn_secondary',true);h.zoom(6.99);await h.drain();
+897660	  assert.deepEqual(h.requests,[]);assert.equal(h.states.ukpn_secondary.loading,false);
+897661	  h.zoom(7);await h.drain();assert.deepEqual(h.requests,['new']);
+897662	test('unrelated native layers retain immediate acquisition',async()=>{
+897663	  const h=harness();h.toggle('solar',true);await h.drain();assert.deepEqual(h.requests,['solar']);
+897664	test('generated UKPN card defers detailed queries to zoom 16 and rejects stale selection results',async()=>{
+897665	  const makeElement=()=>({
+897666	    dataset:{},style:{},children:[],textContent:'',isConnected:true,
+897667	    appendChild(child){this.children.push(child);return child;},
+897668	    replaceChildren(){for(const child of this.children)child.isConnected=false;this.children=[];},
+897669	    setAttribute(){}
+897670	  const site=id=>({id,geometry:{coordinates:[0.1,51.5]},properties:{transformer_count:1}});
+897671	  const features=[site('A'),site('B')];
+897672	  const requests=[],events=new Map();
+897673	  let zoom=7,visible=true,closed=0;
+897674	  const makePopup=id=>{
+897675	    const node=makeElement();
+897676	    node.textContent='Secondary substation (transformer register)';
+897677	    const heading={textContent:id};
+897678	    node.querySelector=selector=>selector==='b'?heading:node.children.find(child=>child.dataset.ukpnDetail==='1');
+897679	  let popup=makePopup('A');
+897681	    getContainer:()=>({querySelector:()=>popup}),
+897682	    getZoom:()=>zoom,getLayer:()=>({}),
+897683	    getLayoutProperty:()=>visible?'visible':'none',
+897684	    getSource:()=>({serialize:()=>({data:{features}})}),
+897685	    on:(event,fn)=>events.set(event,fn)
+897686	  const W={
+897687	    document:{createElement:makeElement},__GRIDATLAS_V9_MAP__:map,
+897688	    __GRIDATLAS_MODULES__:{ukpnSecondary:{detailsFor(id){return new Promise(resolve=>requests.push({id,resolve}));}}},
+897689	    setTimeout:fn=>fn(),_closePopupKeepShape:()=>{closed++;}
+897690	  vm.runInNewContext(card,{window:W});
+897691	  const click=()=>events.get('click')();
+897692	  const changeZoom=value=>{zoom=value;events.get('zoomend')();};
+897693	  const getCard=()=>popup.querySelector('[data-ukpn-detail]');
+897694	  const flatten=node=>[node.textContent,...node.children.flatMap(flatten)].join(' ');
+897695	  click();
+897696	  assert.equal(getCard().dataset.site,'A');
+897697	  assert.equal(getCard().dataset.level,'summary');
+897698	  assert.equal(requests.length,0);
+897699	  changeZoom(15.99);assert.equal(requests.length,0);
+897700	  changeZoom(16);assert.equal(requests.length,1);
+897701	  const old=getCard(), oldDetails=old.children.find(child=>child.textContent.includes('Loading transformer'));
+897702	  old.isConnected=false;
+897703	  popup=makePopup('B');click();
+897704	  assert.deepEqual(requests.map(r=>r.id),['A','B']);
+897705	  requests[0].resolve([['A-TRANSFORMER',11,0.4,500,400]]);
+897706	  await Promise.resolve();await Promise.resolve();
+897707	  assert.doesNotMatch(flatten(oldDetails),/A-TRANSFORMER/);
+897708	  assert.doesNotMatch(flatten(getCard()),/A-TRANSFORMER/);
+897709	  requests[1].resolve([['B-TRANSFORMER',11,0.4,500,400]]);
+897710	  assert.match(flatten(getCard()),/B-TRANSFORMER/);
+897711	  changeZoom(15);assert.equal(getCard().dataset.level,'summary');
+897712	  assert.doesNotMatch(flatten(getCard()),/B-TRANSFORMER/);
+897713	  assert.equal(requests.length,2);
+897714	  visible=false;click();assert.equal(closed,1);
+897715	// Build a disposable, hashed browser candidate using the existing immutable v2 loader.
+897716	// No production or historical files are written. Not a release or promotion.
+897717	const route='atlas/v/regional-interface-ci';
+897718	const predecessor='atlas/v/202612010912';
+897719	assert.ok(!fs.existsSync(route),'refusing to overwrite candidate');
+897720	const current=JSON.parse(fs.readFileSync(predecessor+'/current.json','utf8'));
+897721	assert.equal(current.composition_version,'v9.198');
+897722	const liveBefore=fs.readFileSync('atlas/current.json');
+897723	const built=buildRegional();
+897724	  fs.copyFileSync(predecessor+'/index.html',route+'/index.html',fs.constants.COPYFILE_EXCL);
+897725	  const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
+897726	  const pin=(entry,filename,source)=>{
+897727	    const bytes=Buffer.from(source,'utf8');
+897728	    const next={...entry,path:'./'+filename,sha256:sha(bytes),bytes:bytes.length,generation};
+897729	    // Do not misrepresent the predecessor's parts ledger or proof as current.
+897730	    for(const key of ['assembled_from','contract','proof','byte_budget'])delete next[key];
+897731	  const native=current.cartridges.find(c=>c.id==='substation-intelligence');
+897732	  const secondary=current.cartridges.find(c=>c.id==='ukpn-secondary-substations');
+897733	  assert.ok(native && secondary && !current.cartridge_order.includes('ukpn-secondary-card'));
+897734	  current.cartridges=current.cartridges.map(c=>c===native?pin(c,'engine.js',built.engine):c===secondary?pin(c,'data.js',built.data):c);
+897735	  current.cartridges.push(pin({id:'ukpn-secondary-card',type:'script',slot:'after-cartridge',after:secondary.id},'card.js',built.card));
+897736	  current.cartridge_order.push('ukpn-secondary-card');
+897737	  current.previous_generation=current.generation;
+897738	  current.generation=generation;
+897739	  current.composition_id=generation+'-regional-interface-ci';
+897740	  current.composition_version='regional-interface-ci';
+897741	  delete current.composition_manifest;
+897742	  for(const c of current.cartridges){
+897743	    assert.equal(sha(fs.readFileSync(path.resolve(route,c.path))),c.sha256,c.id);
+897744	  fs.writeFileSync(route+'/current.json',JSON.stringify(current,null,1)+'\n',{flag:'wx'});
+897745	  assert.deepEqual(fs.readFileSync('atlas/current.json'),liveBefore);
+897746	  console.log('REGIONAL CI COMPOSITION '+JSON.stringify({generation,route,components:current.cartridges.map(({id,sha256,bytes})=>({id,sha256,bytes})),productionUnchanged:true}));
+897747	} catch(error){fs.rmSync(route,{recursive:true,force:true});throw error;}
+897956	  } else if (c.id === 'ukpn-secondary-substations' && G === '202612010912') {
+897957	    const tree=path.join(work,'ukpn-secondary-source');
+897958	    for(const rel of ['tools/secondary/build.mjs','tools/secondary/src/202612010912-native-layer.js']){
+897959	    const r=run(['node',path.join(tree,'tools/secondary/build.mjs'),'--out',out]);
+897960	    if(r.code!==0||!fs.existsSync(out)){R.fail(name,'UKPN source rebuild failed: '+(r.stderr||r.stdout).trim().slice(0,200));continue;}
+897961	    if(sha256(fs.readFileSync(out))!==c.sha256)R.fail(name+' pin','UKPN rebuilt SHA differs');
+897975	if (!manifest && G === '202612010912' && NETWORK && !R.failed().length) {
+897976	  const a=run([PYTHON,abs('tools/secondary/audit_ukpn.py'),'--work',path.join(work,'ukpn-data')]);
+897977	  console.log(a.stdout);
+897978	  if(a.code!==0) R.fail('UKPN real-source DuckDB audit',a.stderr.trim().slice(-1200));
+897979	  else R.pass('UKPN real-source DuckDB audit','two source builds and historical partition comparison executed; outputs are temporary, not published');
 ```
