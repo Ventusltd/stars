@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T11:18:01.211Z",
+ "generated_utc": "2026-12-03T13:49:54.480Z",
  "note": "Probability is evidence, not chance: composition tests where they exist, otherwise how often two blocks already live in the same app folder. Untested means untested.",
  "apps": [
   {
@@ -37,6 +37,7 @@
     "Dc",
     "Dt",
     "Io",
+    "Pn",
     "Pp",
     "Pr",
     "R",
@@ -150,30 +151,30 @@
    "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Ps"
   },
   {
-   "folder": "globalgrid2050/pipelinenews_intelligence/{stamp}/assets",
-   "title": "Pipelinenews intelligence",
-   "repo": "Ventusltd/globalgrid2050",
+   "folder": "data-gridatlas/compiler",
+   "title": "Compiler",
+   "repo": "Ventusltd/data-gridatlas",
    "blocks": [
+    "Dc",
     "Dt",
-    "Gp",
     "Pn",
-    "Wf"
+    "Pr"
    ],
-   "live": "https://globalgrid2050.com/pipelinenews_intelligence/202609050309/assets/",
-   "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/pipelinenews_intelligence/202609050309/assets"
+   "live": "https://ventusltd.github.io/data-gridatlas/compiler/",
+   "gh": "https://github.com/Ventusltd/data-gridatlas/tree/main/compiler"
   },
   {
-   "folder": "globalgrid2050/testcode/{stamp}/pipeline/assets",
-   "title": "Globalgrid2050",
-   "repo": "Ventusltd/globalgrid2050",
+   "folder": "data-grid-gb/chatgpt",
+   "title": "Chatgpt",
+   "repo": "Ventusltd/data-grid-gb",
    "blocks": [
+    "Dc",
     "Dt",
-    "Gp",
     "Pn",
-    "Wf"
+    "Pr"
    ],
-   "live": "https://globalgrid2050.com/testcode/202609060349/pipeline/assets/",
-   "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060349/pipeline/assets"
+   "live": "https://ventusltd.github.io/data-grid-gb/chatgpt/",
+   "gh": "https://github.com/Ventusltd/data-grid-gb/tree/main/chatgpt"
   },
   {
    "folder": "gridatlas/atlas/parts",
@@ -265,16 +266,16 @@
    "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Si"
   },
   {
-   "folder": "data-gridatlas/compiler",
-   "title": "Compiler",
+   "folder": "data-gridatlas/atman",
+   "title": "Atman",
    "repo": "Ventusltd/data-gridatlas",
    "blocks": [
-    "Dc",
     "Dt",
+    "Pn",
     "Pr"
    ],
-   "live": "https://ventusltd.github.io/data-gridatlas/compiler/",
-   "gh": "https://github.com/Ventusltd/data-gridatlas/tree/main/compiler"
+   "live": "https://ventusltd.github.io/data-gridatlas/atman/",
+   "gh": "https://github.com/Ventusltd/data-gridatlas/tree/main/atman"
   },
   {
    "folder": "gridatlas/compiler",
@@ -289,18 +290,6 @@
    "gh": "https://github.com/Ventusltd/gridatlas/tree/main/compiler"
   },
   {
-   "folder": "data-grid-gb/chatgpt",
-   "title": "Chatgpt",
-   "repo": "Ventusltd/data-grid-gb",
-   "blocks": [
-    "Dc",
-    "Dt",
-    "Pr"
-   ],
-   "live": "https://ventusltd.github.io/data-grid-gb/chatgpt/",
-   "gh": "https://github.com/Ventusltd/data-grid-gb/tree/main/chatgpt"
-  },
-  {
    "folder": "pipelinenews/atman",
    "title": "Atman",
    "repo": "Ventusltd/pipelinenews",
@@ -311,6 +300,18 @@
    ],
    "live": "https://ventusltd.github.io/pipelinenews/atman/",
    "gh": "https://github.com/Ventusltd/pipelinenews/tree/main/atman"
+  },
+  {
+   "folder": "globalgrid2050/testcode/{stamp}/pipeline/assets",
+   "title": "Globalgrid2050",
+   "repo": "Ventusltd/globalgrid2050",
+   "blocks": [
+    "Dt",
+    "Pn",
+    "Wf"
+   ],
+   "live": "https://globalgrid2050.com/testcode/202609060349/pipeline/assets/",
+   "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060349/pipeline/assets"
   },
   {
    "folder": "testcode/sandbox/tools",
@@ -393,15 +394,15 @@
    "gh": "https://github.com/Ventusltd/companies/tree/main/scripts"
   },
   {
-   "folder": "data-gridatlas/atman",
-   "title": "Atman",
-   "repo": "Ventusltd/data-gridatlas",
+   "folder": "pipelinenews/orchestration",
+   "title": "Orchestration",
+   "repo": "Ventusltd/pipelinenews",
    "blocks": [
     "Dt",
-    "Pr"
+    "Pn"
    ],
-   "live": "https://ventusltd.github.io/data-gridatlas/atman/",
-   "gh": "https://github.com/Ventusltd/data-gridatlas/tree/main/atman"
+   "live": "https://ventusltd.github.io/pipelinenews/orchestration/",
+   "gh": "https://github.com/Ventusltd/pipelinenews/tree/main/orchestration"
   },
   {
    "folder": "data-gb-electricity/derived",
@@ -426,15 +427,15 @@
    "gh": "https://github.com/Ventusltd/data-gb-electricity/tree/main/pipelines"
   },
   {
-   "folder": "globalgrid2050/uk_renewables_pipeline/{stamp}/scripts/data",
-   "title": "Uk renewables pipeline",
+   "folder": "globalgrid2050/uk_renewables_pipeline/{stamp}/tests",
+   "title": "Tests",
    "repo": "Ventusltd/globalgrid2050",
    "blocks": [
     "Pn",
     "Pr"
    ],
-   "live": "https://globalgrid2050.com/uk_renewables_pipeline/202611160020/scripts/data/",
-   "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/uk_renewables_pipeline/202611160020/scripts/data"
+   "live": "https://globalgrid2050.com/uk_renewables_pipeline/202611280922/tests/",
+   "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/uk_renewables_pipeline/202611280922/tests"
   },
   {
    "folder": "pipelinenews/tools/publication",
@@ -468,6 +469,17 @@
    ],
    "live": "https://ventusltd.github.io/pipelinenews/releases/202611132345-pipelinenews/assets/",
    "gh": "https://github.com/Ventusltd/pipelinenews/tree/main/releases/202611132345-pipelinenews/assets"
+  },
+  {
+   "folder": "globalgrid2050/pipelinenews_intelligence/{stamp}/assets",
+   "title": "Pipelinenews intelligence",
+   "repo": "Ventusltd/globalgrid2050",
+   "blocks": [
+    "Dt",
+    "Pn"
+   ],
+   "live": "https://globalgrid2050.com/pipelinenews_intelligence/202609050309/assets/",
+   "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/pipelinenews_intelligence/202609050309/assets"
   },
   {
    "folder": "youengineer-code-review/civilisation-atlas-v8",
@@ -558,6 +570,17 @@
    "gh": "https://github.com/Ventusltd/spiders/tree/main/tools"
   },
   {
+   "folder": "pipelinenews/index",
+   "title": "Index",
+   "repo": "Ventusltd/pipelinenews",
+   "blocks": [
+    "Dt",
+    "Pn"
+   ],
+   "live": "https://ventusltd.github.io/pipelinenews/index/",
+   "gh": "https://github.com/Ventusltd/pipelinenews/tree/main/index"
+  },
+  {
    "folder": "pipelinenews/discovery/javascript",
    "title": "Javascript",
    "repo": "Ventusltd/pipelinenews",
@@ -611,6 +634,28 @@
    ],
    "live": "https://ventusltd.github.io/spiders/species/genome-spider/",
    "gh": "https://github.com/Ventusltd/spiders/tree/main/species/genome-spider"
+  },
+  {
+   "folder": "ventus-grid-engine/sources/v9-extracts",
+   "title": "V9 extracts",
+   "repo": "Ventusltd/ventus-grid-engine",
+   "blocks": [
+    "Ss",
+    "Vn"
+   ],
+   "live": "https://ventusltd.github.io/ventus-grid-engine/sources/v9-extracts/",
+   "gh": "https://github.com/Ventusltd/ventus-grid-engine/tree/main/sources/v9-extracts"
+  },
+  {
+   "folder": "ventus-grid-engine/deeplink",
+   "title": "Deeplink",
+   "repo": "Ventusltd/ventus-grid-engine",
+   "blocks": [
+    "Dt",
+    "Ss"
+   ],
+   "live": "https://ventusltd.github.io/ventus-grid-engine/deeplink/",
+   "gh": "https://github.com/Ventusltd/ventus-grid-engine/tree/main/deeplink"
   },
   {
    "folder": "code-generator/apps/substation-finder/Vn",
@@ -776,9 +821,36 @@
      "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Ps"
     },
     {
-     "title": "Proofs",
-     "live": "https://ventusltd.github.io/gridatlas/tools/proofs/",
-     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/tools/proofs"
+     "title": "Compiler",
+     "live": "https://ventusltd.github.io/data-gridatlas/compiler/",
+     "gh": "https://github.com/Ventusltd/data-gridatlas/tree/main/compiler"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
+   "a": "Dt",
+   "b": "Pn",
+   "probability": 0.9,
+   "verdict": "seen together",
+   "basis": "already used together in 13 app folders, never composition-tested",
+   "together": 13,
+   "examples": [
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/scripts/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/scripts"
+    },
+    {
+     "title": "Compiler",
+     "live": "https://ventusltd.github.io/data-gridatlas/compiler/",
+     "gh": "https://github.com/Ventusltd/data-gridatlas/tree/main/compiler"
+    },
+    {
+     "title": "Chatgpt",
+     "live": "https://ventusltd.github.io/data-grid-gb/chatgpt/",
+     "gh": "https://github.com/Ventusltd/data-grid-gb/tree/main/chatgpt"
     }
    ],
    "tests": null,
@@ -798,14 +870,14 @@
      "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/scripts"
     },
     {
-     "title": "Dt",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Dt"
-    },
-    {
      "title": "Compiler",
      "live": "https://ventusltd.github.io/data-gridatlas/compiler/",
      "gh": "https://github.com/Ventusltd/data-gridatlas/tree/main/compiler"
+    },
+    {
+     "title": "Chatgpt",
+     "live": "https://ventusltd.github.io/data-grid-gb/chatgpt/",
+     "gh": "https://github.com/Ventusltd/data-grid-gb/tree/main/chatgpt"
     }
    ],
    "tests": null,
@@ -839,33 +911,6 @@
    "decay": null
   },
   {
-   "a": "Dt",
-   "b": "Pn",
-   "probability": 0.9,
-   "verdict": "seen together",
-   "basis": "already used together in 7 app folders, never composition-tested",
-   "together": 7,
-   "examples": [
-    {
-     "title": "Pipelinenews intelligence",
-     "live": "https://globalgrid2050.com/pipelinenews_intelligence/202609050309/assets/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/pipelinenews_intelligence/202609050309/assets"
-    },
-    {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609060349/pipeline/assets/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060349/pipeline/assets"
-    },
-    {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609160207/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609160207"
-    }
-   ],
-   "tests": null,
-   "decay": null
-  },
-  {
    "a": "Dc",
    "b": "Dt",
    "probability": 0.9,
@@ -879,14 +924,68 @@
      "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/scripts"
     },
     {
-     "title": "Dt",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Dt"
+     "title": "Compiler",
+     "live": "https://ventusltd.github.io/data-gridatlas/compiler/",
+     "gh": "https://github.com/Ventusltd/data-gridatlas/tree/main/compiler"
+    },
+    {
+     "title": "Chatgpt",
+     "live": "https://ventusltd.github.io/data-grid-gb/chatgpt/",
+     "gh": "https://github.com/Ventusltd/data-grid-gb/tree/main/chatgpt"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
+   "a": "Pn",
+   "b": "Pr",
+   "probability": 0.9,
+   "verdict": "seen together",
+   "basis": "already used together in 6 app folders, never composition-tested",
+   "together": 6,
+   "examples": [
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/scripts/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/scripts"
     },
     {
      "title": "Compiler",
      "live": "https://ventusltd.github.io/data-gridatlas/compiler/",
      "gh": "https://github.com/Ventusltd/data-gridatlas/tree/main/compiler"
+    },
+    {
+     "title": "Chatgpt",
+     "live": "https://ventusltd.github.io/data-grid-gb/chatgpt/",
+     "gh": "https://github.com/Ventusltd/data-grid-gb/tree/main/chatgpt"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
+   "a": "Dt",
+   "b": "Ss",
+   "probability": 0.9,
+   "verdict": "seen together",
+   "basis": "already used together in 6 app folders, never composition-tested",
+   "together": 6,
+   "examples": [
+    {
+     "title": "Testcode",
+     "live": null,
+     "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
+    },
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
+    },
+    {
+     "title": "Gridatlas",
+     "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
     }
    ],
    "tests": null,
@@ -976,33 +1075,6 @@
   {
    "a": "Dt",
    "b": "Sp",
-   "probability": 0.9,
-   "verdict": "seen together",
-   "basis": "already used together in 5 app folders, never composition-tested",
-   "together": 5,
-   "examples": [
-    {
-     "title": "Testcode",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
-    },
-    {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
-    },
-    {
-     "title": "Gridatlas",
-     "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
-     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
-    }
-   ],
-   "tests": null,
-   "decay": null
-  },
-  {
-   "a": "Dt",
-   "b": "Ss",
    "probability": 0.9,
    "verdict": "seen together",
    "basis": "already used together in 5 app folders, never composition-tested",
@@ -1568,6 +1640,33 @@
    "decay": null
   },
   {
+   "a": "Dc",
+   "b": "Pn",
+   "probability": 0.8,
+   "verdict": "seen together",
+   "basis": "already used together in 3 app folders, never composition-tested",
+   "together": 3,
+   "examples": [
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/scripts/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/scripts"
+    },
+    {
+     "title": "Compiler",
+     "live": "https://ventusltd.github.io/data-gridatlas/compiler/",
+     "gh": "https://github.com/Ventusltd/data-gridatlas/tree/main/compiler"
+    },
+    {
+     "title": "Chatgpt",
+     "live": "https://ventusltd.github.io/data-grid-gb/chatgpt/",
+     "gh": "https://github.com/Ventusltd/data-grid-gb/tree/main/chatgpt"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
    "a": "Pr",
    "b": "Ps",
    "probability": 0.8,
@@ -1820,6 +1919,28 @@
    "decay": null
   },
   {
+   "a": "Ss",
+   "b": "Vn",
+   "probability": 0.7,
+   "verdict": "seen together",
+   "basis": "already used together in 2 app folders, never composition-tested",
+   "together": 2,
+   "examples": [
+    {
+     "title": "Engine",
+     "live": "https://ventusltd.github.io/ventus-grid-engine/engine/",
+     "gh": "https://github.com/Ventusltd/ventus-grid-engine/tree/main/engine"
+    },
+    {
+     "title": "V9 extracts",
+     "live": "https://ventusltd.github.io/ventus-grid-engine/sources/v9-extracts/",
+     "gh": "https://github.com/Ventusltd/ventus-grid-engine/tree/main/sources/v9-extracts"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
    "a": "D",
    "b": "Dc",
    "probability": 0.7,
@@ -1843,6 +1964,28 @@
   },
   {
    "a": "D",
+   "b": "Pn",
+   "probability": 0.7,
+   "verdict": "seen together",
+   "basis": "already used together in 2 app folders, never composition-tested",
+   "together": 2,
+   "examples": [
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/scripts/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/scripts"
+    },
+    {
+     "title": "Uk renewables pipeline",
+     "live": "https://globalgrid2050.com/uk_renewables_pipeline/202611221243/scripts/plugins/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/uk_renewables_pipeline/202611221243/scripts/plugins"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
+   "a": "D",
    "b": "Pr",
    "probability": 0.7,
    "verdict": "seen together",
@@ -1858,116 +2001,6 @@
      "title": "Tests",
      "live": "https://globalgrid2050.com/automation/news/tests/",
      "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/automation/news/tests"
-    }
-   ],
-   "tests": null,
-   "decay": null
-  },
-  {
-   "a": "Dt",
-   "b": "Gp",
-   "probability": 0.7,
-   "verdict": "seen together",
-   "basis": "already used together in 2 app folders, never composition-tested",
-   "together": 2,
-   "examples": [
-    {
-     "title": "Pipelinenews intelligence",
-     "live": "https://globalgrid2050.com/pipelinenews_intelligence/202609050309/assets/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/pipelinenews_intelligence/202609050309/assets"
-    },
-    {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609060349/pipeline/assets/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060349/pipeline/assets"
-    }
-   ],
-   "tests": null,
-   "decay": null
-  },
-  {
-   "a": "Dt",
-   "b": "Wf",
-   "probability": 0.7,
-   "verdict": "seen together",
-   "basis": "already used together in 2 app folders, never composition-tested",
-   "together": 2,
-   "examples": [
-    {
-     "title": "Pipelinenews intelligence",
-     "live": "https://globalgrid2050.com/pipelinenews_intelligence/202609050309/assets/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/pipelinenews_intelligence/202609050309/assets"
-    },
-    {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609060349/pipeline/assets/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060349/pipeline/assets"
-    }
-   ],
-   "tests": null,
-   "decay": null
-  },
-  {
-   "a": "Gp",
-   "b": "Pn",
-   "probability": 0.7,
-   "verdict": "seen together",
-   "basis": "already used together in 2 app folders, never composition-tested",
-   "together": 2,
-   "examples": [
-    {
-     "title": "Pipelinenews intelligence",
-     "live": "https://globalgrid2050.com/pipelinenews_intelligence/202609050309/assets/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/pipelinenews_intelligence/202609050309/assets"
-    },
-    {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609060349/pipeline/assets/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060349/pipeline/assets"
-    }
-   ],
-   "tests": null,
-   "decay": null
-  },
-  {
-   "a": "Gp",
-   "b": "Wf",
-   "probability": 0.7,
-   "verdict": "seen together",
-   "basis": "already used together in 2 app folders, never composition-tested",
-   "together": 2,
-   "examples": [
-    {
-     "title": "Pipelinenews intelligence",
-     "live": "https://globalgrid2050.com/pipelinenews_intelligence/202609050309/assets/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/pipelinenews_intelligence/202609050309/assets"
-    },
-    {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609060349/pipeline/assets/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060349/pipeline/assets"
-    }
-   ],
-   "tests": null,
-   "decay": null
-  },
-  {
-   "a": "Pn",
-   "b": "Wf",
-   "probability": 0.7,
-   "verdict": "seen together",
-   "basis": "already used together in 2 app folders, never composition-tested",
-   "together": 2,
-   "examples": [
-    {
-     "title": "Pipelinenews intelligence",
-     "live": "https://globalgrid2050.com/pipelinenews_intelligence/202609050309/assets/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/pipelinenews_intelligence/202609050309/assets"
-    },
-    {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609060349/pipeline/assets/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060349/pipeline/assets"
     }
    ],
    "tests": null,
@@ -2056,28 +2089,6 @@
      "title": "Solar bess topology",
      "live": "https://globalgrid2050.com/solar-bess-topology/",
      "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/solar-bess-topology"
-    }
-   ],
-   "tests": null,
-   "decay": null
-  },
-  {
-   "a": "Pn",
-   "b": "Pr",
-   "probability": 0.7,
-   "verdict": "seen together",
-   "basis": "already used together in 2 app folders, never composition-tested",
-   "together": 2,
-   "examples": [
-    {
-     "title": "Uk renewables pipeline",
-     "live": "https://globalgrid2050.com/uk_renewables_pipeline/202611160020/scripts/data/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/uk_renewables_pipeline/202611160020/scripts/data"
-    },
-    {
-     "title": "Pipelinenews",
-     "live": "https://ventusltd.github.io/pipelinenews/cartridges/",
-     "gh": "https://github.com/Ventusltd/pipelinenews/tree/main/cartridges"
     }
    ],
    "tests": null,
@@ -4073,23 +4084,6 @@
    "decay": null
   },
   {
-   "a": "Ss",
-   "b": "Vn",
-   "probability": 0.6,
-   "verdict": "seen together",
-   "basis": "already used together in 1 app folder, never composition-tested",
-   "together": 1,
-   "examples": [
-    {
-     "title": "Engine",
-     "live": "https://ventusltd.github.io/ventus-grid-engine/engine/",
-     "gh": "https://github.com/Ventusltd/ventus-grid-engine/tree/main/engine"
-    }
-   ],
-   "tests": null,
-   "decay": null
-  },
-  {
    "a": "Vd",
    "b": "Vn",
    "probability": 0.6,
@@ -4142,6 +4136,23 @@
   },
   {
    "a": "A",
+   "b": "Pn",
+   "probability": 0.6,
+   "verdict": "seen together",
+   "basis": "already used together in 1 app folder, never composition-tested",
+   "together": 1,
+   "examples": [
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/scripts/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/scripts"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
+   "a": "A",
    "b": "Pr",
    "probability": 0.6,
    "verdict": "seen together",
@@ -4380,6 +4391,23 @@
   },
   {
    "a": "Io",
+   "b": "Pn",
+   "probability": 0.6,
+   "verdict": "seen together",
+   "basis": "already used together in 1 app folder, never composition-tested",
+   "together": 1,
+   "examples": [
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/scripts/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/scripts"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
+   "a": "Io",
    "b": "Pr",
    "probability": 0.6,
    "verdict": "seen together",
@@ -4397,6 +4425,74 @@
   },
   {
    "a": "Io",
+   "b": "Sb",
+   "probability": 0.6,
+   "verdict": "seen together",
+   "basis": "already used together in 1 app folder, never composition-tested",
+   "together": 1,
+   "examples": [
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/scripts/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/scripts"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
+   "a": "Pn",
+   "b": "Pp",
+   "probability": 0.6,
+   "verdict": "seen together",
+   "basis": "already used together in 1 app folder, never composition-tested",
+   "together": 1,
+   "examples": [
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/scripts/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/scripts"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
+   "a": "Pn",
+   "b": "R",
+   "probability": 0.6,
+   "verdict": "seen together",
+   "basis": "already used together in 1 app folder, never composition-tested",
+   "together": 1,
+   "examples": [
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/scripts/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/scripts"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
+   "a": "Pn",
+   "b": "Ra",
+   "probability": 0.6,
+   "verdict": "seen together",
+   "basis": "already used together in 1 app folder, never composition-tested",
+   "together": 1,
+   "examples": [
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/scripts/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/scripts"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
+   "a": "Pn",
    "b": "Sb",
    "probability": 0.6,
    "verdict": "seen together",
@@ -4685,6 +4781,40 @@
    "decay": null
   },
   {
+   "a": "Dt",
+   "b": "Wf",
+   "probability": 0.6,
+   "verdict": "seen together",
+   "basis": "already used together in 1 app folder, never composition-tested",
+   "together": 1,
+   "examples": [
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/testcode/202609060349/pipeline/assets/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060349/pipeline/assets"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
+   "a": "Pn",
+   "b": "Wf",
+   "probability": 0.6,
+   "verdict": "seen together",
+   "basis": "already used together in 1 app folder, never composition-tested",
+   "together": 1,
+   "examples": [
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/testcode/202609060349/pipeline/assets/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060349/pipeline/assets"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
    "a": "Pr",
    "b": "Si",
    "probability": 0.6,
@@ -4747,23 +4877,6 @@
      "title": "Vn",
      "live": null,
      "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Vn"
-    }
-   ],
-   "tests": null,
-   "decay": null
-  },
-  {
-   "a": "D",
-   "b": "Pn",
-   "probability": 0.6,
-   "verdict": "seen together",
-   "basis": "already used together in 1 app folder, never composition-tested",
-   "together": 1,
-   "examples": [
-    {
-     "title": "Uk renewables pipeline",
-     "live": "https://globalgrid2050.com/uk_renewables_pipeline/202611221243/scripts/plugins/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/uk_renewables_pipeline/202611221243/scripts/plugins"
     }
    ],
    "tests": null,

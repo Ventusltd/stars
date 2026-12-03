@@ -1,6 +1,6 @@
 # Every unique line of code — Ventusltd public repositories
 
-497,795 unique lines, numbered 1 to 897,979. Generated 2026-12-02T11:18:31.319Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
+499,270 unique lines, numbered 1 to 907,807. Generated 2026-12-03T13:50:23.801Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
 
 ```text
 1	function byId(id) { return document.getElementById(id); }
@@ -497798,4 +497798,1479 @@
 897977	  console.log(a.stdout);
 897978	  if(a.code!==0) R.fail('UKPN real-source DuckDB audit',a.stderr.trim().slice(-1200));
 897979	  else R.pass('UKPN real-source DuckDB audit','two source builds and historical partition comparison executed; outputs are temporary, not published');
+898049	<section id="highlights" class="highlights" aria-label="Featured apps"><div id="highlightCards" class="highlight-cards"><a class="highlight-card" data-entity-id="solar-design-studio" href="https://globalgrid2050.com/energy-transition-simulator/202609282123/overlay.html"><span class="highlight-label">Design</span><strong>Solar Design Studio</strong><span class="highlight-description">Walk, fly and design on real terrain</span></a><a class="highlight-card" data-entity-id="gridatlas" href="https://ventusltd.github.io/gridatlas/atlas/v/202612021205/"><span class="highlight-label">Explore</span><strong>GridAtlas</strong><span class="highlight-description">Explore the electricity network</span></a><a class="highlight-card" data-entity-id="electricity-market-intelligence" href="https://globalgrid2050.com/uk_energy_tracking_v6/"><span class="highlight-label">Markets</span><strong>Electricity Market Intelligence</strong><span class="highlight-description">GB electricity markets and generation</span></a><a class="highlight-card" data-entity-id="cable-engineering" href="https://globalgrid2050.com/ac_cables_knowledge/"><span class="highlight-label">Learn</span><strong>Cable Engineering</strong><span class="highlight-description">AC and DC cable guides and tools</span></a></div></section>
+898055	<details id="gridatlas"><summary><span class="number">03</span><span class="title">GridAtlas<small>Explore the electricity network</small></span></summary><div class="inside"><p>Explore nearby grid and energy assets, search 5,800 mapped substations, and draw clearly labelled learning journeys with session-only proposed connection concepts.</p><a class="launch" href="https://ventusltd.github.io/gridatlas/atlas/v/202612021205/">Open GridAtlas &rarr;</a></div></details>
+898077	<tr data-entity-id="gridatlas"><th scope="row"><a href="https://ventusltd.github.io/gridatlas/atlas/v/202612021205/">GridAtlas</a><small class="entity-key">gridatlas</small></th><td><details class="entity-type"><summary>application</summary><p>Intended purpose: Explore electricity-network sites, layers and connections.</p><p>For: network researchers, project developers</p></details></td><td>Explore the electricity network</td><td><details class="table-versions"><summary>V9.204 - 2 December 2026 (owner-test)</summary><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/">V9.156 - 24 September 2026</a><small class="entity-key">202609241334</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/202610281340/">V9.172 - 28 October 2026</a><small class="entity-key">202610281340</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/202610291044/">V9.186 - 29 October 2026</a><small class="entity-key">202610291044</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/202610312138/">V9.188 - 31 October 2026</a><small class="entity-key">202610312138</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/202611132345/">V9.189 - 14 November 2026</a><small class="entity-key">202611132345</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/202611161720/">V9.191 - 16 November 2026 generation</a><small class="entity-key">202611161720</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/202611172355/">V9.192 - 18 November 2026</a><small class="entity-key">202611172355</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/202611180026/">V9.193 - 18 November 2026</a><small class="entity-key">202611180026</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/202611222343/">V9.197 - previous live version</a><small class="entity-key">202611222343</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/202612020205/">V9.202 - 2 December 2026 (owner-test)</a><small class="entity-key">202612020205</small></div><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/202612020930/">V9.203 - 2 December 2026 (experimental)</a><small class="entity-key">202612020930</small></div><div class="release"><span class="release-state">Operative</span><a href="https://ventusltd.github.io/gridatlas/atlas/v/202612021205/">V9.204 - 2 December 2026 (owner-test)</a><small class="entity-key">202612021205</small></div></details></td></tr>
+898108	/* G203-04: immutable successor; original offline-plan helper inlined to pin all executable mount code. */
+898189	function offlinePlanDocument(pins, maths) {
+898229	function mountOfflinePlan({container, getPins, maths}) {
+898230	  if (!/\/atlas\/v\/(?:satnav-[\w.-]+|\d{12})\/$/.test(scope.pathname)) throw new Error('A versioned SatNav entry is required.');
+898311	      console.error('Saved plan mount failed', error?.name || 'Error');
+898423	  let locationRequestedAt = null, streetZoomPending = false;
+898424	  // G203-03 camera policy; no additional watch, listener timer, or data acquisition.
+898425	  function cameraTarget(map,fix,streetZoom){
+898426	    if (!map || !fix) return null;
+898427	    const target={center:[fix.longitude,fix.latitude]};
+898428	    if(streetZoom){
+898429	      const current=map.getZoom(), maximum=map.getMaxZoom();
+898430	      if(Number.isFinite(current)&&Number.isFinite(maximum))target.zoom=Math.min(maximum,Math.max(17,current));
+898431	    return target;
+898432	  function shouldAcceptCameraFix(fix,quality,requestedAt,hidden){
+898433	    return !hidden && quality==="usable" && fix!==null && Number.isFinite(fix.timestampMs) && (requestedAt===null||fix.timestampMs>=requestedAt);
+898434	  const pauseFollow = () => {
+898435	    if (followCamera) {
+898436	      followCamera = false;
+898437	      streetZoomPending = false;
+898439	  const pauseGesture = event => { if (event?.originalEvent) pauseFollow(); };
+898691	    streetZoomPending = false;
+898692	    locationRequestedAt = null;
+898698	    if ((!pendingLocation && !followCamera) ||
+898699	        !shouldAcceptCameraFix(fix,fieldState(fix).gpsState,locationRequestedAt,document.hidden)) return;
+898702	    // Preserve explicit FROM and route pins; only an empty FROM takes the first fix.
+898705	    if (!followCamera) return; // A gesture may precede the first usable fix.
+898706	    const target = cameraTarget(map,fix,streetZoomPending);
+898707	    if (target) {
+898708	      map.jumpTo(target); // Subsequent fixes and Resume follow preserve zoom/bearing/pitch.
+898716	      if (shouldAcceptCameraFix(fix,fieldState(fix).gpsState,locationRequestedAt,document.hidden)) {notice = '';centreOnFix();}
+898718	    locationRequestedAt = Date.now();
+898719	    streetZoomPending = true;
+898729	          if (next.timestampMs <= lastFixMs) return;
+898741	      }, {enableHighAccuracy:true,maximumAge:0,timeout:10000});
+898843	    const dockOwnsControls = Boolean(document.getElementById('g203-native-dock')?.isConnected);
+898844	    if (panel.parentElement !== host || access.parentElement !== host) host.append(panel,access);
+898845	    if (!dockOwnsControls && toggle.parentElement !== host) host.append(toggle);
+898855	      if (!dockOwnsControls && tray.parentElement!==host) host.appendChild(tray);
+898868	      map?.off('zoomstart',pauseGesture);
+898869	      map?.off('rotatestart',pauseGesture);
+898870	      map?.off('pitchstart',pauseGesture);
+898875	      map.on('zoomstart',pauseGesture);
+898876	      map.on('rotatestart',pauseGesture);
+898877	      map.on('pitchstart',pauseGesture);
+898934	/* G203-01: one native layout owner; original controls and listeners retained. */
+898937	 const D=document,W=window,R=D.documentElement;
+898938	 if(D.getElementById('g203-native-dock-style'))return;
+898939	 const css=D.createElement('style');css.id='g203-native-dock-style';
+898940	 css.textContent=`
+898941	 #g203-native-dock{position:fixed!important;left:max(8px,env(safe-area-inset-left,0px))!important;bottom:max(8px,env(safe-area-inset-bottom,0px))!important;top:auto!important;right:auto!important;z-index:10031!important;display:grid!important;grid-template-columns:repeat(4,minmax(44px,1fr));grid-template-rows:44px 44px;gap:4px;width:min(284px,calc(100vw - 16px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px)));pointer-events:none}
+898942	 #g203-native-dock #gridatlas-mobile-tray{display:contents!important;position:static!important}
+898943	 #g203-native-dock :is(#satnav-toggle,#gridatlas-dash-toggle,#gridatlas-mobile-tray>button){position:static!important;inset:auto!important;float:none!important;transform:none!important;margin:0!important;box-sizing:border-box!important;width:100%!important;min-width:44px!important;max-width:none!important;height:44px!important;min-height:44px!important;padding:0 3px!important;font:600 11px/1 system-ui,sans-serif!important;white-space:nowrap;pointer-events:auto!important;touch-action:manipulation}
+898944	 #g203-native-dock #satnav-toggle{grid-area:2/1}
+898945	 #g203-native-dock #gridatlas-mobile-tray>button:nth-child(2){grid-area:2/2}
+898946	 #g203-native-dock #gridatlas-mobile-tray>button:nth-child(3){grid-area:2/3}
+898947	 #g203-native-dock #gridatlas-dash-toggle{grid-area:2/4}
+898948	 #g203-native-dock #gridatlas-mobile-tray>button:nth-child(1){grid-area:1/1}
+898949	 #g203-native-dock #gridatlas-mobile-tray>button:nth-child(4){grid-area:1/2}
+898950	 #g203-native-dock #gridatlas-mobile-tray>button:nth-child(5){grid-area:1/3}
+898951	 #g203-native-dock :is(#satnav-toggle,#gridatlas-dash-toggle,#gridatlas-mobile-tray>button:nth-child(2),#gridatlas-mobile-tray>button:nth-child(3)){font-size:0!important}
+898952	 #g203-native-dock :is(#satnav-toggle,#gridatlas-dash-toggle,#gridatlas-mobile-tray>button:nth-child(2),#gridatlas-mobile-tray>button:nth-child(3))::after{font:600 11px/1 system-ui,sans-serif}
+898953	 #g203-native-dock #satnav-toggle::after{content:'SATNAV'}
+898954	 #g203-native-dock #satnav-toggle[aria-expanded=true]::after{content:'SATNAV ▴'}
+898955	 #g203-native-dock #satnav-toggle[aria-label*="GPS active"]::after{content:'SATNAV •'}
+898956	 #g203-native-dock #gridatlas-mobile-tray>button:nth-child(2)::after{content:'GRID'}
+898957	 #g203-native-dock #gridatlas-mobile-tray>button:nth-child(3)::after{content:'SUBS'}
+898958	 #g203-native-dock #gridatlas-dash-toggle::after{content:'LAYERS'}
+898959	 html[data-g203-compact-dock]{--g203-dock-clearance:104px}
+898960	 `;
+898961	 D.head.append(css);
+898962	 const dock=D.createElement('div');dock.id='g203-native-dock';dock.setAttribute('role','group');dock.setAttribute('aria-label','GridAtlas map controls');
+898965	   const toggle=D.getElementById('satnav-toggle'),tray=D.getElementById('gridatlas-mobile-tray'),layers=D.getElementById('gridatlas-dash-toggle');
+898966	   if(!host||!toggle||!tray||!layers)return false;
+898967	   if(dock.parentElement!==host)host.append(dock);
+898968	   for(const el of [toggle,tray,layers])if(el.parentElement!==dock)dock.append(el);
+898969	   for(const key of ['position','top','bottom','right','left','z-index','pointer-events','touch-action','min-height'])if(layers.style.getPropertyPriority(key)==='important')layers.style.removeProperty(key);
+898970	   layers.hidden=false;R.setAttribute('data-g203-compact-dock','');return true;
+898972	 const ready=()=>{if(mount())observer.disconnect()};
+898973	 const observer=new MutationObserver(ready);
+898974	 if(!mount())observer.observe(D.documentElement,{childList:true,subtree:true});
+898975	 D.addEventListener('satnav:ready',ready);
+898976	 for(const event of ['fullscreenchange','webkitfullscreenchange'])D.addEventListener(event,mount);
+898977	 W.addEventListener('pageshow',mount);
+898978	 W.addEventListener('pagehide',()=>observer.disconnect(),{once:true});
+898980	/* V9.203: presentation-only SatNav cartridge. Native controls and route state stay owned by their existing modules. */
+898981	  if (document.getElementById('g203-satnav-panel-style')) return;
+898982	  style.id = 'g203-satnav-panel-style';
+898983	    html #satnav-compact {
+898984	      --g203-panel-width: min(208px, calc(100vw - 16px - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px)));
+898985	      --g203-panel-top: max(8px, env(safe-area-inset-top, 0px), var(--gridatlas-menu-bar-clear, 8px), var(--satnav-measured-menu-bottom, 8px));
+898986	      --g203-panel-reserve: calc(var(--g203-dock-clearance, 64px) + var(--g203-access-reserve, 48px) + env(safe-area-inset-bottom, 0px));
+898987	      left: max(8px, env(safe-area-inset-left, 0px)) !important;
+898988	      right: auto !important;
+898989	      top: var(--g203-panel-top) !important;
+898990	      bottom: auto !important;
+898991	      width: var(--g203-panel-width) !important;
+898992	      box-sizing: border-box;
+898993	      max-height: max(44px, calc(100dvh - var(--g203-panel-top) - var(--g203-panel-reserve))) !important;
+898994	      overflow-x: hidden;
+898995	      overflow-y: auto;
+898996	      gap: 3px;
+898997	      font: 12px/1.25 system-ui, sans-serif;
+898998	    html:has(#satnav-access[open]:not([hidden])) #satnav-compact {
+898999	      --g203-access-reserve: calc(40dvh + 4px);
+899000	    html #satnav-compact[hidden] { display: none !important; }
+899001	    html #satnav-compact button,
+899002	    html #satnav-compact select,
+899003	    html #satnav-compact summary {
+899004	      min-width: 0;
+899005	      max-width: 100%;
+899006	      min-height: 44px;
+899007	      padding: 4px 5px;
+899008	      font: inherit;
+899009	      overflow-wrap: anywhere;
+899010	    html #satnav-compact summary { cursor: pointer; }
+899011	    html #satnav-compact .satnav-row { gap: 3px; }
+899012	    html #satnav-compact .satnav-row button { flex: 1 1 0; }
+899013	    html #satnav-compact .satnav-endpoint b { width: 38px; }
+899014	    html #satnav-compact #satnav-walk-actions { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3px; }
+899015	    html #satnav-compact #satnav-walk-actions select { grid-column: 1 / -1; }
+899016	    html #satnav-compact #satnav-field-tools { display: grid; gap: 3px; min-width: 0; }
+899017	    html #satnav-compact #satnav-field-tools > * { min-width: 0; max-width: 100%; }
+899018	    html #satnav-compact details { background: #081820ed; border-radius: 4px; overflow-wrap: anywhere; }
+899019	    html #satnav-compact details summary { padding-inline: 6px; }
+899020	    html #satnav-compact input:not([type=file]) { min-width: 0; max-width: 100%; box-sizing: border-box; }
+899021	    html #satnav-compact .satnav-readout, html #satnav-compact #satnav-walk-guidance { padding: 3px 5px; font-size: 11px; }
+899022	    html #satnav-access {
+899023	      bottom: calc(var(--g203-dock-clearance, 64px) + env(safe-area-inset-bottom, 0px)) !important;
+899024	      width: min(208px, calc(100vw - 16px));
+899025	      max-width: calc(100vw - 16px);
+899026	      max-height: 40dvh;
+899027	    html #satnav-access summary { min-height: 44px; display: flex; align-items: center; }
+899028	    @media (orientation: landscape) and (max-height: 500px) {
+899029	      html #satnav-compact { --g203-panel-width: min(190px, calc(100vw - 16px)); }
+899172	  // G203: validated numeric viewport predicates; existing pinned Parquet only.
+899173	// G203-05: bounded query candidate for the existing pinned map parquet.
+899174	// Not wired to native hydration: the native source/cache lifecycle must be validated first.
+899175	// Numeric-only validated predicates; no invented coordinates, LIMIT or source replacement.
+899176	function viewportBounds(west,south,east,north,padding=0.15) {
+899177	  if (![west,south,east,north,padding].every(Number.isFinite) || south>north || south < -90 || north > 90 || padding<0 || padding>1) throw new RangeError('Invalid viewport');
+899178	  let width=east-west;
+899179	  if(width<0) width=((width%360)+360)%360;
+899180	  const latitudePad=(north-south)*padding;
+899181	  const lo=Math.max(-90,south-latitudePad), hi=Math.min(90,north+latitudePad);
+899182	  const padded=width*(1+2*padding);
+899183	  if(padded>=360) return {south:lo,north:hi,intervals:[[-180,180]]};
+899184	  const rawStart=west-width*padding;
+899185	  const start=rawStart>=-180&&rawStart<180?rawStart:(((rawStart+180)%360)+360)%360-180;
+899186	  const end=start+padded;
+899187	  // Round outward to avoid excluding boundary points through longitude wrapping.
+899188	  const outward=(a,z)=>[Math.max(-180,Math.floor((a-1e-12)*1e9)/1e9),Math.min(180,Math.ceil((z+1e-12)*1e9)/1e9)];
+899189	  return {south:lo,north:hi,intervals:end<=180?[outward(start,end)]:[outward(start,180),outward(-180,end-360)]};
+899190	function viewportSQL(west,south,east,north,padding=0.15) {
+899191	  const b=viewportBounds(west,south,east,north,padding);
+899192	  const lng=b.intervals.map(([a,z])=>`(lon BETWEEN ${a} AND ${z})`).join(' OR ');
+899193	  return `WITH points AS (SELECT feature_index, feature_id, geometry_json, properties_json,
+899194	  TRY_CAST(json_extract(geometry_json,'$.coordinates[0]') AS DOUBLE) AS lon,
+899195	  TRY_CAST(json_extract(geometry_json,'$.coordinates[1]') AS DOUBLE) AS lat
+899196	  FROM read_parquet('grid_ukpn_secondary.parquet'))
+899197	SELECT feature_id, geometry_json, properties_json FROM points
+899198	WHERE lat BETWEEN ${b.south} AND ${b.north} AND (${lng})
+899199	ORDER BY feature_index`;
+899200	function includesPoint(b,lon,lat) { return lat>=b.south && lat<=b.north && b.intervals.some(([a,z])=>lon>=a && lon<=z); }
+899201	  let registeredMap=null;
+899202	  async function viewportFeatures(west,south,east,north) {
+899203	    // Keep only the small compressed map file registered, not a global GeoJSON collection.
+899204	    registeredMap ||= registerPinned(database,MAP_FILE).catch(error=>{registeredMap=null;throw error;});
+899205	    await registeredMap;
+899206	      const bounds=viewportBounds(west,south,east,north);
+899207	      const table=await connection.query(viewportSQL(west,south,east,north));
+899208	      const features=[],seen=new Set();
+899209	        const id=String(row.feature_id),geometry=JSON.parse(String(row.geometry_json)),properties=JSON.parse(String(row.properties_json));
+899210	        if(!id||seen.has(id)||properties.name!==id||geometry.type!=='Point'||!geometry.coordinates?.every(Number.isFinite)||!includesPoint(bounds,...geometry.coordinates))throw Error('UKPN viewport row invalid');
+899211	        seen.add(id);features.push({type:'Feature',id,geometry,properties});
+899212	      if(features.length>54558)throw Error('UKPN viewport row closure exceeded');
+899213	      metrics.viewportQueries=(metrics.viewportQueries||0)+1;metrics.maxViewportRows=Math.max(metrics.maxViewportRows||0,features.length);
+899214	      return features;
+899216	  W.__GRIDATLAS_MODULES__.ukpnSecondary = Object.freeze({normalize,unpack,extend,detailsFor,viewportFeatures,archive:ARCHIVE,sha256:SHA,source:SOURCE});
+900117	        if (layerId === 'ukpn_secondary') requestUKPNViewport();
+900118	        else if (isVisible && layerId !== '400' && regionalEligible(layerId)) hydrateLayer(layerId);
+900189	    // G203 viewport path: native checkboxes still own selection; one query at a time.
+900190	    // No entry in urlCache; discard stale query results and release the map source on OFF.
+900191	    let ukpnViewportEpoch = 0, ukpnViewportWanted = null, ukpnViewportLoaded = null, ukpnViewportBusy = false;
+900192	    function requestUKPNViewport() {
+900193	        const id = 'ukpn_secondary', state = RUNTIME_STATE[id], source = map.getSource('src-' + id);
+900194	        if (!state || !source) return;
+900195	        if (!regionalEligible(id)) {
+900196	            if (ukpnViewportWanted !== null || ukpnViewportLoaded !== null) {
+900197	                ++ukpnViewportEpoch; ukpnViewportWanted = null; ukpnViewportLoaded = null;
+900198	                source.setData({type:'FeatureCollection',features:[]});
+900199	                state.loaded = false; state.loading = false; updateUIState(id, 'WAIT');
+900200	        const b = map.getBounds();
+900201	        const bounds = [b.getWest(),b.getSouth(),b.getEast(),b.getNorth()];
+900202	        const key = bounds.map(v=>v.toFixed(5)).join(',');
+900203	        if (ukpnViewportWanted?.key === key || (!ukpnViewportWanted && ukpnViewportLoaded === key)) return;
+900204	        ukpnViewportWanted = {key,bounds,epoch:++ukpnViewportEpoch};
+900205	        void drainUKPNViewport();
+900206	    async function drainUKPNViewport() {
+900207	        if (ukpnViewportBusy) return;
+900208	        ukpnViewportBusy = true;
+900209	        const id = 'ukpn_secondary', state = RUNTIME_STATE[id];
+900210	            while (ukpnViewportWanted) {
+900211	                const request = ukpnViewportWanted;
+900212	                state.loading = true; updateUIState(id,'LOAD');
+900214	                    const api = window.__GRIDATLAS_MODULES__?.ukpnSecondary;
+900215	                    if (typeof api?.viewportFeatures !== 'function') throw Error('UKPN viewport adapter unavailable');
+900216	                    const features = await api.viewportFeatures(...request.bounds);
+900217	                    if (request.epoch !== ukpnViewportEpoch || !regionalEligible(id)) continue;
+900218	                    const source = map.getSource('src-' + id);
+900219	                    if (!source) throw Error('UKPN native source unavailable');
+900220	                    source.setData({type:'FeatureCollection',features});
+900221	                    ukpnViewportLoaded = request.key;
+900222	                    state.loaded = true; state.loading = false;
+900223	                    updateUIState(id,features.length ? 'OK' : 'EMPTY');
+900224	                } catch(error) {
+900225	                    if (request.epoch === ukpnViewportEpoch) {
+900226	                        ukpnViewportLoaded=null;
+900227	                        map.getSource('src-' + id)?.setData({type:'FeatureCollection',features:[]});
+900228	                        state.loaded=false;state.loading=false;updateUIState(id,'FAIL');
+900229	                        console.error('[UKPN viewport]',error);
+900230	                } finally {
+900231	                    if (ukpnViewportWanted === request) ukpnViewportWanted = null;
+900232	        } finally {ukpnViewportBusy = false;}
+900233	    map.on('moveend',requestUKPNViewport);
+900235	        if (layerId === 'ukpn_secondary') {requestUKPNViewport();return;}
+905777	   if(D.documentElement.hasAttribute('data-g203-compact-dock')){b.hidden=false;qa.layers='native-compact-dock';return;}
+905875	 #g203-native-dock #gridatlas-dash-toggle{display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;background:#081820ed!important;color:#e4f7f7!important;border:1px solid #367078!important;border-radius:6px!important;box-shadow:none!important;line-height:1!important;letter-spacing:normal!important}
+905876	 #g203-native-dock #gridatlas-dash-toggle>*{display:none!important}
+905877	 #g203-native-dock #gridatlas-dash-toggle::before{content:none!important}
+905878	 #g203-native-dock #gridatlas-dash-toggle::after{content:'LAYERS';display:block!important;position:static!important;margin:0!important;color:inherit!important;font:600 11px/1 system-ui,sans-serif!important}
+905879	 #g203-native-dock #gridatlas-dash-toggle:focus-visible{outline:2px solid white!important;outline-offset:2px}
+905880	    import(new URL('tools/satnav/guidance/ordered-convergence-unlimited.mjs', root)),
+905881	    import(new URL('tools/satnav/guidance/convergence-unlimited.mjs', root)),
+905882	    import(new URL('atlas/modules/unified-destination-unlimited.mjs', root)),
+905883	  let planDirty = true, positionDirty = true, planDistance = 0, dateLineLegs = 0;
+905884	        if (previous && classifyDirectLeg(maths,previous,at).status === 'coincident') return {ok:false,reason:'Unsupported direct leg'};
+905887	    import(new URL('tools/satnav/walk/direct-convergence-unlimited.mjs',root)),
+906188	  return Object.freeze({ok:true, km});
+906189	// G203-03: deterministic GPS callback/camera tests against the actual candidate source.
+906190	// Run: node tests/g203-03-gps-camera.test.mjs
+906192	function runGpsRegression(source){
+906193	  const cut=(a,b)=>{const i=source.indexOf(a),j=source.indexOf(b,i+1);if(i<0||j<0)throw Error("missing anchor "+a);return source.slice(i,j)};
+906194	  const helpers=cut("  let locationRequestedAt = null","  let resumedAt = null");
+906195	  const handlers=cut("  function stopTracking(message)","  document.addEventListener('visibilitychange'");
+906196	  const code=`
+906197	    let clock=10000, zoom=8, max=22, watch=null,generation=0,pendingLocation=false,followCamera=false,fix=null,lastFixMs=-Infinity,permissionDenied=false,picking=null,notice='', roles={from:null}, watchCalls=0, clears=0, nextId=0, renders=0, callbacks=[], jumps=[], pinCalls=0;
+906198	    const Date={now:()=>clock}, document={hidden:false}, isSecureContext=true;
+906199	    const controls={location:{},stop:{}}, notify=()=>{}, render=()=>renders++;
+906200	    const map={getZoom:()=>zoom,getMaxZoom:()=>max,jumpTo:(v)=>{jumps.push(v);if('zoom'in v)zoom=v.zoom;pauseGesture({});}};
+906201	    const fieldState=f=>({gpsState:!f?'missing':document.hidden?'background':clock-f.timestampMs>10000?'stale':f.accuracyM>30?'poor':'usable',showMeasuredFix:!!f&&!document.hidden&&clock-f.timestampMs<=10000});
+906202	    const setFix=f=>fix=f, setPin=()=>{roles.from='gps';pinCalls++;};
+906203	    const navigator={geolocation:{watchPosition:(ok,fail,options)=>{watchCalls++;callbacks.push({ok,fail,options});return ++nextId;},clearWatch:()=>clears++}};
+906204	    ${helpers}
+906205	    ${handlers}
+906206	    return {start:()=>controls.location.onclick(),stop:()=>controls.stop.onclick(),drag:()=>pauseFollow(),pinch:()=>pauseGesture({originalEvent:{}}),programmatic:()=>pauseGesture({}),clock:v=>clock=v,zoom:v=>zoom=v,max:v=>max=v,hidden:v=>document.hidden=v,manualFrom:()=>roles.from='manual',sample:(t,accuracy=5,longitude=-0.1,i=callbacks.length-1)=>callbacks[i].ok({timestamp:t,coords:{longitude,latitude:51.5,accuracy,heading:null,speed:0}}),error:(code,i=callbacks.length-1)=>callbacks[i].fail({code}),state:()=>({watchCalls,clears,jumps,pinCalls,from:roles.from,followCamera,watch,notice,options:callbacks.at(-1)?.options})};
+906207	  const make=()=>new Function(code)();
+906208	  let n=0;const checks=[];function check(label,value){if(!value)throw Error(label);checks.push(label);n++;}
+906209	  new Function(source);check("complete cartridge parses",true);
+906210	  let h=make();h.start();h.start();check("single GPS watch",h.state().watchCalls===1);
+906211	  check("no cached fixes requested",h.state().options.maximumAge===0);
+906212	  h.sample(9999);check("pre-request fix does not move camera",h.state().jumps.length===0);
+906213	  h.clock(10001);h.sample(10001,80);check("poor fix does not move camera",h.state().jumps.length===0);
+906214	  h.clock(10002);h.sample(10002);check("first fresh fix zooms to 17",h.state().jumps[0].zoom===17);
+906215	  check("empty FROM established once",h.state().pinCalls===1);
+906216	  h.zoom(19);h.clock(10003);h.sample(10003,5,-.1003);check("measured movement recentres without changing zoom",h.state().jumps.length===2&&!('zoom'in h.state().jumps[1])&&h.state().jumps[1].center[0]===-.1003);
+906217	  h.sample(10003);check("duplicate timestamp ignored",h.state().jumps.length===2);
+906218	  h.sample(10002);check("out-of-order timestamp ignored",h.state().jumps.length===2);
+906219	  h.pinch();check("pinch pauses follow",!h.state().followCamera);
+906220	  h.clock(10004);h.sample(10004);check("paused camera stays put",h.state().jumps.length===2);
+906221	  h.start();check("resume follows without another watch or zoom",h.state().watchCalls===1&&h.state().followCamera&&h.state().jumps.length===3&&!('zoom'in h.state().jumps[2]));
+906222	  h.programmatic();check("programmatic zoom does not pause follow",h.state().followCamera);
+906223	  h.drag();check("drag pauses follow",!h.state().followCamera);
+906224	  h.hidden(true);h.clock(10005);h.sample(10005);check("background sample does not move camera",h.state().jumps.length===3);
+906225	  h.hidden(false);h.stop();check("stop clears watch",h.state().clears===1&&h.state().watch===null);
+906226	  h.start();h.clock(10006);h.sample(10006,5,-.2,0);check("old watch callback rejected",h.state().jumps.length===3);
+906227	  h.error(1);check("permission denial stops current watch",h.state().watch===null&&h.state().clears===2&&h.state().notice.includes('denied'));
+906228	  h=make();h.manualFrom();h.zoom(19);h.start();h.sample(10000);check("existing closer zoom preserved",h.state().jumps[0].zoom===19);check("manual FROM preserved",h.state().from==='manual'&&h.state().pinCalls===0);
+906229	  h=make();h.max(15);h.start();h.sample(10000);check("street zoom respects map maximum",h.state().jumps[0].zoom===15);
+906230	  h=make();h.start();h.drag();h.sample(10000);check("drag before first fix prevents camera jump",h.state().jumps.length===0&&h.state().pinCalls===1);
+906231	  h=make();h.start();h.error(2);check("temporary loss retains watch",h.state().watchCalls===1&&h.state().watch!==null);h.clock(10001);h.sample(10001);check("fresh signal recovers after loss",h.state().jumps[0].zoom===17);
+906232	  check("symmetric gesture registration",['zoomstart','rotatestart','pitchstart'].every(e=>source.includes("map.on('"+e+"',pauseGesture)")&&source.includes("map?.off('"+e+"',pauseGesture)")));
+906233	  return {n,checks};
+906234	const source=readFileSync(new URL('../atlas/modules/g203-03-gps-camera-candidate.js',import.meta.url),'utf8');
+906235	const result=runGpsRegression(source);
+906236	console.log(JSON.stringify(result,null,2));
+906242	const root=resolve(import.meta.dirname,'../..'),g='202612020930',old='202612020205',route='atlas/v/'+g;
+906246	const verify=(file,e)=>{const b=read(file);assert.equal(b.length,e.bytes,file);assert.equal(hash(b),e.sha256,file);return b;};
+906247	assert.equal(m.generation,g);assert.equal(m.previous_generation,old);assert.equal(m.composition_version,'v9.203');
+906248	assert.equal(m.loader,'v2');assert.equal(m.cartridges.length,19);assert.equal(m.runtime_dependency_pins.length,12);
+906249	assert.deepEqual(m.cartridge_order,[...p.cartridge_order,'g203-compact-dock','g203-compact-panel']);
+906250	assert.deepEqual(m.shell,p.shell);assert.deepEqual(m.last_known_green,p.last_known_green);
+906251	assert.deepEqual(m.runtime_dependency_pins,p.runtime_dependency_pins);
+906255	const normalized=(x,base)=>{const y=structuredClone(x);for(const k of ['path','contract'])if(y[k])y[k]=resolve(root,base,y[k]);return y;};
+906256	const normalizedShell=(x,base)=>({...x,index:resolve(root,base,x.index),base:resolve(root,base,x.base)});
+906257	assert.deepEqual(normalizedShell(m.shell,route),normalizedShell(l.shell,'atlas'));
+906258	assert.equal(resolve(root,route,m.composition_manifest),resolve(root,'atlas',l.composition_manifest));
+906259	const normalizedProvenance=(x,base)=>{const y=structuredClone(x);y.compute_observer.file=resolve(root,base,y.compute_observer.file);return y;};
+906260	assert.deepEqual(normalizedProvenance(m.provenance,route),normalizedProvenance(l.provenance,'atlas'));
+906261	for(const k of Object.keys(m)){if(!['shell','cartridges','composition_manifest','provenance'].includes(k))assert.deepEqual(m[k],l[k],k);}
+906262	assert.equal(l.cartridges.length,m.cartridges.length);
+906263	const changed=new Set(['substation-intelligence','vicinity-controls-rescue','ukpn-secondary-substations','satnav-waypoint-map','satnav-offline-plan']);
+906264	const added=new Set(['g203-compact-dock','g203-compact-panel']);
+906265	const byId=new Map(m.cartridges.map(c=>[c.id,c]));assert.equal(byId.size,m.cartridges.length);
+906266	const seen=new Set(),runtimePaths=new Set();
+906267	for(const id of m.cartridge_order){
+906268	 const c=byId.get(id);assert.ok(c,id);assert.ok(!seen.has(id),id);
+906269	 const e=l.cartridges.find(x=>x.id===id);assert.ok(e,id);assert.deepEqual(normalized(c,route),normalized(e,'atlas'),id);
+906270	 const before=p.cartridges.find(x=>x.id===id);
+906271	 if(added.has(id)){assert.equal(before,undefined);assert.equal(c.generation,g);}
+906272	 else if(changed.has(id)){assert.ok(before,id);for(const k of ['id','slot','after','replace_script','type'])assert.equal(c[k],before[k],id);assert.equal(c.generation,g);}
+906273	 else assert.deepEqual(c,before,id);
+906274	 if(c.slot==='after-cartridge')assert.ok(seen.has(c.after),id);
+906275	 const bytes=verify(resolve(root,route,c.path),c);
+906276	 if(changed.has(id)||added.has(id))new vm.Script(bytes.toString(),{filename:c.path});
+906278	assert.equal(seen.size,19);
+906279	for(const e of m.runtime_dependency_pins){assert.ok(!runtimePaths.has(e.path),e.path);runtimePaths.add(e.path);verify(e.path,e);}
+906280	console.log('PASS V9.203: 19 ordered cartridges, 12 runtime pins, full normalized registry parity, unchanged immutable router and production fallback');
+906281	import * as maths from '../satnav/vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/vendor/grid-distance-maths/src/geodesy.mjs';
+906282	import {classifyDirectLeg,directLegGeometry,prepareAssetDestination} from '../satnav/guidance/convergence-unlimited.mjs';
+906283	import {createWaypointGuidance} from '../satnav/guidance/ordered-convergence-unlimited.mjs';
+906284	import {createDirectWalk} from '../satnav/walk/direct-convergence-unlimited.mjs';
+906285	import {validateDestinationLeg} from '../../atlas/modules/unified-destination-unlimited.mjs';
+906286	const root=resolve(import.meta.dirname,'../..'),base='atlas/v/202612021205',read=p=>readFileSync(resolve(root,p));
+906287	const j=JSON.parse(read(base+'/current.json')),old=JSON.parse(read('atlas/v/202612020930/current.json')),m=JSON.parse(read('atlas/manifests/202612021205-composition.json'));
+906288	assert.equal(j.generation,'202612021205');assert.equal(j.composition_version,'v9.204');assert.deepEqual(j.cartridge_order,old.cartridge_order);
+906289	assert.deepEqual(read(base+'/index.html'),read('atlas/v/202612020930/index.html'));
+906290	for(const c of j.cartridges){const b=read(resolve(root,base,c.path));assert.equal(hash(b),c.sha256,c.id);assert.equal(b.length,c.bytes,c.id);const e=m.cartridges.find(x=>x.id===c.id);assert.equal(resolve(root,base,c.path),resolve(root,'atlas',e.path));assert.equal(c.sha256,e.sha256);if(c.generation==='202612021205')new vm.Script(b.toString());}
+906291	for(const c of j.runtime_dependency_pins){const b=read(c.path);assert.equal(hash(b),c.sha256,c.path);assert.equal(b.length,c.bytes,c.path);}
+906292	assert.deepEqual(j.runtime_dependency_pins,m.runtime_dependency_pins);
+906293	const from=[-0.4,51.55],to=m=>maths.destinationPoint(...from,m/1000,90);
+906294	const compass={fixQuality:()=> 'usable',guide:(f,t)=>({distanceM:maths.distanceKm(f.longitude,f.latitude,...t.coordinates)*1000,accuracyM:f.accuracyM,bearingDeg:maths.initialBearingDeg(f.longitude,f.latitude,...t.coordinates)})};
+906296	for(const metres of [1999,2000,2001,4200,33000,100000,1000000]){
+906297	 const at=to(metres);assert.equal(classifyDirectLeg(maths,from,at).status,'ok');
+906298	 const line=directLegGeometry(maths,from,at);assert.deepEqual(line.coordinates[0],from);assert.deepEqual(line.coordinates.at(-1),at);assert.ok(line.coordinates.length<=65);
+906299	 assert.equal(prepareAssetDestination(maths,fix(from,1000),at,true,'usable').ok,true);
+906300	 assert.equal(validateDestinationLeg(from,at,(a,b)=>maths.distanceKm(...a,...b)).ok,true);
+906301	 const w=createDirectWalk(maths,compass);w.setTargets([{id:'to',coordinate:at}]);
+906302	 assert.equal(w.locate(fix(from,1000),1000).status,'guiding');assert.equal(w.locate(fix(at,2000),2000).status,'complete');
+906303	 const r=createWaypointGuidance(maths,compass);r.setRoute([{id:'from',coordinate:from},{id:'to',coordinate:at}]);
+906304	 assert.equal(r.locate(fix(from,1000),1000).status,'guiding');assert.equal(r.locate(fix(at,2000),2000).status,'complete');
+906305	assert.equal(prepareAssetDestination(maths,fix(from,1000),to(4200),true,'poor').ok,false);
+906306	assert.equal(prepareAssetDestination(maths,fix(from,1000),[181,0],true,'usable').ok,false);
+906307	assert.equal(validateDestinationLeg(from,[181,0],()=>1).ok,false);
+906308	assert.equal(directLegGeometry(maths,[179.999,0],[-179.999,0]),null);
+906309	console.log('PASS: 7 distances through 1000 km, drawing, direct/ordered guidance, asset/search transfer, GPS and coordinate guards, pinned composition');
+906332	    # UKPN OFF evicts its source. Re-enable is asynchronous; await a real
+906333	    # point before selecting it. A missing point remains a test failure.
+906335	      const m=window.__GRIDATLAS_V9_MAP__, d=window.__GRIDATLAS_UKPN_DATA__;
+906336	      return d?.viewportQueries>0 && m.getSource('src-ukpn_secondary')
+906337	        ?.serialize().data?.features?.some(f=>f.geometry?.type==='Point');
+906338	    }""",timeout=120000)
+906363	        return {x,y,site:f.properties.name,origin:f.geometry.coordinates};
+906365	    # Verify the rendered feature is an actual native source row before
+906366	    # opening its card; subsequent movement may evict that viewport.
+906367	    assert page.evaluate("""hit=>{
+906368	      return m.getSource('src-ukpn_secondary').serialize().data.features
+906369	        .some(f=>String(f.id)===hit.site &&
+906370	          JSON.stringify(f.geometry.coordinates)===JSON.stringify(hit.origin));
+906371	    }""",hit)
+906381	    target=page.evaluate("""origin => {
+906382	      const e=window.__GRIDATLAS_NEON_LINKS__;
+906387	    }""",hit['origin'])
+906409	def walk_diagnostic(page, engine, viewport):
+906410	    return {"engine":engine,"viewport":viewport,"state":page.evaluate("""() => {
+906411	      const ids=['satnav-compact','satnav-toggle','satnav-walk-start','satnav-walk-stop','satnav-infrastructure'];
+906412	      const elements=Object.fromEntries(ids.map(id=>{const e=document.getElementById(id);
+906413	        return [id,e?{hidden:e.hidden,display:getComputedStyle(e).display,rect:e.getBoundingClientRect().toJSON(),
+906414	          expanded:e.getAttribute('aria-expanded'),disabled:!!e.disabled}:null]}));
+906415	      const s=document.querySelector('#satnav-compact')?.satnavSurvey;
+906416	      return {elements,endpoints:s?.getEndpoints(),tracking:s?.isTracking(),gps:window.__lineGpsTest?.records};
+906417	    }""")}
+906418	def open_walk_panel(page):
+906419	    panel=page.locator('#satnav-compact')
+906420	    toggle=page.locator('#satnav-toggle')
+906421	    if not panel.is_visible():
+906424	    expect(panel).to_be_visible()
+906425	    expect(toggle).to_have_attribute('aria-expanded','true')
+906434	          // Same pinned real UKPN coverage exercised by g203-viewport-browser.py.
+906435	          s.getMap().jumpTo({center:[0.1,51.5],zoom:13});
+906436	          s.replacePlan([[0.1,51.5],[0.1,51.505]]);
+906438	        print('Before opening walking controls:',json.dumps(walk_diagnostic(page,engine,viewport)),flush=True)
+906439	        open_walk_panel(page)
+906441	        start=page.locator('#satnav-walk-start')
+906443	        expect(start).to_be_enabled()
+906444	        print('Before Start Walk:',json.dumps(walk_diagnostic(page,engine,viewport)),flush=True)
+906446	        page.evaluate("window.__lineGpsTest.emit([0.1,51.5005],4)")
+906451	        # GPS may have followed at street zoom. Establish the known real
+906452	        # acquisition viewport while retaining the active walk and line.
+906453	        page.evaluate("()=>window.__GRIDATLAS_V9_MAP__.jumpTo({center:[0.1,51.5],zoom:13})")
+906463	            print('Awaiting native layer:',native,page.evaluate("""() => {
+906464	              const m=window.__GRIDATLAS_V9_MAP__;
+906465	              return {center:m.getCenter().toArray(),zoom:m.getZoom(),
+906466	                ukpn:window.__GRIDATLAS_UKPN_DATA__};
+906467	            }"""),flush=True)
+906473	            page.evaluate("window.__lineGpsTest.emit([0.1,51.501],4)")
+906479	        # Confirm eviction before requesting a fresh viewport; no stale
+906480	        # feature can satisfy the subsequent real-asset selection.
+906481	        page.wait_for_function("""()=>window.__GRIDATLAS_V9_MAP__
+906482	          .getSource('src-ukpn_secondary').serialize().data.features.length===0""",timeout=30000)
+906484	        expect(page.locator('#satnav-ukpn')).to_have_attribute('aria-pressed','true')
+906486	        stop=page.locator('#satnav-walk-stop')
+906487	        expect(stop).to_be_visible()
+906492	    failures=[]
+906500	                        check(browser,name,viewport)
+906501	                    except Exception as exc:
+906502	                        failures.append((name,viewport,str(exc)))
+906503	                        import traceback
+906504	                        traceback.print_exc()
+906505	                        print('FAIL',failures[-1],flush=True)
+906508	    assert not failures, failures
+906509	// G203-04: actual cartridge source executed in a small mocked browser; real browser acceptance separate.
+906511	import {runInNewContext} from 'node:vm';
+906512	const source = readFileSync(new URL('../../atlas/modules/20261202-g203-04-satnav-walk-saved-plan.js', import.meta.url), 'utf8');
+906513	// This file lives at tools/satnav; resolve from that directory, not cwd.
+906514	function fixture(path, secure = true) {
+906515	  const controls = [{disabled:false}, {disabled:false,before(el){controls.push(el);}}];
+906516	  const status={textContent:''}, notices=[], events=new Map(), storage=new Map();
+906517	  const area={querySelectorAll:()=>controls,querySelector:()=>status,set innerHTML(value){}};
+906518	  let pins=[{coordinate:[0,51]},{coordinate:[0.001,51]}], restores=0, observerCount=0, workerCalls=0;
+906519	  const scope=new URL('./','https://example.test'+path);
+906520	  const survey={getPins:()=>pins,maths:{distanceKm:()=>0.07,initialBearingDeg:()=>90},replacePlan(at){restores++;pins=at.map(coordinate=>({coordinate}));}};
+906521	  const document={
+906522	    getElementById:id=>id==='satnav-field-tools'?{append:el=>notices.push(el)}:{satnavSurvey:survey},
+906523	    addEventListener:(name,fn)=>events.set(name,fn),removeEventListener:name=>events.delete(name),
+906524	    createElement(tag){
+906525	      if(tag==='details') return area;
+906526	      if(tag==='template') return {set innerHTML(value){this.content={querySelector:()=>({textContent:value.match(/<script type="application\/json" id="saved-plan">([\s\S]*?)<\/script>/)[1]})};}};
+906527	      return {setAttribute(){},textContent:'',disabled:false};
+906528	  const cache={put:async(key,value)=>storage.set(String(key),value),delete:async key=>storage.delete(String(key))};
+906529	  const caches={open:async()=>cache,match:async key=>storage.get(String(key))?.clone()};
+906530	  const navigator={serviceWorker:{getRegistration:async()=>undefined,register:async(url,opts)=>{
+906531	    workerCalls++;assert.equal(url.href,new URL('../satnav-offline-plan-202611281315-worker.js',scope).href);assert.equal(opts.scope,scope.pathname);
+906532	    return {active:{state:'activated'}};
+906533	  }}};
+906534	  runInNewContext(source,{URL,Response,document,location:{href:scope.href},navigator,window:{isSecureContext:secure,caches},caches,
+906535	    MutationObserver:class{observe(){observerCount++;}},console:{error(){}}});
+906536	  return {controls,status,notices,area,storage,scope,events,stats:()=>({restores,observerCount,workerCalls})};
+906537	test('numbered and legacy immutable entry mount; invalid scope refuses',()=>{
+906538	  for(const path of ['/gridatlas/atlas/v/202612020056/','/gridatlas/atlas/v/202612020205/','/gridatlas/atlas/v/202612020901/','/gridatlas/atlas/v/satnav-test/']){
+906539	    const f=fixture(path);assert.equal(f.notices[0],f.area);assert.equal(f.controls.length,3);assert.equal(f.stats().observerCount,1);assert.equal(f.events.has('satnav:ready'),false);
+906540	  for(const path of ['/gridatlas/atlas/','/gridatlas/atlas/v/not-version/','/gridatlas/atlas/v/20261202020/']){
+906541	    const f=fixture(path);assert.notEqual(f.notices[0],f.area);assert.equal(f.stats().observerCount,0);
+906542	test('explicit save, restore and forget use this release key and never auto-restore',async()=>{
+906543	  const f=fixture('/gridatlas/atlas/v/202612020901/');
+906544	  assert.equal(f.stats().restores,0);assert.equal(f.stats().workerCalls,0);
+906545	  const [save,forget,restore]=f.controls;
+906546	  await save.onclick();assert.equal(f.stats().workerCalls,1);assert.equal(f.storage.size,1);
+906547	  assert.ok(f.storage.has(new URL('__saved-field-plan__',f.scope).href));
+906548	  await restore.onclick();assert.equal(f.stats().restores,1);assert.match(f.status.textContent,/Saved plan loaded/);
+906549	  await forget.onclick();assert.equal(f.storage.size,0);
+906550	  await restore.onclick();assert.match(f.status.textContent,/No saved plan/);assert.equal(f.stats().restores,1);
+906551	test('insecure context degrades without worker or restoration',()=>{
+906552	  const f=fixture('/gridatlas/atlas/v/202612020901/',false);
+906553	  assert.ok(f.controls.every(c=>c.disabled));assert.equal(f.stats().workerCalls,0);assert.equal(f.stats().restores,0);
+906554	"""Compare the two historical SatNav panels with the integrated G203 candidate.
+906555	Run with G203_TEST_URL set to the staged numbered release, not production.
+906556	Browser simulations do not constitute physical iPhone acceptance.
+906558	from playwright.sync_api import sync_playwright, expect
+906559	READY = run_path(str(Path(__file__).with_name('convergence-browser.py')))['READY']
+906560	BASES = [
+906561	    ('V9.201', 'https://ventusltd.github.io/gridatlas/atlas/v/202612020056/'),
+906562	    ('V9.202', 'https://ventusltd.github.io/gridatlas/atlas/v/202612020205/'),
+906564	VIEWS = [(393, 852), (852, 393), (1440, 900), (1920, 1080)]
+906565	MEASURE = """() => {
+906566	    const p = document.querySelector('#satnav-compact'), a = document.querySelector('#satnav-access');
+906567	    const r = p.getBoundingClientRect(), s = a.getBoundingClientRect();
+906568	    return {left:r.left, right:r.right, width:r.width, top:r.top, bottom:r.bottom,
+906569	      accessTop:s.top, accessBottom:s.bottom, viewportWidth:innerWidth, viewportHeight:innerHeight,
+906570	      overflow:p.scrollWidth > p.clientWidth + 1,
+906571	      minTarget:Math.min(...[...p.querySelectorAll('button, summary, select')]
+906572	        .filter(el=>el.getClientRects().length).map(el=>el.getBoundingClientRect().height))};
+906573	def check(browser, name, url, w, h, candidate):
+906574	    with browser.new_context(viewport={'width': w, 'height': h},
+906575	                             is_mobile=w<900, has_touch=w<900,
+906576	                             geolocation={'longitude':0.1, 'latitude':51.5, 'accuracy':5},
+906577	                             permissions=['geolocation']) as ctx:
+906579	        page.goto(url, wait_until='domcontentloaded', timeout=90000)
+906580	        page.wait_for_function(READY, timeout=120000)
+906585	        page.wait_for_function("() => !!document.querySelector('#satnav-walk-start')", timeout=30000)
+906586	        m = page.evaluate(MEASURE)
+906587	        print(name, w, h, m, flush=True)
+906588	        if not candidate:
+906590	        assert page.locator('#g203-satnav-panel-style').count() == 1
+906591	        assert 0 <= m['left'] <= 30 and 180 <= m['width'] <= 220, m
+906592	        assert m['right'] <= m['viewportWidth'] and m['top'] >= 0, m
+906593	        assert m['bottom'] <= m['accessTop'] + 1 and m['accessBottom'] <= m['viewportHeight'], m
+906594	        assert m['minTarget'] >= 44 and not m['overflow'], m
+906595	        for ident in ('satnav-from','satnav-to','satnav-location','satnav-stop',
+906596	                      'satnav-walk-start','satnav-walk-stop','satnav-add','satnav-edit',
+906597	                      'satnav-status','satnav-infrastructure','satnav-survey','satnav-layout','field-compass'):
+906598	            assert page.locator('#'+ident).count() == 1, ident
+906599	        page.evaluate("document.querySelector('#satnav-compact').satnavSurvey.replacePlan([[0.1,51.5],[0.101,51.501]])")
+906600	        before = page.evaluate("document.querySelector('#satnav-compact').satnavSurvey.getPins()")
+906601	        page.locator('#satnav-location').click()
+906602	        page.wait_for_function("() => document.querySelector('#satnav-compact').satnavSurvey.isTracking() && !!document.querySelector('#satnav-compact').satnavSurvey.getFix()",timeout=30000)
+906604	        assert page.evaluate("document.querySelector('#satnav-compact').satnavSurvey.isTracking()")
+906605	        assert page.evaluate("document.querySelector('#satnav-compact').satnavSurvey.getPins()") == before
+906606	        page.locator('#satnav-stop').click()
+906607	        assert not page.evaluate("document.querySelector('#satnav-compact').satnavSurvey.isTracking()")
+906608	        print(name, w, h, 'candidate panel and GPS continuity PASS', flush=True)
+906610	    candidate_url = os.environ['G203_TEST_URL']
+906612	            opts = {'args':['--use-gl=angle','--use-angle=swiftshader','--enable-webgl','--enable-unsafe-swiftshader']} if engine == 'chromium' else {}
+906613	            browser = getattr(p,engine).launch(**opts)
+906614	                for name, url in BASES + [('V9.203', candidate_url)]:
+906615	                    for w,h in VIEWS:
+906616	                        check(browser, name, url, w,h, name=='V9.203')
+906617	"""G203-01 real-map dock comparison; injected layout is not a published release."""
+906620	READY=run_path(str(ROOT/'tools/satnav/convergence-browser.py'))['READY']
+906621	BASE=os.getenv('G203_TEST_ORIGIN','http://127.0.0.1:8873')
+906622	CANDIDATE=os.getenv('G203_CANDIDATE_ROUTE')
+906623	SELECTORS=['#satnav-toggle','#gridatlas-mobile-tray>button:text-matches("Grid$", "i")',
+906624	           '#gridatlas-mobile-tray>button:text-matches("Subs$", "i")','#gridatlas-dash-toggle']
+906625	VIEWS=[(320,568),(393,852),(852,393),(1440,900),(2560,1440)]
+906626	GEOMETRY="""()=>{const tray=[...document.querySelectorAll('#gridatlas-mobile-tray>button')];
+906627	const nodes=[document.getElementById('satnav-toggle'),tray.find(b=>/Grid$/i.test(b.textContent.trim())),tray.find(b=>/Subs$/i.test(b.textContent.trim())),document.getElementById('gridatlas-dash-toggle')];
+906628	return nodes.map(e=>{if(!e)return null;const r=e.getBoundingClientRect();return {label:e.textContent.trim(),x:r.x,y:r.y,w:r.width,h:r.height,hit:e.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2))}})}"""
+906629	INVENTORY="""()=>[...document.querySelectorAll('#gridatlas-mobile-tray>button,#gridatlas-menu-bar button,#btn-gridpoint')].map(b=>({id:b.id,label:b.textContent.trim(),parent:b.parentElement.id,hidden:b.hidden,pressed:b.getAttribute('aria-pressed'),expanded:b.getAttribute('aria-expanded'),disabled:b.disabled,rect:b.getBoundingClientRect().toJSON()}))"""
+906630	def open_map(page,route,require_dock=True):
+906631	    page.goto(BASE+route,wait_until='domcontentloaded',timeout=90000)
+906632	    page.wait_for_function(READY,timeout=120000)
+906633	    if require_dock:
+906634	        for s in SELECTORS:
+906635	            page.locator(s).wait_for(state='visible',timeout=30000)
+906636	def diagnostic(page):
+906637	    return {"url":page.url,"viewport":page.viewport_size,
+906638	            "geometry":page.evaluate(GEOMETRY),"inventory":page.evaluate(INVENTORY)}
+906639	def historical(browser,name,w,h,generation):
+906640	    with browser.new_context(viewport={'width':w,'height':h},has_touch=w<900) as ctx:
+906642	            open_map(page,'/atlas/v/'+generation+'/',require_dock=w<900)
+906643	            if w>=900:
+906644	                # Historical desktops expose the same native layer inputs through
+906645	                # the Grid menu; the mobile shortcut tray need not be visible.
+906646	                page.wait_for_function('()=>document.documentElement.classList.contains("gridatlas-menu-hosted")')
+906647	                menu=page.locator('#gridatlas-menu-bar .gm-title').filter(has_text=re.compile(r'^Grid$'))
+906648	                expect(menu).to_be_visible()
+906649	                menu.click()
+906650	                for key in ('400','subs'):
+906651	                    proxy=page.locator('[data-gridatlas-layer-proxy="engine:'+key+'"]')
+906652	                    native=page.locator('#scada-ui-container input[data-layer-id="'+key+'"]')
+906653	                    expect(proxy).to_be_visible()
+906654	                    assert native.count()==1
+906655	                    before=native.is_checked()
+906656	                    assert proxy.is_checked()==before
+906657	                    proxy.click()
+906658	                    assert native.is_checked()!=before
+906659	                    assert native.is_checked()==before
+906660	                for selector in ('#satnav-toggle','#gridatlas-dash-toggle'):
+906661	                    expect(page.locator(selector)).to_be_visible()
+906662	            print(name,w,h,generation,'historical comparison',json.dumps(diagnostic(page)),flush=True)
+906664	            print(name,w,h,generation,'historical failure',json.dumps(diagnostic(page)),flush=True)
+906666	def row_ok(rects,w,h):
+906667	    return all(r['w']>=44 and r['h']>=44 and r['x']>=0 and r['y']>=0 and
+906668	               r['x']+r['w']<=w+1 and r['y']+r['h']<=h+1 and r['hit'] for r in rects) and (
+906669	               max(r['y'] for r in rects)-min(r['y'] for r in rects)<=1 and
+906670	               all(a['x']+a['w']<=b['x']+1 for a,b in zip(rects,rects[1:])) and rects[0]['x']<w/2)
+906671	def run(browser,name,w,h):
+906672	        assert CANDIDATE, 'A composed candidate route is mandatory'
+906673	            open_map(page,CANDIDATE)
+906674	            print(name,w,h,'candidate open failure',json.dumps(diagnostic(page)),flush=True)
+906675	        page.wait_for_function("()=>document.documentElement.hasAttribute('data-g203-compact-dock')")
+906676	        page.wait_for_function('()=>document.documentElement.classList.contains("gridatlas-menu-hosted")')
+906677	        page.wait_for_function('()=>{const a=('+GEOMETRY+')();return a.every(r=>r&&r.h>=44)&&Math.max(...a.map(r=>r.y))-Math.min(...a.map(r=>r.y))<=1}')
+906678	        rects=page.evaluate(GEOMETRY)
+906679	        print(name,w,h,'candidate geometry',json.dumps(rects),'native inventory',json.dumps(page.evaluate(INVENTORY)),flush=True)
+906680	        assert row_ok(rects,w,h), rects
+906682	        initial=toggle.get_attribute('aria-expanded')
+906683	        assert toggle.get_attribute('aria-expanded')!=initial
+906684	        assert toggle.get_attribute('aria-expanded')==initial
+906685	        # Native regional menu adopts Scope/Clear and retains hidden Tools.
+906686	        # Prove the functions remain present and operational; no child-count shortcut.
+906688	        for label in ('Grid','Subs'):
+906689	            chip=tray.locator('button').filter(has_text=re.compile(label+r'$'))
+906690	            assert chip.count()==1, (label,page.evaluate(INVENTORY))
+906691	            chip.wait_for(state='visible')
+906692	            ids=['400','275','220','132','66'] if label=='Grid' else ['subs']
+906693	            boxes=page.locator('#scada-ui-container input[data-layer-id]').evaluate_all('(a,ids)=>a.filter(b=>ids.includes(b.dataset.layerId)).map(b=>({id:b.dataset.layerId,checked:b.checked}))',ids)
+906694	            assert sorted(b['id'] for b in boxes)==sorted(ids), boxes
+906695	            ukpn=page.locator('#scada-ui-container input[data-layer-id="ukpn_secondary"]')
+906696	            assert ukpn.count()==1 and not ukpn.is_checked()
+906697	            for _ in range(2):
+906698	                expected=chip.get_attribute('aria-pressed')!='true'
+906699	                chip.click()
+906700	                assert chip.get_attribute('aria-pressed')==str(expected).lower()
+906701	                actual=page.locator('#scada-ui-container input[data-layer-id]').evaluate_all('(a,ids)=>a.filter(b=>ids.includes(b.dataset.layerId)).map(b=>b.checked)',ids)
+906702	                assert len(actual)==len(ids) and all(v==expected for v in actual), actual
+906703	                assert not ukpn.is_checked(), 'GRID/SUBS must not enable UKPN'
+906704	        menu=page.locator('#gridatlas-menu-bar')
+906705	        tools=tray.locator('button').filter(has_text=re.compile(r'^Tools'))
+906706	        assert tools.count()==1, 'original Tools control missing'
+906707	        assert menu.locator('.gm-title').count()==6, 'replacement native menus missing'
+906708	        scope_title=menu.locator('.gm-title').filter(has_text=re.compile(r'^Scope$'))
+906709	        scope_title.click()
+906710	        scope=menu.locator('button').filter(has_text=re.compile(r'◎ Scope$'))
+906711	        clear=menu.locator('button').filter(has_text=re.compile(r'✕ Clear$'))
+906712	        for control in (scope,clear,menu.locator('#btn-gridpoint')):
+906713	            assert control.count()==1
+906714	            control.wait_for(state='visible')
+906715	        initial_scope=scope.get_attribute('aria-pressed')
+906716	        scope.click()
+906717	        assert scope.get_attribute('aria-pressed')!=initial_scope
+906718	        if not scope.is_visible(): scope_title.click()
+906719	        assert scope.get_attribute('aria-pressed')==initial_scope
+906720	        if not clear.is_visible(): scope_title.click()
+906721	        clear.click()
+906722	        layers=page.locator('#gridatlas-dash-toggle')
+906723	        state_js="""()=>({full:!!(document.fullscreenElement||document.webkitFullscreenElement||document.body.classList.contains('fs-active')||document.getElementById('map-container')?.classList.contains('is-fullscreen')),curtain:document.getElementById('fs-curtain')?.classList.contains('curtain-open'),collapsed:window.__GRIDATLAS_DASH__?.collapsed})"""
+906724	        before=page.evaluate(state_js)
+906725	        layers.click()
+906726	        after=page.evaluate(state_js)
+906727	        key='curtain' if before['full'] else 'collapsed'
+906728	        assert isinstance(before[key],bool) and after[key]!=before[key], (before,after)
+906729	        assert page.evaluate(state_js)[key]==before[key]
+906730	        assert page.locator('#g203-native-dock #satnav-toggle').count()==1
+906731	        assert page.locator('#g203-native-dock #gridatlas-dash-toggle').count()==1
+906732	        print(name,w,h,'composed candidate geometry, semantic native controls and opt-in UKPN PASS',flush=True)
+906736	                for w,h in VIEWS:
+906737	                        run(browser,name,w,h)
+906738	                        failures.append((name,w,h,'candidate',str(exc)))
+906739	                    for generation in ('202612020056','202612020205'):
+906741	                            historical(browser,name,w,h,generation)
+906743	                            failures.append((name,w,h,generation,str(exc)))
+906744	                            print('FAIL',failures[-1],flush=True)
+906745	            finally:browser.close()
+906746	"""Matched 30-minute candidate soak; simulated GPS, actual application, no auto-reload.
+906747	Reports page JS heap where exposed; does not measure GPU, worker or device process RAM."""
+906748	import os,time,json
+906752	gps=run_path(str(root/'compact-browser.py'))['GPS_SPY']
+906753	name=os.environ['G203_BROWSER'];enabled=os.environ['G203_UKPN']=='on'
+906754	site='http://127.0.0.1:8873/atlas/v/202612020930/'
+906756	    opts={'args':['--use-gl=angle','--use-angle=swiftshader','--enable-webgl','--enable-unsafe-swiftshader']} if name=='chromium' else {}
+906757	    browser=getattr(p,name).launch(**opts)
+906758	    ctx=browser.new_context(viewport={'width':393,'height':852},has_touch=True,is_mobile=True)
+906759	    ctx.add_init_script(gps)
+906760	    ctx.add_init_script("""window.__g203Soak={losses:0,restores:0};document.addEventListener('webglcontextlost',()=>window.__g203Soak.losses++,true);document.addEventListener('webglcontextrestored',()=>window.__g203Soak.restores++,true)""")
+906761	    page=ctx.new_page();crashes=[];errors=[];nav=[]
+906762	    page.on('crash',lambda:crashes.append('crash'))
+906763	    page.on('pageerror',lambda e:errors.append(str(e)))
+906764	    page.on('framenavigated',lambda f:nav.append(f.url) if f==page.main_frame else None)
+906765	    page.goto(site,wait_until='domcontentloaded',timeout=90000)
+906766	    page.wait_for_function(ready,timeout=120000)
+906767	    page.evaluate("""on=>{const s=document.querySelector('#satnav-compact').satnavSurvey,m=s.getMap();m.jumpTo({center:[0.1,51.5],zoom:13});s.replacePlan([[0.1,51.5],[0.1,51.505]]);const box=document.querySelector('#scada-ui-container input[data-layer-id=ukpn_secondary]');if(box.checked!==on)box.click();}""",enabled)
+906768	    page.locator('#satnav-toggle').click()
+906769	    page.locator('#satnav-walk-start').click()
+906770	    page.evaluate("window.__lineGpsTest.emit([0.1,51.5001],4)")
+906771	    if enabled:
+906772	        page.wait_for_function("()=>window.__GRIDATLAS_UKPN_DATA__.viewportQueries>0",timeout=120000)
+906773	    start=time.monotonic();cycle=0;max_heap=0;baseline_nav=len(nav)
+906774	    while time.monotonic()-start<1800:
+906775	        page.evaluate("""i=>{const m=window.__GRIDATLAS_V9_MAP__;window.__lineGpsTest.emit([0.1,51.5001+(i%15)*.0001],4);m.jumpTo({center:[0.1+(i%4)*.015,51.5],zoom:12+(i%3)});const t=document.querySelector('#satnav-toggle');t.click();t.click();}""",cycle)
+906776	        if cycle%4==0:
+906777	            page.evaluate("""()=>{const b=document.querySelector('#scada-ui-container input[data-layer-id="11kv"]');if(b)b.click();}""")
+906778	        sample=page.evaluate("""()=>({heap:performance.memory?.usedJSHeapSize??null,gps:window.__lineGpsTest.records,gl:window.__g203Soak,ukpn:window.__GRIDATLAS_UKPN_DATA__,tracking:document.querySelector('#satnav-compact').satnavSurvey.isTracking(),route:location.pathname})""")
+906779	        if sample['heap'] is not None:max_heap=max(max_heap,sample['heap'])
+906780	        print(json.dumps({'cycle':cycle,'elapsed':round(time.monotonic()-start),'sample':sample}),flush=True)
+906781	        assert not crashes and len(nav)==baseline_nav,(crashes,nav)
+906782	        assert sample['tracking'] and len(sample['gps']['starts'])==1 and not sample['gps']['stops'],sample
+906783	        assert not sample['gl']['losses'],sample
+906784	        assert not errors,errors
+906785	        if not enabled:assert sample['ukpn']['mapRequests']==0,sample
+906786	        cycle+=1
+906787	        page.wait_for_timeout(30000)
+906788	    assert time.monotonic()-start>=1800
+906789	    print(json.dumps({'elapsed':time.monotonic()-start,'cycles':cycle,'max_page_js_heap_bytes':max_heap or None,'crashes':crashes,'pageerrors':errors,'ukpn':enabled,'browser':name}),flush=True)
+906790	    ctx.close();browser.close()
+906791	"""G203-SWARM-03: candidate-only, real composed application acceptance.
+906792	Start tools/satnav/serve.mjs 8873 from the exact checkout before running.
+906793	Simulation is not physical-device acceptance. No automatic reload or recovery.
+906795	READY = run_path(str(ROOT / "convergence-browser.py"))["READY"]
+906796	GPS = run_path(str(ROOT / "compact-browser.py"))["GPS_SPY"]
+906797	URL = os.environ["G203_TEST_URL"]
+906798	VIEWS = [(320, 568), (393, 852), (852, 393), (1440, 900), (2560, 1440)]
+906799	SNAPSHOT = """() => {
+906800	  const p = document.querySelector('#satnav-compact'), api = p.satnavSurvey;
+906801	  return {pins:api.getPins(),endpoints:api.getEndpoints(),tracking:api.isTracking(),
+906802	          gps:window.__lineGpsTest.records,
+906803	          guidance:document.querySelector('#satnav-walk-guidance').textContent};
+906804	  const box = id => {
+906805	    const r = document.getElementById(id).getBoundingClientRect();
+906806	    return {x:r.x,y:r.y,right:r.right,bottom:r.bottom,width:r.width,height:r.height};
+906807	  const panel=box('satnav-compact'), access=box('satnav-access'), dock=box('g203-native-dock');
+906808	  const overlap=(a,b)=>Math.max(0,Math.min(a.right,b.right)-Math.max(a.x,b.x))*
+906809	      Math.max(0,Math.min(a.bottom,b.bottom)-Math.max(a.y,b.y));
+906810	  return {panel,access,dock,panelAccessOverlap:overlap(panel,access),
+906811	          panelDockOverlap:overlap(panel,dock),accessDockOverlap:overlap(access,dock)};
+906812	def scenario(browser, engine, w, h):
+906813	    with browser.new_context(viewport={"width":w,"height":h},has_touch=w<900,is_mobile=w<900) as ctx:
+906814	        ctx.add_init_script(GPS)
+906815	        errors=[]
+906816	        page.on("pageerror",lambda e:errors.append(str(e)))
+906817	        page.goto(URL,wait_until="domcontentloaded",timeout=90000)
+906818	        panel=page.locator("#satnav-compact")
+906819	        toggle=page.locator("#satnav-toggle")
+906820	        page.wait_for_function("()=>!!document.querySelector('#satnav-compact')?.satnavSurvey && !!document.querySelector('#satnav-walk-start') && !!document.querySelector('#g203-native-dock')",timeout=30000)
+906821	        if not panel.is_visible():
+906822	            toggle.click()
+906823	        page.evaluate("document.querySelector('#satnav-compact').satnavSurvey.replacePlan([[0.1,51.5],[0.1,51.505]])")
+906824	        page.locator("#satnav-walk-mode").select_option("direct")
+906825	        page.locator("#satnav-walk-start").click()
+906826	        page.evaluate("window.__lineGpsTest.emit([0.1,51.5001],4)")
+906827	        page.wait_for_function("()=>document.querySelector('#satnav-compact').satnavSurvey.isTracking() && !!document.querySelector('#satnav-compact').satnavSurvey.getFix() && !document.querySelector('#satnav-walk-stop').hidden",timeout=30000)
+906828	        before=page.evaluate(SNAPSHOT)
+906829	        assert before["guidance"].strip(),before
+906830	        assert len(before["gps"]["starts"])==1 and not before["gps"]["stops"],before
+906831	        for i in range(5):
+906832	            expect(panel).to_be_hidden()
+906833	            page.evaluate("i=>window.__lineGpsTest.emit([0.1,51.5002+i*.0001],4)",i)
+906834	            hidden=page.evaluate(SNAPSHOT)
+906835	            assert hidden["tracking"] and hidden["pins"]==before["pins"] and hidden["endpoints"]==before["endpoints"],hidden
+906836	            assert hidden["gps"]==before["gps"],hidden
+906837	            expect(panel).to_be_visible()
+906838	            expect(page.locator("#satnav-walk-stop")).to_be_visible()
+906839	            after=page.evaluate(SNAPSHOT)
+906840	            assert after["tracking"] and after["pins"]==before["pins"] and after["endpoints"]==before["endpoints"],after
+906841	            assert after["gps"]==before["gps"] and after["guidance"].strip(),after
+906842	        page.locator("#satnav-walk-stop").click()
+906843	        page.wait_for_function("()=>!document.querySelector('#satnav-compact').satnavSurvey.isTracking()")
+906844	        stopped=page.evaluate(SNAPSHOT)
+906845	        assert len(stopped["gps"]["starts"])==1 and len(stopped["gps"]["stops"])==1,stopped
+906846	        assert stopped["pins"]==before["pins"] and stopped["endpoints"]==before["endpoints"],stopped
+906847	        disclosure=page.locator("#satnav-access")
+906848	        expect(disclosure).to_be_visible()
+906849	        if disclosure.evaluate("(e)=>e.open"):
+906850	            disclosure.locator("summary").click()
+906851	        collapsed=page.evaluate(MEASURE)
+906852	        disclosure.locator("summary").click()
+906853	        expect(disclosure).to_have_js_property("open",True)
+906854	        expanded=page.evaluate(MEASURE)
+906855	        print(json.dumps({"engine":engine,"viewport":[w,h],"walkTransitions":5,"collapsed":collapsed,"expanded":expanded,"pageErrors":errors}),flush=True)
+906856	        for m in (collapsed,expanded):
+906857	            assert m["panelAccessOverlap"]<=1 and m["panelDockOverlap"]<=1 and m["accessDockOverlap"]<=1,m
+906859	        for engine in os.getenv("LINE_TEST_BROWSERS","chromium,webkit").split(","):
+906860	            opts={"args":["--use-gl=angle","--use-angle=swiftshader","--enable-webgl","--enable-unsafe-swiftshader"]} if engine=="chromium" else {}
+906861	            browser=getattr(p,engine).launch(**opts)
+906862	                        scenario(browser,engine,w,h)
+906863	                    except Exception as e:
+906864	                        failures.append((engine,w,h,str(e)))
+906865	                        print("FAIL",engine,w,h,str(e),flush=True)
+906866	    assert not failures,failures
+906867	"""G203-SWARM-05: exact composed route, real service worker and CacheStorage.
+906868	Run with the existing candidate HTTP server at 127.0.0.1:8873.
+906869	No production deployment; browser emulation is not physical iPhone acceptance.
+906870	READY = run_path(str(ROOT / 'convergence-browser.py'))['READY']
+906872	ORIGIN = os.getenv('G203_TEST_ORIGIN', 'http://127.0.0.1:8873')
+906873	ROUTE = os.environ['G203_CANDIDATE_ROUTE']
+906874	assert ROUTE.startswith('/atlas/v/') and ROUTE.rstrip('/').split('/')[-1].isdigit()
+906875	URL = ORIGIN.rstrip('/') + ROUTE
+906876	PLAN_A = [[0.1, 51.5], [0.101, 51.501], [0.102, 51.502]]
+906877	PLAN_B = [[0.2, 51.6], [0.201, 51.601]]
+906878	CACHE = 'ventus-satnav-offline-plans-v1'
+906879	OTHER = ORIGIN.rstrip('/') + '/atlas/v/202612020205/__saved-field-plan__'
+906880	def live(page):
+906881	    page.goto(URL, wait_until='domcontentloaded', timeout=90000)
+906882	    page.wait_for_function(READY, timeout=120000)
+906883	    page.evaluate("document.querySelector('#satnav-compact').satnavSurvey.setPanelOpen(true)")
+906884	    area = page.locator('#satnav-field-tools details').filter(
+906885	        has=page.locator('summary', has_text='Offline plan'))
+906886	    expect(area).to_have_count(1)
+906887	    area.evaluate("(e) => e.open = true")
+906889	def pins(page):
+906890	    return page.evaluate("document.querySelector('#satnav-compact').satnavSurvey.getPins().map(p=>p.coordinate)")
+906891	def put(page, points):
+906892	    page.evaluate("p=>document.querySelector('#satnav-compact').satnavSurvey.replacePlan(p)", points)
+906893	def no_gps(page):
+906894	    assert page.evaluate("window.__lineGpsTest.records.starts.length") == 0
+906895	    assert not page.evaluate("document.querySelector('#satnav-compact')?.satnavSurvey.isTracking() ?? false")
+906896	def key_present(page):
+906897	    return page.evaluate("async ([c,k])=>!!(await caches.match(new URL('__saved-field-plan__',location.href),{cacheName:c}))", [CACHE, OTHER])
+906898	def save(area):
+906899	    area.get_by_role('button', name='Save plan', exact=True).click()
+906900	    expect(area.get_by_role('status')).to_contain_text('Saved. Reopen', timeout=25000)
+906901	def run(browser, name):
+906902	    with browser.new_context(viewport={'width':393,'height':852}, has_touch=True,
+906903	                             service_workers='allow') as ctx:
+906905	        area = live(page)
+906906	        no_gps(page)
+906907	        assert not key_present(page)
+906908	        put(page, PLAN_A)
+906909	        save(area)
+906910	        assert key_present(page)
+906911	        page.wait_for_function("navigator.serviceWorker.controller !== null", timeout=25000)
+906912	        assert page.evaluate("async()=> (await navigator.serviceWorker.getRegistration(location.href)).scope") == URL
+906913	        page.evaluate("async ([c,k])=>{const x=await caches.open(c);await x.put(k,new Response('other generation sentinel'))}", [CACHE, OTHER])
+906914	        put(page, PLAN_B)
+906915	        area.get_by_role('button', name='Use saved plan').click()
+906916	        expect(area.get_by_role('status')).to_contain_text('3 pins')
+906917	        assert pins(page) == PLAN_A
+906918	        ctx.set_offline(True)
+906919	        page.reload(wait_until='domcontentloaded', timeout=30000)
+906920	        expect(page.get_by_role('heading', name='Saved field plan')).to_be_visible()
+906921	        expect(page.locator('#summary')).to_contain_text('2 pins')
+906922	        expect(page.locator('#pin')).to_have_text('Pin 1 of 2')
+906923	        page.get_by_role('button', name='Next pin').click()
+906924	        expect(page.locator('#pin')).to_have_text('Pin 2 of 2')
+906925	        ctx.set_offline(False)
+906926	        expect(area.get_by_role('status')).to_contain_text('2 pins')
+906927	        assert pins(page) == PLAN_B
+906928	        area.get_by_role('button', name='Forget saved plan').click()
+906929	        expect(area.get_by_role('status')).to_contain_text('removed')
+906930	        assert page.evaluate("async ([c,k])=>await (await caches.match(k,{cacheName:c})).text()", [CACHE, OTHER]) == 'other generation sentinel'
+906931	        expect(area.get_by_role('status')).to_contain_text('No saved plan')
+906932	        response = page.reload(wait_until='domcontentloaded', timeout=30000)
+906933	        assert response is not None and response.status == 503
+906934	        expect(page.locator('body')).to_contain_text('no saved field plan')
+906935	        print(name, 'PASS: save, explicit restore, replacement, offline viewer, online recovery, generation isolation, forget, offline 503, GPS remains off', flush=True)
+906936	    with browser.new_context(viewport={'width':393,'height':852}) as ctx:
+906937	        ctx.add_init_script("""Object.defineProperty(CacheStorage.prototype,'open',{
+906938	          configurable:true,value:async()=>{throw new Error('Storage denied by test');}})""")
+906939	        area.get_by_role('button', name='Save plan', exact=True).click()
+906940	        expect(area.get_by_role('status')).to_contain_text('Storage denied by test', timeout=25000)
+906941	        expect(area.get_by_role('button', name='Save plan', exact=True)).to_be_enabled()
+906942	        print(name, 'PASS: injected storage denial is visible and recoverable', flush=True)
+906943	            opts = {'args':['--use-gl=angle','--use-angle=swiftshader','--enable-webgl','--enable-unsafe-swiftshader']} if name == 'chromium' else {}
+906944	            browser = getattr(p,name).launch(**opts)
+906945	                run(browser,name)
+906946	const root=resolve('atlas/v/202612020930'),j=JSON.parse(readFileSync(resolve(root,'current.json')));
+906947	assert.equal(j.generation,'202612020930');assert.equal(j.composition_version,'v9.203');
+906948	const byId=new Map(j.cartridges.map(c=>[c.id,c]));assert.equal(byId.size,j.cartridge_order.length);
+906950	for(const id of j.cartridge_order){const c=byId.get(id);assert.ok(c);if(c.slot==='after-cartridge')assert.ok(seen.has(c.after));const b=readFileSync(resolve(root,c.path));assert.equal(b.length,c.bytes,id);assert.equal(createHash('sha256').update(b).digest('hex'),c.sha256,id);seen.add(id)}
+906951	for(const p of j.runtime_dependency_pins){const b=readFileSync(resolve(p.path));assert.equal(b.length,p.bytes,p.path);assert.equal(createHash('sha256').update(b).digest('hex'),p.sha256,p.path)}
+906952	assert.equal(JSON.parse(readFileSync('atlas/current.json')).composition_version,'v9.197');
+906953	console.log('PASS',seen.size,'cartridges and',j.runtime_dependency_pins.length,'runtime dependency pins; fallback unchanged');
+906954	"""G203: real pinned UKPN viewport, no duplicate download, source eviction and neon regression."""
+906955	from playwright.sync_api import sync_playwright,expect
+906956	site='http://127.0.0.1:8873'+os.environ['G203_CANDIDATE_ROUTE']
+906957	def run(browser,name):
+906958	    with browser.new_context(viewport={'width':393,'height':852},has_touch=True) as ctx:
+906961	        page.wait_for_function("()=>document.querySelector('#scada-ui-container input[data-layer-id=ukpn_secondary]')")
+906962	        page.evaluate("""()=>{const m=window.__GRIDATLAS_V9_MAP__,box=document.querySelector('#scada-ui-container input[data-layer-id=ukpn_secondary]');if(box.checked)throw Error('UKPN not opt-in');m.jumpTo({center:[0.1,51.5],zoom:13});box.click()}""")
+906963	        page.wait_for_function("""()=>{const d=window.__GRIDATLAS_UKPN_DATA__,s=window.__GRIDATLAS_V9_MAP__.getSource('src-ukpn_secondary')?.serialize().data;return d.viewportQueries>=1&&s?.features?.length>0&&s.features.length<54558}""",timeout=120000)
+906964	        first=page.evaluate("""()=>{const d=window.__GRIDATLAS_UKPN_DATA__,s=window.__GRIDATLAS_V9_MAP__.getSource('src-ukpn_secondary').serialize().data;return {rows:s.features.length,requests:d.mapRequests,queries:d.viewportQueries}}""")
+906965	        page.evaluate("()=>window.__GRIDATLAS_V9_MAP__.jumpTo({center:[0.7,51.6],zoom:13})")
+906966	        page.wait_for_function("n=>window.__GRIDATLAS_UKPN_DATA__.viewportQueries>n",arg=first['queries'],timeout=120000)
+906967	        page.wait_for_function("""()=>{const s=window.__GRIDATLAS_V9_MAP__.getSource('src-ukpn_secondary').serialize().data;return s.features.length>0&&s.features.every(f=>f.geometry.coordinates[0]>0.3)}""",timeout=120000)
+906968	        second=page.evaluate("()=>({...window.__GRIDATLAS_UKPN_DATA__})")
+906969	        assert first['requests']==second['mapRequests']==1,(first,second)
+906970	        page.evaluate("()=>document.querySelector('#scada-ui-container input[data-layer-id=ukpn_secondary]').click()")
+906971	        page.wait_for_function("()=>window.__GRIDATLAS_V9_MAP__.getSource('src-ukpn_secondary').serialize().data.features.length===0",timeout=30000)
+906972	        print(name,'real UKPN viewport and eviction PASS',first,second,flush=True)
+906974	            try:run(b,name)
+906977	// Deviation projection stays bounded; this is NOT a navigation distance limit.
+906978	export const MAX_DEVIATION_LEG_M = 2000;
+906984	// Bounded drawing geometry at all distances; short legs retain <=750 m segments for deviation projection.
+906988	  const count = Math.min(64,Math.ceil(leg.metres / 750));
+906996	    if (Math.abs(a[0]-b[0]) > 180 || !b.every(Number.isFinite)) return null;
+907019	  if (leg.status === 'coincident') return {ok:false,reason:'Destination coincides with origin',metres:leg.metres};
+907036	import {classifyDirectLeg, directLegGeometry, MAX_DEVIATION_LEG_M} from './convergence-unlimited.mjs';
+907061	    if (leg.status === 'antimeridian') deviationLimit = 'antimeridian';
+907062	    else if (leg.metres > MAX_DEVIATION_LEG_M) deviationLimit = 'projection-unavailable';
+907121	import {createWaypointGuidance} from '../guidance/ordered-convergence-unlimited.mjs';
+907145	      return ordered.locate(fix,now);
+907154	// Execute the actual candidate lifecycle with controlled asynchronous query outcomes.
+907155	const source=readFileSync(new URL('../../atlas/modules/g203-regional-native-viewport.js',import.meta.url),'utf8');
+907156	const start=source.indexOf('    let ukpnViewportEpoch =');
+907157	const end=source.indexOf("    map.on('moveend',requestUKPNViewport);",start);
+907158	assert.ok(start>=0&&end>start,'candidate lifecycle missing');
+907159	const factory=new Function('map','RUNTIME_STATE','regionalEligible','updateUIState','window','console',source.slice(start,end)+'\nreturn {requestUKPNViewport,read:()=>({epoch:ukpnViewportEpoch,wanted:ukpnViewportWanted,loaded:ukpnViewportLoaded,busy:ukpnViewportBusy})};');
+907160	let active=true,west=0,data=[],states=[],pending=[],state={};
+907161	const map={getBounds:()=>({getWest:()=>west,getSouth:()=>51,getEast:()=>west+.1,getNorth:()=>52}),getSource:()=>({setData:fc=>data=fc.features})};
+907162	const api=factory(map,{ukpn_secondary:state},()=>active,(_,s)=>states.push(s),{__GRIDATLAS_MODULES__:{ukpnSecondary:{viewportFeatures:()=>new Promise((resolve,reject)=>pending.push({resolve,reject}))}}},{error:()=>{}});
+907163	const flush=async()=>{for(let i=0;i<10;i++)await Promise.resolve()};
+907164	const check=(name,condition)=>{assert.ok(condition,name);console.log('PASS',name)};
+907165	api.requestUKPNViewport();pending[0].resolve(['A']);await flush();check('initial A loaded',state.loaded&&data[0]==='A');
+907166	west=1;api.requestUKPNViewport();pending[1].reject(Error('simulated'));await flush();check('current failure clears old data',data.length===0);check('current failure invalidates previous key',api.read().loaded===null&&!state.loaded);
+907167	west=0;api.requestUKPNViewport();check('return to A requests new query',pending.length===3);pending[2].resolve(['A2']);await flush();check('retry restores data',state.loaded&&data[0]==='A2');
+907168	west=2;api.requestUKPNViewport();west=3;api.requestUKPNViewport();check('serialized queries',pending.length===4);pending[3].resolve(['stale']);await flush();check('stale result not committed',data[0]==='A2'&&pending.length===5);pending[4].resolve(['D']);await flush();check('latest result committed',data[0]==='D');
+907169	west=4;api.requestUKPNViewport();active=false;api.requestUKPNViewport();check('off evicts immediately',data.length===0&&!state.loaded);pending[5].resolve(['disabled']);await flush();check('off rejects late result',data.length===0&&!state.loaded);
+907170	active=true;api.requestUKPNViewport();pending[6].resolve(['E']);await flush();check('re-enable reacquires',state.loaded&&data[0]==='E');
+907171	console.log('11 viewport lifecycle checks passed (simulated queries, actual source)');
+907172	export function viewportBounds(west,south,east,north,padding=0.15) {
+907173	export function viewportSQL(west,south,east,north,padding=0.15) {
+907174	export function includesPoint(b,lon,lat) { return lat>=b.south && lat<=b.north && b.intervals.some(([a,z])=>lon>=a && lon<=z); }
+907175	import {viewportBounds,viewportSQL,includesPoint} from './viewport-query.mjs';
+907176	const cases=[[-0.4,51.4,0.1,51.7,0,-0.1,51.5,true],[-0.4,51.4,0.1,51.7,0,0.2,51.5,false],[-0.4,51.4,0.1,51.7,0,-0.4,51.4,true],[-0.4,51.4,0.1,51.7,0,0.1,51.7,true],[-0.4,51.4,0.1,51.7,0.2,0.15,51.5,true],[170,-10,-170,10,0,179,0,true],[170,-10,-170,10,0,-179,0,true],[170,-10,-170,10,0,0,0,false],[359,50,361,53,0,-0.5,51,true],[-180,-90,180,90,0,0,51,true],[-180,-90,180,90,1,179,89,true],[-1,89,1,90,0.5,0,90,true],[-1,-90,1,-89,0.5,0,-90,true],[-1,50,1,51,0,0,52,false]];
+907177	for(const [w,s,e,n,p,x,y,expected] of cases) assert.equal(includesPoint(viewportBounds(w,s,e,n,p),x,y),expected);
+907178	for(const args of [[NaN,50,1,51],[0,51,1,50],[0,-91,1,50],[0,0,1,91],[0,0,1,2,-1],[0,0,1,2,2]]) assert.throws(()=>viewportSQL(...args),RangeError);
+907179	const sql=viewportSQL(-1,50,1,52,0);
+907180	assert.ok(sql.includes('ORDER BY feature_index')&&!sql.includes(' LIMIT ')&&sql.includes('TRY_CAST')&&sql.includes('grid_ukpn_secondary.parquet'));
+907181	console.log('21 synthetic viewport/query contract checks passed');
+907182	<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ORIENT-01 neutral model</title><style>body{font:16px system-ui;background:#101e25;color:#f2f7f7;margin:0;padding:16px;max-width:390px;box-sizing:border-box}h1{font-size:19px;margin:0 0 8px}p{font-size:14px}svg{width:100%;background:#21353d;border:1px solid #617982}section{background:#152e37;border:1px solid #617982;padding:12px;margin:10px 0}button{min-height:44px;margin:4px;padding:6px;background:#e4f7f7;color:#172b32;border:0;border-radius:4px}output{display:block;font-variant-numeric:tabular-nums}small{color:#c0d2d6}</style><h1>ORIENT-01 · neutral replay</h1><small>Independent model; not GridAtlas or live GPS</small><svg viewBox="0 0 320 280" aria-label="Synthetic north-up map, stationary position and east destination"><g stroke="#425861" stroke-width="1"><path d="M0 70H320M0 140H320M0 210H320M80 0V280M160 0V280M240 0V280"/></g><path d="M28 48V15l-7 11m7-11 7 11" fill="none" stroke="white" stroke-width="2"/><text x="23" y="65" fill="white">N</text><path d="M80 140H240" stroke="#f3be62" stroke-dasharray="5 5" stroke-width="2"/><circle cx="80" cy="140" r="7" fill="#62c9f2"/><circle cx="240" cy="140" r="8" fill="#f3be62"/><text x="54" y="166" fill="white" font-size="12">Position</text><text x="212" y="166" fill="white" font-size="12">Target</text><text x="12" y="265" fill="#d1e2e4" font-size="12">Fixed synthetic coordinates · north-up</text></svg><section><output id="walk">Direct to pin · 247 m to destination · 090° true</output><output id="course">GPS course unavailable (stationary)</output><output id="heading"></output><output id="camera">Map bearing 000° · position fixed</output></section><div id="controls"></div><section><strong>Independent reference oracle</strong><output id="oracle"></output><small>Assumes simulated heading already uses true north. Not a walking route.</small></section><script>const headings=[0,45,90,135,180,270,359,1];function relative(b,h){return ((b-h+540)%360)-180}function format(n){return String(n).padStart(3,'0')}function render(h){document.querySelector('#heading').textContent='Simulated phone heading '+format(h)+'° true';let d=relative(90,h);document.querySelector('#oracle').textContent='Relative angle '+d+'° · '+(d===0?'ahead':Math.abs(d)===180?'behind':d>0?'right':'left');}for(const h of headings){const b=document.createElement('button');b.textContent=h+'°';b.onclick=()=>render(h);document.querySelector('#controls').append(b)}render(0);</script></html>
+907183	// Frozen source extract from blob 4a72e94ee1fa07dc69650adafa25b6e3f9eddf2e
+907186	function formatDegrees(degrees) {
+907190	function deviceHeading(event, screenAngle = 0) {
+907211	let count=0, degenerate=0, maxError=0;
+907212	for(const alpha of [0,1,45,90,135,180,225,270,315,359]) for(const beta of [-170,-90,-60,-20,0,20,60,90,170]) for(const gamma of [-80,-45,0,45,80]) for(const angle of [0,90,180,270]) {
+907213	let x=Math.sin(angle*radians),y=Math.cos(angle*radians),z=0;
+907214	[x,z]=[x*Math.cos(gamma*radians)+z*Math.sin(gamma*radians),-x*Math.sin(gamma*radians)+z*Math.cos(gamma*radians)];
+907215	[y,z]=[y*Math.cos(beta*radians)-z*Math.sin(beta*radians),y*Math.sin(beta*radians)+z*Math.cos(beta*radians)];
+907216	[x,y]=[x*Math.cos(alpha*radians)-y*Math.sin(alpha*radians),x*Math.sin(alpha*radians)+y*Math.cos(alpha*radians)];
+907217	const result=deviceHeading({absolute:true,alpha,beta,gamma},angle);
+907218	if(Math.hypot(x,y)<0.15){assert.equal(result,null);degenerate++;}else{assert.equal(result.reference,'sensor');const oracle=normalise(Math.atan2(x,y)/radians);const error=Math.abs((result.degrees-oracle+540)%360-180);assert.ok(error<1e-9);maxError=Math.max(maxError,error);}
+907219	count++;
+907220	console.log({count,degenerate,maxError});
+907221	const cases=[['relative',{alpha:90,beta:0,gamma:0}],['missing tilt',{absolute:true,alpha:90}],['contradictory absolute',{absolute:false,type:'deviceorientationabsolute',alpha:90,beta:0,gamma:0}],['poor accuracy',{webkitCompassHeading:90,webkitCompassAccuracy:180,beta:0,gamma:0}],['missing accuracy',{webkitCompassHeading:90,beta:0,gamma:0}],['negative accuracy',{webkitCompassHeading:90,webkitCompassAccuracy:-1,beta:0,gamma:0}],['vertical',{absolute:true,alpha:90,beta:90,gamma:0}],['invalid beta',{absolute:true,alpha:90,beta:999,gamma:0}],['invalid gamma',{absolute:true,alpha:90,beta:0,gamma:999}],['stale timestamp',{absolute:true,alpha:90,beta:0,gamma:0,timeStamp:0}]];
+907222	for(const [name,event] of cases)console.log(name,JSON.stringify(deviceHeading(event)));
+907223	function replay(events) {
+907224	  let now=0, generation=0, active=false, permission="idle", screen=0, heading=null, fix=null, lastH=-1,lastF=-1,target=90;
+907225	  const finite=Number.isFinite;
+907226	  const norm=x=>((x%360)+360)%360;
+907227	  const angle=x=>norm(x+180)-180;
+907228	  return events.map(e=>{
+907229	    if(!finite(e.at)||e.at<now)throw Error("nonmonotonic replay clock");
+907230	    now=e.at;
+907231	    if(e.type==="start"){generation++;active=false;permission="pending";heading=fix=null;lastH=lastF=-1;}
+907232	    if(e.type==="grant"&&e.gen===generation&&permission==="pending"){active=true;permission="granted";}
+907233	    if(e.type==="deny"&&e.gen===generation&&permission==="pending"){active=false;permission="denied";}
+907234	    if(e.type==="stop"){generation++;active=false;permission="idle";heading=fix=null;lastH=lastF=-1;}
+907235	    if(e.type==="screen"&&[0,90,180,270].includes(e.angle)&&screen!==e.angle){screen=e.angle;heading=null;}
+907236	    if(e.type==="target"){target=e.bearing;}
+907237	    if(active&&e.gen===generation&&e.type==="heading"&&finite(e.ts)&&e.ts>lastH&&e.ts<=now&&now-e.ts<=2000&&finite(e.deg)&&e.deg>=0&&e.deg<360&&finite(e.accuracy)&&e.accuracy>=0&&e.accuracy<=30&&e.screen===screen&&["true","magnetic","sensor"].includes(e.ref)&&e.tiltValid===true){
+907238	      // A fresh true observation takes precedence over incompatible frames.
+907239	      if(!(heading&&heading.ref==="true"&&now-heading.ts<=2000&&e.ref!=="true")){heading={deg:e.deg,ts:e.ts,ref:e.ref};lastH=e.ts;}
+907240	    if(active&&e.gen===generation&&e.type==="fix"&&finite(e.ts)&&e.ts>lastF&&e.ts<=now&&now-e.ts<=5000&&finite(e.accuracy)&&e.accuracy>=0&&e.accuracy<=30&&finite(e.speed)&&e.speed>=0){
+907241	      fix={ts:e.ts,course:e.speed>0&&finite(e.course)&&e.course>=0&&e.course<360?e.course:null};lastF=e.ts;
+907242	    const h=active&&heading&&now-heading.ts<=2000?heading:null;
+907243	    const f=active&&fix&&now-fix.ts<=5000?fix:null;
+907244	    const state=!active?permission:!f?"no-fix":!h?"no-heading":h.ref!=="true"?"incompatible":!finite(target)||target<0||target>=360?"no-target":"ready";
+907245	    return [state,state==="ready"?angle(target-h.deg):null,f?f.course:null];
+907247	  const start={type:"start",at:0},grant={type:"grant",at:0,gen:1};
+907248	  const fix=(at=0,extras={})=>({type:"fix",at,ts:at,gen:1,accuracy:3,speed:0,course:90,...extras});
+907249	  const h=(deg,at=0,extras={})=>({type:"heading",at,ts:at,gen:1,deg,accuracy:5,ref:"true",screen:0,tiltValid:true,...extras});
+907250	  const tick=at=>({type:"tick",at});
+907251	  const prefix=[start,grant,fix()];
+907252	  const cases=[
+907253	    ["stationary north",[...prefix,h(0)],["ready",90,null]],
+907254	    ["stationary east",[...prefix,h(90)],["ready",0,null]],
+907255	    ["stationary south",[...prefix,h(180)],["ready",-90,null]],
+907256	    ["stationary west",[...prefix,h(270)],["ready",-180,null]],
+907257	    ["wrap 359",[...prefix,h(359)],["ready",91,null]],
+907258	    ["wrap 1",[...prefix,h(359),h(1,1)],["ready",89,null]],
+907259	    ["walking sideways",[...prefix,fix(1,{speed:1.5,course:90}),h(0,1)],["ready",90,90]],
+907260	    ["reverse course not heading",[...prefix,h(0),fix(1,{speed:1.5,course:270})],["ready",90,270]],
+907261	    ["reverse handset",[...prefix,h(90),h(270,1)],["ready",-180,null]],
+907262	    ["screen invalidates",[...prefix,h(90),{type:"screen",at:1,angle:90}],["no-heading",null,null]],
+907263	    ["screen new observation",[...prefix,h(90),{type:"screen",at:1,angle:90},h(180,2,{screen:90})],["ready",-90,null]],
+907264	    ["wrong screen",[...prefix,h(90),{type:"screen",at:1,angle:90},h(180,2)],["no-heading",null,null]],
+907265	    ["missing events",[...prefix,tick(1000)],["no-heading",null,null]],
+907266	    ["heading age boundary",[...prefix,h(90),tick(2000)],["ready",0,null]],
+907267	    ["heading expired",[...prefix,h(90),tick(2001)],["no-heading",null,null]],
+907268	    ["delayed heading",[...prefix,h(90,2500,{ts:0})],["no-heading",null,null]],
+907269	    ["out of order",[...prefix,h(90,10),h(180,11,{ts:9})],["ready",0,null]],
+907270	    ["duplicate",[...prefix,h(90,10),h(180,11,{ts:10})],["ready",0,null]],
+907271	    ["future timestamp",[...prefix,h(90,10,{ts:11})],["no-heading",null,null]],
+907272	    ["stale fix",[...prefix,h(90,5001)],["no-fix",null,null]],
+907273	    ["fix age boundary",[...prefix,h(90,5000)],["ready",0,null]],
+907274	    ["delayed fix",[start,grant,fix(5001,{ts:0}),h(90,5001)],["no-fix",null,null]],
+907275	    ["poor fix",[start,grant,fix(0,{accuracy:31}),h(90)],["no-fix",null,null]],
+907276	    ["magnetic only",[...prefix,h(90,0,{ref:"magnetic"})],["incompatible",null,null]],
+907277	    ["unknown sensor frame",[...prefix,h(90,0,{ref:"sensor"})],["incompatible",null,null]],
+907278	    ["dual stream",[...prefix,h(90),h(180,1,{ref:"magnetic"})],["ready",0,null]],
+907279	    ["fallback incompatible after expiry",[...prefix,h(90),h(180,2001,{ref:"magnetic"})],["incompatible",null,null]],
+907280	    ["missing tilt",[...prefix,h(90,0,{tiltValid:false})],["no-heading",null,null]],
+907281	    ["poor accuracy",[...prefix,h(90,0,{accuracy:180})],["no-heading",null,null]],
+907282	    ["missing accuracy",[...prefix,h(90,0,{accuracy:null})],["no-heading",null,null]],
+907283	    ["invalid angle",[...prefix,h(999)],["no-heading",null,null]],
+907284	    ["denied",[start,{type:"deny",at:1,gen:1},fix(2),h(90,2)],["denied",null,null]],
+907285	    ["stop pending",[start,{type:"stop",at:1},{type:"grant",at:2,gen:1},fix(2),h(90,2)],["idle",null,null]],
+907286	    ["stop live",[...prefix,h(90),{type:"stop",at:1},h(180,2)],["idle",null,null]],
+907287	    ["target removed",[...prefix,h(90),{type:"target",at:1,bearing:null}],["no-target",null,null]],
+907288	    ["target replaced",[...prefix,h(90),{type:"target",at:1,bearing:180}],["ready",90,null]]
+907289	  let assertions=0;const eq=(a,b,label)=>{assertions++;if(JSON.stringify(a)!==JSON.stringify(b))throw Error(label+" "+JSON.stringify(a)+" expected "+JSON.stringify(b));};
+907290	  for(const [name,events,expected] of cases){const first=replay(events);eq(first.at(-1),expected,name);eq(replay(events),first,name+" deterministic");}
+907291	  for(let d=0;d<360;d++){const expected=d<=90?90-d:d<=270?90-d:450-d;eq(replay([...prefix,h(d)]).at(-1),["ready",expected===180?-180:expected,null],"circle "+d);}
+907292	  return {scenarios:cases.length,assertions,circle:360,results:cases.map(([name,events,expected])=>({name,expected,actual:replay(events).at(-1)}))};
+907293	console.log(JSON.stringify(run(), null, 2));
+907294	function benchmark(){
+907295	 const norm=x=>((x%360)+360)%360,delta=(a,b)=>norm(a-b+180)-180,err=(a,b)=>Math.abs(delta(a,b));
+907296	 const dt=100, N=120, noise=[-8,6,-4,9,-2,5,-7,3,1,-3];
+907297	 const trace=(name,truth,observed,step=null)=>({name,step,rows:Array.from({length:N},(_,i)=>({t:i*dt,truth:norm(truth(i)),sample:norm(observed(i))}))});
+907298	 const traces=[
+907299	 trace("stationary-wrap",()=>0,i=>noise[i%10]),
+907300	 trace("boundary",()=>25,i=>25+noise[i%10]),
+907301	 trace("steady-turn",i=>350+i*2,i=>350+i*2+noise[i%10]),
+907302	 trace("reversal-180",i=>i<40?0:180,i=>(i<40?0:180)+noise[i%10],40),
+907303	 trace("reversal-90",i=>i<40?90:180,i=>(i<40?90:180)+noise[i%10],40),
+907304	 trace("isolated-spike",()=>0,i=>i===40?165:noise[i%10]),
+907305	 trace("constant-bias",()=>0,i=>20+noise[i%10]),
+907306	 trace("persistent-disturbance",()=>0,i=>i<40?noise[i%10]:150+noise[i%10])
+907308	 function estimator(kind){
+907309	  let history=[],value=null,pending=null;
+907310	  return {reset(){history=[];value=pending=null;},push(sample){
+907311	   if(sample===null){this.reset();return null;}
+907312	   if(kind==="raw")return sample;
+907313	   if(kind==="mean5"){
+907314	    history.push(sample);if(history.length>5)history.shift();
+907315	    let x=0,y=0;for(const a of history){x+=Math.cos(a*Math.PI/180);y+=Math.sin(a*Math.PI/180);}
+907316	    return Math.hypot(x,y)/history.length<0.15?null:norm(Math.atan2(y,x)*180/Math.PI);
+907317	   if(value===null){value=sample;return value;}
+907318	   if(kind==="adaptive"&&err(sample,value)>=60){
+907319	    if(pending!==null&&err(sample,pending)<=25){value=sample;pending=null;return value;}
+907320	    pending=sample;return null;
+907321	   pending=null;
+907322	   value=norm(value+(1-Math.exp(-dt/300))*delta(sample,value));return value;
+907324	 function label(h,previous,hyst){if(h===null)return null;const a=err(h,0);if(!hyst)return a<=25?"ahead":"turn";return previous==="ahead"?(a>30?"turn":"ahead"):previous==="turn"?(a<20?"ahead":"turn"):a<=25?"ahead":"turn";}
+907325	 function metrics(kind,tr){
+907326	  const e=estimator(kind);let prev=null,hprev=null,changes=0,hchanges=0,unavailable=0,wrong=0,updates=0,last=null,sum=0,sq=0,max=0,available=0;
+907327	  const series=tr.rows.map(r=>{const v=e.push(r.sample),a=label(v,prev,false),b=label(v,hprev,true);
+907328	   if(a!==null&&prev!==null&&a!==prev)changes++;if(b!==null&&hprev!==null&&b!==hprev)hchanges++;prev=a;hprev=b;
+907329	   if(v===null){unavailable++;last=null;return null;}
+907330	   const x=err(v,r.truth);sum+=x;sq+=x*x;max=Math.max(max,x);available++;if(x>45)wrong++;
+907331	   if(last===null||err(last,v)>=1){updates++;last=v;}return x;
+907332	  let settle=null;if(tr.step!==null){for(let i=tr.step;i<=series.length-5;i++){if(series.slice(i,i+5).every(x=>x!==null&&x<=10)){settle=(i-tr.step)*dt;break;}}}
+907333	  return {mae:sum/available,rmse:Math.sqrt(sq/available),max,unavailable,wrong,changes,hchanges,updates,settle};
+907334	 let assertions=0;const check=(ok,name)=>{assertions++;if(!ok)throw Error(name)};
+907335	 const kinds=["raw","mean5","ema","adaptive"];
+907336	 const results=traces.map(tr=>({name:tr.name,methods:Object.fromEntries(kinds.map(k=>[k,metrics(k,tr)]))}));
+907337	 for(const k of kinds){let e=estimator(k);check(err(e.push(359),359)<1e-9,k+" initial");check(err(e.push(1),0)<=1.00000001,k+" wrap");check(e.push(null)===null,k+" reset");check(err(e.push(180),180)<1e-9,k+" restart");}
+907338	 let e=estimator("adaptive");e.push(0);check(e.push(180)===null,"suspend reversal");check(e.push(179)===179,"confirm reversal");e.reset();e.push(0);check(e.push(165)===null,"spike");check(e.push(1)!==null,"spike recovery");
+907339	 for(const tr of traces)for(const k of kinds){const m=metrics(k,tr);check(JSON.stringify(m)===JSON.stringify(metrics(k,tr)),tr.name+" "+k+" reproducible");check(Number.isFinite(m.mae)&&m.mae>=0&&m.mae<=180&&m.max<=180&&m.unavailable<=N,"bounded");}
+907340	 return {assertions,scenarios:traces.length,samples:N*traces.length,evaluations:N*traces.length*kinds.length,dt,results};
+907341	console.log(JSON.stringify(benchmark(), null, 2));
+907342	 const norm=x=>((x%360)+360)%360;
+907343	 const delta=(a,b)=>norm(a-b+180)-180;
+907344	 const valid=x=>Number.isFinite(x);
+907345	 const sigma=h=>Math.hypot(.26,5417/h);
+907346	 function convert(s,m){
+907347	  const fail=reason=>({state:"unavailable",reason,heading:null,map:"north-up"});
+907348	  if(!s||!valid(s.heading)||s.heading<0||s.heading>=360||!valid(s.accuracy)||s.accuracy<0||s.accuracy>30||s.fresh!==true)return fail("sensor");
+907349	  if(s.disturbed===true)return fail("disturbance");
+907350	  if(s.reference==="true"&&s.verifiedTrue===true)return {state:"available",heading:s.heading,budget:s.accuracy,map:"eligible"};
+907351	  if(s.reference!=="magnetic")return fail("reference");
+907352	  if(!m||m.model!=="WMM2025"||m.verified!==true||m.applicable!==true||!valid(m.year)||m.year<2025||m.year>=2030||!valid(m.D)||Math.abs(m.D)>180||!valid(m.H)||m.H<0||!valid(m.extra)||m.extra<0)return fail("model");
+907353	  if(m.H<2000)return fail("blackout");
+907354	  if(m.H<6000)return fail("caution");
+907355	  const budget=s.accuracy+2*sigma(m.H)+m.extra;
+907356	  if(budget>30)return fail("budget");
+907357	  return {state:"available",heading:norm(s.heading+m.D),budget,map:"eligible"};
+907358	 let passed=0;function check(v,label){if(!v)throw Error(label);passed++}
+907359	 const s={heading:90,accuracy:5,reference:"magnetic",fresh:true};
+907360	 const m={model:"WMM2025",verified:true,applicable:true,year:2026.92,D:0,H:20000,extra:1};
+907361	 let maxCorrected=0,maxUncorrected=0,sumRaw=0,sweep=0;
+907362	 for(let h=0;h<360;h++)for(const D of [-120,-30,-5,0,5,30,120]){
+907363	  const out=convert({...s,heading:h},{...m,D});
+907364	  let expected=h+D;if(expected<0)expected+=360;if(expected>=360)expected-=360;
+907365	  check(out.state==="available","available");check(out.heading===expected,"sign/wrap");
+907366	  let target=expected+90;if(target>=360)target-=360;
+907367	  check(delta(target,out.heading)===90,"relative target");
+907368	  const rawErr=Math.abs(delta(h,expected)),correctedErr=Math.abs(delta(out.heading,expected));
+907369	  sumRaw+=rawErr;maxUncorrected=Math.max(maxUncorrected,rawErr);maxCorrected=Math.max(maxCorrected,correctedErr);sweep++;
+907371	 ["missing model",s,null,"model"],["unknown reference",{...s,reference:"sensor"},m,"reference"],["unverified true",{...s,reference:"true"},m,"reference"],["old epoch",s,{...m,year:2024.99},"model"],["expired",s,{...m,year:2030},"model"],["wrong model",s,{...m,model:"unknown"},"model"],["unverified coefficients",s,{...m,verified:false},"model"],["wrong location",s,{...m,applicable:false},"model"],["missing D",s,{...m,D:null},"model"],["D outside",s,{...m,D:181},"model"],["H missing",s,{...m,H:null},"model"],["H negative",s,{...m,H:-1},"model"],["blackout",s,{...m,H:1999},"blackout"],["caution start",s,{...m,H:2000},"caution"],["caution end",s,{...m,H:5999},"caution"],["negative accuracy",{...s,accuracy:-1},m,"sensor"],["absent accuracy",{...s,accuracy:null},m,"sensor"],["stale",{...s,fresh:false},m,"sensor"],["invalid angle",{...s,heading:360},m,"sensor"],["excess budget",{...s,accuracy:29},m,"budget"],["known disturbance",{...s,disturbed:true},m,"disturbance"],["missing extra",s,{...m,extra:null},"model"]];
+907372	 for(const [name,a,b,reason] of cases){const out=convert(a,b);check(out.reason===reason,name);check(out.heading===null&&out.map==="north-up",name+" fallback");}
+907373	 const trueOut=convert({...s,reference:"true",verifiedTrue:true}, {...m,D:20});check(trueOut.heading===90,"no double correction");
+907374	 check(convert(s,{...m,H:6000}).state==="available","6000 boundary");
+907375	 check(convert(s,{...m,year:2025}).state==="available","2025 boundary");
+907376	 check(convert(s,{...m,year:2029.999}).state==="available","2029 boundary");
+907377	 let severe=0,suppressed=0;
+907378	 for(let i=0;i<120;i++){const truth=0,D=12,bias=i>=40?150:0,heading=norm(truth-D+bias);const out=convert({...s,heading},{...m,D});if(Math.abs(delta(out.heading,truth))>45)severe++;const guarded=convert({...s,heading,disturbed:i>=40},{...m,D});if(guarded.heading===null)suppressed++;}
+907379	 check(severe===80,"persistent bias survives");check(suppressed===80,"known bias suppressed");
+907380	 const uncertainties=[2000,6000,10000,20000,40000].map(H=>({H,sigma:sigma(H)}));
+907381	 check(uncertainties.every((v,i)=>i===0||v.sigma<uncertainties[i-1].sigma),"uncertainty decreases");
+907382	 return {passed,sweep,gateCases:cases.length,maxCorrected,maxUncorrected,meanUncorrected:sumRaw/sweep,severe,suppressed,uncertainties};
+907383	console.log(JSON.stringify(benchmark(),null,2));
+907384	function lifecycleBenchmark(){
+907385	 const stats={assertions:0,passed:0,scenarios:0,cycles:0,maxCompassListeners:0,maxGpsWatches:0,lateCallbacksRejected:0};
+907386	 function eq(a,b,label){stats.assertions++;if(a!==b)throw Error(label+": "+a+" != "+b);stats.passed++;}
+907387	 function model(){
+907388	  let now=10000,visible=true, page=true;
+907389	  const create=()=>({gen:0,phase:"unavailable",active:0,last:null,seen:-Infinity,reason:"idle"});
+907390	  const c=create(),g=create();
+907391	  function stop(x,reason="stopped",phase="unavailable"){x.gen++;x.active=0;x.last=null;x.seen=-Infinity;x.phase=phase;x.reason=reason;}
+907392	  function start(x,gesture,available=true){if(!gesture||!visible||!page)return null;if(x.active||x.phase==="pending")return null;if(!available){stop(x,"unsupported");return null;}stop(x,"requesting","pending");return x.gen;}
+907393	  function resolve(x,token,result){if(token!==x.gen||x.phase!=="pending"||!visible||!page){stats.lateCallbacksRejected++;return false;}if(result!=="granted"&&result!=="implicit"){stop(x,result,result==="denied"?"denied":"unavailable");return false;}x.active=x===c?2:1;x.phase="unavailable";x.reason="awaiting sample";stats.maxCompassListeners=Math.max(stats.maxCompassListeners,c.active);stats.maxGpsWatches=Math.max(stats.maxGpsWatches,g.active);return true;}
+907394	  function sample(x,token,t,value,quality=true){if(token!==x.gen||!x.active||!visible||!page){stats.lateCallbacksRejected++;return false;}if(!Number.isFinite(t)||t>now||t<=x.seen||now-t>2000)return false;x.seen=t;if(!quality||!Number.isFinite(value)){x.last=null;x.phase="degraded";x.reason="quality";return false;}x.last={t,value};x.phase="fresh";x.reason="valid";return true;}
+907395	  function read(x){if(x.last&&now-x.last.t>2000){x.last=null;x.phase="degraded";x.reason="stale";}return {phase:x.phase,value:x.last?.value??null};}
+907396	  function hide(){visible=false;stop(c,"hidden");stop(g,"hidden");}
+907397	  function show(){visible=true;}
+907398	  function leave(){hide();page=false;}
+907399	  function restore(){page=true;show();}
+907400	  return {c,g,start,resolve,sample,read,stop,hide,show,leave,restore,advance:n=>now+=n,clock:()=>now};
+907401	 function scenario(fn){stats.scenarios++;fn(model());}
+907402	 scenario(m=>{eq(m.start(m.c,false),null,"no gesture");eq(m.c.active,0,"no listeners");eq(m.g.active,0,"no watch");});
+907403	 scenario(m=>{eq(m.start(m.c,true,false),null,"unsupported");eq(m.read(m.c).phase,"unavailable","unsupported state");});
+907404	 for(const outcome of ["denied","rejected","error","timeout"]){scenario(m=>{const t=m.start(m.c,true);eq(m.c.active,0,"pending no listeners");eq(m.resolve(m.c,t,outcome),false,"failed permission");eq(m.c.active,0,"no listeners");eq(m.g.active,0,"no GPS");eq(m.read(m.c).phase,outcome==="denied"?"denied":"unavailable","failure state");});}
+907405	 for(const action of ["stop","hide","leave"]){scenario(m=>{const t=m.start(m.c,true);if(action==="stop")m.stop(m.c);else m[action]();eq(m.resolve(m.c,t,"granted"),false,"late grant");eq(m.c.active,0,"late listener");eq(m.read(m.c).value,null,"no stale display");});}
+907406	 scenario(m=>{const t=m.start(m.c,true);eq(m.start(m.c,true),null,"duplicate pending");eq(m.resolve(m.c,t,"granted"),true,"grant");eq(m.start(m.c,true),null,"duplicate active");eq(m.c.active,2,"one pair");eq(m.resolve(m.c,t,"granted"),false,"duplicate grant");eq(m.c.active,2,"one pair still");});
+907407	 scenario(m=>{const g=m.start(m.g,true),c=m.start(m.c,true);m.resolve(m.g,g,"granted");m.resolve(m.c,c,"denied");eq(m.g.active,1,"GPS survives compass denial");eq(m.sample(m.g,g,m.clock(),25),true,"GPS usable");eq(m.read(m.g).value,25,"GPS value");eq(m.c.active,0,"compass off");});
+907408	 scenario(m=>{const g=m.start(m.g,true),c=m.start(m.c,true);m.resolve(m.c,c,"implicit");m.resolve(m.g,g,"denied");eq(m.c.active,2,"compass survives GPS denial");eq(m.g.active,0,"GPS off");});
+907409	 scenario(m=>{const t=m.start(m.c,true);m.resolve(m.c,t,"granted");eq(m.read(m.c).phase,"unavailable","grant not reading");eq(m.sample(m.c,t,m.clock(),0),true,"north valid");eq(m.read(m.c).value,0,"zero preserved");m.advance(2000);eq(m.read(m.c).phase,"fresh","inclusive boundary");m.advance(1);eq(m.read(m.c).phase,"degraded","stale without timer");eq(m.read(m.c).value,null,"stale suppressed");});
+907410	 scenario(m=>{const t=m.start(m.c,true);m.resolve(m.c,t,"granted");eq(m.sample(m.c,t,m.clock()-2001,90),false,"late sample");eq(m.sample(m.c,t,m.clock()+1,90),false,"future");eq(m.sample(m.c,t,NaN,90),false,"unknown timestamp");eq(m.sample(m.c,t,m.clock(),90),true,"valid");eq(m.sample(m.c,t,m.clock(),180),false,"duplicate");eq(m.read(m.c).value,90,"unchanged");m.advance(10);eq(m.sample(m.c,t,m.clock(),180,false),false,"bad newest");eq(m.read(m.c).value,null,"bad newest clears");eq(m.sample(m.c,t,m.clock()-1,30),false,"old valid cannot revive");m.advance(1);eq(m.sample(m.c,t,m.clock(),30),true,"recovered");});
+907411	 scenario(m=>{const t=m.start(m.c,true);m.resolve(m.c,t,"granted");m.sample(m.c,t,m.clock(),20);m.stop(m.c);const u=m.start(m.c,true);m.resolve(m.c,u,"granted");eq(m.sample(m.c,t,m.clock(),200),false,"old generation");eq(m.read(m.c).value,null,"not revived");eq(m.sample(m.c,u,m.clock(),80),true,"new generation");});
+907412	 scenario(m=>{const t=m.start(m.c,true);m.resolve(m.c,t,"granted");const g=m.start(m.g,true);m.resolve(m.g,g,"implicit");m.stop(m.c);eq(m.g.active,1,"compass stop independent");m.stop(m.g);eq(m.c.active,0,"both stopped");eq(m.g.active,0,"watch cleared");});
+907413	 scenario(m=>{for(let i=0;i<1000;i++){stats.cycles++;const c=m.start(m.c,true),g=m.start(m.g,true);eq(m.resolve(m.c,c,"granted"),true,"cycle grant");eq(m.resolve(m.g,g,"implicit"),true,"cycle watch");eq(m.c.active,2,"pair");eq(m.g.active,1,"watch");m.sample(m.c,c,m.clock(),i%360);m.sample(m.g,g,m.clock(),i);if(i%2)m.leave();else m.hide();eq(m.c.active,0,"cleanup compass");eq(m.g.active,0,"cleanup GPS");eq(m.read(m.c).value,null,"clear heading");eq(m.read(m.g).value,null,"clear fix");eq(m.sample(m.c,c,m.clock(),5),false,"queued heading");eq(m.sample(m.g,g,m.clock(),5),false,"queued GPS");m.restore();eq(m.c.active,0,"no resume acquisition");eq(m.g.active,0,"no resume watch");m.advance(5);}});
+907414	 return stats;
+907415	console.log(JSON.stringify(lifecycleBenchmark(),null,2));
+907416	const norm=x=>((x%360)+360)%360, delta=(b,h)=>norm(b-h+180)-180;
+907417	const labels=["ahead","right","behind","left"], centers={ahead:0,right:90,behind:180,left:270};
+907418	const nominal=d=>labels[Math.floor(norm(d+45)/90)];
+907419	const stable=(d,prev)=>prev&&Math.abs(delta(d,centers[prev]))<=50?prev:nominal(d);
+907420	const validAngle=x=>Number.isFinite(x)&&x>=0&&x<360;
+907421	function model(){let key=null,prev=null;return (h,t,now)=>{
+907422	const next=t?JSON.stringify([t.id,t.revision,t.generation,h?.generation]):null;
+907423	if(next!==key){prev=null;key=next;}
+907424	const fail=reason=>{prev=null;return {angle:null,label:null,reason};};
+907425	if(!t||!t.valid||!Number.isFinite(t.distance)||t.distance<0||!t.id||!Number.isInteger(t.revision)||!Number.isInteger(t.generation))return fail("target");
+907426	if(t.distance===0)return fail("coincident");
+907427	if(!h||h.state!=="fresh"||h.reference!=="true"||t.reference!=="true"||!validAngle(h.angle)||!validAngle(t.bearing)||!Number.isInteger(h.generation)||h.generation!==t.generation)return fail("reference-or-state");
+907428	if(!Number.isFinite(now)||!Number.isFinite(h.time)||!Number.isFinite(t.time)||now-h.time<0||now-h.time>2000||now-t.time<0||now-t.time>2000)return fail("age");
+907429	if(h.disturbed!==false||!Number.isFinite(h.uncertainty)||!Number.isFinite(t.uncertainty)||h.uncertainty<0||t.uncertainty<0||h.uncertainty+t.uncertainty>20)return fail("quality");
+907430	const angle=delta(t.bearing,h.angle),label=stable(angle,prev);prev=label;
+907431	const ambiguity=Math.min(...[45,135,-45,-135].map(b=>Math.abs(delta(angle,b))))<=h.uncertainty+t.uncertainty;
+907432	return {angle,label,ambiguity,reason:null};
+907433	};}
+907434	let n=0;const groups={};let g="geometry";function check(ok,msg){n++;groups[g]=(groups[g]||0)+1;if(!ok)throw Error(msg);}
+907435	let maxError=0;
+907436	for(let h=0;h<360;h++)for(let b=0;b<360;b++){const d=delta(b,h),r=Math.PI/180;const east=Math.sin(b*r)*Math.cos(h*r)-Math.cos(b*r)*Math.sin(h*r),north=Math.cos(b*r)*Math.cos(h*r)+Math.sin(b*r)*Math.sin(h*r);const oracle=Math.atan2(east,north)/r;const err=Math.abs(delta(d,oracle));maxError=Math.max(maxError,err);check(err<1e-9,"vector");check(d>=-180&&d<180,"range");check(delta(norm(b+137),norm(h+137))===d,"rotation");check(nominal(d)===labels[Math.floor(((b-h+405)%360)/90)],"quadrant");}
+907437	g="fractional";for(let i=0;i<3600;i++){const h=i/10,b=norm(359.95-i/20);const d=delta(b,h);check(Math.abs(delta(norm(h+d),b))<1e-9,"reconstruct");check(d>=-180&&d<180,"range");}
+907438	g="boundary";let rawChanges=0,stableChanges=0;for(const edge of [45,135,225,315]){let p=nominal(edge-2),raw=p;for(let i=0;i<100;i++){const d=delta(edge+(i%2?2:-2),0),a=nominal(d),s=stable(d,p);rawChanges+=a!==raw;stableChanges+=s!==p;check(s===p,"jitter");raw=a;p=s;}check(stable(delta(edge+6,0),p)===nominal(edge+6),"forward");check(stable(delta(edge-6,0),nominal(edge+6))===nominal(edge-6),"reverse");}
+907439	g="validity";const h={angle:0,state:"fresh",reference:"true",time:1000,generation:1,uncertainty:3,disturbed:false},t={id:"neutral",revision:1,generation:1,valid:true,distance:100,bearing:45,reference:"true",time:1000,uncertainty:2};let m=model();check(m(h,t,1000).ambiguity,"ambiguity");check(m(h,{...t,bearing:90},3000).angle===90,"inclusive");check(m(h,t,3001).angle===null,"expiry");const badH=[null,{state:"denied"},{state:"degraded"},{state:"unavailable"},{reference:"magnetic"},{angle:null},{angle:NaN},{angle:360},{angle:-1},{time:1001},{time:NaN},{generation:2},{uncertainty:undefined},{uncertainty:19},{uncertainty:-1},{disturbed:true},{disturbed:undefined}];for(const v of badH){const a=m(v===null?null:{...h,...v},t,1000);check(a.angle===null&&a.label===null,"bad heading");}
+907440	const badT=[null,{valid:false},{distance:0},{distance:-1},{distance:NaN},{bearing:null},{bearing:NaN},{reference:"magnetic"},{time:1001},{time:-1001},{revision:null},{id:""},{generation:2},{uncertainty:NaN}];for(const v of badT){const a=m(h,v===null?null:{...t,...v},1000);check(a.angle===null&&a.label===null,"bad target");}
+907441	g="reset";for(let i=0;i<1000;i++){m=model();check(m(h,{...t,bearing:44},1000).label==="ahead","seed");check(m(h,{...t,bearing:47},1000).label==="ahead","hold");check(m(h,{...t,bearing:47,revision:2},1000).label==="right","revision");check(m(h,{...t,bearing:44,revision:2},1000).label==="right","hold reverse");check(m({...h,state:"degraded"},t,1000).label===null,"clear");check(m(h,{...t,bearing:44,revision:2},1000).label==="ahead","reacquire");check(m({...h,angle:180},{...t,bearing:0,revision:3},1000).label==="behind","reversal");check(m({...h,course:90},{...t,bearing:0,revision:4},1000).angle===0,"course ignored");}
+907442	return {assertions:n,passed:n,groups,integerPairs:129600,fractionalPairs:3600,boundarySamples:400,rawChanges,stableChanges,resetCycles:1000,maxVectorErrorDeg:maxError,thresholds:{hysteresisDeg:5,maxCombinedUncertaintyDeg:20,maxAgeMs:2000},limitations:"synthetic model; no browser, field test or composition"};
+907443	<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>ORIENT-09 neutral study</title>
+907444	*{box-sizing:border-box}body{margin:0;font:16px system-ui,sans-serif;background:#b9b9b9;color:#fff}.map{min-height:100dvh;background:repeating-linear-gradient(37deg,#e7e7e7 0 20px,#24332b 20px 40px,#74634a 40px 60px)}.dock{position:fixed;z-index:2;top:calc(8px + var(--safe-top,env(safe-area-inset-top,0px)));left:calc(8px + var(--safe-left,env(safe-area-inset-left,0px)));right:calc(8px + var(--safe-right,env(safe-area-inset-right,0px)));max-width:360px;margin-inline:auto;background:#101820;color:#fff;border:2px solid #fff;border-radius:16px;padding:12px;text-align:center;max-height:calc(100dvh - 16px - var(--safe-top,env(safe-area-inset-top,0px)) - var(--safe-bottom,env(safe-area-inset-bottom,0px)));overflow:auto}.dock h1{font-size:1rem;margin:0}.visual{height:92px;display:grid;place-items:center}.visual svg{width:84px;height:84px;transform-origin:center;fill:#fff}.visual svg[hidden]{display:none}.instruction{font-size:1.3rem;font-weight:700;margin:4px 0}.distance{font-size:1.15rem;margin:4px 0}.note{font-size:.875rem;margin:4px 0 8px}button{min-width:44px;min-height:44px;font:inherit;color:#101820;background:#fff;border:2px solid #fff;border-radius:8px;padding:4px 12px}button:focus-visible{outline:3px solid #ffda54;outline-offset:3px}.panel{position:fixed;bottom:8px;left:8px;background:#101820;padding:10px;max-width:calc(100% - 16px)}.panel[hidden]{display:none}@media(max-height:420px){.visual{height:64px}.visual svg{width:60px;height:60px}.dock{padding:8px}}@media(forced-colors:active){.visual svg{fill:CanvasText}.dock{border:2px solid CanvasText}}
+907445	</style><body><main class="map" aria-label="Synthetic map background"><section class="dock" aria-labelledby="title"><h1 id="title">Destination direction</h1><div class="visual"><svg id="arrow" viewBox="0 0 100 100" aria-hidden="true" hidden><path d="M50 3 88 48 63 48 63 96 37 96 37 48 12 48Z"/></svg></div><p class="instruction" id="instruction" role="status" aria-atomic="true">Direction unavailable</p><p class="distance" id="distance">Distance unavailable</p><p class="note">Straight-line direction, not a walking route.</p><button id="toggle" aria-expanded="false" aria-controls="panel">Show SatNav panel</button></section><section id="panel" class="panel" hidden aria-label="SatNav details">Synthetic details only</section></main>
+907447	const $=id=>document.getElementById(id);const arrow=$('arrow'),instruction=$('instruction'),distance=$('distance'),panel=$('panel'),toggle=$('toggle');
+907448	function render(s){const validDistance=s.distanceValid===true&&Number.isFinite(s.distance)&&s.distance>=0;const labels={ahead:'Straight ahead',right:'Turn right',left:'Turn left',behind:'Behind you'};const allowed=validDistance&&s.distance>0&&s.reason===null&&Number.isFinite(s.angle)&&s.angle>=-180&&s.angle<180&&Object.hasOwn(labels,s.label)&&typeof s.ambiguity==='boolean';const visible=allowed&&!s.ambiguity;arrow.toggleAttribute('hidden',!visible);arrow.style.transform=visible?'rotate('+s.angle+'deg)':'';const message=visible?labels[s.label]:allowed?'Direction uncertain':s.reason==='coincident'&&validDistance&&s.distance===0?'At mapped point — check position':s.reason==='denied'?'Compass permission denied':s.reason==='stopped'?'Compass stopped':s.reason==='target'?'Choose a destination':'Direction unavailable';if(instruction.textContent!==message)instruction.textContent=message;distance.textContent=validDistance?(s.distance<1000?Math.round(s.distance)+' m':(s.distance/1000).toFixed(2)+' km')+' straight line':'Distance unavailable';}
+907449	toggle.onclick=()=>{panel.hidden=!panel.hidden;toggle.setAttribute('aria-expanded',String(!panel.hidden));toggle.textContent=panel.hidden?'Show SatNav panel':'Hide SatNav panel';};
+907450	window.render=render;render({reason:'reference-or-state',distanceValid:false});
+907453	root=Path(__file__).parent
+907454	counts={}
+907455	def check(group, ok):
+907456	    assert ok, group
+907457	    counts[group]=counts.get(group,0)+1
+907458	    browser=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
+907459	    for w,h in [(320,568),(390,844),(844,390),(1280,720)]:
+907460	      page=browser.new_page(viewport={'width':w,'height':h})
+907461	      page.set_content((root/'09-arrow.html').read_text())
+907462	      for safe in [0,24]:
+907463	        page.evaluate('(s)=>{for(const k of ["top","left","right","bottom"])document.documentElement.style.setProperty("--safe-"+k,s+"px")}',safe)
+907464	        box=page.locator('.dock').bounding_box(); b=page.locator('#toggle').bounding_box()
+907465	        check('geometry',box['x']>=safe+7 and box['y']>=safe+7)
+907466	        check('geometry',box['x']+box['width']<=w-safe-7 and box['y']+box['height']<=h-safe-7)
+907467	        check('geometry',b['width']>=44 and b['height']>=44)
+907468	        check('geometry',page.evaluate('document.documentElement.scrollWidth===innerWidth'))
+907469	      for angle in range(-180,180):
+907470	        label=['ahead','right','behind','left'][((angle+45)%360)//90]
+907471	        page.evaluate('(s)=>render(s)',dict(angle=angle,label=label,ambiguity=False,reason=None,distance=123,distanceValid=True))
+907472	        check('angle',page.locator('#arrow').is_visible())
+907473	        check('angle',page.locator('#arrow').evaluate('(e)=>e.style.transform')==f'rotate({angle}deg)')
+907474	        check('angle',page.locator('#instruction').inner_text()==dict(ahead='Straight ahead',right='Turn right',behind='Behind you',left='Turn left')[label])
+907475	      valid=dict(angle=90,label='right',ambiguity=False,reason=None,distance=123,distanceValid=True)
+907476	      for change in [dict(reason='age'),dict(reason='quality'),dict(reason='denied'),dict(reason='stopped'),dict(reason='target'),dict(reason='reference-or-state'),dict(ambiguity=True),dict(angle=None),dict(angle=180),dict(label='invalid'),dict(distanceValid=False),dict(distance=0,reason='coincident')]:
+907477	        page.evaluate('(s)=>render(s)',valid|change)
+907478	        check('unavailable',not page.locator('#arrow').is_visible())
+907479	        check('unavailable',page.locator('#arrow').evaluate('(e)=>e.style.transform')=='')
+907480	        check('unavailable',page.locator('#instruction').inner_text()!='Turn right')
+907481	      page.evaluate('(s)=>render(s)',valid)
+907482	      check('distance',page.locator('#distance').inner_text()=='123 m straight line')
+907483	      page.evaluate('(s)=>render(s)',valid|dict(distance=1000000,reason='age'))
+907484	      check('distance',page.locator('#distance').inner_text()=='1000.00 km straight line')
+907485	      page.get_by_role('button',name='Show SatNav panel').click()
+907486	      check('panel',page.locator('#panel').is_visible() and page.locator('#arrow').is_visible())
+907487	      page.get_by_role('button',name='Hide SatNav panel').click()
+907488	      check('panel',not page.locator('#panel').is_visible() and page.locator('#arrow').is_visible())
+907489	      check('accessibility',page.get_by_role('status').inner_text()=='Turn right')
+907490	      check('accessibility',page.locator('#arrow').get_attribute('aria-hidden')=='true')
+907491	      check('accessibility',page.locator('#toggle').get_attribute('aria-expanded')=='false')
+907492	      check('accessibility',page.locator('#toggle').get_attribute('aria-controls')=='panel')
+907493	      page.keyboard.press('Tab'); page.keyboard.press('Shift+Tab')
+907494	      check('accessibility',page.locator('#toggle').evaluate('(e)=>e===document.activeElement'))
+907495	      if w==390: page.screenshot(path=str(root/'09-preview.png'))
+907496	      page.close()
+907498	def lum(rgb):
+907499	    x=[v/255 for v in rgb];return sum(k*(v/12.92 if v<=0.04045 else ((v+0.055)/1.055)**2.4) for k,v in zip([.2126,.7152,.0722],x))
+907500	ratio=(1.05)/(lum([16,24,32])+.05)
+907501	check('contrast',ratio>=4.5)
+907502	print(json.dumps(dict(assertions=sum(counts.values()),groups=counts,contrastRatio=ratio,viewports=4,safeAreaFixtures=8,engine='Chromium',limitations='synthetic background and safe-area overrides; no actual Safari, screen reader, or field test'),indent=2))
+907503	function cameraStudy(){
+907504	  const norm=a=>((a%360)+360)%360;
+907505	  const delta=(a,b)=>norm(a-b+180)-180;
+907506	  const finite=n=>typeof n==="number"&&Number.isFinite(n);
+907507	  function createController(map){
+907508	    let mode="north",follow=false,suspended=false,heading=null,fix=null,epoch=0,now=0,zoomPending=false;
+907509	    const fresh=(s,age)=>s&&s.epoch===epoch&&finite(s.t)&&s.t<=now&&now-s.t<=age;
+907510	    const goodHeading=s=>fresh(s,2000)&&s.reference==="true"&&s.valid===true&&finite(s.deg)&&s.deg>=0&&s.deg<360;
+907511	    const goodFix=s=>fresh(s,5000)&&s.valid===true&&Array.isArray(s.at)&&s.at.length===2&&s.at.every(finite)&&Math.abs(s.at[0])<=180&&Math.abs(s.at[1])<=90;
+907512	    function tick(t){if(!finite(t)||t<now)throw Error("nonmonotonic clock");now=t;
+907513	      if(!follow||suspended)return;
+907514	      const target={};const b=mode==="heading"&&goodHeading(heading)?heading.deg:0;
+907515	      if(Math.abs(delta(b,map.bearing))>0.000001)target.bearing=b;
+907516	      if(goodFix(fix)){
+907517	        if(fix.at.some((v,i)=>v!==map.center[i]))target.center=fix.at.slice();
+907518	        if(zoomPending){const z=Math.min(map.maxZoom,Math.max(17,map.zoom));if(z!==map.zoom)target.zoom=z;zoomPending=false;}
+907519	      if(Object.keys(target).length)map.write(target,"camera-controller");
+907520	      tick,epoch:()=>epoch,mode:()=>mode,following:()=>follow,
+907521	      setMode:m=>{if(m!=="north"&&m!=="heading")throw Error("invalid mode");mode=m;},
+907522	      start:()=>{if(!suspended){follow=true;zoomPending=true;}},
+907523	      resume:()=>{if(!suspended){follow=true;zoomPending=false;}},
+907524	      manual:()=>{follow=false;zoomPending=false;},
+907525	      external:target=>{if(suspended)return;follow=false;zoomPending=false;map.write(target,"camera-controller");},
+907526	      suspend:()=>{suspended=true;follow=false;zoomPending=false;epoch++;fix=heading=null;},
+907527	      restore:()=>{suspended=false;},
+907528	      stop:()=>{follow=false;zoomPending=false;epoch++;fix=heading=null;},
+907529	      heading:s=>{if(s?.epoch===epoch&&!suspended&&finite(s.t)&&s.t<=now&&(!heading||s.t>heading.t))heading={...s};},
+907530	      fix:s=>{if(s?.epoch===epoch&&!suspended&&finite(s.t)&&s.t<=now&&(!fix||s.t>fix.t))fix={...s,at:Array.isArray(s.at)?s.at.slice():null};},
+907531	  let checks=0, cases=0, maxWrites=0, anglePairs=0, cycles=0;
+907532	  const check=(v,m)=>{checks++;if(!v)throw Error(m+" at "+checks)};
+907533	  function fixture(){
+907534	    const map={center:[0,0],bearing:0,zoom:12,maxZoom:20,pitch:30,destination:"synthetic-destination",layers:["base","grid","route"],pins:["A","B"],writes:[],
+907535	      write(p,owner){this.writes.push({owner,p});Object.assign(this,p);}};
+907536	    const c=createController(map);
+907537	    const h=(deg,t=0,extra={})=>c.heading({deg,t,epoch:c.epoch(),reference:"true",valid:true,...extra});
+907538	    const f=(at,t=0,extra={})=>c.fix({at,t,epoch:c.epoch(),valid:true,...extra});
+907539	    const tick=t=>{let n=map.writes.length;c.tick(t);let w=map.writes.length-n;maxWrites=Math.max(maxWrites,w);check(w<=1,"more than one write per tick");};
+907540	    const invariant=()=>{check(map.destination==="synthetic-destination","destination");check(map.layers.join()==="base,grid,route","layers");check(map.pins.join()==="A,B","pins");check(map.pitch===30,"pitch");check(map.writes.every(w=>w.owner==="camera-controller"),"writer");};
+907541	    return {map,c,h,f,tick,invariant};
+907542	  for(let initial=0;initial<360;initial++)for(let heading=0;heading<360;heading++){
+907543	    const {map,c,h,f,tick}=fixture();map.bearing=initial;map.zoom=18;c.resume();c.setMode("heading");h(heading);f([1,2]);tick(0);
+907544	    check(map.bearing===heading,"heading");check(map.center[0]===1&&map.center[1]===2,"center");check(map.zoom===18,"zoom");anglePairs++;
+907545	  for(let i=0;i<1000;i++){
+907546	    const {map,c,h,f,tick,invariant}=fixture();c.start();c.setMode("heading");h(359);f([1,2]);tick(0);
+907547	    check(map.zoom===17&&map.bearing===359,"first");tick(1);h(1,1);f([2,3],1);tick(1);check(map.bearing===1&&map.center[0]===2,"wrap");
+907548	    c.manual();map.zoom=19;map.center=[4,5];map.bearing=42;tick(2);h(90,2);f([3,4],2);tick(2);check(map.bearing===42&&map.center[0]===4&&map.zoom===19,"manual");
+907549	    c.resume();tick(2);check(map.bearing===90&&map.center[0]===3&&map.zoom===19,"resume");
+907550	    tick(2003);check(map.bearing===0&&map.center[0]===3,"expiry fallback");c.suspend();const old=c.epoch()-1;c.restore();tick(2004);h(120,2004,{epoch:old});f([6,7],2004,{epoch:old});c.resume();tick(2004);check(map.bearing===0&&map.center[0]===3,"old epoch");
+907551	    h(180,2004);f([7,8],2004);tick(2004);check(map.bearing===180&&map.center[0]===7,"new epoch");
+907552	    c.external({center:[9,10],zoom:14,bearing:30});tick(2005);h(270,2005);f([8,9],2005);tick(2005);check(!c.following()&&map.center[0]===9&&map.bearing===30,"external");
+907553	    c.setMode("north");tick(2005);check(map.bearing===30,"paused mode");c.resume();tick(2005);check(map.bearing===0&&map.zoom===14&&map.center[0]===8,"explicit north resume");
+907554	    c.stop();tick(2006);check(!c.following(),"stop");invariant();cycles++;
+907555	  for(const extra of [{reference:"magnetic"},{valid:false},{deg:NaN},{deg:360},{deg:-1},{t:1},{epoch:-1}]){
+907556	    const {map,c,h,f,tick,invariant}=fixture();map.bearing=27;c.resume();c.setMode("heading");h(90,0,extra);f([1,2]);tick(0);
+907557	    check(map.bearing===0&&map.center[0]===1,"invalid heading");invariant();cases++;
+907558	  for(const extra of [{valid:false},{at:[181,1]},{at:[0,91]},{at:[NaN,0]},{at:null},{t:1},{epoch:-1}]){
+907559	    const {map,c,h,f,tick,invariant}=fixture();c.start();c.setMode("heading");h(90);f([1,2],0,extra);tick(0);
+907560	    check(map.bearing===90&&map.center[0]===0&&map.zoom===12,"invalid gps");invariant();cases++;
+907561	  {const {map,c,h,f,tick,invariant}=fixture();map.maxZoom=16;c.start();f([1,2]);tick(0);check(map.zoom===16,"zoom cap");invariant();cases++;}
+907562	  {const {map,c,h,f,tick,invariant}=fixture();c.resume();c.setMode("heading");h(90);f([1,2]);tick(0);tick(10);h(180,10);f([3,4],10);h(270,9);f([8,9],9);tick(10);check(map.bearing===180&&map.center[0]===3,"ordering");const n=map.writes.length;tick(11);check(map.writes.length===n,"no-op");tick(5011);check(map.bearing===0&&map.center[0]===3,"expiry");invariant();cases++;}
+907563	  return {assertions:checks,passed:checks,anglePairs,cycles,additionalCases:cases,maxWritesPerTick:maxWrites,engine:"JavaScript deterministic fake camera, no browser or real MapLibre"};
+907564	console.log(JSON.stringify(cameraStudy(),null,2));
+907565	function study(){
+907566	  const modes=["walking","driving","manual"], finite=Number.isFinite;
+907567	  const policies={walking:{radius:15,accuracy:10,remaining:15},driving:{radius:25,accuracy:15,remaining:25},manual:{radius:15,accuracy:10,remaining:0}};
+907568	  const norm=x=>((x%360)+360)%360, rel=(b,h)=>norm(b-h+180)-180;
+907569	  function controller(){
+907570	    let mode="walking",journey=1,targetRev=1,leg=1,request=0,epoch=0,objective="shortest",destination="D",observation="O",verifiedStop=false,route=null,status="idle",fix=null,heading=null,now=0,lastTime=-Infinity,streak=[],arrived=false,match=null;
+907571	    const layers=["base","grid"],pins=["P","D"],camera={zoom:18,owner:"shared"},gpsWatch=1;
+907572	    const invalidate=()=>{request++;route=null;match=null;status="idle";streak=[];arrived=false;};
+907573	    const identity=()=>({journey,targetRev,leg,request,mode,objective,epoch,destination,observation});
+907574	    const same=k=>k&&Object.entries(identity()).every(([key,value])=>k[key]===value);
+907575	    const quality=f=>!!f&&f.epoch===epoch&&finite(f.t)&&f.t<=now&&now-f.t<=5000&&finite(f.accuracy)&&f.accuracy>0&&f.accuracy<=30&&finite(f.d)&&f.d>=0&&finite(f.stopD)&&f.stopD>=0;
+907576	    const hGood=()=>heading&&heading.epoch===epoch&&heading.valid===true&&heading.reference==="true"&&finite(heading.deg)&&heading.deg>=0&&heading.deg<360&&heading.t<=now&&now-heading.t<=2000;
+907577	    const eligible=(f,m)=>{
+907578	      const p=policies[mode];
+907579	      return quality(f)&&verifiedStop&&f.accuracy<=p.accuracy&&f.stopD+f.accuracy<=p.radius&&(mode==="manual"||(route&&status==="ready"&&m?.routeId===route.id&&m?.t===f.t&&m?.unique===true&&m?.onRoute===true&&finite(m.remaining)&&m.remaining>=0&&m.remaining<=p.remaining&&route.endpoint===observation))&&(mode!=="driving"||(finite(f.speed)&&f.speed>=0&&f.speed<=0.5));
+907580	    function view(){
+907581	      const usable=quality(fix), p=policies[mode];
+907582	      const matched=usable&&status==="ready"&&route&&match?.routeId===route.id&&match?.t===fix.t&&match.unique===true&&match.onRoute===true&&finite(match.remaining)&&match.remaining>=0&&finite(match.nextBearing)&&match.nextBearing>=0&&match.nextBearing<360;
+907583	      const source=mode==="driving"?(usable&&finite(fix.speed)&&fix.speed>=2&&finite(fix.course)&&fix.course>=0&&fix.course<360&&fix.courseValid===true?fix.course:null):(hGood()?heading.deg:null);
+907584	      const b=mode==="manual"?(usable&&fix.d>fix.accuracy&&finite(fix.bearing)&&fix.bearing>=0&&fix.bearing<360?fix.bearing:null):(matched?match.nextBearing:null);
+907585	      return {mode,destination,observation,objective,routeId:route?.id??null,status,straight:usable?fix.d:null,remaining:matched?match.remaining:null,eta:matched&&finite(match.eta)&&match.eta>=0&&route.timeSupported?match.eta:null,arrow:source!==null&&b!==null?rel(b,source):null,orientation:source,arrived:arrived&&usable&&eligible(fix,match),streak:streak.length,layers:[...layers],pins:[...pins],zoom:camera.zoom,cameraOwner:camera.owner,gpsWatch};
+907586	      identity,view,
+907587	      configureStop:(id,verified)=>{observation=id;verifiedStop=verified===true;leg++;invalidate();},
+907588	      changeMode:(m,{confirmed=false,safelyStopped=false}={})=>{if(!modes.includes(m)||!confirmed||(mode==="driving"&&!safelyStopped))return false;if(m===mode)return true;mode=m;objective="shortest";leg++;invalidate();return true;},
+907589	      changeTarget:id=>{destination=id;targetRev++;leg++;observation=id;verifiedStop=false;invalidate();},
+907590	      objective:o=>{if(!["shortest","fastest"].includes(o)||(o==="fastest"&&mode!=="driving"))return false;objective=o;invalidate();return true;},
+907591	      begin:()=>{invalidate();status=mode==="manual"?"direct":"pending";return identity();},
+907592	      accept:(k,r)=>{if(!same(k)||mode==="manual"||status!=="pending")return false;if(!r||r.eligible!==true||r.snapUnique!==true||r.graphFresh!==true||r.endpoint!==observation||r.objective!==objective||!r.id||(objective==="fastest"&&r.timeSupported!==true)){status="unavailable";return false;}route={...r};status="ready";return true;},
+907593	      tick:t=>{if(!finite(t)||t<now)throw Error("clock");now=t;if(!quality(fix)){streak=[];arrived=false;}else if(streak.length&&now-streak.at(-1)>2500){streak=[];arrived=false;}},
+907594	      gps:(f,m=null)=>{if(f?.epoch!==epoch||!finite(f.t)||f.t<=lastTime||f.t>now)return false;lastTime=f.t;fix={...f};match=m?{...m}:null;if(!eligible(fix,match)){streak=[];arrived=false;return true;}if(streak.length&&f.t-streak.at(-1)>2500){streak=[];arrived=false;}streak.push(f.t);if(streak.length>3)streak.shift();arrived=streak.length===3&&streak[2]-streak[0]>=2000;return true;},
+907595	      heading:h=>{if(h?.epoch===epoch&&finite(h.t)&&h.t<=now&&(!heading||h.t>heading.t))heading={...h};},
+907596	      loss:()=>{epoch++;fix=heading=match=null;lastTime=-Infinity;invalidate();},
+907597	      epoch:()=>epoch
+907598	  let assertions=0,boundaryCases=0,raceCases=0,lifecycleCycles=0,naiveFalse=0,conservativeFalse=0,blocked=0;
+907599	  const check=(x,m)=>{assertions++;if(!x)throw Error(m+" #"+assertions);};
+907600	  function setup(mode="walking",verified=true){
+907601	    const c=controller();c.changeMode(mode,{confirmed:true,safelyStopped:true});c.configureStop("O",verified);return c;
+907602	  function route(c,extra={}){let k=c.begin();return c.accept(k,{id:"R"+k.request,eligible:true,snapUnique:true,graphFresh:true,endpoint:"O",objective:k.objective,timeSupported:true,...extra});}
+907603	  function sample(c,t,extra={},mextra={}){
+907604	    c.tick(t);const f={epoch:c.epoch(),t,accuracy:3,d:120,stopD:3,bearing:90,speed:0,course:180,courseValid:true,...extra};
+907605	    const m={routeId:c.view().routeId,t,unique:true,onRoute:true,remaining:4,nextBearing:0,eta:10,...mextra};
+907606	    return c.gps(f,m);
+907607	  function compass(c,t,extra={}){c.heading({epoch:c.epoch(),t,deg:90,valid:true,reference:"true",...extra});}
+907608	  for(const mode of modes)for(let d=0;d<=40;d++)for(let a=0;a<=35;a++)for(const verified of [false,true]){
+907609	    const c=setup(mode,verified);if(mode!=="manual")check(route(c),"valid route");
+907610	    for(const t of [0,1000,2000])sample(c,t,{stopD:d,accuracy:a});
+907611	    const p=policies[mode],expected=verified&&a>0&&a<=p.accuracy&&d+a<=p.radius;
+907612	    check(c.view().arrived===expected,"arrival boundary "+mode+" "+d+" "+a);
+907613	    check(c.view().straight===(a>0&&a<=30?120:null),"distance independence");
+907614	    if(!expected&&d<=p.radius){naiveFalse++;if(c.view().arrived)conservativeFalse++;}
+907615	    boundaryCases++;
+907616	    const c=setup("driving");check(route(c),"drive route");sample(c,0,{speed:10});compass(c,0);check(c.view().arrow===-180,"course not compass");
+907617	    sample(c,1000,{speed:0});compass(c,1000,{deg:270});check(c.view().arrow===null,"stationary vehicle");
+907618	    sample(c,2000);sample(c,3000);check(c.view().arrived,"drive arrival");
+907619	    const old=c.identity();check(!c.changeMode("walking",{confirmed:true}),"unsafe switch");check(c.view().arrived,"failed switch leaves state");
+907620	    check(c.changeMode("walking",{confirmed:true,safelyStopped:true}),"confirmed switch");check(c.view().destination==="D"&&c.view().routeId===null&&!c.view().arrived&&c.view().straight===120,"reset preserve");
+907621	    let current=c.begin();check(!c.accept(old,{id:"OLD"}),"obsolete request");check(c.accept(current,{id:"W",eligible:true,snapUnique:true,graphFresh:true,endpoint:"O",objective:"shortest"}),"walking route");
+907622	    sample(c,4000);compass(c,4000,{deg:90});check(c.view().arrow===-90&&c.view().remaining===4,"next manoeuvre not direct");
+907623	    check(!c.gps({epoch:c.epoch(),t:4000,accuracy:3,d:0,stopD:0}),"duplicate");check(c.view().streak===1,"duplicate not arrival");
+907624	    sample(c,5000,{}, {unique:false});check(c.view().arrow===null&&!c.view().arrived&&c.view().streak===0,"ambiguous snap");
+907625	    check(c.changeMode("manual",{confirmed:true}),"manual transition");sample(c,6000);compass(c,6000);check(c.view().arrow===0&&c.view().remaining===null&&c.view().straight===120,"manual direct");
+907626	    c.tick(8001);check(c.view().arrow===null&&c.view().straight===120,"heading expiry");c.tick(11001);check(c.view().straight===null&&!c.view().arrived,"gps expiry");
+907627	    const v=c.view();check(v.layers.join()==="base,grid"&&v.pins.join()==="P,D"&&v.zoom===18&&v.cameraOwner==="shared"&&v.gpsWatch===1,"shared invariants");
+907628	    const e=c.epoch();c.loss();check(!c.gps({epoch:e,t:11001}),"old epoch");check(c.view().routeId===null&&c.view().arrow===null,"loss cleared");
+907629	    lifecycleCycles++;
+907630	  for(const before of modes)for(const after of modes)for(const change of ["mode","target","leg","objective","loss","retry"]){
+907631	    const c=setup(before);let old=c.begin();
+907632	    if(change==="mode"){if(before===after)continue;c.changeMode(after,{confirmed:true,safelyStopped:true});}
+907633	    if(change==="target")c.changeTarget("D2");
+907634	    if(change==="leg")c.configureStop("O2",true);
+907635	    if(change==="objective"){if(before!=="driving")continue;c.objective("fastest");}
+907636	    if(change==="loss")c.loss();
+907637	    if(change==="retry")c.begin();
+907638	    check(!c.accept(old,{id:"OLD",eligible:true,snapUnique:true,graphFresh:true,endpoint:"O",objective:"shortest"}),"stale route token");
+907639	    check(c.view().routeId===null&&c.view().arrow===null&&c.view().eta===null&&!c.view().arrived,"stale no output");
+907640	    raceCases++;
+907641	  for(const mode of ["walking","driving"])for(const extra of [{eligible:false},{snapUnique:false},{graphFresh:false},{endpoint:"wrong"},{objective:"fastest"},{id:""}]){
+907642	    const c=setup(mode);check(!route(c,extra),"unavailable route");sample(c,0);compass(c,0);check(c.view().status==="unavailable"&&c.view().arrow===null&&c.view().remaining===null,"no direct fallback");blocked++;
+907643	  {const c=setup("driving");check(c.objective("fastest"),"fastest select");check(!route(c,{timeSupported:false}),"fastest missing data");blocked++;}
+907644	  {const c=setup("walking");check(!c.objective("fastest"),"walking fastest not supported");check(route(c),"route");sample(c,0);sample(c,1000);sample(c,4000);check(!c.view().arrived&&c.view().streak===1,"gap resets");sample(c,5000);sample(c,6000);check(c.view().arrived,"recovered dwell");c.tick(8501);check(!c.view().arrived,"arrival expires");}
+907645	  {const c=setup("manual",false);sample(c,0,{d:0,stopD:0});sample(c,1000,{d:0,stopD:0});sample(c,2000,{d:0,stopD:0});check(!c.view().arrived,"mapped point not access");}
+907646	  {const c=setup("manual");sample(c,0);compass(c,0,{valid:false});check(c.view().arrow===null&&c.view().straight===120,"flagged disturbance");}
+907647	  return {assertions,passed:assertions,boundaryCases,raceCases,lifecycleCycles,blockedRouteCases:blocked,naiveUnsafeAcceptances:naiveFalse,conservativeUnsafeAcceptances:conservativeFalse,engine:"deterministic JavaScript model; no live GPS, graph or browser"};
+907648	console.log(JSON.stringify(study(),null,2));
+907649	 const stats={assertions:0,named:0,randomQueries:0,reachable:0,unreachable:0,astarExpanded:0,dijkstraExpanded:0};const examples=[];
+907650	 function check(x,msg){if(!x)throw Error(msg);stats.assertions++}
+907651	 const permitted=(e,stepFree)=>e.access==="public"&&!e.closed&&e.foot===true&&(!stepFree||e.kind!=="stairs");
+907652	 const key=(v,last)=>JSON.stringify([v,last]);
+907653	 const bound=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+907654	 function solve(g,s,t,stepFree=false){
+907655	  if(!g.nodes[s]||!g.nodes[t]||g.fresh!==true)return {status:"unavailable",reason:"missing-or-stale-graph",expanded:0};
+907656	  const ids=new Set();for(const e of g.edges){if(ids.has(e.id)||!g.nodes[e.a]||!g.nodes[e.b]||!Number.isSafeInteger(e.m)||e.m<=0||e.m<bound(g.nodes[e.a],g.nodes[e.b]))return {status:"unavailable",reason:"invalid-graph",expanded:0};ids.add(e.id)}
+907657	  const adj=new Map();for(const e of g.edges){if(!permitted(e,stepFree))continue;if(!adj.has(e.a))adj.set(e.a,[]);adj.get(e.a).push(e)}
+907658	  const dist=new Map([[key(s,null),0]]),queue=[{v:s,last:null,cost:0,f:bound(g.nodes[s],g.nodes[t]),path:[]}];let expanded=0;
+907659	  while(queue.length){queue.sort((a,b)=>a.f-b.f||a.cost-b.cost);const q=queue.shift();if(q.cost!==dist.get(key(q.v,q.last)))continue;expanded++;if(q.v===t)return {status:"mapped",distanceM:q.cost,edges:q.path,expanded};
+907660	   for(const e of adj.get(q.v)||[]){if(g.turns.some(x=>x[0]===q.last&&x[1]===e.id))continue;const k=key(e.b,e.id),cost=q.cost+e.m;if(cost>=(dist.get(k)??Infinity))continue;dist.set(k,cost);queue.push({v:e.b,last:e.id,cost,f:cost+bound(g.nodes[e.b],g.nodes[t]),path:[...q.path,e.id]})}
+907661	  }return {status:"unavailable",reason:"no-mapped-connection",expanded};
+907662	 // Independent Dijkstra: enumerate incoming-edge states; select minimum unsettled
+907663	 // cost by full scan; no adjacency index, heuristic or candidate path storage.
+907664	 function oracle(g,s,t,stepFree){const states=[{node:s,incoming:null,d:0,done:false},...g.edges.map(e=>({node:e.b,incoming:e.id,d:Infinity,done:false}))];let expanded=0;
+907665	  while(true){let q=null;for(const x of states)if(!x.done&&Number.isFinite(x.d)&&(!q||x.d<q.d))q=x;if(!q)return {distance:Infinity,expanded};q.done=true;expanded++;if(q.node===t)return {distance:q.d,expanded};
+907666	   for(let i=0;i<g.edges.length;i++){const e=g.edges[i];if(e.a!==q.node||e.access!=="public"||e.closed===true||e.foot!==true||(stepFree&&e.kind==="stairs"))continue;let blocked=false;for(const pair of g.turns)if(pair[0]===q.incoming&&pair[1]===e.id)blocked=true;if(!blocked&&q.d+e.m<states[i+1].d)states[i+1].d=q.d+e.m}
+907667	 function compare(g,s,t,stepFree=false,expected=undefined){const a=solve(g,s,t,stepFree),b=oracle(g,s,t,stepFree);check((a.distanceM??Infinity)===b.distance,"oracle mismatch");if(expected!==undefined)check(b.distance===expected,"known distance");if(a.status==="mapped"){stats.reachable++;let v=s,last=null,sum=0;for(const id of a.edges){const e=g.edges.find(x=>x.id===id);check(!!e&&e.a===v,"continuity");check(e.access==="public"&&e.foot===true&&e.closed!==true&&(!stepFree||e.kind!=="stairs"),"access");check(!g.turns.some(x=>x[0]===last&&x[1]===id),"turn");v=e.b;last=id;sum+=e.m}check(v===t&&sum===a.distanceM,"end and sum")}else{stats.unreachable++;check(!("edges" in a)&&!Number.isFinite(b.distance),"no fallback")}stats.astarExpanded+=a.expanded;stats.dijkstraExpanded+=b.expanded;return a}
+907668	 const edge=(id,a,b,m,o={})=>({id,a,b,m,access:"public",foot:true,closed:false,kind:"pavement",...o});
+907669	 const g={fresh:true,nodes:{S:[0,0],A:[30,0],B:[30,40],T:[60,0],U:[30,0]},edges:[edge("sa","S","A",30),edge("at","A","T",90),edge("sb","S","B",50),edge("bt","B","T",50),edge("st","S","T",60,{access:"private"}),edge("su","S","U",30),edge("ut","U","T",30,{foot:false})],turns:[]};
+907670	 function named(name,h,s,t,expected,stepFree=false){const a=compare(h,s,t,stepFree,expected);stats.named++;examples.push({name,distanceM:a.distanceM??null,status:a.status,edges:a.edges??[]})}
+907671	 named("connected competing paths",g,"S","T",100);
+907672	 named("closure detour",{...g,edges:g.edges.map(e=>e.id==="bt"?{...e,closed:true}:e)},"S","T",120);
+907673	 named("prohibited pedestrian turn",{...g,turns:[["sb","bt"]]},"S","T",120);
+907674	 named("stairs shortest",{...g,edges:g.edges.map(e=>e.id==="bt"?{...e,kind:"stairs"}:e)},"S","T",100);
+907675	 named("step-free detour",{...g,edges:g.edges.map(e=>e.id==="bt"?{...e,kind:"stairs"}:e)},"S","T",120,true);
+907676	 named("unknown access excluded",{...g,edges:g.edges.map(e=>e.id==="bt"?{...e,access:"unknown"}:e)},"S","T",120);
+907677	 named("grade-separated coincident nodes",{...g,edges:g.edges.filter(e=>["sa","ut"].includes(e.id)).map(e=>({...e,foot:true}))},"S","T",Infinity);
+907678	 named("directed reverse unavailable",g,"T","S",Infinity);
+907679	 named("disconnected",{...g,edges:[]},"S","T",Infinity);
+907680	 named("same node",g,"S","S",0);
+907681	 check(solve({...g,fresh:false},"S","T").reason==="missing-or-stale-graph","freshness");
+907682	 check(solve({...g,edges:[...g.edges,edge("short","S","T",1)]},"S","T").reason==="invalid-graph","invalid metric");
+907683	 check(solve({...g,edges:[...g.edges,g.edges[0]]},"S","T").reason==="invalid-graph","duplicate id");
+907684	 // Conservative endpoint evidence gate, not a geographic snap implementation.
+907685	 function endpoint(candidates,accuracy){if(!Number.isFinite(accuracy)||accuracy<=0||accuracy>10)return "uncertain";const c=candidates.filter(x=>x.verified&&x.offset<=12).sort((a,b)=>a.offset-b.offset);if(!c.length)return "unavailable";if(c.length>1&&c[1].offset-c[0].offset<=Math.max(1,accuracy))return "ambiguous";return c[0].id}
+907686	 check(endpoint([{id:"A",offset:2,verified:true},{id:"U",offset:3,verified:true}],3)==="ambiguous","snap ambiguous");
+907687	 check(endpoint([{id:"A",offset:13,verified:true}],3)==="unavailable","snap far");
+907688	 check(endpoint([{id:"A",offset:2,verified:false}],3)==="unavailable","snap access");
+907689	 check(endpoint([{id:"A",offset:2,verified:true}],0)==="uncertain","snap accuracy");
+907690	 check(endpoint([{id:"A",offset:2,verified:true}],3)==="A","snap unique");
+907691	 let seed=20261203;function rand(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}
+907692	 for(let k=0;k<400;k++){const h={fresh:true,nodes:{},edges:[],turns:[]};for(let i=0;i<16;i++)h.nodes[i]=[(i%4)*10,Math.floor(i/4)*10];for(let i=0;i<16;i++)for(let j=0;j<16;j++){if(i===j||bound(h.nodes[i],h.nodes[j])>15||rand()>.65)continue;h.edges.push(edge("e"+i+"-"+j,String(i),String(j),Math.ceil(bound(h.nodes[i],h.nodes[j]))+Math.floor(rand()*20),{access:rand()<.12?"unknown":"public",closed:rand()<.12,foot:rand()>.1,kind:rand()<.2?"stairs":"pavement"}))}
+907693	 for(const e of h.edges)for(const f of h.edges)if(e.b===f.a&&rand()<.04)h.turns.push([e.id,f.id]);
+907694	 for(let q=0;q<8;q++){let s=String(Math.floor(rand()*16)),t=String(Math.floor(rand()*16));compare(h,s,t,q%2===0);stats.randomQueries++}}
+907695	 return {...stats,examples,graphs:400,seed:20261203,execution:"JavaScript isolate; no external engine or geospatial dataset executed"};
+907696	const stats={assertions:0,graphs:0,randomQueries:0,named:0,mapped:0,unavailable:0,objectiveDifferences:0,transitionCases:0};const examples=[];
+907697	function check(x,m){if(!x)throw Error(m);stats.assertions++}
+907698	const vehicle={heightCm:200,weightKg:1800};
+907699	const e=(id,a,b,m,sec,extra={})=>({id,a,b,m,sec,access:"public",motor:true,closed:false,maxHeightCm:500,maxWeightKg:10000,...extra});
+907700	const legal=(x,v)=>x.access==="public"&&x.motor===true&&x.closed===false&&x.maxHeightCm>=v.heightCm&&x.maxWeightKg>=v.weightKg;
+907701	const key=(v,last)=>JSON.stringify([v,last]);
+907702	function solve(g,s,t,objective,v=vehicle){
+907703	 const fail=reason=>({status:"unavailable",reason});
+907704	 if(!["shortest","estimated-fastest"].includes(objective))return fail("objective");
+907705	 if(g.fresh!==true||!g.nodes.includes(s)||!g.nodes.includes(t))return fail("graph-or-endpoint");
+907706	 if(!Number.isFinite(v.heightCm)||v.heightCm<=0||!Number.isFinite(v.weightKg)||v.weightKg<=0)return fail("vehicle-profile");
+907707	 const ids=new Map();for(const x of g.edges){if(ids.has(x.id)||!g.nodes.includes(x.a)||!g.nodes.includes(x.b)||!Number.isSafeInteger(x.m)||x.m<=0||!Number.isFinite(x.maxHeightCm)||!Number.isFinite(x.maxWeightKg))return fail("invalid-graph");ids.set(x.id,x)}
+907708	 for(const [a,b] of g.forbid){if(!ids.has(a)||!ids.has(b)||ids.get(a).b!==ids.get(b).a)return fail("invalid-turn")}
+907709	 const eligible=g.edges.filter(x=>legal(x,v));if(objective==="estimated-fastest"&&eligible.some(x=>!Number.isSafeInteger(x.sec)||x.sec<=0))return fail("time-cost-unavailable");
+907710	 const adj=new Map();for(const x of eligible){if(!adj.has(x.a))adj.set(x.a,[]);adj.get(x.a).push(x)}
+907711	 const blocked=new Set(g.forbid.map(x=>JSON.stringify(x)));
+907712	 const q=[{node:s,last:null,cost:0,m:0,sec:0,path:[]}],best=new Map([[key(s,null),0]]);
+907713	 while(q.length){q.sort((a,b)=>a.cost-b.cost);const z=q.shift();if(z.cost!==best.get(key(z.node,z.last)))continue;if(z.node===t)return {status:"mapped",objective,distanceM:z.m,estimatedSeconds:objective==="estimated-fastest"?z.sec:null,edges:z.path};
+907714	 for(const x of adj.get(z.node)||[]){if(blocked.has(JSON.stringify([z.last,x.id])))continue;const cost=z.cost+(objective==="shortest"?x.m:x.sec),k=key(x.b,x.id);if(cost>=(best.get(k)??Infinity))continue;best.set(k,cost);q.push({node:x.b,last:x.id,cost,m:z.m+x.m,sec:z.sec+(x.sec??0),path:[...z.path,x.id]})}}
+907715	 return fail("no-mapped-connection");
+907716	 // Independent Bellman-Ford on edge states, no candidate queue or adjacency.
+907717	function oracle(g,s,t,obj,v){const n=g.edges.length,d=Array(n).fill(Infinity);if(s===t)return 0;
+907718	 const ok=x=>x.motor===true&&x.closed===false&&x.access==="public"&&v.heightCm<=x.maxHeightCm&&v.weightKg<=x.maxWeightKg;
+907719	 const w=x=>obj==="shortest"?x.m:x.sec;
+907720	 for(let i=0;i<n;i++)if(g.edges[i].a===s&&ok(g.edges[i]))d[i]=w(g.edges[i]);
+907721	 for(let k=0;k<n;k++){let change=false;for(let i=0;i<n;i++)for(let j=0;j<n;j++){const a=g.edges[i],b=g.edges[j];if(!Number.isFinite(d[i])||a.b!==b.a||!ok(b)||g.forbid.some(p=>p[0]===a.id&&p[1]===b.id))continue;const c=d[i]+w(b);if(c<d[j]){d[j]=c;change=true}}if(!change)break}
+907722	 return Math.min(Infinity,...d.filter((_,i)=>g.edges[i].b===t));
+907723	function compare(g,s,t,obj,v=vehicle,expected){const a=solve(g,s,t,obj,v),o=oracle(g,s,t,obj,v),cost=obj==="shortest"?a.distanceM:a.estimatedSeconds;check((cost??Infinity)===o,"oracle mismatch");if(expected!==undefined)check(o===expected,"known cost");
+907724	 if(a.status==="mapped"){stats.mapped++;let node=s,last=null,m=0,sec=0;for(const id of a.edges){const x=g.edges.find(y=>y.id===id);check(x&&x.a===node,"directed continuity");check(x.motor===true&&x.closed===false&&x.access==="public","access");check(x.maxHeightCm>=v.heightCm&&x.maxWeightKg>=v.weightKg,"vehicle");check(!g.forbid.some(p=>p[0]===last&&p[1]===id),"turn");node=x.b;last=id;m+=x.m;sec+=x.sec}check(node===t&&m===a.distanceM,"distance");check(obj==="shortest"?a.estimatedSeconds===null:a.estimatedSeconds===sec,"time label");}
+907725	 else{stats.unavailable++;check(!("edges"in a)&&o===Infinity,"no fallback")}return a}
+907726	const g={fresh:true,nodes:["S","A","B","T"],edges:[e("sa","S","A",40,30),e("at","A","T",60,30),e("sb","S","B",70,8),e("bt","B","T",80,9),e("st","S","T",30,3,{motor:false})],forbid:[]};
+907727	function named(name,h,s,t,obj,expected,v=vehicle){const a=compare(h,s,t,obj,v,expected);stats.named++;examples.push({name,...a});return a}
+907728	named("shortest",g,"S","T","shortest",100);named("estimated fastest",g,"S","T","estimated-fastest",17);
+907729	named("one-way reverse",g,"T","S","shortest",Infinity);
+907730	named("prohibited turn",{...g,forbid:[["sa","at"]]},"S","T","shortest",150);
+907731	named("closure",{...g,edges:g.edges.map(x=>x.id==="at"?{...x,closed:true}:x)},"S","T","shortest",150);
+907732	named("low bridge",{...g,edges:g.edges.map(x=>x.id==="at"?{...x,maxHeightCm:190}:x)},"S","T","shortest",150);
+907733	named("weight limit",{...g,edges:g.edges.map(x=>x.id==="at"?{...x,maxWeightKg:1700}:x)},"S","T","shortest",150);
+907734	named("unknown access",{...g,edges:g.edges.map(x=>x.id==="at"?{...x,access:"unknown"}:x)},"S","T","shortest",150);
+907735	named("no lawful route",{...g,forbid:[["sa","at"],["sb","bt"]]},"S","T","shortest",Infinity);
+907736	named("same node not arrival",g,"S","S","shortest",0);
+907737	const h={fresh:true,nodes:["S","A","B","T"],edges:[e("sa","S","A",1,1),e("sb","S","B",2,2),e("ba","B","A",2,2),e("at","A","T",1,1)],forbid:[["sa","at"]]};
+907738	named("incoming edge state essential",h,"S","T","shortest",5);
+907739	const missing={...g,edges:g.edges.map(x=>x.id==="at"?{...x,sec:null}:x)};
+907740	check(solve(missing,"S","T","estimated-fastest").reason==="time-cost-unavailable","unknown time");check(solve(missing,"S","T","shortest").distanceM===100,"distance independent of time");
+907741	check(solve({...g,fresh:false},"S","T","shortest").reason==="graph-or-endpoint","stale");
+907742	check(solve({...g,edges:[...g.edges,g.edges[0]]},"S","T","shortest").reason==="invalid-graph","duplicate");
+907743	check(solve({...g,forbid:[["at","sa"]]},"S","T","shortest").reason==="invalid-turn","turn topology");
+907744	check(solve(g,"S","T","shortest",{heightCm:NaN,weightKg:1}).reason==="vehicle-profile","profile");
+907745	function next(route,index,matched){if(route.status!=="mapped"||!matched||!Number.isInteger(index)||index<0||index>=route.edges.length)return null;return {edgeId:route.edges[index],remainingEdges:route.edges.length-index}}
+907746	let route=solve(g,"S","T","shortest");check(next(route,0,true).edgeId==="sa","first edge");check(next(route,1,true).edgeId==="at","next edge");check(next(route,2,true)===null,"end not arrival");check(next(route,0,false)===null,"ambiguous match");
+907747	function transition(state,ev){if(state.mode!=="driving"||!["walking","manual"].includes(ev.mode)||!ev.confirmed||!ev.stationary||!ev.verifiedStop||!ev.arrivalConfirmed||ev.stopId!==state.stopId||ev.journey!==state.journey||ev.revision!==state.revision)return state;return {...state,mode:ev.mode,revision:state.revision+1,route:null,manoeuvre:null,arrived:false,request:null}}
+907748	const state={mode:"driving",journey:"J",revision:9,destination:"FINAL",stopId:"PUBLIC-STOP",route,manoeuvre:"sa",arrived:true,request:"old",zoom:17,layers:"unchanged",gpsWatch:1};
+907749	for(let mask=0;mask<16;mask++)for(const mode of ["walking","manual"]){const ev={mode,confirmed:!!(mask&1),stationary:!!(mask&2),verifiedStop:!!(mask&4),arrivalConfirmed:!!(mask&8),stopId:state.stopId,journey:"J",revision:9};const out=transition(state,ev);check((out!==state)===(mask===15),"transition gate");check(out.destination===state.destination&&out.zoom===17&&out.layers==="unchanged"&&out.gpsWatch===1,"preserve");if(mask===15){check(out.route===null&&out.manoeuvre===null&&out.request===null&&!out.arrived&&out.revision===10,"invalidate")}stats.transitionCases++}
+907750	for(const patch of [{stopId:"OTHER"},{journey:"OTHER"},{revision:8},{mode:"driving"}]){check(transition(state,{mode:"walking",confirmed:true,stationary:true,verifiedStop:true,arrivalConfirmed:true,stopId:state.stopId,journey:"J",revision:9,...patch})===state,"wrong identity");stats.transitionCases++}
+907751	let seed=20261203;function rand(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}
+907752	for(let k=0;k<250;k++){const nodes=Array.from({length:12},(_,i)=>String(i)),edges=[],forbid=[];for(const a of nodes)for(const b of nodes){if(a===b||rand()>.20)continue;edges.push(e(a+"-"+b,a,b,10+Math.floor(rand()*200),1+Math.floor(rand()*100),{motor:rand()>.12,closed:rand()<.10,access:rand()<.10?"unknown":"public",maxHeightCm:rand()<.1?190:500,maxWeightKg:rand()<.1?1700:10000}))}for(const a of edges)for(const b of edges)if(a.b===b.a&&rand()<.07)forbid.push([a.id,b.id]);const graph={fresh:true,nodes,edges,forbid};stats.graphs++;
+907753	for(let j=0;j<6;j++){const s=nodes[Math.floor(rand()*nodes.length)],t=nodes[Math.floor(rand()*nodes.length)];const a=compare(graph,s,t,"shortest"),b=compare(graph,s,t,"estimated-fastest");check(a.status===b.status,"same eligibility");if(a.status==="mapped"){check(a.distanceM<=b.distanceM,"distance optimum");if(a.edges.join()!==b.edges.join())stats.objectiveDifferences++}stats.randomQueries+=2}}
+907754	return {...stats,examples,seed:20261203,execution:"JavaScript isolate; synthetic graph; no real engine or browser"};
+907755	/* ORIENT-14 research candidate, not composed or published. Location and camera remain owned by the waypoint cartridge. */
+907756	      #satnav-walk-actions [hidden]{display:none!important}
+907757	    row.innerHTML = '<select id="satnav-walk-mode" aria-label="Guidance mode"><option value="walking" selected>Walking · shortest</option><option value="driving">Driving</option><option value="direct">Manual orientation</option><option value="mapped">Mapped footpath (legacy)</option></select><select id="satnav-route-objective" aria-label="Driving route objective" hidden><option value="shortest">Shortest road route</option><option value="fastest">Estimated fastest</option></select><button id="satnav-walk-start" type="button">Start guidance</button><button id="satnav-walk-stop" type="button" hidden>Stop guidance</button>';
+907758	    const objective = row.querySelector('#satnav-route-objective');
+907759	    const unsupported = () => ['walking','driving'].includes(mode.value);
+907760	      if (mode.value === 'mapped') {
+907761	      if (arrived) return 'Near mapped path end · verify position and access';
+907762	      const isPath = mode.value === 'mapped';
+907763	      const label = isPath ? 'Mapped footpath · shortest unverified' : 'Manual orientation · straight-line guidance';
+907764	      objective.hidden = mode.value !== 'driving';
+907765	      start.disabled = unsupported();
+907766	      if (unsupported()) text = mode.value === 'walking'
+907767	        ? 'Shortest walking route unavailable · no verified routing engine or graph'
+907768	        : (objective.value === 'fastest' ? 'Estimated fastest' : 'Shortest driving') + ' route unavailable · no verified routing engine or graph';
+907769	      else if (gate.selected()) text = gate.describe(active, stopped);
+907770	      else if (isPath && routeState === 'unavailable') text = 'Mapped footpath unavailable here · no route';
+907771	          if (guidance.status === 'complete') text = label + ' · Near last pin · verify position and access';
+907772	              parts.push(distance(guidance.distanceM) + (destination ? ' straight to destination' : ' straight to waypoint'));
+907773	            if (targets.length > 1) parts.push(distance(guidance.remainingM) + ' geometric distance via pins');
+907774	      } else if (isPath && routeState === 'mapped') text = 'Mapped footpath ready · shortest unverified · check current access';
+907775	      if (unsupported()) {render();return;}
+907776	      // Explicit mode selection invalidates old route state before any reentrant plan event.
+907777	      active = false;walkingOrigin = null;stopped = false;arrived = false;direct.restart();
+907778	      request++;key = '';clearRoute('none');
+907779	    objective.onchange = () => {request++;key = '';clearRoute('none');render();};
+907780	      if (mode.value === 'mapped' && !walkingOrigin && !api.getEndpoints()[0]) syncPlan();
+907781	      if (mode.value === 'mapped' && routeState === 'unavailable') {routerPromise = null;key = '';syncPlan();}
+907782	async function exercise(source){
+907783	 let count=0;const cases=[];const check=(x,m)=>{if(!x)throw Error(m);count++};const group=async(name,f)=>{const prior=count;await f();cases.push({name,assertions:count-prior})};
+907784	 class E{constructor(){this.listeners={};this.style={setProperty(){}};this.hidden=false;this.disabled=false;this.textContent="";this.attrs={};}addEventListener(k,f){(this.listeners[k]??=[]).push(f)}emit(k){for(const f of this.listeners[k]??[])f({type:k})}setAttribute(k,v){this.attrs[k]=v}getAttribute(k){return this.attrs[k]}click(){if(!this.disabled)this.onclick?.()}append(){}after(...items){for(const item of items)if(item.id)nodes[item.id]=item}getBoundingClientRect(){return{bottom:0}}}
+907785	 const nodes={},panel=new E(),mode=new E(),obj=new E(),start=new E(),stop=new E(),gps=new E(),gpsStop=new E(),loop=new E(),span=new E(),links=[new E(),new E()];mode.value="walking";obj.value="shortest";let tracking=false,starts=0,stops=0,planChanges=0,courseCalls=0,routeCalls=0,routeData=null,cameraWrites=0;let pins=[{id:"from",coordinate:[0,0]},{id:"to",coordinate:[0.1,0]}],fix={longitude:0,latitude:0,accuracyM:2,timestampMs:Date.now()};const layers=new Set(["l-sat","existing-layer"]);const map={getLayer:id=>layers.has(id),getSource:id=>routeData===null?null:{setData:d=>routeData=d},addSource:(id,s)=>routeData=s.data,addLayer:l=>layers.add(l.id),on(){},off(){},jumpTo(){cameraWrites++},easeTo(){cameraWrites++}};const maths={distanceKm:(a,b,c,d)=>Math.hypot(a-c,b-d)*111};
+907786	 const api={maths,getPins:()=>pins,getEndpoints:()=>[pins[0].coordinate,pins.at(-1).coordinate],getMap:()=>map,getFix:()=>fix,isTracking:()=>tracking,leaveExample(){},isExample:()=>false,replacePlan(p){planChanges++;pins=p;panel.emit("satnav:pins")}};
+907787	 panel.satnavSurvey=api;panel.querySelector=s=>({"#satnav-location":gps,"#satnav-stop":gpsStop,"[data-loop]":loop}[s]);gps.onclick=()=>{starts++;tracking=true};gpsStop.onclick=()=>{stops++;tracking=false;panel.emit("satnav:stop")};
+907788	 const to=new E(),menu=new E();nodes["satnav-compact"]=panel;nodes["satnav-to"]=to;nodes["gridatlas-menu-bar"]=menu;
+907789	 const doc=new E();doc.head=new E();doc.body=new E();doc.getElementById=id=>nodes[id];doc.createElement=tag=>{const e=new E();e.querySelector=s=>({"select":mode,"#satnav-route-objective":obj,"#satnav-walk-start":start,"#satnav-walk-stop":stop,"span":span}[s]);e.querySelectorAll=()=>links;return e};
+907790	 const win=new E();let resolver;const delayed=new Promise(r=>resolver=r);let directTargets=[];const compass={fixQuality:f=>f?"usable":"none",guide:()=>({bearingDeg:90})};const deps={
+907791	 "direct-convergence-unlimited.mjs":{createDirectWalk:()=>({setTargets:t=>directTargets=t,restart(){},locate:()=>{courseCalls++;return {status:"guiding",distanceM:11100,remainingM:11100,bearingDeg:90,targetIndex:0}}}),walkTargets:(p,from)=>p.slice(from?1:0)},
+907792	 "compass.mjs":compass,"route-follower.mjs":{createRouteFollower:()=>()=>({status:"ok",offRoute:false,remainingM:100,segmentIndex:0})},"controls.mjs":{mountGateControls:()=>({selected:()=>false,attachMap(){},select(){},end(){},begin(){}})},"plan.mjs":{prepareGateJob(){}},
+907793	 "council-router.mjs":{loadPedestrianRouter:()=>delayed}};
+907794	 const load=async u=>deps[String(u).split("/").at(-1)];
+907795	 const U=class {constructor(p,b){this.s=p}toString(){return this.s}};const P=class{has(){return false}};const logger={error(...a){throw Error(a.join(" "))}};
+907796	 const executable=source.replace("void async function ()","return async function ()").replaceAll("import(new URL(","load(new URL(");
+907797	 await new Function("document","window","location","URL","URLSearchParams","ResizeObserver","MutationObserver","console","load",executable)(doc,win,{href:"https://example.invalid",search:""},U,P,undefined,undefined,logger,load);
+907798	 const msg=()=>nodes["satnav-walk-guidance"].textContent;const change=v=>{mode.value=v;mode.onchange()};const settle=async()=>{for(let i=0;i<12;i++)await Promise.resolve()};
+907799	 await group("walking unavailable, no watch or fake geometry",async()=>{check(start.disabled,"walking start enabled");check(msg().includes("Shortest walking route unavailable"),msg());check(obj.hidden,"objective visible");start.onclick();check(starts===0,"watch started");check(routeData.features.length===0,"route drawn");check(courseCalls===0,"direct used")});
+907800	 await group("driving shortest and estimated fastest unavailable",async()=>{change("driving");check(!obj.hidden,"no objective");check(start.disabled,"start enabled");check(msg().includes("Shortest driving"),msg());obj.value="fastest";obj.onchange();check(msg().includes("Estimated fastest"),msg());check(routeData.features.length===0,"route drawn");check(courseCalls===0,"direct used")});
+907801	 const saved=pins;
+907802	 await group("explicit manual mode and long direct distance",async()=>{change("direct");check(!start.disabled,"manual disabled");check(obj.hidden,"objective shown");start.click();check(starts===1&&tracking,"watch not started once");check(msg().includes("11.10 km straight to destination"),msg());check(msg().includes("straight-line guidance"),msg());check(pins===saved&&planChanges===0,"plan mutated");check(directTargets[0]===pins[1],"destination changed");check(routeData.features.length===0,"direct drawn as route")});
+907803	 await group("pending legacy route invalidated by mode switch",async()=>{change("mapped");check(msg().includes("Checking mapped footpaths"),msg());change("driving");resolver((a,b)=>{routeCalls++;return{status:"mapped",geometry:{coordinates:[a,b]},attribution:"Synthetic source",closureNotices:"https://example.invalid",licence:"https://example.invalid"}});await settle();check(routeCalls===0,"obsolete route calculated");check(routeData.features.length===0,"obsolete geometry");check(msg().includes("unavailable"),msg());check(tracking&&starts===1&&stops===0,"watch changed")});
+907804	 await group("legacy mapped path preserved, source and geometry clear",async()=>{change("mapped");await settle();check(routeCalls===1,"legacy route missing");check(routeData.features.length===1,"legacy geometry missing");check(msg().includes("shortest unverified"),msg());check(!nodes["satnav-walk-source"].hidden,"source hidden");change("walking");check(routeData.features.length===0,"route not cleared");check(nodes["satnav-walk-source"].hidden,"old attribution");check(msg().includes("unavailable"),msg())});
+907805	 await group("saved plan notification and repeated mode changes",async()=>{pins=[{id:"new-from",coordinate:[0,0]},{id:"new-to",coordinate:[0.2,0]}];panel.emit("satnav:pins");check(directTargets[0]===pins[1],"new target not propagated");for(let i=0;i<100;i++){const v=i%2?"walking":"driving";change(v);check(start.disabled,"unavailable active");check(msg().includes("unavailable"),"bad status");check(routeData.features.length===0,"stale route");check(tracking&&starts===1,"GPS changed");check(cameraWrites===0&&layers.has("existing-layer"),"map state changed");}change("direct");start.click();check(starts===1,"duplicate watch");stop.click();check(stops===1&&!tracking,"stop did not stop GPS");check(planChanges===0,"plan modified")});
+907806	 return {assertions:count,cases,scope:"Retrieved controller with injected DOM, GPS, map and router doubles; not browser or actual engine",baseline:"a5a3bf549e752a751d44066c2a1a11852b0a14fb"};
+907807	console.log(JSON.stringify(await exercise(readFileSync(new URL('./14-candidate.js',import.meta.url),'utf8')),null,2));
 ```
