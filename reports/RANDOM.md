@@ -1,47 +1,47 @@
-# The Random star — 150 links by chance, seed `2026-12-02`
+# The Random star — 150 links by chance, seed `2026-12-03`
 
 No logic. Pairs drawn at random from every node the other stars drew (1129 in the pool), joined with a random kind and a random weight. None of it is a finding. It exists because a mind that only follows evidence never trips over anything, and sometimes tripping is how a wire is found. Regenerated with the same seed, it gives the same links; a new day, new chance.
 
-- #3384 testcode/promise —WHAT_IF (0.661)→ #3811 canonicalItem
-- #6743 cartridge —WHAT_IF (0.304)→ #1464 sha256Hex
-- #4568 outcome —WHAT_IF (0.181)→ #3263 finishCableRouteMode
-- #3610 globalgrid2050/onChange —COULD_REPLACE (0.846)→ #8099 mount
-- #1524 pipelinenews/promise —COULD_REPLACE (0.565)→ Si(202609050238)
-- #3384 globalgrid2050/promise —ENTANGLED_MAYBE (0.133)→ #1524 globalgrid2050/promise
-- Dd diversified-demand.js —RHYMES_WITH (0.597)→ #1191 computeAndDraw
-- #3810 refreshProjects —ENTANGLED_MAYBE (0.881)→ #3384 gridatlas/promise
-- #1524 globalgrid2050/promise —COULD_REPLACE (0.359)→ #3824 signalForProjectV9_5
-- #3610 globalgrid2050/onChange —ENTANGLED_MAYBE (0.999)→ #8538 quote
-- #3610 globalgrid2050/onChange —COULD_REPLACE (0.713)→ #3384 testcode/promise
-- #3610 testcode/onChange —COULD_REPLACE (0.57)→ #4646 relation
-- repo gridmachine1 —COULD_REPLACE (0.906)→ #1524 globalgrid2050/promise
-- #15 globalgrid2050/renderStats —COULD_REPLACE (0.217)→ Si(202609040021)
-- repo globalgrid2050 —MIGHT_TOUCH (0.52)→ #1222 showPopup
-- Ss(202609030059) —RHYMES_WITH (0.648)→ #1231 renderBenchmark
-- #8630 getLayerConfig —MIGHT_TOUCH (0.234)→ #4804 answer
-- #3610 testcode/onChange —WHAT_IF (0.035)→ #4281 layoutSnapshot
-- #3832 queryMatches —WHAT_IF (0.5)→ #3610 testcode/onChange
-- #1524 pipelinenews/promise —RHYMES_WITH (0.861)→ #4299 fetchImpl
-- #3610 globalgrid2050/onChange —WHAT_IF (0.857)→ #3705 round2
-- #3799 indexNewsItems —MIGHT_TOUCH (0.146)→ #3384 globalgrid2050/promise
-- #1524 globalgrid2050/promise —MIGHT_TOUCH (0.856)→ #1531 finiteInRange
-- #15 globalgrid2050/renderStats —MIGHT_TOUCH (0.959)→ Si(202609031751)
-- #3384 globalgrid2050/promise —REMINDS_OF (0.089)→ #2966 composition
-- #4402 category —ENTANGLED_MAYBE (0.526)→ #13 renderStatus
-- #3610 gridatlas/onChange —REMINDS_OF (0.194)→ #1497 setButtonState
-- #3384 testcode/promise —ENTANGLED_MAYBE (0.218)→ Ss(202609030116)
-- repo layout-tool —RHYMES_WITH (0.096)→ #3384 globalgrid2050/promise
-- Ss(202609032222) —COULD_REPLACE (0.164)→ #2055 union
-- #4315 readText —MIGHT_TOUCH (0.142)→ Si(202609041956)
-- Si(202609040134) —REMINDS_OF (0.129)→ #3571 network
-- #3384 globalgrid2050/promise —COULD_REPLACE (0.193)→ #3384 testcode/promise
-- repo data-gridatlas —WHAT_IF (0.978)→ Ie interconnector-economics.js
-- #3573 published —WHAT_IF (0.095)→ Si(202609031316)
-- #3384 testcode/promise —REMINDS_OF (0.638)→ #3413 centralStats
-- #30 cable-trench-or-drill/debounce —WHAT_IF (0.869)→ #4466 words
-- #1232 updateSelectedSubstationDisplay —MIGHT_TOUCH (0.685)→ #3384 testcode/promise
-- Si(202609051329) —WHAT_IF (0.227)→ #3571 network
-- #3610 testcode/onChange —COULD_REPLACE (0.773)→ Sp streaming-parquet-bridge
+- #3384 testcode/promise —WHAT_IF (0.475)→ #4035 assertStableGeometry
+- #5726 counts —MIGHT_TOUCH (0.572)→ #1524 pipelinenews/promise
+- Ss(202609050238) —WHAT_IF (0.236)→ #3789 formatCapacityV9_2
+- #7846 cable —COULD_REPLACE (0.886)→ #3827 renderNews
+- #1476 invariant —MIGHT_TOUCH (0.95)→ #3579 ratings
+- #3610 testcode/onChange —MIGHT_TOUCH (0.499)→ #3384 testcode/promise
+- #5909 projects —COULD_REPLACE (0.17)→ #3969 decodePngPixels
+- #9 buildReview —WHAT_IF (0.681)→ #4804 answer
+- #21 drawBend —ENTANGLED_MAYBE (0.324)→ #4035 assertStableGeometry
+- #3384 testcode/promise —RHYMES_WITH (0.897)→ Ss(202609050244)
+- #4305 readJson —WHAT_IF (0.904)→ #1431 modules
+- #6161 item —REMINDS_OF (0.181)→ #4568 outcome
+- #15 testcode/renderStats —RHYMES_WITH (0.843)→ #3610 globalgrid2050/onChange
+- #8299 writeSourceCodeBundle —REMINDS_OF (0.849)→ #5440 panel
+- #3384 globalgrid2050/promise —WHAT_IF (0.804)→ #4621 graph
+- #1524 globalgrid2050/promise —RHYMES_WITH (0.853)→ #3384 testcode/promise
+- #3384 testcode/promise —REMINDS_OF (0.502)→ #1524 globalgrid2050/promise
+- #5214 grab —RHYMES_WITH (0.39)→ #21 drawBend
+- #1524 pipelinenews/promise —COULD_REPLACE (0.335)→ #3610 globalgrid2050/onChange
+- #3610 gridatlas/onChange —MIGHT_TOUCH (0.491)→ #1524 pipelinenews/promise
+- #1524 pipelinenews/promise —REMINDS_OF (0.764)→ #1524 globalgrid2050/promise
+- #3384 globalgrid2050/promise —MIGHT_TOUCH (0.097)→ #1469 select
+- #3384 globalgrid2050/promise —WHAT_IF (0.75)→ #15 globalgrid2050/renderStats
+- #5889 authority —REMINDS_OF (0.766)→ #6588 nearest_segment
+- repo claude —WHAT_IF (0.807)→ Si(202609031809)
+- #3413 centralStats —MIGHT_TOUCH (0.415)→ #3790 formatLargestV9_2
+- repo unnamed-02 —REMINDS_OF (0.491)→ #3384 testcode/promise
+- #3829 fetchPayload —RHYMES_WITH (0.59)→ #1524 pipelinenews/promise
+- Ss(202609040337) —RHYMES_WITH (0.525)→ #1201 renderFinanceWarnings
+- #8298 verifySourceCodeBundleAgainstRepository —MIGHT_TOUCH (0.153)→ #5253 evidence
+- #3610 globalgrid2050/onChange —RHYMES_WITH (0.23)→ #1524 globalgrid2050/promise
+- #4282 assertContained —COULD_REPLACE (0.162)→ #5885 groupFor
+- Si(202609051540) —RHYMES_WITH (0.901)→ #4621 graph
+- #1524 pipelinenews/promise —MIGHT_TOUCH (0.994)→ #4052 globalgrid2050/handle
+- #3833 regionalRows —COULD_REPLACE (0.068)→ #3610 globalgrid2050/onChange
+- #3979 detach —RHYMES_WITH (0.599)→ #15 testcode/renderStats
+- #1464 sha256Hex —REMINDS_OF (0.252)→ #1676 writeDeepLink
+- #3610 testcode/onChange —MIGHT_TOUCH (0.607)→ #3610 testcode/onChange
+- Flow —WHAT_IF (0.038)→ #10 lookupOD
+- #8298 verifySourceCodeBundleAgainstRepository —WHAT_IF (0.981)→ #3810 refreshProjects
 
 ## For the Spider
-`random/graph.json` — 170 nodes, 150 edges. Fly it when you want to get lost on purpose.
+`random/graph.json` — 160 nodes, 150 edges. Fly it when you want to get lost on purpose.
