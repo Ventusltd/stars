@@ -1,5 +1,5 @@
 {
- "next": 2603,
+ "next": 2609,
  "auto": {
   "chatgpt-audits:automation/{stamp}-five-hour-study/run_study.py": 64,
   "chatgpt-audits:automation/{stamp}-overnight-swarm/assemble_controller.py": 65,
@@ -2539,6 +2539,12 @@
   "gridatlas:tools/vedic/regional-io.mjs": 2599,
   "gridatlas:tools/vedic/road-topology.mjs": 2600,
   "gridatlas:tools/vedic/snapshot-routing.mjs": 2601,
-  "neural-link-between-agents:SESSIONS/2026-12-04-SATNAV-KUIPER-20/handoff.mjs": 2602
+  "neural-link-between-agents:SESSIONS/2026-12-04-SATNAV-KUIPER-20/handoff.mjs": 2602,
+  "gemini:scripts/build_manifest.py": 2603,
+  "gemini:scripts/ui/packets.py": 2604,
+  "gemini:scripts/ui/render_home.py": 2605,
+  "gemini:tests/test_manifest.py": 2606,
+  "kuiper-belt:tools/agent_start.py": 2607,
+  "kuiper-belt:tools/test_agent_start.py": 2608
  }
 }

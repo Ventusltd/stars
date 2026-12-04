@@ -1,6 +1,6 @@
 # The Modular star
 
-Updated 2026-12-04 08:40 UTC by GitHub Actions. It reads the current code of 97 Ventusltd repositories.
+Updated 2026-12-04 17:25 UTC by GitHub Actions. It reads the current code of 97 Ventusltd repositories.
 
 Every unique line of code has a permanent number. Each file version is stored as its list of line numbers. Functions and classes are numbered as **elements**, and elements with the same logic, ignoring layout and comments, share a numbered **family**. Numbers never change, so a link to line, element or family #N stays valid.
 
@@ -8,10 +8,10 @@ Every unique line of code has a permanent number. Each file version is stored as
 
 | | count |
 |---|---|
-| Unique lines | 501,305 |
-| File versions | 9,351 |
-| Elements (functions and classes) | 36,105 |
-| Families (same logic) | 34,949 |
+| Unique lines | 501,632 |
+| File versions | 9,370 |
+| Elements (functions and classes) | 36,133 |
+| Families (same logic) | 34,977 |
 | Families written in two or more different files (duplicate work) | 7,777 |
 | Families only copied between versions of one file | 3,035 |
 | Self-contained functions compiled into the library | 786 |
@@ -63,9 +63,9 @@ These names mean different things in different repositories, so check which vers
 
 | Name | Different versions | Repositories |
 |---|---|---|
-| `build` | 137 | 23 |
+| `build` | 138 | 24 |
+| `__init__` | 68 | 24 |
 | `load` | 70 | 23 |
-| `__init__` | 66 | 23 |
 | `check` | 85 | 22 |
 | `setUp` | 62 | 19 |
 | `fetch` | 50 | 19 |
@@ -81,13 +81,13 @@ These names mean different things in different repositories, so check which vers
 | `normalise` | 17 | 13 |
 | `refresh` | 53 | 12 |
 | `sha256` | 27 | 12 |
+| `write` | 27 | 12 |
 | `write_json` | 20 | 12 |
 | `open` | 61 | 11 |
 | `frame` | 46 | 11 |
 | `step` | 46 | 11 |
 | `inspect` | 30 | 11 |
-| `write` | 26 | 11 |
-| `record` | 24 | 11 |
+| `collect` | 26 | 11 |
 
 ## How to check for earlier work before writing code
 
