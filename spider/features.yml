@@ -56,7 +56,7 @@ graphs:
     description: "Which combinations of GridAtlas components always work, which fail, and the error each failure produces. Arithmetic over every recorded composition test."
     nodes: 125
     edges: 129
-    graph_generated_utc: "2026-12-03T13:52:08.525Z"
+    graph_generated_utc: "2026-12-04T06:11:41.983Z"
   - id: "vedic"
     title: "Classification"
     path: "https://ventusltd.github.io/stars/spider/graphs/vedic.json"
@@ -65,13 +65,13 @@ graphs:
     description: "The five classes of the code (structure, movement, computation, flow, data), what is never used, and whether each test loaded the map's parts in the declared order."
     nodes: 305
     edges: 300
-    graph_generated_utc: "2026-12-03T13:52:08.984Z"
+    graph_generated_utc: "2026-12-04T06:11:42.583Z"
   - id: "random"
     title: "Sampling"
     path: "https://ventusltd.github.io/stars/spider/graphs/random.json"
     edges_path: null
     source_spider: "star-maker (random.mjs), rebuilt by stars"
     description: "Randomly chosen links between components, for tripping over dependencies nobody wrote down. Prompts to look, not findings."
-    nodes: 160
+    nodes: 152
     edges: 150
-    graph_generated_utc: "2026-12-03T13:52:09.047Z"
+    graph_generated_utc: "2026-12-04T06:11:42.874Z"
