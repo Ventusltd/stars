@@ -1,32 +1,32 @@
 {
- "generated_utc": "2026-12-03T13:48:33.116Z",
+ "generated_utc": "2026-12-04T08:40:51.299Z",
  "note": "A family uses the families that define a name it needs; hubs are the most used.",
- "families_with_uses": 14792,
+ "families_with_uses": 14940,
  "hubs": [
   {
    "family": 172767,
    "name": "document",
-   "used_by": 3079
+   "used_by": 3120
   },
   {
    "family": 173796,
    "name": "document",
-   "used_by": 3079
+   "used_by": 3120
   },
   {
    "family": 176250,
    "name": "document",
-   "used_by": 3079
+   "used_by": 3120
   },
   {
    "family": 173891,
    "name": "window",
-   "used_by": 1683
+   "used_by": 1709
   },
   {
    "family": 70873,
    "name": "assert",
-   "used_by": 740
+   "used_by": 753
   },
   {
    "family": 1318,
@@ -74,6 +74,11 @@
    "used_by": 365
   },
   {
+   "family": 70695,
+   "name": "state",
+   "used_by": 350
+  },
+  {
    "family": 130547,
    "name": "fetch",
    "used_by": 350
@@ -84,14 +89,24 @@
    "used_by": 347
   },
   {
-   "family": 70695,
-   "name": "state",
-   "used_by": 340
-  },
-  {
    "family": 164912,
    "name": "st",
    "used_by": 320
+  },
+  {
+   "family": 379,
+   "name": "api",
+   "used_by": 301
+  },
+  {
+   "family": 386,
+   "name": "api",
+   "used_by": 301
+  },
+  {
+   "family": 455,
+   "name": "api",
+   "used_by": 301
   },
   {
    "family": 1317,
@@ -102,21 +117,6 @@
    "family": 1686,
    "name": "el",
    "used_by": 297
-  },
-  {
-   "family": 379,
-   "name": "api",
-   "used_by": 292
-  },
-  {
-   "family": 386,
-   "name": "api",
-   "used_by": 292
-  },
-  {
-   "family": 455,
-   "name": "api",
-   "used_by": 292
   },
   {
    "family": 77688,
@@ -196,7 +196,7 @@
   {
    "family": 130262,
    "name": "card",
-   "used_by": 202
+   "used_by": 204
   },
   {
    "family": 1595,
@@ -209,14 +209,19 @@
    "used_by": 188
   },
   {
+   "family": 775,
+   "name": "root",
+   "used_by": 181
+  },
+  {
    "family": 130544,
    "name": "origin",
-   "used_by": 180
+   "used_by": 181
   },
   {
    "family": 144643,
    "name": "origin",
-   "used_by": 180
+   "used_by": 181
   },
   {
    "family": 8597,
@@ -232,11 +237,6 @@
    "family": 64628,
    "name": "boot",
    "used_by": 180
-  },
-  {
-   "family": 775,
-   "name": "root",
-   "used_by": 175
   },
   {
    "family": 136068,
