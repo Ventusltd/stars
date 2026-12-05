@@ -1,5 +1,5 @@
 {
- "next": 2609,
+ "next": 2611,
  "auto": {
   "chatgpt-audits:automation/{stamp}-five-hour-study/run_study.py": 64,
   "chatgpt-audits:automation/{stamp}-overnight-swarm/assemble_controller.py": 65,
@@ -2545,6 +2545,8 @@
   "gemini:scripts/ui/render_home.py": 2605,
   "gemini:tests/test_manifest.py": 2606,
   "kuiper-belt:tools/agent_start.py": 2607,
-  "kuiper-belt:tools/test_agent_start.py": 2608
+  "kuiper-belt:tools/test_agent_start.py": 2608,
+  "globalgrid2050-homepage:tests/test_explore_code_entry.py": 2609,
+  "kuiper-belt:tools/explore_code.py": 2610
  }
 }
