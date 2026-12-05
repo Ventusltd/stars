@@ -1,9 +1,9 @@
 # Structure of globalgrid2050 architecture development
 
-Updated 2026-12-05 08:24 UTC by GitHub Actions. Top-down: globalgrid2050 architecture development, its repositories, the categories of the periodic table, the named blocks with their interdependencies, and the canonical modules of the engine in the engine graph's own order.
-The same structure, card by card, is `structure/graph.json` (127 KB, 140 cards, 448 links), registered for the Spider dashboard as **Structure of globalgrid2050 architecture development**. Amber is a block whose value is not yet settled; grey has no function inside yet.
+Updated 2026-12-05 17:30 UTC by GitHub Actions. Top-down: globalgrid2050 architecture development, its repositories, the categories of the periodic table, the named blocks with their interdependencies, and the canonical modules of the engine in the engine graph's own order.
+The same structure, card by card, is `structure/graph.json` (127 KB, 141 cards, 447 links), registered for the Spider dashboard as **Structure of globalgrid2050 architecture development**. Amber is a block whose value is not yet settled; grey has no function inside yet.
 
-## Repositories (45)
+## Repositories (46)
 
 ```mermaid
 flowchart TD
@@ -43,6 +43,8 @@ flowchart TD
   estate --> n_Ventusltd_chatgpt_audits
   n_Ventusltd_companies["companies · 2 blocks"]:::ok
   estate --> n_Ventusltd_companies
+  n_Ventusltd_cosmic["cosmic · 2 blocks"]:::ok
+  estate --> n_Ventusltd_cosmic
   n_Ventusltd_data_gb_electricity["data-gb-electricity · 2 blocks"]:::ok
   estate --> n_Ventusltd_data_gb_electricity
   n_Ventusltd_grid_distance_maths["grid-distance-maths · 2 blocks"]:::ok
@@ -338,15 +340,11 @@ flowchart LR
   n_block_Tp --> n_block_Ss
   n_block_Tp --> n_block_Gn
   n_block_Tp --> n_block_Dc
-  n_block_Tp --> n_block_Si
-  n_block_Tp --> n_block_Wf
-  n_block_Tp --> n_block_Pn
   n_block_Em --> n_block_Pr
   n_block_Em --> n_block_St
   n_block_Em --> n_block_Tp
   n_block_Em --> n_block_Gn
   n_block_Em --> n_block_Dc
-  n_block_Pr --> n_block_Tp
   n_block_Pr --> n_block_St
   n_block_Pr --> n_block_Dc
   n_block_Pr --> n_block_D

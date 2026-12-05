@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T08:23:43.083Z",
+ "generated_utc": "2026-12-05T17:29:58.812Z",
  "note": "Probability is evidence, not chance: composition tests where they exist, otherwise how often two blocks already live in the same app folder. Untested means untested.",
  "apps": [
   {
@@ -62,6 +62,21 @@
    "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
   },
   {
+   "folder": "gridatlas/atlas/cartridges",
+   "title": "Gridatlas",
+   "repo": "Ventusltd/gridatlas",
+   "blocks": [
+    "Dt",
+    "Ps",
+    "Si",
+    "Sp",
+    "Ss",
+    "Ug"
+   ],
+   "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
+   "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
+  },
+  {
    "folder": "globalgrid2050/repd_grid_atlasv6/scripts",
    "title": "Repd grid atlasv6",
    "repo": "Ventusltd/globalgrid2050",
@@ -122,32 +137,18 @@
    "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
   },
   {
-   "folder": "gridatlas/atlas/cartridges",
+   "folder": "gridatlas/atlas/modules",
    "title": "Gridatlas",
    "repo": "Ventusltd/gridatlas",
    "blocks": [
-    "Dt",
+    "Nt",
     "Ps",
     "Si",
-    "Sp",
-    "Ss"
-   ],
-   "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
-   "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
-  },
-  {
-   "folder": "code-generator/apps/substation-finder/Ps",
-   "title": "Ps",
-   "repo": "Ventusltd/code-generator",
-   "blocks": [
-    "Dt",
-    "Pr",
-    "Ps",
-    "Sp",
+    "Ss",
     "Ug"
    ],
-   "live": null,
-   "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Ps"
+   "live": "https://ventusltd.github.io/gridatlas/atlas/modules/",
+   "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/modules"
   },
   {
    "folder": "globalgrid2050/pipelinenews_intelligence/{stamp}/assets",
@@ -189,19 +190,6 @@
    "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/parts"
   },
   {
-   "folder": "gridatlas/atlas/modules",
-   "title": "Gridatlas",
-   "repo": "Ventusltd/gridatlas",
-   "blocks": [
-    "Nt",
-    "Ps",
-    "Si",
-    "Ss"
-   ],
-   "live": "https://ventusltd.github.io/gridatlas/atlas/modules/",
-   "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/modules"
-  },
-  {
    "folder": "gridatlas/atlas/releases/{stamp}-atlas-v9",
    "title": "202608300453 atlas v9",
    "repo": "Ventusltd/gridatlas",
@@ -213,19 +201,6 @@
    ],
    "live": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/",
    "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/releases/202608300453-atlas-v9"
-  },
-  {
-   "folder": "code-generator/apps/substation-finder/Ug",
-   "title": "Ug",
-   "repo": "Ventusltd/code-generator",
-   "blocks": [
-    "Dt",
-    "Ps",
-    "Sp",
-    "Ug"
-   ],
-   "live": null,
-   "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Ug"
   },
   {
    "folder": "gridatlas/tools/proofs",
@@ -253,16 +228,16 @@
    "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Dt"
   },
   {
-   "folder": "code-generator/apps/substation-finder/Si",
-   "title": "Si",
-   "repo": "Ventusltd/code-generator",
+   "folder": "gridatlas/compiler",
+   "title": "Compiler",
+   "repo": "Ventusltd/gridatlas",
    "blocks": [
-    "Ra",
-    "Si",
-    "Ss"
+    "Dc",
+    "Dt",
+    "Pr"
    ],
-   "live": null,
-   "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Si"
+   "live": "https://ventusltd.github.io/gridatlas/compiler/",
+   "gh": "https://github.com/Ventusltd/gridatlas/tree/main/compiler"
   },
   {
    "folder": "data-gridatlas/compiler",
@@ -275,18 +250,6 @@
    ],
    "live": "https://ventusltd.github.io/data-gridatlas/compiler/",
    "gh": "https://github.com/Ventusltd/data-gridatlas/tree/main/compiler"
-  },
-  {
-   "folder": "gridatlas/compiler",
-   "title": "Compiler",
-   "repo": "Ventusltd/gridatlas",
-   "blocks": [
-    "Dc",
-    "Dt",
-    "Pr"
-   ],
-   "live": "https://ventusltd.github.io/gridatlas/compiler/",
-   "gh": "https://github.com/Ventusltd/gridatlas/tree/main/compiler"
   },
   {
    "folder": "data-grid-gb/chatgpt",
@@ -311,6 +274,30 @@
    ],
    "live": "https://ventusltd.github.io/pipelinenews/atman/",
    "gh": "https://github.com/Ventusltd/pipelinenews/tree/main/atman"
+  },
+  {
+   "folder": "ventus-grid-engine/sources/deeplink-extracts/receiver",
+   "title": "Receiver",
+   "repo": "Ventusltd/ventus-grid-engine",
+   "blocks": [
+    "Dt",
+    "Ss",
+    "Ug"
+   ],
+   "live": "https://ventusltd.github.io/ventus-grid-engine/sources/deeplink-extracts/receiver/",
+   "gh": "https://github.com/Ventusltd/ventus-grid-engine/tree/main/sources/deeplink-extracts/receiver"
+  },
+  {
+   "folder": "code-generator/apps/substation-finder/Ps",
+   "title": "Ps",
+   "repo": "Ventusltd/code-generator",
+   "blocks": [
+    "Dt",
+    "Pr",
+    "Ps"
+   ],
+   "live": null,
+   "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Ps"
   },
   {
    "folder": "testcode/sandbox/tools",
@@ -481,26 +468,15 @@
    "gh": "https://github.com/Ventusltd/pipelinenews/tree/main/releases/202611132345-pipelinenews/assets"
   },
   {
-   "folder": "youengineer-code-review/civilisation-atlas-v8",
-   "title": "Civilisation atlas v8",
-   "repo": "Ventusltd/youengineer-code-review",
+   "folder": "code-generator/apps/substation-finder/Si",
+   "title": "Si",
+   "repo": "Ventusltd/code-generator",
    "blocks": [
     "Ra",
     "Si"
    ],
-   "live": "https://ventusltd.github.io/youengineer-code-review/civilisation-atlas-v8/",
-   "gh": "https://github.com/Ventusltd/youengineer-code-review/tree/main/civilisation-atlas-v8"
-  },
-  {
-   "folder": "ventus-grid-engine/sources/deeplink-extracts/receiver",
-   "title": "Receiver",
-   "repo": "Ventusltd/ventus-grid-engine",
-   "blocks": [
-    "Dt",
-    "Ss"
-   ],
-   "live": "https://ventusltd.github.io/ventus-grid-engine/sources/deeplink-extracts/receiver/",
-   "gh": "https://github.com/Ventusltd/ventus-grid-engine/tree/main/sources/deeplink-extracts/receiver"
+   "live": null,
+   "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Si"
   },
   {
    "folder": "globalgrid2050/repd_grid_atlasv7",
@@ -534,6 +510,17 @@
    ],
    "live": null,
    "gh": "https://github.com/Ventusltd/teleprinter/tree/main/drivers/gridatlas"
+  },
+  {
+   "folder": "code-generator/apps/substation-finder/Ug",
+   "title": "Ug",
+   "repo": "Ventusltd/code-generator",
+   "blocks": [
+    "Dt",
+    "Ps"
+   ],
+   "live": null,
+   "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Ug"
   },
   {
    "folder": "ventus-grid-engine/proofs",
@@ -633,17 +620,6 @@
    ],
    "live": "https://ventusltd.github.io/ventus-grid-engine/deeplink/",
    "gh": "https://github.com/Ventusltd/ventus-grid-engine/tree/main/deeplink"
-  },
-  {
-   "folder": "code-generator/apps/substation-finder/Vn",
-   "title": "Vn",
-   "repo": "Ventusltd/code-generator",
-   "blocks": [
-    "Si",
-    "Vn"
-   ],
-   "live": null,
-   "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Vn"
   },
   {
    "folder": "galaxies-wafers/.",
@@ -793,14 +769,14 @@
      "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/scripts"
     },
     {
-     "title": "Ps",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Ps"
-    },
-    {
      "title": "Proofs",
      "live": "https://ventusltd.github.io/gridatlas/tools/proofs/",
      "gh": "https://github.com/Ventusltd/gridatlas/tree/main/tools/proofs"
+    },
+    {
+     "title": "Dt",
+     "live": null,
+     "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Dt"
     }
    ],
    "tests": null,
@@ -826,8 +802,8 @@
     },
     {
      "title": "Compiler",
-     "live": "https://ventusltd.github.io/data-gridatlas/compiler/",
-     "gh": "https://github.com/Ventusltd/data-gridatlas/tree/main/compiler"
+     "live": "https://ventusltd.github.io/gridatlas/compiler/",
+     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/compiler"
     }
    ],
    "tests": null,
@@ -847,14 +823,14 @@
      "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
     },
     {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
-    },
-    {
      "title": "Gridatlas",
      "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
      "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
+    },
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
     }
    ],
    "tests": null,
@@ -907,8 +883,8 @@
     },
     {
      "title": "Compiler",
-     "live": "https://ventusltd.github.io/data-gridatlas/compiler/",
-     "gh": "https://github.com/Ventusltd/data-gridatlas/tree/main/compiler"
+     "live": "https://ventusltd.github.io/gridatlas/compiler/",
+     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/compiler"
     }
    ],
    "tests": null,
@@ -928,14 +904,14 @@
      "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
     },
     {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
-    },
-    {
      "title": "Gridatlas",
      "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
      "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
+    },
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
     }
    ],
    "tests": null,
@@ -955,41 +931,14 @@
      "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
     },
     {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
-    },
-    {
      "title": "Gridatlas",
      "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
      "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
-    }
-   ],
-   "tests": null,
-   "decay": null
-  },
-  {
-   "a": "Ps",
-   "b": "Sp",
-   "probability": 0.9,
-   "verdict": "seen together",
-   "basis": "already used together in 6 app folders, never composition-tested",
-   "together": 6,
-   "examples": [
-    {
-     "title": "Testcode",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
     },
     {
      "title": "Globalgrid2050",
      "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
      "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
-    },
-    {
-     "title": "Gridatlas",
-     "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
-     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
     }
    ],
    "tests": null,
@@ -1023,33 +972,6 @@
    "decay": null
   },
   {
-   "a": "Dt",
-   "b": "Sp",
-   "probability": 0.9,
-   "verdict": "seen together",
-   "basis": "already used together in 5 app folders, never composition-tested",
-   "together": 5,
-   "examples": [
-    {
-     "title": "Testcode",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
-    },
-    {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
-    },
-    {
-     "title": "Gridatlas",
-     "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
-     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
-    }
-   ],
-   "tests": null,
-   "decay": null
-  },
-  {
    "a": "Ps",
    "b": "Ss",
    "probability": 0.9,
@@ -1063,41 +985,14 @@
      "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
     },
     {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
-    },
-    {
      "title": "Gridatlas",
      "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
      "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
-    }
-   ],
-   "tests": null,
-   "decay": null
-  },
-  {
-   "a": "Ra",
-   "b": "Si",
-   "probability": 0.9,
-   "verdict": "seen together",
-   "basis": "already used together in 5 app folders, never composition-tested",
-   "together": 5,
-   "examples": [
-    {
-     "title": "202608300453 atlas v9",
-     "live": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/",
-     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/releases/202608300453-atlas-v9"
     },
     {
-     "title": "Si",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Si"
-    },
-    {
-     "title": "Civilisation atlas v8",
-     "live": "https://ventusltd.github.io/youengineer-code-review/civilisation-atlas-v8/",
-     "gh": "https://github.com/Ventusltd/youengineer-code-review/tree/main/civilisation-atlas-v8"
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
     }
    ],
    "tests": null,
@@ -1522,14 +1417,14 @@
      "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
     },
     {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
-    },
-    {
      "title": "Gridatlas",
      "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
      "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
+    },
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
     }
    ],
    "tests": null,
@@ -1549,14 +1444,41 @@
      "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
     },
     {
+     "title": "Gridatlas",
+     "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
+    },
+    {
      "title": "Globalgrid2050",
      "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
      "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
+   "a": "Ps",
+   "b": "Sp",
+   "probability": 0.9,
+   "verdict": "seen together",
+   "basis": "already used together in 4 app folders, never composition-tested",
+   "together": 4,
+   "examples": [
+    {
+     "title": "Testcode",
+     "live": null,
+     "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
     },
     {
-     "title": "Ps",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Ps"
+     "title": "Gridatlas",
+     "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
+    },
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
     }
    ],
    "tests": null,
@@ -1576,14 +1498,68 @@
      "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
     },
     {
+     "title": "Gridatlas",
+     "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
+    },
+    {
      "title": "Globalgrid2050",
      "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
      "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
+   "a": "Ra",
+   "b": "Si",
+   "probability": 0.9,
+   "verdict": "seen together",
+   "basis": "already used together in 4 app folders, never composition-tested",
+   "together": 4,
+   "examples": [
+    {
+     "title": "202608300453 atlas v9",
+     "live": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/",
+     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/releases/202608300453-atlas-v9"
     },
     {
-     "title": "Ps",
+     "title": "Si",
      "live": null,
-     "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Ps"
+     "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Si"
+    },
+    {
+     "title": "Repd grid atlasv7",
+     "live": "https://globalgrid2050.com/repd_grid_atlasv7/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/repd_grid_atlasv7"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
+   "a": "Dt",
+   "b": "Sp",
+   "probability": 0.8,
+   "verdict": "seen together",
+   "basis": "already used together in 3 app folders, never composition-tested",
+   "together": 3,
+   "examples": [
+    {
+     "title": "Testcode",
+     "live": null,
+     "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
+    },
+    {
+     "title": "Gridatlas",
+     "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
+    },
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
     }
    ],
    "tests": null,
@@ -1598,11 +1574,6 @@
    "together": 3,
    "examples": [
     {
-     "title": "Ps",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Ps"
-    },
-    {
      "title": "Proofs",
      "live": "https://ventusltd.github.io/gridatlas/tools/proofs/",
      "gh": "https://github.com/Ventusltd/gridatlas/tree/main/tools/proofs"
@@ -1611,6 +1582,11 @@
      "title": "Atman",
      "live": "https://ventusltd.github.io/pipelinenews/atman/",
      "gh": "https://github.com/Ventusltd/pipelinenews/tree/main/atman"
+    },
+    {
+     "title": "Ps",
+     "live": null,
+     "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Ps"
     }
    ],
    "tests": null,
@@ -1649,136 +1625,17 @@
    "probability": 0.77,
    "verdict": "mixed evidence",
    "basis": "3261 green, 955 red of 4216 composition tests",
-   "together": 6,
+   "together": 5,
    "examples": [
     {
      "title": "Testcode",
      "live": null,
      "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
-    },
-    {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
     },
     {
      "title": "Gridatlas",
      "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
      "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
-    }
-   ],
-   "tests": {
-    "green": 3261,
-    "red": 955,
-    "total": 4216
-   },
-   "decay": "sld-sandbox: Error: sld-sandbox requires the sld-styles module"
-  },
-  {
-   "a": "Si",
-   "b": "Sp",
-   "probability": 0.77,
-   "verdict": "mixed evidence",
-   "basis": "3261 green, 955 red of 4216 composition tests",
-   "together": 4,
-   "examples": [
-    {
-     "title": "Testcode",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
-    },
-    {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
-    },
-    {
-     "title": "Gridatlas",
-     "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
-     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
-    }
-   ],
-   "tests": {
-    "green": 3261,
-    "red": 955,
-    "total": 4216
-   },
-   "decay": "sld-sandbox: Error: sld-sandbox requires the sld-styles module"
-  },
-  {
-   "a": "Sp",
-   "b": "Ug",
-   "probability": 0.77,
-   "verdict": "mixed evidence",
-   "basis": "3260 green, 956 red of 4216 composition tests",
-   "together": 4,
-   "examples": [
-    {
-     "title": "Testcode",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
-    },
-    {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
-    },
-    {
-     "title": "Ps",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Ps"
-    }
-   ],
-   "tests": {
-    "green": 3260,
-    "red": 956,
-    "total": 4216
-   },
-   "decay": "sld-sandbox: Error: sld-sandbox requires the sld-styles module"
-  },
-  {
-   "a": "Sp",
-   "b": "Ss",
-   "probability": 0.77,
-   "verdict": "mixed evidence",
-   "basis": "3259 green, 957 red of 4216 composition tests",
-   "together": 3,
-   "examples": [
-    {
-     "title": "Testcode",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
-    },
-    {
-     "title": "Globalgrid2050",
-     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
-     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
-    },
-    {
-     "title": "Gridatlas",
-     "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
-     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
-    }
-   ],
-   "tests": {
-    "green": 3259,
-    "red": 957,
-    "total": 4216
-   },
-   "decay": "sld-sandbox: Error: sld-sandbox requires the sld-styles module"
-  },
-  {
-   "a": "Si",
-   "b": "Ug",
-   "probability": 0.77,
-   "verdict": "mixed evidence",
-   "basis": "3261 green, 955 red of 4216 composition tests",
-   "together": 2,
-   "examples": [
-    {
-     "title": "Testcode",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
     },
     {
      "title": "Globalgrid2050",
@@ -1799,12 +1656,17 @@
    "probability": 0.77,
    "verdict": "mixed evidence",
    "basis": "3259 green, 957 red of 4216 composition tests",
-   "together": 2,
+   "together": 5,
    "examples": [
     {
      "title": "Testcode",
      "live": null,
      "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
+    },
+    {
+     "title": "Gridatlas",
+     "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
     },
     {
      "title": "Globalgrid2050",
@@ -1815,6 +1677,130 @@
    "tests": {
     "green": 3259,
     "red": 957,
+    "total": 4216
+   },
+   "decay": "sld-sandbox: Error: sld-sandbox requires the sld-styles module"
+  },
+  {
+   "a": "Si",
+   "b": "Sp",
+   "probability": 0.77,
+   "verdict": "mixed evidence",
+   "basis": "3261 green, 955 red of 4216 composition tests",
+   "together": 4,
+   "examples": [
+    {
+     "title": "Testcode",
+     "live": null,
+     "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
+    },
+    {
+     "title": "Gridatlas",
+     "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
+    },
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
+    }
+   ],
+   "tests": {
+    "green": 3261,
+    "red": 955,
+    "total": 4216
+   },
+   "decay": "sld-sandbox: Error: sld-sandbox requires the sld-styles module"
+  },
+  {
+   "a": "Si",
+   "b": "Ug",
+   "probability": 0.77,
+   "verdict": "mixed evidence",
+   "basis": "3261 green, 955 red of 4216 composition tests",
+   "together": 4,
+   "examples": [
+    {
+     "title": "Testcode",
+     "live": null,
+     "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
+    },
+    {
+     "title": "Gridatlas",
+     "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
+    },
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
+    }
+   ],
+   "tests": {
+    "green": 3261,
+    "red": 955,
+    "total": 4216
+   },
+   "decay": "sld-sandbox: Error: sld-sandbox requires the sld-styles module"
+  },
+  {
+   "a": "Sp",
+   "b": "Ss",
+   "probability": 0.77,
+   "verdict": "mixed evidence",
+   "basis": "3259 green, 957 red of 4216 composition tests",
+   "together": 3,
+   "examples": [
+    {
+     "title": "Testcode",
+     "live": null,
+     "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
+    },
+    {
+     "title": "Gridatlas",
+     "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
+    },
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
+    }
+   ],
+   "tests": {
+    "green": 3259,
+    "red": 957,
+    "total": 4216
+   },
+   "decay": "sld-sandbox: Error: sld-sandbox requires the sld-styles module"
+  },
+  {
+   "a": "Sp",
+   "b": "Ug",
+   "probability": 0.77,
+   "verdict": "mixed evidence",
+   "basis": "3260 green, 956 red of 4216 composition tests",
+   "together": 3,
+   "examples": [
+    {
+     "title": "Testcode",
+     "live": null,
+     "gh": "https://github.com/Ventusltd/testcode/tree/main/sandbox/202609060537/atlas/cartridges"
+    },
+    {
+     "title": "Gridatlas",
+     "live": "https://ventusltd.github.io/gridatlas/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/cartridges"
+    },
+    {
+     "title": "Globalgrid2050",
+     "live": "https://globalgrid2050.com/testcode/202609060537/atlas/cartridges/",
+     "gh": "https://github.com/Ventusltd/globalgrid2050/tree/main/testcode/202609060537/atlas/cartridges"
+    }
+   ],
+   "tests": {
+    "green": 3260,
+    "red": 956,
     "total": 4216
    },
    "decay": "sld-sandbox: Error: sld-sandbox requires the sld-styles module"
@@ -4559,40 +4545,6 @@
    "decay": null
   },
   {
-   "a": "Pr",
-   "b": "Sp",
-   "probability": 0.6,
-   "verdict": "seen together",
-   "basis": "already used together in 1 app folder, never composition-tested",
-   "together": 1,
-   "examples": [
-    {
-     "title": "Ps",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Ps"
-    }
-   ],
-   "tests": null,
-   "decay": null
-  },
-  {
-   "a": "Pr",
-   "b": "Ug",
-   "probability": 0.6,
-   "verdict": "seen together",
-   "basis": "already used together in 1 app folder, never composition-tested",
-   "together": 1,
-   "examples": [
-    {
-     "title": "Ps",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Ps"
-    }
-   ],
-   "tests": null,
-   "decay": null
-  },
-  {
    "a": "Nt",
    "b": "Ps",
    "probability": 0.6,
@@ -4612,6 +4564,23 @@
   {
    "a": "Nt",
    "b": "Si",
+   "probability": 0.6,
+   "verdict": "seen together",
+   "basis": "already used together in 1 app folder, never composition-tested",
+   "together": 1,
+   "examples": [
+    {
+     "title": "Gridatlas",
+     "live": "https://ventusltd.github.io/gridatlas/atlas/modules/",
+     "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atlas/modules"
+    }
+   ],
+   "tests": null,
+   "decay": null
+  },
+  {
+   "a": "Nt",
+   "b": "Ug",
    "probability": 0.6,
    "verdict": "seen together",
    "basis": "already used together in 1 app folder, never composition-tested",
@@ -4695,23 +4664,6 @@
    "decay": null
   },
   {
-   "a": "Ra",
-   "b": "Ss",
-   "probability": 0.6,
-   "verdict": "seen together",
-   "basis": "already used together in 1 app folder, never composition-tested",
-   "together": 1,
-   "examples": [
-    {
-     "title": "Si",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Si"
-    }
-   ],
-   "tests": null,
-   "decay": null
-  },
-  {
    "a": "Pr",
    "b": "Si",
    "probability": 0.6,
@@ -4757,23 +4709,6 @@
      "title": "Javascript",
      "live": "https://ventusltd.github.io/pipelinenews/discovery/javascript/",
      "gh": "https://github.com/Ventusltd/pipelinenews/tree/main/discovery/javascript"
-    }
-   ],
-   "tests": null,
-   "decay": null
-  },
-  {
-   "a": "Si",
-   "b": "Vn",
-   "probability": 0.6,
-   "verdict": "seen together",
-   "basis": "already used together in 1 app folder, never composition-tested",
-   "together": 1,
-   "examples": [
-    {
-     "title": "Vn",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/code-generator/tree/main/apps/substation-finder/Vn"
     }
    ],
    "tests": null,
