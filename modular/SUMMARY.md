@@ -1,6 +1,6 @@
 # The Modular star
 
-Updated 2026-12-05 00:08 UTC by GitHub Actions. It reads the current code of 97 Ventusltd repositories.
+Updated 2026-12-05 08:22 UTC by GitHub Actions. It reads the current code of 97 Ventusltd repositories.
 
 Every unique line of code has a permanent number. Each file version is stored as its list of line numbers. Functions and classes are numbered as **elements**, and elements with the same logic, ignoring layout and comments, share a numbered **family**. Numbers never change, so a link to line, element or family #N stays valid.
 
@@ -8,11 +8,11 @@ Every unique line of code has a permanent number. Each file version is stored as
 
 | | count |
 |---|---|
-| Unique lines | 502,673 |
-| File versions | 10,071 |
-| Elements (functions and classes) | 36,145 |
-| Families (same logic) | 34,989 |
-| Families written in two or more different files (duplicate work) | 7,777 |
+| Unique lines | 508,317 |
+| File versions | 10,089 |
+| Elements (functions and classes) | 36,488 |
+| Families (same logic) | 35,332 |
+| Families written in two or more different files (duplicate work) | 7,780 |
 | Families only copied between versions of one file | 3,035 |
 | Self-contained functions compiled into the library | 786 |
 
@@ -63,13 +63,13 @@ These names mean different things in different repositories, so check which vers
 
 | Name | Different versions | Repositories |
 |---|---|---|
-| `build` | 139 | 24 |
-| `__init__` | 68 | 24 |
-| `load` | 70 | 23 |
+| `__init__` | 71 | 25 |
+| `build` | 140 | 24 |
+| `load` | 71 | 24 |
 | `check` | 85 | 22 |
-| `setUp` | 62 | 19 |
+| `setUp` | 66 | 20 |
+| `draw` | 130 | 19 |
 | `fetch` | 50 | 19 |
-| `draw` | 129 | 18 |
 | `validate` | 38 | 17 |
 | `classify` | 24 | 17 |
 | `verify` | 23 | 17 |
@@ -77,17 +77,17 @@ These names mean different things in different repositories, so check which vers
 | `measure` | 27 | 14 |
 | `start` | 91 | 13 |
 | `close` | 39 | 13 |
+| `write` | 29 | 13 |
 | `walk` | 28 | 13 |
 | `normalise` | 17 | 13 |
 | `refresh` | 53 | 12 |
 | `sha256` | 27 | 12 |
-| `write` | 27 | 12 |
+| `read` | 21 | 12 |
 | `write_json` | 20 | 12 |
 | `open` | 61 | 11 |
 | `frame` | 46 | 11 |
 | `step` | 46 | 11 |
 | `inspect` | 30 | 11 |
-| `collect` | 26 | 11 |
 
 ## How to check for earlier work before writing code
 

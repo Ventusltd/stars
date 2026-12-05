@@ -1,12 +1,12 @@
 # Proof of work
 
-Updated 2026-12-05 00:10 UTC by GitHub Actions. Green passed, amber needs a look, red failed, blue still running, grey not readable from here.
+Updated 2026-12-05 08:23 UTC by GitHub Actions. Green passed, amber needs a look, red failed, blue still running, grey not readable from here.
 The same graph, card by card, is `proof/graph.json` (26 KB, 40 cards, 68 links), registered for the Spider dashboard as **Proof of work**.
 
 | Workflow | Latest run | Started | Took | Last 10 |
 |---|---|---|---|---|
-| Modular star | [running now (this run writes this graph)](https://github.com/Ventusltd/stars/actions/runs/47452169637) | 2026-12-05 00:08 UTC |  | 6 of the last 7 runs passed |
-| Refresh reports | [passed](https://github.com/Ventusltd/stars/actions/runs/47439927989) | 2026-12-04 22:38 UTC | 42 s | 10 of the last 10 runs passed |
+| Modular star | [running now (this run writes this graph)](https://github.com/Ventusltd/stars/actions/runs/47498724469) | 2026-12-05 08:22 UTC |  | 6 of the last 7 runs passed |
+| Refresh reports | [passed](https://github.com/Ventusltd/stars/actions/runs/47479120135) | 2026-12-05 04:31 UTC | 47 s | 10 of the last 10 runs passed |
 | Generate app | [passed](https://github.com/Ventusltd/code-generator/actions/runs/34846587798) | 2026-09-14 13:00 UTC | 37 s | 5 of the last 7 runs passed |
 | Spider features | not installed |  |  |  |
 
@@ -24,8 +24,8 @@ flowchart LR
   n_wf_spider_features["Spider features"]:::off
   end
   subgraph g_runs["Latest runs"]
-  n_run_47452169637["Modular star · 12-05 00:08"]:::live
-  n_run_47439927989["Refresh reports · 12-04 22:38"]:::ok
+  n_run_47498724469["Modular star · 12-05 08:22"]:::live
+  n_run_47479120135["Refresh reports · 12-05 04:31"]:::ok
   n_run_34846587798["Generate app · 09-14 13:00"]:::ok
   end
   subgraph g_artefacts["Artefacts"]
@@ -59,39 +59,39 @@ flowchart LR
   end
   n_wf_modular_star == triggers ==> n_wf_refresh
   n_wf_modular_star == triggers ==> n_wf_spider_features
-  n_run_47452169637 -. run .-> n_wf_modular_star
-  n_run_47439927989 -. run .-> n_wf_refresh
+  n_run_47498724469 -. run .-> n_wf_modular_star
+  n_run_47479120135 -. run .-> n_wf_refresh
   n_run_34846587798 -. run .-> n_wf_generate
   n_wf_modular_star --> n_art_summary
-  n_run_47452169637 --> n_art_summary
+  n_run_47498724469 --> n_art_summary
   n_wf_modular_star --> n_art_lines
-  n_run_47452169637 --> n_art_lines
+  n_run_47498724469 --> n_art_lines
   n_wf_modular_star --> n_art_code
-  n_run_47452169637 --> n_art_code
+  n_run_47498724469 --> n_art_code
   n_wf_modular_star --> n_art_modular_graph
-  n_run_47452169637 --> n_art_modular_graph
+  n_run_47498724469 --> n_art_modular_graph
   n_wf_modular_star --> n_art_blocks
-  n_run_47452169637 --> n_art_blocks
+  n_run_47498724469 --> n_art_blocks
   n_wf_modular_star --> n_art_table
-  n_run_47452169637 --> n_art_table
+  n_run_47498724469 --> n_art_table
   n_wf_modular_star --> n_art_blocks_graph
-  n_run_47452169637 --> n_art_blocks_graph
+  n_run_47498724469 --> n_art_blocks_graph
   n_wf_modular_star --> n_art_reactions
-  n_run_47452169637 --> n_art_reactions
+  n_run_47498724469 --> n_art_reactions
   n_wf_modular_star --> n_art_library
-  n_run_47452169637 --> n_art_library
+  n_run_47498724469 --> n_art_library
   n_wf_modular_star --> n_art_features
-  n_run_47452169637 --> n_art_features
+  n_run_47498724469 --> n_art_features
   n_wf_modular_star --> n_art_proof
-  n_run_47452169637 --> n_art_proof
+  n_run_47498724469 --> n_art_proof
   n_wf_modular_star --> n_art_structure
-  n_run_47452169637 --> n_art_structure
+  n_run_47498724469 --> n_art_structure
   n_wf_refresh --> n_art_chemistry
-  n_run_47439927989 --> n_art_chemistry
+  n_run_47479120135 --> n_art_chemistry
   n_wf_refresh --> n_art_vedic
-  n_run_47439927989 --> n_art_vedic
+  n_run_47479120135 --> n_art_vedic
   n_wf_refresh --> n_art_random
-  n_run_47439927989 --> n_art_random
+  n_run_47479120135 --> n_art_random
   n_wf_modular_star --> n_art_release
   n_wf_generate --> n_app_geodesy
   n_art_blocks --> n_app_geodesy

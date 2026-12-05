@@ -1,27 +1,27 @@
 {
- "generated_utc": "2026-12-05T00:08:46.150Z",
+ "generated_utc": "2026-12-05T08:22:22.399Z",
  "note": "A family uses the families that define a name it needs; hubs are the most used.",
- "families_with_uses": 14940,
+ "families_with_uses": 14990,
  "hubs": [
   {
    "family": 172767,
    "name": "document",
-   "used_by": 3120
+   "used_by": 3124
   },
   {
    "family": 173796,
    "name": "document",
-   "used_by": 3120
+   "used_by": 3124
   },
   {
    "family": 176250,
    "name": "document",
-   "used_by": 3120
+   "used_by": 3124
   },
   {
    "family": 173891,
    "name": "window",
-   "used_by": 1709
+   "used_by": 1711
   },
   {
    "family": 70873,
@@ -39,19 +39,19 @@
    "used_by": 491
   },
   {
+   "family": 146349,
+   "name": "path",
+   "used_by": 485
+  },
+  {
    "family": 72282,
    "name": "invariant",
    "used_by": 480
   },
   {
-   "family": 146349,
-   "name": "path",
-   "used_by": 480
-  },
-  {
    "family": 146501,
    "name": "path",
-   "used_by": 460
+   "used_by": 465
   },
   {
    "family": 150844,
@@ -129,19 +129,19 @@
    "used_by": 280
   },
   {
+   "family": 3938,
+   "name": "esc",
+   "used_by": 269
+  },
+  {
    "family": 130715,
    "name": "esc",
    "used_by": 268
   },
   {
-   "family": 3938,
-   "name": "esc",
-   "used_by": 260
-  },
-  {
    "family": 1199,
    "name": "esc",
-   "used_by": 256
+   "used_by": 265
   },
   {
    "family": 1586,
@@ -181,17 +181,17 @@
   {
    "family": 402,
    "name": "fetch",
-   "used_by": 210
+   "used_by": 211
   },
   {
    "family": 454,
    "name": "fetch",
-   "used_by": 210
+   "used_by": 211
   },
   {
    "family": 1085,
    "name": "fetch",
-   "used_by": 210
+   "used_by": 211
   },
   {
    "family": 130262,
@@ -274,6 +274,21 @@
    "used_by": 160
   },
   {
+   "family": 155195,
+   "name": "cv",
+   "used_by": 160
+  },
+  {
+   "family": 155973,
+   "name": "cv",
+   "used_by": 160
+  },
+  {
+   "family": 156340,
+   "name": "cv",
+   "used_by": 160
+  },
+  {
    "family": 164893,
    "name": "cx",
    "used_by": 159
@@ -282,21 +297,6 @@
    "family": 172429,
    "name": "doc",
    "used_by": 154
-  },
-  {
-   "family": 155195,
-   "name": "cv",
-   "used_by": 153
-  },
-  {
-   "family": 155973,
-   "name": "cv",
-   "used_by": 153
-  },
-  {
-   "family": 156340,
-   "name": "cv",
-   "used_by": 153
   },
   {
    "family": 130796,

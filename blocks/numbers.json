@@ -1,5 +1,5 @@
 {
- "next": 2611,
+ "next": 2625,
  "auto": {
   "chatgpt-audits:automation/{stamp}-five-hour-study/run_study.py": 64,
   "chatgpt-audits:automation/{stamp}-overnight-swarm/assemble_controller.py": 65,
@@ -2547,6 +2547,20 @@
   "kuiper-belt:tools/agent_start.py": 2607,
   "kuiper-belt:tools/test_agent_start.py": 2608,
   "globalgrid2050-homepage:tests/test_explore_code_entry.py": 2609,
-  "kuiper-belt:tools/explore_code.py": 2610
+  "kuiper-belt:tools/explore_code.py": 2610,
+  "cosmic:tools/explore/build.py": 2611,
+  "cosmic:tools/explore/test_build.py": 2612,
+  "cosmic:tools/explore/test_visualise.py": 2613,
+  "cosmic:tools/explore/visual/app.js": 2614,
+  "cosmic:tools/explore/visualise.py": 2615,
+  "vedic-:fingerprints/candidates.py": 2616,
+  "vedic-:fingerprints/enrich.py": 2617,
+  "vedic-:fingerprints/extract.py": 2618,
+  "vedic-:fingerprints/modular_join.py": 2619,
+  "vedic-:fingerprints/review_page.py": 2620,
+  "vedic-:fingerprints/test_candidates.py": 2621,
+  "vedic-:fingerprints/test_enrich.py": 2622,
+  "vedic-:fingerprints/test_extract.py": 2623,
+  "vedic-:fingerprints/test_modular_join.py": 2624
  }
 }

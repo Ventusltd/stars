@@ -1,6 +1,6 @@
 # Every unique line of code — Ventusltd public repositories
 
-502,673 unique lines, numbered 1 to 913,319. Generated 2026-12-05T00:10:23.902Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
+508,317 unique lines, numbered 1 to 919,468. Generated 2026-12-05T08:24:02.916Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
 
 ```text
 1	function byId(id) { return document.getElementById(id); }
@@ -502676,4 +502676,5648 @@
 913316	    ap.add_argument('--min', type=int, default=1000)
 913317	    ap.add_argument('--max', type=int, default=2000)
 913319	    build(a.src, a.out, a.min, a.max)
+913323	r"""tools/explore/build.py - Explore Code: the GlobalGrid2050 code estate as readable, linked web pages.
+913325	Run by .github/workflows/explore-code.yml on GitHub's machine. Nothing it writes is committed: the
+913326	pages and tables are published straight to GitHub Pages, so the repository does not grow.
+913327	  1. Read every public Ventusltd repository at its HEAD commit (one clone each, under --src).
+913328	  2. Code files only; no vendored, minified, binary or over-1 MB files.
+913329	  3. Unique: each git blob once, and only the newest of each family of timestamped versions
+913330	     (paths equal once 20YYMMDD[hhmm] stamps are masked).
+913331	  4. Anything matching a non-public repository digest (Kuiper's check_proof.leaks) is left out.
+913332	  5. Sorted by topic, repository and path, cut into sections of --min to --max lines.
+913333	  6. Each section is one static page with its code as plain text, so Gemini and other agents can
+913334	     read it with no script. Every file block is keyed repo@commit path:from-to with its blob SHA
+913335	     and a link to GitHub at those lines.
+913336	  7. Each file gets a VEDIC statement (docs/VEDIC-LANGUAGE.md in vedic-): What it achieves, Why it
+913337	     matters, Application, Uses, Used by, Produces, Cannot conclude, Evidence, State. It is a static
+913338	     reading and says so.
+913339	  8. The journey is computed, not designed: breadcrumbs ("Part of: topic / repository / folder /
+913340	     essay"), previous/next, imports and imported-by, every definition linked to the dictionary,
+913341	     topic and repository pages linking down, every page linking back up.
+913342	  9. Parquet tables (code, files, sections, words) are the compact master copy. search.html runs
+913343	     DuckDB in the browser against code.parquet: full-text search with no search algorithm to tune.
+913344	Context, in strict priority (top of each page, above the code):
+913345	  Tier 1  Human essays (--essays, default the cosmic repository's essays/ folder; see essays/README.md):
+913346	          essays/<repo>/index.md (the repository page), essays/<repo>/<folder path>.md (that folder and
+913347	          below) and essays/<repo>/<file path>.essay.md (one file). Optional front matter "title:".
+913348	          Rendered as written, labelled "Written by people"; essay_status = human. Never generated.
+913349	  Tier 2  Plain-English titles from folder + file name (title_of: timestamps and extensions dropped,
+913350	          an abbreviation dictionary, OHL -> "Overhead Line (OHL)" on first use), and the nearest
+913351	          README (README*, .md/.txt/none, case-insensitive) walking up from the file's folder to the
+913352	          repository root: its opening summary (first real paragraph, badges/headings/lists/tables
+913353	          skipped, markdown stripped, <= 400 characters) is shown once per folder per page as
+913354	          "Environment and domain context"; essay_status = readme_derived.
+913355	  Tier 3  Per file, "What it achieves" (first of: a matching VEDIC dictionary meaning, the file's own
+913356	          leading comment, the names it defines) and "Why it matters" (built only from the files that
+913357	          import it). Otherwise essay_status = auto. Nothing is invented: absent evidence says so.
+913358	Licences come only from the text of a LICENSE/LICENCE/COPYING file at the repository root, matched on
+913359	SPDX-identifying phrases (license_of); anything else is "other (see LICENSE)", and no file is "none
+913360	found" plus a WARNING line in the build log. CITATION.cff presence is reported per repository.
+913361	Side effects (effects_of) are regular expressions over the file text, by kind: dom, network, storage,
+913362	filesystem, process. HTML/CSS count as dom; shell, PowerShell, batch and workflow files as process.
+913363	A file with none is "pure".
+913364	Stage rule (build_graph.json "stage", deterministic, evidence only):
+913365	  output     touches the DOM, draws, renders, or writes outputs (files, Parquet, figures);
+913366	  ingest     otherwise, reads from network, files, storage or a data source;
+913367	  transform  otherwise, pure (no side effects; its calls go only to its own code, estate files or
+913368	             libraries) and defines at least one function or class;
+913369	  unknown    everything else (e.g. process-only scripts, data-only config).
+913370	Role rule (one of ROLES, first match wins, in this order of precedence):
+913371	  1 test         path words test/tests/spec/smoke, test_*.py, *_test.*, *.test.*, *.spec.*
+913372	  2 automation   .github/ files, shell/PowerShell/batch, path words ci/workflow/deploy/release
+913373	  3 docs-config  TOML, non-workflow YAML, file names config/settings/manifest
+913374	  4 geodesy / electrical / energy-data   domain keyword score >= 2, from the words of defined names
+913375	                 (1 each), the file name (2 each) and any matched VEDIC meaning (2 each); highest
+913376	                 wins, ties in that order
+913377	  5 render / interaction   HTML/CSS, or DOM/drawing evidence: interaction when event-handling
+913378	                 matches outnumber drawing matches, otherwise render
+913379	  6 storage      storage effects or file writes
+913380	  7 ingest       network or file reads, or a defined name starting fetch/load/parse/read/decode
+913381	  8 transform    pure and defines something
+913382	  9 other
+913383	Pattern: the most specific defined-name family (name minus trailing version digits, >= 5 characters,
+913384	not a generic name) shared by 2..100 files; fewest files wins, then longest name; '' if none.
+913385	Entry points: HTML pages, GitHub workflows, Python with `if __name__ == "__main__"`, shebang scripts,
+913386	package.json main/bin/exports targets, and files referenced by an HTML <script src>. "Reachable" is a
+913387	breadth-first walk from entry points over resolved imports (incl. <script src>, stylesheet links and
+913388	workers). It is a candidate signal for review, never a reason to delete.
+913389	Usage: python tools/explore/build.py --src CLONES --out _site/explore-code --base https://.../explore-code/
+913402	E = html.escape
+913410	LINE_CAP = 400  # characters shown per line on a page; the Parquet table and GitHub keep every line whole
+913411	JSX = ('js', 'mjs', 'cjs', 'ts', 'tsx', 'jsx', 'html', 'htm', 'vue', 'svelte')
+913412	SITE = 'GlobalGrid2050 Explore Code'
+913413	AUTHOR = 'Ventus Ltd — GlobalGrid2050'
+913414	# Topics are assigned from whole words of the repository name and path (camelCase, snake_case and
+913415	# kebab-case split), first match wins, so "star" never matches "start". A word matches a keyword when it
+913416	# equals it, or, for keywords of 5+ letters, starts with it ("cables", "substations"). Order matters.
+913417	TOPICS = [
+913418	    ('cables', 'Cables and conductors', 'Sizing, derating, geometry and prices of AC and DC cables.',
+913419	     'cable conductor derating copper aluminium aluminum trench drill 132kv 33kv 11kv ampacity'),
+913420	    ('solar-storage', 'Solar and storage design', 'Solar PV layout, strings, battery storage and site design.',
+913421	     'solar pv bess battery inverter repower repowering floating panel panels irradiance yield array'),
+913422	    ('grid-network', 'Grid network and substations', 'Substations, network topology, single-line diagrams and connections.',
+913423	     'substation sld topology network dno tso interconnector interconnectors transformer feeder faraday ukpn ssen voltage busbar switchgear'),
+913424	    ('maps-gis', 'Maps, GIS and field navigation', 'Maps, geodesy, LiDAR, terrain and SatNav field journeys.',
+913425	     'atlas gridatlas satnav gis geo geodesy geojson lidar terrain map maps maplibre survey gps route routing walk soil tiles osm'),
+913426	    ('markets-data', 'Electricity markets and data pipelines', 'Generation, prices, project pipelines and news data.',
+913427	     'market markets price prices tracking generation elexon bmrs pipeline pipelinenews repd news datacentre datacentres federation registry companies dashboard energy'),
+913428	    ('kuiper-cosmos', 'Kuiper, cosmos and drawing engines', 'The code universe, wafers, stars and drawing engines.',
+913429	     'kuiper cosmic cosmos wafer galaxy galaxies star stars universe belt particle graphics drawing elements periodic stones trillion quantum'),
+913430	    ('agents-ai', 'AI agents and coordination', 'Agent start points, neural links, spiders, Vedic and Gemini bridges.',
+913431	     'agent agents neural spider spiders vedic gemini claude chatgpt codex llm prompt session sessions crawler teleprinter tokens'),
+913432	    ('automation', 'Automation and CI', 'GitHub workflows, checks, tests and build tooling.',
+913433	     'github workflow workflows test tests ci check checks proof tools scripts automation build'),
+913434	    ('web-apps', 'Websites and apps', 'Homepages, interfaces and the remaining applications.', ''),
+913436	# One palette for the site and the visualiser (GRAPH-CONTRACT.md "Palette": homepage + Pipeline News).
+913438	    ('geodesy', 'Geodesy and coordinates', '#00ffff'),
+913439	    ('electrical', 'Electrical engineering', '#ffae00'),
+913440	    ('energy-data', 'Energy data and markets', '#ffff00'),
+913441	    ('ingest', 'Ingest (fetch, load, parse)', '#66ccff'),
+913442	    ('transform', 'Transform (pure maths and conversion)', '#00ff88'),
+913443	    ('render', 'Render (DOM, canvas, maps, HTML)', '#ff6666'),
+913444	    ('interaction', 'Interaction (events, input, navigation)', '#ffd24a'),
+913445	    ('storage', 'Storage (browser, DuckDB, files written)', '#86e1d1'),
+913446	    ('test', 'Tests and checks', '#aef7d1'),
+913447	    ('automation', 'Automation and CI', '#8d95a3'),
+913448	    ('docs-config', 'Configuration and manifests', '#a6adbb'),
+913449	    ('other', 'Other', '#4c5a65'),
+913450	ROLE_TITLE = {k: t for k, t, c in ROLES}
+913451	# Owner-curated (editable): the repositories shown first on the index as core production engines.
+913452	CORE_REPOS = ['gridatlas', 'ventus-grid-engine', 'globalgrid2050', 'satnav',
+913453	              'solar-electrical-topology-analysis-engine-text-based', 'pipelinenews']
+913454	ROLE_COLOUR = {k: c for k, t, c in ROLES}
+913455	def words_of(s):
+913456	    s = re.sub(r'([a-z0-9])([A-Z])', r'\1 \2', s)
+913457	    return [w for w in re.split(r'[^a-z0-9]+', s.lower()) if w]
+913458	TOPIC_RX = [(k, t, d, set(kw.split())) for k, t, d, kw in TOPICS]
+913467	JS_IMPORT = re.compile(r'''(?:^|\s)(?:import\s[^'"]*?from\s*|import\s*\(?\s*|require\(\s*)['"]([^'"]+)['"]''')
+913468	JS_WORKER = re.compile(r'''(?:new\s+(?:Shared)?Worker\(\s*|importScripts\(\s*)['"]([^'"]+)['"]''')
+913469	HTML_SRC = re.compile(r'''<script[^>]+src=["']([^"']+)["']''', re.I)
+913470	HTML_CSS = re.compile(r'''<link[^>]+rel=["']?stylesheet["']?[^>]*href=["']([^"']+)["']|<link[^>]+href=["']([^"']+\.css)["']''', re.I)
+913471	PY_IMPORT = re.compile(r'^\s*(?:from\s+([\w.]+)\s+import|import\s+([\w.]+))')
+913472	JS_EXPORT = re.compile(r'^\s*export\s+(?:default\s+)?(?:async\s+)?(?:function\s*\*?|class|const|let|var)\s+([A-Za-z_$][\w$]*)')
+913477	    return path.rsplit('.', 1)[-1].lower() if '.' in path.rsplit('/', 1)[-1] else ''
+913478	def slug(s):
+913479	    return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-') or 'x'
+913480	def load_leaks(kuiper_tools):
+913481	    if kuiper_tools and os.path.isfile(os.path.join(kuiper_tools, 'check_proof.py')):
+913482	        sys.path.insert(0, kuiper_tools)
+913483	        from check_proof import leaks
+913484	        return leaks
+913485	    print('WARNING: Kuiper check_proof not found; non-public digest check skipped', file=sys.stderr)
+913486	    return lambda text: 0
+913487	# ---------------------------------------------------------------- titles (Tier 2)
+913488	# Abbreviations: (shown form, expansion or None). Expanded on first use in a title: "Overhead Line (OHL)".
+913489	TERMS = {
+913490	    'ohl': ('OHL', 'Overhead Line'), 'sld': ('SLD', 'Single-Line Diagram'),
+913491	    'bess': ('BESS', 'Battery Energy Storage System'), 'pv': ('PV', 'Photovoltaic'),
+913492	    'dno': ('DNO', 'Distribution Network Operator'), 'tso': ('TSO', 'Transmission System Operator'),
+913493	    'repd': ('REPD', 'Renewable Energy Planning Database'), 'ugc': ('UGC', 'Underground Cable'),
+913495	for _w in ('gis ukpn ssen hv lv mv ac dc api csv json ui ci ux html css js url uk gb gpu ai llm svg pdf kml osm '
+913496	           'bmrs id cli http https sql xml dem dtm dsm crs wgs84 osgb utm rgb mcp ip mac cvaa dpu iso iec bs '
+913497	           'npm pr qa cd os neso cfd ppa ev cad bom').split():
+913498	    TERMS[_w] = (_w.upper(), None)
+913499	for _w in ('LiDAR SatNav GridAtlas Kuiper GeoJSON WebGL DuckDB GitHub MapLibre Elexon JavaScript TypeScript '
+913500	           'GlobalGrid2050 OpenStreetMap PipelineNews Parquet WebGPU Leaflet ChatGPT Gemini Claude Codex Vedic').split():
+913501	    TERMS[_w.lower()] = (_w, None)
+913502	TERMS['vedic'] = ('VEDIC', None)
+913503	UNITS = {'v': 'V', 'kv': 'kV', 'va': 'VA', 'kva': 'kVA', 'mva': 'MVA', 'w': 'W', 'kw': 'kW', 'mw': 'MW', 'gw': 'GW',
+913504	         'wh': 'Wh', 'kwh': 'kWh', 'mwh': 'MWh', 'gwh': 'GWh', 'km': 'km', 'mm': 'mm', 'mm2': 'mm²', 'hz': 'Hz'}
+913505	UNIT_RX = re.compile(r'^(\d+(?:\.\d+)?)(%s)$' % '|'.join(sorted(UNITS, key=len, reverse=True)), re.I)
+913506	SMALL = {'of', 'and', 'to', 'for', 'in', 'on', 'the', 'a', 'an', 'by', 'with', 'or', 'at', 'from', 'vs'}
+913507	GENERIC_DIRS = {'src', 'lib', 'libs', 'js', 'css', 'scripts', 'script', 'tools', 'tool', 'app', 'apps', 'public',
+913508	                'static', 'assets', 'asset', 'docs', 'doc', '.github', 'github', 'workflows', 'components', 'component',
+913509	                'utils', 'util', 'modules', 'module', 'pages', 'page', 'core', 'common', 'shared', 'www', 'web',
+913510	                'site', 'code', 'source', 'sources', 'bin', 'includes', 'inc', 'helpers', 'styles', 'style',
+913511	                'frontend', 'backend', 'server', 'client', 'files', 'misc', 'main'}
+913513	    """Plain-English word tokens of a path component: (shown, expansion or None)."""
+913514	    s = STAMP.sub(' ', s)
+913516	    for raw in re.split(r'[_\-\s./()\[\]+,]+', s):
+913517	        if not raw or (raw.isdigit() and len(raw) >= 6) or re.match(r'^[0-9a-f]{12,}$', raw, re.I):
+913518	            continue  # timestamps, long numbers and commit hashes say nothing about purpose
+913519	        lo = raw.lower()
+913520	        if lo in TERMS:
+913521	            out.append(TERMS[lo])
+913523	        m = UNIT_RX.match(raw)
+913525	            out.append((m.group(1) + UNITS[m.group(2).lower()], None))
+913526	        sub = re.sub(r'([a-z])([A-Z])', r'\1 \2', raw)
+913527	        sub = re.sub(r'([A-Z]+)([A-Z][a-z])', r'\1 \2', sub)
+913528	        for t in sub.split():
+913529	            tl = t.lower()
+913530	            if tl in TERMS:
+913531	                out.append(TERMS[tl])
+913532	            elif UNIT_RX.match(t):
+913533	                m = UNIT_RX.match(t)
+913534	                out.append((m.group(1) + UNITS[m.group(2).lower()], None))
+913535	            elif t.isupper() and len(t) <= 5:
+913536	                out.append((t, None))
+913538	                out.append((t[:1].upper() + t[1:].lower() if (t.islower() or t.isupper()) else t[:1].upper() + t[1:], None))
+913540	def humanise(*parts):
+913541	    """Join token lists into a title: small words lower-case, abbreviations expanded on first use."""
+913542	    toks = []
+913543	    for p in parts:
+913544	        for t in _tokens(p):
+913545	            if not toks or toks[-1][0].lower() != t[0].lower():
+913546	                toks.append(t)
+913547	    used, words = set(), []
+913548	    for i, (shown, long_) in enumerate(toks):
+913549	        if long_ and shown not in used:
+913550	            used.add(shown)
+913551	            words.append('%s (%s)' % (long_, shown))
+913552	        elif i and shown.lower() in SMALL:
+913553	            words.append(shown.lower())
+913555	            words.append(shown)
+913556	    return ' '.join(words)
+913557	# Estate misspellings seen in paths; the raw path is never changed, only the title.
+913558	SPELLING = {'requirments': 'requirements', 'distibution': 'distribution', 'hompage': 'homepage',
+913559	            'storeage': 'storage', 'sorage': 'storage'}
+913560	# Multi-word phrases, matched on lower-case word runs after spelling: shown form.
+913561	PHRASES = [(('employers', 'requirements'), "Employers' Requirements"), (('large', 'scale'), 'Large-Scale'),
+913562	           (('single', 'line', 'diagram'), 'Single-Line Diagram'), (('off', 'grid'), 'Off-Grid'),
+913563	           (('on', 'road'), 'On-Road'), (('off', 'road'), 'Off-Road')]
+913564	GENERIC_STEMS = {'index', 'main', 'app', 'package', 'default', 'home', 'init', 'mod', 'utils', 'util', 'helpers',
+913565	                 'helper', 'script', 'scripts', 'style', 'styles', 'common', 'lib', 'core', 'module', 'readme', 'run',
+913566	                 'cli', 'setup', 'config', 'settings', 'constants', 'types', 'globals', 'shared', 'base', 'data'}
+913567	def kind_of(path, lines=None):
+913568	    """Kind of file from its name and extension (name evidence)."""
+913570	    name = path.rsplit('/', 1)[-1].lower()
+913571	    if re.search(r'(^test_|_test\.|\.test\.|\.spec\.)', name):
+913572	        return 'test'
+913573	    if path.startswith('.github/workflows/') and e in ('yml', 'yaml'):
+913574	        return 'workflow'
+913575	    if e in ('html', 'htm'):
+913576	        return 'page'
+913577	    if e == 'css':
+913578	        return 'style sheet'
+913579	    if e == 'py':
+913580	        text = '\n'.join(lines or [])
+913581	        return 'Python CLI' if re.search(r"""if\s+__name__\s*==\s*['"]__main__['"]""", text) else 'Python module'
+913582	    if e in ('mjs', 'ts', 'tsx'):
+913583	        return 'TypeScript module' if e in ('ts', 'tsx') else 'JavaScript module'
+913584	    if e in ('js', 'cjs', 'jsx'):
+913585	        text = '\n'.join((lines or [])[:400])
+913586	        return 'JavaScript module' if re.search(r'^\s*(import\s|export\s)|module\.exports|require\(', text, re.M) \
+913587	            else 'script'
+913588	    return {'sh': 'shell script', 'ps1': 'PowerShell script', 'bat': 'batch script', 'yml': 'configuration',
+913589	            'yaml': 'configuration', 'toml': 'configuration', 'sql': 'SQL query', 'vue': 'component',
+913590	            'svelte': 'component', 'glsl': 'shader', 'wgsl': 'shader'}.get(e, (LANG.get(e) or e.upper() or 'text') + ' file')
+913591	def _spell(s):
+913592	    return re.sub(r'[A-Za-z]+', lambda m: SPELLING.get(m.group(0).lower(), m.group(0)), s)
+913593	def name_words(path):
+913594	    """Words of the folder and file names, timestamps and extension dropped, spelling corrected."""
+913595	    p = STAMP.sub(' ', path)
+913596	    p = p.rsplit('.', 1)[0] if '.' in p.rsplit('/', 1)[-1].lstrip('.') else p
+913597	    return [SPELLING.get(w, w) for w in words_of(p) if not w.isdigit()]
+913598	def stamp_note(path):
+913599	    m = STAMP.findall(path.rsplit('/', 1)[-1]) or STAMP.findall(path)
+913602	    s = re.sub(r'\D', '', m[-1])
+913603	    out = 'version %s-%s-%s' % (s[:4], s[4:6], s[6:8])
+913604	    return out + (' %s:%s' % (s[8:10], s[10:12]) if len(s) >= 12 else '')
+913605	def _phrased(title):
+913606	    for words, shown in PHRASES:
+913607	        rx = r'\b' + r'[\s-]+'.join(w.capitalize() for w in words) + r'\b'
+913608	        title = re.sub(rx, shown, title, flags=re.I)
+913609	    # "Employers' Requirements Large-Scale Solar" -> comma after a possessive phrase that is followed by more words
+913610	    return re.sub(r"(Employers' Requirements) (?=\w)", r'\1, ', title)
+913611	def _is_term(s):
+913612	    toks = _tokens(s)
+913613	    return bool(toks) and all(UNIT_RX.match(t[0]) or t[0] in {v[0] for v in TERMS.values()} for t in toks)
+913614	def title_parts(repo, path, lines=None):
+913615	    """(title, subject, qualifier, kind) from folder + file name."""
+913616	    path_t = _spell(path)
+913617	    name = path_t.rsplit('/', 1)[-1]
+913618	    stem = name.rsplit('.', 1)[0] if '.' in name.lstrip('.') else name
+913619	    if stem == '__init__':
+913620	        stem = 'package'
+913621	    kind = kind_of(path, lines)
+913622	    folders = [d for d in path_t.split('/')[:-1] if d.lower() not in GENERIC_DIRS and humanise(d)]
+913623	    stem_h = humanise(stem)
+913624	    generic = not stem_h or stem_h.lower() in GENERIC_STEMS or STAMP.sub('', stem).strip('-_ ').lower() in GENERIC_STEMS
+913625	    if generic:
+913626	        leaf = folders[-1] if folders else ''
+913627	        parent = folders[-2] if len(folders) >= 2 else (repo if leaf else repo)
+913628	        kword = {'page': 'Page', 'style sheet': 'Style Sheet', 'workflow': 'Workflow'}.get(kind, '')
+913629	        qual = ' '.join(x for x in (humanise(leaf or stem), kword) if x).strip()
+913630	        subject = _phrased(humanise(_spell(parent)))
+913631	        if qual.lower() == subject.lower():
+913632	            qual = kword or humanise(stem)
+913633	        title = '%s — %s' % (subject, qual)
+913635	        context = folders[-1] if folders else repo
+913636	        subject = _phrased(humanise(context, stem) if _is_term(context) and context.lower() not in stem.lower() else stem_h)
+913637	        subject = _phrased(subject)
+913638	        qual = 'Workflow' if kind == 'workflow' else ''
+913639	        title = subject + (' Workflow' if qual and not subject.lower().endswith('workflow') else '')
+913640	    if len(title) > 110:
+913641	        title = title[:107].rsplit(' ', 1)[0] + '…'
+913642	    return title, subject, qual, kind
+913643	def title_of(repo, path, lines=None):
+913644	    """Folder + file name -> plain-English title, e.g. 132kV/ohl_coordinates.py -> 132kV Overhead Line (OHL) Coordinates."""
+913645	    return title_parts(repo, path, lines)[0]
+913646	def repo_title(repo):
+913647	    return humanise(repo) or repo
+913648	# ---------------------------------------------------------------- READMEs, licences, essays
+913649	README_RX = re.compile(r'(^|/)readme(\.(md|markdown|txt))?$', re.I)
+913650	LICENSE_RX = re.compile(r'^(licen[cs]e|copying)([.\-][\w.\-]*)?$', re.I)
+913651	def md_strip(t):
+913652	    t = re.sub(r'\[!\[[^\]]*\]\([^)]*\)\]\([^)]*\)', ' ', t)
+913653	    t = re.sub(r'!\[[^\]]*\]\([^)]*\)', ' ', t)
+913654	    t = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', t)
+913655	    t = re.sub(r'\[([^\]]*)\]\[[^\]]*\]', r'\1', t)
+913656	    t = re.sub(r'<[^>]+>', ' ', t)
+913657	    t = re.sub(r'`([^`]*)`', r'\1', t)
+913658	    t = re.sub(r'(\*\*|__)(.+?)\1', r'\2', t)
+913659	    t = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', r'\1', t)
+913660	    t = re.sub(r'(?<![\w])_(?!\s)(.+?)(?<!\s)_(?![\w])', r'\1', t)
+913661	    return re.sub(r'\s+', ' ', html.unescape(t)).strip()
+913662	def trim(t, n=400):
+913663	    if len(t) <= n:
+913665	    cut = t[:n]
+913666	    m = re.match(r'(.{80,}[.!?])\s', cut + ' ')
+913667	    return m.group(1) if m else cut[:n - 1].rsplit(' ', 1)[0] + '…'
+913668	def front_matter(text):
+913670	    text = text.lstrip('﻿')
+913671	    m = re.match(r'---\s*\n(.*?)\n---\s*\n', text, re.S)
+913673	        for line in m.group(1).split('\n'):
+913674	            if ':' in line:
+913675	                k, v = line.split(':', 1)
+913676	                meta[k.strip().lower()] = v.strip().strip('"\'')
+913677	        text = text[m.end():]
+913678	    return meta, text
+913679	def readme_summary(text):
+913680	    """Opening summary of a README: first real paragraph(s), badges, headings, lists and tables skipped."""
+913681	    _, text = front_matter(re.sub(r'<!--.*?-->', '', text, flags=re.S))
+913682	    paras, cur, fence = [], [], False
+913685	            paras.append(' '.join(cur))
+913686	        cur.clear()
+913687	    for line in text.split('\n'):
+913688	        s = line.strip()
+913689	        if s.startswith(('```', '~~~')):
+913690	            flush()
+913691	            fence = not fence
+913692	        if fence:
+913693	        if not s or s.startswith('#'):
+913694	        if re.match(r'^(=+|-{2,})$', s):
+913695	            cur.clear()
+913696	        if s.startswith(('|', '- ', '* ', '+ ', '[!', '![')) or re.match(r'^\d+[.)]\s', s) or line.startswith(('    ', '\t')):
+913697	        if s.startswith('<') and not re.sub(r'<[^>]+>', '', s).strip():
+913698	        cur.append(s.lstrip('>').strip())
+913700	    out = ''
+913701	    for p in paras:
+913702	        plain = md_strip(p)
+913703	        links = len(re.findall(r'\]\(', p))
+913704	        nonlink = md_strip(re.sub(r'\[[^\]]*\]\([^)]*\)', ' ', p))
+913705	        if len(plain) < 25 or not re.search(r'[A-Za-z]{3,}(\W+[A-Za-z0-9]{1,}){2,}', plain):
+913706	        if links >= 3 and len(nonlink.split()) < 8:
+913707	        if re.match(r'^(status|version|license|licence|copyright|built with|last updated)\b', plain, re.I):
+913708	        # Housekeeping banners for agents and generators are not a description of the code.
+913709	        if re.search(r'^(ai\b|agents?\b|for (ai|agents|llms?)\b|read (this )?first|this (block|file|section) is '
+913710	                     r'(generated|maintained|written)|generated (by|from)|do not edit|auto-?generated|note to|warning\b|'
+913711	                     r'before (you|proposing|editing)|dated\b|date:|comparison hash|sha-?256|hash:|commit:)|\bread first\b|\bai read\b|'
+913712	                     r'\b[0-9a-f]{40,64}\b', plain, re.I):
+913713	        out = (out + ' ' + plain).strip()
+913714	        if len(out) >= 80:
+913716	    return trim(out, 400)
+913717	def readme_sentences(text, cap=300):
+913718	    """Plain sentences of a README (paragraphs and list items; code, tables and headings skipped)."""
+913719	    out, fence = [], False
+913720	        if fence or not s or s.startswith(('#', '|')) or line.startswith(('    ', '\t')):
+913721	        s = md_strip(re.sub(r'^([-*+]|\d+[.)])\s+', '', s.lstrip('>').strip()))
+913722	        for sent in re.split(r'(?<=[.!?])\s+(?=[A-Z0-9`"(])', s):
+913723	            if 30 <= len(sent) <= 240 and len(sent.split()) >= 5:
+913724	                out.append(sent)
+913725	                if len(out) >= cap:
+913726	                    return out
+913727	LICENCE_RULES = [
+913728	    ('AGPL-3.0', r'GNU AFFERO GENERAL PUBLIC LICENSE'),
+913729	    ('LGPL-2.1', r'GNU LESSER GENERAL PUBLIC LICENSE[\s\S]{0,200}Version 2\.1'),
+913730	    ('LGPL-3.0', r'GNU LESSER GENERAL PUBLIC LICENSE[\s\S]{0,200}Version 3'),
+913731	    ('LGPL', r'GNU LESSER GENERAL PUBLIC LICENSE'),
+913732	    ('GPL-3.0', r'GNU GENERAL PUBLIC LICENSE[\s\S]{0,200}Version 3'),
+913733	    ('GPL-2.0', r'GNU GENERAL PUBLIC LICENSE[\s\S]{0,200}Version 2'),
+913734	    ('Apache-2.0', r'Apache License[\s\S]{0,200}Version 2\.0'),
+913735	    ('MPL-2.0', r'Mozilla Public License,?\s+(Version|v\.?)\s*2\.0'),
+913736	    ('MIT', r'\bMIT License\b|Permission is hereby granted, free of charge'),
+913737	    ('BSD-3-Clause', r'Redistribution and use in source and binary forms[\s\S]*Neither the name'),
+913738	    ('BSD-2-Clause', r'Redistribution and use in source and binary forms'),
+913739	    ('CC-BY-4.0', r'Attribution 4\.0 International'),
+913740	    ('CC0-1.0', r'CC0 1\.0 Universal'),
+913741	    ('Unlicense', r'This is free and unencumbered software released into the public domain'),
+913742	def license_of(text):
+913743	    """SPDX id from a licence file's own text; never assumed."""
+913745	        return 'none found'
+913746	    for spdx, rx in LICENCE_RULES:
+913747	        if re.search(rx, text, re.I if spdx in ('MIT', 'Unlicense') else 0):
+913748	            return spdx
+913749	    return 'other (see LICENSE)'
+913750	def load_essays(essays_dir):
+913751	    """Tier 1: {(repo, kind, path): essay}; kind is 'repo', 'folder' or 'file'."""
+913753	    if not essays_dir or not os.path.isdir(essays_dir):
+913755	    for root, dirs, names in os.walk(essays_dir):
+913756	        dirs.sort()
+913757	        for n in sorted(names):
+913758	            if not n.lower().endswith('.md'):
+913760	            full = os.path.join(root, n)
+913761	            rel = os.path.relpath(full, essays_dir).replace(os.sep, '/')
+913762	            if '/' not in rel:
+913763	                continue  # essays/README.md and other top-level notes describe the format
+913764	            repo, rest = rel.split('/', 1)
+913765	            if rest == 'index.md':
+913766	                key = (repo, 'repo', '')
+913767	            elif rest.endswith('.essay.md'):
+913768	                key = (repo, 'file', rest[:-len('.essay.md')])
+913769	                key = (repo, 'folder', rest[:-3])
+913770	            meta, body = front_matter(open(full, encoding='utf-8').read())
+913771	            m = re.search(r'^#\s+(.+)$', body, re.M)
+913772	            title = meta.get('title') or (md_strip(m.group(1)) if m else '') or \
+913773	                (repo_title(repo) if key[1] == 'repo' else title_of(repo, key[2] if key[1] == 'file' else key[2] + '/x')
+913774	                 .replace(' X', '').strip())
+913775	            out[key] = {'key': key, 'title': title, 'body': body, 'source': 'essays/' + rel, 'id': 'essay-' + slug(rel[:-3])}
+913776	def md_inline(t):
+913777	    for p in re.split(r'(`[^`\n]+`)', t):
+913778	        if len(p) > 1 and p.startswith('`') and p.endswith('`'):
+913779	            out.append('<code>%s</code>' % E(p[1:-1]))
+913780	        p = E(p, quote=False)
+913781	        def link(m):
+913782	            url = html.unescape(m.group(2))
+913783	            if re.match(r'(https?://|mailto:)', url):
+913784	                return '<a href="%s">%s</a>' % (E(url), m.group(1))
+913785	            return m.group(1)
+913786	        p = re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', link, p)
+913787	        p = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', p)
+913788	        p = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', r'<em>\1</em>', p)
+913791	def md_html(text):
+913792	    """Minimal markdown: headings, paragraphs, lists, links, inline and fenced code."""
+913793	    out, para, items, fence, code = [], [], [], None, []
+913794	    lt = [None]
+913795	        if para:
+913796	            out.append('<p>%s</p>' % md_inline(' '.join(para)))
+913797	            para.clear()
+913798	        if items:
+913799	            out.append('<%s>%s</%s>' % (lt[0], ''.join('<li>%s</li>' % md_inline(i) for i in items), lt[0]))
+913800	            items.clear()
+913801	        if fence is not None:
+913802	            if s.startswith(fence):
+913803	                out.append('<pre><code>%s</code></pre>' % E('\n'.join(code)))
+913804	                fence, code = None, []
+913805	                code.append(line)
+913806	            fence, code = s[:3], []
+913807	        h = re.match(r'^(#{1,6})\s+(.*)$', s)
+913808	        lm = re.match(r'^([-*+]|\d+[.)])\s+(.*)$', s)
+913811	            lv = min(6, len(h.group(1)) + 1)
+913812	            out.append('<h%d>%s</h%d>' % (lv, md_inline(h.group(2).strip('# ')), lv))
+913813	        elif lm:
+913814	            if para:
+913816	            kind = 'ol' if lm.group(1)[0].isdigit() else 'ul'
+913817	            if items and lt[0] != kind:
+913818	            lt[0] = kind
+913819	            items.append(lm.group(2))
+913820	        elif items and line.startswith((' ', '\t')):
+913821	            items[-1] += ' ' + s
+913822	            if items:
+913823	            para.append(s)
+913824	    if fence is not None:
+913825	        out.append('<pre><code>%s</code></pre>' % E('\n'.join(code)))
+913826	def essay_html(es):
+913827	    return ('<article class="essay" id="%s"><p class="prov">Written by people · provenance: human · '
+913828	            '<span class="k">%s</span></p>%s</article>' % (es['id'], E(es['source']), md_html(es['body'])))
+913829	# ---------------------------------------------------------------- reading
+913830	def scan(src, leaks):
+913831	    files, left = [], collections.Counter()
+913833	    metas = {}
+913844	        items, extra = [], []
+913845	        meta = {'repo': repo, 'commit': commit, 'readmes': {}, 'license_text': None, 'license_file': None,
+913846	                'citation': False, 'packages': {}}
+913849	            m_, path = ent.split('\t', 1)
+913850	            mode, typ, sha, size = m_.split()
+913851	            if typ != 'blob' or size == '-':
+913852	            if path == '.nojekyll':
+913853	                meta['nojekyll'] = True
+913854	            elif path == 'CNAME' and 0 < int(size) < 300:
+913855	                extra.append(('cname', path, sha))
+913856	            if 0 < int(size) <= 1_000_000 and EXT.search(path) and not SKIP.search(path):
+913858	            if SKIP.search(path) or not 0 < int(size) <= 1_000_000:
+913859	            base_ = path.rsplit('/', 1)[-1]
+913860	            if README_RX.search(path):
+913861	                extra.append(('readme', path, sha))
+913862	            elif '/' not in path and LICENSE_RX.match(base_):
+913863	                if meta['license_file'] is None or len(path) < len(meta['license_file']):
+913864	                    meta['license_file'] = path
+913865	                    meta['_license_sha'] = sha
+913866	            elif path.lower() == 'citation.cff':
+913867	                meta['citation'] = True
+913868	            elif base_ == 'package.json':
+913869	                extra.append(('package', path, sha))
+913870	        if meta.get('_license_sha'):
+913871	            extra.append(('license', meta['license_file'], meta.pop('_license_sha')))
+913873	        def blob(sha):
+913879	            data = p.stdout.read(int(hdr[2]))
+913881	            return data
+913882	        for kind, path, sha in extra:
+913883	            data = blob(sha)
+913884	            if data is None:
+913886	            if kind == 'readme':
+913887	                folder = posixpath.dirname(path)
+913888	                prev = meta['readmes'].get(folder)
+913889	                if prev and prev[0].lower().endswith('.md') and not path.lower().endswith('.md'):
+913891	                s = readme_summary(text)
+913892	                if s and leaks(s):
+913893	                    s = ''
+913894	                meta['readmes'][folder] = (path, s)
+913895	                meta.setdefault('readme_sentences', {})[folder] = readme_sentences(text)
+913896	            elif kind == 'cname':
+913897	                cn = text.strip().split('\n')[0].strip()
+913898	                if re.match(r'^[a-z0-9.-]+\.[a-z]{2,}$', cn, re.I):
+913899	                    meta['cname'] = cn
+913900	            elif kind == 'license':
+913901	                meta['license_text'] = text
+913902	            elif kind == 'package':
+913904	                    meta['packages'][path] = json.loads(text)
+913907	        meta['license'] = license_of(meta['license_text'])
+913908	        metas[repo] = meta
+913910	                left['not fetched'] += 1
+913911	            n = len(data)
+913912	            if sha in seen or b'\0' in data[:8000]:
+913914	            lines = data.decode('utf-8', 'replace').split('\n')
+913918	                left['minified or one-line'] += 1
+913919	            files.append({'repo': repo, 'commit': commit, 'path': path, 'blob': sha, 'lines': lines})
+913928	    left['older timestamped versions'] = len(files) - len(newest)
+913931	        if leaks(f['path']) or leaks('\n'.join(f['lines'])):
+913932	            left['matches a non-public digest'] += 1
+913934	    return kept, left, metas
+913935	# ---------------------------------------------------------------- understanding
+913937	    rules = PY_DEF if e == 'py' else SH_DEF if e == 'sh' else YML_DEF if e in ('yml', 'yaml') else \
+913938	        JS_DEF if e in JSX else []
+913940	        if len(line) <= 400:
+913941	            for rx, kind in rules:
+913942	                m = rx.match(line)
+913944	                    out.append((m.group(1).strip(), kind, i))
+913946	STATUS_NOTE = re.compile(
+913947	    r'^\W*(copied|copy of|retired|deprecated|legacy|archived|frozen|superseded|do not (edit|modify)|auto-?generated|'
+913948	    r'generated (by|from)|candidate|regional candidate|v\d+(\.\d+)*\s*[:\-]|version\s+\d|orient-?\d|generation\s+\d|'
+913949	    r'eslint|@ts-|prettier|spdx|copyright|licen[cs]e|todo|fixme|hack|note:|see |https?://|family #|\d{8,})',
+913951	def clean_comment(text):
+913952	    text = re.sub(r'<[^>]+>', ' ', text)
+913953	    text = re.sub(r'\s+', ' ', text).strip(' -=*#/!"\'')
+913954	    if len(text) < 12 or not re.search(r'[a-zA-Z]{3,}\s+[a-zA-Z]{2,}', text):
+913955	    if STATUS_NOTE.search(text) or text.isupper():
+913956	    m = re.match(r'(.{12,220}?[.!?])(\s|$)', text)
+913957	    return (m.group(1) if m else text[:200].rsplit(' ', 1)[0] + '…')
+913958	def capability_of(path, lines):
+913959	    """The file's own statement of purpose: leading docstring or comment, HTML title, workflow name."""
+913960	    head = '\n'.join(lines[:60])
+913961	        for rx in (r'<meta\s+name=["\']description["\']\s+content=["\']([^"\']+)', r'<title>([^<]+)</title>'):
+913962	            m = re.search(rx, head, re.I)
+913963	            if m and clean_comment(m.group(1)):
+913964	                return clean_comment(m.group(1))
+913965	    if e in ('yml', 'yaml'):
+913966	        m = re.search(r'^name:\s*["\']?([^"\'#\n]+)', head, re.M)
+913967	        c = ''
+913968	        cm = re.findall(r'^\s*#\s?(.*)$', head, re.M)
+913969	        if cm:
+913970	            c = clean_comment(' '.join(cm[:6]))
+913971	        return c or ('Workflow "%s".' % m.group(1).strip() if m else '')
+913972	        m = re.search(r'^\s*(?:#![^\n]*\n)?(?:#[^\n]*\n)*\s*[rubRUB]*("""|\'\'\')(.*?)\1', head, re.S)
+913973	        if m and clean_comment(m.group(2)):
+913974	            return clean_comment(re.sub(r'^[\w./-]+\s+-\s+', '', m.group(2).strip()))
+913975	    block = re.match(r'\s*(?:#![^\n]*\n)?\s*/\*\*?(.*?)\*/', head, re.S)
+913976	    if block and clean_comment(block.group(1)):
+913977	        return clean_comment(block.group(1))
+913978	    cm = []
+913979	    for line in lines[:40]:
+913980	        if s.startswith(('//', '#')) and not s.startswith('#!'):
+913981	            cm.append(s.lstrip('/#').strip())
+913982	        elif s and cm:
+913983	        elif s and not s.startswith(("'use", '"use', '<!doctype', '<!DOCTYPE', '<html', '<meta', '<head')):
+913984	            if not cm:
+913985	    return clean_comment(' '.join(cm)) if cm else ''
+913986	def imports_of(path, lines):
+913987	    text = '\n'.join(lines[:400])
+913988	    if e in JSX:
+913989	        out += JS_IMPORT.findall(text) + JS_WORKER.findall(text)
+913990	        if e in ('html', 'htm'):
+913991	            out += HTML_SRC.findall(text)
+913992	            out += [a or b for a, b in HTML_CSS.findall(text)]
+913993	    elif e == 'py':
+913994	        for line in lines[:200]:
+913995	            m = PY_IMPORT.match(line)
+913997	                out.append(m.group(1) or m.group(2))
+913998	    seen, res = set(), []
+913999	    for x in out:
+914000	        if x not in seen and len(x) < 200:
+914001	            seen.add(x)
+914002	            res.append(x)
+914004	def exports_of(path, lines, defs):
+914005	        ex = [m.group(1) for l in lines if (m := JS_EXPORT.match(l))]
+914006	        if ex:
+914007	            return ex
+914008	        return [n for n, k, i in defs if not n.startswith('_') and not lines[i - 1].startswith((' ', '\t'))]
+914009	    return [n for n, k, i in defs if k != 'workflow']
+914010	def load_vedic(src):
+914011	    """Curated meanings from vedic-/data/dictionary.json, indexed by the function each translates."""
+914012	    p = os.path.join(src, 'vedic-', 'data', 'dictionary.json')
+914013	    by_name = collections.defaultdict(list)
+914014	    if not os.path.isfile(p):
+914015	        print('VEDIC dictionary not found at %s; statements use comments only' % p, file=sys.stderr)
+914016	        return by_name
+914017	    for e in json.load(open(p, encoding='utf-8')).get('entries', []):
+914018	        parts = (e.get('translation_ref') or '').split(':')
+914019	        ref = parts[-1].strip()
+914020	        if ref and e.get('word'):
+914021	            e = dict(e, _modules=[t.lower() for t in parts[:-1] if t and not t.isdigit() and t not in ('source', 'engine')])
+914022	            by_name[ref].append(e)
+914023	    return by_name
+914024	def vedic_matches(f, vedic):
+914025	    """A meaning attaches only to a distinctive name, or where its module appears in the file's path."""
+914026	    out, path = [], (f['repo'] + '/' + f['path']).lower()
+914027	    for n, k, i in f['defs']:
+914028	        distinctive = len(n) >= 8 and re.search(r'[a-z][A-Z]', n)
+914029	        for e in vedic.get(n, []):
+914030	            if (distinctive or any(m in path for m in e['_modules'])) and e not in out:
+914031	                out.append(e)
+914032	def topic_of(f):
+914033	    words = words_of(f['repo'] + '/' + f['path'])
+914034	    if f['path'].startswith('.github/'):
+914035	        return 'automation'
+914036	    for k, t, d, kws in TOPIC_RX:
+914038	            if w in kws or any(len(kw) >= 5 and w.startswith(kw) for kw in kws):
+914039	                return k
+914040	    return 'web-apps'
+914041	def resolve_import(f, spec, by_path):
+914042	    """An import resolved to another file in the same repository, or None."""
+914043	    if f['path'].endswith('.py'):
+914044	        dots = len(spec) - len(spec.lstrip('.'))
+914045	        cand = spec.lstrip('.').replace('.', '/')
+914046	        base = posixpath.dirname(f['path'])
+914047	        for _ in range(max(0, dots - 1)):
+914048	            base = posixpath.dirname(base)
+914049	        cands = [posixpath.join(base, cand + '.py'), posixpath.join(base, cand, '__init__.py')] if cand else \
+914050	            [posixpath.join(base, '__init__.py')]
+914051	        if not dots:
+914052	            cands += [cand + '.py', posixpath.join(cand, '__init__.py')]
+914053	        for c in cands:
+914054	            if (f['repo'], c) in by_path:
+914055	                return by_path[(f['repo'], c)]
+914057	    spec = spec.split('?')[0].split('#')[0]
+914058	    if not spec or spec.startswith('//') or re.match(r'^[a-z][a-z0-9+.-]*:', spec, re.I):
+914059	    if not spec.startswith(('.', '/')):
+914060	        # In HTML a bare src/href is a relative path; in JS it names a package.
+914061	        if ext(f['path']) not in ('html', 'htm'):
+914063	        spec = './' + spec
+914064	    target = posixpath.normpath(posixpath.join(posixpath.dirname(f['path']), spec)) if spec.startswith('.') else spec.lstrip('/')
+914065	    for c in (target, target + '.js', target + '.mjs', target + '.ts', target + '/index.js'):
+914066	        if (f['repo'], c) in by_path:
+914067	            return by_path[(f['repo'], c)]
+914069	# ---------------------------------------------------------------- function: effects, stage, role, pattern, entry
+914070	EFFECTS = {
+914071	    'dom': re.compile(r'\bdocument\.|\bwindow\.|\.innerHTML\b|getElementById|querySelector|createElement\(|appendChild\(|'
+914072	                      r'\.getContext\(|\bd3\.select|\bL\.map\(|maplibregl\.|new\s+THREE\.|<canvas|<svg\b'),
+914073	    'network': re.compile(r'\bfetch\(|XMLHttpRequest|\baxios\b|new\s+WebSocket|EventSource\(|\brequests\.(?:get|post|put|Session)|'
+914074	                          r'urllib\.request|urlopen\(|http\.client|\baiohttp\b|\bhttpx\b|(?:^|\s)curl\s|(?:^|\s)wget\s|sendBeacon'),
+914075	    'storage': re.compile(r'localStorage|sessionStorage|indexedDB|\bduckdb\b|\bsqlite3\b|\.parquet\b|caches\.open|document\.cookie'),
+914076	    'filesystem': re.compile(r'(?<![\w.])open\(|\bos\.(?:remove|unlink|makedirs|mkdir|rename|walk|listdir)\b|\bshutil\.|\bpathlib\b|'
+914077	                             r'readFileSync|writeFileSync|\breadFile\(|\bwriteFile\(|require\([\'"](?:node:)?fs[\'"]\)|'
+914078	                             r'from\s+[\'"](?:node:)?fs(?:/promises)?[\'"]|json\.(?:dump|load)\(|\.to_csv\(|read_csv\(|np\.(?:save|load)\('),
+914079	    'process': re.compile(r'\bsubprocess\b|os\.system\(|child_process|process\.exit\(|sys\.exit\(|\bspawn\(|\bexecSync\(|Popen\('),
+914080	WRITES = re.compile(r'(?<![\w.])open\([^)\n]*[\'"][wax]b?\+?[\'"]|writeFileSync|\bwriteFile\(|json\.dump\(|\.to_csv\(|'
+914081	                    r'\.to_parquet\(|\.write_text\(|\.write_bytes\(|\bCOPY\b[^\n]*\bTO\b|np\.save\(|savefig\(')
+914082	READS = re.compile(r'(?<![\w.])open\(|readFileSync|\breadFile\(|json\.load\(|read_csv\(|read_parquet|pd\.read_|np\.load\(|'
+914083	                   r'\.read_text\(|\bfetch\(|XMLHttpRequest|urlopen\(|requests\.get')
+914084	DRAW = re.compile(r'\.getContext\(|<canvas|<svg\b|\.fillRect\(|\.stroke\(|\.fill\(|drawArrays|drawElements|'
+914085	                  r'\.beginPath\(|\bmatplotlib\b|\bplt\.|\.innerHTML\b|createElement\(|addLayer\(|maplibregl\.|\bL\.map\(')
+914086	EVENTS = re.compile(r'addEventListener\(|\bon(?:click|change|input|key\w+|mouse\w+|pointer\w+|touch\w+|submit)\b|'
+914087	                    r'history\.pushState|hashchange|popstate|\brouter\b|\bnavigate\(')
+914088	DOMAIN = [
+914089	    ('geodesy', set('haversine bearing bearings geodesy geodesic geodetic latlon latlng lat lng lon longitude latitude coord '
+914090	                    'coords coordinate coordinates projection utm wgs84 osgb bng easting northing distance distances geohash '
+914091	                    'mercator vincenty azimuth geojson km elevation terrain lidar polygon geodesic'.split())),
+914092	    ('electrical', set('voltage volt volts kv ampacity amps amp cable cables conductor derating impedance resistance reactance '
+914093	                       'ohm ohms transformer busbar fault earthing kva mva inverter sld substation switchgear feeder '
+914094	                       'vdrop electrical current watts phase harmonic rating'.split())),
+914095	    ('energy-data', set('generation prices price market markets repd elexon bmrs tariff demand interconnector interconnectors '
+914096	                        'carbon intensity mwh capacity dno tso neso ukpn ssen datacentre auction fuelinst wind solar '
+914097	                        'register pipeline'.split())),
+914098	# Cheap substring gates (on lower-case text) before each costly expression: same results, much faster.
+914099	GATES = {
+914100	    'dom': ('document.', 'window.', 'innerhtml', 'getelementbyid', 'queryselector', 'createelement', 'appendchild',
+914101	            'getcontext', 'd3.select', 'l.map(', 'maplibregl', 'three', '<canvas', '<svg'),
+914102	    'network': ('fetch(', 'xmlhttprequest', 'axios', 'websocket', 'eventsource', 'requests.', 'urllib', 'urlopen',
+914103	                'http.client', 'aiohttp', 'httpx', 'curl', 'wget', 'sendbeacon'),
+914104	    'storage': ('localstorage', 'sessionstorage', 'indexeddb', 'duckdb', 'sqlite3', '.parquet', 'caches.open', 'document.cookie'),
+914105	    'filesystem': ('open(', 'os.', 'shutil', 'pathlib', 'readfile', 'writefile', 'fs', 'json.dump', 'json.load', 'to_csv',
+914106	                   'read_csv', 'np.save', 'np.load'),
+914107	    'process': ('subprocess', 'os.system', 'child_process', 'process.exit', 'sys.exit', 'spawn(', 'execsync', 'popen('),
+914108	    'writes': ('open(', 'writefile', 'json.dump', 'to_csv', 'to_parquet', 'write_text', 'write_bytes', 'copy', 'np.save', 'savefig'),
+914109	    'reads': ('open(', 'readfile', 'json.load', 'read_csv', 'read_parquet', 'pd.read_', 'np.load', 'read_text', 'fetch(',
+914110	              'xmlhttprequest', 'urlopen', 'requests.get'),
+914111	    'draw': ('getcontext', '<canvas', '<svg', 'fillrect', '.stroke(', '.fill(', 'drawarrays', 'drawelements', 'beginpath',
+914112	             'matplotlib', 'plt.', 'innerhtml', 'createelement', 'addlayer', 'maplibregl', 'l.map('),
+914113	    'events': ('addeventlistener', 'onclick', 'onchange', 'oninput', 'onkey', 'onmouse', 'onpointer', 'ontouch', 'onsubmit',
+914114	               'pushstate', 'hashchange', 'popstate', 'router', 'navigate('),
+914115	def gate(f, key):
+914116	    low = f['low']
+914117	    return any(t in low for t in (GATES[key] if isinstance(key, str) else key))
+914118	GENERIC_NAMES = set('main init setup render update run test get set handler constructor start draw resize onload tostring '
+914119	                    'apply build create load parse fetch reset clear close open show hide toggle format process handle '
+914120	                    'helper wrapper default index value values items element elements status error errors config '
+914121	                    'options callback listener refresh redraw remove append insert select filter search compute '
+914122	                    'calculate validate normalize normalise convert transform write read save print debug log '
+914123	                    'escape escapehtml sleep delay noop'.split())
+914124	def effects_of(f):
+914125	    e = ext(f['path'])
+914126	    text = f['text']
+914127	    eff = {k for k, rx in EFFECTS.items() if gate(f, k) and rx.search(text)}
+914128	    if e in ('html', 'htm', 'css', 'vue', 'svelte'):
+914129	        eff.add('dom')
+914130	    if e in ('sh', 'ps1', 'bat') or f['path'].startswith('.github/workflows/'):
+914131	        eff.add('process')
+914132	    f['effects'] = sorted(eff)
+914133	    f['writes'] = gate(f, 'writes') and bool(WRITES.search(text))
+914134	    f['reads'] = (gate(f, 'reads') and bool(READS.search(text))) or bool(eff & {'network', 'storage'})
+914135	    f['draw_n'] = (len(DRAW.findall(text)) if gate(f, 'draw') else 0) + (5 if e in ('html', 'htm', 'css') else 0)
+914136	    f['event_n'] = len(EVENTS.findall(text)) if gate(f, 'events') else 0
+914137	    f['entry_main'] = bool(re.search(r'''if\s+__name__\s*==\s*['"]__main__['"]''', text)) or \
+914138	        bool(f['lines'] and f['lines'][0].startswith('#!'))
+914139	def stage_of(f):
+914140	    """The documented stage rule (module docstring)."""
+914141	    if 'dom' in f['effects'] or f['draw_n'] or f['writes']:
+914142	        return 'output'
+914143	    if f['reads'] or set(f['effects']) & {'network', 'storage', 'filesystem'}:
+914144	        return 'ingest'
+914145	    if not f['effects'] and f['defs'] and any(k != 'workflow' for n, k, i in f['defs']):
+914146	        return 'transform'
+914147	    return 'unknown'
+914148	def role_of(f):
+914149	    """The documented role rule (module docstring): first match wins."""
+914150	    path = f['path']
+914151	    pw = set(words_of(path))
+914152	    kind = f.get('kind') or kind_of(path, f['lines'])
+914153	    if kind == 'test' or pw & {'test', 'tests', 'spec', 'specs', 'smoke'}:
+914154	    if kind == 'workflow' or path.startswith('.github/') or e in ('sh', 'ps1', 'bat') or pw & {'ci', 'workflow', 'workflows', 'deploy', 'release'}:
+914155	    if e in ('toml', 'yml', 'yaml') or re.match(r'(config|settings|manifest)\b', name):
+914156	        return 'docs-config'
+914157	    stem_words = name_words(name)
+914158	    folder_words = name_words(path.rsplit('/', 1)[0]) if '/' in path else []
+914159	    def_words = set()
+914160	        def_words.update(words_of(n))
+914161	    vw = []
+914162	    for v in f.get('vedic') or []:
+914163	        vw += words_of(' '.join(str(v.get(x) or '') for x in ('periodic_category', 'estate_group', 'discipline')))
+914164	    best, best_s = None, 1
+914165	    for role, kws in DOMAIN:
+914166	        s = sum(1 for w in def_words if w in kws) + 2 * sum(1 for w in set(stem_words) if w in kws) + \
+914167	            sum(1 for w in set(folder_words[-1:]) if w in kws) + 2 * sum(1 for w in set(vw) if w in kws)
+914168	        if s > best_s:
+914169	            best, best_s = role, s
+914170	    if best:
+914172	    if kind in ('page', 'style sheet'):
+914173	        return 'render'
+914174	    if 'dom' in f['effects'] or f['draw_n']:
+914175	        return 'interaction' if f['event_n'] > f['draw_n'] else 'render'
+914176	    if 'storage' in f['effects'] or f['writes']:
+914177	        return 'storage'
+914178	    if f['reads'] or 'network' in f['effects'] or \
+914179	            any(re.match(r'(fetch|load|parse|read|decode)', n, re.I) for n, k, i in f['defs']):
+914180	    if not f['effects'] and f['defs']:
+914181	    return 'other'
+914182	def family_of(name):
+914183	    fam = re.sub(r'(?:[_\-]?[vV]?\d+)+$', '', name)
+914184	    return fam if len(fam) >= 5 and fam.lower().replace('_', '') not in GENERIC_NAMES else ''
+914185	def assign_patterns(files, leaks):
+914186	    holders = collections.defaultdict(set)
+914187	    for i, f in enumerate(files):
+914188	        for n, k, ln in f['defs']:
+914189	            if k in ('function', 'class'):
+914190	                fam = family_of(n)
+914191	                if fam:
+914192	                    holders[fam].add(i)
+914194	        for fam in {family_of(n) for n, k, ln in f['defs'] if k in ('function', 'class')}:
+914195	            c = len(holders.get(fam, ()))
+914196	            if fam and 2 <= c <= 100 and not leaks(fam):
+914197	                key = (c, -len(fam), fam)
+914198	                if best is None or key < best[0]:
+914199	                    best = (key, fam)
+914200	        f['pattern'] = best[1] if best else ''
+914201	        f['pattern_n'] = best[0][0] if best else 0
+914202	def package_entries(metas, by_path):
+914203	    """Files named as main, bin or exports in any package.json."""
+914205	    for repo, meta in metas.items():
+914206	        for ppath, pkg in meta['packages'].items():
+914207	            if not isinstance(pkg, dict):
+914208	            base = posixpath.dirname(ppath)
+914209	            targets = []
+914210	            for key in ('main', 'module', 'browser', 'bin', 'exports'):
+914211	                v = pkg.get(key)
+914212	                stack = [v]
+914213	                while stack:
+914214	                    x = stack.pop()
+914215	                    if isinstance(x, str):
+914216	                        targets.append(x)
+914217	                    elif isinstance(x, dict):
+914218	                        stack += list(x.values())
+914219	                    elif isinstance(x, list):
+914220	                        stack += x
+914221	            for t in targets:
+914222	                p = posixpath.normpath(posixpath.join(base, t))
+914223	                for c in (p, p + '.js', p + '/index.js'):
+914224	                    if (repo, c) in by_path:
+914225	                        out.add(by_path[(repo, c)])
+914227	# ---------------------------------------------------------------- synopsis (evidence only)
+914228	# Known hosts -> plain names. A URL to an unknown host counts only where it is fetched, and then by host name.
+914229	HOSTS = [
+914230	    (r'raw\.githubusercontent\.com/ventusltd/([\w.-]+)', lambda m: '%s data' % m.group(1)),
+914231	    (r'ventusltd\.github\.io/([\w.-]+)', lambda m: '%s data' % m.group(1)),
+914232	    (r'api\.postcodes\.io', 'postcodes.io'), (r'overpass', 'OpenStreetMap (Overpass)'),
+914233	    (r'environment\.data\.gov\.uk', 'Environment Agency'), (r'basemaps\.cartocdn\.com', 'CARTO basemap'),
+914234	    (r'nominatim', 'OpenStreetMap Nominatim'), (r'elexon|bmrs', 'Elexon BMRS'),
+914235	    (r'nationalgrideso\.com|neso\.energy', 'NESO data portal'),
+914236	    (r'ukpowernetworks\.opendatasoft\.com|ukpowernetworks', 'UK Power Networks open data'),
+914237	    (r'ssen\.co\.uk|ssen-', 'SSEN'), (r'tile\.openstreetmap\.org', 'OpenStreetMap tiles'),
+914238	    (r'api\.github\.com', 'GitHub API'), (r'carbonintensity\.org\.uk', 'Carbon Intensity API'),
+914239	    (r'api\.os\.uk', 'Ordnance Survey'), (r'opentopodata|open-elevation', 'open elevation data'),
+914240	NOT_DATA = re.compile(r'cdn\.|jsdelivr|unpkg|cdnjs|fonts\.(googleapis|gstatic)|w3\.org|schema\.org|^github\.com|'
+914241	                      r'shields\.io|googletagmanager|creativecommons|spdx\.org|example\.(com|org)|localhost', re.I)
+914242	URL_RX = re.compile(r'''https?://[^\s'"`)<>{}\\]+''')
+914243	FETCH_URL = re.compile(r'''(?:fetch|axios(?:\.get)?|requests\.(?:get|post)|urlopen|read_csv|read_json|read_parquet|'''
+914244	                       r'''read_file|getJSON|\.load)\(\s*[fr]?[`'"](https?://[^`'"\s]+)''')
+914245	DATA_FILE = re.compile(r'''[`'"/]([\w.\-]+\.(?:geojson|topojson|json|csv|parquet|pmtiles|xlsx|gpkg|kml|gpx))(?:\?[^`'"]*)?[`'"]''', re.I)
+914246	LAYER_ID = re.compile(r'''add(?:Layer|Source)\(\s*(?:\{[^}]{0,200}?\bid\s*:\s*)?['"]([\w\- ]{3,40})['"]''')
+914247	UI_TEXT = re.compile(r'<(h[1-3]|button|label|title)\b[^>]*>([^<]{3,60})</\1>', re.I)
+914248	DATA_STOP = {'data', 'latest', 'final', 'new', 'old', 'index', 'all', 'export', 'output', 'out', 'tmp', 'test',
+914249	             'sample', 'demo', 'package', 'lock', 'manifest', 'config', 'settings', 'tsconfig', 'src', 'layer', 'source',
+914250	             'json', 'geojson', 'csv', 'parquet', 'min', 'v', 'file', 'files'}
+914251	NOUNS = [(r'\b(?:a)[-_ ]roads?\b', 'A roads'), (r'\b(?:b)[-_ ]roads?\b', 'B roads'), (r'\bmotorways?\b', 'motorways'),
+914252	         (r'\bsubstations?\b', 'substations'), (r'\boverhead[-_ ]lines?\b|\bohl\b', 'overhead lines (OHL)'),
+914253	         (r'\bunderground[-_ ]cables?\b', 'underground cables'), (r'\bcables?\b', 'cables'), (r'\bsolar\b', 'solar'),
+914254	         (r'\bbess\b|\bbattery[-_ ]storage\b', 'battery storage (BESS)'), (r'\brepd\b', 'the REPD register'),
+914255	         (r'\binterconnectors?\b', 'interconnectors'), (r'\btransformers?\b', 'transformers'),
+914256	         (r'\bwind\b', 'wind'), (r'\blidar\b', 'LiDAR terrain'), (r'\bpostcodes?\b', 'postcodes')]
+914257	NOUN_RX = [(re.compile(r), p) for r, p in NOUNS]
+914258	NOUN_ANY = re.compile('|'.join('(?:%s)' % r for r, p in NOUNS))
+914259	VOLT_RX = re.compile(r'(?<![\w.])(\d{2,3})\s?kv(?:\s?/\s?(\d{3})\s?v)?\b')
+914260	KIND_LABEL = {'page': 'Page', 'style sheet': 'Style sheet', 'workflow': 'Workflow', 'test': 'Test',
+914261	              'Python CLI': 'Python tool', 'Python module': 'Python module', 'JavaScript module': 'JavaScript module',
+914262	              'TypeScript module': 'TypeScript module', 'script': 'Script', 'shell script': 'Shell script',
+914263	              'PowerShell script': 'PowerShell script', 'batch script': 'Batch script', 'configuration': 'Configuration',
+914264	              'SQL query': 'SQL query', 'component': 'Component', 'shader': 'Shader'}
+914265	LAYER_STOP = {'style', 'source', 'data', 'layer', 'base', 'basemap', 'background', 'find', 'main', 'default', 'points',
+914266	              'lines', 'polygons', 'labels', 'highlight', 'selected', 'hover', 'temp', 'tmp', 'osm', 'tiles', 'raster'}
+914267	MAP_RX = re.compile(r'maplibregl\.|\bL\.map\(|addLayer\(|new\s+ol\.Map|mapboxgl\.|leaflet', re.I)
+914268	def data_phrase(name):
+914269	    """A data file or layer name in words: 132kv_ohl.geojson -> 132kV overhead lines; a_roads -> A roads."""
+914270	    ws = name_words(name)
+914271	    out, i = [], 0
+914272	    while i < len(ws):
+914273	        w = ws[i]
+914274	        nxt = ws[i + 1] if i + 1 < len(ws) else ''
+914275	        if w in ('a', 'b') and nxt in ('road', 'roads'):
+914276	            out.append(w.upper() + ' roads')
+914277	            i += 2
+914279	        if w in DATA_STOP or w.isdigit() or re.match(r'^v\d+$', w):
+914280	        m = UNIT_RX.match(w)
+914281	            out.append(m.group(1) + UNITS[m.group(2).lower()])
+914282	        elif w == 'ohl':
+914283	            out.append('overhead lines')
+914284	        elif w == 'ugc':
+914285	            out.append('underground cables')
+914286	        elif w in TERMS:
+914287	            out.append(TERMS[w][0])
+914288	            out.append(w)
+914289	    return ' '.join(out)
+914290	def pages_url(meta, path, has_index):
+914291	    """Public address of a page, only where the repository shows Pages evidence (CNAME, .nojekyll, a Pages
+914292	    workflow, or its own files naming ventusltd.github.io/<repo>)."""
+914293	    base = meta.get('pages')
+914295	    d = posixpath.dirname(path)
+914296	        name = path.rsplit('/', 1)[-1]
+914297	        return base + (d + '/' if d else '') if name.lower() in ('index.html', 'index.htm') else base + path
+914298	    if has_index(meta['repo'], d):
+914299	        return base + (d + '/' if d else '')
+914301	def join_words(xs):
+914302	    xs = list(xs)
+914303	    return xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' and ' + xs[-1] if xs else ''
+914304	def synopsis_of(f, meta, has_index, repo_t):
+914305	    """One or two sentences: kind + subject, verb, key elements, sources, where it runs. Evidence only."""
+914306	    sources, seen_src = [], set()
+914307	    fetched = FETCH_URL.findall(text) if gate(f, ('fetch', 'axios', 'requests.', 'urlopen', 'read_', 'getjson', '.load(')) else []
+914308	    fetched_set = set(fetched)
+914309	    for u in fetched + (URL_RX.findall(text) if 'http' in f['low'] else []):
+914310	        host = re.sub(r'^https?://(www\.)?', '', u)
+914311	        if NOT_DATA.search(host):
+914312	        name = None
+914313	        for rx, nm in HOSTS:
+914314	            m = re.search(rx, host, re.I)
+914315	                name = nm(m) if callable(nm) else nm
+914317	        if name is None and u in fetched_set:
+914318	            name = host.split('/')[0]
+914319	        if name and name.lower() != ('%s data' % f['repo']).lower() and name.lower() not in seen_src:
+914320	            seen_src.add(name.lower())
+914321	            sources.append(name)
+914323	    def add(p):
+914325	        if len(p) < 2 or len(p) > 50:
+914327	        lo = p.lower()
+914328	        for i, o in enumerate(objects):
+914329	            if lo in o.lower():
+914331	            if o.lower() in lo:
+914332	                objects[i] = p
+914333	        objects.append(p)
+914334	    for fn in (DATA_FILE.findall(text)[:20] if gate(f, ('.json', '.geojson', '.csv', '.parquet', '.pmtiles', '.xlsx', '.gpkg', '.kml', '.gpx')) else []):
+914335	        if fn.lower() not in ('package.json', 'package-lock.json', 'tsconfig.json', 'manifest.json'):
+914336	            add(data_phrase(fn))
+914337	    for lid in (LAYER_ID.findall(text)[:20] if gate(f, ('addlayer', 'addsource')) else []):
+914338	        if lid.lower() not in LAYER_STOP:
+914339	            add(data_phrase(lid))
+914340	    hay = ' '.join(name_words(f['path'])) + '\n' + f['low'][:200000]
+914341	    counts = []
+914342	    if 'kv' in hay:
+914343	        for m in VOLT_RX.finditer(hay):
+914344	            counts.append(m.group(1) + 'kV' + ('/' + m.group(2) + 'V' if m.group(2) else ''))
+914345	    vc = collections.Counter(counts)
+914346	    nc = collections.Counter()
+914347	    for m in NOUN_ANY.finditer(hay):
+914348	        w = m.group(0)
+914349	        for rx, p in NOUN_RX:
+914350	            if rx.fullmatch(w):
+914351	                nc[p] += 1
+914352	    ranked = [(c, v) for v, c in vc.items()] + [(c, p) for p, c in nc.items()]
+914353	    for c, p in sorted(ranked, key=lambda x: -x[0]):
+914354	        if c >= 2 and len(objects) < 5:
+914355	            add(p)
+914356	    ui = 0
+914357	    for tag, label in (UI_TEXT.findall(text)[:8] if gate(f, ('<h1', '<h2', '<h3', '<button', '<label', '<title')) else []):
+914358	        label = re.sub(r'\s+', ' ', html.unescape(label)).strip()
+914359	        if ui < 2 and len(objects) < 5 and re.search(r'[A-Za-z]{3,}', label) and '{' not in label and '$' not in label \
+914360	                and label.lower() != f['subject'].lower():
+914361	            n0 = len(objects)
+914362	            add('"%s"' % label)
+914363	            ui += len(objects) - n0
+914364	    objects = objects[:5]
+914365	    kind = f['kind']
+914366	    label = KIND_LABEL.get(kind, kind[:1].upper() + kind[1:])
+914367	    has_map = gate(f, ('maplibregl', 'l.map(', 'addlayer', 'ol.map', 'mapboxgl', 'leaflet')) and bool(MAP_RX.search(text))
+914368	    if kind == 'page' and has_map:
+914369	        label = 'Map page'
+914370	    if f['role'] == 'test' or kind == 'test':
+914371	        verb = 'tests'
+914372	    elif kind == 'workflow':
+914373	        verb = 'builds and publishes' if re.search(r'deploy-pages|upload-pages-artifact|gh-pages|publish', text) else 'runs'
+914374	    elif has_map:
+914375	        verb = 'maps'
+914376	    elif 'dom' in f['effects'] and f['draw_n'] and kind != 'style sheet':
+914377	        verb = 'draws'
+914378	    elif 'network' in f['effects']:
+914379	        verb = 'fetches'
+914380	    elif f['reads']:
+914381	        verb = 'loads'
+914382	    elif not f['effects'] and f['role'] in ('geodesy', 'electrical', 'transform', 'energy-data') and f['defs']:
+914383	        verb = 'calculates'
+914384	    elif re.search(r'\b(search|filter)\w*\(', text):
+914385	        verb = 'lists and searches'
+914386	        verb = ''
+914387	    f['syn_parts'] = (verb, list(objects), list(sources))
+914388	    s = '%s for %s' % (label, f['subject']) if f['subject'] else label
+914389	    if verb and objects:
+914390	        s += ' that %s %s' % (verb, join_words(objects))
+914391	    elif objects:
+914392	        s += ', covering %s' % join_words(objects)
+914393	    elif verb and verb != 'runs':
+914394	        s += (' that %s %s' % (verb, 'data' if verb in ('fetches', 'loads') else 'its inputs' if verb == 'calculates' else '')).rstrip()
+914395	    if sources:
+914396	        s += ' from %s' % join_words(sources[:3])
+914397	    s += '.'
+914398	    tail = ['Part of %s' % repo_t]
+914399	    url = pages_url(meta, f['path'], has_index)
+914400	    if url:
+914401	        tail.append('published at %s' % url)
+914402	        f['published'] = url
+914404	    for u in re.findall(r'''href=["'](https?://(?:globalgrid2050\.com|ventusltd\.github\.io)[^"'#?]*)''', text):
+914405	        u = u.rstrip('/') + '/'
+914406	        short = re.sub(r'^https?://', '', u).rstrip('/')
+914407	        if short not in links and u != url:
+914408	            links.append(short)
+914409	    if links:
+914410	        tail.append('links to %s' % join_words(links[:3]))
+914411	    return trim(s + ' ' + '; '.join(tail) + '.', 420)
+914412	# ---------------------------------------------------------------- cutting
+914418	    prev_topic = None
+914420	        if prev_topic is not None and f['topic'] != prev_topic and n >= lo // 2:
+914421	        prev_topic = f['topic']
+914435	# ---------------------------------------------------------------- writing
+914436	CSS = """body{background:#000;color:#fff;font:15px/1.55 ui-monospace,Menlo,Consolas,monospace;margin:0}
+914437	header,nav,main,footer{max-width:1100px;margin:0 auto;padding:0 18px}a{color:#66ccff}
+914438	.brand{color:#00ffff;margin:20px 0 2px;font-size:13px;letter-spacing:.06em}h1{font-size:22px;margin:4px 0 8px}
+914439	h2{font-size:16px;margin:28px 0 4px;overflow-wrap:anywhere}h3{font-size:14px;margin:18px 0 4px}
+914440	nav{display:flex;gap:16px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px;border-bottom:1px solid #2f343d}
+914441	.crumbs{font-size:13px;color:#a6adbb;margin:6px 0}.k{color:#a6adbb;font-size:12px;overflow-wrap:anywhere}
+914442	pre{background:#0b0e14;border:1px solid #2f343d;padding:12px;overflow-x:auto;font-size:13px;line-height:1.5;tab-size:4}
+914443	dl.v{display:grid;grid-template-columns:max-content 1fr;gap:2px 14px;font-size:13px;margin:8px 0}dl.v dt{color:#66ccff}
+914444	dl.v dd{margin:0;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;font-size:13px}
+914445	td,th{border-bottom:1px solid #2f343d;padding:5px 8px;text-align:left;vertical-align:top}th{color:#00ffff}
+914446	input,button{background:#0b0e14;color:#fff;border:1px solid #2f343d;padding:7px;font:inherit}p{max-width:900px}
+914447	:target{outline:1px solid #0066ff}ul.links{columns:2 320px}li{margin:4px 0}
+914448	section.file{border-left:4px solid #4c5a65;padding-left:12px;margin-left:-16px}
+914449	.syn{background:#0b0e14;border-left:2px solid #00ffff;padding:6px 10px;margin:4px 0 6px;max-width:none}
+914450	.badge{display:inline-block;color:#000;border-radius:3px;padding:0 6px;font-size:11px;margin-right:6px}
+914451	.ctx,.essay{background:#0b0e14;border:1px solid #2f343d;padding:8px 14px;margin:14px 0}
+914452	.ctx h3{margin-top:4px;color:#00ffff}.prov{color:#00ff88;font-size:12px;margin:2px 0 6px}
+914453	.flag{color:#ffd24a}.entry{color:#00ff88}
+914454	.lic{display:inline-block;border:1px solid #00ffff;color:#00ffff;border-radius:3px;padding:0 5px;font-size:11px}
+914455	.lic.none{border-color:#ffd24a;color:#ffd24a}details summary{cursor:pointer;color:#66ccff}
+914456	""" + ''.join('section.r-%s{border-left-color:%s}.badge.r-%s{background:%s}\n' % (k, c, k, c) for k, t, c in ROLES)
+914457	class Site:
+914458	    def __init__(self, out, base):
+914459	        self.out, self.base = out, base
+914460	        self.titles = collections.Counter()
+914461	    def write(self, rel, title, desc, body, depth, jsonld=None):
+914462	        up = '../' * depth
+914463	        self.titles[title] += 1
+914464	        ld = ('<script type="application/ld+json">%s</script>' % json.dumps(jsonld, ensure_ascii=False).replace('</', '<\\/')
+914465	              if jsonld else '')
+914466	        doc = ('<!doctype html><html lang="en"><head><meta charset="utf-8">'
+914467	               '<meta name="viewport" content="width=device-width,initial-scale=1"><title>%s</title>'
+914468	               '<meta name="description" content="%s"><meta name="author" content="%s"><link rel="canonical" href="%s">'
+914469	               '<link rel="stylesheet" href="%sexplore.css">%s</head><body>%s'
+914470	               '<footer><p class="k">GlobalGrid2050 Explore Code · funded by VENTUS LTD · code under each repository\'s '
+914471	               'own licence · <a href="%sindex.html">index</a> · <a href="%ssearch.html">search</a> · '
+914472	               '<a href="%sllms.txt">llms.txt</a></p></footer></body></html>\n'
+914473	               % (E(title), E(desc[:300]), E(AUTHOR), self.base + rel, up, ld, body, up, up, up))
+914474	        p = os.path.join(self.out, rel)
+914476	        with open(p, 'w', encoding='utf-8', newline='\n') as fh:
+914477	            fh.write(doc)
+914478	def ventus_org():
+914479	    return {'@type': 'Organization', 'name': 'Ventus Ltd'}
+914480	def badge(role):
+914481	    return '<span class="badge r-%s">%s</span>' % (role, role)
+914482	def build(src, out, base, lo, hi, kuiper_tools, essays_dir=None):
+914483	    leaks = load_leaks(kuiper_tools)
+914484	    files, left, metas = scan(src, leaks)
+914485	    vedic = load_vedic(src)
+914486	    essays = load_essays(essays_dir)
+914487	        f['topic'] = topic_of(f)
+914488	    order = {k: i for i, (k, *_r) in enumerate(TOPICS)}
+914489	    files.sort(key=lambda f: (order[f['topic']], f['repo'].lower(), f['path']))
+914490	    by_path = {(f['repo'], f['path']): i for i, f in enumerate(files)}
+914491	    index_dirs = {(f['repo'], posixpath.dirname(f['path'])) for f in files
+914492	                  if f['path'].rsplit('/', 1)[-1].lower() in ('index.html', 'index.htm')}
+914493	    has_index = lambda repo, d: (repo, d) in index_dirs
+914494	        f['defs'] = definitions(f['path'], f['lines'])
+914495	        f['cap'] = capability_of(f['path'], f['lines'])
+914496	        f['imports'] = imports_of(f['path'], f['lines'])
+914497	        f['exports'] = exports_of(f['path'], f['lines'], f['defs'])
+914498	        f['vedic'] = vedic_matches(f, vedic)
+914499	        f['title'], f['subject'], f['qual'], f['kind'] = title_parts(f['repo'], f['path'], f['lines'])
+914500	        f['name_words'] = name_words(f['path'])
+914501	        f['version'] = stamp_note(f['path'])
+914502	        f['text'] = '\n'.join(f['lines'])
+914503	        f['low'] = f['text'].lower()
+914504	        effects_of(f)
+914505	    imported_by = collections.defaultdict(list)
+914506	        f['links'], f['ext_imports'] = [], []
+914507	        for spec in f['imports']:
+914508	            j = resolve_import(f, spec, by_path)
+914509	            if j is not None and j != i:
+914510	                if j not in f['links']:
+914511	                    f['links'].append(j)
+914512	                    imported_by[j].append(i)
+914513	            elif j is None:
+914514	                f['ext_imports'].append(spec)
+914515	    # Pages evidence per repository, for "published at"
+914516	    for r, meta in metas.items():
+914517	        own = 'ventusltd.github.io/%s' % r.lower()
+914518	        if meta.get('cname'):
+914519	            meta['pages'] = 'https://%s/' % meta['cname']
+914520	        elif meta.get('nojekyll') or any(
+914521	                f['repo'] == r and ((f['path'].startswith('.github/workflows/') and
+914522	                                     re.search(r'deploy-pages|upload-pages-artifact', f['text']))
+914523	                                    or own in f['low']) for f in files):
+914524	            meta['pages'] = 'https://ventusltd.github.io/%s/' % r
+914525	            meta['pages'] = ''
+914526	    # Function: role, stage, pattern, entry points, reachability
+914527	    pkg_entries = package_entries(metas, by_path)
+914528	    script_targets = set()
+914529	        if ext(f['path']) in ('html', 'htm'):
+914530	            script_targets.update(f['links'])
+914531	        f['role'] = role_of(f)
+914532	        f['stage'] = stage_of(f)
+914533	        f['entry'] = (f['kind'] == 'page' or f['kind'] == 'workflow' or f['kind'] == 'Python CLI' or f['entry_main']
+914534	                      or i in pkg_entries or i in script_targets)
+914535	    assign_patterns(files, leaks)
+914536	    reach = set(i for i, f in enumerate(files) if f['entry'])
+914537	    queue = collections.deque(reach)
+914538	    while queue:
+914539	        i = queue.popleft()
+914540	        for j in files[i]['links']:
+914541	            if j not in reach:
+914542	                reach.add(j)
+914543	                queue.append(j)
+914544	        f['reachable'] = i in reach
+914545	    # Context tiers: essays (human), nearest README (readme_derived), else auto
+914546	        meta = metas[f['repo']]
+914547	        d = posixpath.dirname(f['path'])
+914548	        f['essay'] = essays.get((f['repo'], 'file', f['path']))
+914549	        f['context'], f['context_src'] = '', ''
+914550	        chain = []
+914552	            chain.append(d)
+914554	            d = posixpath.dirname(d)
+914555	        if not f['essay']:
+914556	            for c in chain:
+914557	                if c and (f['repo'], 'folder', c) in essays:
+914558	                    f['essay'] = essays[(f['repo'], 'folder', c)]
+914559	        f['repo_essay'] = essays.get((f['repo'], 'repo', ''))
+914560	        for c in chain:
+914561	            rd = meta['readmes'].get(c)
+914562	            if rd and rd[1]:
+914563	                f['context'], f['context_src'] = rd[1], rd[0]
+914564	        f['essay_status'] = 'human' if (f['essay'] or f['repo_essay']) else 'readme_derived' if f['context'] else 'auto'
+914565	    # Tier 3: what it achieves (provenance: comment | readme | name | code), why it matters; synopsis
+914566	    STOPW = {'index', 'main', 'app', 'apps', 'page', 'pages', 'script', 'scripts', 'module', 'utils', 'util', 'core',
+914567	             'data', 'file', 'files', 'test', 'tests', 'tools', 'tool', 'github', 'workflows', 'src', 'lib', 'html',
+914568	             'style', 'styles', 'assets', 'docs', 'readme', 'version', 'final', 'copy', 'with', 'from', 'this', 'that'}
+914569	        label = KIND_LABEL.get(f['kind'], f['kind'])
+914570	        names = [n for n, k, i in f['defs'] if k != 'workflow' and not leaks(n)]
+914571	        if f['qual'] and f['qual'].lower().endswith(' page'):
+914572	            lead = '%s page for %s' % (f['qual'][:-5], f['subject'])
+914573	            lead = '%s for %s' % (label, f['subject'])
+914574	        lead = lead[:1].upper() + lead[1:]
+914575	        named = lead + (': defines %s%s' % (', '.join(names[:5]), ', …' if len(names) > 5 else '') if names else '') + '.'
+914576	        if f['cap']:
+914577	            f['achieves'], f['achieves_src'] = f['cap'], 'comment'
+914578	        elif f['vedic']:
+914579	            e = f['vedic'][0]
+914580	            fn = (e.get('translation_ref') or '').split(':')[-1].strip()
+914581	            f['achieves'] = '%s. Contains %s, which produces %s from %s (VEDIC meaning %s, %s).' % (
+914582	                lead, fn, str(e.get('output') or 'a result').replace('_', ' '),
+914583	                join_words([str(x).replace('_', ' ') for x in (e.get('inputs') or [])]) or 'its inputs',
+914584	                e['word'], e.get('estate_group') or e.get('discipline') or 'curated')
+914585	            f['achieves_src'] = 'code'
+914586	            stem_w = [w for w in name_words(f['path'].rsplit('/', 1)[-1]) if len(w) >= 4 and w not in STOPW]
+914587	            fold_w = [w for w in name_words(posixpath.dirname(f['path'])).__reversed__() if len(w) >= 4 and w not in STOPW][:2]
+914588	            found = ''
+914589	            d = posixpath.dirname(f['path'])
+914590	            while not found:
+914591	                for sent in meta.get('readme_sentences', {}).get(d, []):
+914592	                    lw = set(words_of(sent))
+914593	                    hit = [w for w in stem_w if w in lw]
+914594	                    if (len(hit) >= 2 or (hit and len(stem_w) == 1 and len(hit[0]) >= 5) or
+914595	                            (hit and any(w in lw for w in fold_w))) and not leaks(sent):
+914596	                        found = sent
+914597	                if not d:
+914598	                d = posixpath.dirname(d)
+914600	                f['achieves'], f['achieves_src'] = '%s The nearest README says: "%s"' % (named, found), 'readme'
+914601	                f['achieves'], f['achieves_src'] = named, 'name'
+914602	        deps = imported_by.get(i, [])
+914603	        if deps:
+914604	            feeds = []
+914605	            for j in deps:
+914606	                g = files[j]
+914607	                if g['achieves_src'] in ('code', 'comment') and len(feeds) < 2:
+914608	                    feeds.append(g['achieves'].rstrip('.')[:110])
+914609	            f['why'] = 'Used by %d file%s in the estate, including %s%s.' % (
+914610	                len(deps), '' if len(deps) == 1 else 's', join_words([files[j]['title'] for j in deps[:3]]),
+914611	                ('; feeds: ' + '; '.join(feeds)) if feeds else '')
+914612	            f['why'] = ''
+914613	        f['synopsis'] = synopsis_of(f, metas[f['repo']], has_index, repo_title(f['repo']))
+914616	    sname = lambda i: 's/%0*d.html' % (width, i)
+914617	    first_section = {}
+914620	            first_section.setdefault(fi, (si, bi))
+914622	    site = Site(out, base)
+914624	    open(os.path.join(out, 'explore.css'), 'w').write(CSS)
+914625	    topic_title = {k: t for k, t, d, _ in TOPIC_RX}
+914626	    all_names = {n for f in files for n, k, i in f['defs'] if not leaks(n)}
+914627	    # Section titles: from the file holding most lines; repeated titles get "part k"
+914628	    sec_titles, seen_t = [], collections.Counter()
+914629	    for parts in sections:
+914630	        dom = max(parts, key=lambda p: p[2] - p[1] + 1)[0]
+914631	        others = len({fi for fi, a, b in parts}) - 1
+914632	        t = files[dom]['title'] + (' and %d more file%s' % (others, '' if others == 1 else 's') if others else '')
+914633	        seen_t[t] += 1
+914634	        sec_titles.append((t, dom, seen_t[t]))
+914635	    totals = collections.Counter(t for t, d, k in sec_titles)
+914636	    sec_titles = [t + (' (part %d)' % k if totals[t] > 1 else '') for t, d, k in sec_titles], [d for t, d, k in sec_titles]
+914637	    sec_title, sec_dom = sec_titles
+914638	    # Essays: the first section holding any file each folder/file essay covers
+914639	    essay_home = {}
+914640	        for fi, a, b in parts:
+914641	            es = files[fi]['essay']
+914642	            if es and es['id'] not in essay_home:
+914643	                essay_home[es['id']] = si
+914644	    def flink(fi, up):
+914645	        si, bi = first_section[fi]
+914646	        f = files[fi]
+914647	        return '<a href="%s%s#f%d">%s</a>' % (up, sname(si), bi, E(f['title']))
+914648	    def crumbs(topic, repo=None, folder=None, up='', essay=None):
+914649	        c = ['<a href="%sindex.html">Explore Code</a>' % up,
+914650	             '<a href="%stopics/%s.html">%s</a>' % (up, topic, E(topic_title[topic]))]
+914651	        if repo:
+914652	            c.append('<a href="%srepos/%s.html">%s</a>' % (up, slug(repo), E(repo)))
+914654	            c.append('<a href="%srepos/%s.html#d-%s">%s</a>' % (up, slug(repo), slug(folder), E(folder)) if repo else E(folder))
+914655	        if essay:
+914656	            c.append(essay)
+914657	        return '<p class="crumbs">Part of: %s</p>' % ' / '.join(c)
+914658	    def lic_of(repo):
+914659	        m = metas[repo]
+914660	        return m['license']
+914661	    def lic_url(repo):
+914662	        if not m['license_file']:
+914663	        return 'https://github.com/Ventusltd/%s/blob/%s/%s' % (repo, m['commit'], urllib.parse.quote(m['license_file']))
+914664	    words = []
+914665	    code_rows = []
+914666	    section_meta = []
+914667	    readme_files = set()
+914668	        tcount = collections.Counter(files[fi]['topic'] for fi, a, b in parts)
+914669	        topic = tcount.most_common(1)[0][0]
+914670	        repos = list(dict.fromkeys(files[fi]['repo'] for fi, a, b in parts))
+914671	        lines_n = sum(b - a + 1 for fi, a, b in parts)
+914672	        langs = collections.Counter()
+914673	        blocks, toc = [], []
+914674	        shown_ctx = set()
+914675	        essays_here = []
+914677	            if f['essay'] and f['essay'] not in essays_here:
+914678	                essays_here.append(f['essay'])
+914679	            langs[LANG.get(ext(f['path']), ext(f['path']).upper() or 'text')] += b - a + 1
+914681	            gh = 'https://github.com/Ventusltd/%s/blob/%s/%s#L%d-L%d' % (f['repo'], f['commit'], q, a, b)
+914682	            local_defs = [(n, k, i) for n, k, i in f['defs'] if a <= i <= b]
+914683	            for n, k, i in local_defs:
+914684	                if not leaks(n):
+914685	                    words.append((n, k, f['repo'], f['path'], i, si, bi))
+914686	            for i in range(a, b + 1):
+914687	                code_rows.append((f['repo'], f['path'], i, f['lines'][i - 1], si, bi))
+914688	            cont = '' if a == 1 else ' (continued from <a href="../%s#f%d">section %d</a>)' % (
+914689	                sname(first_section[fi][0]), first_section[fi][1], first_section[fi][0])
+914690	            ctx = ''
+914691	            if f['context'] and (f['repo'], f['context_src']) not in shown_ctx:
+914692	                shown_ctx.add((f['repo'], f['context_src']))
+914693	                readme_files.add(fi)
+914694	                ctx = ('<aside class="ctx"><h3>Environment and domain context</h3><p>%s</p><p class="k">From the nearest '
+914695	                       'README: <a href="https://github.com/Ventusltd/%s/blob/%s/%s">%s/%s</a></p></aside>'
+914696	                       % (E(f['context']), E(f['repo']), f['commit'], urllib.parse.quote(f['context_src']),
+914697	                          E(f['repo']), E(f['context_src'])))
+914698	            elif f['context']:
+914699	            ved = ''
+914700	            if f['vedic']:
+914701	                ved = ''.join('<dt>VEDIC</dt><dd><strong>%s</strong> (%s): %s%s. %s → %s</dd>'
+914702	                              % (E(e['word']), E(e.get('gg_id', '')), E(e.get('estate_group') or ''),
+914703	                                 (' · ' + E(e['discipline'])) if e.get('discipline') else '',
+914704	                                 E(', '.join(e.get('inputs') or [])), E(str(e.get('output') or '')))
+914705	                              for e in f['vedic'][:3])
+914706	            uses = [flink(j, '../') for j in f['links'][:8]]
+914707	            ext_uses = [E(s) for s in f['ext_imports']][:8]
+914708	            usedby = [flink(j, '../') for j in imported_by.get(fi, [])[:8]]
+914709	            defs_html = ', '.join('<a href="../words/%s.html#%s">%s</a>' % (word_page_of(n), slug(n), E(n))
+914710	                                  for n, k, i in local_defs[:30])
+914711	            folder = posixpath.dirname(f['path']) or '/'
+914712	            flags = []
+914713	            if f['entry']:
+914714	                flags.append('<span class="entry">Entry point</span>')
+914715	            elif not f['reachable']:
+914716	                flags.append('<span class="flag">Not reached from any entry point (candidate for review)</span>')
+914717	            if f['pattern']:
+914718	                pt = E(f['pattern'])
+914719	                if f['pattern'] in all_names:
+914720	                    pt = '<a href="../words/%s.html#%s">%s</a>' % (word_page_of(f['pattern']), slug(f['pattern']), pt)
+914721	                flags.append('pattern %s (shared by %d files)' % (pt, f['pattern_n']))
+914722	            why = E(f['why']) if f['why'] else (
+914723	                'No other file in the estate was found to import it' + ('; it is an entry point.' if f['entry'] else '.'))
+914724	            blocks.append(
+914725	                '%s<section id="f%d" class="file r-%s"><h2>%s</h2><p class="syn">%s</p>'
+914726	                '<p class="k">%s%s / %s · lines %d–%d of %d%s%s%s</p>'
+914727	                '<dl class="v"><dt>What it achieves</dt><dd>%s</dd><dt>Why it matters</dt><dd>%s</dd>'
+914728	                '<dt>Application</dt><dd><a href="../repos/%s.html">%s</a> · %s · %s</dd>%s'
+914729	                '<dt>Uses</dt><dd>%s</dd><dt>Used by</dt><dd>%s</dd><dt>Produces</dt><dd>%s</dd>'
+914730	                '<dt>Defines here</dt><dd>%s</dd>'
+914731	                '<dt>Cannot conclude</dt><dd>Whether this code runs, is used by a live app today, or is correct. '
+914732	                'This is a static reading.</dd>'
+914733	                '<dt>Evidence</dt><dd>%s@%s %s:%d-%d · blob %s · <a href="%s">GitHub at these lines</a></dd>'
+914734	                '<dt>State</dt><dd>%s</dd></dl><pre><code>%s</code></pre></section>'
+914735	                % (ctx, bi, f['role'], E(f['title']), E(f['synopsis']),
+914736	                   badge(f['role']), E(f['repo']), E(f['path']), a, b, len(f['lines']),
+914737	                   (' · ' + E(f['version'])) if f['version'] else '', cont,
+914738	                   (' · ' + ' · '.join(flags)) if flags else '',
+914739	                   E(f['achieves']), why,
+914740	                   slug(f['repo']), E(f['repo']), E(folder), E(f['kind']), ved,
+914741	                   ', '.join(uses + ext_uses) or 'none found', ', '.join(usedby) or 'none found',
+914742	                   E(', '.join(f['exports'][:12])) or 'none declared', defs_html or 'none',
+914743	                   E(f['repo']), f['commit'], E(f['path']), a, b, f['blob'], E(gh),
+914744	                   'achieves: %s · context: %s · stage: %s · effects: %s'
+914745	                   % (f['achieves_src'], f['essay_status'], f['stage'], ', '.join(f['effects']) or 'none found'),
+914746	                   E('\n'.join(l if len(l) <= LINE_CAP else l[:LINE_CAP] + '  … [line shortened here: %s characters; full line on GitHub]' % format(len(l), ',')
+914747	                               for l in f['lines'][a - 1:b]))))
+914748	            toc.append('<li><a href="#f%d">%s</a> %s · %s / %s lines %d–%d</li>'
+914749	                       % (bi, E(f['title']), badge(f['role']), E(f['repo']), E(f['path']), a, b))
+914750	        dom = files[sec_dom[si - 1]]
+914751	        summary = '%s lines of %s from %s, in %d file%s.' % (
+914752	            format(lines_n, ','), ' and '.join('%s' % l for l, c in langs.most_common(3)),
+914753	            ', '.join(repos[:3]) + (' and %d more' % (len(repos) - 3) if len(repos) > 3 else ''),
+914754	            len(parts), '' if len(parts) == 1 else 's')
+914755	        title = sec_title[si - 1]
+914756	        desc = '%s %s' % (dom['synopsis'], summary)
+914757	        section_meta.append({'section': si, 'topic': topic, 'repos': repos, 'lines': lines_n, 'summary': summary,
+914758	                             'parts': parts, 'title': title, 'synopsis': dom['synopsis']})
+914759	        prev = '<a href="../%s" rel="prev">← Section %d</a>' % (sname(si - 1), si - 1) if si > 1 else ''
+914760	        nxt = '<a href="../%s" rel="next">Section %d →</a>' % (sname(si + 1), si + 1) if si < len(sections) else ''
+914761	        nav = ('<nav>%s<a href="../topics/%s.html">%s</a><a href="../repos/%s.html">%s</a><a href="../index.html">All topics</a>'
+914762	               '<a href="../search.html">Search</a>%s</nav>' % (prev, topic, E(topic_title[topic]), slug(dom['repo']),
+914763	                                                                E(dom['repo']), nxt))
+914764	        f0 = files[parts[0][0]]
+914765	        ess_link = None
+914766	        if f0['essay']:
+914767	            ess_link = '<a href="../%s#%s">%s</a>' % (sname(essay_home[f0['essay']['id']]), f0['essay']['id'], E(f0['essay']['title']))
+914768	        elif f0['repo_essay']:
+914769	            ess_link = '<a href="../repos/%s.html#%s">%s</a>' % (slug(f0['repo']), f0['repo_essay']['id'], E(f0['repo_essay']['title']))
+914770	        essays_html = ''.join(essay_html(es) for es in essays_here if essay_home.get(es['id']) == si) + \
+914771	            ''.join('<p class="prov">Written by people: <a href="../%s#%s">%s</a> (essay on this folder)</p>'
+914772	                    % (sname(essay_home[es['id']]), es['id'], E(es['title'])) for es in essays_here if essay_home.get(es['id']) != si)
+914773	        langs1 = langs.most_common(1)[0][0]
+914774	        ld = {'@context': 'https://schema.org', '@type': 'SoftwareSourceCode', 'name': title, 'description': desc[:300],
+914775	              'url': base + sname(si), 'codeRepository': 'https://github.com/Ventusltd/%s' % f0['repo'],
+914776	              'programmingLanguage': langs1, 'author': ventus_org(), 'provider': ventus_org(),
+914777	              'isPartOf': {'@type': 'WebSite', 'name': SITE, 'url': base}}
+914778	        if lic_url(f0['repo']) and lic_of(f0['repo']) != 'none found':
+914779	            ld['license'] = lic_url(f0['repo'])
+914780	        body = ('<header><p class="brand">GLOBALGRID2050 / EXPLORE CODE</p>%s<h1>%s</h1><p class="syn">%s</p>'
+914781	                '<p>%s Topic: %s. Section %d of %d.</p><p class="k">Cut %s. A copy for reading; the repository at the stated commit is the source.</p>'
+914782	                '</header>%s<main>%s<h2>In this section</h2><ol>%s</ol>%s</main>%s'
+914783	                % (crumbs(topic, f0['repo'], posixpath.dirname(f0['path']) or '/', '../', ess_link), E(title),
+914784	                   E(dom['synopsis']), E(summary), E(topic_title[topic]), si, len(sections), stamp, nav, essays_html,
+914785	                   ''.join(toc), ''.join(blocks), nav))
+914786	        site.write(sname(si), '%s — %s' % (title, SITE), desc, body, 1, ld)
+914787	    # Repository pages
+914788	    by_repo = collections.defaultdict(list)
+914789	    for m in section_meta:
+914790	        for r in m['repos']:
+914791	            by_repo[r].append(m)
+914792	    repo_files = collections.defaultdict(list)
+914793	        repo_files[f['repo']].append(fi)
+914794	    # Cross-repository use: other repositories' files that load this one's published data or code by URL
+914795	    xref = collections.defaultdict(set)
+914796	    XREF = re.compile(r'(?:ventusltd\.github\.io|raw\.githubusercontent\.com/ventusltd|cdn\.jsdelivr\.net/gh/ventusltd)/([\w.-]+)')
+914797	    lower_repo = {r.lower(): r for r in metas}
+914798	        if 'ventusltd' in f['low']:
+914799	            for m in set(XREF.findall(f['low'])):
+914800	                r = lower_repo.get(m.rstrip('.'))
+914801	                if r and r != f['repo']:
+914802	                    xref[r].add(i)
+914803	    def repo_story(r):
+914804	        fis = repo_files[r]
+914805	        verbs, objs, srcs = collections.Counter(), collections.Counter(), collections.Counter()
+914806	        for fi in fis:
+914807	            v, o, sr = files[fi].get('syn_parts', ('', [], []))
+914808	            if v:
+914809	                verbs[v] += 1
+914810	            objs.update(set(o))
+914811	            srcs.update(set(sr))
+914812	        roles = collections.Counter(files[fi]['role'] for fi in fis)
+914813	        top_o = [o for o, c in objs.most_common(5) if c >= 2] or [o for o, c in objs.most_common(3)]
+914814	        ach = 'Across its %d file%s' % (len(fis), '' if len(fis) == 1 else 's')
+914815	        vs = [v for v, c in verbs.most_common(3)]
+914816	        ach += (', the code mostly %s.' % join_words(vs)) if vs else ':'
+914817	        if top_o:
+914818	            ach += ' Key elements: %s.' % join_words(top_o)
+914819	        if srcs:
+914820	            ach += ' Data sources: %s.' % join_words([x for x, c in srcs.most_common(4)])
+914821	        ach += ' Main functions: %s.' % ', '.join('%s (%d files)' % (ROLE_TITLE[k].split(' (')[0].lower(), c)
+914822	                                                 for k, c in roles.most_common(3))
+914823	        users = xref.get(r, set())
+914824	        inner = sum(1 for fi in fis if imported_by.get(fi))
+914825	        why = []
+914826	        if users:
+914827	            ur = collections.Counter(files[i]['repo'] for i in users)
+914828	            why.append('Loaded by URL from %d file%s in %d other repositor%s: %s.' % (
+914829	                len(users), '' if len(users) == 1 else 's', len(ur), 'y' if len(ur) == 1 else 'ies',
+914830	                join_words(['%s (%d)' % (x, c) for x, c in ur.most_common(5)])))
+914831	        if inner:
+914832	            most = sorted(fis, key=lambda fi: -len(imported_by.get(fi, [])))[:3]
+914833	            why.append('%d of its files %s imported by other files in the repository; most used: %s.' % (
+914834	                inner, 'is' if inner == 1 else 'are', join_words(['%s (%d)' % (files[fi]['title'], len(imported_by[fi])) for fi in most if imported_by.get(fi)])))
+914835	        return ach, ' '.join(why), users
+914836	    def descriptor(r, n=160):
+914837	        root = metas[r]['readmes'].get('', ('', ''))[1]
+914838	        if root:
+914839	            m = re.match(r'(.{20,}?[.!?])(\s|$)', root)
+914840	            return trim(m.group(1) if m else root, n)
+914841	        tops = collections.Counter(files[fi]['path'].split('/')[0] for fi in fis if '/' in files[fi]['path'])
+914842	        return trim('Code%s; mostly %s.' % (
+914843	            (' in ' + join_words([humanise(t) or t for t, c in tops.most_common(3)])) if tops else '',
+914844	            join_words([ROLE_TITLE[k].split(' (')[0].lower() for k, c in roles.most_common(2)])), n)
+914845	    def lic_badges(r):
+914846	        m = metas[r]
+914847	        out = '<span class="lic">%s</span>' % E(m['license']) if m['license_file'] else '<span class="lic none">no licence found</span>'
+914848	        return out + (' <span class="lic">CITATION</span>' if m['citation'] else '')
+914849	    def lic_html(r, up):
+914850	        lic = m['license']
+914851	        if m['license_file']:
+914852	            lic = '<a href="%s">%s</a> (from %s)' % (E(lic_url(r)), E(lic), E(m['license_file']))
+914853	            lic = '<span class="flag">none found</span> (no LICENSE file at the repository root)'
+914854	        return 'Licence: %s · CITATION.cff: %s' % (lic, 'present' if m['citation'] else 'not found')
+914855	    for r, ms in by_repo.items():
+914856	        meta = metas[r]
+914857	        folders = collections.defaultdict(list)
+914858	        for fi in repo_files[r]:
+914859	            folders[posixpath.dirname(files[fi]['path']) or '/'].append(fi)
+914860	        main_topic = collections.Counter(files[fi]['topic'] for fi in repo_files[r]).most_common(1)[0][0]
+914861	        def folder_block(folder, fis):
+914862	            rd = meta['readmes'].get('' if folder == '/' else folder)
+914863	            ctx = ('<p class="k">README: %s</p>' % E(rd[1])) if rd and rd[1] and folder != '/' else ''
+914864	            return '<h3 id="d-%s">%s</h3>%s<ul>%s</ul>' % (
+914865	                slug(folder), E(folder), ctx,
+914866	                ''.join('<li>%s %s<br><span class="k">%s</span></li>' % (flink(fi, '../'), badge(files[fi]['role']),
+914867	                                                                         E(files[fi]['synopsis'])) for fi in fis))
+914868	        fl = ''.join(folder_block(folder, fis) for folder, fis in sorted(folders.items()))
+914869	        n_lines = sum(len(files[fi]['lines']) for fi in repo_files[r])
+914870	        root = meta['readmes'].get('', ('', ''))
+914871	        tier = ''
+914872	        if (r, 'repo', '') in essays:
+914873	            tier = essay_html(essays[(r, 'repo', '')])
+914874	        elif root[1]:
+914875	            tier = ('<p class="k">Descriptor above: the opening of <a href="https://github.com/Ventusltd/%s/blob/%s/%s">%s</a> '
+914876	                    '(environment and domain context, readme_derived).</p>' % (E(r), meta['commit'], urllib.parse.quote(root[0]), E(root[0])))
+914877	        ess_list = [es for k, es in sorted(essays.items()) if k[0] == r and k[1] != 'repo' and es['id'] in essay_home]
+914878	        ess_html = ('<h2>Written by people</h2><ul>%s</ul>' % ''.join(
+914879	            '<li><a href="../%s#%s">%s</a> · %s</li>' % (sname(essay_home[es['id']]), es['id'], E(es['title']), E(es['source']))
+914880	            for es in ess_list)) if ess_list else ''
+914881	        rt = repo_title(r)
+914882	        n_entry = sum(1 for fi in repo_files[r] if files[fi]['entry'])
+914883	        n_unr = sum(1 for fi in repo_files[r] if not files[fi]['reachable'])
+914884	        syn = ('%s: %s lines of unique code in %d files.' % (rt, format(n_lines, ','), len(repo_files[r])) +
+914885	               (' Published at %s.' % meta['pages'] if meta['pages'] else ''))
+914886	        ach, why, users = repo_story(r)
+914887	        users_html = ''
+914888	            seen_u, links_u = set(), []
+914889	            for i in sorted(users, key=lambda i: (files[i]['repo'], files[i]['title'])):
+914890	                key = (files[i]['repo'], files[i]['title'])
+914891	                if key not in seen_u and len(links_u) < 12:
+914892	                    seen_u.add(key)
+914893	                    si_, bi_ = first_section[i]
+914894	                    links_u.append('<a href="../%s#f%d">%s / %s</a>' % (sname(si_), bi_, E(files[i]['repo']), E(files[i]['title'])))
+914895	            users_html = '<p class="k">Used from: %s</p>' % ', '.join(links_u)
+914896	                '<dl class="v"><dt>What it achieves</dt><dd>%s</dd><dt>Why it matters</dt><dd>%s</dd></dl>%s'
+914897	                '<p class="k">%s</p>'
+914898	                '<p>%s lines of unique code in %d files, across %d sections. %d entry points; %d files not reached from any '
+914899	                'entry point (candidates for review, not deletion). <a href="https://github.com/Ventusltd/%s">Repository on '
+914900	                'GitHub</a> at %s.%s</p></header>'
+914901	                '<nav><a href="../index.html">All topics</a><a href="../topics/%s.html">%s</a><a href="../search.html">Search</a></nav>'
+914902	                '<main>%s%s<h2>Sections</h2><ul class="links">%s</ul><h2>Files by folder</h2>%s</main>'
+914903	                % (crumbs(main_topic, r, None, '../'), E('%s (%s)' % (rt, r) if rt != r else r),
+914904	                   E(root[1] or descriptor(r, 400)), E(ach),
+914905	                   E(why) or 'No other repository was found loading it by URL, and no file inside it is imported by another.',
+914906	                   users_html, lic_html(r, '../'),
+914907	                   format(n_lines, ','), len(repo_files[r]), len(ms), n_entry, n_unr, E(r), meta['commit'][:12],
+914908	                   (' Published at <a href="%s">%s</a>.' % (E(meta['pages']), E(meta['pages']))) if meta['pages'] else '',
+914909	                   main_topic, E(topic_title[main_topic]), tier, ess_html,
+914910	                   ''.join('<li><a href="../%s">%s</a> · section %d</li>' % (sname(m['section']), E(m['title']), m['section'])
+914911	                           for m in ms), fl))
+914912	        desc = (root[1] or 'Every unique code file in the %s repository, by folder, with plain-English titles and synopses.' % r)
+914913	        site.write('repos/%s.html' % slug(r), '%s (%s): code explained — %s' % (rt, r, SITE) if rt != r else
+914914	                   '%s: code explained — %s' % (r, SITE), desc, body, 1)
+914915	    # Topic pages
+914916	    for k, t, d, _ in TOPIC_RX:
+914917	        ms = [m for m in section_meta if m['topic'] == k]
+914918	        if not ms:
+914919	        rs = collections.Counter(files[fi]['repo'] for fi in range(len(files)) if files[fi]['topic'] == k)
+914920	        caps = [(fi, files[fi]['cap']) for fi in range(len(files)) if files[fi]['topic'] == k and files[fi]['cap']][:40]
+914921	        body = ('<header><p class="brand">GLOBALGRID2050 / EXPLORE CODE</p>%s<h1>%s</h1><p>%s</p><p>%d sections, %s lines '
+914922	                'from %d repositories.</p></header><nav><a href="../index.html">All topics</a><a href="../search.html">Search</a></nav>'
+914923	                '<main><h2>Repositories</h2><ul class="links">%s</ul><h2>What the code says it does</h2><ul>%s</ul>'
+914924	                '<h2>Sections</h2><ol>%s</ol></main>'
+914925	                % (crumbs(k, None, None, '../'), E(t), E(d), len(ms), format(sum(m['lines'] for m in ms), ','), len(rs),
+914926	                   ''.join('<li><a href="../repos/%s.html">%s</a> (%d files)</li>' % (slug(r), E(r), c) for r, c in rs.most_common()),
+914927	                   ''.join('<li>%s: %s</li>' % (flink(fi, '../'), E(c)) for fi, c in caps),
+914928	                   ''.join('<li value="%d"><a href="../%s">%s</a> · %s</li>' % (m['section'], sname(m['section']), E(m['title']), E(m['summary']))
+914929	                           for m in ms)))
+914930	        site.write('topics/%s.html' % k, '%s: GlobalGrid2050 code explained — %s' % (t, SITE), d, body, 1)
+914931	    # Words
+914933	    for w in sorted(words, key=lambda w: (w[0].lower(), w[0], w[5], w[6])):
+914934	        grouped.setdefault(w[0], []).append(w)
+914935	    pages = collections.defaultdict(list)
+914936	    for n, locs in grouped.items():
+914937	        pages[word_page_of(n)].append((n, locs))
+914938	    wcrumb = '<p class="crumbs">Part of: <a href="../index.html">Explore Code</a> / <a href="index.html">Words A–Z</a></p>'
+914939	    for pg, entries in pages.items():
+914940	        tr = ''.join('<tr id="%s"><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (
+914941	            slug(n), E(n), E(locs[0][1]),
+914942	            ' '.join(sorted({'<a href="../%s#f%d">%d</a>' % (sname(w[5]), w[6], w[5]) for w in locs})),
+914943	            ' · '.join(E(e['word']) for e in vedic.get(n, [])[:2] if len(n) >= 8 and re.search(r'[a-z][A-Z]', n))) for n, locs in entries)
+914944	        body = ('<header><p class="brand">GLOBALGRID2050 / EXPLORE CODE / WORDS</p>%s<h1>Words: %s</h1><p>Functions, classes and '
+914945	                'workflows defined in the code. The numbers are sections; each opens at the defining file. VEDIC shows a curated '
+914946	                'meaning where one exists.</p></header><nav><a href="index.html">Words A–Z</a><a href="../index.html">All topics</a>'
+914947	                '<a href="../search.html">Search</a></nav><main><table><thead><tr><th>Word</th><th>Kind</th><th>Sections</th>'
+914948	                '<th>VEDIC</th></tr></thead><tbody>%s</tbody></table></main>' % (wcrumb, E(pg), tr))
+914949	        site.write('words/%s.html' % pg, 'Code words %s — %s' % (pg, SITE),
+914950	                   'Defined functions and classes beginning %s: %s.' % (pg, ', '.join(n for n, l in entries[:8])), body, 1)
+914951	    body = ('<header><p class="brand">GLOBALGRID2050 / EXPLORE CODE</p><p class="crumbs">Part of: <a href="../index.html">'
+914952	            'Explore Code</a></p><h1>Words A–Z</h1><p>%s distinct words naming %s '
+914953	            'definitions.</p></header><nav><a href="../index.html">All topics</a><a href="../search.html">Search</a></nav><main><ul class="links">%s</ul></main>'
+914954	            % (format(len(grouped), ','), format(len(words), ','),
+914955	               ''.join('<li><a href="%s.html">%s</a> (%d)</li>' % (p, E(p), len(pages[p])) for p in sorted(pages))))
+914956	    site.write('words/index.html', 'Code words A–Z — %s' % SITE, 'Alphabetical dictionary of the code estate.', body, 1)
+914957	    # Licences, reachability
+914958	    pub = sorted(by_repo, key=str.lower)
+914959	    for r in pub:
+914960	        if metas[r]['license'] == 'none found':
+914961	            print('WARNING: %s: no LICENSE file found at the repository root' % r, file=sys.stderr)
+914962	    lic_count = collections.Counter(metas[r]['license'] for r in pub)
+914963	    n_entry = sum(1 for f in files if f['entry'])
+914964	    n_reach = sum(1 for f in files if f['reachable'])
+914965	    reach_line = 'Reachability: %d entry points, %d files reachable from them, %d files not reached (candidates for review, never deletion).' % (
+914966	        n_entry, n_reach, len(files) - n_reach)
+914967	    # Index
+914968	    total = sum(len(f['lines']) for f in files)
+914969	    lefts = ', '.join('%s %s' % (format(v, ','), k) for k, v in sorted(left.items()) if v) or 'nothing'
+914970	    tlist = ''.join('<li><a href="topics/%s.html"><strong>%s</strong></a>: %s (%d sections)</li>' % (
+914971	        k, E(t), E(d), sum(1 for m in section_meta if m['topic'] == k)) for k, t, d, _ in TOPIC_RX
+914972	        if any(m['topic'] == k for m in section_meta))
+914973	    def repo_line(r):
+914974	        return '<li><a href="repos/%s.html"><strong>%s</strong></a>%s · %s · %d sections %s</li>' % (
+914975	            slug(r), E(rt), (' <span class="k">(%s)</span>' % E(r)) if rt != r else '', E(descriptor(r)),
+914976	            len(by_repo[r]), lic_badges(r))
+914977	    core = [r for r in CORE_REPOS if r in by_repo]
+914978	    support = collections.defaultdict(list)
+914979	        if r not in core:
+914980	            support[collections.Counter(files[fi]['topic'] for fi in repo_files[r]).most_common(1)[0][0]].append(r)
+914981	    rlist = ('<h2>Core production engines</h2><p class="k">Chosen by the owner (CORE_REPOS in build.py).</p><ul>%s</ul>'
+914982	             '<h2>Supporting data, simulation and R&amp;D</h2>%s'
+914983	             % (''.join(repo_line(r) for r in core),
+914984	                ''.join('<h3>%s</h3><ul>%s</ul>' % (E(topic_title[k]), ''.join(repo_line(r) for r in support[k]))
+914985	                        for k, *_x in TOPICS if support.get(k))))
+914986	    azlist = ('<details><summary>All repositories A–Z (%d)</summary><ul class="links">%s</ul></details>'
+914987	              % (len(pub), ''.join('<li><a href="repos/%s.html">%s</a> (%d sections)</li>' % (slug(r), E(r), len(by_repo[r])) for r in pub)))
+914988	    role_n = collections.Counter(f['role'] for f in files)
+914989	    legend = ''.join('<li>%s %s: %d files</li>' % (badge(k), E(t), role_n[k]) for k, t, c in ROLES)
+914990	    ltable = ''.join('<tr><td><a href="repos/%s.html">%s</a></td><td>%s</td><td>%s</td><td>%s</td></tr>' % (
+914991	        slug(r), E(r), E(metas[r]['license']) if metas[r]['license_file'] else '<span class="flag">none found</span>',
+914992	        E(metas[r]['license_file'] or '—'), 'yes' if metas[r]['citation'] else 'no') for r in pub)
+914993	    about = ('<h2>About this estate</h2><p>Ventus Ltd states its purpose for Explore Code as follows. It is a plain-English '
+914994	             'translation layer and dependency map, so that people who do not use GitHub (energy professionals, planners, '
+914995	             'landowners, procurement teams) and AI agents can read, search and understand this domain engineering code '
+914996	             'without cloning each repository. Ventus Ltd describes the code volume as the byproduct of rapid, ground-up '
+914997	             'application iteration and fine-tuning, and this map as the first step before dead-code distillation and '
+914998	             'functional visualisation.</p><p>In Ventus Ltd\'s words, modelling the full upstream TSO/DNO network '
+914999	             '(gridatlas, 132kV, data-interconnectors) provides upstream engineering foresight, while its commercial '
+915000	             'execution is deliberately bounded to HV materials procurement and inside-the-fence electrical and civil design '
+915001	             'below 33kV. Its on-road and off-road SatNav work (satnav, lidar, soil) starts from the observation, as Ventus '
+915002	             'Ltd puts it, that about 92% of the UK landmass is off-road private land while roads and homes cover about 8%, '
+915003	             'and that standard SatNavs fail at the farm gate: using open utility coordinates (for example UK Power Networks\' '
+915004	             'secondary 11kV/400V substations), it aims to bridge the public road network to exact off-road coordinates, '
+915005	             'access gates, terrain slope (LiDAR), ground-bearing limits (soil) and overhead or buried electrical hazards.</p>')
+915006	    body = ('<header><p class="brand">GLOBALGRID2050</p><p class="crumbs">Part of: <a href="https://globalgrid2050.com/">'
+915007	            'GlobalGrid2050</a></p><h1>Explore Code</h1><p>The open code behind GlobalGrid2050, built '
+915008	            'for the energy transition, explained in plain English and readable by people and AI agents. %s lines of unique '
+915009	            'code from %d public repositories in %d sections, grouped by what the code is for. Each file carries a plain-English '
+915010	            'title and synopsis, what it achieves, why it matters (what uses it), and a link to the exact lines on GitHub.</p>'
+915011	            '<p class="syn">Ventus Ltd states that this estate is for engineers, developers, procurement teams, landowners and '
+915012	            'planners, and AI agents who need to read the code without cloning it. In its words, it bridges upstream GB grid '
+915013	            'topology (the TSO/DNO network) with sub-33kV inside-the-fence site design, HV materials procurement, and on-road '
+915014	            'and off-road field SatNav.</p>'
+915015	            '<p class="k">Cut %s. Left out: %s. %s Companion to <a href="https://globalgrid2050.com/kuiper/">Kuiper</a>.</p></header>'
+915016	            '<nav><a href="https://globalgrid2050.com/">GlobalGrid2050</a><a href="visual/index.html">Visualiser</a><a href="search.html">Search all code</a>'
+915017	            '<a href="words/index.html">Words A–Z</a><a href="llms.txt">llms.txt</a><a href="build_graph.json">build_graph.json</a></nav>'
+915018	            '<main><h2>Start with a topic</h2><ul>%s</ul>%s<h2>Colours: what each file does</h2><p>Each file block on a '
+915019	            'section page has a coloured stripe and badge for its function, decided by fixed rules from its names, '
+915020	            'definitions and calls. The State line names where "What it achieves" came from: comment (the file\'s own '
+915021	            'comment), code (a VEDIC meaning matched by function name), readme (file name plus a README sentence naming it) '
+915022	            'or name (the file name alone).</p><ul class="links">%s</ul>%s'
+915023	            '<h2>Licences</h2><p>Detected from each repository\'s own LICENSE file; code is under each repository\'s own '
+915024	            'licence.</p><table><thead><tr><th>Repository</th><th>Licence</th><th>File</th><th>CITATION.cff</th></tr></thead>'
+915025	            '<tbody>%s</tbody></table>%s</main>'
+915026	            % (format(total, ','), len(by_repo), len(sections), stamp, E(lefts), E(reach_line), tlist, rlist, legend, about,
+915027	               ltable, azlist))
+915028	    ld = {'@context': 'https://schema.org', '@graph': [
+915029	        {'@type': 'WebSite', '@id': base + '#site', 'name': SITE, 'url': base, 'publisher': ventus_org(), 'author': ventus_org(),
+915030	         'potentialAction': {'@type': 'SearchAction', 'target': base + 'search.html'}},
+915031	        {'@type': 'CollectionPage', 'name': 'Explore Code', 'url': base + 'index.html', 'isPartOf': {'@id': base + '#site'},
+915032	         'about': 'Open energy-transition code from public Ventusltd repositories', 'author': ventus_org(),
+915033	         'hasPart': [{'@type': 'CollectionPage', 'name': t, 'url': base + 'topics/%s.html' % k} for k, t, d, _ in TOPIC_RX
+915034	                     if any(m['topic'] == k for m in section_meta)]}]}
+915035	    site.write('index.html', 'Explore Code: GlobalGrid2050 open energy-transition code, explained',
+915036	               'The open code behind GlobalGrid2050 in plain English: cables, solar and storage, grid networks, maps, '
+915037	               'markets and AI agents, readable by people and AI.', body, 0, ld)
+915038	    # Search (DuckDB in the browser over code.parquet)
+915039	    search_js = r"""
+915040	const MOD='https://cdn.jsdelivr.net/npm/@duckdb/duckdb-wasm@1.29.0/+esm';let conn=null;
+915041	const st=document.getElementById('st'),res=document.getElementById('res'),q=document.getElementById('q');
+915042	async function db(){if(conn)return conn;st.textContent='Loading DuckDB…';const duckdb=await import(MOD);
+915043	const b=await duckdb.selectBundle(duckdb.getJsDelivrBundles());const u=URL.createObjectURL(new Blob([`importScripts(${JSON.stringify(b.mainWorker)});`],{type:'text/javascript'}));
+915044	const d=new duckdb.AsyncDuckDB(new duckdb.ConsoleLogger(duckdb.LogLevel.WARNING),new Worker(u));await d.instantiate(b.mainModule,b.pthreadWorker);URL.revokeObjectURL(u);
+915045	conn=await d.connect();return conn}
+915046	const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+915047	async function run(e){e&&e.preventDefault();const t=q.value.trim();if(t.length<3){st.textContent='Type at least 3 characters.';return}
+915048	try{const c=await db();st.textContent='Searching '+NLINES+' lines…';const url=new URL('data/code.parquet',location.href).href;
+915049	const s=await c.prepare(`SELECT repo,path,line,text,section,block FROM read_parquet('${url}') WHERE text ILIKE ? LIMIT 300`);
+915050	const r=(await s.query('%'+t+'%')).toArray();await s.close();
+915051	res.innerHTML=r.map(x=>`<li><a href="s/${String(x.section).padStart(WIDTH,'0')}.html#f${x.block}">${esc(x.repo)} / ${esc(x.path)}:${x.line}</a><pre><code>${esc(String(x.text).slice(0,300))}</code></pre></li>`).join('');
+915052	st.textContent=r.length+(r.length==300?'+':'')+' matches'}catch(err){st.textContent='Search failed: '+err.message}}
+915053	document.getElementById('f').onsubmit=run;
+915054	    body = ('<header><p class="brand">GLOBALGRID2050 / EXPLORE CODE</p><p class="crumbs">Part of: <a href="index.html">Explore Code</a> / Search</p>'
+915055	            '<h1>Search all code</h1><p>Searches every line of the %s with DuckDB running in your browser, reading the '
+915056	            '<a href="data/code.parquet">code.parquet</a> table (%s). The first search downloads the text column once.</p></header>'
+915057	            '<nav><a href="index.html">All topics</a><a href="words/index.html">Words A–Z</a></nav><main>'
+915058	            '<form id="f"><input id="q" type="search" size="40" placeholder="e.g. haversine, derating, substation" autofocus> '
+915059	            '<button>Search</button></form><p id="st" class="k"></p><ol id="res"></ol><noscript>Search needs JavaScript. '
+915060	            'Browse by <a href="index.html">topic</a> or <a href="words/index.html">word</a> instead.</noscript></main>'
+915061	            '<script type="module">const NLINES=%s,WIDTH=%d;%s</script>'
+915062	            % (format(total, ',') + ' lines', 'about 16 MB', json.dumps(format(total, ',')), width, search_js))
+915063	    site.write('search.html', 'Search the GlobalGrid2050 code — %s' % SITE, 'Full-text search over every line of the code estate.', body, 0)
+915064	    # Tables
+915065	    write_parquet(out, files, sections, section_meta, words, code_rows, stamp, topic_title)
+915066	    # Machine-readable graph (GRAPH-CONTRACT.md)
+915068	        'schema': 'explore-build-graph-v1', 'cut': stamp, 'base': base,
+915069	        'roles': [{'id': k, 'title': t, 'colour': c} for k, t, c in ROLES],
+915070	        'topics': [{'id': k, 'title': t, 'sections': sum(1 for m in section_meta if m['topic'] == k)} for k, t, d, _ in TOPIC_RX
+915071	                   if any(m['topic'] == k for m in section_meta)],
+915072	        'repos': [{'repo': r, 'commit': metas[r]['commit'], 'license': metas[r]['license'],
+915073	                   'license_file': metas[r]['license_file'], 'citation': metas[r]['citation'],
+915074	                   'readme_summary': metas[r]['readmes'].get('', ('', ''))[1]} for r in pub],
+915075	        'sections': [{'section': m['section'], 'url': sname(m['section']), 'topic': m['topic'], 'repos': m['repos'],
+915076	                      'lines': m['lines'], 'title': m['title']} for m in section_meta],
+915077	        'files': [{
+915078	            'id': i, 'repo': f['repo'], 'path': f['path'],
+915079	            'folder_hierarchy': [f['repo']] + f['path'].split('/')[:-1],
+915080	            'lang': LANG.get(ext(f['path']), ext(f['path']).upper() or 'text'), 'lines': len(f['lines']),
+915081	            'section': first_section[i][0], 'block': first_section[i][1], 'title': f['title'],
+915082	            'synopsis': f['synopsis'], 'achieves': f['achieves'], 'achieves_provenance': f['achieves_src'], 'why': f['why'], 'context': f['context'],
+915083	            'essay_status': f['essay_status'], 'stage': f['stage'], 'role': f['role'], 'pattern': f['pattern'],
+915084	            'entry': f['entry'], 'reachable': f['reachable'], 'kind': f['kind'], 'name_words': f['name_words'],
+915085	            'imports': f['links'], 'imports_external': f['ext_imports'], 'dependents': imported_by.get(i, []),
+915086	            'defines': [n for n, k, ln in f['defs'] if not leaks(n)][:30], 'pure': not f['effects'],
+915087	        } for i, f in enumerate(files)],
+915089	    with open(os.path.join(out, 'build_graph.json'), 'w', encoding='utf-8') as fh:
+915090	        json.dump(graph, fh, ensure_ascii=False, separators=(',', ':'))
+915091	    # Crawl aids: sitemap index of an "essays" sitemap (hubs) and a "code" sitemap (sections)
+915092	    hubs = ['index.html', 'search.html', 'words/index.html'] + ['topics/%s.html' % k for k, *_ in TOPICS
+915093	                                                                if any(m['topic'] == k for m in section_meta)] + \
+915094	           ['repos/%s.html' % slug(r) for r in pub] + ['words/%s.html' % p for p in sorted(pages)]
+915095	    code = [sname(i) for i in range(1, len(sections) + 1)]
+915096	    lastmod = stamp[:10]
+915097	    for name, urls in (('sitemap-essays.xml', hubs), ('sitemap-code.xml', code)):
+915098	        with open(os.path.join(out, name), 'w') as fh:
+915099	            fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+915100	                     + ''.join('<url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n' % (base, E(u), lastmod) for u in urls)
+915101	                     + '</urlset>\n')
+915102	    with open(os.path.join(out, 'sitemap.xml'), 'w') as fh:
+915103	        fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+915104	                 + ''.join('<sitemap><loc>%s%s</loc><lastmod>%s</lastmod></sitemap>\n' % (base, n, lastmod)
+915105	                           for n in ('sitemap-essays.xml', 'sitemap-code.xml')) + '</sitemapindex>\n')
+915106	    with open(os.path.join(out, 'robots-sitemaps.txt'), 'w') as fh:
+915107	        fh.write(''.join('Sitemap: %s%s\n' % (base, n) for n in ('sitemap.xml', 'sitemap-essays.xml', 'sitemap-code.xml')))
+915108	    with open(os.path.join(out, 'llms.txt'), 'w') as fh:
+915109	        fh.write('# GlobalGrid2050 Explore Code\n\nAttribution: %s. Source repositories: https://github.com/Ventusltd '
+915110	                 '(%d public repositories, each read at its HEAD commit). Licences are per repository (see Licences below '
+915111	                 'and each repository\'s LICENSE file). Cut %s.\n\n'
+915112	                 '> The open code behind GlobalGrid2050, for the energy transition: %s lines of '
+915113	                 'unique code from %d public Ventusltd repositories, in %d static pages with the code as plain text. Each file '
+915114	                 'has a plain-English title, synopsis and statement (what it achieves, why it matters, uses, used by, produces) '
+915115	                 'and is keyed repo@commit path:from-to with its blob SHA.\n\n%s\n\n## Topics\n\n%s\n## Data\n\n'
+915116	                 '- Parquet for DuckDB: %sdata/code.parquet (every line), %sdata/files.parquet, %sdata/sections.parquet, '
+915117	                 '%sdata/words.parquet\n- Graph (files, imports, dependents, roles, stages): %sbuild_graph.json\n'
+915118	                 '- Sitemap index: %ssitemap.xml\n\n## Licences\n\n%s\n## Sections\n\n%s'
+915119	                 % (AUTHOR, len(pub), stamp, format(total, ','), len(by_repo), len(sections), reach_line,
+915120	                    ''.join('- [%s](%stopics/%s.html): %s\n' % (t, base, k, d) for k, t, d, _ in TOPIC_RX
+915121	                            if any(m['topic'] == k for m in section_meta)),
+915122	                    base, base, base, base, base, base,
+915123	                    ''.join('- %s: %s%s\n' % (r, metas[r]['license'], ' (CITATION.cff)' if metas[r]['citation'] else '') for r in pub),
+915124	                    ''.join('- [Section %d: %s](%s%s): %s\n' % (m['section'], m['title'], base, sname(m['section']), m['synopsis'])
+915125	                            for m in section_meta)))
+915126	    dup = sum(c - 1 for c in site.titles.values() if c > 1)
+915127	    print('%s lines, %d files, %d sections, %d repositories, %d words; left out: %s'
+915128	          % (format(total, ','), len(files), len(sections), len(by_repo), len(words), lefts))
+915129	    print('Licences: %s' % ', '.join('%s %d' % (k, v) for k, v in lic_count.most_common()))
+915130	    print('Context: %d files with README context, %d with human essays; %d duplicate page titles'
+915131	          % (sum(1 for f in files if f['context']), sum(1 for f in files if f['essay_status'] == 'human'), dup))
+915132	    print(reach_line)
+915133	    return {'files': len(files), 'sections': len(sections), 'readme_context': sum(1 for f in files if f['context']),
+915134	            'licences': {r: metas[r]['license'] for r in pub}, 'entry': n_entry, 'reachable': n_reach,
+915135	            'duplicate_titles': dup}
+915136	def word_page_of(n):
+915137	    c = n[:1].lower()
+915138	    if not c.isalpha():
+915139	        return 'symbols'
+915140	    c2 = n[1:2].lower()
+915141	    return c + (c2 if c2.isalpha() else '0')
+915142	def write_parquet(out, files, sections, section_meta, words, code_rows, stamp, topic_title):
+915144	    import pyarrow as pa
+915147	    def put(name, table, order):
+915148	        con.register('t_' + name, table)
+915149	        con.execute("COPY (SELECT * FROM t_%s ORDER BY %s) TO '%s' (FORMAT PARQUET, COMPRESSION ZSTD, ROW_GROUP_SIZE 100000)"
+915150	                    % (name, order, os.path.join(out, 'data', name + '.parquet').replace("'", "''")))
+915151	    cols = list(zip(*code_rows))
+915152	    put('code', pa.table({'repo': cols[0], 'path': cols[1], 'line': cols[2], 'text': cols[3], 'section': cols[4],
+915153	                          'block': cols[5]}), 'section, block, line')
+915154	    fr = [(m['section'], bi, files[fi]['repo'], files[fi]['commit'], files[fi]['path'], files[fi]['blob'], a, b,
+915155	           files[fi]['topic'], files[fi]['cap']) for m in section_meta for bi, (fi, a, b) in enumerate(m['parts'], 1)]
+915156	    c = list(zip(*fr))
+915157	    put('files', pa.table({'section': c[0], 'block': c[1], 'repo': c[2], 'commit_sha': c[3], 'path': c[4], 'blob_sha': c[5],
+915158	                           'line_from': c[6], 'line_to': c[7], 'topic': c[8], 'capability': c[9]}), 'section, block')
+915159	    put('sections', pa.table({'section': [m['section'] for m in section_meta], 'topic': [m['topic'] for m in section_meta],
+915160	                              'lines': [m['lines'] for m in section_meta], 'repos': [m['repos'] for m in section_meta],
+915161	                              'summary': [m['summary'] for m in section_meta], 'cut': [stamp] * len(section_meta)}), 'section')
+915162	    w = list(zip(*words)) if words else [[]] * 7
+915163	    put('words', pa.table({'word': w[0], 'kind': w[1], 'repo': w[2], 'path': w[3], 'line': w[4], 'section': w[5],
+915164	                           'block': w[6]}), 'lower(word), repo, path, line')
+915168	    ap.add_argument('--src', required=True, help='folder with one clone per public repository')
+915170	    ap.add_argument('--base', default='https://ventusltd.github.io/cosmic/explore-code/')
+915171	    ap.add_argument('--min', type=int, default=350)
+915172	    ap.add_argument('--max', type=int, default=700)
+915173	    ap.add_argument('--kuiper-tools', default='', help='kuiper-belt/tools, for the non-public digest check')
+915174	    ap.add_argument('--essays', default=os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'essays'),
+915175	                    help='Tier 1 human essays folder (default: essays/ in this repository)')
+915177	    build(a.src, a.out, a.base.rstrip('/') + '/', a.min, a.max, a.kuiper_tools, a.essays)
+915180	"""Tests for tools/explore/build.py (unittest, no network).
+915181	Builds two tiny git repositories (remotes https://github.com/Ventusltd/<name>) and an essays folder in a
+915182	temporary directory, runs build() into a temporary output folder and checks titles, README context,
+915183	essays, licences, synopses, build_graph.json against GRAPH-CONTRACT.md, sitemaps, JSON-LD and links.
+915184	Also a link checker for a real build:  python tools/explore/test_build.py --check-links /tmp/site/explore-code
+915186	import html.parser
+915191	import build  # noqa: E402
+915192	MIT = """MIT License
+915193	Copyright (c) 2026 Ventus Ltd
+915194	Permission is hereby granted, free of charge, to any person obtaining a copy of this software...
+915195	ALPHA = {
+915196	    'LICENSE': MIT,
+915197	    'README.md': '# Alpha\n\n[![ci](https://img.shields.io/x.svg)](https://example.org)\n\n'
+915198	                 'Alpha maps the 132kV overhead line network for grid engineers and planners.\n\n## More\n\n- a\n- b\n',
+915199	    '132kV/README.md': '# 132kV\n\nThis folder holds the coordinates of the 132kV overhead lines used by route checks.\n',
+915200	    '132kV/ohl_coordinates.py': 'def coords_of(line):\n    return [(p[0], p[1]) for p in line]\n',
+915201	    '132kV/route_check.py': ('from ohl_coordinates import coords_of\n\n\ndef check(line):\n    return len(coords_of(line))\n\n\n'
+915202	                             'if __name__ == "__main__":\n    print(check([]))\n'),
+915203	    'map/index.html': ('<!doctype html><html><head><title>OHL map</title><script src="app.js"></script></head>'
+915204	                       '<body><h1>132kV network map</h1><div id="map"></div></body></html>\n'),
+915205	    'map/app.js': ("const map = new maplibregl.Map({container: 'map'});\n"
+915206	                   "fetch('data/132kv_ohl.geojson').then(r => r.json());\n"
+915207	                   "fetch('https://ukpowernetworks.opendatasoft.com/api/records/1.0/search/?dataset=x');\n"
+915208	                   "map.addLayer({id: 'a_roads', type: 'line', source: 'roads'});\n"
+915209	                   "document.getElementById('map').innerHTML = '';\n"
+915210	                   "function drawLines() { return 1; }\n"),
+915211	    'employers_requirments_large_scale_solar/print/index.html': '<!doctype html><html><body><p>x</p></body></html>\n',
+915212	    'apps/substation-finder/Si/202609060537-substation-intelligence.js': (
+915213	        'function dockLayers(a) {\n  return a;\n}\nfunction restoreLayers(b) {\n  return b;\n}\n'),
+915214	    'orphan.js': 'function lonelyHelper(x) {\n  return x * 2;\n}\n',
+915215	    '.github/workflows/ci.yml': 'name: CI\non: push\njobs:\n  t:\n    runs-on: ubuntu-latest\n    steps:\n      - run: echo ok\n',
+915216	    'tests/test_alpha.py': 'def test_one():\n    assert 1 + 1 == 2\n',
+915217	BETA = {
+915218	    'README.md': '# Beta\n\nBeta keeps a small list of substations for testing the explorer build.\n',
+915219	    'lib/util.js': "export function addOne(x) {\n  return x + 1;\n}\n",
+915220	    'main.js': "import { addOne } from './lib/util.js';\nconsole.log(addOne(1));\n",
+915221	ESSAY = '---\ntitle: Why the 132kV lines matter\n---\n# Heading in essay\n\nPeople wrote this about **132kV** lines.\n\n- one\n- two\n'
+915223	    with open(path, encoding='utf-8') as fh:
+915225	def make_repo(root, name, files):
+915226	    d = os.path.join(root, name)
+915227	    for p, text in files.items():
+915228	        full = os.path.join(d, p)
+915229	        os.makedirs(os.path.dirname(full), exist_ok=True)
+915230	        with open(full, 'w') as fh:
+915232	    run = lambda *a: subprocess.run(['git', '-C', d] + list(a), check=True, capture_output=True)
+915233	    run('init', '-q')
+915234	    run('config', 'user.email', 't@example.org')
+915235	    run('config', 'user.name', 'T')
+915236	    run('add', '-A')
+915237	    run('commit', '-qm', 'init')
+915238	    run('remote', 'add', 'origin', 'https://github.com/Ventusltd/%s' % name)
+915239	class Links(html.parser.HTMLParser):
+915242	        self.links, self.ids, self.ld = [], set(), []
+915243	        self._ld = False
+915245	        a = dict(attrs)
+915246	        for k in ('href', 'src'):
+915247	            if a.get(k):
+915248	                self.links.append(a[k])
+915249	        for k in ('id', 'name'):
+915250	            if a.get(k) and tag != 'meta':
+915251	                self.ids.add(a[k])
+915252	        self._ld = tag == 'script' and a.get('type') == 'application/ld+json'
+915254	        if self._ld:
+915255	            self.ld.append(data)
+915257	def parse(path):
+915258	    p = Links()
+915259	        p.feed(fh.read())
+915261	def check_links(root, anchors=True):
+915262	    """Every relative href/src in every .html under root resolves to a file (and its #anchor, if anchors)."""
+915263	    bad, pages, n = [], {}, 0
+915264	    for dp, dn, fn in os.walk(root):
+915267	                pages[os.path.join(dp, f)] = None
+915269	    def ids(path):
+915270	        if path not in cache:
+915271	            cache[path] = parse(path).ids
+915272	        return cache[path]
+915273	    for page in pages:
+915274	        for link in parse(page).links:
+915275	            if re.match(r'^[a-z][a-z0-9+.-]*:', link, re.I) or link.startswith('//') or '${' in link:
+915277	            u = urllib.parse.urlsplit(link)
+915278	            target = os.path.normpath(os.path.join(os.path.dirname(page), urllib.parse.unquote(u.path))) if u.path else page
+915279	            if not os.path.exists(target):
+915280	                bad.append((page, link))
+915281	            elif anchors and u.fragment and target.endswith('.html') and u.fragment not in ids(target):
+915282	    return n, bad
+915283	class BuildTest(unittest.TestCase):
+915286	        cls.tmp = tempfile.TemporaryDirectory()
+915287	        t = cls.tmp.name
+915288	        src = os.path.join(t, 'src')
+915289	        make_repo(src, 'alpha', ALPHA)
+915290	        make_repo(src, 'beta', BETA)
+915291	        es = os.path.join(t, 'essays', 'alpha')
+915292	        os.makedirs(es)
+915293	        with open(os.path.join(es, '132kV.md'), 'w') as fh:
+915294	            fh.write(ESSAY)
+915295	        with open(os.path.join(t, 'essays', 'README.md'), 'w') as fh:
+915296	            fh.write('# format notes, not an essay\n')
+915297	        cls.out = os.path.join(t, 'out', 'explore-code')
+915298	        err = io.StringIO()
+915299	        with contextlib.redirect_stderr(err), contextlib.redirect_stdout(io.StringIO()):
+915300	            cls.stats = build.build(src, cls.out, 'https://example.org/explore-code/', 10, 40,
+915301	                                    os.path.join(t, 'nowhere'), os.path.join(t, 'essays'))
+915302	        cls.log = err.getvalue()
+915303	        with open(os.path.join(cls.out, 'build_graph.json'), encoding='utf-8') as fh:
+915304	            cls.g = json.load(fh)
+915305	        cls.byp = {(f['repo'], f['path']): f for f in cls.g['files']}
+915307	        cls.tmp.cleanup()
+915308	    def f(self, repo, path):
+915309	        return self.byp[(repo, path)]
+915310	    def section_html(self, repo, path):
+915311	        f = self.f(repo, path)
+915312	        with open(os.path.join(self.out, 's', '%04d.html' % f['section']), encoding='utf-8') as fh:
+915314	    # --- titles and name evidence
+915315	    def test_titles(self):
+915316	        self.assertEqual(self.f('alpha', '132kV/ohl_coordinates.py')['title'], '132kV Overhead Line (OHL) Coordinates')
+915317	        self.assertEqual(self.f('alpha', 'employers_requirments_large_scale_solar/print/index.html')['title'],
+915318	                         "Employers' Requirements, Large-Scale Solar — Print Page")
+915319	        si = self.f('alpha', 'apps/substation-finder/Si/202609060537-substation-intelligence.js')
+915320	        self.assertEqual(si['title'], 'Substation Intelligence')
+915321	        self.assertIn('version 2026-09-06 05:37', self.section_html('alpha', si['path']))
+915322	        self.assertEqual(build.title_of('x', 'cables/202609051921-cable_sizing.py'), 'Cable Sizing')
+915323	        page = self.section_html('alpha', '132kV/ohl_coordinates.py')
+915324	        self.assertRegex(page, r'<h2>132kV Overhead Line \(OHL\) Coordinates</h2>')
+915325	    def test_kind_and_name_words(self):
+915326	        self.assertEqual(self.f('alpha', 'map/index.html')['kind'], 'page')
+915327	        self.assertEqual(self.f('alpha', 'tests/test_alpha.py')['kind'], 'test')
+915328	        self.assertEqual(self.f('alpha', '.github/workflows/ci.yml')['kind'], 'workflow')
+915329	        self.assertEqual(self.f('alpha', '132kV/route_check.py')['kind'], 'Python CLI')
+915330	        self.assertIn('requirements', self.f('alpha', 'employers_requirments_large_scale_solar/print/index.html')['name_words'])
+915331	    def test_achieves_from_name(self):
+915332	        self.assertTrue(si['achieves'].startswith('Script for Substation Intelligence: defines dockLayers, restoreLayers'), si['achieves'])
+915333	        self.assertEqual(si['achieves_provenance'], 'name')
+915334	        self.assertNotIn('Not stated in the file', self.section_html('alpha', si['path']))
+915335	    def test_achieves_from_readme(self):
+915336	        f = self.f('alpha', '132kV/ohl_coordinates.py')
+915337	        self.assertEqual(f['achieves_provenance'], 'readme')
+915338	        self.assertIn('coordinates of the 132kV overhead lines', f['achieves'])
+915339	    # --- context tiers
+915340	    def test_readme_context(self):
+915341	        f = self.f('beta', 'main.js')
+915342	        self.assertEqual(f['essay_status'], 'readme_derived')
+915343	        self.assertIn('small list of substations', f['context'])
+915344	        page = self.section_html('beta', 'main.js')
+915345	        self.assertIn('Environment and domain context', page)
+915346	        self.assertEqual(page.count('Beta keeps a small list'), 1)  # once per folder README per page
+915347	        self.assertEqual(self.g['repos'][0]['readme_summary'][:5], 'Alpha')
+915348	        self.assertNotIn('shields', self.g['repos'][0]['readme_summary'])
+915349	    def test_essay_promoted(self):
+915350	        f = self.f('alpha', '132kV/route_check.py')
+915351	        self.assertEqual(f['essay_status'], 'human')
+915352	        page = self.section_html('alpha', f['path'])
+915353	        self.assertIn('Written by people', page)
+915354	        self.assertIn('People wrote this about <strong>132kV</strong> lines.', page)
+915355	        self.assertLess(page.index('Written by people'), page.index('In this section'))
+915356	        self.assertEqual(self.f('alpha', 'orphan.js')['essay_status'], 'readme_derived')
+915357	    # --- licences
+915358	    def test_licences(self):
+915359	        lic = {r['repo']: r for r in self.g['repos']}
+915360	        self.assertEqual(lic['alpha']['license'], 'MIT')
+915361	        self.assertEqual(lic['alpha']['license_file'], 'LICENSE')
+915362	        self.assertEqual(lic['beta']['license'], 'none found')
+915363	        self.assertIsNone(lic['beta']['license_file'])
+915364	        self.assertIn('WARNING: beta: no LICENSE', self.log)
+915365	        self.assertNotIn('WARNING: alpha', self.log)
+915366	        self.assertEqual(build.license_of('GNU AFFERO GENERAL PUBLIC LICENSE\n Version 3'), 'AGPL-3.0')
+915367	        self.assertEqual(build.license_of('CERN Open Hardware Licence'), 'other (see LICENSE)')
+915368	        with open(os.path.join(self.out, 'repos', 'beta.html')) as fh:
+915369	            self.assertIn('none found', fh.read())
+915370	    # --- synopsis
+915371	    def test_synopsis(self):
+915372	        s = self.f('alpha', 'map/app.js')['synopsis']
+915373	        for want in ('maps', '132kV overhead lines', 'A roads', 'UK Power Networks open data', 'Part of Alpha'):
+915374	            self.assertIn(want, s)
+915375	        self.assertTrue(self.f('alpha', '132kV/route_check.py')['synopsis'].startswith('Python tool for 132kV Route Check'))
+915376	        self.assertTrue(self.f('alpha', 'map/index.html')['synopsis'].startswith('Page for'))
+915377	        self.assertIn('<p class="syn">%s' % self.f('alpha', 'map/app.js')['synopsis'][:20],
+915378	                      self.section_html('alpha', 'map/app.js'))
+915379	    # --- graph contract
+915380	    def test_graph_contract(self):
+915381	        g = self.g
+915382	        self.assertEqual(g['schema'], 'explore-build-graph-v1')
+915383	        for k in ('cut', 'base', 'topics', 'repos', 'sections', 'files', 'roles'):
+915384	            self.assertIn(k, g)
+915385	        self.assertEqual([r['id'] for r in g['roles']], [k for k, t, c in build.ROLES])
+915386	        self.assertEqual(g['roles'][0]['colour'], '#00ffff')
+915387	        for r in g['repos']:
+915388	            self.assertRegex(r['commit'], r'^[0-9a-f]{40}$')
+915389	            self.assertIsInstance(r['citation'], bool)
+915390	        for s in g['sections']:
+915391	            self.assertTrue(os.path.exists(os.path.join(self.out, s['url'])))
+915392	            self.assertIsInstance(s['title'], str)
+915393	        types = {'id': int, 'repo': str, 'path': str, 'folder_hierarchy': list, 'lang': str, 'lines': int, 'section': int,
+915394	                 'block': int, 'title': str, 'achieves': str, 'why': str, 'context': str, 'essay_status': str, 'stage': str,
+915395	                 'imports': list, 'imports_external': list, 'dependents': list, 'defines': list, 'pure': bool,
+915396	                 'role': str, 'pattern': str, 'entry': bool, 'reachable': bool, 'synopsis': str, 'kind': str,
+915397	                 'name_words': list}
+915398	        n = len(g['files'])
+915399	        for i, f in enumerate(g['files']):
+915400	            self.assertEqual(f['id'], i)
+915401	            for k, t in types.items():
+915402	                self.assertIsInstance(f[k], t, k)
+915403	            self.assertIn(f['stage'], ('ingest', 'transform', 'output', 'unknown'))
+915404	            self.assertIn(f['essay_status'], ('human', 'readme_derived', 'auto'))
+915405	            self.assertIn(f['role'], [r['id'] for r in g['roles']])
+915406	            self.assertLessEqual(len(f['defines']), 30)
+915407	            for j in f['imports']:
+915408	                self.assertTrue(0 <= j < n)
+915409	                self.assertIn(i, g['files'][j]['dependents'])
+915410	            for j in f['dependents']:
+915411	                self.assertIn(i, g['files'][j]['imports'])
+915412	                self.assertTrue(f['reachable'])
+915413	    def test_function_signals(self):
+915414	        app, idx = self.f('alpha', 'map/app.js'), self.f('alpha', 'map/index.html')
+915415	        self.assertIn(idx['id'], app['dependents'])
+915416	        self.assertFalse(app['pure'])
+915417	        self.assertEqual(app['stage'], 'output')
+915418	        self.assertTrue(app['reachable'])
+915419	        self.assertTrue(self.f('alpha', '132kV/route_check.py')['entry'])
+915420	        coords = self.f('alpha', '132kV/ohl_coordinates.py')
+915421	        self.assertTrue(coords['pure'])
+915422	        self.assertEqual(coords['stage'], 'transform')
+915423	        self.assertTrue(coords['reachable'])
+915424	        self.assertIn('Used by 1 file', coords['why'])
+915425	        orphan = self.f('alpha', 'orphan.js')
+915426	        self.assertFalse(orphan['entry'])
+915427	        self.assertFalse(orphan['reachable'])
+915428	        self.assertIn('Not reached from any entry point (candidate for review)', self.section_html('alpha', 'orphan.js'))
+915429	        self.assertEqual(self.f('alpha', 'tests/test_alpha.py')['role'], 'test')
+915430	        self.assertEqual(self.f('alpha', '.github/workflows/ci.yml')['role'], 'automation')
+915431	        self.assertEqual(self.f('alpha', 'map/index.html')['role'], 'render')
+915432	        self.assertIn('section.file', read(os.path.join(self.out, 'explore.css')))
+915433	        self.assertIn('class="file r-', self.section_html('alpha', 'orphan.js'))
+915434	    def test_reachability_reported(self):
+915435	        with open(os.path.join(self.out, 'llms.txt')) as fh:
+915436	            llms = fh.read()
+915437	        self.assertTrue(llms.startswith('# GlobalGrid2050 Explore Code\n\nAttribution: Ventus Ltd — GlobalGrid2050.'))
+915438	        self.assertIn('Reachability:', llms)
+915439	        self.assertIn('- alpha: MIT', llms)
+915440	        with open(os.path.join(self.out, 'index.html')) as fh:
+915441	            idx = fh.read()
+915442	        for want in ('Colours: what each file does', 'About this estate', 'Licences', 'All repositories A–Z',
+915443	                     'Supporting data, simulation and R&amp;D', 'Reachability:', '<details>'):
+915444	            self.assertIn(want, idx)
+915445	        self.assertLess(idx.index('Start with a topic'), idx.index('Supporting data'))
+915446	        self.assertLess(idx.index('Supporting data'), idx.index('All repositories A–Z'))
+915447	    # --- SEO
+915448	    def test_sitemaps_and_seo(self):
+915449	        for n in ('sitemap.xml', 'sitemap-essays.xml', 'sitemap-code.xml', 'robots-sitemaps.txt'):
+915450	            self.assertTrue(os.path.exists(os.path.join(self.out, n)), n)
+915451	        with open(os.path.join(self.out, 'sitemap.xml')) as fh:
+915452	            sm = fh.read()
+915453	        self.assertIn('<sitemapindex', sm)
+915454	        self.assertIn('https://example.org/explore-code/sitemap-code.xml', sm)
+915455	        with open(os.path.join(self.out, 'sitemap-code.xml')) as fh:
+915456	            self.assertIn('/s/0001.html', fh.read())
+915457	        with open(os.path.join(self.out, 'robots-sitemaps.txt')) as fh:
+915458	            self.assertIn('Sitemap: https://example.org/explore-code/sitemap.xml', fh.read())
+915459	        titles, lds = [], 0
+915460	        for dp, dn, fn in os.walk(self.out):
+915461	            for name in fn:
+915462	                if not name.endswith('.html'):
+915463	                path = os.path.join(dp, name)
+915464	                text = read(path)
+915465	                titles.append(re.search(r'<title>(.*?)</title>', text).group(1))
+915466	                self.assertIn('<meta name="author" content="Ventus Ltd — GlobalGrid2050">', text)
+915467	                self.assertIn('<link rel="canonical" href="https://example.org/explore-code/', text)
+915468	                self.assertIn('Part of:', text)
+915469	                for block in parse(path).ld:
+915470	                    d = json.loads(block)
+915471	                    lds += 1
+915472	                    if d.get('@type') == 'SoftwareSourceCode':
+915473	                        self.assertEqual(d['author']['name'], 'Ventus Ltd')
+915474	                        self.assertTrue(d['codeRepository'].startswith('https://github.com/Ventusltd/'))
+915475	                if '/s/' in path:
+915476	                    self.assertIn('SoftwareSourceCode', text)
+915477	        self.assertEqual(len(titles), len(set(titles)), 'page titles must be unique')
+915478	        self.assertGreater(lds, 1)
+915479	        alpha = [s for s in self.g['sections'] if 'alpha' in s['repos']][0]
+915480	        text = read(os.path.join(self.out, alpha['url']))
+915481	        d = json.loads(parse(os.path.join(self.out, alpha['url'])).ld[0])
+915482	        self.assertTrue(d['license'].startswith('https://github.com/Ventusltd/alpha/blob/'))
+915483	        self.assertIn('href="../repos/alpha.html"', text)
+915484	        self.assertIn('href="../topics/', text)
+915485	    def test_links_resolve(self):
+915486	        n, bad = check_links(self.out)
+915487	        self.assertGreater(n, 50)
+915488	        # visual/ is written by visualise.py beside the pages in the real build, not by build().
+915489	        self.assertEqual([b for b in bad if not b[1].startswith('visual/')], [])
+915490	    def test_markdown_and_readme_helpers(self):
+915491	        self.assertEqual(build.readme_summary('# T\n\n[![b](x)](y)\n\n- link\n- list\n\nA real paragraph about **cables** and '
+915492	                                              '[conductors](http://x) here.\n'),
+915493	                         'A real paragraph about cables and conductors here.')
+915494	        h = build.md_html('# H\n\nText with `code` and [link](https://x.org).\n\n1. a\n2. b\n\n```\n<x>\n```\n')
+915495	        self.assertIn('<h2>H</h2>', h)
+915496	        self.assertIn('<code>code</code>', h)
+915497	        self.assertIn('<a href="https://x.org">link</a>', h)
+915498	        self.assertIn('<ol><li>a</li><li>b</li></ol>', h)
+915499	        self.assertIn('&lt;x&gt;', h)
+915500	        self.assertNotIn('<a href="javascript', build.md_html('[x](javascript:alert(1))'))
+915501	    if len(sys.argv) == 3 and sys.argv[1] == '--check-links':
+915502	        n, bad = check_links(sys.argv[2])
+915503	        print('%d internal links checked, %d broken' % (n, len(bad)))
+915504	        for b in bad[:30]:
+915505	            print('BROKEN', *b)
+915506	        sys.exit(1 if bad else 0)
+915508	"""Tests for tools/explore/visualise.py (unittest, no network).
+915509	    python -m unittest tools/explore/test_visualise.py
+915514	import visualise  # noqa: E402
+915515	CONTRACT_PALETTE = {
+915516	    'geodesy': '#00ffff', 'electrical': '#ffae00', 'energy-data': '#ffff00', 'ingest': '#66ccff',
+915517	    'transform': '#00ff88', 'render': '#ff6666', 'interaction': '#ffd24a', 'storage': '#86e1d1',
+915518	    'test': '#aef7d1', 'automation': '#8d95a3', 'docs-config': '#a6adbb', 'other': '#4c5a65',
+915519	def tiny_graph(with_roles=True):
+915520	    stages = ['ingest', 'transform', 'output', 'unknown', 'transform', 'output', 'ingest', 'transform']
+915521	    roles = ['ingest', 'geodesy', 'render', 'other', 'electrical', 'render', 'storage', 'transform']
+915523	    for i in range(8):
+915524	        repo = 'alpha' if i < 5 else 'beta-repo'
+915525	        files.append({
+915526	            'id': i, 'repo': repo, 'path': ('src/' if i % 2 else 'lib/deep/') + 'file%d.js' % i,
+915527	            'folder_hierarchy': [repo, 'src'], 'lang': 'JavaScript', 'lines': 10 + 37 * i,
+915528	            'section': 1 + i // 3, 'block': 1 + i % 3, 'title': 'File %d <b>' % i,
+915529	            'achieves': 'Does thing %d' % i, 'why': 'Used by %d' % ((i + 1) % 8), 'context': '',
+915530	            'essay_status': 'auto', 'stage': stages[i], 'imports': [(i + 1) % 8] if i < 7 else [99, 7],
+915531	            'imports_external': ['numpy'], 'dependents': [(i - 1) % 8], 'defines': ['fn%d' % i, 'Shared'],
+915532	            'pure': i % 2 == 0, 'role': roles[i], 'pattern': 'distanceKm' if i in (1, 4, 6) else '',
+915533	            'entry': i == 0, 'reachable': i not in (3, 5),
+915535	    g = {
+915536	        'schema': 'explore-build-graph-v1', 'cut': '2026-12-05T00:00:00+00:00',
+915537	        'base': 'https://example.invalid/explore-code/',
+915538	        'topics': [{'id': 'cables', 'title': 'Cables and conductors', 'sections': 2},
+915539	                   {'id': 'maps-gis', 'title': 'Maps', 'sections': 1}],
+915540	        'repos': [{'repo': 'alpha', 'commit': 'a' * 40, 'license': 'MIT', 'license_file': 'LICENSE',
+915541	                   'citation': False, 'readme_summary': ''},
+915542	                  {'repo': 'beta-repo', 'commit': 'b' * 40, 'license': 'none found', 'license_file': None,
+915543	                   'citation': False, 'readme_summary': ''}],
+915544	        'sections': [{'section': s, 'url': 's/%04d.html' % s, 'topic': 'cables', 'repos': ['alpha'], 'lines': 100,
+915545	                      'title': 'S%d' % s} for s in (1, 2, 3)],
+915546	        'files': files,
+915547	        f['topic'] = 'cables' if i < 6 else 'maps-gis'
+915548	    if with_roles:
+915549	        g['roles'] = [{'id': k, 'title': k.title(), 'colour': c} for k, c in CONTRACT_PALETTE.items()]
+915551	class VisualiseTest(unittest.TestCase):
+915553	        self.tmp = tempfile.mkdtemp()
+915554	        self.gpath = os.path.join(self.tmp, 'build_graph.json')
+915555	        with open(self.gpath, 'w') as fh:
+915556	            json.dump(tiny_graph(), fh)
+915559	    def run_vis(self, out, graph=None):
+915560	        visualise.main(['--graph', graph or self.gpath, '--out', out])
+915561	        with open(os.path.join(out, 'graph.json'), encoding='utf-8') as fh:
+915563	        with open(os.path.join(out, 'index.html'), encoding='utf-8') as fh:
+915564	            page = fh.read()
+915565	        return raw, json.loads(raw), page
+915566	    def test_outputs_exist_and_compact(self):
+915567	        out = os.path.join(self.tmp, 'v')
+915568	        raw, v, _ = self.run_vis(out)
+915569	        for name in ('index.html', 'graph.json', 'README.md'):
+915570	            self.assertTrue(os.path.getsize(os.path.join(out, name)) > 0, name)
+915571	        self.assertNotIn('\n', raw)
+915572	        self.assertNotIn(': ', raw.replace('": "', ''))  # no pretty-print separators
+915573	        self.assertEqual(v['schema'], 'explore-visual-v1')
+915574	        self.assertEqual(len(v['n']['r']), 8)
+915575	        for k, col in v['n'].items():
+915576	            self.assertEqual(len(col), 8, k)
+915577	    def test_coordinates_finite_and_in_bounds(self):
+915578	        _, v, _ = self.run_vis(os.path.join(self.tmp, 'v'))
+915579	        n = v['n']
+915580	        for xs, ys, box in (('px', 'py', v['pipe']), ('mx', 'my', v['map'])):
+915581	            for x, y in zip(n[xs], n[ys]):
+915582	                self.assertTrue(math.isfinite(x) and math.isfinite(y))
+915583	                self.assertTrue(0 <= x <= box['W'] and 0 <= y <= box['H'], (xs, x, y, box['W'], box['H']))
+915584	    def test_stage_columns_respected(self):
+915585	        cols = v['pipe']['cols']
+915586	        stages = [s[0] for s in v['stages']]
+915587	        self.assertEqual(stages, ['ingest', 'transform', 'output', 'unknown'])
+915588	        for i, s in enumerate(v['n']['s']):
+915589	            x0, x1 = cols[s][0], cols[s][1]
+915590	            self.assertTrue(x0 <= v['n']['px'][i] <= x1, (i, s))
+915591	        self.assertEqual([c[3] for c in cols], [2, 3, 2, 1])
+915592	        for a, b in zip(cols, cols[1:]):
+915593	            self.assertLess(a[1], b[0])
+915594	    def test_edges_resolved_and_bad_ids_dropped(self):
+915595	        e = v['e']
+915596	        pairs = list(zip(e[::2], e[1::2]))
+915597	        self.assertIn((0, 1), pairs)
+915598	        self.assertTrue(all(0 <= a < 8 and 0 <= b < 8 and a != b for a, b in pairs))
+915599	        self.assertEqual(pairs, sorted(set(pairs)))
+915601	        a, b = os.path.join(self.tmp, 'a'), os.path.join(self.tmp, 'b')
+915602	        self.run_vis(a)
+915603	        self.run_vis(b)
+915604	            with open(os.path.join(a, name), 'rb') as f1, open(os.path.join(b, name), 'rb') as f2:
+915605	                self.assertEqual(f1.read(), f2.read(), name)
+915606	    def test_html_noscript_links_title_author_hosts(self):
+915607	        _, _, page = self.run_vis(os.path.join(self.tmp, 'v'))
+915608	        self.assertIn('<title>Explore Code visualiser — GlobalGrid2050</title>', page)
+915609	        self.assertIn('<meta name="author" content="Ventus Ltd — GlobalGrid2050">', page)
+915610	        self.assertIn('<noscript>', page)
+915611	        self.assertIn('href="../repos/beta-repo.html"', page)
+915612	        self.assertIn('href="../topics/cables.html"', page)
+915613	        self.assertIn('href="../topics/maps-gis.html"', page)
+915614	        hosts = set(re.findall(r'(?:https?:)?//([a-z0-9.-]+\.[a-z]{2,})', page, re.I))
+915615	        self.assertTrue(hosts <= {'cdn.jsdelivr.net'}, hosts)
+915616	        self.assertNotIn('File 3 <b>', page)
+915617	    def test_colour_modes_and_legend(self):
+915618	        _, v, page = self.run_vis(os.path.join(self.tmp, 'v'))
+915619	        for m in ('role', 'topic', 'stage', 'pattern'):
+915620	            self.assertIn('<option value="%s">' % m, page)
+915621	        self.assertLess(page.index('<option value="role">'), page.index('<option value="topic">'))  # default
+915622	        self.assertEqual({r[0]: r[2] for r in v['roles']}, CONTRACT_PALETTE)
+915623	        self.assertIn('id="legend"', page)
+915624	        for colour in CONTRACT_PALETTE.values():
+915625	            self.assertIn('background:%s' % colour, page)  # static legend, also the filter targets
+915626	        roles = [v['roles'][o][0] for o in v['n']['o']]
+915627	        self.assertEqual(roles[:3], ['ingest', 'geodesy', 'render'])
+915628	        self.assertTrue(all(len(t) == 4 and re.match(r'#[0-9a-f]{6}$', t[3]) for t in v['topics']))
+915629	        self.assertTrue(all(re.match(r'#[0-9a-f]{6}$', s[2]) for s in v['stages']))
+915630	        # pattern: shared key gets one stable colour; unique files point at -1 (grey)
+915631	        self.assertEqual(v['pats'], [['distanceKm', visualise.pattern_colour('distanceKm'), 3]])
+915632	        self.assertEqual([i for i, p in enumerate(v['n']['p']) if p == 0], [1, 4, 6])
+915633	        self.assertEqual(v['n']['p'].count(-1), 5)
+915634	        self.assertEqual(visualise.pattern_colour('distanceKm'), visualise.pattern_colour('distanceKm'))
+915635	        self.assertNotEqual(visualise.pattern_colour('distanceKm'), visualise.pattern_colour('haversine'))
+915636	        for k in ('a', 'b', 'renderMap', 'index.html', 'x' * 40):  # every pattern hue is bright on black
+915637	            c = visualise.pattern_colour(k)
+915638	            r, g, b = (int(c[i:i + 2], 16) / 255 for i in (1, 3, 5))
+915639	            self.assertGreaterEqual(0.2126 * r + 0.7152 * g + 0.0722 * b, 0.42, c)
+915640	        # reachability tri-state: 1 true, 0 false, 2 unknown
+915641	        self.assertEqual(v['n']['en'][0], 1)
+915642	        self.assertEqual([i for i, r in enumerate(v['n']['re']) if r == 0], [3, 5])
+915643	        self.assertIn('candidates for review', page)
+915644	        self.assertNotRegex(page.lower(), r'>[^<]*\bdead\b')
+915645	    def test_fallback_palette_when_roles_absent(self):
+915646	        g = tiny_graph(with_roles=False)
+915647	        g['files'][2]['role'] = 'no-such-role'
+915648	        p = os.path.join(self.tmp, 'g2.json')
+915649	        with open(p, 'w') as fh:
+915650	            json.dump(g, fh)
+915651	        _, v, _ = self.run_vis(os.path.join(self.tmp, 'v2'), p)
+915652	        self.assertEqual(v['roles'][v['n']['o'][2]][0], 'other')
+915653	    def test_script_passes_node_check(self):
+915654	        node = shutil.which('node')
+915655	        if not node:
+915656	            self.skipTest('node not installed')
+915657	        scripts = re.findall(r'<script>(.*?)</script>', page, re.S)
+915658	        self.assertEqual(len(scripts), 1)
+915659	        js = os.path.join(self.tmp, 'app.js')
+915660	        with open(js, 'w', encoding='utf-8') as fh:
+915661	            fh.write(scripts[0])
+915662	        r = subprocess.run([node, '--check', js], capture_output=True, text=True)
+915663	        self.assertEqual(r.returncode, 0, r.stderr)
+915664	    def test_pack_siblings_no_overlap(self):
+915665	        circles = [[0.0, 0.0, float(r), i] for i, r in enumerate([30, 20, 20, 12, 9, 9, 5, 4, 3, 3, 2, 1])]
+915666	        R = visualise.pack_siblings(circles)
+915667	        for i, a in enumerate(circles):
+915668	            self.assertLessEqual(math.hypot(a[0], a[1]) + a[2], R + 1e-6)
+915669	            for b in circles[i + 1:]:
+915670	                self.assertGreaterEqual(math.hypot(a[0] - b[0], a[1] - b[1]), a[2] + b[2] - 1e-3)
+915671	    def test_approx_role(self):
+915672	        self.assertEqual(visualise.approx_role('tests/test_cable.py', ''), 'test')
+915673	        self.assertEqual(visualise.approx_role('.github/workflows/ci.yml', ''), 'automation')
+915674	        self.assertEqual(visualise.approx_role('src/haversine.js', ''), 'geodesy')
+915675	        self.assertEqual(visualise.approx_role('src/cable_derating.py', ''), 'electrical')
+915676	        self.assertEqual(visualise.approx_role('app/style.css', ''), 'render')
+915677	        self.assertEqual(visualise.approx_role('package.json', ''), 'docs-config')
+915678	        self.assertEqual(visualise.approx_role('x/qq.js', ''), 'other')
+915679	    def test_parquet_adapter(self):
+915681	            import pyarrow as pa
+915682	            import pyarrow.parquet as pq
+915684	            self.skipTest('pyarrow not installed')
+915685	        data = os.path.join(self.tmp, 'site', 'data')
+915686	        os.makedirs(data)
+915687	        os.makedirs(os.path.join(self.tmp, 'site', 's'))
+915688	        rows = [(1, 1, 'r1', 'src/a.js', 1, 100, 'cables', 'Load cable data.'),
+915689	                (1, 2, 'r1', 'src/b.js', 1, 50, 'cables', ''),
+915690	                (2, 1, 'r1', 'src/b.js', 51, 80, 'cables', ''),
+915691	                (2, 2, 'r2', 'tests/test_x.py', 1, 20, 'automation', '')]
+915692	        cols = list(zip(*rows))
+915693	        pq.write_table(pa.table({'section': list(cols[0]), 'block': list(cols[1]), 'repo': list(cols[2]),
+915694	                                 'commit_sha': ['c' * 40] * 4, 'path': list(cols[3]), 'blob_sha': ['d' * 40] * 4,
+915695	                                 'line_from': list(cols[4]), 'line_to': list(cols[5]), 'topic': list(cols[6]),
+915696	                                 'capability': list(cols[7])}), os.path.join(data, 'files.parquet'))
+915697	        pq.write_table(pa.table({'section': [1, 2], 'topic': ['cables', 'automation'], 'lines': [150, 50],
+915698	                                 'repos': [['r1'], ['r1', 'r2']], 'summary': ['s1', 's2'],
+915699	                                 'cut': ['2026-12-05T00:00:00+00:00'] * 2}), os.path.join(data, 'sections.parquet'))
+915700	        with open(os.path.join(self.tmp, 'site', 's', '0001.html'), 'w') as fh:
+915701	            fh.write('<section id="f1"><dl class="v"><dt>Uses</dt><dd><a href="../s/0001.html#f2">r1 / src/b.js</a>'
+915702	                     '</dd></dl></section>')
+915703	        g = visualise.graph_from_parquet(data)
+915704	        self.assertEqual([(f['repo'], f['path'], f['lines']) for f in g['files']],
+915705	                         [('r1', 'src/a.js', 100), ('r1', 'src/b.js', 80), ('r2', 'tests/test_x.py', 20)])
+915706	        self.assertEqual(g['files'][0]['imports'], [1])
+915707	        self.assertEqual(g['files'][1]['dependents'], [0])
+915708	        self.assertEqual(g['files'][2]['role'], 'test')
+915709	        self.assertTrue(all(f['stage'] == 'unknown' and f['entry'] is None and f['reachable'] is None
+915710	                            for f in g['files']))
+915711	        out = os.path.join(self.tmp, 'pv')
+915712	        visualise.main(['--from-parquet', data, '--out', out])
+915713	        self.assertTrue(os.path.isfile(os.path.join(out, 'index.html')))
+915714	/* Explore Code visualiser. Vanilla canvas; reads graph.json (coordinates precomputed by visualise.py). */
+915717	  document.documentElement.className += ' js';
+915718	  var $ = function (id) { return document.getElementById(id); };
+915719	  var cv = $('cv'), ctx = cv.getContext('2d'), stageEl = $('stage'), tip = $('tip'), info = $('info');
+915720	  var flowEl = $('flow'), legend = $('legend'), q = $('q'), sug = $('sug');
+915721	  var D = null, N = 0, P = null, uses = [], usedBy = [], gridIx = {}, dpr = 1, W = 0, H = 0;
+915722	  var V = { view: 'pipeline', colour: 'role', topic: -1, repo: -1, sel: -1, hov: -1, edges: false,
+915723	            reach: false, only: false, hidden: {}, q: '', cell: null };
+915724	  var cams = {}, matchSet = null, dirty = false, lower = null, sugItems = [], sugOn = 0;
+915725	  var MODES = ['role', 'topic', 'stage', 'pattern'];
+915726	  var SEL = '#0066ff', ACC = '#00ffff', LINE = '#2f343d', PANEL = '#0b0e14', DIM = '#161a20';
+915727	  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
+915728	  function path(i) { var d = D.dirs[P.d[i]]; return d ? d + '/' + P.b[i] : P.b[i]; }
+915729	  function title(i) { return P.ti[i] || human(P.b[i]); }
+915730	  function human(b) {
+915731	    var s = b.replace(/\.[^.]+$/, '').replace(/([a-z0-9])([A-Z])/g, '$1 $2').replace(/[_-]+/g, ' ').trim();
+915732	    return s ? s.charAt(0).toUpperCase() + s.slice(1) : b;
+915734	  function repoName(i) { return D.repos[P.r[i]][0]; }
+915735	  function secUrl(i) {
+915736	    var s = String(P.sec[i]); while (s.length < D.sw) s = '0' + s;
+915737	    return '../s/' + s + '.html#f' + P.blk[i];
+915738	  // ------------------------------------------------------------ colour
+915739	  function cat(i, mode) {
+915740	    mode = mode || V.colour;
+915741	    if (mode === 'role') return P.o[i];
+915742	    if (mode === 'topic') return P.t[i];
+915743	    if (mode === 'stage') return P.s[i];
+915744	    return P.p[i];
+915745	  function catColour(c, mode) {
+915746	    if (mode === 'role') return D.roles[c][2];
+915747	    if (mode === 'topic') return D.topics[c][3];
+915748	    if (mode === 'stage') return D.stages[c][2];
+915749	    return c >= 0 ? D.pats[c][1] : D.grey;
+915750	  function catTitle(c, mode) {
+915751	    if (mode === 'role') return D.roles[c][1];
+915752	    if (mode === 'topic') return D.topics[c][1];
+915753	    if (mode === 'stage') return D.stages[c][1];
+915754	    return c >= 0 ? D.pats[c][0] : 'unique (no shared pattern)';
+915755	  function colour(i) { return catColour(cat(i)); }
+915756	  function shown(i) { // passes filters
+915757	    if (V.topic >= 0 && P.t[i] !== V.topic) return false;
+915758	    if (V.repo >= 0 && P.r[i] !== V.repo) return false;
+915759	    if (V.hidden[cat(i)]) return false;
+915760	    if (V.only && P.re[i] !== 0) return false;
+915762	  function lit(i) { return shown(i) && (!matchSet || matchSet[i]); }
+915763	  // ------------------------------------------------------------ load
+915765	    fetch('graph.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+915766	      .then(init).catch(function (e) {
+915767	        $('status').textContent = 'Could not load graph.json (' + e.message + '). Serve this folder over http.';
+915768	        document.documentElement.className = document.documentElement.className.replace(' js', '');
+915770	  function init(data) {
+915771	    D = data; P = D.n; N = P.r.length;
+915772	    for (var i = 0; i < N; i++) { uses.push([]); usedBy.push([]); }
+915773	    for (var k = 0; k < D.e.length; k += 2) { uses[D.e[k]].push(D.e[k + 1]); usedBy[D.e[k + 1]].push(D.e[k]); }
+915774	    buildGrid('pipeline', P.px, P.py, 22); buildGrid('map', P.mx, P.my, 10);
+915775	    var ft = $('ftopic'), fr = $('frepo');
+915776	    D.topics.forEach(function (t) { ft.add(new Option(t[1], t[0])); });
+915777	    D.repos.slice().sort(function (a, b) { return a[0].toLowerCase() < b[0].toLowerCase() ? -1 : 1; })
+915778	      .forEach(function (r) { fr.add(new Option(r[0] + ' (' + r[3] + ')', r[0])); });
+915779	    bind(); readHash(); resize(); applyAll(true);
+915780	  function buildGrid(view, xs, ys, cell) {
+915781	    var g = {}, c = cell * 2;
+915783	      var key = Math.floor(xs[i] / c) + ',' + Math.floor(ys[i] / c);
+915784	      (g[key] || (g[key] = [])).push(i);
+915785	    gridIx[view] = { g: g, c: c, xs: xs, ys: ys, r: cell * 0.4 };
+915786	  // ------------------------------------------------------------ camera
+915787	  function cam() { return cams[V.view] || (cams[V.view] = fitCam(V.view)); }
+915788	  function fitCam(view) {
+915789	    var L = view === 'map' ? D.map : D.pipe;
+915790	    var k = view === 'map' ? Math.min(W / L.W, H / L.H) * 0.95 : Math.min(W / L.W, (H * 2.2) / L.H);
+915791	    return { k: k, x: (W - L.W * k) / 2, y: view === 'map' ? (H - L.H * k) / 2 : 6 };
+915792	  function toWorld(sx, sy) { var c = cam(); return [(sx - c.x) / c.k, (sy - c.y) / c.k]; }
+915793	  function zoomAt(sx, sy, f) {
+915794	    var c = cam(), nk = Math.max(0.01, Math.min(40, c.k * f));
+915795	    c.x = sx - (sx - c.x) * nk / c.k; c.y = sy - (sy - c.y) * nk / c.k; c.k = nk; redraw();
+915796	  function centreOn(i, minK) {
+915797	    if (V.view === 'flow' || i < 0) return;
+915798	    var c = cam(), g = gridIx[V.view];
+915799	    if (minK && c.k < minK) c.k = minK;
+915800	    c.x = W * (info.hidden ? 0.5 : 0.4) - g.xs[i] * c.k; c.y = H * 0.45 - g.ys[i] * c.k; redraw();
+915801	  function hit(sx, sy) {
+915802	    if (V.view === 'flow') return -1;
+915803	    var g = gridIx[V.view], w = toWorld(sx, sy), c = cam();
+915804	    var rad = Math.max(g.r * 1.3, 7 / c.k), best = -1, bd = rad * rad;
+915805	    var cx = Math.floor(w[0] / g.c), cy = Math.floor(w[1] / g.c), span = Math.ceil(rad / g.c);
+915806	    for (var a = cx - span; a <= cx + span; a++) for (var b = cy - span; b <= cy + span; b++) {
+915807	      var arr = g.g[a + ',' + b]; if (!arr) continue;
+915808	      for (var j = 0; j < arr.length; j++) {
+915809	        var i = arr[j]; if (!shown(i)) continue;
+915810	        var dx = g.xs[i] - w[0], dy = g.ys[i] - w[1], d = dx * dx + dy * dy;
+915811	        if (d < bd) { bd = d; best = i; }
+915814	  // ------------------------------------------------------------ drawing
+915815	  function redraw() { if (!dirty) { dirty = true; requestAnimationFrame(draw); } }
+915817	    stageEl.style.height = (window.innerHeight - $('bar').offsetHeight) + 'px';
+915818	    dpr = window.devicePixelRatio || 1; W = stageEl.clientWidth; H = stageEl.clientHeight;
+915819	    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); redraw();
+915821	    dirty = false;
+915822	    if (!D || V.view === 'flow') return;
+915823	    var c = cam(), g = gridIx[V.view], xs = g.xs, ys = g.ys;
+915824	    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
+915825	    ctx.save(); ctx.translate(c.x, c.y); ctx.scale(c.k, c.k);
+915826	    if (V.view === 'pipeline') drawPipeFrame(c); else drawMapFrame(c);
+915827	    if (V.edges) drawAllEdges(c);
+915828	    var focus = V.hov >= 0 ? V.hov : V.sel;
+915829	    if (V.colour === 'pattern') { drawPatternLinks(V.sel, c); if (V.hov !== V.sel) drawPatternLinks(V.hov, c); }
+915830	    if (V.sel >= 0) drawNeighbourEdges(V.sel, c);
+915831	    if (V.hov >= 0 && V.hov !== V.sel) drawNeighbourEdges(V.hov, c);
+915832	    // dots, batched by colour, culled to the viewport
+915833	    var x0 = -c.x / c.k, y0 = -c.y / c.k, x1 = x0 + W / c.k, y1 = y0 + H / c.k;
+915834	    var rw = g.r, pad = rw * 3, buckets = {}, dimmed = [], hollow = [], rings = [];
+915835	      var x = xs[i], y = ys[i];
+915836	      if (x < x0 - pad || x > x1 + pad || y < y0 - pad || y > y1 + pad) continue;
+915837	      if (!lit(i)) { if (!V.only || shown(i)) dimmed.push(i); continue; }
+915838	      if (V.reach && P.re[i] === 0) { hollow.push(i); continue; }
+915839	      var col = colour(i); (buckets[col] || (buckets[col] = [])).push(i);
+915840	      if (V.reach && P.en[i] === 1) rings.push(i);
+915841	    var minR = 1.1 / c.k, R = Math.max(rw, minR);
+915842	    var pat = V.colour === 'pattern';
+915843	    dots(dimmed, DIM, R * 0.8);
+915844	    Object.keys(buckets).sort().forEach(function (col) {
+915845	      var arr = buckets[col], r = R;
+915846	      if (pat) r = P.p[arr[0]] >= 0 ? Math.max(rw * 1.35, minR * 1.6) : R * 0.6;
+915847	      if (pat && P.p[arr[0]] >= 0 && c.k * r > 1.5) { ctx.globalAlpha = 0.22; dots(arr, col, r * 2.1); ctx.globalAlpha = 1; }
+915848	      dots(arr, col, r);
+915850	    if (hollow.length) { // unreached: hollow, hatched rings
+915851	      ctx.lineWidth = Math.max(0.8 / c.k, rw * 0.25);
+915852	      for (var h = 0; h < hollow.length; h++) {
+915853	        var j = hollow[h]; ctx.strokeStyle = colour(j); ctx.globalAlpha = 0.75;
+915854	        ctx.beginPath(); ctx.arc(xs[j], ys[j], R * 0.9, 0, 6.2832); ctx.stroke();
+915855	        ctx.beginPath(); ctx.moveTo(xs[j] - R * 0.6, ys[j] + R * 0.6); ctx.lineTo(xs[j] + R * 0.6, ys[j] - R * 0.6); ctx.stroke();
+915857	    if (rings.length) {
+915858	      ctx.strokeStyle = '#ffffff'; ctx.lineWidth = Math.max(0.7 / c.k, rw * 0.22); ctx.globalAlpha = 0.85;
+915860	      rings.forEach(function (j) { var rr = Math.max(R * 1.7, 2.2 / c.k); ctx.moveTo(xs[j] + rr, ys[j]); ctx.arc(xs[j], ys[j], rr, 0, 6.2832); });
+915861	      ctx.stroke(); ctx.globalAlpha = 1;
+915862	    if (matchSet) {
+915863	      ctx.strokeStyle = ACC; ctx.lineWidth = 1.2 / c.k;
+915864	      for (var m = 0; m < N; m++) if (matchSet[m] && shown(m)) { ctx.beginPath(); ctx.arc(xs[m], ys[m], R + 3 / c.k, 0, 6.2832); ctx.stroke(); }
+915865	    ring(V.hov, '#ffffff', R + 3 / c.k, 1.5 / c.k);
+915866	    ring(V.sel, SEL, R + 5 / c.k, 3 / c.k); ring(V.sel, '#ffffff', R + 2 / c.k, 1 / c.k);
+915868	    if (V.view === 'pipeline') drawPipeHeader(c);
+915869	    function dots(arr, col, r) {
+915870	      ctx.fillStyle = col;
+915871	      if (c.k * r < 2.2) { var s = r * 2; for (var a = 0; a < arr.length; a++) ctx.fillRect(xs[arr[a]] - r, ys[arr[a]] - r, s, s); return; }
+915872	      for (var b = 0; b < arr.length; b++) { ctx.moveTo(xs[arr[b]] + r, ys[arr[b]]); ctx.arc(xs[arr[b]], ys[arr[b]], r, 0, 6.2832); }
+915874	    function ring(i, col, r, lw) {
+915875	      if (i < 0) return; ctx.strokeStyle = col; ctx.lineWidth = lw;
+915876	      ctx.beginPath(); ctx.arc(xs[i], ys[i], r, 0, 6.2832); ctx.stroke();
+915877	  function label(text, x, y, px, col, c, align) {
+915878	    ctx.font = (px / c.k) + 'px ui-monospace,Menlo,Consolas,monospace'; ctx.fillStyle = col;
+915879	    ctx.textAlign = align || 'left'; ctx.fillText(text, x, y);
+915880	  function drawPipeFrame(c) {
+915881	    var pp = D.pipe;
+915882	    ctx.lineWidth = 1 / c.k;
+915883	    pp.cols.forEach(function (col, si) {
+915884	      ctx.fillStyle = PANEL; ctx.fillRect(col[0] - 14, 20, col[1] - col[0] + 28, pp.H - 30);
+915885	    pp.groups.forEach(function (gp) {
+915886	      var on = (V.repo < 0 || V.repo === gp[5]);
+915887	      ctx.strokeStyle = on ? LINE : '#15181d'; ctx.strokeRect(gp[1] - 4, gp[2], gp[3] + 8, gp[4]);
+915888	      var px = Math.min(12, 34 * c.k * 0.8);
+915889	      if (px < 7) return;
+915890	      ctx.font = (px / c.k) + 'px ui-monospace,Menlo,Consolas,monospace';
+915891	      var t = D.repos[gp[5]][0] + ' · ' + gp[6], maxw = gp[3];
+915892	      if (ctx.measureText(t).width > maxw) {
+915893	        var name = D.repos[gp[5]][0], tail = '… · ' + gp[6];
+915894	        while (name.length > 1 && ctx.measureText(name + tail).width > maxw) name = name.slice(0, -1);
+915895	        t = name + tail;
+915896	      ctx.fillStyle = on ? '#a6adbb' : '#333'; ctx.textAlign = 'left'; ctx.fillText(t, gp[1], gp[2] + 25);
+915897	  function drawPipeHeader(c) {
+915899	    ctx.fillStyle = 'rgba(0,0,0,.85)'; ctx.fillRect(0, 0, W, 22);
+915900	    ctx.font = '12px ui-monospace,Menlo,Consolas,monospace'; ctx.textAlign = 'left';
+915901	    D.pipe.cols.forEach(function (col, si) {
+915902	      var x = col[0] * c.k + c.x;
+915903	      if (x > W || (col[1] * c.k + c.x) < 0) return;
+915904	      ctx.fillStyle = D.stages[si][2]; ctx.fillText((si < 3 ? '' : '') + col[2] + ' · ' + col[3] + (si < 3 ? '  →' : ''), Math.max(4, x), 15);
+915905	  function drawMapFrame(c) {
+915906	    var m = D.map;
+915907	    m.repos.forEach(function (rc) {
+915908	      var on = V.repo < 0 || V.repo === rc[3];
+915909	      ctx.beginPath(); ctx.arc(rc[0], rc[1], rc[2], 0, 6.2832);
+915910	      ctx.fillStyle = PANEL; ctx.fill(); ctx.strokeStyle = on ? LINE : '#15181d'; ctx.stroke();
+915911	    ctx.strokeStyle = '#1b2028';
+915912	    m.dirs.forEach(function (d) { if (d[2] * c.k > 4) { ctx.beginPath(); ctx.arc(d[0], d[1], d[2], 0, 6.2832); ctx.stroke(); } });
+915913	    m.dirs.forEach(function (d) {
+915914	      if (d[2] * c.k > 45) label(d[3], d[0], d[1] - d[2] - 3 / c.k, 11, '#6f7785', c, 'center');
+915915	      if (rc[2] * c.k > 34) label(D.repos[rc[3]][0], rc[0], rc[1] - rc[2] - 4 / c.k, rc[2] * c.k > 90 ? 13 : 11, V.repo < 0 || V.repo === rc[3] ? '#a6adbb' : '#333', c, 'center');
+915916	  function curve(x1, y1, x2, y2) {
+915917	    ctx.moveTo(x1, y1);
+915918	    if (V.view === 'pipeline') {
+915919	      var dx = Math.abs(x2 - x1), bend = Math.max(60, dx * 0.45);
+915920	      if (dx < 400) { var off = 220 + Math.abs(y2 - y1) * 0.08; ctx.bezierCurveTo(x1 + off, y1, x2 + off, y2, x2, y2); }
+915921	      else ctx.bezierCurveTo(x1 + (x2 > x1 ? bend : -bend), y1, x2 - (x2 > x1 ? bend : -bend), y2, x2, y2);
+915923	      var mx = (x1 + x2) / 2, my = (y1 + y2) / 2, nx = -(y2 - y1) * 0.15, ny = (x2 - x1) * 0.15;
+915924	      ctx.quadraticCurveTo(mx + nx, my + ny, x2, y2);
+915925	  function drawNeighbourEdges(i, c) {
+915926	    var g = gridIx[V.view], xs = g.xs, ys = g.ys;
+915927	    ctx.lineWidth = 1.4 / c.k;
+915928	    ctx.globalAlpha = 0.9; ctx.strokeStyle = ACC; ctx.beginPath();
+915929	    uses[i].forEach(function (j) { if (shown(j)) curve(xs[i], ys[i], xs[j], ys[j]); }); ctx.stroke();
+915930	    ctx.strokeStyle = '#ffae00'; ctx.beginPath();
+915931	    usedBy[i].forEach(function (j) { if (shown(j)) curve(xs[j], ys[j], xs[i], ys[i]); }); ctx.stroke();
+915932	    // second ring: neighbours' own edges, faint
+915933	    ctx.globalAlpha = 0.18; ctx.lineWidth = 1 / c.k; ctx.strokeStyle = '#ffffff'; ctx.beginPath();
+915934	    uses[i].concat(usedBy[i]).slice(0, 60).forEach(function (j) {
+915935	      uses[j].forEach(function (k) { if (k !== i && shown(k)) curve(xs[j], ys[j], xs[k], ys[k]); });
+915936	    ctx.stroke(); ctx.globalAlpha = 1;
+915937	  function drawPatternLinks(i, c) {
+915938	    if (i < 0 || P.p[i] < 0) return;
+915939	    var g = gridIx[V.view], xs = g.xs, ys = g.ys, p = P.p[i];
+915940	    ctx.strokeStyle = D.pats[p][1]; ctx.lineWidth = 1.2 / c.k; ctx.globalAlpha = 0.7;
+915941	    ctx.setLineDash([6 / c.k, 4 / c.k]); ctx.beginPath();
+915942	    for (var j = 0; j < N; j++) if (j !== i && P.p[j] === p && shown(j)) { ctx.moveTo(xs[i], ys[i]); ctx.lineTo(xs[j], ys[j]); }
+915943	    ctx.stroke(); ctx.setLineDash([]); ctx.globalAlpha = 1;
+915944	  var bundleCache = null;
+915945	  function drawAllEdges(c) {
+915946	    var g = gridIx[V.view], xs = g.xs, ys = g.ys, e = D.e;
+915947	    if (V.view === 'map') {
+915948	      ctx.lineWidth = 0.8 / c.k; ctx.globalAlpha = 0.07; ctx.strokeStyle = '#66ccff'; ctx.beginPath();
+915949	      for (var k = 0; k < e.length; k += 2) if (shown(e[k]) && shown(e[k + 1])) curve(xs[e[k]], ys[e[k]], xs[e[k + 1]], ys[e[k + 1]]);
+915950	      ctx.stroke(); ctx.globalAlpha = 1; return;
+915951	    // Pipeline: bundle repo-group to repo-group (one curve per pair, width by count)
+915952	    var key = V.topic + '|' + V.repo + '|' + V.only + '|' + V.colour + '|' + JSON.stringify(V.hidden);
+915953	    if (!bundleCache || bundleCache.key !== key) {
+915954	      var grpOf = groupIndex(), agg = {};
+915955	      for (var a = 0; a < e.length; a += 2) {
+915956	        var s = e[a], t = e[a + 1]; if (!shown(s) || !shown(t)) continue;
+915957	        var kk = grpOf[s] + ',' + grpOf[t]; agg[kk] = (agg[kk] || 0) + 1;
+915958	      bundleCache = { key: key, agg: agg };
+915959	    var gs = D.pipe.groups, agg2 = bundleCache.agg;
+915960	    ctx.strokeStyle = '#66ccff';
+915961	    Object.keys(agg2).sort().forEach(function (kk) {
+915962	      var p = kk.split(','), A = gs[+p[0]], B = gs[+p[1]], n = agg2[kk];
+915963	      ctx.globalAlpha = Math.min(0.55, 0.12 + Math.log(1 + n) * 0.08);
+915964	      ctx.lineWidth = Math.max(1 / c.k, Math.min(14, 1 + Math.log(1 + n) * 2.2));
+915965	      var ax = A[1] + A[3] + 6, ay = A[2] + A[4] / 2, bx = B[1] - 6, by = B[2] + B[4] / 2;
+915966	      if (A === B) { ax = A[1] + A[3] + 6; bx = ax; by = ay + 1; }
+915967	      if (B[1] <= A[1]) { bx = B[1] + B[3] + 6; }
+915968	      curve(ax, ay, bx, by); ctx.stroke();
+915970	  var grpCache = null;
+915971	  function groupIndex() {
+915972	    if (grpCache) return grpCache;
+915973	    grpCache = new Int32Array(N);
+915974	    var gs = D.pipe.groups;
+915975	      for (var j = 0; j < gs.length; j++) {
+915976	        var gp = gs[j];
+915977	        if (P.s[i] === gp[0] && P.r[i] === gp[5] && P.py[i] >= gp[2] && P.py[i] <= gp[2] + gp[4]) { grpCache[i] = j; break; }
+915978	    return grpCache;
+915979	  // ------------------------------------------------------------ legend
+915980	  function counts(mode) {
+915981	    var m = {};
+915982	      if (V.topic >= 0 && P.t[i] !== V.topic) continue;
+915983	      if (V.repo >= 0 && P.r[i] !== V.repo) continue;
+915984	      var c = cat(i, mode); m[c] = (m[c] || 0) + 1;
+915986	  function renderLegend() {
+915987	    var mode = V.colour, cnt = counts(mode), keys;
+915988	    if (mode === 'role') keys = D.roles.map(function (_, i) { return i; });
+915989	    else if (mode === 'topic') keys = D.topics.map(function (_, i) { return i; });
+915990	    else if (mode === 'stage') keys = [0, 1, 2, 3];
+915992	      keys = Object.keys(cnt).map(Number).filter(function (k) { return k >= 0; })
+915993	        .sort(function (a, b) { return (cnt[b] - cnt[a]) || (a - b); }).slice(0, 18);
+915994	      keys.push(-1);
+915995	    $('legtitle').textContent = mode === 'pattern' ? 'pattern: same colour = same shared logic' : mode;
+915996	    legend.innerHTML = keys.map(function (k) {
+915997	      return '<li data-k="' + k + '" class="' + (V.hidden[k] ? 'off' : '') + '" title="click to hide/show, double-click to show only this">' +
+915998	        '<i style="background:' + catColour(k) + '"></i>' + esc(catTitle(k)) + ' <small>' + (cnt[k] || 0) + '</small></li>';
+915999	    }).join('') + (Object.keys(V.hidden).length ? '<li data-k="all"><small>show all</small></li>' : '');
+916000	    var note = [];
+916001	    if (mode === 'pattern') {
+916002	      var shared = 0; for (var i = 0; i < N; i++) if (P.p[i] >= 0) shared++;
+916003	      note.push(D.pats.length + ' shared patterns cover ' + shared + ' files; unique files are grey.' + (D.adapter === 'parquet' ? ' (Approximation: shared file names.)' : ''));
+916004	    if (mode === 'role' && D.adapter === 'parquet') note.push('Roles approximated from path words until build_graph.json lands.');
+916005	    if (V.reach) {
+916006	      var en = 0, un = 0, known = 0;
+916007	      for (var j = 0; j < N; j++) { if (P.en[j] === 1) en++; if (P.re[j] === 0) un++; if (P.re[j] !== 2) known++; }
+916008	      note.push(known ? en + ' entry points (white rings) · ' + un + ' files not reached from any entry point: candidates for review (hollow, struck).' :
+916009	        'Reachability is not available in this build.');
+916010	    $('legnote').textContent = note.join(' ');
+916011	  // ------------------------------------------------------------ info panel and tooltip
+916012	  function fileItem(j) {
+916013	    return '<li data-f="' + j + '"><span class="sw" style="background:' + colour(j) + '"></span>' +
+916014	      esc(repoName(j) + ' / ' + path(j)) + '</li>';
+916015	  function showInfo() {
+916016	    var i = V.sel;
+916017	    if (i < 0 && !V.cell) { info.hidden = true; return; }
+916018	    info.hidden = false;
+916019	    if (i < 0) return showCell();
+916020	    var r = D.repos[P.r[i]], t = D.topics[P.t[i]];
+916021	    var reach = P.re[i] === 2 ? 'not computed' : P.re[i] ? 'reached from an entry point' : 'not reached from any entry point (candidate for review)';
+916022	    var h = '<button class="x" data-act="close" aria-label="Close">×</button><h2>' + esc(title(i)) + '</h2>' +
+916023	      '<div class="m">' + esc(r[0] + ' / ' + path(i)) + '</div>' +
+916024	      '<a class="open" href="' + secUrl(i) + '">Open section ' + P.sec[i] + ' →</a>' +
+916025	      '<a class="open" href="../repos/' + esc(r[1]) + '.html">Repository</a>' +
+916026	      '<dl>' + (P.a[i] ? '<dt>Achieves</dt><dd>' + esc(P.a[i]) + '</dd>' : '') +
+916027	      (P.w[i] ? '<dt>Why</dt><dd>' + esc(P.w[i]) + '</dd>' : '') +
+916028	      '<dt>Role</dt><dd><span class="sw" style="background:' + D.roles[P.o[i]][2] + '"></span>' + esc(D.roles[P.o[i]][1]) + '</dd>' +
+916029	      '<dt>Stage</dt><dd>' + esc(D.stages[P.s[i]][1]) + '</dd>' +
+916030	      '<dt>Topic</dt><dd><a href="../topics/' + esc(t[0]) + '.html">' + esc(t[1]) + '</a></dd>' +
+916031	      '<dt>Lines</dt><dd>' + P.l[i] + '</dd>' +
+916032	      (P.p[i] >= 0 ? '<dt>Pattern</dt><dd><span class="sw" style="background:' + D.pats[P.p[i]][1] + '"></span>' + esc(D.pats[P.p[i]][0]) + ' (' + D.pats[P.p[i]][2] + ' files)</dd>' : '') +
+916033	      '<dt>Entry</dt><dd>' + (P.en[i] === 2 ? 'not computed' : P.en[i] ? 'yes' : 'no') + '</dd>' +
+916034	      '<dt>Reach</dt><dd>' + reach + '</dd>' +
+916035	      (P.df[i] ? '<dt>Defines</dt><dd>' + esc(P.df[i].split(' ').join(', ')) + '</dd>' : '') + '</dl>' +
+916036	      '<h3>Uses (' + uses[i].length + ')</h3><ul>' + (uses[i].slice(0, 80).map(fileItem).join('') || '<li class="m">none resolved in the estate</li>') + '</ul>' +
+916037	      '<h3>Used by (' + usedBy[i].length + ')</h3><ul>' + (usedBy[i].slice(0, 80).map(fileItem).join('') || '<li class="m">none found</li>') + '</ul>';
+916038	    if (P.p[i] >= 0) {
+916039	      var same = []; for (var j = 0; j < N && same.length < 40; j++) if (j !== i && P.p[j] === P.p[i]) same.push(j);
+916040	      h += '<h3>Same pattern (' + (D.pats[P.p[i]][2] - 1) + ')</h3><ul>' + same.map(fileItem).join('') + '</ul>';
+916041	    info.innerHTML = h; info.scrollTop = 0;
+916042	  function showCell() {
+916043	    var cl = V.cell, mode = flowMode(), list = [];
+916044	    for (var k = 0; k < D.e.length && list.length < 60; k += 2) {
+916045	      var a = D.e[k], b = D.e[k + 1];
+916046	      if (!shown(a) || !shown(b)) continue;
+916047	      if (cl.stage ? (P.s[a] === cl.a && P.s[b] === cl.b) : (cat(a, mode) === cl.a && cat(b, mode) === cl.b)) list.push([a, b]);
+916048	    var nm = cl.stage ? function (x) { return D.stages[x][1]; } : function (x) { return catTitle(x, mode); };
+916049	    info.innerHTML = '<button class="x" data-act="close" aria-label="Close">×</button><h2>' + esc(nm(cl.a)) + ' → ' + esc(nm(cl.b)) + '</h2>' +
+916050	      '<div class="m">' + cl.n + ' imports; first ' + list.length + ' shown (importer, then imported)</div><ul>' +
+916051	      list.map(function (p) { return fileItem(p[0]) + '<li class="m" style="cursor:default;padding-left:14px">↳ uses</li>' + fileItem(p[1]); }).join('') + '</ul>';
+916052	  function showTip(i, sx, sy) {
+916053	    if (i < 0) { tip.hidden = true; return; }
+916054	    tip.innerHTML = '<b>' + esc(title(i)) + '</b>' + (P.a[i] ? '<div>' + esc(P.a[i]) + '</div>' : '') +
+916055	      (P.w[i] ? '<div class="m">why: ' + esc(P.w[i]) + '</div>' : '') +
+916056	      '<div class="m">' + esc(repoName(i) + ' / ' + path(i)) + '</div>' +
+916057	      '<div><span class="sw" style="background:' + D.roles[P.o[i]][2] + '"></span>' + esc(D.roles[P.o[i]][0]) + ' · ' + esc(D.stages[P.s[i]][0]) +
+916058	      ' · ' + P.l[i] + ' lines · uses ' + uses[i].length + ' · used by ' + usedBy[i].length + '</div>';
+916059	    tip.hidden = false;
+916060	    var tw = tip.offsetWidth, th = tip.offsetHeight;
+916061	    tip.style.left = Math.max(4, Math.min(W - tw - 4, sx + 14)) + 'px';
+916062	    tip.style.top = Math.max(4, sy + 16 + th > H ? sy - th - 10 : sy + 16) + 'px';
+916063	  // ------------------------------------------------------------ flow view
+916064	  function flowMode() { return V.colour === 'pattern' ? 'role' : V.colour; }
+916065	  function renderFlow() {
+916066	    var mode = flowMode(), K = mode === 'role' ? D.roles.length : mode === 'topic' ? D.topics.length : 4;
+916067	    var m = [], st = [], tot = 0, i, j;
+916068	    for (i = 0; i < K; i++) { m.push([]); for (j = 0; j < K; j++) m[i].push(0); }
+916069	    for (i = 0; i < 4; i++) st.push([0, 0, 0, 0]);
+916070	    for (var k = 0; k < D.e.length; k += 2) {
+916071	      var a = D.e[k], b = D.e[k + 1]; if (!shown(a) || !shown(b)) continue;
+916072	      m[cat(a, mode)][cat(b, mode)]++; st[P.s[a]][P.s[b]]++; tot++;
+916073	    function table(mat, n, nameOf, colOf, stage) {
+916074	      var mx = 1; mat.forEach(function (r) { r.forEach(function (v) { if (v > mx) mx = v; }); });
+916075	      var h = '<table><tr><th class="row">importer ↓ · imported →</th>';
+916076	      for (var c = 0; c < n; c++) h += '<th title="' + esc(nameOf(c)) + '"><span class="sw" style="background:' + colOf(c) + '"></span>' + esc(nameOf(c).split(/[ :,]/)[0]) + '</th>';
+916077	      h += '<th>total</th></tr>';
+916078	      for (var r = 0; r < n; r++) {
+916079	        var rs = 0; h += '<tr><th class="row"><span class="sw" style="background:' + colOf(r) + '"></span>' + esc(nameOf(r)) + '</th>';
+916080	        for (c = 0; c < n; c++) {
+916081	          var v = mat[r][c]; rs += v;
+916082	          var al = v ? (0.15 + 0.85 * Math.log(1 + v) / Math.log(1 + mx)).toFixed(2) : 0;
+916083	          h += v ? '<td class="c" data-a="' + r + '" data-b="' + c + '" data-n="' + v + '" data-st="' + (stage ? 1 : 0) + '" style="background:' + hexA(colOf(r), al) + ';color:' + (al > 0.55 ? '#000' : '#fff') + '">' + v + '</td>' : '<td style="color:#333">·</td>';
+916085	        h += '<th>' + rs + '</th></tr>';
+916086	      return h + '</table>';
+916087	    flowEl.innerHTML = '<h2>Flow by ' + mode + '</h2><p>' + tot + ' resolved imports between files that pass the current filters. Rows import columns; ' +
+916088	      'click a cell to list the files.' + (tot ? '' : ' No imports are resolved in this data yet.') + '</p>' +
+916089	      table(m, K, function (c) { return catTitle(c, mode); }, function (c) { return catColour(c, mode); }, false) +
+916090	      '<h2>Ingest → Transform → Engineering output</h2><p>Imports between stages (the build\'s stage rule).</p>' +
+916091	      table(st, 4, function (c) { return D.stages[c][1]; }, function (c) { return D.stages[c][2]; }, true);
+916092	  function hexA(hex, a) {
+916093	    var n = parseInt(hex.slice(1), 16);
+916094	    return 'rgba(' + (n >> 16 & 255) + ',' + (n >> 8 & 255) + ',' + (n & 255) + ',' + a + ')';
+916095	  // ------------------------------------------------------------ search / commands
+916096	  function searchIndex() {
+916097	    if (lower) return lower;
+916098	    lower = [];
+916099	    for (var i = 0; i < N; i++) lower.push((P.b[i] + '\u0001' + repoName(i) + '/' + path(i) + '\u0001' + P.df[i] + '\u0001' + title(i)).toLowerCase());
+916100	    return lower;
+916101	  function suggest() {
+916102	    var s = q.value.trim().toLowerCase(); sugItems = []; sugOn = 0;
+916103	    if (!s) { sug.hidden = true; setMatch(''); return; }
+916104	    var mc = s.match(/^(repo|topic|role):(.*)$/);
+916105	    if (mc) {
+916106	      var list = mc[1] === 'repo' ? D.repos.map(function (r) { return r[0]; }) : mc[1] === 'topic' ? D.topics.map(function (t) { return t[0]; }) : D.roles.map(function (r) { return r[0]; });
+916107	      list.forEach(function (x) { if (x.toLowerCase().indexOf(mc[2]) >= 0 && sugItems.length < 14) sugItems.push({ cmd: mc[1] + ':' + x, label: mc[1] + ': ' + x }); });
+916108	      ['pipeline', 'map', 'flow', 'colour role', 'colour topic', 'colour stage', 'colour pattern'].forEach(function (c) { if (c.indexOf(s) === 0) sugItems.push({ cmd: c, label: '› ' + c }); });
+916109	      D.repos.forEach(function (r) { if (r[0].toLowerCase().indexOf(s) >= 0 && sugItems.length < 6) sugItems.push({ cmd: 'repo:' + r[0], label: 'repo: ' + r[0] + ' <small>' + r[3] + ' files</small>' }); });
+916110	      var idx = searchIndex(), hits = [];
+916111	      for (var i = 0; i < N; i++) { var p = idx[i].indexOf(s); if (p >= 0) hits.push([idx[i].indexOf(s) === 0 ? 0 : p < P.b[i].length ? 1 : 2, i]); }
+916112	      hits.sort(function (a, b) { return a[0] - b[0] || P.b[a[1]].length - P.b[b[1]].length || a[1] - b[1]; });
+916113	      hits.slice(0, 14).forEach(function (h) { sugItems.push({ f: h[1], label: esc(P.b[h[1]]) + ' <small>' + esc(repoName(h[1]) + ' / ' + path(h[1])) + '</small>' }); });
+916114	      if (hits.length > 14) sugItems.push({ all: 1, label: '<small>' + hits.length + ' files match: highlighted on the canvas</small>' });
+916115	    sug.innerHTML = sugItems.map(function (it, k) { return '<div role="option" data-k="' + k + '" class="' + (k === sugOn ? 'on' : '') + '">' + it.label + '</div>'; }).join('');
+916116	    sug.hidden = !sugItems.length;
+916117	    setMatch(s.length >= 2 && !mc ? s : '');
+916118	  function setMatch(s) {
+916119	    V.q = s;
+916120	    if (!s) { matchSet = null; redraw(); return; }
+916121	    var idx = searchIndex(); matchSet = new Uint8Array(N);
+916122	    for (var i = 0; i < N; i++) if (idx[i].indexOf(s) >= 0) matchSet[i] = 1;
+916124	  function choose(it) {
+916126	    sug.hidden = true;
+916127	    if (it.f !== undefined) { q.value = ''; setMatch(''); select(it.f, true); return; }
+916128	    if (it.cmd) runCmd(it.cmd);
+916129	  function runCmd(c) {
+916130	    var m;
+916131	    if ((m = c.match(/^repo:(.*)$/))) { setRepo(m[1]); q.value = ''; setMatch(''); }
+916132	    else if ((m = c.match(/^topic:(.*)$/))) { var ti = D.topics.findIndex(function (t) { return t[0] === m[1]; }); V.topic = ti; $('ftopic').value = ti >= 0 ? m[1] : ''; q.value = ''; setMatch(''); applyAll(); }
+916133	    else if ((m = c.match(/^role:(.*)$/))) {
+916134	      var ri = D.roles.findIndex(function (r) { return r[0] === m[1]; });
+916135	      setColour('role'); V.hidden = {}; D.roles.forEach(function (_, k) { if (k !== ri) V.hidden[k] = 1; }); q.value = ''; setMatch(''); applyAll();
+916136	    else if ((m = c.match(/^colou?r (\w+)$/)) && MODES.indexOf(m[1]) >= 0) { setColour(m[1]); q.value = ''; setMatch(''); applyAll(); }
+916137	    else if (c === 'pipeline' || c === 'map' || c === 'flow') { q.value = ''; setMatch(''); setView(c); }
+916139	  function setView(v) {
+916140	    V.view = v;
+916141	    Array.prototype.forEach.call(document.querySelectorAll('#tabs button'), function (b) { b.setAttribute('aria-selected', b.dataset.view === v ? 'true' : 'false'); });
+916142	    flowEl.hidden = v !== 'flow'; $('legendbox').hidden = v === 'flow'; cv.style.visibility = v === 'flow' ? 'hidden' : 'visible'; tip.hidden = true;
+916143	    if (v === 'flow') renderFlow();
+916144	    writeHash(); redraw();
+916145	  function setColour(m) { if (V.colour !== m) { V.colour = m; V.hidden = {}; $('mode').value = m; } }
+916146	  function setRepo(name) {
+916147	    V.repo = D.repos.findIndex(function (r) { return r[0] === name; });
+916148	    $('frepo').value = V.repo >= 0 ? name : ''; applyAll();
+916149	    if (V.repo >= 0 && V.view === 'map') {
+916150	      var rc = D.map.repos.find(function (x) { return x[3] === V.repo; }), c = cam();
+916151	      c.k = Math.min(W, H) * 0.42 / rc[2]; c.x = W / 2 - rc[0] * c.k; c.y = H / 2 - rc[1] * c.k;
+916152	  function select(i, centre) {
+916153	    V.sel = i; V.cell = null; showInfo(); writeHash();
+916154	    if (centre && i >= 0) { if (V.view === 'flow') setView('pipeline'); centreOn(i, V.view === 'map' ? 1.2 : 0.9); }
+916155	  function applyAll(first) {
+916156	    bundleCache = null; renderLegend(); showInfo();
+916157	    if (V.view === 'flow') renderFlow();
+916158	    if (first) { setView(V.view); if (V.sel >= 0) centreOn(V.sel, V.view === 'map' ? 1.2 : 0.9); }
+916160	    if (!D) return;
+916161	    var h = ['view=' + V.view];
+916162	    if (V.sel >= 0) h.push('file=' + V.sel);
+916163	    if (V.colour !== 'role') h.push('colour=' + V.colour);
+916164	    if (V.topic >= 0) h.push('topic=' + encodeURIComponent(D.topics[V.topic][0]));
+916165	    if (V.repo >= 0) h.push('repo=' + encodeURIComponent(D.repos[V.repo][0]));
+916166	    if (V.edges) h.push('edges=1');
+916167	    if (V.reach) h.push('reach=1');
+916168	    if (V.only) h.push('only=1');
+916169	    var hid = Object.keys(V.hidden); if (hid.length) h.push('hide=' + hid.join(','));
+916170	    var s = '#' + h.join('&');
+916171	    if (location.hash !== s) history.replaceState(null, '', s);
+916173	    var o = {};
+916174	    location.hash.replace(/^#/, '').split('&').forEach(function (kv) { var p = kv.split('='); if (p[0]) o[p[0]] = decodeURIComponent(p[1] || ''); });
+916175	    V.view = ['pipeline', 'map', 'flow'].indexOf(o.view) >= 0 ? o.view : 'pipeline';
+916176	    V.colour = MODES.indexOf(o.colour) >= 0 ? o.colour : 'role'; $('mode').value = V.colour;
+916177	    V.sel = o.file !== undefined && +o.file >= 0 && +o.file < N ? +o.file : -1;
+916178	    V.topic = o.topic ? D.topics.findIndex(function (t) { return t[0] === o.topic; }) : -1; $('ftopic').value = V.topic >= 0 ? o.topic : '';
+916179	    V.repo = o.repo ? D.repos.findIndex(function (r) { return r[0] === o.repo; }) : -1; $('frepo').value = V.repo >= 0 ? o.repo : '';
+916180	    V.edges = o.edges === '1'; V.reach = o.reach === '1'; V.only = o.only === '1';
+916181	    $('tedges').checked = V.edges; $('treach').checked = V.reach; $('tonly').checked = V.only;
+916182	    V.hidden = {}; if (o.hide) o.hide.split(',').forEach(function (k) { V.hidden[k] = 1; });
+916183	  // ------------------------------------------------------------ input
+916185	    window.addEventListener('resize', function () { resize(); });
+916186	    window.addEventListener('hashchange', function () { readHash(); applyAll(true); });
+916187	    Array.prototype.forEach.call(document.querySelectorAll('#tabs button'), function (b) { b.onclick = function () { setView(b.dataset.view); }; });
+916188	    $('mode').onchange = function () { setColour(this.value); applyAll(); };
+916189	    $('ftopic').onchange = function () { var v = this.value; V.topic = D.topics.findIndex(function (t) { return t[0] === v; }); applyAll(); };
+916190	    $('frepo').onchange = function () { setRepo(this.value); };
+916191	    $('tedges').onchange = function () { V.edges = this.checked; writeHash(); redraw(); };
+916192	    $('treach').onchange = function () { V.reach = this.checked; applyAll(); };
+916193	    $('tonly').onchange = function () { V.only = this.checked; if (V.only && !V.reach) { V.reach = true; $('treach').checked = true; } applyAll(); };
+916194	    $('fit').onclick = function () { if (V.view !== 'flow') { cams[V.view] = fitCam(V.view); redraw(); } };
+916195	    $('legtitle').onclick = function () { legend.hidden = !legend.hidden; $('legnote').hidden = legend.hidden; };
+916196	    legend.onclick = function (ev) {
+916197	      var li = ev.target.closest('li'); if (!li) return;
+916198	      if (li.dataset.k === 'all') V.hidden = {}; else if (V.hidden[li.dataset.k]) delete V.hidden[li.dataset.k]; else V.hidden[li.dataset.k] = 1;
+916201	    legend.ondblclick = function (ev) {
+916202	      var li = ev.target.closest('li'); if (!li || li.dataset.k === 'all') return;
+916203	      V.hidden = {}; Array.prototype.forEach.call(legend.querySelectorAll('li[data-k]'), function (x) { if (x.dataset.k !== li.dataset.k && x.dataset.k !== 'all') V.hidden[x.dataset.k] = 1; });
+916204	    info.onclick = function (ev) {
+916205	      var t = ev.target.closest('[data-f],[data-act]'); if (!t) return;
+916206	      if (t.dataset.act === 'close') { V.sel = -1; V.cell = null; showInfo(); writeHash(); redraw(); return; }
+916207	      select(+t.dataset.f, true);
+916208	    flowEl.onclick = function (ev) {
+916209	      var td = ev.target.closest('td.c'); if (!td) return;
+916210	      V.sel = -1; V.cell = { a: +td.dataset.a, b: +td.dataset.b, n: +td.dataset.n, stage: td.dataset.st === '1' }; showInfo();
+916211	    q.addEventListener('input', suggest);
+916212	    q.addEventListener('keydown', function (ev) {
+916213	      if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
+916214	        ev.preventDefault(); if (!sugItems.length) return;
+916215	        sugOn = (sugOn + (ev.key === 'ArrowDown' ? 1 : sugItems.length - 1)) % sugItems.length;
+916216	        Array.prototype.forEach.call(sug.children, function (d, k) { d.className = k === sugOn ? 'on' : ''; });
+916217	      } else if (ev.key === 'Enter') {
+916218	        ev.preventDefault(); var raw = q.value.trim();
+916219	        if (/^(repo|topic|role):\S+$|^(pipeline|map|flow)$|^colou?r \w+$/.test(raw) && !(sugItems[sugOn] && sugItems[sugOn].f !== undefined)) runCmd(raw); else choose(sugItems[sugOn]);
+916220	        sug.hidden = true;
+916221	      } else if (ev.key === 'Escape') { q.value = ''; suggest(); q.blur(); }
+916222	    sug.addEventListener('mousedown', function (ev) { var d = ev.target.closest('[data-k]'); if (d) { ev.preventDefault(); choose(sugItems[+d.dataset.k]); } });
+916223	    q.addEventListener('blur', function () { setTimeout(function () { sug.hidden = true; }, 150); });
+916224	    document.addEventListener('keydown', function (ev) {
+916225	      if (ev.target.tagName === 'INPUT' || ev.target.tagName === 'SELECT' || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+916226	      var k = ev.key;
+916227	      if (k === '1') setView('pipeline'); else if (k === '2') setView('map'); else if (k === '3') setView('flow');
+916228	      else if (k === '/') { ev.preventDefault(); q.focus(); }
+916229	      else if (k === 'c') { setColour(MODES[(MODES.indexOf(V.colour) + 1) % 4]); applyAll(); }
+916230	      else if (k === 'e') { V.edges = !V.edges; $('tedges').checked = V.edges; writeHash(); redraw(); }
+916231	      else if (k === 'r') { V.reach = !V.reach; $('treach').checked = V.reach; applyAll(); }
+916232	      else if (k === '0') $('fit').onclick();
+916233	      else if (k === 'Escape') { V.sel = -1; V.cell = null; showInfo(); writeHash(); redraw(); }
+916234	      else if (k === '+' || k === '=') zoomAt(W / 2, H / 2, 1.4); else if (k === '-') zoomAt(W / 2, H / 2, 1 / 1.4);
+916235	    // pointer: pan, pinch, tap-select, hover
+916236	    var pts = {}, moved = 0, pinch = null, last = null;
+916237	    cv.addEventListener('wheel', function (ev) {
+916238	      ev.preventDefault();
+916239	      var r = cv.getBoundingClientRect(), f = Math.exp(-ev.deltaY * (ev.deltaMode ? 0.05 : 0.0015));
+916240	      if (ev.shiftKey) { var c = cam(); c.y -= ev.deltaY; redraw(); return; }
+916241	      zoomAt(ev.clientX - r.left, ev.clientY - r.top, f);
+916243	    cv.addEventListener('pointerdown', function (ev) {
+916244	      cv.setPointerCapture(ev.pointerId); pts[ev.pointerId] = [ev.clientX, ev.clientY]; moved = 0;
+916245	      var ids = Object.keys(pts);
+916246	      if (ids.length === 2) { var a = pts[ids[0]], b = pts[ids[1]]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), mx: (a[0] + b[0]) / 2, my: (a[1] + b[1]) / 2 }; }
+916247	      last = [ev.clientX, ev.clientY];
+916248	    cv.addEventListener('pointermove', function (ev) {
+916249	      var r = cv.getBoundingClientRect(), sx = ev.clientX - r.left, sy = ev.clientY - r.top;
+916250	      if (pts[ev.pointerId]) {
+916251	        var prev = pts[ev.pointerId]; pts[ev.pointerId] = [ev.clientX, ev.clientY];
+916252	        var ids = Object.keys(pts), c = cam();
+916253	        if (ids.length === 2 && pinch) {
+916254	          var a = pts[ids[0]], b = pts[ids[1]], d = Math.hypot(a[0] - b[0], a[1] - b[1]), mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2;
+916255	          c.x += mx - pinch.mx; c.y += my - pinch.my; zoomAt(mx - r.left, my - r.top, d / pinch.d);
+916256	          pinch = { d: d, mx: mx, my: my }; moved += 10; return;
+916257	        var dx = ev.clientX - prev[0], dy = ev.clientY - prev[1]; moved += Math.abs(dx) + Math.abs(dy);
+916258	        if (moved > 4) { c.x += dx; c.y += dy; tip.hidden = true; redraw(); }
+916260	      if (ev.pointerType === 'mouse') {
+916261	        var i = hit(sx, sy);
+916262	        if (i !== V.hov) { V.hov = i; cv.style.cursor = i >= 0 ? 'pointer' : 'crosshair'; redraw(); }
+916263	        showTip(i, sx, sy);
+916264	    function up(ev) {
+916265	      var r = cv.getBoundingClientRect(), wasTap = pts[ev.pointerId] && moved <= 4 && Object.keys(pts).length === 1;
+916266	      delete pts[ev.pointerId]; if (Object.keys(pts).length < 2) pinch = null;
+916267	      if (wasTap && ev.type === 'pointerup') {
+916268	        var i = hit(ev.clientX - r.left, ev.clientY - r.top);
+916269	        select(i, false);
+916270	        if (ev.pointerType !== 'mouse') { V.hov = -1; showTip(-1); }
+916271	    cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+916272	    cv.addEventListener('pointerleave', function () { if (V.hov >= 0) { V.hov = -1; redraw(); } tip.hidden = true; });
+916273	    cv.addEventListener('dblclick', function (ev) { var r = cv.getBoundingClientRect(); zoomAt(ev.clientX - r.left, ev.clientY - r.top, 2); });
+916274	  load();
+916281	<title>Explore Code visualiser — GlobalGrid2050</title>
+916282	<meta name="author" content="Ventus Ltd — GlobalGrid2050">
+916283	<meta name="description" content="The GlobalGrid2050 code estate drawn as a pipeline (ingest, transform, engineering output), an estate map and an import flow matrix, coloured by function.">
+916285	{{CSS}}
+916290	  <a class="brand" href="../index.html" title="Explore Code home">EXPLORE CODE</a>
+916291	  <nav id="tabs" role="tablist" aria-label="Views">
+916292	    <button role="tab" data-view="pipeline" title="Pipeline (1)">1 Pipeline</button>
+916293	    <button role="tab" data-view="map" title="Estate map (2)">2 Estate</button>
+916294	    <button role="tab" data-view="flow" title="Flow matrix (3)">3 Flow</button>
+916296	  <div id="cmd"><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="/ search file, repo, path, function, or repo: topic: role:" aria-label="Search or command"><div id="sug" role="listbox" hidden></div></div>
+916297	  <label>colour <select id="mode" aria-label="Colour mode"><option value="role">role</option><option value="topic">topic</option><option value="stage">stage</option><option value="pattern">pattern</option></select></label>
+916298	  <select id="ftopic" aria-label="Filter by topic"><option value="">all topics</option></select>
+916299	  <select id="frepo" aria-label="Filter by repository"><option value="">all repos</option></select>
+916300	  <label title="All edges (e)"><input type="checkbox" id="tedges"> all edges</label>
+916301	  <label title="Reachability overlay (r)"><input type="checkbox" id="treach"> reachability</label>
+916302	  <label title="Show only files not reached from an entry point"><input type="checkbox" id="tonly"> only candidates for review</label>
+916303	  <button id="fit" title="Fit (0)">fit</button>
+916305	<main id="stage">
+916306	  <canvas id="cv" aria-label="Code estate drawing; use the search bar or the lists below to navigate"></canvas>
+916307	  <div id="flow" hidden></div>
+916308	  <div id="tip" hidden></div>
+916309	  <aside id="legendbox"><div id="legtitle">role</div><ul id="legend">{{LEGEND}}</ul><div id="legnote"></div></aside>
+916310	  <aside id="info" hidden></aside>
+916311	  <div id="status">{{NFILES}} files · {{NREPOS}} repos · {{NEDGES}} imports · cut {{CUT}}</div>
+916313	<noscript><p class="ns">This visualiser draws with JavaScript. Without it, browse the code by <a href="../index.html">topic</a>, <a href="../search.html">search</a>, or the lists below.</p></noscript>
+916314	<section id="plain">
+916315	  <h1>Explore Code visualiser — GlobalGrid2050</h1>
+916316	  <p>{{NFILES}} files in {{NREPOS}} repositories, drawn as an Ingest → Transform → Engineering output pipeline, an estate map and an import flow matrix. Plain navigation:</p>
+916317	  <h2>Topics</h2><ul>{{TOPIC_LIST}}</ul>
+916318	  <h2>Largest repositories</h2><ul>{{REPO_LIST}}</ul>
+916319	  <p><a href="../index.html">All topics</a> · <a href="../search.html">Search</a> · <a href="README.md">About this page</a></p>
+916322	{{JS}}
+916326	"""Explore Code visualiser: build_graph.json -> visual/index.html + visual/graph.json.
+916327	    python tools/explore/visualise.py --graph <explore-code>/build_graph.json --out <explore-code>/visual
+916328	    python tools/explore/visualise.py --from-parquet <explore-code>/data --out <explore-code>/visual
+916329	Reads the build graph (GRAPH-CONTRACT.md, schema explore-build-graph-v1) and writes:
+916330	  visual/graph.json  compact columnar data with every node's x/y precomputed here, deterministically,
+916331	                     for two layouts: the Pipeline (columns Ingest | Transform | Output | Unknown, repos
+916332	                     stacked inside each column) and the Estate map (repos packed as circles sized by
+916333	                     lines, top-level folders packed inside, files on a sunflower spiral in each folder).
+916334	  visual/index.html  one self-contained page (vanilla canvas, no library, works offline) with the
+916335	                     Pipeline, Estate map and Flow views, colour modes role | topic | stage | pattern,
+916336	                     a reachability overlay, search/command bar, filters and shareable URL hash state.
+916337	  visual/README.md   what the page shows and how it was made.
+916338	--from-parquet synthesises a contract-shaped graph from the build's Parquet tables (files.parquet,
+916339	sections.parquet) for use before build_graph.json exists: titles come from paths, `achieves` from the
+916340	stated capability, imports from the "Uses" links on the section pages (if ../s/ is beside the data
+916341	directory), role is approximated from path and capability words, stage is "unknown", entry/reachable
+916342	are null and pattern is the file name when the same name appears in 3+ files.
+916343	Same graph in, byte-identical files out: no clocks, no randomness, all orders sorted, coordinates
+916344	rounded to integers.
+916345	import colorsys
+916347	ASSETS = os.path.join(HERE, 'visual')
+916348	STAGES = ['ingest', 'transform', 'output', 'unknown']
+916349	STAGE_TITLES = ['Ingest', 'Transform', 'Engineering output', 'Unknown']
+916350	STAGE_COLOURS = ['#66ccff', '#00ff88', '#ff6666', '#4c5a65']
+916351	# Fallback palette, identical to GRAPH-CONTRACT.md "Palette" (website + Pipeline News scheme).
+916352	    ('energy-data', 'Energy and market data', '#ffff00'),
+916353	    ('ingest', 'Ingest: fetch, load, parse', '#66ccff'),
+916354	    ('transform', 'Transform: maths, sorting, converting', '#00ff88'),
+916355	    ('render', 'Render: DOM, canvas, maps, HTML', '#ff6666'),
+916356	    ('interaction', 'Interaction: events, input, routing', '#ffd24a'),
+916357	    ('storage', 'Storage: DuckDB, Parquet, files', '#86e1d1'),
+916358	    ('automation', 'Automation, CI and build', '#8d95a3'),
+916359	    ('docs-config', 'Docs, config and manifests', '#a6adbb'),
+916360	TOPIC_TITLES = {
+916361	    'cables': 'Cables and conductors', 'solar-storage': 'Solar and storage design',
+916362	    'grid-network': 'Grid network and substations', 'maps-gis': 'Maps, GIS and field navigation',
+916363	    'markets-data': 'Electricity markets and data pipelines', 'kuiper-cosmos': 'Kuiper, cosmos and drawing engines',
+916364	    'agents-ai': 'AI agents and coordination', 'automation': 'Automation and CI', 'web-apps': 'Websites and apps',
+916365	# Topic colours: the same website/Pipeline News hues, in a different order so topic mode reads apart from role.
+916366	TOPIC_COLOURS = ['#ffae00', '#ffff00', '#0066ff', '#00ffff', '#00ff88', '#ff6666', '#ffd24a', '#8d95a3',
+916367	                 '#86e1d1', '#aef7d1', '#66ccff', '#a6adbb']
+916368	UNIQUE_GREY = '#2a3038'
+916369	# Pipeline layout (world units)
+916370	P_DOT, P_COLS, P_GAP, P_HEAD, P_GROUP_GAP, P_MARGIN = 22, 36, 520, 34, 26, 40
+916371	P_COLW = P_DOT * P_COLS
+916372	# Estate map layout
+916373	M_DOT, M_K, M_PAD = 10.0, 0.8, 6.0
+916374	TEXT_MAX = {'title': 100, 'achieves': 220, 'why': 180}
+916375	DEFINES_MAX = 12
+916376	# ---------------------------------------------------------------- utilities
+916377	    s = re.sub(r'([a-z0-9])([A-Z])', r'\1 \2', s or '')
+916378	def clip(s, n):
+916379	    s = ' '.join(str(s or '').split())
+916380	    return s if len(s) <= n else s[:n - 1].rstrip() + '…'
+916381	def fnv1a(s):
+916382	    h = 0x811c9dc5
+916383	    for b in s.encode('utf-8'):
+916384	        h = ((h ^ b) * 0x01000193) & 0xffffffff
+916386	def pattern_colour(key):
+916387	    """A stable, vivid hue per pattern key that sits on the black/cyan base."""
+916388	    h = fnv1a(key)
+916389	    hue = (h % 360) / 360.0
+916390	    light = 0.58 + ((h >> 9) % 3) * 0.06
+916391	    sat = 0.9 + ((h >> 13) % 2) * 0.1
+916392	    r, g, b = colorsys.hls_to_rgb(hue, light, sat)
+916393	    lum = lambda r, g, b: 0.2126 * r + 0.7152 * g + 0.0722 * b
+916394	    while lum(r, g, b) < 0.42:  # lift dark hues (blues, violets) so every pattern reads on black
+916395	        r, g, b = r + (1 - r) * 0.12, g + (1 - g) * 0.12, b + (1 - b) * 0.12
+916396	    return '#%02x%02x%02x' % (round(r * 255), round(g * 255), round(b * 255))
+916397	def humanise(path):
+916398	    base = posixpath.basename(path)
+916399	    stem = base.rsplit('.', 1)[0] if '.' in base[1:] else base
+916400	    w = ' '.join(re.sub(r'([a-z0-9])([A-Z])', r'\1 \2', stem).replace('_', ' ').replace('-', ' ').split())
+916401	    return (w[:1].upper() + w[1:]) if w else base
+916402	        'html': 'HTML', 'htm': 'HTML', 'css': 'CSS', 'json': 'JSON', 'yml': 'YAML', 'yaml': 'YAML',
+916403	        'sh': 'Shell', 'md': 'Markdown', 'toml': 'TOML', 'sql': 'SQL', 'geojson': 'JSON'}
+916404	ROLE_WORDS = [  # adapter approximation only; build.py's own rule wins when build_graph.json exists
+916405	    ('geodesy', 'geo geodesy geodesic coord coords coordinates bearing bearings projection proj haversine lat lon '
+916406	                'latlon distance distances gis lidar terrain utm wgs84 osgb gps elevation'),
+916407	    ('electrical', 'cable cables voltage kv 132kv 33kv 11kv derating impedance ampacity conductor conductors '
+916408	                   'substation transformer current power fault busbar switchgear sld electrical'),
+916409	    ('energy-data', 'generation price prices market markets repd pipeline elexon bmrs energy tracking '
+916410	                    'interconnector interconnectors capacity'),
+916411	    ('ingest', 'fetch fetcher load loader loaders parse parser read reader import importer scrape scraper ingest '
+916412	               'crawler crawl download decode harvest'),
+916413	    ('storage', 'storage store db duckdb parquet sqlite cache persist save writer'),
+916414	    ('render', 'render renderer draw drawing canvas webgl svg view views ui chart charts paint style styles theme '
+916415	               'template templates page'),
+916416	    ('interaction', 'event events input nav navigation router routing controls control keyboard touch click'),
+916417	    ('transform', 'calc calcs calculate calculations compute math maths util utils convert converter sort index '
+916418	                  'transform engine model solver'),
+916419	ROLE_WORDSETS = [(r, set(w.split())) for r, w in ROLE_WORDS]
+916420	def approx_role(path, capability):
+916421	    e = path.rsplit('.', 1)[-1].lower() if '.' in posixpath.basename(path) else ''
+916422	    if pw & {'test', 'tests', 'spec', 'smoke', 'proof', 'check', 'checks'} or re.search(r'(^|/)test_|_test\.|\.test\.|\.spec\.', path):
+916423	    if '.github/workflows/' in path or pw & {'workflow', 'workflows', 'ci', 'build', 'release', 'deploy', 'makefile'}:
+916424	    if e in ('json', 'toml', 'yaml', 'yml', 'md', 'txt', 'cfg', 'ini', 'xml') and e != 'geojson':
+916425	    ws = pw | set(words_of(capability))
+916426	    for r, s in ROLE_WORDSETS:
+916427	        if ws & s:
+916429	    if e in ('html', 'htm', 'css'):
+916430	    if e == 'sh':
+916431	# ---------------------------------------------------------------- Parquet adapter
+916432	def graph_from_parquet(data_dir):
+916434	    rows = pq.read_table(os.path.join(data_dir, 'files.parquet')).to_pylist()
+916435	    secs = pq.read_table(os.path.join(data_dir, 'sections.parquet')).to_pylist()
+916436	    rows.sort(key=lambda r: (r['section'], r['block']))
+916437	    files, key_of, at = [], {}, {}
+916438	    repo_commit = {}
+916440	        k = (r['repo'], r['path'])
+916441	        at[(r['section'], r['block'])] = k
+916442	        repo_commit.setdefault(r['repo'], r['commit_sha'])
+916443	        if k not in key_of:
+916444	            key_of[k] = len(files)
+916445	            files.append({'repo': r['repo'], 'path': r['path'], 'section': r['section'], 'block': r['block'],
+916446	                          'topic': r['topic'], 'capability': r['capability'] or '', 'lines': 0})
+916447	        f = files[key_of[k]]
+916448	        f['lines'] = max(f['lines'], r['line_to'])
+916449	        if not f['capability'] and r['capability']:
+916450	            f['capability'] = r['capability']
+916451	    # Imports from the "Uses" links of the section pages, when the pages sit beside data/.
+916452	    imports = {}
+916453	    sdir = os.path.join(os.path.dirname(os.path.abspath(data_dir)), 's')
+916454	    rx_sec = re.compile(r'<section id="f(\d+)">(.*?)</section>', re.S)
+916455	    rx_uses = re.compile(r'<dt>Uses</dt><dd>(.*?)</dd>', re.S)
+916456	    rx_link = re.compile(r'href="\.\./s/(\d+)\.html#f(\d+)"')
+916457	    for page in sorted(glob.glob(os.path.join(sdir, '*.html'))):
+916458	        m = re.match(r'(\d+)\.html$', os.path.basename(page))
+916460	        si = int(m.group(1))
+916461	        with open(page, encoding='utf-8') as fh:
+916463	        for sm in rx_sec.finditer(text):
+916464	            src = at.get((si, int(sm.group(1))))
+916465	            um = rx_uses.search(sm.group(2))
+916466	            if src is None or not um:
+916467	            for lm in rx_link.finditer(um.group(1)):
+916468	                dst = at.get((int(lm.group(1)), int(lm.group(2))))
+916469	                if dst and dst != src:
+916470	                    imports.setdefault(key_of[src], set()).add(key_of[dst])
+916472	        names[posixpath.basename(f['path'])] = names.get(posixpath.basename(f['path']), 0) + 1
+916473	    out_files, dependents = [], {}
+916474	        for j in imports.get(i, ()):
+916475	            dependents.setdefault(j, set()).add(i)
+916476	    width = max(4, len(str(len(secs))))
+916477	        base = posixpath.basename(f['path'])
+916478	        e = base.rsplit('.', 1)[-1].lower() if '.' in base else ''
+916479	        out_files.append({
+916480	            'lang': LANG.get(e, e.upper() or 'Text'), 'lines': f['lines'],
+916481	            'section': f['section'], 'block': f['block'], 'topic': f['topic'],
+916482	            'title': humanise(f['path']), 'achieves': f['capability'], 'why': '', 'context': '',
+916483	            'essay_status': 'auto', 'stage': 'unknown',
+916484	            'imports': sorted(imports.get(i, ())), 'imports_external': [],
+916485	            'dependents': sorted(dependents.get(i, ())), 'defines': [], 'pure': False,
+916486	            'role': approx_role(f['path'], f['capability']),
+916487	            'pattern': base if names[base] >= 3 else '', 'entry': None, 'reachable': None,
+916488	    tcount = {}
+916489	    for s in secs:
+916490	        tcount[s['topic']] = tcount.get(s['topic'], 0) + 1
+916491	    topics = [{'id': k, 'title': TOPIC_TITLES.get(k, k), 'sections': tcount[k]} for k in
+916492	              [t for t in TOPIC_TITLES if t in tcount] + sorted(t for t in tcount if t not in TOPIC_TITLES)]
+916494	        'schema': 'explore-build-graph-v1', 'cut': secs[0]['cut'] if secs else '',
+916495	        'base': 'https://ventusltd.github.io/cosmic/explore-code/',
+916496	        'topics': topics,
+916497	        'repos': [{'repo': r, 'commit': c, 'license': '', 'license_file': None, 'citation': False,
+916498	                   'readme_summary': ''} for r, c in sorted(repo_commit.items())],
+916499	        'sections': [{'section': s['section'], 'url': 's/%0*d.html' % (width, s['section']), 'topic': s['topic'],
+916500	                      'repos': list(s['repos']), 'lines': s['lines'], 'title': s['summary']} for s in secs],
+916501	        'files': out_files,
+916502	        'roles': [{'id': a, 'title': b, 'colour': c} for a, b, c in ROLES],
+916503	        'adapter': 'parquet',
+916504	# ---------------------------------------------------------------- circle packing (port of d3 packSiblings)
+916505	def _place(b, a, c):
+916507	    d2 = dx * dx + dy * dy
+916508	    if d2:
+916509	        a2 = (a[2] + c[2]) ** 2
+916510	        b2 = (b[2] + c[2]) ** 2
+916511	        if a2 > b2:
+916512	            x = (d2 + b2 - a2) / (2 * d2)
+916513	            y = math.sqrt(max(0.0, b2 / d2 - x * x))
+916514	            c[0], c[1] = b[0] - x * dx - y * dy, b[1] - x * dy + y * dx
+916515	            x = (d2 + a2 - b2) / (2 * d2)
+916516	            y = math.sqrt(max(0.0, a2 / d2 - x * x))
+916517	            c[0], c[1] = a[0] + x * dx - y * dy, a[1] + x * dy + y * dx
+916518	        c[0], c[1] = a[0] + c[2], a[1]
+916519	def _intersects(a, b):
+916520	    dr = a[2] + b[2] - 1e-6
+916521	    return dr > 0 and dr * dr > dx * dx + dy * dy
+916522	class _N:
+916523	    __slots__ = ('c', 'next', 'prev')
+916524	    def __init__(self, c):
+916525	        self.c, self.next, self.prev = c, None, None
+916526	def _score(node):
+916527	    a, b = node.c, node.next.c
+916528	    ab = a[2] + b[2]
+916529	    dx = (a[0] * b[2] + b[0] * a[2]) / ab
+916530	    dy = (a[1] * b[2] + b[1] * a[2]) / ab
+916531	    return dx * dx + dy * dy
+916532	def pack_siblings(circles):
+916533	    """circles: list of [x, y, r] (mutated in place, centred on the origin). Returns the enclosing radius."""
+916534	    n = len(circles)
+916537	    a = circles[0]
+916538	    a[0] = a[1] = 0.0
+916539	    if n == 1:
+916540	        return a[2]
+916541	    b = circles[1]
+916542	    a[0], b[0], b[1] = -b[2], a[2], 0.0
+916543	    if n > 2:
+916544	        _place(b, a, circles[2])
+916545	        a, b, c = _N(circles[0]), _N(circles[1]), _N(circles[2])
+916546	        a.next = c.prev = b
+916547	        b.next = a.prev = c
+916548	        c.next = b.prev = a
+916549	        i = 3
+916550	        while i < n:
+916551	            cc = circles[i]
+916552	            _place(a.c, b.c, cc)
+916553	            c = _N(cc)
+916554	            j, k, sj, sk = b.next, a.prev, b.c[2], a.c[2]
+916555	            retry = False
+916557	                if sj <= sk:
+916558	                    if _intersects(j.c, c.c):
+916559	                        b = j
+916560	                        a.next, b.prev = b, a
+916561	                        retry = True
+916562	                    sj += j.c[2]
+916563	                    j = j.next
+916565	                    if _intersects(k.c, c.c):
+916566	                        a = k
+916567	                    sk += k.c[2]
+916568	                    k = k.prev
+916569	                if j is k.next:
+916570	            if retry:
+916571	            c.prev, c.next = a, b
+916572	            a.next = b.prev = c
+916573	            b = c
+916574	            aa = _score(a)
+916575	            c = c.next
+916576	            while c is not b:
+916577	                ca = _score(c)
+916578	                if ca < aa:
+916579	                    a, aa = c, ca
+916580	                c = c.next
+916581	            b = a.next
+916583	    # Enclosing circle: bounding-box centre, radius to the farthest edge (slightly loose, deterministic).
+916584	    x0 = min(c[0] - c[2] for c in circles)
+916585	    x1 = max(c[0] + c[2] for c in circles)
+916586	    y0 = min(c[1] - c[2] for c in circles)
+916587	    y1 = max(c[1] + c[2] for c in circles)
+916588	    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+916589	    r = max(math.hypot(c[0] - cx, c[1] - cy) + c[2] for c in circles)
+916590	    for c in circles:
+916591	        c[0] -= cx
+916592	        c[1] -= cy
+916594	# ---------------------------------------------------------------- layouts
+916595	def layout_pipeline(files, order_key):
+916596	    """Columns by stage; inside each column repos stacked (largest first), files on a dot grid."""
+916597	    xy = [None] * len(files)
+916598	    cols, groups = [], []
+916599	    H = 0
+916600	    for si, st in enumerate(STAGES):
+916601	        x0 = P_MARGIN + si * (P_COLW + P_GAP)
+916602	        members = [i for i, f in enumerate(files) if f['stage'] == st]
+916603	        by_repo = {}
+916604	        for i in members:
+916605	            by_repo.setdefault(files[i]['repo'], []).append(i)
+916606	        y = P_MARGIN + 60
+916607	        for repo in sorted(by_repo, key=lambda r: (-len(by_repo[r]), r)):
+916608	            ids = sorted(by_repo[repo], key=order_key)
+916609	            rows = (len(ids) + P_COLS - 1) // P_COLS
+916610	            gy = y
+916611	            y += P_HEAD
+916612	            for k, i in enumerate(ids):
+916613	                xy[i] = (x0 + (k % P_COLS) * P_DOT + P_DOT // 2, y + (k // P_COLS) * P_DOT + P_DOT // 2)
+916614	            h = P_HEAD + rows * P_DOT
+916615	            groups.append([si, x0, gy, P_COLW, h, repo, len(ids)])
+916616	            y += rows * P_DOT + P_GROUP_GAP
+916617	        cols.append([x0, x0 + P_COLW, STAGE_TITLES[si], len(members)])
+916618	        H = max(H, y)
+916619	    W = P_MARGIN * 2 + 4 * P_COLW + 3 * P_GAP
+916620	    return xy, {'W': W, 'H': H + P_MARGIN, 'cols': cols, 'groups': groups}
+916621	def layout_map(files, order_key):
+916622	    """Repos packed as circles (area ~ lines), top-level folders packed inside, files on a sunflower."""
+916623	    golden = math.pi * (3 - math.sqrt(5))
+916624	    by_repo = {}
+916625	        top = f['path'].split('/')[0] if '/' in f['path'] else '/'
+916626	        by_repo.setdefault(f['repo'], {}).setdefault(top, []).append(i)
+916627	    repo_circles = []  # [x, y, r, repo, folders]
+916628	    for repo in sorted(by_repo):
+916629	        folders = []
+916630	        for top in sorted(by_repo[repo]):
+916631	            ids = sorted(by_repo[repo][top], key=order_key)
+916632	            n = len(ids)
+916633	            lines = sum(max(1, files[i]['lines']) for i in ids)
+916634	            r = max(M_K * math.sqrt(lines), M_DOT * math.sqrt(n) * 0.62 + M_DOT)
+916635	            folders.append([0.0, 0.0, r + M_PAD, top, ids, r])
+916636	        folders.sort(key=lambda c: (-c[2], c[3]))
+916637	        R = pack_siblings(folders) + M_PAD * 3
+916638	        repo_circles.append([0.0, 0.0, R, repo, folders])
+916639	    repo_circles.sort(key=lambda c: (-c[2], c[3]))
+916640	    Rall = pack_siblings([c for c in repo_circles]) + 40
+916641	    repos_out, dirs_out = [], []
+916642	    for rc in sorted(repo_circles, key=lambda c: c[3]):
+916643	        rx, ry = rc[0] + Rall, rc[1] + Rall
+916644	        repos_out.append([round(rx), round(ry), round(rc[2]), rc[3]])
+916645	        for fc in rc[4]:
+916646	            fx, fy, ids, r = rx + fc[0], ry + fc[1], fc[4], fc[5]
+916647	            dirs_out.append([round(fx), round(fy), round(r), fc[3]])
+916648	                rho = (r - M_DOT * 0.5) * math.sqrt((k + 0.5) / n)
+916649	                th = k * golden
+916650	                xy[i] = (round(fx + rho * math.cos(th), 1), round(fy + rho * math.sin(th), 1))
+916651	    return xy, {'W': round(2 * Rall), 'H': round(2 * Rall), 'repos': repos_out, 'dirs': dirs_out}
+916652	# ---------------------------------------------------------------- compile
+916653	def compile_visual(g, scale=1.0):
+916654	    """scale < 1 shortens the text fields (achieves, why, title, defines) to keep graph.json under budget."""
+916655	    files = [dict(f) for f in g['files']]
+916656	    tmax = {k: max(40, int(n * scale)) for k, n in TEXT_MAX.items()}
+916657	    dmax = max(3, int(DEFINES_MAX * scale))
+916658	    n = len(files)
+916659	    role_list = g.get('roles') or [{'id': a, 'title': b, 'colour': c} for a, b, c in ROLES]
+916660	    roles = [[r['id'], r.get('title', r['id']), r.get('colour') or dict((a, c) for a, _, c in ROLES).get(r['id'], '#4c5a65')]
+916661	             for r in role_list]
+916662	    role_ix = {r[0]: i for i, r in enumerate(roles)}
+916663	    if 'other' not in role_ix:
+916664	        role_ix['other'] = len(roles)
+916665	        roles.append(['other', 'Other', '#4c5a65'])
+916666	    topics = [[t['id'], t.get('title', t['id']), t.get('sections', 0)] for t in g.get('topics', [])]
+916667	    known = {t[0] for t in topics}
+916668	    for t in sorted({f.get('topic', '') for f in files} - known):
+916669	        topics.append([t, TOPIC_TITLES.get(t, t or 'none'), 0])
+916670	    for i, t in enumerate(topics):
+916671	        t.append(TOPIC_COLOURS[i % len(TOPIC_COLOURS)])
+916672	    topic_ix = {t[0]: i for i, t in enumerate(topics)}
+916673	        if f.get('stage') not in STAGES:
+916674	            f['stage'] = 'unknown'
+916675	        if f.get('role') not in role_ix:
+916676	            f['role'] = 'other'
+916677	    def order_key(i):
+916678	        f = files[i]
+916679	        return (role_ix[f['role']], topic_ix.get(f.get('topic', ''), 0), f['path'])
+916680	    pxy, pipe = layout_pipeline(files, order_key)
+916681	    mxy, emap = layout_map(files, order_key)
+916682	    repo_names = sorted({f['repo'] for f in files})
+916683	    repo_ix = {r: i for i, r in enumerate(repo_names)}
+916684	    repo_lines = {}
+916685	    repo_files = {}
+916686	        repo_lines[f['repo']] = repo_lines.get(f['repo'], 0) + int(f.get('lines') or 0)
+916687	        repo_files[f['repo']] = repo_files.get(f['repo'], 0) + 1
+916688	    repos = [[r, slug(r), repo_lines[r], repo_files[r]] for r in repo_names]
+916689	    for grp in pipe['groups']:
+916690	        grp[5] = repo_ix[grp[5]]
+916691	    for rc in emap['repos']:
+916692	        rc[3] = repo_ix[rc[3]]
+916693	    dirs, dir_ix = [], {}
+916694	    pat_count = {}
+916695	        p = f.get('pattern') or ''
+916696	        if p:
+916697	            pat_count[p] = pat_count.get(p, 0) + 1
+916698	    pats = sorted((k for k, c in pat_count.items() if c >= 2), key=lambda k: (-pat_count[k], k))
+916699	    pat_ix = {k: i for i, k in enumerate(pats)}
+916700	    width = 4
+916701	    for s in g.get('sections', []):
+916702	        m = re.match(r's/(\d+)\.html', s.get('url', ''))
+916703	            width = len(m.group(1))
+916704	    col = {k: [] for k in ('r', 'd', 'b', 't', 'o', 's', 'l', 'sec', 'blk', 'ti', 'a', 'w', 'df', 'p', 'en', 're',
+916705	                           'px', 'py', 'mx', 'my')}
+916706	    tri = {True: 1, False: 0, None: 2}
+916707	        d, b = posixpath.split(f['path'])
+916708	        if d not in dir_ix:
+916709	            dir_ix[d] = len(dirs)
+916710	            dirs.append(d)
+916711	        title = clip(f.get('title') or humanise(f['path']), tmax['title'])
+916712	        col['r'].append(repo_ix[f['repo']])
+916713	        col['d'].append(dir_ix[d])
+916714	        col['b'].append(b)
+916715	        col['t'].append(topic_ix.get(f.get('topic', ''), 0))
+916716	        col['o'].append(role_ix[f['role']])
+916717	        col['s'].append(STAGES.index(f['stage']))
+916718	        col['l'].append(int(f.get('lines') or 0))
+916719	        col['sec'].append(int(f.get('section') or 0))
+916720	        col['blk'].append(int(f.get('block') or 0))
+916721	        col['ti'].append('' if title == humanise(f['path']) else title)
+916722	        col['a'].append(clip(f.get('achieves'), tmax['achieves']))
+916723	        col['w'].append(clip(f.get('why'), tmax['why']))
+916724	        col['df'].append(' '.join(str(x) for x in (f.get('defines') or [])[:dmax]))
+916725	        col['p'].append(pat_ix.get(f.get('pattern') or '', -1))
+916726	        col['en'].append(tri.get(f.get('entry'), 2))
+916727	        col['re'].append(tri.get(f.get('reachable'), 2))
+916728	        col['px'].append(pxy[i][0])
+916729	        col['py'].append(pxy[i][1])
+916730	        mx, my = mxy[i]
+916731	        col['mx'].append(int(mx) if mx == int(mx) else mx)
+916732	        col['my'].append(int(my) if my == int(my) else my)
+916733	    edges = set()
+916734	        for j in f.get('imports') or []:
+916735	            if isinstance(j, int) and 0 <= j < n and j != i:
+916736	                edges.add((i, j))
+916737	        for j in f.get('dependents') or []:
+916738	                edges.add((j, i))
+916740	    for a, b in sorted(edges):
+916741	        flat += [a, b]
+916742	        'schema': 'explore-visual-v1', 'cut': g.get('cut', ''), 'base': g.get('base', ''),
+916743	        'adapter': g.get('adapter', ''), 'sw': width,
+916744	        'roles': roles, 'topics': topics,
+916745	        'stages': [[STAGES[i], STAGE_TITLES[i], STAGE_COLOURS[i]] for i in range(4)],
+916746	        'repos': repos, 'dirs': dirs,
+916747	        'pats': [[k, pattern_colour(k), pat_count[k]] for k in pats], 'grey': UNIQUE_GREY,
+916748	        'n': col, 'e': flat, 'pipe': pipe, 'map': emap,
+916749	# ---------------------------------------------------------------- page
+916750	def read_asset(name):
+916751	    with open(os.path.join(ASSETS, name), encoding='utf-8') as fh:
+916752	def render_page(v):
+916753	    E = lambda s: html.escape(str(s), quote=True)
+916754	    top_repos = sorted(v['repos'], key=lambda r: (-r[2], r[0]))[:30]
+916755	    repo_list = ''.join('<li><a href="../repos/%s.html">%s</a> (%d lines, %d files)</li>' % (E(r[1]), E(r[0]), r[2], r[3])
+916756	                        for r in top_repos)
+916757	    topic_list = ''.join('<li><a href="../topics/%s.html">%s</a></li>' % (E(t[0]), E(t[1])) for t in v['topics'] if t[0])
+916758	    legend = ''.join('<li data-k="%d"><i style="background:%s"></i>%s</li>' % (i, E(r[2]), E(r[1]))
+916759	                     for i, r in enumerate(v['roles']))
+916760	    page = read_asset('template.html')
+916761	    for k, val in (('{{CSS}}', read_asset('app.css')), ('{{JS}}', read_asset('app.js')),
+916762	                   ('{{REPO_LIST}}', repo_list), ('{{TOPIC_LIST}}', topic_list), ('{{LEGEND}}', legend),
+916763	                   ('{{NFILES}}', '%d' % len(v['n']['r'])), ('{{NREPOS}}', '%d' % len(v['repos'])),
+916764	                   ('{{NEDGES}}', '%d' % (len(v['e']) // 2)), ('{{CUT}}', E(v['cut']))):
+916765	        page = page.replace(k, val)
+916766	    return page
+916767	README = """# Explore Code visualiser
+916768	`index.html` draws the GlobalGrid2050 code estate ({nfiles} files, {nrepos} repositories, {nedges} resolved
+916769	imports) on one canvas, from `graph.json`, which `tools/explore/visualise.py` computes from `../build_graph.json`
+916770	(cut {cut}{adapter}). Every coordinate is computed in Python, deterministically; the browser only draws.
+916771	Views (keys 1, 2, 3):
+916772	- **Pipeline**: columns Ingest | Transform | Engineering output | Unknown (the build's stage rule), repositories
+916773	  stacked inside each column, files as dots. Edges of the hovered or selected file are drawn; "all edges"
+916774	  draws them bundled repository to repository.
+916775	- **Estate map**: repositories as circles sized by lines, top-level folders inside, files as dots.
+916776	- **Flow**: a matrix of import counts between categories of the current colour mode, plus stage to stage.
+916777	Colour modes (key c): **role** (default; the palette in build_graph.json `roles`, from the website and Pipeline
+916778	News scheme), topic, stage, and **pattern**: files sharing a pattern key get the same stable colour, unique files
+916779	are grey, so repeated logic shows as repeated colour across repositories. Legend entries filter.
+916780	Reachability (key r): entry points are drawn as bright rings and files not reached from any entry point are
+916781	hollow and counted as "candidates for review". This is a static reading, never a deletion list.
+916782	Search/command bar (key /): a file name, path, repository or defined name; or `repo:NAME`, `topic:ID`,
+916783	`role:ID`, `pipeline`, `map`, `flow`, `colour pattern`. The URL hash keeps the view, selection, colour mode and
+916784	filters, so links can be shared. Click a file to list what it uses and what uses it, and open its section page.
+916785	No script: the page still lists repositories and topics as plain links.
+916786	BUDGET = 1900 * 1024  # bytes of graph.json; text is shortened step by step (deterministically) to fit
+916787	def write_outputs(g, out):
+916788	    for scale in (1.0, 0.8, 0.6, 0.45, 0.3, 0.0):
+916789	        v = compile_visual(g, scale)
+916790	        data = json.dumps(v, separators=(',', ':'), ensure_ascii=False)
+916791	        if len(data.encode('utf-8')) <= BUDGET:
+916792	    with open(os.path.join(out, 'graph.json'), 'w', encoding='utf-8', newline='\n') as fh:
+916793	        fh.write(data)
+916794	    with open(os.path.join(out, 'index.html'), 'w', encoding='utf-8', newline='\n') as fh:
+916795	        fh.write(render_page(v))
+916796	    with open(os.path.join(out, 'README.md'), 'w', encoding='utf-8', newline='\n') as fh:
+916797	        fh.write(README.format(nfiles=len(v['n']['r']), nrepos=len(v['repos']), nedges=len(v['e']) // 2,
+916798	                               cut=v['cut'] or 'unknown',
+916799	                               adapter='; synthesised from the Parquet tables' if v['adapter'] == 'parquet' else ''))
+916800	    return v, len(data.encode('utf-8'))
+916802	    src = ap.add_mutually_exclusive_group(required=True)
+916803	    src.add_argument('--graph', help='build_graph.json (contract explore-build-graph-v1)')
+916804	    src.add_argument('--from-parquet', metavar='DIR', help='explore-code/data directory (adapter)')
+916805	    ap.add_argument('--out', required=True, help='output directory, e.g. explore-code/visual')
+916806	    ap.add_argument('--dump-graph', help='with --from-parquet: also write the synthesised graph here')
+916808	    if a.graph:
+916809	        with open(a.graph, encoding='utf-8') as fh:
+916810	            g = json.load(fh)
+916811	        if not str(g.get('schema', '')).startswith('explore-build-graph-v1'):
+916812	            print('WARNING: unexpected schema %r' % g.get('schema'), file=sys.stderr)
+916813	        g = graph_from_parquet(a.from_parquet)
+916814	        if a.dump_graph:
+916815	            with open(a.dump_graph, 'w', encoding='utf-8') as fh:
+916816	                json.dump(g, fh, separators=(',', ':'), ensure_ascii=False)
+916817	    v, size = write_outputs(g, a.out)
+916818	    print('visual: %d files, %d edges, %d repos, graph.json %.0f KB -> %s'
+916819	          % (len(v['n']['r']), len(v['e']) // 2, len(v['repos']), size / 1024, a.out))
+916842	<details id="explore-code"><summary><span class="number">13</span><span class="title">Explore Code<small>Start here: the estate&#x27;s code, sorted for people and AI agents</small></span></summary><div class="inside"><p>The open code behind GlobalGrid2050 in about 1,900 readable pages, grouped by topic: cables, solar and storage, grid networks, maps, markets and AI agents. Each file carries a plain-English statement of what it does, what it uses and what uses it, with full-code search and links to the exact lines on GitHub.</p><a class="launch" href="https://ventusltd.github.io/cosmic/explore-code/">Open Explore Code &rarr;</a></div></details>
+916895	        self.assertEqual(rel["url"], "https://ventusltd.github.io/cosmic/explore-code/")
+916896	        self.assertRegex(rel["source_ref"], r"^https://github\.com/Ventusltd/(kuiper-belt|cosmic)/commit/[0-9a-f]{40}$")
+916900	        self.assertIn('href="https://ventusltd.github.io/cosmic/explore-code/">Open Explore Code', h)
+916904	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kuiper modular agent start</title><meta name="description" content="Canonical public engineering source keys for Gemini, Claude and ChatGPT"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/agents/"><style>body{background:#000;color:#fff;font:16px/1.6 monospace;max-width:960px;margin:32px auto;padding:0 20px}a{color:#66ccff}code{overflow-wrap:anywhere}section{border-top:1px solid #333}li{margin:12px 0}h2{font-size:18px}</style></head><body><header><p style="color:#66ccff">GLOBALGRID2050 / KUIPER</p><h1>Modular agent start</h1><p>One source directory for Gemini, Claude and ChatGPT. Default-branch observations, not production acceptance. Pages may lag; use raw text for the most recent committed index.</p><p><a href="../">Kuiper</a> · <a href="START.json">JSON</a> · <a href="START.md">Markdown</a> · <a href="https://raw.githubusercontent.com/Ventusltd/kuiper-belt/main/agents/START.md">Latest raw text</a></p><p>SHA-256: <code>516fe65a5a80fa5605bc3840a6bdb900b66d12a8b3e5049ee33309e8a836fcda</code></p></header><main><section><h2>Ventusltd/gemini</h2><p>Branch: main · Commit time: 2026-12-04T17:47:12Z</p><p>Commit <code>d65cb4c4266b2dda3a0578a1fd39706a0f440ac7</code><br>Tree <code>4016364e537af050b259dd8997a8207f9977709b</code></p><ul><li><a href="https://github.com/Ventusltd/gemini/blob/d65cb4c4266b2dda3a0578a1fd39706a0f440ac7/context/ACTIVE_TASKS.md">context/ACTIVE_TASKS.md</a><br>Blob <code>ad4a941ce40f1feae6e8ec5881040cdf9e82ebc7</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gemini/d65cb4c4266b2dda3a0578a1fd39706a0f440ac7/context/ACTIVE_TASKS.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gemini/d65cb4c4266b2dda3a0578a1fd39706a0f440ac7/context/ACTIVE_TASKS.md</code></li></ul></section><section><h2>Ventusltd/globalgrid2050</h2><p>Branch: main · Commit time: 2026-12-05T01:13:06Z</p><p>Commit <code>2afc82fc345c5a8f595603cbb4d3e20a6ad5e40c</code><br>Tree <code>5a906fbd5be0fecf6783ed490a8a1b809583e4ff</code></p><ul><li><a href="https://github.com/Ventusltd/globalgrid2050/blob/2afc82fc345c5a8f595603cbb4d3e20a6ad5e40c/index.html">index.html</a><br>Blob <code>cf1910cfb53034687a6679cf8ffbcc16d5a76f68</code><br><a href="https://raw.githubusercontent.com/Ventusltd/globalgrid2050/2afc82fc345c5a8f595603cbb4d3e20a6ad5e40c/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/globalgrid2050/2afc82fc345c5a8f595603cbb4d3e20a6ad5e40c/index.html</code></li></ul></section><section><h2>Ventusltd/gridatlas</h2><p>Branch: main · Commit time: 2026-12-04T02:22:05Z</p><p>Commit <code>f944f8dcbc09cd09c0895f0126682ec241cd576f</code><br>Tree <code>ee0c68ded9eeb1cb96acf599b97dbc7449858a5e</code></p><ul><li><a href="https://github.com/Ventusltd/gridatlas/blob/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/track/recorder.mjs">tools/satnav/track/recorder.mjs</a><br>Blob <code>e276d7ee32243b731eb4db1cdaf2f720da4c9dbc</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/track/recorder.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/track/recorder.mjs</code></li><li><a href="https://github.com/Ventusltd/gridatlas/blob/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/walk/gate/handoff.mjs">tools/satnav/walk/gate/handoff.mjs</a><br>Blob <code>d10d92161c141e360eccf25e3d3221c476fb9503</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/walk/gate/handoff.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/walk/gate/handoff.mjs</code></li></ul></section><section><h2>Ventusltd/neural-link-between-agents</h2><p>Branch: main · Commit time: 2026-12-05T01:06:13Z</p><p>Commit <code>f9aa094f1fd117db06b3758ce43faf761679cddb</code><br>Tree <code>edb0aeb3d7a1e22f0e061bd34a95774aba22f142</code></p><ul><li><a href="https://github.com/Ventusltd/neural-link-between-agents/blob/f9aa094f1fd117db06b3758ce43faf761679cddb/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</a><br>Blob <code>be7343585fa34776159aa278af804edfa1284794</code><br><a href="https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/f9aa094f1fd117db06b3758ce43faf761679cddb/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/f9aa094f1fd117db06b3758ce43faf761679cddb/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</code></li></ul></section><section><h2>Ventusltd/registry_of_all_content_in_repos_and_dependencies</h2><p>Branch: main · Commit time: 2026-12-04T13:07:50Z</p><p>Commit <code>27f6cdd62c34d733fa14c5b093e65339902db677</code><br>Tree <code>3db0e75ddb408729ba51da1fc5de5945f50cda3d</code></p><ul><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/27f6cdd62c34d733fa14c5b093e65339902db677/registry/kernel.json">registry/kernel.json</a><br>Blob <code>de03a566ecea0b3cba39c81b077ee20f3b240917</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/27f6cdd62c34d733fa14c5b093e65339902db677/registry/kernel.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/27f6cdd62c34d733fa14c5b093e65339902db677/registry/kernel.json</code></li><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/27f6cdd62c34d733fa14c5b093e65339902db677/registry/graph_latest.json">registry/graph_latest.json</a><br>Blob <code>6e9f5754fe6a08aa5b6415c33e7dfc2c073a17f1</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/27f6cdd62c34d733fa14c5b093e65339902db677/registry/graph_latest.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/27f6cdd62c34d733fa14c5b093e65339902db677/registry/graph_latest.json</code></li></ul></section><section><h2>Ventusltd/satnav</h2><p>Branch: main · Commit time: 2026-11-29T20:06:53Z</p><p>Commit <code>ea69138ca5d5a9632233220e5cbe1cd3f1c83432</code><br>Tree <code>399a9ad60329a9ad8ad9e7f52ff27e378e064356</code></p><ul><li><a href="https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">scope/index.html</a><br>Blob <code>2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff</code><br><a href="https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html</code></li></ul></section><section><h2>Ventusltd/spiders</h2><p>Branch: main · Commit time: 2026-12-05T02:52:42Z</p><p>Commit <code>a8b790d2a39df26568386182a36b04c473b0c57b</code><br>Tree <code>bef15cb1b85bef5d15eb95ce9f2351df2fde4e09</code></p><ul><li><a href="https://github.com/Ventusltd/spiders/blob/a8b790d2a39df26568386182a36b04c473b0c57b/AI_NEW_REPO_MEMORY_LOADER.md">AI_NEW_REPO_MEMORY_LOADER.md</a><br>Blob <code>4c62805c441f6aab92015abb154a814f4b742735</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/a8b790d2a39df26568386182a36b04c473b0c57b/AI_NEW_REPO_MEMORY_LOADER.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/a8b790d2a39df26568386182a36b04c473b0c57b/AI_NEW_REPO_MEMORY_LOADER.md</code></li><li><a href="https://github.com/Ventusltd/spiders/blob/a8b790d2a39df26568386182a36b04c473b0c57b/species/genome-spider/receipts/LATEST.json">species/genome-spider/receipts/LATEST.json</a><br>Blob <code>a92448e75a6a0832291a0ec32450b776034ce439</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/a8b790d2a39df26568386182a36b04c473b0c57b/species/genome-spider/receipts/LATEST.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/a8b790d2a39df26568386182a36b04c473b0c57b/species/genome-spider/receipts/LATEST.json</code></li></ul></section><section><h2>Ventusltd/vedic-</h2><p>Branch: main · Commit time: 2026-12-05T02:20:59Z</p><p>Commit <code>7536d22703c77d2d6803f2d75aa970ae1b07ae72</code><br>Tree <code>b3c28284933ae49d3febb973d692855ede60b4cb</code></p><ul><li><a href="https://github.com/Ventusltd/vedic-/blob/7536d22703c77d2d6803f2d75aa970ae1b07ae72/data/satnav-source-contracts.json">data/satnav-source-contracts.json</a><br>Blob <code>14f9e6991c887b970849085eba2f006041f73217</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/7536d22703c77d2d6803f2d75aa970ae1b07ae72/data/satnav-source-contracts.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/7536d22703c77d2d6803f2d75aa970ae1b07ae72/data/satnav-source-contracts.json</code></li><li><a href="https://github.com/Ventusltd/vedic-/blob/7536d22703c77d2d6803f2d75aa970ae1b07ae72/docs/PAGED-COMMAND-REUSE.md">docs/PAGED-COMMAND-REUSE.md</a><br>Blob <code>7b100d3edcaae9c7895abb17ebbb7dec742b5eab</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/7536d22703c77d2d6803f2d75aa970ae1b07ae72/docs/PAGED-COMMAND-REUSE.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/7536d22703c77d2d6803f2d75aa970ae1b07ae72/docs/PAGED-COMMAND-REUSE.md</code></li></ul></section><section><h2>Ventusltd/ventus-grid-engine</h2><p>Branch: main · Commit time: 2026-11-29T15:10:36Z</p><p>Commit <code>ad566356a44e006682e956483d569f31ddbb9630</code><br>Tree <code>518d1e81b8807f4103896468f6a8296d256a4756</code></p><ul><li><a href="https://github.com/Ventusltd/ventus-grid-engine/blob/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">deeplink/contract.js</a><br>Blob <code>c0c9103f9198d2e8c76221fdc5138ad1e1f1da73</code><br><a href="https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js</code></li></ul></section></main></body></html>
+916905	"""Propose VEDIC word candidates from recurring code units (never accepted automatically).
+916906	Reads out/units.parquet (see CONTRACT.md), clusters exact and near-duplicate units, scores each
+916907	cluster with the weights in rules.json, gates them with its thresholds and writes
+916908	candidates.parquet, candidates.md, clusters-summary.json, plus one ledger line in runs.tsv.
+916917	POLICY = "vedic-fingerprint-minhash-lsh-v1"
+916918	STATE = "CANDIDATE"
+916919	RUNS_HEADER = ("utc_time_with_offset", "rules_version", "rules_sha256", "units", "clusters",
+916920	               "candidates", "top_candidate")
+916921	UNIT_COLUMNS = ("unit_id", "repo", "commit", "path", "lang", "kind", "name", "params", "line_from",
+916922	                "line_to", "n_lines", "n_tokens", "struct_hash", "minhash", "doc", "calls",
+916923	                "unit_terms", "side_effects", "pure")
+916924	CANDIDATE_SCHEMA = pa.schema([
+916925	    ("cluster_id", pa.string()), ("score", pa.float64()), ("struct_hash", pa.string()),
+916926	    ("size", pa.int32()), ("repos", pa.list_(pa.string())), ("n_repos", pa.int32()),
+916927	    ("names", pa.list_(pa.string())), ("suggested_word", pa.string()),
+916928	    ("already_vedic", pa.string()), ("capability_draft", pa.string()),
+916929	    ("units_found", pa.list_(pa.string())), ("pure_share", pa.float64()),
+916930	    ("import_hint", pa.string()), ("members", pa.list_(pa.string())),
+916931	    ("rules_version", pa.string()), ("state", pa.string()),
+916932	    ("sibling_clusters", pa.list_(pa.string())),
+916934	# ---------------------------------------------------------------- rules and inputs
+916936	    with Path(path).open("rb") as file:
+916938	def load_rules(path):
+916939	    rules = json.loads(Path(path).read_text(encoding="utf-8"))
+916940	    for key in ("rules_version", "cluster", "candidate", "weights", "scales", "verb_lexicon",
+916941	                "stop_names"):
+916942	        if key not in rules:
+916943	            raise ValueError(f"rules.json is missing {key!r}")
+916944	    cluster = rules["cluster"]
+916945	    if cluster["lsh_bands"] * cluster["lsh_rows"] > 64:
+916946	        raise ValueError("lsh_bands * lsh_rows must not exceed the 64 MinHash values")
+916948	def load_units(path):
+916950	    missing = [c for c in UNIT_COLUMNS if c not in table.column_names]
+916952	        raise ValueError(f"units.parquet is missing columns {missing}")
+916953	    return table.select(list(UNIT_COLUMNS)).to_pylist()
+916954	def load_dictionary_entries(path):
+916955	    """Dictionary entries sorted by number (empty list if there is no dictionary)."""
+916956	    if path is None or not Path(path).exists():
+916958	    data = json.loads(Path(path).read_text(encoding="utf-8"))
+916959	    entries = data.get("entries", data) if isinstance(data, dict) else data
+916960	    return sorted((e for e in entries if e.get("word")),
+916961	                  key=lambda e: (e.get("number") or 0, e.get("word") or ""))
+916962	def load_dictionary(path):
+916963	    """Map a translation_ref's last segment to the existing VEDIC word (lowest number wins)."""
+916964	    by_name = {}
+916965	    for entry in load_dictionary_entries(path):
+916966	        ref = entry.get("translation_ref")
+916968	            by_name.setdefault(ref.rsplit(":", 1)[-1], entry["word"])
+916969	# ---------------------------------------------------------------- names and words
+916970	def name_pieces(name):
+916971	    """Split camelCase, PascalCase, snake_case, kebab-case and digits into lower-case pieces."""
+916972	    pieces = []
+916973	    for part in re.split(r"[^A-Za-z0-9]+", name or ""):
+916974	        pieces += re.findall(r"[A-Z]+(?=[A-Z][a-z]|\d|$)|[A-Z]?[a-z]+|[A-Z]+|\d+", part)
+916975	    return [p.lower() for p in pieces if p]
+916976	def stop_matcher(rules):
+916977	    """Return a predicate: True for names never worth a word (stop_names, stop_name_regex)."""
+916978	    stops = {s.lower() for s in rules["stop_names"]}
+916979	    patterns = [re.compile(r) for r in rules.get("stop_name_regex", [])]
+916980	    return lambda name: (name or "").lower() in stops or any(p.search(name or "") for p in patterns)
+916981	def singular(piece):
+916982	    return piece[:-1] if len(piece) > 3 and piece.endswith("s") and not piece.endswith("ss") else piece
+916983	def entry_pieces(entry):
+916984	    """Name pieces of a dictionary entry's translation_ref name, inputs and output (singularised)."""
+916985	    ref = (entry.get("translation_ref") or "").rsplit(":", 1)[-1]
+916986	    words = [ref] + [str(x) for x in entry.get("inputs") or []] + [str(entry.get("output") or "")]
+916987	    return {singular(p) for w in words for p in name_pieces(w) if p.isalpha() and len(p) >= 2}
+916988	def is_noun(word, rules):
+916989	    return word.upper() in {w.upper() for w in rules.get("noun_words", [])}
+916990	def dictionary_word(names, entries):
+916991	    """Existing dictionary word for these member names, or ''.
+916992	    1. An entry whose translation_ref name equals a member name of two or more word pieces (names in
+916993	       order, lowest number wins).
+916994	    2. Otherwise an entry whose word pieces all appear in the top name and whose translation_ref name,
+916995	       inputs or output share the most pieces with the top name (at least two shared pieces; ties go
+916996	       to the lower dictionary number). A lead for review, not proof of identity."""
+917001	            by_ref.setdefault(ref.rsplit(":", 1)[-1], entry["word"])
+917003	        # Bare one-piece names (apply, load, index) are too common to identify an entry by name alone.
+917004	        if name in by_ref and len({p for p in name_pieces(name) if p.isalpha()}) >= 2:
+917005	            return by_ref[name]
+917006	    pieces = {singular(p) for p in name_pieces(names[0] if names else "")}
+917007	    best, best_overlap = "", 1
+917008	        word_pieces = {singular(p) for p in name_pieces(entry["word"])}
+917009	        if not word_pieces or not word_pieces <= pieces:
+917010	        overlap = len(pieces & (entry_pieces(entry) | word_pieces))
+917011	        if overlap > best_overlap:
+917012	            best, best_overlap = entry["word"], overlap
+917014	def suggest_word(name, rules, names=None, entries=None):
+917015	    """(word, known): an existing dictionary word that fits (see dictionary_word); else the verb_lexicon
+917016	    word of the top name: a leading verb, else the first noun (noun_words), else the first hit; else
+917017	    UPPER of the first non-generic word piece of 3+ letters; else ''."""
+917018	    word = dictionary_word(names or [name], entries or [])
+917019	    if word:
+917020	        return word, True
+917021	    lexicon = {k.lower(): v for k, v in rules["verb_lexicon"].items()}
+917022	    generic = {g.lower() for g in rules.get("generic_pieces", [])}
+917023	    pieces = name_pieces(name)
+917024	    hits = [(i, lexicon[p]) for i, p in enumerate(pieces) if p in lexicon]
+917026	        # A verb in leading position (after generic pieces such as get/compute) names the action:
+917027	        # drawCircle -> PRESENT. Later in a name a lexicon verb is usually a noun (lossLoadFactor,
+917028	        # heightStore), so a noun hit is preferred there; otherwise the first hit.
+917029	        lead = next((i for i, p in enumerate(pieces) if p not in generic), None)
+917030	        if hits[0][0] == lead and not is_noun(hits[0][1], rules):
+917031	            return hits[0][1], True
+917032	        nouns = [w for _, w in hits if is_noun(w, rules)]
+917033	        return (nouns or [hits[0][1]])[0], True
+917034	    for piece in pieces:
+917035	        if piece not in generic and piece.isalpha() and len(piece) >= 3:
+917036	            return piece.upper(), False
+917037	    return "", False
+917038	def first_sentence(text):
+917039	    text = " ".join((text or "").split())
+917041	    match = re.search(r"^(.+?[.!?])(\s|$)", text)
+917042	    return (match.group(1) if match else text).strip()
+917045	    def __init__(self, n):
+917046	        self.parent = list(range(n))
+917048	        while self.parent[x] != x:
+917049	            self.parent[x] = self.parent[self.parent[x]]
+917050	            x = self.parent[x]
+917055	            # Smaller index becomes root: result is independent of pair order.
+917056	            self.parent[max(ra, rb)] = min(ra, rb)
+917057	def lsh_pairs(signatures, bands, rows, max_bucket):
+917058	    """Candidate pairs (i < j) of rows sharing any LSH band. Deterministic in input order."""
+917059	    n = len(signatures)
+917061	    if n < 2:
+917062	        return pairs
+917063	    for band in range(bands):
+917064	        block = signatures[:, band * rows:(band + 1) * rows]
+917065	        buckets = defaultdict(list)
+917067	            buckets[block[i].tobytes()].append(i)
+917068	        for members in buckets.values():
+917069	            if len(members) < 2:
+917070	            if len(members) <= max_bucket:
+917071	                pairs.update((a, b) for x, a in enumerate(members) for b in members[x + 1:])
+917072	                # Oversized bucket (usually boilerplate): compare each member with the first only.
+917073	                head = members[0]
+917074	                pairs.update((head, b) for b in members[1:])
+917076	def cluster_units(units, rules):
+917077	    """Exact groups by struct_hash, then near-duplicate merge by MinHash LSH. Returns clusters
+917078	    as sorted lists of unit indices, plus counts."""
+917079	    cfg = rules["cluster"]
+917081	    for index, unit in enumerate(units):
+917082	        groups[unit["struct_hash"]].append(index)
+917083	    keys = sorted(groups)
+917084	    stats = {"exact_groups": len(keys), "lsh_candidate_pairs": 0, "near_pairs_verified": 0}
+917085	    if not keys:
+917086	        return [], stats
+917087	    width = cfg["lsh_bands"] * cfg["lsh_rows"]
+917088	    signatures = np.zeros((len(keys), 64), dtype=np.uint32)
+917089	    for row, key in enumerate(keys):
+917090	        values = units[groups[key][0]]["minhash"] or []
+917091	        if len(values) != 64:
+917092	            raise ValueError(f"minhash must hold 64 values (unit {units[groups[key][0]]['unit_id']})")
+917093	        signatures[row] = values
+917094	    pairs = lsh_pairs(signatures[:, :width], cfg["lsh_bands"], cfg["lsh_rows"],
+917095	                      cfg.get("lsh_max_bucket", 400))
+917096	    stats["lsh_candidate_pairs"] = len(pairs)
+917097	    uf = UnionFind(len(keys))
+917098	    edges = defaultdict(set)
+917099	    for a, b in sorted(pairs):
+917100	        if float(np.mean(signatures[a] == signatures[b])) >= cfg["near_jaccard"]:
+917101	            stats["near_pairs_verified"] += 1
+917102	            uf.union(a, b)
+917103	            edges[a].add(b)
+917104	            edges[b].add(a)
+917105	    components = defaultdict(list)
+917106	    for row in range(len(keys)):
+917107	        components[uf.find(row)].append(row)
+917108	    floor = cfg["near_jaccard"] - cfg.get("split_margin", 0.1)
+917109	    weights = [len(groups[key]) for key in keys]
+917110	    stats["clusters_split"] = 0
+917111	    stats["clusters_from_splits"] = 0
+917112	    for rows in components.values():
+917113	        parts = tighten(sorted(rows), signatures, weights, edges, cfg["near_jaccard"], floor)
+917114	        if len(parts) > 1:
+917115	            stats["clusters_split"] += 1
+917116	            stats["clusters_from_splits"] += len(parts)
+917117	        for part in parts:
+917118	            out.append(sorted(i for row in part for i in groups[keys[row]]))
+917120	def medoid_average(rows, signatures, weights):
+917121	    """Medoid of exact groups `rows` (largest weighted sum of estimated Jaccard to the others; lowest
+917122	    row on ties) and the unit-weighted average estimated Jaccard of the other groups' units to it."""
+917123	    sig = signatures[rows]
+917124	    sim = (sig[:, None, :] == sig[None, :, :]).mean(axis=2)
+917125	    w = np.array([weights[r] for r in rows], dtype=float)
+917126	    totals = (sim * w[None, :]).sum(axis=1) - w  # exclude self
+917127	    m = int(np.argmax(totals))  # argmax returns the first maximum: deterministic
+917128	    others = [j for j in range(len(rows)) if j != m]
+917129	    if not others:
+917130	        return m, 1.0, sim
+917131	    avg = float(sum(w[j] * sim[m, j] for j in others) / sum(w[j] for j in others))
+917132	    return m, avg, sim
+917133	def tighten(rows, signatures, weights, edges, near, floor):
+917134	    """Split a union-find component whose members drifted away from its medoid (LSH chaining).
+917135	    If the average estimated Jaccard of the other members to the medoid is below `floor`, the medoid
+917136	    keeps the groups within `near` of it; the rest are re-joined by their own verified pairs only,
+917137	    and each of those parts is tightened again. Returns a list of row lists."""
+917138	    if len(rows) < 3:
+917139	        return [rows]
+917140	    m, avg, sim = medoid_average(rows, signatures, weights)
+917141	    if avg >= floor:
+917142	    core = [rows[j] for j in range(len(rows)) if j == m or sim[m, j] >= near]
+917143	    rest = [r for r in rows if r not in set(core)]
+917144	    parts, seen = [core], set()
+917145	    restset = set(rest)
+917146	    for start in rest:
+917147	        if start in seen:
+917148	        comp, stack = [], [start]
+917149	        seen.add(start)
+917151	            x = stack.pop()
+917152	            comp.append(x)
+917153	            for y in sorted(edges[x]):
+917154	                if y in restset and y not in seen:
+917155	                    seen.add(y)
+917156	                    stack.append(y)
+917157	        parts.extend(tighten(sorted(comp), signatures, weights, edges, near, floor))
+917159	def cluster_id(unit_ids):
+917160	    return hashlib.sha256("\n".join(sorted(unit_ids)).encode()).hexdigest()[:12]
+917161	# ---------------------------------------------------------------- scoring
+917162	def size_sanity(median_lines, scales):
+917163	    low, high = scales["ideal_lines_min"], scales["ideal_lines_max"]
+917164	    if median_lines < low:
+917165	        return max(0.0, median_lines / low)
+917166	    if median_lines <= high:
+917168	    return max(0.0, 1.0 - math.log(median_lines / high) / math.log(scales["huge_lines_factor"]))
+917169	def useful_doc(doc, patterns):
+917170	    """The doc, unless empty or matching doc_ignore_regex (generated annotations, banners)."""
+917171	    doc = " ".join((doc or "").split())
+917172	    return "" if not doc or any(p.search(doc) for p in patterns) else doc
+917173	def useful_terms(terms, rules):
+917174	    ignore = {t.lower() for t in rules.get("unit_terms_ignore", [])}
+917175	    return [t for t in terms or [] if t.lower() not in ignore]
+917176	def name_specificity(name, rules):
+917177	    """Share of up to two distinctive (non-generic, 2+ letter) pieces in the name."""
+917178	    pieces = [p for p in name_pieces(name) if p.isalpha() and len(p) >= 2 and p not in generic]
+917179	    return min(1.0, len(set(pieces)) / 2)
+917180	def score_parts(members, n_callers, verb_known, rules, doc_patterns=()):
+917181	    """Each part is in [0, 1]; the score is the weighted sum scaled so full marks = 100."""
+917182	    s = rules["scales"]
+917183	    size = len(members)
+917184	    per_repo = Counter(u["repo"] for u in members)
+917185	    repos = set(per_repo)
+917186	    # Copies within one repository count up to recurrence_per_repo_cap towards recurrence.
+917187	    cap = s.get("recurrence_per_repo_cap") or size
+917188	    effective = sum(min(cap, c) for c in per_repo.values())
+917189	    names = Counter(u["name"] for u in members)
+917190	    terms = {t for u in members for t in useful_terms(u["unit_terms"], rules)}
+917191	    lines = sorted(u["n_lines"] for u in members)
+917192	        "recurrence": (min(1.0, math.log(effective) / math.log(s["recurrence_size_cap"]))
+917193	                       if effective > 1 else 0.0),
+917194	        "spread": min(1.0, (len(repos) - 1) / max(1, s["spread_repos_cap"] - 1)),
+917195	        "purity": sum(bool(u["pure"]) for u in members) / size,
+917196	        "unit_terms": min(1.0, len(terms) / s["unit_terms_cap"]),
+917197	        "doc": 1.0 if any(useful_doc(u["doc"], doc_patterns) for u in members) else 0.0,
+917198	        "called_by": min(1.0, math.log1p(n_callers) / math.log1p(s["called_by_cap"])),
+917199	        "name_consensus": names.most_common(1)[0][1] / size,
+917200	        "size_sanity": size_sanity(lines[len(lines) // 2], s),
+917201	        "verb_known": 1.0 if verb_known else 0.0,
+917202	        "name_specificity": name_specificity(names.most_common(1)[0][0], rules),
+917203	def weighted_score(parts, weights):
+917204	    total = sum(weights.values())
+917206	    return round(100.0 * sum(weights[k] * parts.get(k, 0.0) for k in weights) / total, 3)
+917207	# ---------------------------------------------------------------- drafting from evidence
+917208	def most_common_sorted(counter):
+917209	    return [k for k, _ in sorted(counter.items(), key=lambda kv: (-kv[1], kv[0]))]
+917210	def capability_draft(members, top_name, doc_patterns=()):
+917211	    docs = Counter(first_sentence(useful_doc(u["doc"], doc_patterns)) for u in members)
+917212	    docs.pop("", None)
+917213	    if docs:
+917214	        return sorted(docs.items(), key=lambda kv: (-kv[1], -len(kv[0]), kv[0]))[0][0]
+917215	    named = [u for u in members if u["name"] == top_name] or members
+917216	    params = Counter(tuple(u["params"] or []) for u in named)
+917217	    best = sorted(params.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+917218	    subject = " ".join(p for p in name_pieces(top_name) if p.isalpha()) or top_name
+917219	    kind = Counter(u["kind"] for u in named).most_common(1)[0][0]
+917220	    if kind == "class":
+917221	        return f"Defines {subject} (draft from name only; no docstring)"
+917222	    where = f"from {', '.join(best)}" if best else "with no parameters"
+917223	    return f"Computes {subject} {where} (draft from name and parameters; no docstring)"
+917224	def github_url(unit, owner):
+917225	    repo = unit["repo"] if "/" in unit["repo"] else f"{owner}/{unit['repo']}"
+917226	    return (f"https://github.com/{repo}/blob/{unit['commit']}/{unit['path']}"
+917227	            f"#L{unit['line_from']}-L{unit['line_to']}")
+917228	# ---------------------------------------------------------------- pipeline
+917229	def analyse(units_path, rules_path, dictionary_path, out_dir, ledger=None, latest=None):
+917231	    rules = load_rules(rules_path)
+917232	    rules_sha = sha256_file(rules_path)
+917233	    cfg, gate, weights = rules["cluster"], rules["candidate"], rules["weights"]
+917234	    all_units = load_units(units_path)
+917235	    entries = load_dictionary_entries(dictionary_path)
+917236	    vedic = load_dictionary(dictionary_path)
+917237	    is_stop = stop_matcher(rules)
+917238	    doc_patterns = [re.compile(r, re.IGNORECASE) for r in rules.get("doc_ignore_regex", [])]
+917239	    kept, dropped_small, dropped_stop = [], 0, 0
+917240	    for unit in all_units:
+917241	        if (unit["n_tokens"] or 0) < cfg["min_tokens"]:
+917242	            dropped_small += 1
+917243	        elif is_stop(unit["name"]):
+917244	            dropped_stop += 1
+917245	            kept.append(unit)
+917246	    kept.sort(key=lambda u: u["unit_id"])
+917247	    clusters, cluster_stats = cluster_units(kept, rules)
+917248	    # Pre-gate on cheap facts so caller evidence is only gathered for plausible clusters.
+917249	    plausible = []
+917250	    for indices in clusters:
+917251	        members = [kept[i] for i in indices]
+917252	        if len(members) < gate["min_units"] or len({u["repo"] for u in members}) < gate["min_repos"]:
+917253	        if sum(bool(u["pure"]) for u in members) / len(members) < gate["require_pure_share"]:
+917254	        plausible.append(members)
+917255	    wanted = {u["name"] for members in plausible for u in members}
+917256	    callers = defaultdict(set)
+917257	        for called in unit["calls"] or []:
+917258	            if called in wanted:
+917259	                callers[called].add(unit["unit_id"])
+917260	    rows, parts_by_id, links = [], {}, {}
+917261	    for members in plausible:
+917262	        members.sort(key=lambda u: (u["repo"], u["path"], u["line_from"], u["unit_id"]))
+917263	        member_ids = [u["unit_id"] for u in members]
+917264	        own = set(member_ids)
+917265	        names = most_common_sorted(Counter(u["name"] for u in members))
+917266	        caller_ids = set().union(*(callers[n] for n in set(names))) - own
+917267	        word, known = suggest_word(names[0], rules, names, entries)
+917268	        parts = score_parts(members, len(caller_ids), known, rules, doc_patterns)
+917269	        score = weighted_score(parts, weights)
+917270	        if score < gate.get("min_score", 0):
+917271	        per_name = {n: len(callers[n] - own) for n in names}
+917272	        hinted = sorted(members, key=lambda u: (-per_name[u["name"]], u["repo"], u["path"],
+917273	                                                u["line_from"]))[0]
+917274	        cid = cluster_id(member_ids)
+917276	            "cluster_id": cid,
+917277	            "score": score,
+917278	            "struct_hash": most_common_sorted(Counter(u["struct_hash"] for u in members))[0],
+917279	            "size": len(members),
+917280	            "repos": sorted({u["repo"] for u in members}),
+917281	            "n_repos": len({u["repo"] for u in members}),
+917282	            "names": names,
+917283	            "suggested_word": word,
+917284	            "already_vedic": next((vedic[n] for n in names if n in vedic), ""),
+917285	            "capability_draft": capability_draft(members, names[0], doc_patterns),
+917286	            "units_found": most_common_sorted(Counter(
+917287	                t for u in members for t in set(useful_terms(u["unit_terms"], rules)))),
+917288	            "pure_share": round(sum(bool(u["pure"]) for u in members) / len(members), 4),
+917289	            "import_hint": f"{hinted['repo']}/{hinted['path']}::{hinted['name']}",
+917290	            "members": member_ids,
+917291	            "rules_version": rules["rules_version"],
+917292	            "state": STATE,
+917293	        parts_by_id[cid] = parts
+917294	        # Three examples from distinct repos first.
+917295	        seen, examples = set(), []
+917296	        for u in members:
+917297	            if u["repo"] not in seen:
+917298	                seen.add(u["repo"])
+917299	                examples.append(u)
+917300	        examples = (examples + [u for u in members if u not in examples])[:3]
+917301	        links[cid] = [(f"{u['repo']}:{u['path']}", github_url(u, rules.get("github_owner", ""))) for u in examples]
+917302	    rows.sort(key=lambda r: (-r["score"], r["cluster_id"]))
+917303	    mark_siblings(rows)
+917304	    if gate.get("max_candidates"):
+917305	        rows = rows[:gate["max_candidates"]]
+917308	    pq.write_table(pa.Table.from_pylist(rows, schema=CANDIDATE_SCHEMA), out / "candidates.parquet",
+917309	                   compression="zstd")
+917310	    (out / "candidates.md").write_text(render_markdown(rows[:100], parts_by_id, links, rules, rules_sha),
+917311	                                       encoding="utf-8")
+917312	    runtime = round(perf_counter() - started, 3)
+917313	    top = rows[0] if rows else None
+917314	    top_text = f"{top['suggested_word'] or '?'}:{top['names'][0]}:{top['score']}" if top else ""
+917316	        "schema": "vedic-fingerprint-clusters-summary-v1",
+917318	        "rules_version": rules["rules_version"],
+917319	        "rules_sha256": rules_sha,
+917320	        "units_sha256": sha256_file(units_path),
+917321	        "units_total": len(all_units),
+917322	        "units_dropped_below_min_tokens": dropped_small,
+917323	        "units_dropped_stop_names": dropped_stop,
+917324	        "units_clustered": len(kept),
+917326	        "clusters_with_2plus_units": sum(len(c) > 1 for c in clusters),
+917327	        **cluster_stats,
+917328	        "clusters_passing_size_repo_purity": len(plausible),
+917329	        "candidates": len(rows),
+917330	        "candidates_already_vedic": sum(bool(r["already_vedic"]) for r in rows),
+917331	        "thresholds": {"cluster": cfg, "candidate": gate},
+917332	        "weights": weights,
+917333	        "top_candidate": top_text,
+917334	        "runtime_seconds": runtime,
+917336	            "Candidates are proposals for review; none is accepted into dictionary.json automatically.",
+917337	            "Near-duplicate merging is transitive (union-find): members of one cluster need not all be near each other.",
+917338	            "Structural similarity is not semantic equivalence; equal structure can compute different things.",
+917339	            "Called-by evidence matches names only, not resolved imports; common names inflate it.",
+917340	            "suggested_word and capability_draft come from names, parameters and docstrings, not from execution.",
+917342	    (out / "clusters-summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+917343	    append_run(Path(ledger) if ledger else HERE / "runs.tsv",
+917344	               (datetime.now(timezone.utc).isoformat(timespec="seconds"), rules["rules_version"],
+917345	                rules_sha, len(all_units), len(clusters), len(rows), top_text))
+917346	    if latest is not False:
+917347	        Path(latest or HERE / "LATEST.md").write_text(
+917348	            render_latest(rows[:25], summary), encoding="utf-8")
+917350	def mark_siblings(rows):
+917351	    """Clusters sharing a top name and the same already_vedic word (or both none) stay separate (their
+917352	    structure differs) but each lists the others, in rank order, in sibling_clusters, so a reviewer
+917353	    reads them together (describe x3, createGeoJSONCircle x2)."""
+917354	    by_key = defaultdict(list)
+917355	        by_key[(r["names"][0], r["already_vedic"])].append(r["cluster_id"])
+917356	        group = by_key[(r["names"][0], r["already_vedic"])]
+917357	        r["sibling_clusters"] = [c for c in group if c != r["cluster_id"]]
+917358	def append_run(path, values):
+917360	    new = not path.exists() or path.stat().st_size == 0
+917361	    with path.open("a", encoding="utf-8") as file:
+917362	        if new:
+917363	            file.write("\t".join(RUNS_HEADER) + "\n")
+917364	        file.write("\t".join(str(v).replace("\t", " ").replace("\n", " ") for v in values) + "\n")
+917366	    return str(text).replace("|", "\\|").replace("\n", " ")
+917367	def names_cell(r):
+917368	    text = ", ".join(r["names"][:3])
+917369	    sib = r.get("sibling_clusters") or []
+917370	    return text + (f" (+{len(sib)} sibling{'s' if len(sib) > 1 else ''})" if sib else "")
+917371	def render_markdown(rows, parts_by_id, links, rules, rules_sha):
+917373	        "# VEDIC fingerprint candidates",
+917375	        f"Rules `{rules['rules_version']}` (sha256 `{rules_sha[:12]}`). State of every row: `{STATE}`.",
+917376	        "Nothing here is accepted automatically: each row needs human or AI review before any",
+917377	        "entry is added to `data/dictionary.json`. Structural likeness is not semantic equivalence.",
+917378	        "| # | word | names | already VEDIC | repos | units | score | pure | units found | capability draft | examples |",
+917379	        "|---|---|---|---|---|---|---|---|---|---|---|",
+917381	    for rank, r in enumerate(rows, 1):
+917382	        examples = "<br>".join(f"[{cell(label)}]({url})" for label, url in links[r["cluster_id"]])
+917383	        lines.append("| " + " | ".join(cell(v) for v in (
+917384	            rank, r["suggested_word"] or "-", names_cell(r), r["already_vedic"] or "-",
+917385	            r["n_repos"], r["size"], f"{r['score']:.1f}", f"{r['pure_share']:.2f}",
+917386	            ", ".join(r["units_found"][:5]) or "-", r["capability_draft"][:140])) + f" | {examples} |")
+917387	    lines += ["", "## Score parts (0-1) for the rows above", "",
+917388	              "| # | cluster | " + " | ".join(rules["weights"]) + " |",
+917389	              "|---|---|" + "---|" * len(rules["weights"])]
+917390	        p = parts_by_id[r["cluster_id"]]
+917391	        lines.append(f"| {rank} | `{r['cluster_id']}` | " +
+917392	                     " | ".join(f"{p.get(k, 0.0):.2f}" for k in rules["weights"]) + " |")
+917394	def render_latest(rows, summary):
+917395	        "# Latest fingerprint candidates (summary)",
+917396	        f"Rules `{summary['rules_version']}` (sha256 `{summary['rules_sha256'][:12]}`): "
+917397	        f"{summary['units_total']} units, {summary['clusters']} clusters, "
+917398	        f"{summary['candidates']} candidates. All are `{STATE}`; none is accepted automatically.",
+917399	        "Regenerated by `fingerprints/candidates.py`; full table in `fingerprints/out/candidates.md`.",
+917400	        "| # | word | names | already VEDIC | repos | units | score |",
+917401	        "|---|---|---|---|---|---|---|",
+917402	            r["n_repos"], r["size"], f"{r['score']:.1f}")) + " |")
+917404	    parser.add_argument("--units", type=Path, default=HERE / "out" / "units.parquet")
+917405	    parser.add_argument("--rules", type=Path, default=HERE / "rules.json")
+917406	    parser.add_argument("--dictionary", type=Path, default=HERE.parent / "data" / "dictionary.json")
+917407	    parser.add_argument("--out", type=Path, default=HERE / "out")
+917408	    parser.add_argument("--ledger", type=Path, default=HERE / "runs.tsv",
+917409	                        help="runs ledger to append one line to (default fingerprints/runs.tsv)")
+917410	    parser.add_argument("--latest", type=Path, default=HERE / "LATEST.md",
+917411	                        help="small committed summary of the top candidates")
+917413	    summary = analyse(args.units, args.rules, args.dictionary, args.out, args.ledger, args.latest)
+917414	    print(json.dumps({k: summary[k] for k in ("rules_version", "units_total", "units_clustered",
+917415	                                              "clusters", "candidates", "top_candidate",
+917416	                                              "runtime_seconds")}, indent=2))
+917417	"""Attach Elements catalogue keys and a proposed Periodic Table category to fingerprint candidates.
+917418	Optional step after candidates.py (and after modular_join.py when a Modular Star database is at hand).
+917419	Everything it adds is a PROPOSAL for review, like the candidates themselves: nothing is accepted into
+917420	data/dictionary.json, and VEDIC reuses existing identities (Elements block keys, Modular Star family
+917421	numbers, the dictionary's periodic categories) without inventing or renumbering any.
+917422	Elements catalogue keys (Ventusltd/elements, catalogue/elements.json), strongest evidence first:
+917423	  family       the candidate's Modular Star families (ms_families, from modular_join.py) appear in the
+917424	               element's function_keys (`family:N`): identical logic, exact identity
+917425	  path+name    a member's repo and path equal one of the element's files and its name is one of the
+917426	               element's function names (catalogue/functions.json)
+917427	  path         a member's repo and path equal one of the element's files
+917428	  path-family  the same once a 20YYMMDD[hhmm] timestamp folder or prefix is masked in both paths
+917429	  name         a member name equals the name of one of the element's function_keys
+917430	               (names from catalogue/functions.json); names of one word piece are too common and skipped
+917431	Proposed periodic category, from the existing dictionary only:
+917432	  already_vedic   the category of the dictionary entry the candidate already matches by name
+917433	  nearest         otherwise a vote of the (up to) three dictionary entries whose word, translation_ref
+917434	                  name, inputs and output share most name pieces with the candidate's names, suggested
+917435	                  word and units found (Jaccard of singularised pieces, at least MIN_SIMILARITY, and at
+917436	                  least one shared piece from the names or word, not only unit terms); empty otherwise
+917437	Proposed periodic block: the already_vedic entry's block, else the nearest entries' block, else the
+917438	symbol of an element matched by family or path+name; never 'Unresolved', empty when unknown.
+917439	Columns added to out/candidates.parquet (rewritten; rerunning replaces them):
+917440	  elements_keys (list<string>), elements_evidence (list<string>, one per key),
+917441	  periodic_category_proposed, periodic_block_proposed, periodic_basis, enrichment_state = 'PROPOSAL'
+917442	Also writes out/enrich-summary.json and, unless --no-html, out/candidates.html (review_page.py).
+917444	  python fingerprints/enrich.py --out fingerprints/out --dictionary data/dictionary.json \
+917445	    --elements ../elements/catalogue/elements.json
+917448	from candidates import load_dictionary_entries, name_pieces, singular  # noqa: E402
+917449	STATE = "PROPOSAL"
+917450	MAX_KEYS = 8
+917451	MIN_SIMILARITY = 0.1
+917452	EVIDENCE_RANK = {"family": 0, "path+name": 1, "path": 2, "path-family": 3, "name": 4}
+917453	# Pieces too common in dictionary inputs/outputs to show likeness on their own.
+917454	WEAK = {"record", "result", "optional", "list", "and", "or", "the", "of", "to", "in", "with", "value",
+917455	        "data", "summary", "string", "object", "boolean", "callable", "null", "get", "set", "is", "has",
+917456	        "make", "compute", "calc", "calculate", "create", "build", "new", "from", "by", "for", "same",
+917457	        "unit", "type", "typed", "fn", "func", "util", "helper", "init", "update"}
+917458	TIMESTAMP = re.compile(r"20\d{6}(\d{4})?")
+917459	NEW_COLUMNS = (("elements_keys", pa.list_(pa.string())), ("elements_evidence", pa.list_(pa.string())),
+917460	               ("periodic_category_proposed", pa.string()), ("periodic_block_proposed", pa.string()),
+917461	               ("periodic_basis", pa.string()), ("enrichment_state", pa.string()))
+917462	def bare_repo(repo):
+917463	    return (repo or "").rsplit("/", 1)[-1]
+917464	def mask(path):
+917465	    return TIMESTAMP.sub("20YYMMDD", path or "")
+917466	def pieces_of(texts):
+917467	    for text in texts:
+917468	        for p in name_pieces(str(text or "")):
+917469	            if p.isalpha() and len(p) >= 2 and p not in WEAK:
+917470	                out.add(singular(p))
+917471	def load_elements(path, functions_path=None):
+917472	    """Elements catalogue entries plus a family-key -> function name map (if functions.json exists)."""
+917473	    if not path or not Path(path).is_file():
+917474	        return [], {}
+917475	    elements = json.loads(Path(path).read_text(encoding="utf-8"))
+917476	    if isinstance(elements, dict):
+917477	        elements = elements.get("elements", [])
+917478	    functions_path = Path(functions_path) if functions_path else Path(path).with_name("functions.json")
+917479	    if functions_path.is_file():
+917480	        for f in json.loads(functions_path.read_text(encoding="utf-8")):
+917481	            if f.get("key") and f.get("name"):
+917482	                names[f["key"]] = f["name"]
+917483	    return sorted(elements, key=lambda e: (e.get("number") or 0, e.get("key") or "")), names
+917484	class ElementIndex:
+917485	    def __init__(self, elements, function_names):
+917486	        self.by_key = {e["key"]: e for e in elements}
+917487	        self.by_family = defaultdict(set)
+917488	        self.by_path = defaultdict(set)
+917489	        self.by_masked = defaultdict(set)
+917490	        self.by_name = defaultdict(set)
+917491	        self.names_of = defaultdict(set)
+917492	        for e in elements:
+917493	            for fk in e.get("function_keys") or []:
+917494	                self.by_family[fk].add(e["key"])
+917495	                name = function_names.get(fk)
+917496	                if name:
+917497	                    self.names_of[e["key"]].add(name)
+917498	                if name and len({p for p in name_pieces(name) if p.isalpha()}) >= 2:
+917499	                    self.by_name[name].add(e["key"])
+917500	            for f in e.get("files") or []:
+917501	                repo, path = bare_repo(f.get("repo")), f.get("path") or ""
+917502	                self.by_path[(repo, path)].add(e["key"])
+917503	                self.by_masked[(repo, mask(path))].add(e["key"])
+917504	    def match(self, members, names, families):
+917505	        """[(key, evidence)]: strongest evidence first, then most members matched, then the most
+917506	        specific element (fewest files), then element number."""
+917507	        found, hits = {}, Counter()
+917508	        def add(keys, evidence):
+917510	                if k not in found or EVIDENCE_RANK[evidence] < EVIDENCE_RANK[found[k]]:
+917511	                    found[k] = evidence
+917512	        for fam in families or []:
+917513	            add(self.by_family.get(f"family:{fam}", ()), "family")
+917514	            repo, path = bare_repo(u["repo"]), u["path"]
+917515	            exact = self.by_path.get((repo, path), set())
+917516	            add({k for k in exact if u.get("name") in self.names_of[k]}, "path+name")
+917517	            add(exact, "path")
+917518	            masked = self.by_masked.get((repo, mask(path)), set())
+917519	            add(masked, "path-family")
+917520	            hits.update(exact | masked)
+917522	            add(self.by_name.get(n, ()), "name")
+917523	        ordered = sorted(found.items(), key=lambda kv: (
+917524	            EVIDENCE_RANK[kv[1]], -hits[kv[0]], len(self.by_key[kv[0]].get("files") or []),
+917525	            self.by_key[kv[0]].get("number") or 0, kv[0]))
+917526	        return ordered[:MAX_KEYS]
+917527	def entry_features(entry):
+917528	    return pieces_of([entry["word"], ref, entry.get("output") or ""] + list(entry.get("inputs") or []))
+917529	def propose_category(row, entries, features, by_word):
+917530	    """(category, block, basis) proposed from existing dictionary entries; '' where unknown."""
+917531	    if row.get("already_vedic") and row["already_vedic"] in by_word:
+917532	        e = by_word[row["already_vedic"]]
+917533	        block = e.get("periodic_block_candidate") or ""
+917534	        return (e.get("periodic_category") or "", "" if block == "Unresolved" else block,
+917535	                f"already_vedic {e['word']} (#{e.get('number')})")
+917536	    named = pieces_of(list(row.get("names") or [])[:3] + [row.get("suggested_word") or ""])
+917537	    mine = named | pieces_of(row.get("units_found") or [])
+917538	    scored = []
+917540	        theirs = features[id(e)]
+917541	        # Shared unit terms alone (kv, lat) say little about role: a name piece must be shared too.
+917542	        if not (named & theirs) or not e.get("periodic_category"):
+917543	        sim = len(mine & theirs) / len(mine | theirs)
+917544	        if sim >= MIN_SIMILARITY:
+917545	            scored.append((sim, e))
+917546	    scored.sort(key=lambda se: (-se[0], se[1].get("number") or 0))
+917547	    top = scored[:3]
+917548	    if not top:
+917549	        return "", "", ""
+917550	    votes = Counter()
+917551	    for sim, e in top:
+917552	        votes[e["periodic_category"]] += sim
+917553	    category = sorted(votes.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+917554	    block = next((e.get("periodic_block_candidate") for _, e in top
+917555	                  if e["periodic_category"] == category
+917556	                  and e.get("periodic_block_candidate") not in (None, "", "Unresolved")), "")
+917557	    basis = "nearest " + ", ".join(f"#{e.get('number')} {e['word']} {sim:.2f}" for sim, e in top)
+917558	    return category, block or "", basis
+917559	def enrich(out_dir, dictionary_path, elements_path=None, functions_path=None, html=True):
+917561	    cpath = out / "candidates.parquet"
+917562	    cand = pq.read_table(cpath)
+917563	    rows = cand.to_pylist()
+917564	    units = {u["unit_id"]: u for u in pq.read_table(out / "units.parquet",
+917565	                                                     columns=["unit_id", "repo", "path", "name"]).to_pylist()}
+917566	    features = {id(e): entry_features(e) for e in entries}
+917567	    by_word = {}
+917568	        by_word.setdefault(e["word"], e)
+917569	    elements, function_names = load_elements(elements_path, functions_path)
+917570	    index = ElementIndex(elements, function_names)
+917571	    added = {name: [] for name, _ in NEW_COLUMNS}
+917572	    evidence_counts = Counter()
+917574	        members = [units[m] for m in row["members"] if m in units]
+917575	        matched = index.match(members, row.get("names") or [], row.get("ms_families") or [])
+917576	        evidence_counts.update(ev for _, ev in matched)
+917577	        category, block, basis = propose_category(row, entries, features, by_word)
+917578	        strong = [k for k, ev in matched if ev in ("family", "path+name")]
+917579	        if not block and strong:
+917580	            symbol = index.by_key[strong[0]].get("symbol") or ""
+917581	            if symbol:
+917582	                block, basis = symbol, (basis + "; " if basis else "") + f"block from element {strong[0]}"
+917583	        values = {"elements_keys": [k for k, _ in matched], "elements_evidence": [ev for _, ev in matched],
+917584	                  "periodic_category_proposed": category, "periodic_block_proposed": block,
+917585	                  "periodic_basis": basis, "enrichment_state": STATE}
+917586	        for name, _ in NEW_COLUMNS:
+917587	            added[name].append(values[name])
+917588	            row[name] = values[name]
+917589	    for name, typ in NEW_COLUMNS:
+917590	        if name in cand.column_names:
+917591	            cand = cand.drop_columns([name])
+917592	        cand = cand.append_column(name, pa.array(added[name], typ))
+917593	    pq.write_table(cand, cpath, compression="zstd")
+917594	        "schema": "vedic-fingerprint-enrich-summary-v1",
+917595	        "state": STATE,
+917596	        "elements_catalogue": str(elements_path) if elements else None,
+917597	        "elements_loaded": len(elements),
+917598	        "function_names_loaded": len(function_names),
+917599	        "candidates_with_elements": sum(1 for k in added["elements_keys"] if k),
+917600	        "element_matches_by_evidence": dict(sorted(evidence_counts.items())),
+917601	        "candidates_with_category": sum(1 for c in added["periodic_category_proposed"] if c),
+917602	        "candidates_with_block": sum(1 for b in added["periodic_block_proposed"] if b),
+917603	        "runtime_seconds": round(time.time() - started, 3),
+917604	            "Every added field is a proposal for review, never an accepted classification.",
+917605	            "Path and name matches show where code lives or what it is called, not that it is the same logic; "
+917606	            "only family matches (Modular Star) are identity.",
+917607	            "Categories come from name and unit likeness to existing dictionary entries, not from execution.",
+917608	    (out / "enrich-summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+917609	    if html:
+917610	        import review_page
+917611	        review_page.write(out)
+917613	    ap.add_argument("--out", type=Path, default=HERE / "out")
+917614	    ap.add_argument("--dictionary", type=Path, default=HERE.parent / "data" / "dictionary.json")
+917615	    ap.add_argument("--elements", type=Path, help="Elements catalogue elements.json (optional)")
+917616	    ap.add_argument("--functions", type=Path, help="catalogue functions.json (default: beside --elements)")
+917617	    ap.add_argument("--no-html", action="store_true", help="do not write out/candidates.html")
+917618	    s = enrich(a.out, a.dictionary, a.elements, a.functions, html=not a.no_html)
+917619	    print(json.dumps({k: v for k, v in s.items() if k != "limits"}, indent=2))
+917620	r"""fingerprints/extract.py - one row per code unit (function, method, class, arrow) of the Ventusltd estate.
+917621	Writes out/units.parquet exactly as fingerprints/CONTRACT.md (schema vedic-fingerprint-units-v1) and
+917622	out/extract-summary.json. Python 3.12 stdlib + pyarrow + numpy only.
+917623	  python fingerprints/extract.py --src /home/claude/src --out fingerprints/out [--repos a,b]
+917624	File selection is the Explore Code rule (cosmic tools/explore/build.py scan()): clones whose
+917625	remote.origin.url is https://github.com/Ventusltd/..., blobs at HEAD read with `git ls-tree -r -l -z`
+917626	and `git cat-file --batch`, code extensions only, no vendor/dist/build/node_modules/third_party/*.min.*,
+917627	0 < size <= 1 MB, not binary, not minified (avg > 400 bytes/line), each blob once (first repo in
+917628	case-insensitive order wins), newest of each timestamp family (paths equal once 20YYMMDD[hhmm] is
+917629	masked). Of those, only Python (.py) and JavaScript/TypeScript (.js .mjs .cjs .ts .jsx .tsx and inline
+917630	<script> blocks in .html/.htm) are parsed into units.
+917631	Units
+917632	  python      `ast`: def / async def (kind function, or method when directly inside a class), class.
+917633	              Ranges from lineno/end_lineno; decorators are included in the range.
+917634	  javascript  a small tokenizer (comments, '..' ".." and `..${..}..` strings, heuristic regex literals,
+917635	              numbers, identifiers, punctuators) and brace matching on the token stream:
+917636	              `[async] function name(..) {..}`                         kind function
+917637	              `class Name {..}`                                         kind class
+917638	              `name(..) {..}` / `name = (..) => ..` in a class body      kind method
+917639	              `const|let|var name = [async] function (..) {..}`         kind function
+917640	              `const|let|var name = [async] (..) => ..` / `x => ..`     kind arrow (block or expression body)
+917641	              `name: function (..) {..}`, `X.prototype.name = function`  kind method
+917642	              `X.name = function (..) {..}`                              kind function
+917643	              Anonymous callbacks are not units (they belong to the unit that contains them).
+917644	              Any tokenizer problem (unterminated string, comment or template) skips the whole file.
+917645	  Units under 3 lines or 12 tokens are skipped. Units may nest (a class row and its method rows).
+917646	Hashes
+917647	  exact_hash   sha256 of the unit's tokens (comments dropped) joined by one space: any whitespace or
+917648	               comment-only change keeps it. Python INDENT/DEDENT/NEWLINE are kept as markers.
+917649	  struct_hash  sha256 of the structural stream: identifiers -> ID, numbers -> NUM, strings and template
+917650	               literals -> STR (JS regex literals -> REGEX), language keywords and operators kept.
+917651	               Python uses the `tokenize` module; f-strings collapse to one STR on every Python version.
+917652	  minhash      64 x uint32. Each structural token is hashed with blake2b(digest 8, person b'vedic-tok');
+917653	               each 5-token shingle s = t0..t4 is combined as v = ((((t0*P+t1)*P+t2)*P+t3)*P+t4) mod 2^64
+917654	               (P = 0x100000001b3) then mixed with the splitmix64 finaliser; function i (0..63) is
+917655	               h_i(v) = ((A_i * v + B_i) mod 2^64) >> 32 with A_i (odd), B_i taken from
+917656	               blake2b(f"{MINHASH_SEED}/{i}/a|b", digest 8). MINHASH_SEED = "vedic-minhash-v1".
+917657	               minhash[i] = min over shingles. Fewer than 5 tokens: the whole stream is one shingle.
+917658	               Estimated Jaccard of two units = share of equal positions.
+917661	import keyword
+917662	import tokenize
+917664	SCHEMA = 'vedic-fingerprint-units-v1'
+917665	MINHASH_SEED = 'vedic-minhash-v1'
+917666	N_HASH = 64
+917667	SHINGLE = 5
+917668	MIN_LINES, MIN_TOKENS = 3, 12
+917669	MAX_CALLS, MAX_DOC = 50, 300
+917670	PARSE_EXT = re.compile(r'\.(py|js|mjs|cjs|ts|tsx|jsx|html|htm)$', re.I)
+917671	# ------------------------------------------------------------------ vocabularies (extend freely)
+917672	# Domain and unit terms. Matched, lower-cased, against camelCase/snake_case pieces of the unit's
+917673	# identifiers (name, params and every identifier in the body) and against words in its strings.
+917674	# Terms in AMBIGUOUS (single letters and very short words) only count as a non-first identifier piece
+917675	# or right after a number in a string ("11 kV", "5 m"); single letters need more, see unit_terms().
+917676	UNIT_TERMS = {
+917677	    'geodesy': ['lat', 'lon', 'lng', 'latitude', 'longitude', 'bearing', 'azimuth', 'heading', 'deg', 'degrees',
+917678	                'rad', 'radians', 'km', 'm', 'metre', 'metres', 'meter', 'meters', 'mi', 'miles', 'haversine',
+917679	                'geodesic', 'wgs84', 'epsg', 'utm', 'osgb', 'bng', 'easting', 'northing', 'elevation', 'altitude',
+917680	                'crs', 'geojson', 'distance'],
+917681	    'electrical': ['v', 'kv', 'volt', 'volts', 'voltage', 'a', 'amp', 'amps', 'ampere', 'amperes', 'ka', 'current',
+917682	                   'ohm', 'ohms', 'impedance', 'resistance', 'reactance', 'hz', 'frequency', 'phase', 'cable',
+917683	                   'cables', 'conductor', 'mm2', 'xlpe', 'derating', 'earthing', 'fault'],
+917684	    'power': ['w', 'kw', 'mw', 'gw', 'va', 'kva', 'mva', 'kvar', 'mvar', 'pf', 'power', 'reactive', 'apparent'],
+917685	    'energy': ['wh', 'kwh', 'mwh', 'gwh', 'twh', 'energy', 'joule', 'joules'],
+917686	    'solar_storage': ['solar', 'pv', 'irradiance', 'ghi', 'dni', 'inverter', 'mppt', 'kwp', 'mwp', 'wp', 'battery',
+917687	                      'bess', 'soc', 'storage', 'charge', 'discharge'],
+917688	    'grid': ['grid', 'substation', 'substations', 'transformer', 'feeder', 'busbar', 'switchgear', 'breaker',
+917689	             'dno', 'tso', 'dso', 'interconnector', 'sld', 'kv33', 'kv132'],
+917690	    'time': ['ms', 's', 'sec', 'secs', 'second', 'seconds', 'minute', 'minutes', 'h', 'hr', 'hrs', 'hour', 'hours',
+917691	             'day', 'days', 'utc', 'timestamp', 'epoch'],
+917692	    'money': ['gbp', 'usd', 'eur', 'price', 'prices', 'cost', 'costs', 'tariff', 'capex', 'opex', 'revenue',
+917693	              'pence', 'pounds'],
+917694	TERM_GROUP = {t: g for g, ts in UNIT_TERMS.items() for t in ts}
+917695	AMBIGUOUS = {t for t in TERM_GROUP if len(t) == 1} | {'mi', 'ms', 'hr', 'va', 'wp', 'pf', 'ka', 'deg', 'rad', 'sec'}
+917696	# Side effects: regexes over a compact token text (strings replaced by "", comments gone, tokens joined
+917697	# with nothing except one space between two word tokens: `new Date()`, `document.title`, `fetch(url)`).
+917698	_B = r'(?<![\w.$])'  # not part of a longer name and not a property of something else
+917699	SIDE_EFFECTS = {
+917700	    'dom': {'javascript': [r'\bdocument\.', r'\bwindow\.', r'\bquerySelector(All)?\(', r'\.(innerHTML|outerHTML|innerText|textContent)\b',
+917701	                           r'\baddEventListener\(', r'\bremoveEventListener\(', r'\bcreateElement(NS)?\(',
+917702	                           r'\bgetElementById\(', r'\bgetElementsBy\w+\(', r'\.(appendChild|removeChild|insertBefore|replaceChildren)\(',
+917703	                           r'\.classList\.', r'\.setAttribute\(', r'\.style\.'],
+917704	            'python': [r'\bjs\.document\b']},
+917705	    'network': {'javascript': [_B + r'fetch\(', r'\bXMLHttpRequest\b', r'\bWebSocket\b', r'\baxios\b',
+917706	                               r'\bnavigator\.sendBeacon\(', r'\bEventSource\b'],
+917707	                'python': [r'\brequests\.(get|post|put|delete|patch|head|request|Session)\b', r'\burllib\.', r'\burlopen\(',
+917708	                           r'\bhttp\.client\b', r'\bhttpx\.', r'\baiohttp\.', r'\bsocket\.', r'\bsmtplib\.']},
+917709	    'storage': {'javascript': [r'\blocalStorage\b', r'\bsessionStorage\b', r'\bindexedDB\b', r'\bcaches\.', r'\bdocument\.cookie\b'],
+917710	                'python': [r'\bsqlite3\b', r'\bduckdb\b', r'\bpickle\.(dump|load)', r'\bshelve\.', r'\bpsycopg2?\b', r'\bsqlalchemy\b']},
+917711	    'filesystem': {'javascript': [r'\bfs\.', r'\bfsPromises\.', r'\b(readFileSync|writeFileSync|readdirSync|mkdirSync|existsSync)\(',
+917712	                                  r'\bDeno\.(readTextFile|writeTextFile|readFile|writeFile)', r'\bshow(Save|Open)FilePicker\(',
+917713	                                  r'\bFileReader\b'],
+917714	                   'python': [_B + r'open\(', r'\.(write_text|read_text|write_bytes|read_bytes|mkdir|unlink|rmdir|touch)\(',
+917715	                              r'\bos\.(remove|unlink|rename|replace|makedirs|mkdir|rmdir|listdir|walk|scandir)\b', r'\bshutil\.',
+917716	                              r'\bglob\.', r'\bpq\.(write_table|read_table)\(', r'\.to_(csv|parquet|json|excel)\(',
+917717	                              r'\bpd\.read_\w+\(', r'\bjson\.(dump|load)\(', r'\bnp\.(save|load|savez|loadtxt|savetxt)\(']},
+917718	    'process': {'javascript': [r'\bchild_process\b', r'\bprocess\.(exit|env|argv|on|kill|stdout|stderr|cwd)\b',
+917719	                               _B + r'(execSync|spawnSync|spawn|exec|execFile)\(', r'\bnew Worker\('],
+917720	                'python': [r'\bsubprocess\.', r'\bos\.(system|popen|exec\w*|spawn\w*|kill|_exit|environ|getenv)\b',
+917721	                           r'\bsys\.exit\(', r'\bmultiprocessing\.']},
+917722	    'console': {'javascript': [r'\bconsole\.', _B + r'(alert|prompt|confirm)\('],
+917723	                'python': [_B + r'print\(', r'\blogging\.', r'\blogger\.', r'\blog\.(debug|info|warning|warn|error|exception)\(',
+917724	                           r'\bsys\.(stdout|stderr)\.']},
+917725	    'random': {'javascript': [r'\bMath\.random\(', r'\bcrypto\.(getRandomValues|randomUUID|randomBytes)\('],
+917726	               'python': [r'\brandom\.', r'\bnp\.random\.', r'\bnumpy\.random\.', r'\buuid\.uuid4\(', r'\bsecrets\.', r'\bos\.urandom\(']},
+917727	    'time': {'javascript': [r'\bDate\.now\(', r'\bnew Date\(\)', r'\bperformance\.now\(', _B + r'(setTimeout|setInterval|requestAnimationFrame)\('],
+917728	             'python': [r'\btime\.(time|monotonic|perf_counter|sleep|localtime|gmtime|strftime|time_ns)\(',
+917729	                        r'\b(datetime|date)\.(now|utcnow|today)\(']},
+917730	SIDE_RX = {lang: [(cat, re.compile('|'.join(d[lang]))) for cat, d in SIDE_EFFECTS.items() if d.get(lang)]
+917731	           for lang in ('python', 'javascript')}
+917732	JS_KEYWORDS = frozenset('''break case catch class const continue debugger default delete do else export extends finally
+917733	for function if import in instanceof let new return super switch this throw try typeof var void while with yield async
+917734	await of static true false null'''.split())
+917735	REGEX_AFTER = frozenset('''return typeof instanceof in of new delete void throw case do else yield await'''.split())
+917736	NONCALL = frozenset('''if for while switch catch return typeof function class new delete void throw case do else
+917737	with yield await import super in of instanceof'''.split())
+917738	CLASS_MODS = frozenset('static async get set public private protected readonly abstract override declare accessor'.split())
+917739	class TokenizeFailure(Exception):
+917741	# ------------------------------------------------------------------ JavaScript tokenizer
+917742	_JS_TOKEN = re.compile(r'''
+917743	 (?P<ws>\s+)
+917744	|(?P<lc>//[^\n]*)
+917745	|(?P<bc>/\*[\s\S]*?\*/)
+917746	|(?P<str>"(?:[^"\\\n]|\\[\s\S])*"|'(?:[^'\\\n]|\\[\s\S])*')
+917747	|(?P<num>0[xX][0-9a-fA-F_]+n?|0[bB][01_]+n?|0[oO][0-7_]+n?|(?:\d[\d_]*(?:\.[\d_]*)?|\.\d[\d_]*)(?:[eE][+-]?\d+)?n?)
+917748	|(?P<id>\#?[^\W\d][\w$]*|\#?\$[\w$]*)
+917749	|(?P<punc>>>>=|\.\.\.|===|!==|\*\*=|<<=|>>=|>>>|&&=|\|\|=|\?\?=|=>|==|!=|<=|>=|&&|\|\||\?\?|\?\.(?!\d)|\+\+|--|\+=|-=|\*=|%=|&=|\|=|\^=|\*\*|<<|>>|[{}()\[\];,<>+\-*%&|^!~?:=.@])
+917750	''', re.X)
+917751	_JS_REGEX = re.compile(r'/(?![*/])(?:[^/\\\[\n]|\\.|\[(?:[^\]\\\n]|\\.)*\])+/[a-zA-Z]*')
+917752	_TMPL_CHUNK = re.compile(r'(?:[^`\\$]|\\[\s\S]|\$(?!\{))*')
+917753	def _lex(src, pos, out, comments, nested, depth):
+917754	    """Tokenize src from pos. Appends (type, text, start) to out: type i(dentifier/keyword) n s t(emplate)
+917755	    r(egex) p(unctuator). nested: stop after the '}' that closes a template ${ and return its end."""
+917756	    if depth > 40:
+917757	        raise TokenizeFailure('template nesting too deep')
+917758	    n = len(src)
+917759	    brace = 0
+917760	    match = _JS_TOKEN.match
+917761	    prev_t = prev_x = None
+917762	    while pos < n:
+917763	        c = src[pos]
+917764	        if c == '`':
+917765	            start = pos
+917766	            pos += 1
+917767	                pos = _TMPL_CHUNK.match(src, pos).end()
+917768	                if pos >= n:
+917769	                    raise TokenizeFailure('unterminated template')
+917770	                if src[pos] == '`':
+917771	                    pos += 1
+917772	                pos = _lex(src, pos + 2, [], comments if not nested else [], True, depth + 1)
+917773	            if out is not None:
+917774	                out.append(('t', src[start:pos], start))
+917775	            prev_t, prev_x = 't', None
+917776	        if c == '/':
+917777	            nx = src[pos + 1:pos + 2]
+917778	            if nx == '*':
+917779	                end = src.find('*/', pos + 2)
+917780	                if end < 0:
+917781	                    raise TokenizeFailure('unterminated comment')
+917782	                comments.append((pos, end + 2, src[pos:end + 2]))
+917783	                pos = end + 2
+917784	            if nx == '/':
+917785	                end = src.find('\n', pos)
+917786	                end = n if end < 0 else end
+917787	                comments.append((pos, end, src[pos:end]))
+917788	                pos = end
+917789	            regex_ok = prev_t is None or (prev_t == 'p' and prev_x not in (')', ']', '}')) or \
+917790	                (prev_t == 'i' and prev_x in REGEX_AFTER)
+917791	            if regex_ok:
+917792	                m = _JS_REGEX.match(src, pos)
+917793	                    out.append(('r', m.group(), pos))
+917794	                    prev_t, prev_x = 'r', None
+917795	                    pos = m.end()
+917796	            if nx == '=':
+917797	                out.append(('p', '/=', pos))
+917798	                pos += 2
+917799	                out.append(('p', '/', pos))
+917800	                pos += 1
+917801	            prev_t, prev_x = 'p', '/'
+917802	        m = match(src, pos)
+917803	        if m is None:
+917804	            if c in '"\'':
+917805	                raise TokenizeFailure('unterminated string')
+917806	            # unknown character (e.g. stray unicode punctuation): keep it as a punctuator
+917807	            out.append(('p', c, pos))
+917808	            prev_t, prev_x = 'p', c
+917809	        k = m.lastgroup
+917810	        end = m.end()
+917811	        if k == 'ws':
+917812	            pos = end
+917813	        text = m.group()
+917814	        if k == 'punc':
+917815	            if text == '{':
+917816	                brace += 1
+917817	            elif text == '}':
+917818	                if nested and brace == 0:
+917819	                    return end
+917820	                brace -= 1
+917821	            out.append(('p', text, pos))
+917822	            prev_t, prev_x = 'p', text
+917823	        elif k == 'id':
+917824	            out.append(('i', text, pos))
+917825	            prev_t, prev_x = 'i', text
+917826	        elif k == 'str':
+917827	            out.append(('s', text, pos))
+917828	            prev_t, prev_x = 's', None
+917829	        elif k == 'num':
+917830	            out.append(('n', text, pos))
+917831	            prev_t, prev_x = 'n', None
+917832	        else:  # lc / bc handled above; defensive
+917833	            comments.append((pos, end, text))
+917834	        pos = end
+917835	    if nested:
+917836	        raise TokenizeFailure('unterminated template expression')
+917838	def js_tokenize(src):
+917839	    toks, comments = [], []
+917840	    _lex(src, 0, toks, comments, False, 0)
+917841	    return toks, comments
+917842	def bracket_match(toks):
+917843	    """match[i] = index of the partner bracket, -1 if none. Tolerates mismatches."""
+917844	    match = [-1] * len(toks)
+917846	    pair = {')': '(', ']': '[', '}': '{'}
+917847	    for i, (t, x, _) in enumerate(toks):
+917848	        if t != 'p':
+917849	        if x in '([{' and len(x) == 1:
+917850	            stack.append(i)
+917851	        elif x in pair and len(x) == 1:
+917852	            want = pair[x]
+917853	            for d in range(len(stack) - 1, max(-1, len(stack) - 4), -1):
+917854	                if toks[stack[d]][1] == want:
+917855	                    j = stack[d]
+917856	                    del stack[d:]
+917857	                    match[i], match[j] = j, i
+917858	    return match
+917859	def _is(toks, i, x):
+917860	    return 0 <= i < len(toks) and toks[i][1] == x and toks[i][0] == 'p'
+917861	def _ident(toks, i):
+917862	    return 0 <= i < len(toks) and toks[i][0] == 'i'
+917863	def _skip_generic(toks, j, limit=40):
+917864	    """Skip a TypeScript <...> generic list starting at j; return index after it (or j)."""
+917865	    if not _is(toks, j, '<'):
+917867	    d = 0
+917868	    for k in range(j, min(len(toks), j + limit)):
+917869	        x = toks[k][1]
+917870	        if toks[k][0] == 'p':
+917871	            if x == '<':
+917872	                d += 1
+917873	            elif x == '>':
+917874	                d -= 1
+917875	            elif x == '>>':
+917876	                d -= 2
+917877	            elif x in ('{', ';', ')'):
+917878	                return j
+917879	            if d <= 0:
+917880	                return k + 1
+917881	    return j
+917882	def _find_body(toks, match, p, limit=40):
+917883	    """After a parameter list: skip a TS return type up to the '{' that opens the body."""
+917884	    n = len(toks)
+917885	    end = min(n, p + limit)
+917886	    while p < end:
+917887	        t, x, _ = toks[p]
+917888	        if t == 'p':
+917889	            if x == '{':
+917890	                if p > 0 and toks[p - 1][1] == ':' and toks[p - 1][0] == 'p':  # `): {a: T} {`
+917891	                    m = match[p]
+917892	                    if m > 0:
+917893	                        p = m + 1
+917895	                return p
+917896	            if x in (';', '=>', '}', ')', ',', '='):
+917897	                return -1
+917898	            if x in ('(', '[') and match[p] > 0:
+917899	                p = match[p] + 1
+917900	        p += 1
+917901	    return -1
+917902	def js_params(toks, match, o, c):
+917903	    out, seg_start, k = [], o + 1, o + 1
+917904	    segs = []
+917905	    while k < c:
+917906	        t, x, _ = toks[k]
+917907	        if t == 'p' and x in ('(', '[', '{') and match[k] > k:
+917908	            k = match[k] + 1
+917909	        if t == 'p' and x == ',':
+917910	            segs.append((seg_start, k))
+917911	            seg_start = k + 1
+917912	        k += 1
+917913	    if seg_start < c:
+917914	        segs.append((seg_start, c))
+917915	    for a, b in segs:
+917916	        while a < b and (toks[a][1] in ('...', '@') or (toks[a][0] == 'i' and toks[a][1] in CLASS_MODS and
+917917	                                                         a + 1 < b and toks[a + 1][0] == 'i')):
+917918	            a += 1
+917919	        if a >= b:
+917920	        t, x, _ = toks[a]
+917921	        if t == 'i' and x != 'this':
+917922	            out.append(x)
+917923	        elif t == 'p' and x in ('{', '['):
+917924	            e = match[a] if match[a] > a else b
+917925	            for q in range(a + 1, e):
+917926	                if toks[q][0] == 'i' and q + 1 <= e and toks[q + 1][1] in (',', '}', ']', '=') and toks[q - 1][1] != '=':
+917927	                    out.append(toks[q][1])
+917928	def _expr_end(toks, match, b):
+917929	    """Last token index of an arrow function's expression body starting at b."""
+917930	    k, last = b, b
+917931	    while k < n:
+917932	            if x in ('(', '[', '{'):
+917933	                m = match[k]
+917934	                if m < 0:
+917935	                    return last
+917936	                last = k = m
+917938	            if x in (')', ']', '}', ';', ','):
+917939	                return last
+917940	        if k > b and t in ('i', 's', 'n', 't') and toks[last][0] in ('i', 's', 'n', 't', 'r') or \
+917941	                (k > b and t in ('i', 's', 'n', 't') and toks[last][1] in (')', ']', '}') and toks[last][0] == 'p'):
+917942	            if not (t == 'i' and x in ('in', 'of', 'instanceof')):
+917943	        last = k
+917944	    return last
+917945	def js_units(toks, match):
+917946	    """Return list of (kind, name, params, start_idx, end_idx, name_idx)."""
+917947	    units = []
+917948	    fn_override = {}  # index of `function` keyword -> (name, start, kind)
+917950	        t, x, _ = toks[i]
+917951	        if t != 'i':
+917952	        if i > 0 and toks[i - 1][1] in ('.', '?.') and toks[i - 1][0] == 'p':
+917953	            continue  # property named like a keyword
+917954	        if x in ('const', 'let', 'var'):
+917955	            j = i + 1
+917956	            if not (_ident(toks, j) and toks[j][1] not in JS_KEYWORDS):
+917957	            name, k = toks[j][1], j + 1
+917958	            if _is(toks, k, ':'):  # TS type annotation
+917959	                q = k + 1
+917960	                while q < min(n, k + 30) and not _is(toks, q, '=') and not _is(toks, q, ';'):
+917961	                    q = match[q] + 1 if toks[q][1] in ('(', '[', '{') and match[q] > q else q + 1
+917962	                k = q
+917963	            if not _is(toks, k, '='):
+917965	            if _ident(toks, k) and toks[k][1] == 'async' and k + 1 < n and toks[k + 1][1] in ('function', '(') or \
+917966	                    (_ident(toks, k) and toks[k][1] == 'async' and _ident(toks, k + 1) and _is(toks, k + 2, '=>')):
+917967	            if _ident(toks, k) and toks[k][1] == 'function':
+917968	                fn_override[k] = (name, i, 'function')
+917969	            k = _skip_generic(toks, k)
+917970	            if _is(toks, k, '(') and match[k] > k:
+917971	                c = match[k]
+917972	                p = c + 1
+917973	                if _is(toks, p, ':'):
+917974	                    q = p
+917975	                    while q < min(n, p + 30) and not _is(toks, q, '=>'):
+917976	                        q = match[q] + 1 if toks[q][1] in ('(', '[', '{') and match[q] > q else q + 1
+917977	                    p = q
+917978	                if not _is(toks, p, '=>'):
+917979	                params = js_params(toks, match, k, c)
+917980	                body = p + 1
+917981	            elif _ident(toks, k) and _is(toks, k + 1, '=>'):
+917982	                params, body = [toks[k][1]], k + 2
+917983	            if body >= n:
+917984	            if _is(toks, body, '{'):
+917985	                end = match[body]
+917986	                end = _expr_end(toks, match, body)
+917987	            units.append(('arrow', name, params, i, end, j))
+917988	        elif x == 'function':
+917989	            start = i - 1 if i > 0 and toks[i - 1][1] == 'async' and toks[i - 1][0] == 'i' else i
+917990	            if _is(toks, j, '*'):
+917991	                j += 1
+917992	            name, name_idx = None, -1
+917993	            if _ident(toks, j) and not _is(toks, j, '('):
+917994	                name, name_idx = toks[j][1], j
+917995	            j = _skip_generic(toks, j)
+917996	            if not _is(toks, j, '(') or match[j] < j:
+917997	            c = match[j]
+917998	            body = _find_body(toks, match, c + 1)
+917999	            if body < 0 or match[body] < body:
+918000	            kind = 'function'
+918001	            if name is None:
+918002	                if i in fn_override:
+918003	                    name, start, kind = fn_override[i]
+918004	                    q = start - 1
+918005	                    if _is(toks, q, ':') and q >= 1 and toks[q - 1][0] in ('i', 's') and \
+918006	                            (q < 2 or toks[q - 2][1] in ('{', ',')):
+918007	                        name, start, kind = toks[q - 1][1].strip('\'"'), q - 1, 'method'
+918008	                    elif _is(toks, q, '=') and _ident(toks, q - 1):
+918009	                        chain, r = [toks[q - 1][1]], q - 1
+918010	                        while r >= 2 and toks[r - 1][1] == '.' and _ident(toks, r - 2):
+918011	                            chain.insert(0, toks[r - 2][1])
+918012	                            r -= 2
+918013	                        if len(chain) < 2:
+918014	                            continue  # plain `x = function` (no declarator): ambiguous scope, skip
+918015	                        name, start = chain[-1], r
+918016	                        kind = 'method' if 'prototype' in chain else 'function'
+918018	            units.append((kind, name, js_params(toks, match, j, c), start, match[body], name_idx))
+918019	        elif x == 'class':
+918020	            name = '<anonymous>'
+918021	            name_idx = -1
+918022	            if _ident(toks, j) and toks[j][1] not in ('extends', 'implements'):
+918023	            o = j
+918024	            while o < min(n, j + 80) and not _is(toks, o, '{'):
+918025	                if toks[o][1] in (';', ')', ']', '}') and toks[o][0] == 'p':
+918026	                    o = n
+918027	                o = match[o] + 1 if toks[o][1] in ('(', '[') and match[o] > o else o + 1
+918028	            if not _is(toks, o, '{') or match[o] < o:
+918029	            e = match[o]
+918030	            units.append(('class', name, [], i, e, name_idx))
+918031	            units.extend(_class_methods(toks, match, o, e))
+918032	    return units
+918033	def _class_methods(toks, match, o, e):
+918034	    k = o + 1
+918035	    while k < e:
+918036	        if t == 'p' and x == '@':  # decorator
+918037	            k += 2
+918038	                k = match[k] + 1
+918039	        start = k
+918040	        while _ident(toks, k) and toks[k][1] in CLASS_MODS and k + 1 < e and \
+918041	                (toks[k + 1][0] == 'i' or toks[k + 1][1] in ('*', '[') or toks[k + 1][0] == 's'):
+918042	        if _is(toks, k, '*'):
+918043	        if k < e and toks[k][0] in ('i', 's', 'n'):
+918044	            name, name_idx = toks[k][1].strip('\'"'), k
+918045	            q = k + 1
+918046	            if _is(toks, q, '?') or _is(toks, q, '!'):
+918047	                q += 1
+918048	            q = _skip_generic(toks, q)
+918049	            if _is(toks, q, '(') and match[q] > q:
+918050	                c = match[q]
+918051	                body = _find_body(toks, match, c + 1)
+918052	                if body > 0 and match[body] > body:
+918053	                    out.append(('method', name, js_params(toks, match, q, c), start, match[body], name_idx))
+918054	                    k = match[body] + 1
+918055	            if _is(toks, q, ':'):  # TS field type
+918056	                while q < e and not _is(toks, q, '=') and not _is(toks, q, ';'):
+918057	            if _is(toks, q, '='):
+918058	                r = q + 1
+918059	                if _ident(toks, r) and toks[r][1] == 'async':
+918060	                    r += 1
+918061	                r = _skip_generic(toks, r)
+918062	                params, body = None, -1
+918063	                if _is(toks, r, '(') and match[r] > r and _is(toks, match[r] + 1, '=>'):
+918064	                    params, body = js_params(toks, match, r, match[r]), match[r] + 2
+918065	                elif _ident(toks, r) and _is(toks, r + 1, '=>'):
+918066	                    params, body = [toks[r][1]], r + 2
+918067	                if params is not None and body < e:
+918068	                    end = match[body] if _is(toks, body, '{') else _expr_end(toks, match, body)
+918069	                    if end >= body:
+918070	                        out.append(('method', name, params, start, end, name_idx))
+918071	                        k = end + 1
+918072	# ------------------------------------------------------------------ shared helpers
+918073	_TOK_CACHE = {}
+918074	_P64 = 0x100000001b3
+918075	_M64 = (1 << 64) - 1
+918076	def _tok_hash(t):
+918077	    h = _TOK_CACHE.get(t)
+918078	    if h is None:
+918079	        h = int.from_bytes(hashlib.blake2b(t.encode('utf-8', 'replace'), digest_size=8, person=b'vedic-tok').digest(), 'little')
+918080	        _TOK_CACHE[t] = h
+918081	def _salt(i, which):
+918082	    return int.from_bytes(hashlib.blake2b(f'{MINHASH_SEED}/{i}/{which}'.encode(), digest_size=8).digest(), 'little')
+918083	_A = np.array([_salt(i, 'a') | 1 for i in range(N_HASH)], dtype=np.uint64)
+918084	_B_ = np.array([_salt(i, 'b') for i in range(N_HASH)], dtype=np.uint64)
+918085	def _mix(v):
+918086	    v = v ^ (v >> np.uint64(30))
+918087	    v = v * np.uint64(0xbf58476d1ce4e5b9)
+918088	    v = v ^ (v >> np.uint64(27))
+918089	    v = v * np.uint64(0x94d049bb133111eb)
+918090	    return v ^ (v >> np.uint64(31))
+918091	def minhash(stream):
+918092	    """64 uint32 MinHash values of the 5-token shingles of a structural token stream (see module doc)."""
+918093	    hs = [_tok_hash(t) for t in stream] or [0]
+918094	    with np.errstate(over='ignore'):
+918095	        if len(hs) < SHINGLE:
+918096	            v = 0
+918097	            for h in hs:
+918098	                v = (v * _P64 + h) & _M64
+918099	            v = np.array([v], dtype=np.uint64)
+918100	            seq = np.array(hs, dtype=np.uint64)
+918101	            m = len(hs) - SHINGLE + 1
+918102	            v = seq[0:m].copy()
+918103	            for k in range(1, SHINGLE):
+918104	                v = v * np.uint64(_P64) + seq[k:k + m]
+918105	        v = _mix(v)
+918106	        vals = (v[:, None] * _A[None, :] + _B_[None, :]) >> np.uint64(32)
+918107	    return vals.min(axis=0).astype(np.uint32)
+918108	def jaccard(a, b):
+918109	    return float(np.mean(np.asarray(a) == np.asarray(b)))
+918110	def sha(s):
+918111	    return hashlib.sha256(s.encode('utf-8', 'replace')).hexdigest()
+918112	_PIECE = re.compile(r'[A-Z]+(?=[A-Z][a-z])|[A-Z]?[a-z]+|[A-Z]+|\d+')
+918113	_WORD = re.compile(r'[a-z][a-z0-9]*')
+918114	_NUM_UNIT = re.compile(r'\d\s*([a-z]{1,3})\b')
+918115	# Single-letter unit terms (a, m, v, w, h, s) are almost always loop variables or generic names. They
+918116	# count only (1) as a piece right after a number or a quantity/unit context piece (cableLengthM,
+918117	# voltageV, span50M, dropPercentV), or (2) as a whole parameter name when the same unit already shows a
+918118	# non-ambiguous domain term (voltageDrop(i, v) with kv/cable elsewhere). Strings need a number first.
+918119	UNIT_CONTEXT = {'length', 'len', 'dist', 'distance', 'height', 'width', 'depth', 'radius', 'span', 'size',
+918120	                'voltage', 'volt', 'volts', 'current', 'power', 'drop', 'loss', 'losses', 'nominal', 'rated',
+918121	                'rating', 'peak', 'load', 'speed', 'duration', 'delay', 'interval', 'timeout', 'elevation',
+918122	                'altitude', 'offset', 'step', 'spacing', 'pitch', 'separation', 'route', 'cable', 'line'}
+918123	def _letter_ok(pieces, idx):
+918124	    """A single-letter piece counts only after a number or a unit-context/domain piece."""
+918125	    if idx == 0:
+918127	    prev = pieces[idx - 1]
+918128	    return prev.isdigit() or prev in UNIT_CONTEXT or (prev in TERM_GROUP and prev not in AMBIGUOUS)
+918129	def unit_terms(identifiers, strings, params=()):
+918130	    found = set()
+918131	    for ident in identifiers:
+918132	        low = ident.lower().strip('#$_')
+918133	        if low in TERM_GROUP and low not in AMBIGUOUS:
+918134	            found.add(low)
+918135	        pieces = []
+918136	        for part in re.split(r'[_$#]+', ident):
+918137	            if part:
+918138	                if part.lower() in TERM_GROUP and part.lower() not in AMBIGUOUS:
+918139	                    found.add(part.lower())
+918140	                pieces.extend(p.lower() for p in _PIECE.findall(part))
+918141	        idx = 0
+918142	        while idx < len(pieces):  # greedy: a joined pair first (k+Wh -> kwh, M+Wh -> mwh), then the piece
+918143	            pair = pieces[idx] + pieces[idx + 1] if idx + 1 < len(pieces) else ''
+918144	            if pair in TERM_GROUP and pair not in AMBIGUOUS:
+918145	                found.add(pair)
+918146	                idx += 2
+918147	            p = pieces[idx]
+918148	            if p in TERM_GROUP:
+918149	                if len(p) == 1:
+918150	                    if _letter_ok(pieces, idx):
+918151	                        found.add(p)
+918152	                elif p not in AMBIGUOUS or (idx > 0 and len(pieces) > 1):
+918153	                    found.add(p)
+918154	            idx += 1
+918155	    for s in strings:
+918156	        low = s.lower()
+918157	        if len(low) > 2000:
+918158	            low = low[:2000]
+918159	        for w in _WORD.findall(low):
+918160	            if w in TERM_GROUP and w not in AMBIGUOUS:
+918161	                found.add(w)
+918162	        for u in _NUM_UNIT.findall(low):
+918163	            if u in TERM_GROUP:
+918164	                found.add(u)
+918165	    if found:  # whole single-letter parameter names, only with domain context already present
+918166	        for p in params:
+918167	            low = (p or '').lower()
+918168	            if len(low) == 1 and low in TERM_GROUP:
+918169	                found.add(low)
+918171	def side_effects(compact, lang):
+918172	    return sorted({cat for cat, rx in SIDE_RX[lang] if rx.search(compact)})
+918173	def _compact(pieces):
+918174	    """pieces: list of (is_word, text). Joined with nothing, one space between two word tokens."""
+918175	    out, prev_word = [], False
+918176	    for w, x in pieces:
+918177	        if w and prev_word:
+918178	            out.append(' ')
+918179	        out.append(x)
+918180	        prev_word = w
+918181	def clean_doc(text):
+918182	    text = re.sub(r'^\s*/\*+|\*+/\s*$', '', text)
+918183	    text = re.sub(r'(?m)^\s*(\*|//+|#+)', ' ', text)
+918184	    text = re.sub(r'\s+', ' ', text).strip(' -=*#/!')
+918185	    if len(text) > MAX_DOC:
+918186	        text = text[:MAX_DOC - 1].rsplit(' ', 1)[0] + '…'
+918188	class LineIndex:
+918189	    def __init__(self, text):
+918190	        self.nl = [m.start() for m in re.finditer('\n', text)]
+918191	    def line(self, off):
+918192	        return bisect.bisect_left(self.nl, off) + 1
+918193	# ------------------------------------------------------------------ JavaScript units -> rows
+918194	def js_rows(src, base_line=0):
+918195	    """Tokenize a JS/TS source (or a <script> body starting after base_line lines) into unit rows."""
+918196	    toks, comments = js_tokenize(src)
+918197	    match = bracket_match(toks)
+918198	    li = LineIndex(src)
+918199	    cm_by_end = {}
+918200	    for a, b, txt in comments:
+918201	        cm_by_end.setdefault(li.line(max(a, b - 1)), []).append((li.line(a), txt))
+918203	    for kind, name, params, s, e, name_idx in js_units(toks, match):
+918204	        if e < s:
+918205	        lf = li.line(toks[s][2])
+918206	        last = toks[e]
+918207	        lt = li.line(last[2] + len(last[1]) - 1)
+918208	        seg = toks[s:e + 1]
+918209	        struct, exact, idents, strings, comp = [], [], [], [], []
+918210	        for t, x, _ in seg:
+918211	            exact.append(x)
+918212	            if t == 'i':
+918213	                if x in JS_KEYWORDS:
+918214	                    struct.append(x)
+918215	                    struct.append('ID')
+918216	                    idents.append(x)
+918217	                comp.append((True, x))
+918218	            elif t == 'n':
+918219	                struct.append('NUM')
+918220	                comp.append((True, '0'))
+918221	            elif t in ('s', 't'):
+918222	                struct.append('STR')
+918223	                strings.append(x[1:-1])
+918224	                comp.append((False, '""'))
+918225	            elif t == 'r':
+918226	                struct.append('REGEX')
+918227	                comp.append((False, '/re/'))
+918228	                struct.append(x)
+918229	                comp.append((False, x))
+918230	        calls, seen = [], set()
+918231	        for q in range(s, e):
+918232	            t, x, _ = toks[q]
+918233	            if t != 'i' or x in NONCALL or q == name_idx or toks[q + 1][1] != '(' or toks[q + 1][0] != 'p':
+918234	            if q > 0 and toks[q - 1][1] == 'function':
+918235	            c = match[q + 1]
+918236	            if c > 0 and c + 1 < len(toks) and toks[c + 1][1] == '{' and toks[c + 1][0] == 'p':
+918237	                continue  # method definition, not a call
+918238	            chain, r = [x], q
+918239	            while r >= 2 and toks[r - 1][1] in ('.', '?.') and toks[r - 2][0] == 'i' and len(chain) < 4:
+918240	                chain.insert(0, toks[r - 2][1])
+918241	                r -= 2
+918242	            nm = '.'.join(chain)
+918243	            if nm not in seen:
+918245	                calls.append(nm)
+918246	                if len(calls) >= MAX_CALLS:
+918247	        doc_parts, cur = [], lf - 1
+918248	        while cur in cm_by_end:
+918249	            a_line, txt = cm_by_end[cur][-1]
+918250	            doc_parts.insert(0, txt)
+918251	            cur = a_line - 1
+918252	        rows.append(dict(lang='javascript', kind=kind, name=name or '<anonymous>', params=params,
+918253	                         line_from=lf + base_line, line_to=lt + base_line, n_lines=lt - lf + 1, n_tokens=len(struct),
+918254	                         exact_hash=sha(' '.join(exact)), struct=struct, doc=clean_doc(' '.join(doc_parts)),
+918255	                         calls=calls, unit_terms=unit_terms([name or ''] + params + idents, strings, params),
+918256	                         side_effects=side_effects(_compact(comp), 'javascript')))
+918258	_SCRIPT = re.compile(r'<script\b([^>]*)>(.*?)</script\s*>', re.I | re.S)
+918259	_JS_TYPES = ('', 'text/javascript', 'application/javascript', 'module', 'text/babel', 'application/ecmascript',
+918260	             'text/ecmascript', 'text/jsx')
+918261	def html_rows(text):
+918262	    rows, n_scripts = [], 0
+918263	    for m in _SCRIPT.finditer(text):
+918264	        attrs = m.group(1)
+918265	        tm = re.search(r'''\btype\s*=\s*["']?([^"'\s>]+)''', attrs, re.I)
+918266	        if tm and tm.group(1).lower() not in _JS_TYPES:
+918267	        body = m.group(2)
+918268	        if not body.strip():
+918269	        n_scripts += 1
+918270	        rows.extend(js_rows(body, text.count('\n', 0, m.start(2))))
+918271	    return rows, n_scripts
+918272	# ------------------------------------------------------------------ Python units -> rows
+918273	def _py_tokens(text):
+918274	    """Structural entries (row, struct, exact, kind, payload) from tokenize, f-strings collapsed."""
+918275	    starts = [0]
+918276	    for m in re.finditer('\n', text):
+918277	        starts.append(m.end())
+918278	    gen = tokenize.generate_tokens(io.StringIO(text).readline)
+918279	    FSS = getattr(tokenize, 'FSTRING_START', -1)
+918280	    FSM = getattr(tokenize, 'FSTRING_MIDDLE', -2)
+918281	    FSE = getattr(tokenize, 'FSTRING_END', -3)
+918282	    comments = {}
+918283	    fdepth, fstart, fparts = 0, None, []
+918284	    for tok in gen:
+918285	        tt = tok.type
+918286	        if fdepth:
+918287	            if tt == FSS:
+918288	                fdepth += 1
+918289	            elif tt == FSE:
+918290	                fdepth -= 1
+918291	                if fdepth == 0:
+918292	                    (r0, c0), (r1, c1) = fstart, tok.end
+918293	                    raw = text[starts[r0 - 1] + c0:starts[r1 - 1] + c1]
+918294	                    out.append((r0, 'STR', raw, 's', ''.join(fparts)))
+918295	            elif tt == FSM:
+918296	                fparts.append(tok.string)
+918297	        if tt == FSS:
+918298	            fdepth, fstart, fparts = 1, tok.start, []
+918299	        elif tt == tokenize.NAME:
+918300	            if keyword.iskeyword(tok.string):
+918301	                out.append((tok.start[0], tok.string, tok.string, 'k', None))
+918302	                out.append((tok.start[0], 'ID', tok.string, 'i', tok.string))
+918303	        elif tt == tokenize.NUMBER:
+918304	            out.append((tok.start[0], 'NUM', tok.string, 'n', None))
+918305	        elif tt == tokenize.STRING:
+918306	            out.append((tok.start[0], 'STR', tok.string, 's', tok.string))
+918307	        elif tt == tokenize.OP or tt == tokenize.ERRORTOKEN:
+918308	            if tok.string.strip():
+918309	                out.append((tok.start[0], tok.string, tok.string, 'p', None))
+918310	        elif tt == tokenize.NEWLINE:
+918311	            out.append((tok.start[0], 'NEWLINE', '\n', 'x', None))
+918312	        elif tt == tokenize.INDENT:
+918313	            out.append((tok.start[0], 'INDENT', '<IND>', 'x', None))
+918314	        elif tt == tokenize.DEDENT:
+918315	            out.append((tok.start[0], 'DEDENT', '<DED>', 'x', None))
+918316	        elif tt == tokenize.COMMENT:
+918317	            if tok.line.strip().startswith('#'):
+918318	                comments[tok.start[0]] = tok.string
+918319	    return out, comments
+918320	def _strip_str(s):
+918321	    m = re.match(r'(?is)^[rbuf]*("""|\'\'\'|"|\')(.*)\1$', s, re.S)
+918322	    return m.group(2) if m else s
+918323	def _py_call_name(f):
+918325	    while isinstance(f, ast.Attribute):
+918326	        parts.insert(0, f.attr)
+918327	        f = f.value
+918328	    if isinstance(f, ast.Name):
+918329	        parts.insert(0, f.id)
+918330	        return '.'.join(parts[-4:])
+918331	    return parts[-1] if parts else None
+918332	def py_rows(text):
+918334	        warnings.simplefilter('ignore')
+918335	        tree = ast.parse(text)
+918336	    entries, comments = _py_tokens(text)
+918337	    rowsidx = [e[0] for e in entries]
+918340	        for ch in ast.iter_child_nodes(node):
+918341	            if isinstance(ch, (ast.FunctionDef, ast.AsyncFunctionDef)):
+918342	                found.append(('method' if isinstance(node, ast.ClassDef) else 'function', ch))
+918343	                visit(ch)
+918344	            elif isinstance(ch, ast.ClassDef):
+918345	                found.append(('class', ch))
+918346	    visit(tree)
+918347	    for kind, node in found:
+918348	        lf = min([node.lineno] + [d.lineno for d in node.decorator_list])
+918349	        lt = node.end_lineno or node.lineno
+918350	        a = bisect.bisect_left(rowsidx, lf)
+918351	        b = bisect.bisect_right(rowsidx, lt)
+918352	        seg = entries[a:b]
+918353	        struct = [e[1] for e in seg]
+918354	        exact = [e[2] for e in seg]
+918355	        n_tok = sum(1 for e in seg if e[3] != 'x')
+918356	        idents = [e[4] for e in seg if e[3] == 'i']
+918357	        strings = [_strip_str(e[4]) if e[2] == e[4] else e[4] for e in seg if e[3] == 's']
+918358	        comp = [(e[3] in ('i', 'k', 'n'), '""' if e[3] == 's' else ('0' if e[3] == 'n' else e[2]))
+918359	                for e in seg if e[3] != 'x']
+918360	        params = []
+918361	        if kind != 'class':
+918362	            ar = node.args
+918363	            params = [x.arg for x in ar.posonlyargs + ar.args]
+918364	            if ar.vararg:
+918365	                params.append(ar.vararg.arg)
+918366	            params += [x.arg for x in ar.kwonlyargs]
+918367	            if ar.kwarg:
+918368	                params.append(ar.kwarg.arg)
+918369	        doc = ast.get_docstring(node) or ''
+918370	        if not doc:
+918371	            parts, cur = [], lf - 1
+918372	            while cur in comments:
+918373	                parts.insert(0, comments[cur])
+918374	                cur -= 1
+918375	            doc = ' '.join(parts)
+918376	        for sub in ast.walk(node):
+918377	            if isinstance(sub, ast.Call):
+918378	                nm = _py_call_name(sub.func)
+918379	                if nm and nm not in seen:
+918380	                    seen.add(nm)
+918381	                    calls.append(nm)
+918382	                    if len(calls) >= MAX_CALLS:
+918383	        rows.append(dict(lang='python', kind=kind, name=node.name, params=params, line_from=lf, line_to=lt,
+918384	                         n_lines=lt - lf + 1, n_tokens=n_tok, exact_hash=sha(' '.join(exact)), struct=struct,
+918385	                         doc=clean_doc(doc), calls=calls, unit_terms=unit_terms([node.name] + params + idents, strings, params),
+918386	                         side_effects=side_effects(_compact(comp), 'python')))
+918387	# ------------------------------------------------------------------ reading the estate
+918388	def scan(src, only=None):
+918389	    """Explore Code selection, restricted to the parsed languages. Returns (files, skipped Counter, repos)."""
+918390	    files, left, repos = [], collections.Counter(), []
+918391	        if only and repo not in only and repo_dir not in only:
+918392	        repos.append(repo)
+918395	            mode, typ, sha1, size = meta.split()
+918396	            if typ == 'blob' and size != '-' and 0 < int(size) <= 1_000_000 and EXT.search(path) and not SKIP.search(path):
+918397	                if PARSE_EXT.search(path):
+918398	                    items.append((path, sha1))
+918399	                    left['code file in a language without a parser'] += 1
+918400	        for path, sha1 in items:
+918401	            p.stdin.write((sha1 + '\n').encode())
+918404	            if sha1 in seen:
+918405	                left['duplicate blob'] += 1
+918407	                left['binary'] += 1
+918408	            seen.add(sha1)
+918409	            files.append({'repo': repo, 'commit': commit, 'path': path, 'blob': sha1, 'lines': lines})
+918410	    return [f for _, f in newest.values()], left, repos
+918411	def file_rows(path, text):
+918412	    """Rows for one file. Raises TokenizeFailure / SyntaxError etc. on parse problems."""
+918413	    e = path.rsplit('.', 1)[-1].lower()
+918414	        return py_rows(text), 'python'
+918415	        rows, n = html_rows(text)
+918416	        return rows, 'html' if n else 'html-no-script'
+918417	    return js_rows(text), 'javascript'
+918419	    ('schema', pa.string()), ('unit_id', pa.string()), ('repo', pa.string()), ('commit', pa.string()),
+918420	    ('path', pa.string()), ('blob', pa.string()), ('lang', pa.string()), ('kind', pa.string()),
+918421	    ('name', pa.string()), ('params', pa.list_(pa.string())), ('line_from', pa.int32()), ('line_to', pa.int32()),
+918422	    ('n_lines', pa.int32()), ('n_tokens', pa.int32()), ('exact_hash', pa.string()), ('struct_hash', pa.string()),
+918423	    ('minhash', pa.list_(pa.uint32())), ('doc', pa.string()), ('calls', pa.list_(pa.string())),
+918424	    ('unit_terms', pa.list_(pa.string())), ('side_effects', pa.list_(pa.string())), ('pure', pa.bool_()),
+918425	ARROW_SCHEMA = pa.schema(COLUMNS)
+918426	def finish_rows(rows, f):
+918427	    """Filter by size, add identity, hashes and minhash; dedupe identical ranges."""
+918428	    out, ids = [], set()
+918429	        if r['n_lines'] < MIN_LINES or r['n_tokens'] < MIN_TOKENS:
+918430	        uid = sha(f"{f['repo']}@{f['commit']}:{f['path']}:{r['line_from']}-{r['line_to']}")[:16]
+918431	        if uid in ids:
+918432	        ids.add(uid)
+918433	        struct = r.pop('struct')
+918434	        r.update(schema=SCHEMA, unit_id=uid, repo=f['repo'], commit=f['commit'], path=f['path'], blob=f['blob'],
+918435	                 struct_hash=sha(' '.join(struct)), minhash=minhash(struct), pure=not r['side_effects'])
+918437	def to_table(rows):
+918438	    rows.sort(key=lambda r: (r['repo'], r['path'], r['line_from'], r['name'], r['line_to'], r['kind']))
+918440	    for name, typ in COLUMNS:
+918441	        if name == 'minhash':
+918442	            flat = np.concatenate([r['minhash'] for r in rows]) if rows else np.zeros(0, np.uint32)
+918443	            offsets = np.arange(0, (len(rows) + 1) * N_HASH, N_HASH, dtype=np.int32)
+918444	            cols[name] = pa.ListArray.from_arrays(pa.array(offsets), pa.array(flat, type=pa.uint32()))
+918445	            cols[name] = pa.array([r[name] for r in rows], type=typ)
+918446	    return pa.Table.from_arrays([cols[n] for n, _ in COLUMNS], schema=ARROW_SCHEMA)
+918447	def process_files(files, skipped):
+918448	    """Parse each file into finished rows. A file that fails to tokenize or parse is skipped and counted
+918449	    in `skipped`; nothing raises."""
+918450	    rows, units_files, lines_read = [], collections.Counter(), 0
+918451	        text = '\n'.join(f['lines']) + '\n'
+918452	        lines_read += len(f['lines'])
+918453	            frs, kind = file_rows(f['path'], text)
+918454	            done = finish_rows(frs, f)
+918455	        except TokenizeFailure:
+918456	            skipped['javascript tokenizer failure'] += 1
+918457	        except (SyntaxError, ValueError, tokenize.TokenError, RecursionError, MemoryError):
+918458	            skipped['python syntax or tokenize error'] += 1
+918459	        except Exception as ex:  # never crash on one bad file
+918460	            skipped['unexpected parser error: ' + type(ex).__name__] += 1
+918461	        units_files[kind] += 1
+918462	        rows.extend(done)
+918463	    return rows, units_files, lines_read
+918464	    ap.add_argument('--src', required=True, help='folder of clones')
+918465	    ap.add_argument('--out', required=True, help='output folder')
+918466	    ap.add_argument('--repos', default='', help='comma-separated repo names (default: all)')
+918468	    only = {x.strip() for x in a.repos.split(',') if x.strip()} or None
+918469	    files, skipped, repos = scan(a.src, only)
+918470	    files.sort(key=lambda f: (f['repo'], f['path']))
+918471	    rows, units_files, lines_read = process_files(files, skipped)
+918472	    table = to_table(rows)
+918474	    out_path = os.path.join(a.out, 'units.parquet')
+918475	    pq.write_table(table, out_path, compression='zstd', write_statistics=True)
+918476	    by = collections.Counter((r['lang'], r['kind']) for r in rows)
+918477	    with open(os.path.abspath(__file__), 'rb') as fh:
+918478	        script_sha = hashlib.sha256(fh.read()).hexdigest()
+918479	        'schema': SCHEMA, 'script_sha256': script_sha, 'minhash_seed': MINHASH_SEED,
+918480	        'repos': len(repos), 'repo_names': repos,
+918481	        'files_read': len(files), 'lines_read': lines_read, 'files_parsed_by_kind': dict(sorted(units_files.items())),
+918482	        'files_skipped': dict(sorted(skipped.items())),
+918483	        'units': len(rows), 'units_by_lang_kind': {f'{l}/{k}': v for (l, k), v in sorted(by.items())},
+918484	        'units_parquet_bytes': os.path.getsize(out_path),
+918485	        'runtime_seconds': round(time.time() - t0, 1),
+918486	    with open(os.path.join(a.out, 'extract-summary.json'), 'w') as fh:
+918487	        json.dump(summary, fh, indent=2, sort_keys=False)
+918489	    print(json.dumps({k: v for k, v in summary.items() if k != 'repo_names'}, indent=2))
+918492	"""Join fingerprint units to Modular Star's permanent element and family numbers.
+918493	VEDIC reuses Modular Star identities and never renumbers them (docs/VEDIC-LANGUAGE.md, Invariants).
+918494	Modular Star (Ventusltd/stars, release `modular-star`, asset `modular.sqlite.gz`) stores every file
+918495	version as a tablet keyed by its git blob, and every function or class inside it as an element with
+918496	its first and last line (1-based, inclusive) and the numbered family of elements with the same logic.
+918497	A fingerprint unit carries the same blob and line range, so the join is exact:
+918498	    unit.blob = tablet.git_blob  and  tablet_element.first = unit.line_from
+918499	    (or, failing that, the element whose line range overlaps the unit's by at least --min-overlap)
+918500	Each tablet also stores `lines`: the permanent line number of every physical line of the file, packed
+918501	as unsigned 32-bit little-endian integers, 4 bytes per line, in file order (stars/modular-star/lib.mjs,
+918502	`pack`/`unpack`). A unit's first permanent line is therefore unpack(tablet.lines)[line_from - 1].
+918503	Outputs, beside the inputs:
+918504	  out/units-modular.parquet   unit_id, ms_element, ms_family, ms_match ('exact', 'overlap' or 'none'),
+918505	                              ms_line (int64, the unit's first permanent line number, null if unknown)
+918506	  out/candidates.parquet      rewritten with ms_families (list<int64>, most common first),
+918507	                              ms_family_main (int64, null if none), ms_lines (list<int64>: first line of
+918508	                              up to 5 members, in member order) and underground_url (the wafer's
+918509	                              underground reader at the top member's first line, '' if none)
+918510	  out/modular-join-summary.json
+918511	Without a database the script records that nothing was joined and leaves the candidates unchanged.
+918512	Fingerprint clusters may be wider than one family: Modular Star joins identical logic only, while
+918513	fingerprints also gather near copies. A cluster listing several families is the evidence of that.
+918514	  gh release download modular-star --repo Ventusltd/stars --pattern modular.sqlite.gz --dir /tmp/ms
+918515	  gunzip /tmp/ms/modular.sqlite.gz
+918516	  python fingerprints/modular_join.py --db /tmp/ms/modular.sqlite --out fingerprints/out
+918519	def load_elements(db, blobs):
+918520	    """Map git_blob -> list of (first, last, element, family) for the blobs we need."""
+918521	    con = sqlite3.connect('file:%s?mode=ro' % db, uri=True)
+918522	    out = collections.defaultdict(list)
+918523	    blobs = sorted(blobs)
+918524	    for i in range(0, len(blobs), 500):
+918525	        chunk = blobs[i:i + 500]
+918526	        rows = con.execute(
+918527	            'SELECT t.git_blob, te.first, te.last, te.element, e.family '
+918528	            'FROM tablet t JOIN tablet_element te ON te.tablet = t.n JOIN element e ON e.n = te.element '
+918529	            'WHERE t.git_blob IN (%s)' % ','.join('?' * len(chunk)), chunk).fetchall()
+918530	        for blob, first, last, element, family in rows:
+918531	            out[blob].append((first, last, element, family))
+918532	UNDERGROUND = ('https://globalgrid2050.com/testcode/wafer-development-environment/'
+918533	               '202609180205-underground/?line=%d')
+918534	MAX_LINES_PER_CANDIDATE = 5
+918535	def unpack(blob):
+918536	    """Permanent line numbers of a tablet, exactly as lib.mjs unpacks them (uint32 little-endian)."""
+918537	    blob = bytes(blob or b'')
+918538	    n = len(blob) // 4
+918539	    return list(struct.unpack('<%dI' % n, blob[:n * 4]))
+918540	def load_lines(db, blobs):
+918541	    """Map git_blob -> list of permanent line numbers (index 0 = file line 1)."""
+918542	        for blob, lines in con.execute('SELECT git_blob, lines FROM tablet WHERE git_blob IN (%s)'
+918543	                                       % ','.join('?' * len(chunk)), chunk):
+918544	            out[blob] = unpack(lines)
+918545	def first_line(lines, line_from):
+918546	    """Permanent number of 1-based file line `line_from`, or None when the tablet does not reach it."""
+918547	    if lines and 1 <= line_from <= len(lines):
+918548	        return lines[line_from - 1]
+918549	def match(unit_from, unit_to, elements, min_overlap):
+918550	    """Exact start line first; otherwise the largest overlap covering at least min_overlap of both."""
+918551	    exact = [e for e in elements if e[0] == unit_from]
+918552	    if exact:
+918553	        best = min(exact, key=lambda e: (abs(e[1] - unit_to), e[2]))
+918554	        return best[2], best[3], 'exact'
+918555	    best, best_share = None, 0.0
+918556	    for first, last, element, family in elements:
+918557	        ov = min(last, unit_to) - max(first, unit_from) + 1
+918558	        if ov <= 0:
+918559	        share = min(ov / (last - first + 1), ov / (unit_to - unit_from + 1))
+918560	        if share > best_share or (share == best_share and best and element < best[2]):
+918561	            best, best_share = (first, last, element, family), share
+918562	    if best and best_share >= min_overlap:
+918563	        return best[2], best[3], 'overlap'
+918564	    return None, None, 'none'
+918565	def write_summary(out, summary):
+918566	    with open(os.path.join(out, 'modular-join-summary.json'), 'w', encoding='utf-8') as f:
+918567	        json.dump(summary, f, indent=1)
+918568	def run(db, out, min_overlap=0.8):
+918569	    path = os.path.join(out, 'units.parquet')
+918570	    cols = ['unit_id', 'blob', 'line_from', 'line_to']
+918571	    have = pq.read_schema(path).names
+918572	    cols += [c for c in ('repo', 'path', 'name') if c in have]
+918573	    units = pq.read_table(path, columns=cols).to_pylist()
+918574	    summary = {'database': os.path.basename(db) if db else None, 'units': len(units), 'min_overlap': min_overlap}
+918575	    if not db or not os.path.isfile(db):
+918576	        summary.update({'joined': 0, 'note': 'no Modular Star database given; nothing joined'})
+918577	        write_summary(out, summary)
+918578	        print(summary['note'])
+918580	    elements = load_elements(db, {u['blob'] for u in units})
+918581	    tablet_lines = load_lines(db, {u['blob'] for u in units})
+918582	    rows, counts = [], collections.Counter()
+918583	    fam_of, line_of, hint_of = {}, {}, {}
+918584	    for u in units:
+918585	        el, fam, how = match(u['line_from'], u['line_to'], elements.get(u['blob'], []), min_overlap)
+918586	        counts[how] += 1
+918587	        fam_of[u['unit_id']] = fam
+918588	        line_of[u['unit_id']] = first_line(tablet_lines.get(u['blob']), u['line_from'])
+918589	        hint_of[u['unit_id']] = '%s/%s::%s' % (u.get('repo'), u.get('path'), u.get('name'))
+918590	        rows.append({'unit_id': u['unit_id'], 'ms_element': el, 'ms_family': fam, 'ms_match': how,
+918591	                     'ms_line': line_of[u['unit_id']]})
+918592	    pq.write_table(pa.Table.from_pylist(rows, schema=pa.schema([
+918593	        ('unit_id', pa.string()), ('ms_element', pa.int64()), ('ms_family', pa.int64()), ('ms_match', pa.string()),
+918594	        ('ms_line', pa.int64())])),
+918595	        os.path.join(out, 'units-modular.parquet'), compression='zstd')
+918596	    cpath = os.path.join(out, 'candidates.parquet')
+918597	    if os.path.isfile(cpath):
+918598	        cand = pq.read_table(cpath)
+918599	        hints = (cand.column('import_hint').to_pylist() if 'import_hint' in cand.column_names
+918600	                 else [None] * cand.num_rows)
+918601	        fams, mains, ms_lines, urls = [], [], [], []
+918602	        for members, hint in zip(cand.column('members').to_pylist(), hints):
+918603	            c = collections.Counter(fam_of.get(m) for m in members if fam_of.get(m) is not None)
+918604	            ordered = [f for f, _ in sorted(c.items(), key=lambda x: (-x[1], x[0]))]
+918605	            fams.append(ordered)
+918606	            mains.append(ordered[0] if ordered else None)
+918607	            with_line = [m for m in members if line_of.get(m) is not None]
+918608	            ms_lines.append([line_of[m] for m in with_line[:MAX_LINES_PER_CANDIDATE]])
+918609	            # Top member: the import_hint member when it has a line, else the first member that has one.
+918610	            top = next((m for m in with_line if hint and hint_of.get(m) == hint), None)
+918611	            top = top or (with_line[0] if with_line else None)
+918612	            urls.append(UNDERGROUND % line_of[top] if top else '')
+918613	        for name in ('ms_families', 'ms_family_main', 'ms_lines', 'underground_url'):
+918614	            if name in cand.column_names:
+918615	                cand = cand.drop_columns([name])
+918616	        cand = cand.append_column('ms_families', pa.array(fams, pa.list_(pa.int64())))
+918617	        cand = cand.append_column('ms_family_main', pa.array(mains, pa.int64()))
+918618	        cand = cand.append_column('ms_lines', pa.array(ms_lines, pa.list_(pa.int64())))
+918619	        cand = cand.append_column('underground_url', pa.array(urls, pa.string()))
+918620	        pq.write_table(cand, cpath, compression='zstd')
+918621	        summary['candidates_with_family'] = sum(1 for m in mains if m is not None)
+918622	        summary['candidates_with_line'] = sum(1 for u in urls if u)
+918623	        summary['candidates'] = len(mains)
+918624	    summary['units_with_line'] = sum(1 for v in line_of.values() if v is not None)
+918625	    summary.update({'joined': counts['exact'] + counts['overlap'], 'exact': counts['exact'],
+918626	                    'overlap': counts['overlap'], 'unmatched': counts['none'],
+918627	                    'runtime_s': round(time.time() - t0, 2)})
+918628	    write_summary(out, summary)
+918630	    ap.add_argument('--db', help='path to modular.sqlite (unzipped)')
+918631	    ap.add_argument('--out', default=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'out'))
+918632	    ap.add_argument('--min-overlap', type=float, default=0.8)
+918633	    run(a.db, a.out, a.min_overlap)
+918634	"""Write out/candidates.html: a static review page of fingerprint candidates (no JavaScript).
+918635	Reads out/candidates.parquet (with the optional columns added by modular_join.py and enrich.py),
+918636	out/units.parquet for member locations and, when present, out/units-modular.parquet for each member's
+918637	Modular Star family and first permanent line. Generated, so it lives in out/ and is never committed.
+918638	Colours: the GlobalGrid2050 / Pipeline News palette.
+918639	Usage: python fingerprints/review_page.py --out fingerprints/out [--rules fingerprints/rules.json]
+918640	UNDERGROUND = ("https://globalgrid2050.com/testcode/wafer-development-environment/"
+918641	               "202609180205-underground/?line=%d")
+918642	MEMBERS_SHOWN = 3
+918643	MEMBERS_MAX = 40
+918645	:root{--bg:#000;--panel:#0b0e14;--line:#2f343d;--text:#fff;--muted:#a6adbb;--link:#66ccff;--accent:#00ffff}
+918647	body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+918648	main{max-width:1200px;margin:0 auto;padding:20px}
+918649	h1{color:var(--accent);font-size:20px;margin:0 0 6px;letter-spacing:.04em}
+918650	h2{font-size:16px;margin:0;color:var(--text)}
+918651	a{color:var(--link)}
+918652	.muted{color:var(--muted)}
+918653	.panel{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:12px 14px;margin:12px 0}
+918654	.note{border-left:3px solid var(--accent)}
+918655	.cand header{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+918656	.rank{color:var(--muted)}
+918657	.word{color:var(--accent);font-weight:bold}
+918658	.score{margin-left:auto;color:var(--accent)}
+918659	.tag{border:1px solid var(--line);border-radius:3px;padding:0 5px;color:var(--muted);font-size:12px}
+918660	.tag.vedic{color:var(--accent);border-color:var(--accent)}
+918661	dl{display:grid;grid-template-columns:max-content 1fr;gap:3px 12px;margin:8px 0 0}
+918662	dt{color:var(--muted)}
+918663	dd{margin:0;overflow-wrap:anywhere}
+918664	ul{margin:4px 0;padding-left:18px}
+918665	details{margin-top:6px}
+918666	summary{color:var(--muted);cursor:pointer}
+918667	pre{background:var(--bg);border:1px solid var(--line);padding:8px;overflow:auto;white-space:pre-wrap}
+918668	nav a{margin-right:8px}
+918669	def esc(value):
+918670	    return html.escape(str(value if value is not None else ""), quote=True)
+918671	def proposed_entry(row, units, owner):
+918672	    """A draft dictionary entry for a reviewer to copy; no number or gg_id is invented here."""
+918673	    hint_repo, _, rest = (row.get("import_hint") or "").partition("/")
+918674	    name = rest.rsplit("::", 1)[-1] if "::" in rest else (row["names"][0] if row["names"] else "")
+918675	    first = next((units[m] for m in row["members"] if m in units and units[m]["name"] == name), None)
+918676	    first = first or next((units[m] for m in row["members"] if m in units), None)
+918677	    repo = hint_repo if "/" in hint_repo else f"{owner}/{hint_repo}"
+918679	        "number": "ASSIGNED AT REVIEW (next_number)",
+918680	        "word": row.get("suggested_word") or "",
+918681	        "kind": "FUNCTION",
+918682	        "translation_ref": f"fingerprint:{repo}:{name}",
+918683	        "inputs": list(first["params"] or []) if first else [],
+918684	        "output": None,
+918685	        "purpose": row.get("capability_draft") or "",
+918686	        "state": "CANDIDATE",
+918687	        "periodic_category": row.get("periodic_category_proposed") or None,
+918688	        "periodic_block_candidate": row.get("periodic_block_proposed") or "Unresolved",
+918689	        "source": github_url(first, owner) if first else None,
+918690	        "fingerprint_cluster": row["cluster_id"],
+918691	        "family_id": row.get("ms_family_main"),
+918692	    return json.dumps(entry, indent=1, ensure_ascii=False)
+918693	def member_item(unit, owner, ms):
+918694	    label = f"{unit['repo']}:{unit['path']}#L{unit['line_from']}-L{unit['line_to']} {unit['name']}"
+918695	    extra = ""
+918696	    info = ms.get(unit["unit_id"]) or {}
+918697	    if info.get("ms_family") is not None:
+918698	        extra += f" <span class='tag'>family {esc(info['ms_family'])}</span>"
+918699	    if info.get("ms_line") is not None:
+918700	        extra += (f" <a class='tag' href='{esc(UNDERGROUND % info['ms_line'])}'>line {esc(info['ms_line'])}</a>")
+918701	    return f"<li><a href='{esc(github_url(unit, owner))}'>{esc(label)}</a>{extra}</li>"
+918702	def render(rows, units, ms, owner, summary=None, limit=None):
+918703	    shown = rows[:limit] if limit else rows
+918704	    rules_version = rows[0]["rules_version"] if rows else ""
+918706	        "<!doctype html><html lang='en'><head><meta charset='utf-8'>",
+918707	        "<meta name='viewport' content='width=device-width,initial-scale=1'>",
+918708	        "<title>VEDIC fingerprint candidates</title>",
+918709	        f"<style>{CSS}</style></head><body><main>",
+918710	        "<h1>VEDIC FINGERPRINT CANDIDATES</h1>",
+918711	        f"<p class='muted'>{len(rows)} candidates, rules <code>{esc(rules_version)}</code>, "
+918712	        f"generated by <code>fingerprints/review_page.py</code> (deterministic: same inputs, same page). "
+918713	        f"Every row is <b>CANDIDATE</b>; nothing here is accepted automatically.</p>",
+918714	        "<section class='panel note'><h2>How to accept a candidate</h2><ol>",
+918715	        "<li>Open the member links and read the source: same structure is not the same meaning, "
+918716	        "and a shared name is a lead, not proof.</li>",
+918717	        "<li>If it is a real reusable capability, copy the proposed entry below it into "
+918718	        "<code>data/dictionary.json</code> through the normal review process (a pull request "
+918719	        "reviewed by a human or AI reviewer). Assign the number from <code>next_number</code> "
+918720	        "there; never renumber existing entries or invent Modular Star IDs.</li>",
+918721	        "<li>Replace the drafted fields with evidence: output with units, purpose, limits, "
+918722	        "and the Modular Star family, element and line IDs once resolved.</li>",
+918723	        "<li>Fields marked <i>proposed</i> (Elements keys, periodic category and block) are "
+918724	        "suggestions from likeness, not classifications.</li></ol></section>",
+918726	        out.append(f"<p class='muted'>Pipeline: {esc(summary)}</p>")
+918727	    for rank, r in enumerate(shown, 1):
+918728	        members = [units[m] for m in r["members"] if m in units]
+918729	        vedic = (f"<span class='tag vedic'>already VEDIC: {esc(r['already_vedic'])}</span>"
+918730	                 if r.get("already_vedic") else "")
+918731	        sib = r.get("sibling_clusters") or []
+918732	        sib_html = (" <span class='tag'>siblings: " + ", ".join(
+918733	            f"<a href='#c-{esc(c)}'>{esc(c)}</a>" for c in sib) + "</span>") if sib else ""
+918734	        out.append(f"<article class='panel cand' id='c-{esc(r['cluster_id'])}'><header>"
+918735	                   f"<span class='rank'>#{rank}</span><span class='word'>{esc(r['suggested_word'] or '-')}</span>"
+918736	                   f"<h2>{esc(', '.join(r['names'][:4]))}</h2>{vedic}{sib_html}"
+918737	                   f"<span class='score'>score {r['score']:.1f}</span></header><dl>")
+918738	        def field(label, value):
+918739	            out.append(f"<dt>{esc(label)}</dt><dd>{value}</dd>")
+918740	        field("capability", esc(r.get("capability_draft")))
+918741	        field("size", f"{r['size']} units in {r['n_repos']} repos, pure share {r['pure_share']:.2f}")
+918742	        field("repos", esc(", ".join(r["repos"])))
+918743	        if r.get("units_found"):
+918744	            field("units found", esc(", ".join(r["units_found"][:8])))
+918745	        field("import hint", esc(r.get("import_hint")))
+918746	        fams = r.get("ms_families") or []
+918747	        if fams:
+918748	            field("Modular Star families", esc(", ".join(str(f) for f in fams[:8])))
+918749	        lines = r.get("ms_lines") or []
+918750	        if lines:
+918751	            field("Modular Star lines", esc(", ".join(str(n) for n in lines)))
+918752	        if r.get("underground_url"):
+918753	            field("underground", f"<a href='{esc(r['underground_url'])}'>open top member in the wafer "
+918754	                                 f"underground reader</a>")
+918755	        keys = r.get("elements_keys") or []
+918756	        if keys:
+918757	            ev = r.get("elements_evidence") or [""] * len(keys)
+918758	            field("Elements keys (proposed)", esc(", ".join(f"{k} ({e})" for k, e in zip(keys, ev))))
+918759	        if r.get("periodic_category_proposed") or r.get("periodic_block_proposed"):
+918760	            field("periodic (proposed)", esc(f"{r.get('periodic_category_proposed') or '?'} / "
+918761	                                             f"{r.get('periodic_block_proposed') or 'Unresolved'}")
+918762	                  + f" <span class='muted'>{esc(r.get('periodic_basis'))}</span>")
+918763	        field("cluster", f"<code>{esc(r['cluster_id'])}</code>")
+918764	        out.append("</dl><ul>")
+918765	        out += [member_item(u, owner, ms) for u in members[:MEMBERS_SHOWN]]
+918767	        if len(members) > MEMBERS_SHOWN:
+918768	            out.append(f"<details><summary>{len(members) - MEMBERS_SHOWN} more members</summary><ul>")
+918769	            out += [member_item(u, owner, ms) for u in members[MEMBERS_SHOWN:MEMBERS_MAX]]
+918770	            if len(members) > MEMBERS_MAX:
+918771	                out.append(f"<li class='muted'>and {len(members) - MEMBERS_MAX} more in candidates.parquet</li>")
+918772	            out.append("</ul></details>")
+918773	        out.append("<details><summary>proposed dictionary entry (copy after review)</summary>"
+918774	                   f"<pre>{esc(proposed_entry(r, units, owner))}</pre></details></article>")
+918775	    if limit and len(rows) > limit:
+918776	        out.append(f"<p class='muted'>{len(rows) - limit} lower-ranked candidates are in "
+918777	                   f"candidates.parquet.</p>")
+918778	    out.append("</main></body></html>")
+918780	def write(out_dir, rules_path=None, limit=None):
+918781	    rows = pq.read_table(out / "candidates.parquet").to_pylist()
+918782	    cols = ["unit_id", "repo", "commit", "path", "name", "params", "line_from", "line_to"]
+918783	    units = {u["unit_id"]: u for u in pq.read_table(out / "units.parquet", columns=cols).to_pylist()}
+918784	    ms = {}
+918785	    if (out / "units-modular.parquet").is_file():
+918786	        ms = {u["unit_id"]: u for u in pq.read_table(out / "units-modular.parquet").to_pylist()}
+918787	    rules_path = Path(rules_path) if rules_path else HERE / "rules.json"
+918788	    owner = "Ventusltd"
+918789	    if rules_path.is_file():
+918790	        owner = json.loads(rules_path.read_text(encoding="utf-8")).get("github_owner", owner)
+918791	    for name in ("clusters-summary.json", "modular-join-summary.json", "enrich-summary.json"):
+918792	        p = out / name
+918793	        if p.is_file():
+918794	            s = json.loads(p.read_text(encoding="utf-8"))
+918795	            if name.startswith("clusters"):
+918796	                parts.append(f"{s.get('units_total')} units, {s.get('clusters')} clusters "
+918797	                             f"({s.get('clusters_split', 0)} split)")
+918798	            elif name.startswith("modular"):
+918799	                parts.append(s.get("note") or f"Modular Star joined {s.get('joined')} units")
+918800	                parts.append(f"{s.get('candidates_with_elements')} with Elements keys, "
+918801	                             f"{s.get('candidates_with_category')} with a proposed category")
+918802	    path = out / "candidates.html"
+918803	    path.write_text(render(rows, units, ms, owner, "; ".join(parts), limit), encoding="utf-8")
+918805	    ap.add_argument("--rules", type=Path, default=HERE / "rules.json")
+918806	    ap.add_argument("--limit", type=int, default=0, help="only the top N candidates (0 = all)")
+918807	    print(write(a.out, a.rules, a.limit or None))
+918808	"""Offline tests for candidates.py on a small synthetic units table."""
+918812	import candidates as C  # noqa: E402
+918813	RULES_PATH = Path(__file__).resolve().parent / "rules.json"
+918814	def minhash(seed):
+918816	    return [rng.randrange(2**32) for _ in range(64)]
+918817	def near(values, changed, seed=99):
+918818	    """Copy of a MinHash with `changed` positions replaced (estimated Jaccard = 1 - changed/64)."""
+918819	    out = list(values)
+918820	    for pos in rng.sample(range(64), changed):
+918821	        out[pos] = (out[pos] + 1 + rng.randrange(1000)) % 2**32
+918822	def unit(repo, name, mh, struct, line=1, **extra):
+918823	    uid = hashlib.sha256(f"{repo}@{'a' * 40}:src/{name}.js:{line}-{line + 9}".encode()).hexdigest()[:16]
+918825	        "schema": "vedic-fingerprint-units-v1", "unit_id": uid, "repo": repo, "commit": "a" * 40,
+918826	        "path": f"src/{name}.js", "blob": "b" * 40, "lang": "javascript", "kind": "function",
+918827	        "name": name, "params": ["lat1", "lon1", "lat2", "lon2"], "line_from": line,
+918828	        "line_to": line + 9, "n_lines": 10, "n_tokens": 80, "exact_hash": "e" * 64,
+918829	        "struct_hash": struct, "minhash": mh, "doc": "", "calls": [], "unit_terms": ["km", "lat"],
+918830	        "side_effects": [], "pure": True,
+918833	HAV = minhash(1)
+918834	CLAMP = minhash(2)
+918837	        # Exact group (same struct_hash) across three repos.
+918838	        unit("gridatlas", "distanceKm", HAV, "s-hav", doc="Great-circle distance in km. Uses haversine."),
+918839	        unit("satnav", "distanceKm", HAV, "s-hav", line=20),
+918840	        unit("engine", "haversine", HAV, "s-hav", line=40),
+918841	        # Near duplicate of the haversine group (60/64 equal -> 0.94).
+918842	        unit("pipelinenews", "distanceKm", near(HAV, 4), "s-hav2"),
+918843	        # Clamp group: three units, two repos, no doc, no unit terms.
+918844	        unit("gridatlas", "clampValue", CLAMP, "s-clamp", line=60, params=["v", "lo", "hi"], unit_terms=[]),
+918845	        unit("satnav", "clampValue", near(CLAMP, 2, 5), "s-clamp2", line=60, params=["v", "lo", "hi"], unit_terms=[]),
+918846	        unit("satnav", "clampValue", CLAMP, "s-clamp", line=80, params=["v", "lo", "hi"], unit_terms=[]),
+918847	        # Far from everything (only 50% equal to HAV): must stay separate.
+918848	        unit("engine", "distanceMiles", near(HAV, 32, 7), "s-far", line=90),
+918849	        # Stop names and too small units.
+918850	        unit("a", "main", minhash(3), "s-main"), unit("b", "main", minhash(3), "s-main"),
+918851	        unit("c", "main", minhash(3), "s-main"),
+918852	        unit("a", "tiny", minhash(4), "s-tiny", n_tokens=10), unit("b", "tiny", minhash(4), "s-tiny", n_tokens=10),
+918853	        unit("c", "tiny", minhash(4), "s-tiny", n_tokens=10),
+918854	        # Single-repo recurrence: fails min_repos.
+918855	        unit("solo", "solo", minhash(6), "s-solo", line=1), unit("solo", "solo", minhash(6), "s-solo", line=30),
+918856	        unit("solo", "solo", minhash(6), "s-solo", line=60),
+918857	        # Impure group: fails require_pure_share.
+918858	        *[unit(r, "fetchJson", minhash(8), "s-fetch", side_effects=["network"], pure=False)
+918859	          for r in ("a", "b", "c")],
+918860	        # Callers of distanceKm.
+918861	        unit("ui", "showRoute", minhash(10), "s-ui", calls=["distanceKm", "format"]),
+918862	def write_units(rows, directory):
+918863	    path = Path(directory) / "units.parquet"
+918864	    pq.write_table(pa.Table.from_pylist(rows), path)
+918865	DICTIONARY = {"schema": "vedic.dictionary.v1", "entries": [
+918866	    {"number": 1, "word": "MEASURE", "translation_ref": "geodesy:distanceKm"},
+918867	    {"number": 2, "word": "ORIENT", "translation_ref": None},
+918868	    {"number": 3, "word": "OTHER", "translation_ref": "x:clampNumber"},
+918870	class CandidatesTest(unittest.TestCase):
+918872	        self.dir = Path(self.temp.name)
+918873	        self.rules = C.load_rules(RULES_PATH)
+918874	        self.dictionary = self.dir / "dictionary.json"
+918875	        self.dictionary.write_text(json.dumps(DICTIONARY))
+918877	    def run_pipeline(self, rows=None, rules=None):
+918878	        units = write_units(rows or synthetic(), self.dir)
+918879	        rules_path = RULES_PATH
+918880	        if rules is not None:
+918881	            rules_path = self.dir / "rules.json"
+918882	            rules_path.write_text(json.dumps(rules))
+918883	        out = self.dir / "out"
+918884	        summary = C.analyse(units, rules_path, self.dictionary, out, ledger=self.dir / "runs.tsv",
+918885	                            latest=self.dir / "LATEST.md")
+918886	        return summary, pq.read_table(out / "candidates.parquet").to_pylist()
+918887	    def by_name(self, rows):
+918888	        return {r["names"][0]: r for r in rows}
+918889	    def test_exact_and_near_clustering(self):
+918890	        _, rows = self.run_pipeline()
+918891	        found = self.by_name(rows)
+918892	        hav = found["distanceKm"]
+918893	        self.assertEqual(hav["size"], 4)  # 3 exact + 1 near duplicate
+918894	        self.assertEqual(hav["n_repos"], 4)
+918895	        self.assertEqual(hav["names"], ["distanceKm", "haversine"])
+918896	        self.assertEqual(found["clampValue"]["size"], 3)
+918897	        all_names = {n for r in rows for n in r["names"]}
+918898	        self.assertNotIn("distanceMiles", all_names)
+918899	    def test_gating_from_rules(self):
+918900	        names = {r["names"][0] for r in rows}
+918901	        self.assertNotIn("solo", names)       # min_repos
+918902	        self.assertNotIn("fetchJson", names)  # require_pure_share
+918903	        self.assertEqual(names, {"distanceKm", "clampValue"})
+918904	        rules = copy.deepcopy(self.rules)
+918905	        rules["candidate"]["min_units"] = 4
+918906	        _, rows = self.run_pipeline(rules=rules)
+918907	        self.assertEqual([r["names"][0] for r in rows], ["distanceKm"])
+918908	        rules["candidate"]["require_pure_share"] = 0.0
+918909	        rules["candidate"]["min_units"] = 3
+918910	        self.assertIn("fetchJson", {r["names"][0] for r in rows})
+918911	    def test_stop_names_and_min_tokens_excluded(self):
+918912	        summary, rows = self.run_pipeline()
+918913	        names = {n for r in rows for n in r["names"]}
+918914	        self.assertNotIn("main", names)
+918915	        self.assertNotIn("tiny", names)
+918916	        self.assertEqual(summary["units_dropped_stop_names"], 3)
+918917	        self.assertEqual(summary["units_dropped_below_min_tokens"], 3)
+918918	        is_stop = C.stop_matcher(self.rules)
+918919	        self.assertTrue(is_stop("__init__"))
+918920	        self.assertTrue(is_stop("testHaversine"))
+918921	        self.assertTrue(is_stop("onClick"))
+918922	        self.assertFalse(is_stop("distanceKm"))
+918923	        self.assertFalse(is_stop("testament"))
+918924	    def test_verb_suggestion(self):
+918925	        self.assertEqual(C.name_pieces("voltageDropVolts"), ["voltage", "drop", "volts"])
+918926	        self.assertEqual(C.name_pieces("parse_XMLHeader2"), ["parse", "xml", "header", "2"])
+918927	        cases = {"distanceKm": "MEASURE", "getBearing": "BEARING", "voltage_drop": "DROP",
+918928	                 "clampValue": "CLAMP", "kmToMiles": "CONVERT", "computeWidget": "WIDGET",
+918929	                 "get": ""}
+918930	        for name, word in cases.items():
+918931	            self.assertEqual(C.suggest_word(name, self.rules)[0], word, name)
+918932	        self.assertEqual(self.by_name(rows)["distanceKm"]["suggested_word"], "MEASURE")
+918933	    def test_already_vedic_and_drafts(self):
+918934	        self.assertEqual(found["distanceKm"]["already_vedic"], "MEASURE")
+918935	        self.assertEqual(found["clampValue"]["already_vedic"], "")
+918936	        self.assertEqual(found["distanceKm"]["capability_draft"], "Great-circle distance in km.")
+918937	        self.assertTrue(found["clampValue"]["capability_draft"].startswith("Computes clamp value from v, lo, hi"))
+918938	        self.assertEqual(found["distanceKm"]["import_hint"].split("::")[-1], "distanceKm")
+918939	        self.assertEqual(found["distanceKm"]["state"], "CANDIDATE")
+918940	        self.assertEqual(found["distanceKm"]["rules_version"], self.rules["rules_version"])
+918941	        self.assertGreater(found["distanceKm"]["score"], found["clampValue"]["score"])
+918943	            self.assertTrue(0 <= r["score"] <= 100)
+918944	    def test_noise_filters(self):
+918945	        patterns = [__import__("re").compile(r, 2) for r in self.rules["doc_ignore_regex"]]
+918946	        self.assertEqual(C.useful_doc("Family #8770 · element #8770 · 40 places", patterns), "")
+918947	        self.assertEqual(C.useful_doc("── Geometry ──────────", patterns), "")
+918948	        self.assertEqual(C.useful_doc("Great-circle distance.", patterns), "Great-circle distance.")
+918949	        self.assertEqual(C.useful_terms(["amp", "km", "a"], self.rules), ["km"])
+918950	        one_repo = [unit("r1", "f", HAV, "s", line=i) for i in range(50)]
+918951	        spread = [unit(f"r{i}", "f", HAV, "s") for i in range(3)]
+918952	        rec = lambda m: C.score_parts(m, 0, False, self.rules)["recurrence"]
+918953	        self.assertEqual(rec(one_repo), rec(spread))
+918954	    def test_lsh_determinism_and_cluster_ids(self):
+918955	        rows = synthetic()
+918956	        _, first = self.run_pipeline(rows)
+918957	        shuffled = list(rows)
+918958	        random.Random(3).shuffle(shuffled)
+918959	        _, second = self.run_pipeline(shuffled)
+918961	        hav = self.by_name(first)["distanceKm"]
+918962	        expected = hashlib.sha256("\n".join(sorted(hav["members"])).encode()).hexdigest()[:12]
+918963	        self.assertEqual(hav["cluster_id"], expected)
+918965	        sig = np.array([HAV, near(HAV, 4), CLAMP], dtype=np.uint32)
+918966	        self.assertEqual(C.lsh_pairs(sig, 16, 4, 400), C.lsh_pairs(sig, 16, 4, 400))
+918967	        self.assertIn((0, 1), C.lsh_pairs(sig, 16, 4, 400))
+918968	    def test_runs_ledger_appended_once_per_run(self):
+918969	        self.run_pipeline()
+918970	        ledger = self.dir / "runs.tsv"
+918971	        lines = ledger.read_text().splitlines()
+918972	        self.assertEqual(lines[0].split("\t"), list(C.RUNS_HEADER))
+918973	        self.assertEqual(len(lines), 2)
+918974	        self.assertEqual(len(lines), 3)
+918975	        fields = lines[2].split("\t")
+918976	        self.assertEqual(len(fields), len(C.RUNS_HEADER))
+918977	        self.assertEqual(fields[1], self.rules["rules_version"])
+918978	        self.assertTrue(fields[0].endswith("+00:00"))
+918979	        self.assertTrue((self.dir / "out" / "candidates.md").exists())
+918980	        summary = json.loads((self.dir / "out" / "clusters-summary.json").read_text())
+918981	        self.assertEqual(summary["rules_sha256"], C.sha256_file(RULES_PATH))
+918982	    # ---- v2: dictionary words, chain splitting, siblings
+918983	    def test_dictionary_word_preferred(self):
+918984	        entries = [
+918985	            {"number": 24, "word": "DROP", "translation_ref": "engine:voltage-drop:voltageDropVolts",
+918986	             "inputs": ["current_a", "length_m"], "output": "voltage_drop_record"},
+918987	            {"number": 25, "word": "PERCENT", "translation_ref": "engine:voltage-drop:dropPercent",
+918988	             "inputs": ["drop_volts", "nominal_volts"], "output": "drop_percent"},
+918990	        # Exact translation_ref name wins over the lexicon's first piece.
+918991	        self.assertEqual(C.suggest_word("dropPercent", self.rules, ["dropPercent"], entries)[0], "PERCENT")
+918992	        # Without an exact name, the entry whose ref/inputs/output share most pieces wins.
+918993	        self.assertEqual(C.suggest_word("percentDropVolts", self.rules, None, entries)[0], "PERCENT")
+918994	        self.assertEqual(C.suggest_word("voltage_drop", self.rules, None, entries)[0], "DROP")
+918995	        # One shared piece is not enough evidence.
+918996	        self.assertEqual(C.dictionary_word(["percentile"], entries), "")
+918997	        # Bare one-piece names do not identify an entry by name alone.
+918998	        self.assertEqual(C.dictionary_word(["apply"], [{"number": 1, "word": "FILTER PROJECTS",
+918999	                                                         "translation_ref": "x:apply"}]), "")
+919000	        # A leading verb names the action; later lexicon verbs are usually nouns.
+919001	        self.assertEqual(C.suggest_word("drawCircle", self.rules)[0], "PRESENT")
+919002	        self.assertEqual(C.suggest_word("getDrawCircle", self.rules)[0], "PRESENT")
+919003	        self.assertEqual(C.suggest_word("lossLoadFactor", self.rules)[0], "LOSS")
+919004	        self.assertEqual(C.suggest_word("heightStore", self.rules)[0], "HEIGHT")
+919005	        self.assertEqual(C.suggest_word("kmToMiles", self.rules)[0], "CONVERT")
+919006	    def test_chained_cluster_is_split(self):
+919007	        base = minhash(21)
+919008	        for step in range(7):  # each step changes 10 more positions: neighbours 0.84, two apart 0.69
+919009	            sig = list(base)
+919010	            for pos in range(10 * step):
+919011	                sig[pos] = (base[pos] + 7) % 2**32
+919012	            chain.append(sig)
+919013	        rows = [unit(f"r{i}", f"chain{i}", sig, f"s-chain{i}", line=1) for i, sig in enumerate(chain)]
+919014	        units = [dict(r) for r in rows]
+919015	        clusters, stats = C.cluster_units(sorted(units, key=lambda u: u["unit_id"]), self.rules)
+919016	        sizes = sorted(len(c) for c in clusters)
+919017	        self.assertEqual(stats["clusters_split"], 1)
+919018	        self.assertEqual(sizes, [2, 2, 3])
+919019	        loose = copy.deepcopy(self.rules)
+919020	        loose["cluster"]["split_margin"] = 1.0
+919021	        clusters, stats = C.cluster_units(sorted(units, key=lambda u: u["unit_id"]), loose)
+919022	        self.assertEqual([len(c) for c in clusters], [7])
+919023	        self.assertEqual(stats["clusters_split"], 0)
+919024	    def test_sibling_clusters(self):
+919025	        other = minhash(31)
+919026	        rows = synthetic() + [
+919027	            unit(r, "distanceKm", other, "s-other", line=200, params=["a", "b"]) for r in ("x1", "x2", "x3")]
+919028	        _, out = self.run_pipeline(rows)
+919029	        dist = [r for r in out if r["names"][0] == "distanceKm"]
+919030	        self.assertEqual(len(dist), 2)
+919031	        self.assertEqual(dist[0]["sibling_clusters"], [dist[1]["cluster_id"]])
+919032	        self.assertEqual(dist[1]["sibling_clusters"], [dist[0]["cluster_id"]])
+919033	        self.assertEqual(self.by_name(out)["clampValue"]["sibling_clusters"], [])
+919034	        # Same top name without a dictionary word: siblings too; a different vedic word: not.
+919035	            unit(r, "clampValue", other, "s-other", line=200, params=["a", "b"]) for r in ("x1", "x2", "x3")]
+919036	        clamps = [r for r in out if r["names"][0] == "clampValue"]
+919037	        self.assertEqual([len(r["sibling_clusters"]) for r in clamps], [1, 1])
+919038	        self.assertEqual(self.by_name(out)["distanceKm"]["sibling_clusters"], [])
+919039	"""enrich.py and review_page.py on small fixtures: proposals only, evidence-ranked, static page."""
+919040	import enrich as E  # noqa: E402
+919041	import review_page as R  # noqa: E402
+919042	C40 = "c" * 40
+919043	UNITS = [
+919044	    {"unit_id": "u1", "repo": "ventus-grid-engine", "commit": C40, "path": "engine/geo-core.js",
+919045	     "name": "distanceKm", "params": ["a", "b"], "line_from": 10, "line_to": 30},
+919046	    {"unit_id": "u2", "repo": "gridatlas", "commit": C40, "path": "atlas/parts/202609040400-geo.js",
+919047	     "name": "distanceKm", "params": ["a", "b"], "line_from": 5, "line_to": 25},
+919048	    {"unit_id": "u3", "repo": "satnav", "commit": C40, "path": "src/nav.js",
+919049	     "name": "haversine", "params": ["a", "b"], "line_from": 1, "line_to": 20},
+919050	    {"unit_id": "u4", "repo": "engine", "commit": C40, "path": "x/drop.js",
+919051	     "name": "voltageDropPercent", "params": ["v", "n"], "line_from": 3, "line_to": 9},
+919052	    {"unit_id": "u5", "repo": "other", "commit": C40, "path": "y/drop.js",
+919053	    {"unit_id": "u6", "repo": "z1", "commit": C40, "path": "a.js", "name": "legality", "params": [],
+919054	     "line_from": 1, "line_to": 9},
+919055	    {"unit_id": "u7", "repo": "z2", "commit": C40, "path": "a.js", "name": "legality", "params": [],
+919056	def cand(cid, members, names, word, vedic="", units_found=(), fams=None, score=90.0):
+919057	    row = {"cluster_id": cid, "score": score, "size": len(members), "repos": ["r"], "n_repos": 2,
+919058	           "names": names, "suggested_word": word, "already_vedic": vedic,
+919059	           "capability_draft": "Great-circle <distance> & more", "units_found": list(units_found),
+919060	           "pure_share": 1.0, "import_hint": f"{UNITS[0]['repo']}/{UNITS[0]['path']}::distanceKm",
+919061	           "members": members, "rules_version": "test-rules", "state": "CANDIDATE",
+919062	           "sibling_clusters": []}
+919063	    if fams is not None:
+919064	        row["ms_families"] = fams
+919065	ELEMENTS = [
+919066	    {"key": "block:Gc", "number": 13, "symbol": "Gc", "category": "geodesy", "kind": "engine",
+919067	     "function_keys": ["family:80299"], "repos": ["Ventusltd/ventus-grid-engine"],
+919068	     "files": [{"repo": "Ventusltd/ventus-grid-engine", "path": "engine/geo-core.js", "commit": C40}]},
+919069	    {"key": "block:Ss", "number": 40, "symbol": "Ss", "category": "cartridges", "kind": "cartridge",
+919070	     "function_keys": [], "files": [{"repo": "Ventusltd/gridatlas", "path": "atlas/parts/202501010000-geo.js",
+919071	                                     "commit": C40}]},
+919072	    {"key": "block:Vd", "number": 50, "symbol": "Vd", "category": "network", "kind": "engine",
+919073	     "function_keys": ["family:7"], "files": []},
+919074	    {"key": "block:Hx", "number": 60, "symbol": "Hx", "category": "geodesy", "kind": "engine",
+919075	     "function_keys": ["family:9"], "files": []},
+919076	    {"key": "block:Dz", "number": 70, "symbol": "Dz", "category": "other", "kind": "auto",
+919077	     "function_keys": ["family:10"], "files": []},
+919078	FUNCTIONS = [{"key": "family:80299", "name": "distanceKm"}, {"key": "family:7", "name": "voltageDropPercent"},
+919079	             {"key": "family:9", "name": "haversineKm"}, {"key": "family:10", "name": "describe"}]
+919080	DICTIONARY = {"entries": [
+919081	    {"number": 1, "word": "MEASURE", "translation_ref": "geodesy:distanceKm", "inputs": ["coordinate_pair"],
+919082	     "output": "distance_km", "periodic_category": "geodesy", "periodic_block_candidate": "Vg"},
+919083	    {"number": 24, "word": "DROP", "translation_ref": "engine:voltage-drop:voltageDropVolts",
+919084	     "inputs": ["current_a", "length_m"], "output": "voltage_drop_record",
+919085	     "periodic_category": "electrical engineering", "periodic_block_candidate": "Unresolved"},
+919086	    {"number": 25, "word": "PERCENT", "translation_ref": "engine:voltage-drop:dropPercent",
+919087	     "inputs": ["drop_volts", "nominal_volts"], "output": "drop_percent",
+919088	    {"number": 3, "word": "VOLTAGE", "translation_ref": "geodesy:voltagesKv", "inputs": ["voltage_properties"],
+919089	     "output": "kilovolt_list", "periodic_category": "geodesy", "periodic_block_candidate": "Vg"},
+919090	class EnrichTests(unittest.TestCase):
+919092	        self.out = Path(self.tmp.name)
+919093	        pq.write_table(pa.Table.from_pylist(UNITS), self.out / "units.parquet")
+919094	        pq.write_table(pa.Table.from_pylist([
+919095	            cand("c1", ["u1", "u2", "u3"], ["distanceKm", "haversineKm", "describe"], "MEASURE", "MEASURE", ["km"], [80299]),
+919096	            cand("c2", ["u4", "u5"], ["voltageDropPercent"], "PERCENT", "", ["v"], [], score=70.0),
+919097	            cand("c3", ["u6", "u7"], ["legality"], "LEGALITY", "", ["kv", "voltage"], [], score=50.0),
+919098	        ]), self.out / "candidates.parquet")
+919099	        cat = self.out / "catalogue"
+919100	        cat.mkdir()
+919101	        (cat / "elements.json").write_text(json.dumps(ELEMENTS))
+919102	        (cat / "functions.json").write_text(json.dumps(FUNCTIONS))
+919103	        self.elements = cat / "elements.json"
+919104	        self.dictionary = self.out / "dictionary.json"
+919107	        return {r["cluster_id"]: r for r in pq.read_table(self.out / "candidates.parquet").to_pylist()}
+919108	    def test_elements_keys_by_evidence(self):
+919109	        s = E.enrich(self.out, self.dictionary, self.elements, html=False)
+919111	        c1 = rows["c1"]
+919112	        # Family identity first, then the path-family (timestamp-masked) cartridge, then name only;
+919113	        # a one-piece name (describe) is too common to match an element by name.
+919114	        self.assertEqual(list(zip(c1["elements_keys"], c1["elements_evidence"])),
+919115	                         [("block:Gc", "family"), ("block:Ss", "path-family"), ("block:Hx", "name")])
+919116	        self.assertEqual(list(zip(rows["c2"]["elements_keys"], rows["c2"]["elements_evidence"])),
+919117	                         [("block:Vd", "name")])
+919118	        self.assertEqual(rows["c3"]["elements_keys"], [])
+919119	        self.assertEqual(s["candidates_with_elements"], 2)
+919120	        for r in rows.values():
+919121	            self.assertEqual(r["enrichment_state"], "PROPOSAL")
+919122	            self.assertEqual(r["state"], "CANDIDATE")
+919123	    def test_path_and_name_without_families(self):
+919124	        rows = [cand("c1", ["u1"], ["distanceKm"], "MEASURE")]
+919125	        pq.write_table(pa.Table.from_pylist(rows), self.out / "candidates.parquet")
+919126	        E.enrich(self.out, self.dictionary, self.elements, html=False)
+919127	        c1 = self.rows()["c1"]
+919128	        self.assertEqual(c1["elements_keys"][0], "block:Gc")
+919129	        self.assertEqual(c1["elements_evidence"][0], "path+name")
+919130	    def test_periodic_proposals(self):
+919131	        self.assertEqual((rows["c1"]["periodic_category_proposed"], rows["c1"]["periodic_block_proposed"]),
+919132	                         ("geodesy", "Vg"))
+919133	        self.assertIn("already_vedic MEASURE", rows["c1"]["periodic_basis"])
+919134	        # Nearest entries by name pieces; 'Unresolved' is never proposed as a block.
+919135	        self.assertEqual(rows["c2"]["periodic_category_proposed"], "electrical engineering")
+919136	        self.assertTrue(rows["c2"]["periodic_basis"].startswith("nearest #25 PERCENT"))
+919137	        self.assertNotEqual(rows["c2"]["periodic_block_proposed"], "Unresolved")
+919138	        # Unit terms alone (kv, voltage) are not enough: missing evidence stays empty.
+919139	        self.assertEqual(rows["c3"]["periodic_category_proposed"], "")
+919140	        self.assertEqual(rows["c3"]["periodic_basis"], "")
+919141	    def test_without_catalogue_and_rerun(self):
+919142	        E.enrich(self.out, self.dictionary, None, html=False)
+919143	        self.assertEqual(self.rows()["c1"]["elements_keys"], [])
+919144	        first = self.rows()
+919145	        self.assertEqual(first, self.rows())
+919146	    def test_review_page(self):
+919147	        E.enrich(self.out, self.dictionary, self.elements, html=True)
+919148	        page = (self.out / "candidates.html").read_text()
+919149	        self.assertIn("background:var(--bg)", page)
+919150	        for colour in ("#000", "#0b0e14", "#2f343d", "#fff", "#a6adbb", "#66ccff", "#00ffff"):
+919151	            self.assertIn(colour, page)
+919152	        self.assertNotIn("<script", page.lower())
+919153	        self.assertIn(f"https://github.com/Ventusltd/ventus-grid-engine/blob/{C40}/engine/geo-core.js#L10-L30",
+919154	                      page)
+919155	        self.assertIn("block:Gc (family)", page)
+919156	        self.assertIn("How to accept", page)
+919157	        self.assertIn("data/dictionary.json", page)
+919158	        self.assertIn("Great-circle &lt;distance&gt; &amp; more", page)  # escaped
+919159	        self.assertIn("ASSIGNED AT REVIEW", page)                         # no invented number
+919160	        # Same inputs, same page.
+919161	        again = R.render(pq.read_table(self.out / "candidates.parquet").to_pylist(),
+919162	                         {u["unit_id"]: u for u in UNITS}, {}, "Ventusltd")
+919163	        self.assertEqual(again, R.render(pq.read_table(self.out / "candidates.parquet").to_pylist(),
+919164	                                         {u["unit_id"]: u for u in UNITS}, {}, "Ventusltd"))
+919165	    def test_review_page_modular_star(self):
+919166	        rows = pq.read_table(self.out / "candidates.parquet").to_pylist()
+919167	        rows[0]["ms_families"], rows[0]["ms_lines"] = [80299], [1004, 2000]
+919168	        rows[0]["underground_url"] = R.UNDERGROUND % 1004
+919169	        ms = {"u1": {"unit_id": "u1", "ms_family": 80299, "ms_line": 1004}}
+919170	        page = R.render(rows, {u["unit_id"]: u for u in UNITS}, ms, "Ventusltd")
+919171	        self.assertIn("202609180205-underground/?line=1004", page)
+919172	        self.assertIn("family 80299", page)
+919173	        self.assertIn("1004, 2000", page)
+919174	"""Unit tests for fingerprints/extract.py. No network, no clones.
+919175	Run from the repo root: python -m unittest discover -s fingerprints -p 'test_*.py'
+919177	import extract as X  # noqa: E402
+919178	PY = textwrap.dedent('''\
+919180	    def haversine_km(lat1, lon1, lat2, lon2):
+919181	        """Great-circle distance in km."""
+919182	        r = 6371.0
+919183	        d = (lat2 - lat1) ** 2 + (lon2 - lon1) ** 2
+919184	        return r * d ** 0.5
+919185	    # a cable
+919186	    class Cable:
+919187	        def __init__(self, voltage_kv, length_m):
+919188	            self.voltage_kv = voltage_kv
+919189	            self.length_m = length_m
+919190	        async def save(self, path):
+919191	            with open(path, "w") as fh:
+919192	                fh.write(f"{self.voltage_kv} kV {self.length_m}")
+919193	            print("saved", path)
+919194	    ''')
+919195	JS = textwrap.dedent('''\
+919196	    // Add two numbers
+919197	    function add(a, b) {
+919198	      const s = a + b;
+919199	      return s;
+919200	    class Meter {
+919201	      constructor(kw) {
+919202	        this.kw = kw;
+919203	        this.x = 1;
+919204	      static async read(url, opts) {
+919205	        const r = await fetch(url, opts);
+919206	        return r.json();
+919207	    const scale = (x, k) => {
+919208	      const y = x * k;
+919210	    const tidy = s =>
+919211	      s.trim().toLowerCase()
+919212	        .replace(/\\s+/g, " ");
+919213	LONG_JS = textwrap.dedent('''\
+919214	    function cableLoss(currentA, resistanceOhm, lengthKm, cores, temp) {
+919215	      let total = 0;
+919216	      for (let i = 0; i < cores; i++) {
+919217	        const r = resistanceOhm * lengthKm * (1 + 0.004 * (temp - 20));
+919218	        const loss = currentA * currentA * r;
+919219	        total += loss;
+919220	        if (total > 1000) {
+919221	          total = total / 2;
+919222	      const out = { total: total, perCore: total / cores, lengthKm: lengthKm };
+919223	      if (out.perCore < 0) {
+919226	def by_name(rows):
+919227	    return {(r['kind'], r['name']): r for r in rows}
+919228	class PythonUnits(unittest.TestCase):
+919229	        self.rows = by_name(X.py_rows(PY))
+919230	    def test_detection_and_ranges(self):
+919231	        f = self.rows[('function', 'haversine_km')]
+919232	        self.assertEqual((f['line_from'], f['line_to']), (4, 8))
+919233	        self.assertEqual(f['params'], ['lat1', 'lon1', 'lat2', 'lon2'])
+919234	        self.assertEqual(f['doc'], 'Great-circle distance in km.')
+919235	        c = self.rows[('class', 'Cable')]
+919236	        self.assertEqual((c['line_from'], c['line_to']), (12, 20))
+919237	        self.assertEqual(c['doc'], 'a cable')
+919238	        m = self.rows[('method', 'save')]
+919239	        self.assertEqual((m['line_from'], m['line_to']), (17, 20))
+919240	        self.assertIn(('method', '__init__'), self.rows)
+919241	    def test_terms_effects_calls(self):
+919242	        for t in ('lat', 'lon', 'km', 'haversine'):
+919243	            self.assertIn(t, f['unit_terms'])
+919244	        self.assertEqual(f['side_effects'], [])
+919245	        self.assertEqual(m['side_effects'], ['console', 'filesystem'])
+919246	        self.assertIn('kv', m['unit_terms'])
+919247	        self.assertIn('fh.write', m['calls'])
+919248	        self.assertIn('open', m['calls'])
+919249	    def test_renamed_copy(self):
+919250	        a = X.py_rows('def f(x, y):\n    t = x * y + 1\n    return t - x\n')[0]
+919251	        b = X.py_rows('def g(p, q):\n    z = p * q + 1\n    return z - p\n')[0]
+919252	        self.assertEqual(a['struct'], b['struct'])
+919253	        self.assertNotEqual(a['exact_hash'], b['exact_hash'])
+919254	    def test_whitespace_comment_only(self):
+919255	        a = X.py_rows('def f(x, y):\n    t = x*y + 1\n    return t - x\n')[0]
+919256	        b = X.py_rows('def f(x,   y):  # hi\n    # note\n    t = x * y+1\n\n    return t - x\n')[0]
+919257	        self.assertEqual(a['exact_hash'], b['exact_hash'])
+919258	    def test_fstring_is_one_str(self):
+919259	        r = X.py_rows('def f(a):\n    s = f"{a:>{3}} x {a!r}"\n    return s + "k"\n')[0]
+919260	        self.assertEqual(r['struct'].count('STR'), 2)
+919261	class JavaScriptUnits(unittest.TestCase):
+919262	        self.rows = by_name(X.js_rows(JS))
+919263	        f = self.rows[('function', 'add')]
+919264	        self.assertEqual((f['line_from'], f['line_to'], f['params']), (2, 5, ['a', 'b']))
+919265	        self.assertEqual(f['doc'], 'Add two numbers')
+919266	        c = self.rows[('class', 'Meter')]
+919267	        self.assertEqual((c['line_from'], c['line_to']), (7, 16))
+919268	        m = self.rows[('method', 'read')]
+919269	        self.assertEqual((m['line_from'], m['line_to'], m['params']), (12, 15, ['url', 'opts']))
+919270	        self.assertEqual(m['side_effects'], ['network'])
+919271	        self.assertIn('fetch', m['calls'])
+919272	        self.assertIn('r.json', m['calls'])
+919273	        k = self.rows[('method', 'constructor')]
+919274	        self.assertEqual((k['line_from'], k['line_to']), (8, 11))
+919275	        a = self.rows[('arrow', 'scale')]
+919276	        self.assertEqual((a['line_from'], a['line_to'], a['params']), (18, 21, ['x', 'k']))
+919277	        e = self.rows[('arrow', 'tidy')]
+919278	        self.assertEqual((e['line_from'], e['line_to'], e['params']), (23, 25, ['s']))
+919279	        self.assertIn('kw', c['unit_terms'])
+919280	    def test_templates_and_regex_do_not_break_braces(self):
+919281	        src = textwrap.dedent('''\
+919282	            function tricky(a) {
+919283	              const t = `x ${a + "}"} y ${ {k: `}${1}`}.k } }`;
+919284	              const r = /[}{]+\\/}/g;
+919285	              const d = a / 2 / 3;
+919286	              return t.replace(r, "{") + d;
+919288	            function after(b) {
+919289	              return b + 1 + 2 + 3 + 4;
+919290	            ''')
+919291	        rows = by_name(X.js_rows(src))
+919292	        self.assertEqual((rows[('function', 'tricky')]['line_from'], rows[('function', 'tricky')]['line_to']), (1, 6))
+919293	        self.assertEqual((rows[('function', 'after')]['line_from'], rows[('function', 'after')]['line_to']), (7, 9))
+919294	    def test_renamed_copy_and_whitespace(self):
+919295	        a = X.js_rows('function f(x, y) {\n  const t = x * y + 1;\n  return t - x;\n}\n')[0]
+919296	        b = X.js_rows('function g(p, q) {\n  const z = p * q + 1;\n  return z - p;\n}\n')[0]
+919297	        c = X.js_rows('function f(x,y){ /* c */\n  const t = x*y+1; // n\n\n  return t-x;\n}\n')[0]
+919298	        self.assertEqual(a['exact_hash'], c['exact_hash'])
+919299	    def test_html_script_offsets(self):
+919300	        html = textwrap.dedent('''\
+919301	            <!doctype html>
+919302	            <html><head>
+919303	            <script type="application/ld+json">{"a": 1}</script>
+919304	            <script src="x.js"></script>
+919305	            </head><body>
+919306	            <script>
+919307	            function boot(el) {
+919308	              document.getElementById(el).innerHTML = "hi";
+919309	              return Date.now();
+919310	            </script></body></html>
+919311	        rows, n = X.html_rows(html)
+919312	        self.assertEqual(n, 1)
+919313	        r = by_name(rows)[('function', 'boot')]
+919314	        self.assertEqual((r['line_from'], r['line_to']), (7, 10))
+919315	        self.assertEqual(r['side_effects'], ['dom', 'time'])
+919316	    def test_tokenizer_failure_skips_file(self):
+919317	        for bad in ('function f() {\n  const s = "unterminated;\n}\n', 'function f() { /* never closed\n',
+919318	                    'const t = `open ${ x\n'):
+919319	            with self.assertRaises(X.TokenizeFailure):
+919320	                X.js_rows(bad)
+919321	            rows, kind = None, None
+919323	                rows, kind = X.file_rows('a.js', bad)
+919324	            except X.TokenizeFailure:
+919325	                pass  # main() counts this and moves on
+919326	            self.assertIsNone(rows)
+919327	    def test_process_files_counts_failures(self):
+919328	        import collections
+919329	        skipped = collections.Counter()
+919330	        files = [{'repo': 'r', 'commit': '0' * 40, 'blob': '1' * 40, 'path': p, 'lines': t.split('\n')}
+919331	                 for p, t in (('bad.js', 'x = "oops\nfunction g() {'), ('bad.py', 'def f(:\n  pass'),
+919332	                              ('good.js', JS), ('good.py', PY))]
+919333	        rows, kinds, n_lines = X.process_files(files, skipped)
+919334	        self.assertEqual(skipped['javascript tokenizer failure'], 1)
+919335	        self.assertEqual(skipped['python syntax or tokenize error'], 1)
+919336	        self.assertEqual(sorted({r['path'] for r in rows}), ['good.js', 'good.py'])
+919337	class MinHash(unittest.TestCase):
+919338	    def test_deterministic_and_known(self):
+919339	        s = ['function', 'ID', '(', 'ID', ')', '{', 'return', 'ID', ';', '}']
+919340	        a, b = X.minhash(s), X.minhash(list(s))
+919341	        self.assertEqual(len(a), 64)
+919342	        self.assertEqual(a.dtype.name, 'uint32')
+919343	        self.assertEqual(a.tolist(), b.tolist())
+919344	        self.assertEqual(X.minhash(['a', 'b']).tolist(), X.minhash(['a', 'b']).tolist())
+919345	    def test_near_copy_high_unrelated_low(self):
+919346	        base = X.js_rows(LONG_JS)[0]
+919347	        near_src = LONG_JS.replace('        total = total / 2;\n', '        total = total / 2;\n        console.log(total);\n')
+919348	        near = X.js_rows(near_src)[0]
+919349	        other = by_name(X.py_rows(PY))[('class', 'Cable')]
+919350	        ja = X.jaccard(X.minhash(base['struct']), X.minhash(near['struct']))
+919351	        jb = X.jaccard(X.minhash(base['struct']), X.minhash(other['struct']))
+919352	        self.assertGreaterEqual(ja, 0.7)
+919353	        self.assertLess(jb, 0.3)
+919354	    def test_finish_rows(self):
+919355	        f = {'repo': 'r', 'commit': '0' * 40, 'path': 'a.js', 'blob': '1' * 40}
+919356	        rows = X.finish_rows(X.js_rows(JS), f)
+919357	        self.assertTrue(rows)
+919358	            self.assertEqual(len(r['unit_id']), 16)
+919359	            self.assertEqual(r['pure'], not r['side_effects'])
+919360	            self.assertGreaterEqual(r['n_lines'], 3)
+919361	            self.assertGreaterEqual(r['n_tokens'], 12)
+919362	        t = X.to_table(rows)
+919363	        self.assertEqual(t.schema, X.ARROW_SCHEMA)
+919364	class Terms(unittest.TestCase):
+919365	    def test_terms(self):
+919366	        self.assertEqual(X.unit_terms(['cableLengthM', 'totalKWh', 'a', 'm'], ['11 kV feeder', 'name']),
+919367	                         ['cable', 'feeder', 'kv', 'kwh', 'm'])
+919368	    def test_single_letters_need_context(self):
+919369	        # Non-first pieces without a number or unit context no longer count (v2 gap a).
+919370	        self.assertEqual(X.unit_terms(['dataA', 'itemM', 'getV', 'rowS'], []), [])
+919371	        self.assertEqual(X.unit_terms(['voltageV'], []), ['v', 'voltage'])
+919372	        self.assertEqual(X.unit_terms(['span50M'], []), ['m'])
+919373	        # Whole parameter names count only when the unit already carries a domain term.
+919374	        self.assertEqual(X.unit_terms(['add', 'a', 'b'], [], params=['a', 'b']), [])
+919375	        self.assertEqual(X.unit_terms(['dropKv', 'v'], [], params=['v']), ['kv', 'v'])
+919376	        # Strings keep the number rule.
+919377	        self.assertEqual(X.unit_terms([], ['a b m', '5 m']), ['m'])
+919378	"""modular_join.py: units meet Modular Star's permanent numbers exactly, never by guess."""
+919379	import modular_join as mj  # noqa: E402
+919380	def pack(nums):
+919381	    """Byte-for-byte what lib.mjs `pack` writes: Buffer.alloc(n * 4), writeUInt32LE(n, i * 4)."""
+919382	    b = bytearray(len(nums) * 4)
+919383	    for i, n in enumerate(nums):
+919384	        b[i * 4:i * 4 + 4] = n.to_bytes(4, 'little')
+919385	    return bytes(b)
+919386	B1_LINES = [1000 + i for i in range(50)]           # 50 physical lines
+919387	B2_LINES = [70000 + 3 * i for i in range(120)]     # 120 physical lines, not contiguous
+919388	B2_LINES[99] = 2**32 - 2                           # a large permanent number survives unsigned
+919389	def make_db(path):
+919390	    con = sqlite3.connect(path)
+919391	    con.executescript('''
+919392	CREATE TABLE tablet(n INTEGER PRIMARY KEY AUTOINCREMENT, git_blob TEXT UNIQUE NOT NULL, lang TEXT, lines BLOB NOT NULL, issue TEXT);
+919393	CREATE TABLE family(n INTEGER PRIMARY KEY AUTOINCREMENT, sha BLOB UNIQUE NOT NULL, lang TEXT NOT NULL);
+919394	CREATE TABLE element(n INTEGER PRIMARY KEY AUTOINCREMENT, sha BLOB UNIQUE NOT NULL, family INTEGER NOT NULL, kind TEXT, needs TEXT, standalone INTEGER);
+919395	CREATE TABLE tablet_element(tablet INTEGER NOT NULL, element INTEGER NOT NULL, first INTEGER NOT NULL, last INTEGER NOT NULL, col0 INTEGER, col1 INTEGER, name TEXT, PRIMARY KEY(tablet, element, first));
+919396	INSERT INTO tablet(n, git_blob, lang, lines) VALUES (1, 'b1', 'js', x''), (2, 'b2', 'js', x'');
+919397	INSERT INTO family(n, sha, lang) VALUES (511, x'01', 'js'), (8770, x'02', 'js');
+919398	INSERT INTO element(n, sha, family) VALUES (10, x'0a', 511), (11, x'0b', 8770), (12, x'0c', 511);
+919399	INSERT INTO tablet_element VALUES (1, 10, 5, 20, 0, 0, 'distanceKm'), (1, 11, 30, 40, 0, 0, 'initialBearingDeg'),
+919400	                                  (2, 12, 100, 115, 0, 0, 'distanceKm');
+919402	    con.execute('UPDATE tablet SET lines = ? WHERE git_blob = ?', (pack(B1_LINES), 'b1'))
+919403	    con.execute('UPDATE tablet SET lines = ? WHERE git_blob = ?', (pack(B2_LINES), 'b2'))
+919404	    con.commit()
+919405	class ModularJoinTests(unittest.TestCase):
+919406	        self.out = self.tmp.name
+919407	            {'unit_id': 'u1', 'blob': 'b1', 'line_from': 5, 'line_to': 20,      # exact start
+919408	             'repo': 'r1', 'path': 'p1.js', 'name': 'distanceKm'},
+919409	            {'unit_id': 'u2', 'blob': 'b1', 'line_from': 31, 'line_to': 40,     # overlap 10/11
+919410	             'repo': 'r1', 'path': 'p1.js', 'name': 'initialBearingDeg'},
+919411	            {'unit_id': 'u3', 'blob': 'b2', 'line_from': 100, 'line_to': 115,   # exact, other blob, same family
+919412	             'repo': 'r2', 'path': 'p2.js', 'name': 'distanceKm'},
+919413	            {'unit_id': 'u4', 'blob': 'b1', 'line_from': 60, 'line_to': 70,     # nothing there, past the tablet
+919414	             'repo': 'r1', 'path': 'p1.js', 'name': 'x'},
+919415	            {'unit_id': 'u5', 'blob': 'zz', 'line_from': 1, 'line_to': 9,       # blob unknown to Modular Star
+919416	             'repo': 'r5', 'path': 'p.js', 'name': 'x'},
+919417	        ]), os.path.join(self.out, 'units.parquet'))
+919418	            {'cluster_id': 'c1', 'members': ['u1', 'u3', 'u4'], 'import_hint': 'r2/p2.js::distanceKm'},
+919419	            {'cluster_id': 'c2', 'members': ['u5'], 'import_hint': 'r5/p.js::x'},
+919420	        ]), os.path.join(self.out, 'candidates.parquet'))
+919421	        self.db = os.path.join(self.out, 'modular.sqlite')
+919422	        make_db(self.db)
+919423	    def test_join(self):
+919424	        s = mj.run(self.db, self.out)
+919425	        self.assertEqual((s['exact'], s['overlap'], s['unmatched']), (2, 1, 2))
+919426	        rows = {r['unit_id']: r for r in pq.read_table(os.path.join(self.out, 'units-modular.parquet')).to_pylist()}
+919427	        self.assertEqual((rows['u1']['ms_element'], rows['u1']['ms_family'], rows['u1']['ms_match']), (10, 511, 'exact'))
+919428	        self.assertEqual((rows['u2']['ms_family'], rows['u2']['ms_match']), (8770, 'overlap'))
+919429	        self.assertIsNone(rows['u4']['ms_family'])
+919430	        cand = {r['cluster_id']: r for r in pq.read_table(os.path.join(self.out, 'candidates.parquet')).to_pylist()}
+919431	        self.assertEqual(cand['c1']['ms_families'], [511])
+919432	        self.assertEqual(cand['c1']['ms_family_main'], 511)
+919433	        self.assertEqual(cand['c2']['ms_families'], [])
+919434	        self.assertIsNone(cand['c2']['ms_family_main'])
+919435	    def test_line_keys(self):
+919436	        self.assertEqual(mj.unpack(pack([1, 2**32 - 1, 7])), [1, 2**32 - 1, 7])
+919437	        self.assertEqual(mj.unpack(b''), [])
+919438	        self.assertEqual(rows['u1']['ms_line'], 1004)          # file line 5 -> index 4
+919439	        self.assertEqual(rows['u2']['ms_line'], 1030)
+919440	        self.assertEqual(rows['u3']['ms_line'], 2**32 - 2)     # file line 100 -> index 99
+919441	        self.assertIsNone(rows['u4']['ms_line'])               # line 60 of a 50-line tablet
+919442	        self.assertIsNone(rows['u5']['ms_line'])
+919443	        self.assertEqual(s['units_with_line'], 3)
+919444	        self.assertEqual(cand['c1']['ms_lines'], [1004, 2**32 - 2])
+919445	        # The import_hint member (u3) is the top member.
+919446	        self.assertTrue(cand['c1']['underground_url'].endswith('202609180205-underground/?line=%d' % (2**32 - 2)))
+919447	        self.assertTrue(cand['c1']['underground_url'].startswith(
+919448	            'https://globalgrid2050.com/testcode/wafer-development-environment/'))
+919449	        self.assertEqual(cand['c2']['ms_lines'], [])
+919450	        self.assertEqual(cand['c2']['underground_url'], '')
+919451	    def test_at_most_five_lines(self):
+919452	            {'unit_id': 'v%d' % i, 'blob': 'b2', 'line_from': i + 1, 'line_to': i + 9} for i in range(8)]),
+919453	            os.path.join(self.out, 'units.parquet'))
+919454	        pq.write_table(pa.Table.from_pylist([{'cluster_id': 'c', 'members': ['v%d' % i for i in range(8)]}]),
+919455	                       os.path.join(self.out, 'candidates.parquet'))
+919456	        mj.run(self.db, self.out)
+919457	        c = pq.read_table(os.path.join(self.out, 'candidates.parquet')).to_pylist()[0]
+919458	        self.assertEqual(c['ms_lines'], B2_LINES[:5])
+919459	        self.assertTrue(c['underground_url'].endswith('?line=%d' % B2_LINES[0]))
+919460	    def test_rerun_is_idempotent(self):
+919461	        first = pq.read_table(os.path.join(self.out, 'candidates.parquet')).to_pylist()
+919462	        self.assertEqual(first, pq.read_table(os.path.join(self.out, 'candidates.parquet')).to_pylist())
+919463	    def test_low_overlap_is_not_a_match(self):
+919464	        self.assertEqual(mj.match(1, 100, [(90, 200, 1, 1)], 0.8), (None, None, 'none'))
+919465	    def test_without_database_nothing_is_joined(self):
+919466	        s = mj.run(None, self.out)
+919467	        self.assertEqual(s['joined'], 0)
+919468	        self.assertNotIn('ms_families', pq.read_table(os.path.join(self.out, 'candidates.parquet')).column_names)
 ```
