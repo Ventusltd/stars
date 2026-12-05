@@ -1,5 +1,5 @@
 {
- "next": 2847,
+ "next": 2876,
  "auto": {
   "chatgpt-audits:automation/{stamp}-five-hour-study/run_study.py": 64,
   "chatgpt-audits:automation/{stamp}-overnight-swarm/assemble_controller.py": 65,
@@ -2783,6 +2783,35 @@
   "cosmic:tools/explore/translator/glyphs.py": 2843,
   "cosmic:tools/explore/translator/test_no_tmp.py": 2844,
   "cosmic:tools/explore/translator/test_translator.py": 2845,
-  "cosmic:tools/licence/assign_licences.py": 2846
+  "cosmic:tools/licence/assign_licences.py": 2846,
+  "cosmic:tools/explore/ci/chess_gate.py": 2847,
+  "cosmic:tools/explore/ci/newcode.py": 2848,
+  "cosmic:tools/explore/ci/test_ci.py": 2849,
+  "cosmic:tools/explore/ci/ui_shots.py": 2850,
+  "cosmic:tools/explore/repokuiper/kuiper_galaxy.py": 2851,
+  "cosmic:tools/explore/repokuiper/kuiper_overlays.py": 2852,
+  "cosmic:tools/explore/repokuiper/repokuiper-galaxy.js": 2853,
+  "cosmic:tools/explore/repokuiper/repokuiper-nav.js": 2854,
+  "cosmic:tools/explore/repokuiper/repokuiper-overlays.js": 2855,
+  "cosmic:tools/explore/repokuiper/test_repokuiper_galaxy.py": 2856,
+  "cosmic:tools/explore/repokuiper/test_repokuiper_nav.py": 2857,
+  "cosmic:tools/explore/repokuiper/test_repokuiper_overlays.py": 2858,
+  "cosmic:tools/explore/theme/pilot-estate.js": 2859,
+  "cosmic:tools/explore/theme/pilot-goto.js": 2860,
+  "cosmic:tools/explore/theme/pilot-grid.js": 2861,
+  "cosmic:tools/explore/theme/pilot-lightning.js": 2862,
+  "cosmic:tools/explore/theme/pilot-modes.js": 2863,
+  "cosmic:tools/explore/theme/pilot-nav.js": 2864,
+  "cosmic:tools/explore/theme/pilot-repd.js": 2865,
+  "cosmic:tools/explore/theme/pilot-ukpn.js": 2866,
+  "cosmic:tools/explore/theme/pilot-vicinity.js": 2867,
+  "cosmic:tools/explore/theme/pilot_estate.py": 2868,
+  "cosmic:tools/explore/theme/test_pilot_bng.py": 2869,
+  "cosmic:tools/explore/theme/test_pilot_browser.py": 2870,
+  "cosmic:tools/explore/theme/test_pilot_geo.py": 2871,
+  "cosmic:tools/explore/theme/test_pilot_lightning.py": 2872,
+  "cosmic:tools/explore/theme/test_pilot_static.py": 2873,
+  "globalgrid2050-homepage:tests/test_grid_explorer_entry.py": 2874,
+  "globalgrid2050-homepage:tests/test_kuiper_universes_entry.py": 2875
  }
 }

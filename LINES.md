@@ -1,6 +1,6 @@
 # Every unique line of code — Ventusltd public repositories
 
-539,059 unique lines, numbered 1 to 954,133. Generated 2026-12-05T17:30:21.759Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
+547,223 unique lines, numbered 1 to 965,722. Generated 2026-12-05T23:28:44.403Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
 
 ```text
 1	function byId(id) { return document.getElementById(id); }
@@ -539062,4 +539062,8168 @@
 954131	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Explore Code words X to xyz</title><meta name="description" content="Dictionary of defined functions and classes, X to xyz."><meta name="robots" content="index,follow"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/explore-code/words/x-01.html"><link rel="stylesheet" href="../explore.css"></head><body><p style="background:#0b0e14;border:1px solid #00ffff;color:#fff;padding:10px 14px;margin:0;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace">Superseded: the full Explore Code, with the code itself, plain-English descriptions, topics, search and a visualiser, is at <a style="color:#66ccff" href="https://ventusltd.github.io/cosmic/explore-code/">ventusltd.github.io/cosmic/explore-code</a>. This link-only edition of 5 December 2026 is kept as history.</p><header><p class="brand">GLOBALGRID2050 / KUIPER / EXPLORE CODE / WORDS</p><h1>Words X to xyz</h1><p>Each word is a function, class or workflow defined in the code. The numbers are the sections that define it; each opens at the file.</p></header><nav><a href="w-01.html">&larr; w-01</a><a href="index.html">Words A&ndash;Z</a><a href="../index.html">Explore Code index</a><a href="y-01.html">y-01 &rarr;</a></nav><main><table><thead><tr><th>Word</th><th>Kind</th><th>Sections</th></tr></thead><tbody><tr><td>X</td><td>function</td><td><a href="../s/0061.html#f1">61</a> <a href="../s/0062.html#f1">62</a> <a href="../s/0062.html#f6">62</a> <a href="../s/0078.html#f3">78</a> <a href="../s/0079.html#f5">79</a> <a href="../s/0081.html#f1">81</a> <a href="../s/0089.html#f5">89</a> <a href="../s/0120.html#f11">120</a> <a href="../s/0139.html#f6">139</a> <a href="../s/0140.html#f2">140</a> <a href="../s/0313.html#f12">313</a> <a href="../s/0320.html#f1">320</a> <a href="../s/0408.html#f23">408</a> <a href="../s/0494.html#f1">494</a> <a href="../s/0515.html#f4">515</a> <a href="../s/0521.html#f1">521</a> <a href="../s/0522.html#f7">522</a></td></tr><tr><td>x</td><td>function</td><td><a href="../s/0132.html#f14">132</a> <a href="../s/0379.html#f11">379</a> <a href="../s/0380.html#f1">380</a></td></tr><tr><td>x0</td><td>function</td><td><a href="../s/0169.html#f1">169</a> <a href="../s/0187.html#f2">187</a> <a href="../s/0188.html#f2">188</a> <a href="../s/0190.html#f1">190</a> <a href="../s/0191.html#f3">191</a> <a href="../s/0193.html#f1">193</a> <a href="../s/0194.html#f2">194</a> <a href="../s/0196.html#f1">196</a> <a href="../s/0197.html#f2">197</a> <a href="../s/0199.html#f1">199</a> <a href="../s/0200.html#f2">200</a> <a href="../s/0202.html#f1">202</a> <a href="../s/0203.html#f2">203</a> <a href="../s/0206.html#f3">206</a> <a href="../s/0208.html#f1">208</a> <a href="../s/0209.html#f2">209</a> <a href="../s/0211.html#f1">211</a> <a href="../s/0212.html#f2">212</a> <a href="../s/0214.html#f2">214</a> <a href="../s/0216.html#f1">216</a> <a href="../s/0218.html#f1">218</a> <a href="../s/0219.html#f2">219</a> <a href="../s/0221.html#f2">221</a> <a href="../s/0223.html#f3">223</a> <a href="../s/0225.html#f3">225</a> <a href="../s/0227.html#f4">227</a> <a href="../s/0230.html#f1">230</a> <a href="../s/0232.html#f1">232</a> <a href="../s/0235.html#f1">235</a> <a href="../s/0237.html#f3">237</a> <a href="../s/0239.html#f2">239</a> <a href="../s/0241.html#f3">241</a> <a href="../s/0243.html#f3">243</a> <a href="../s/0245.html#f3">245</a> <a href="../s/0247.html#f3">247</a> <a href="../s/0249.html#f3">249</a> <a href="../s/0401.html#f4">401</a> <a href="../s/0620.html#f1">620</a> <a href="../s/0621.html#f1">621</a></td></tr><tr><td>xbrl</td><td>function</td><td><a href="../s/0035.html#f8">35</a></td></tr><tr><td>xbtn</td><td>function</td><td><a href="../s/0511.html#f3">511</a></td></tr><tr><td>XCell</td><td>class</td><td><a href="../s/0122.html#f3">122</a></td></tr><tr><td>xcell</td><td>function</td><td><a href="../s/0126.html#f6">126</a> <a href="../s/0543.html#f2">543</a></td></tr><tr><td>XHR</td><td>class</td><td><a href="../s/0480.html#f4">480</a> <a href="../s/0481.html#f2">481</a> <a href="../s/0482.html#f1">482</a></td></tr><tr><td>XlsxData</td><td>class</td><td><a href="../s/0125.html#f1">125</a></td></tr><tr><td>XlsxTests</td><td>class</td><td><a href="../s/0050.html#f3">50</a></td></tr><tr><td>xmlTag</td><td>function</td><td><a href="../s/0565.html#f2">565</a></td></tr><tr><td>XOR</td><td>function</td><td><a href="../s/0066.html#f1">66</a></td></tr><tr><td>xor</td><td>function</td><td><a href="../s/0064.html#f13">64</a> <a href="../s/0066.html#f10">66</a></td></tr><tr><td>XP32</td><td>class</td><td><a href="../s/0407.html#f6">407</a></td></tr><tr><td>xrayBatches</td><td>function</td><td><a href="../s/0323.html#f11">323</a></td></tr><tr><td>xrayFilter</td><td>function</td><td><a href="../s/0323.html#f11">323</a></td></tr><tr><td>xraySummary</td><td>function</td><td><a href="../s/0323.html#f11">323</a></td></tr><tr><td>xrToWorld</td><td>function</td><td><a href="../s/0310.html#f6">310</a></td></tr><tr><td>xy</td><td>function</td><td><a href="../s/0057.html#f2">57</a> <a href="../s/0135.html#f10">135</a> <a href="../s/0171.html#f2">171</a> <a href="../s/0313.html#f2">313</a> <a href="../s/0313.html#f9">313</a> <a href="../s/0319.html#f8">319</a> <a href="../s/0351.html#f21">351</a> <a href="../s/0351.html#f7">351</a> <a href="../s/0409.html#f3">409</a> <a href="../s/0499.html#f4">499</a> <a href="../s/0522.html#f1">522</a> <a href="../s/0543.html#f25">543</a></td></tr><tr><td>xyz</td><td>function</td><td><a href="../s/0310.html#f7">310</a></td></tr></tbody></table></main><nav><a href="w-01.html">&larr; w-01</a><a href="index.html">Words A&ndash;Z</a><a href="../index.html">Explore Code index</a><a href="y-01.html">y-01 &rarr;</a></nav></body></html>
 954132	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Explore Code words Y to yOf</title><meta name="description" content="Dictionary of defined functions and classes, Y to yOf."><meta name="robots" content="index,follow"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/explore-code/words/y-01.html"><link rel="stylesheet" href="../explore.css"></head><body><p style="background:#0b0e14;border:1px solid #00ffff;color:#fff;padding:10px 14px;margin:0;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace">Superseded: the full Explore Code, with the code itself, plain-English descriptions, topics, search and a visualiser, is at <a style="color:#66ccff" href="https://ventusltd.github.io/cosmic/explore-code/">ventusltd.github.io/cosmic/explore-code</a>. This link-only edition of 5 December 2026 is kept as history.</p><header><p class="brand">GLOBALGRID2050 / KUIPER / EXPLORE CODE / WORDS</p><h1>Words Y to yOf</h1><p>Each word is a function, class or workflow defined in the code. The numbers are the sections that define it; each opens at the file.</p></header><nav><a href="x-01.html">&larr; x-01</a><a href="index.html">Words A&ndash;Z</a><a href="../index.html">Explore Code index</a><a href="z-01.html">z-01 &rarr;</a></nav><main><table><thead><tr><th>Word</th><th>Kind</th><th>Sections</th></tr></thead><tbody><tr><td>Y</td><td>function</td><td><a href="../s/0079.html#f5">79</a> <a href="../s/0521.html#f1">521</a></td></tr><tr><td>y</td><td>function</td><td><a href="../s/0078.html#f3">78</a></td></tr><tr><td>yahoo_history</td><td>function</td><td><a href="../s/0284.html#f1">284</a> <a href="../s/0284.html#f4">284</a> <a href="../s/0284.html#f5">284</a> <a href="../s/0284.html#f6">284</a> <a href="../s/0284.html#f7">284</a> <a href="../s/0287.html#f2">287</a></td></tr><tr><td>yahoo_price</td><td>function</td><td><a href="../s/0284.html#f1">284</a> <a href="../s/0284.html#f4">284</a> <a href="../s/0284.html#f5">284</a> <a href="../s/0284.html#f6">284</a> <a href="../s/0284.html#f7">284</a> <a href="../s/0287.html#f2">287</a></td></tr><tr><td>yaml_str</td><td>function</td><td><a href="../s/0624.html#f12">624</a></td></tr><tr><td>yawOf</td><td>function</td><td><a href="../s/0324.html#f1">324</a></td></tr><tr><td>year</td><td>function</td><td><a href="../s/0065.html#f7">65</a> <a href="../s/0120.html#f12">120</a></td></tr><tr><td>year_ago</td><td>function</td><td><a href="../s/0533.html#f2">533</a> <a href="../s/0534.html#f2">534</a></td></tr><tr><td>year_dir</td><td>function</td><td><a href="../s/0268.html#f1">268</a></td></tr><tr><td>year_file</td><td>function</td><td><a href="../s/0284.html#f2">284</a></td></tr><tr><td>yearCutoff</td><td>function</td><td><a href="../s/0380.html#f25">380</a></td></tr><tr><td>yearLabel</td><td>function</td><td><a href="../s/0380.html#f25">380</a></td></tr><tr><td>yearRank</td><td>function</td><td><a href="../s/0020.html#f1">20</a> <a href="../s/0023.html#f1">23</a> <a href="../s/0349.html#f1">349</a> <a href="../s/0422.html#f1">422</a> <a href="../s/0427.html#f2">427</a> <a href="../s/0439.html#f1">439</a> <a href="../s/0452.html#f1">452</a> <a href="../s/0634.html#f1">634</a></td></tr><tr><td>years</td><td>function</td><td><a href="../s/0324.html#f4">324</a> <a href="../s/0380.html#f14">380</a> <a href="../s/0380.html#f27">380</a> <a href="../s/0381.html#f1">381</a></td></tr><tr><td>yearsBetween</td><td>function</td><td><a href="../s/0379.html#f15">379</a> <a href="../s/0380.html#f3">380</a> <a href="../s/0380.html#f7">380</a></td></tr><tr><td>yes</td><td>function</td><td><a href="../s/0316.html#f8">316</a></td></tr><tr><td>ymd</td><td>function</td><td><a href="../s/0135.html#f1">135</a> <a href="../s/0379.html#f15">379</a> <a href="../s/0380.html#f12">380</a> <a href="../s/0380.html#f25">380</a> <a href="../s/0380.html#f27">380</a> <a href="../s/0380.html#f7">380</a> <a href="../s/0480.html#f4">480</a> <a href="../s/0533.html#f1">533</a></td></tr><tr><td>yOf</td><td>function</td><td><a href="../s/0079.html#f5">79</a> <a href="../s/0369.html#f2">369</a> <a href="../s/0370.html#f1">370</a> <a href="../s/0370.html#f2">370</a></td></tr></tbody></table></main><nav><a href="x-01.html">&larr; x-01</a><a href="index.html">Words A&ndash;Z</a><a href="../index.html">Explore Code index</a><a href="z-01.html">z-01 &rarr;</a></nav></body></html>
 954133	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Explore Code words z to zr</title><meta name="description" content="Dictionary of defined functions and classes, z to zr."><meta name="robots" content="index,follow"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/explore-code/words/z-01.html"><link rel="stylesheet" href="../explore.css"></head><body><p style="background:#0b0e14;border:1px solid #00ffff;color:#fff;padding:10px 14px;margin:0;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace">Superseded: the full Explore Code, with the code itself, plain-English descriptions, topics, search and a visualiser, is at <a style="color:#66ccff" href="https://ventusltd.github.io/cosmic/explore-code/">ventusltd.github.io/cosmic/explore-code</a>. This link-only edition of 5 December 2026 is kept as history.</p><header><p class="brand">GLOBALGRID2050 / KUIPER / EXPLORE CODE / WORDS</p><h1>Words z to zr</h1><p>Each word is a function, class or workflow defined in the code. The numbers are the sections that define it; each opens at the file.</p></header><nav><a href="y-01.html">&larr; y-01</a><a href="index.html">Words A&ndash;Z</a><a href="../index.html">Explore Code index</a><span></span></nav><main><table><thead><tr><th>Word</th><th>Kind</th><th>Sections</th></tr></thead><tbody><tr><td>z</td><td>function</td><td><a href="../s/0064.html#f1">64</a> <a href="../s/0313.html#f2">313</a> <a href="../s/0315.html#f3">315</a> <a href="../s/0316.html#f5">316</a> <a href="../s/0318.html#f6">318</a> <a href="../s/0321.html#f3">321</a> <a href="../s/0324.html#f3">324</a> <a href="../s/0409.html#f3">409</a></td></tr><tr><td>zAt</td><td>function</td><td><a href="../s/0057.html#f8">57</a> <a href="../s/0136.html#f6">136</a> <a href="../s/0308.html#f10">308</a> <a href="../s/0308.html#f6">308</a> <a href="../s/0310.html#f11">310</a> <a href="../s/0312.html#f7">312</a> <a href="../s/0317.html#f2">317</a> <a href="../s/0320.html#f3">320</a> <a href="../s/0328.html#f9">328</a></td></tr><tr><td>zb</td><td>function</td><td><a href="../s/0320.html#f10">320</a></td></tr><tr><td>zero</td><td>function</td><td><a href="../s/0312.html#f7">312</a> <a href="../s/0328.html#f9">328</a></td></tr><tr><td>zeroStats</td><td>function</td><td><a href="../s/0290.html#f1">290</a> <a href="../s/0290.html#f2">290</a> <a href="../s/0295.html#f9">295</a> <a href="../s/0307.html#f2">307</a></td></tr><tr><td>zevenbergen_thorne</td><td>function</td><td><a href="../s/0530.html#f6">530</a></td></tr><tr><td>zLocal</td><td>function</td><td><a href="../s/0057.html#f1">57</a> <a href="../s/0135.html#f9">135</a> <a href="../s/0313.html#f8">313</a> <a href="../s/0321.html#f2">321</a></td></tr><tr><td>Zm</td><td>function</td><td><a href="../s/0327.html#f7">327</a></td></tr><tr><td>zOf</td><td>function</td><td><a href="../s/0059.html#f12">59</a> <a href="../s/0138.html#f9">138</a> <a href="../s/0325.html#f1">325</a> <a href="../s/0331.html#f2">331</a></td></tr><tr><td>zoneDay</td><td>function</td><td><a href="../s/0313.html#f6">313</a></td></tr><tr><td>zoneDistance</td><td>function</td><td><a href="../s/0312.html#f9">312</a></td></tr><tr><td>zoneDrawHistoryMove</td><td>function</td><td><a href="../s/0019.html#f1">19</a> <a href="../s/0348.html#f3">348</a> <a href="../s/0633.html#f1">633</a></td></tr><tr><td>zoneDrawUndo</td><td>function</td><td><a href="../s/0018.html#f1">18</a> <a href="../s/0019.html#f1">19</a> <a href="../s/0022.html#f1">22</a> <a href="../s/0029.html#f1">29</a> <a href="../s/0030.html#f1">30</a> <a href="../s/0031.html#f1">31</a> <a href="../s/0032.html#f1">32</a> <a href="../s/0348.html#f3">348</a> <a href="../s/0421.html#f1">421</a> <a href="../s/0438.html#f1">438</a> <a href="../s/0451.html#f1">451</a> <a href="../s/0461.html#f1">461</a> <a href="../s/0465.html#f1">465</a> <a href="../s/0472.html#f1">472</a> <a href="../s/0475.html#f1">475</a> <a href="../s/0633.html#f1">633</a></td></tr><tr><td>zonedToUtc</td><td>function</td><td><a href="../s/0313.html#f6">313</a></td></tr><tr><td>zoneLabel</td><td>function</td><td><a href="../s/0313.html#f6">313</a></td></tr><tr><td>zoneParts</td><td>function</td><td><a href="../s/0313.html#f6">313</a></td></tr><tr><td>zoneRings</td><td>function</td><td><a href="../s/0313.html#f1">313</a></td></tr><tr><td>zones</td><td>function</td><td><a href="../s/0326.html#f7">326</a></td></tr><tr><td>zoom</td><td>function</td><td><a href="../s/0325.html#f5">325</a> <a href="../s/0362.html#f20">362</a></td></tr><tr><td>zoomAbout</td><td>function</td><td><a href="../s/0090.html#f1">90</a></td></tr><tr><td>zoomAt</td><td>function</td><td><a href="../s/0089.html#f5">89</a> <a href="../s/0362.html#f21">362</a> <a href="../s/0519.html#f1">519</a> <a href="../s/0606.html#f5">606</a></td></tr><tr><td>zoomBy</td><td>function</td><td><a href="../s/0086.html#f1">86</a></td></tr><tr><td>zoomFor</td><td>function</td><td><a href="../s/0060.html#f9">60</a></td></tr><tr><td>zoomGate</td><td>function</td><td><a href="../s/0084.html#f3">84</a></td></tr><tr><td>zoomRun</td><td>function</td><td><a href="../s/0092.html#f1">92</a></td></tr><tr><td>zoomTo</td><td>function</td><td><a href="../s/0393.html#f4">393</a> <a href="../s/0490.html#f2">490</a> <a href="../s/0494.html#f4">494</a> <a href="../s/0593.html#f5">593</a></td></tr><tr><td>zr</td><td>function</td><td><a href="../s/0324.html#f4">324</a></td></tr></tbody></table></main><nav><a href="y-01.html">&larr; y-01</a><a href="index.html">Words A&ndash;Z</a><a href="../index.html">Explore Code index</a><span></span></nav></body></html>
+954135	"""Chess regression gate for CI: four quick checks on tools/explore/chess, plus a "new code enters the board" view.
+954137	    python tools/explore/ci/chess_gate.py [--graph build_graph.json] [--newcode ci-newcode.json]
+954138	        [--out-dir DIR] [--games 5] [--ply-cap 60]
+954139	Checks (each PASS / FAIL / SKIP, written to DIR/ci-chess.md and DIR/ci-chess.json):
+954140	  perft        rules.Board().perft(1..3) == 20, 400, 8902 (move generator unchanged).
+954141	  board        board.build_board(graph, '') twice gives byte-identical JSON, 32 pieces, 16 a side, the ids and
+954142	               squares of rules.start_piece_ids(). SKIP without a build_graph.json.
+954143	  tournament   a seeded mini-tournament (white i v black i, seed 1 + 6*i as tournament.py numbers it, ply cap)
+954144	               is played twice and must be identical; every move is replayed on a fresh rules.Board and must be
+954145	               legal with the recorded piece id, capture, check and SAN; the result must match outcome() or the
+954146	               ply-cap adjudication. Uses the fixture board (page.fixture_board) when there is no graph.
+954147	  page         page.build_data + page.render produce a full page (doctype, page schema, every piece label, no
+954148	               {{...}} placeholder left); written to DIR/chess/index.html for the UI tests.
+954149	Release view (with --newcode, the JSON of newcode.py): each push is shown as one "move" on the board.
+954150	  - A changed file that is in the deployed graph reinforces the community it belongs to (computed communities,
+954151	    board.py rule 2): that piece, or reserve, is marked with the number of new/changed functions.
+954152	  - New files are grouped by folder; each folder is a new code community. board.py rule 4 scores a community
+954153	    size / largest size + centrality. A new community has no edges in the deployed graph, so its centrality is
+954154	    taken as 0 (a lower bound). If that score beats the weakest piece still on the board, the folder is shown as
+954155	    PROMOTED onto that piece's square (it would displace it at the next build); otherwise it joins the reserve.
+954156	  This is an illustration computed from the board's own rule, not a legal chess move, and the page says so.
+954157	Exit 1 if any check FAILs (the workflow runs it advisory with continue-on-error); 0 otherwise.
+954168	CHESS = os.path.join(HERE, '..', 'chess')
+954169	sys.path.insert(0, os.path.abspath(CHESS))
+954170	import board as board_mod  # noqa: E402
+954171	import page as page_mod  # noqa: E402
+954174	import tournament as tour  # noqa: E402
+954175	PERFT = {1: 20, 2: 400, 3: 8902}
+954176	GRAPH_CANDIDATES = [os.environ.get('EXPLORE_GRAPH', ''),
+954177	                    os.path.join(HERE, '..', '..', '..', '..', '_site', 'explore-code', 'build_graph.json'),
+954178	                    '/tmp/site8/explore-code/build_graph.json']
+954182	def timed(fn):
+954183	    def wrap(*a, **k):
+954186	            r = fn(*a, **k)
+954187	        except Exception as e:  # a crash is a FAIL with its message, never a traceback-only CI log
+954188	            r = {'status': 'FAIL', 'detail': '%s: %s' % (type(e).__name__, e)}
+954189	        r['name'] = fn.__name__.replace('check_', '')
+954190	        r['seconds'] = round(time.perf_counter() - t0, 2)
+954193	@timed
+954194	def check_perft():
+954195	    got = {d: rules.Board().perft(d) for d in PERFT}
+954196	    ok = got == PERFT
+954197	    return {'status': 'PASS' if ok else 'FAIL',
+954198	            'detail': 'perft 1..3 = %s (expected %s)' % (', '.join(str(got[d]) for d in PERFT),
+954199	                                                         ', '.join(str(PERFT[d]) for d in PERFT))}
+954200	def canon(obj):
+954201	    return json.dumps(obj, sort_keys=True, separators=(',', ':'), ensure_ascii=False)
+954202	def check_board(graph, keep):
+954203	    if graph is None:
+954204	        return {'status': 'SKIP', 'detail': 'no build_graph.json (pass --graph or set EXPLORE_GRAPH)'}
+954205	    b1 = board_mod.build_board(graph, '')
+954206	    b2 = board_mod.build_board(json.loads(json.dumps(graph)), '')
+954207	    h1, h2 = hashlib.sha256(canon(b1).encode()).hexdigest(), hashlib.sha256(canon(b2).encode()).hexdigest()
+954209	    if h1 != h2:
+954210	        problems.append('two builds differ (%s vs %s)' % (h1[:12], h2[:12]))
+954211	    pieces = b1['pieces']
+954212	    if len(pieces) != 32:
+954213	        problems.append('%d pieces' % len(pieces))
+954214	    sides = {s: sum(1 for p in pieces if p['side'] == s) for s in ('white', 'black')}
+954215	    if sides != {'white': 16, 'black': 16}:
+954216	        problems.append('sides %s' % sides)
+954218	    bad = [p['id'] for p in pieces if ids.get(p['square']) != p['id']]
+954220	        problems.append('ids not on their start squares: %s' % bad[:5])
+954221	    keep['board'] = b1
+954222	    return {'status': 'FAIL' if problems else 'PASS', 'sha256': h1,
+954223	            'detail': '; '.join(problems) or 'deterministic (sha256 %s), 32 pieces 16/16, %d reserve, cut %s'
+954224	            % (h1[:12], len(b1['reserve']), b1.get('cut'))}
+954225	def replay(game, by_id, ply_cap):
+954226	    """Replay one games.json game on a fresh board. Returns a list of problems (empty = legal)."""
+954230	        found = None
+954231	        for m in legal:
+954232	            rec = bd.move_record(m, legal)
+954233	            if rec['from'] == mv['from'] and rec['to'] == mv['to'] and rec['promotion'] == mv.get('promotion'):
+954234	                found = (m, rec)
+954237	            return ['ply %d %s-%s is not legal' % (mv['ply'], mv['from'], mv['to'])]
+954238	        m, rec = found
+954239	        for k in ('piece', 'capture', 'check', 'san'):
+954240	            if rec[k] != mv[k]:
+954241	                return ['ply %d %s: recorded %r, replay gives %r' % (mv['ply'], k, mv[k], rec[k])]
+954243	    out = bd.outcome()
+954244	    if out is None:
+954245	        if len(game['moves']) < ply_cap:
+954246	            return ['game stops at ply %d without an outcome' % len(game['moves'])]
+954247	        out = tour.adjudicate(bd)
+954248	    if out[0] != game['result']:
+954249	        return ['result %s, replay gives %s (%s)' % (game['result'], out[0], out[1])]
+954251	def check_tournament(keep, n_games, ply_cap):
+954252	    board = keep.get('board') or page_mod.fixture_board(None)
+954253	    keep.setdefault('board', board)
+954256	    def run():
+954257	        roster = pl.roster(pieces)
+954258	        whites = [p for p in roster if p.side == 'white']
+954259	        blacks = [p for p in roster if p.side == 'black']
+954260	        games = []
+954261	        for i in range(min(n_games, len(whites), len(blacks))):
+954262	            games.append(tour.play(whites[i], blacks[i], 1 + 5 * i + i, by_id, ply_cap))
+954263	        return roster, games
+954264	    roster, g1 = run()
+954265	    _, g2 = run()
+954266	    if canon(g1) != canon(g2):
+954267	        problems.append('same seeds gave different games')
+954268	    for g in g1:
+954269	        for p in replay(g, by_id, ply_cap):
+954270	            problems.append('%s v %s seed %d: %s' % (g['white'], g['black'], g['seed'], p))
+954271	    keep['games'] = {'schema': 'explore-chess-games-v1', 'players': [p.info() for p in roster], 'games': g1,
+954272	                     'table': tour.table(g1, roster)}
+954273	    res = ', '.join('%s-%s %s/%d' % (g['white'], g['black'], g['result'], g['plies']) for g in g1)
+954274	    return {'status': 'FAIL' if problems else 'PASS', 'games': len(g1),
+954275	            'detail': '; '.join(problems[:5]) or '%d games replayed legally and identically (%s)' % (len(g1), res)}
+954276	def check_page(graph, keep, out_dir):
+954277	    board, games = keep.get('board'), keep.get('games')
+954278	    if not board or not games:
+954279	        return {'status': 'SKIP', 'detail': 'needs the board and games of the previous checks'}
+954280	    data = page_mod.build_data(board, games, graph)
+954281	    text = page_mod.render(data)
+954282	    if not text.lstrip().lower().startswith('<!doctype html'):
+954283	        problems.append('no doctype')
+954284	    if '{{' in text and any(t in text for t in ('{{CSS}}', '{{JS}}', '{{DATA}}', '{{NOSCRIPT}}', '{{CUT}}')):
+954285	        problems.append('template placeholder left')
+954286	    if page_mod.PAGE_SCHEMA not in text:
+954287	        problems.append('page schema missing')
+954288	    missing = [p['label'] for p in board['pieces'] if html.escape(p['label']) not in text and p['label'] not in text]
+954290	        problems.append('%d piece labels missing' % len(missing))
+954291	    d = os.path.join(out_dir, 'chess')
+954292	    os.makedirs(d, exist_ok=True)
+954293	    with open(os.path.join(d, 'index.html'), 'w', encoding='utf-8') as fh:
+954295	    return {'status': 'FAIL' if problems else 'PASS',
+954296	            'detail': '; '.join(problems) or 'rendered %d KB to %s' % (len(text) // 1024, os.path.join(d, 'index.html'))}
+954297	# ------------------------------------------------------------------------------------------- release view
+954298	def release_view(newcode, graph, board):
+954299	    """Map newcode.py results onto the board: reinforced pieces, promoted new communities, new reserves."""
+954301	    col = board_mod.label_propagation(len(files), board_mod.edge_lists(graph))
+954302	    sizes = {}
+954303	    for c in col:
+954305	            sizes[c] = sizes.get(c, 0) + 1
+954306	    max_size = max(sizes.values())
+954307	    by_comm = {p['community']: p for p in board['pieces']}
+954308	    reserve = {r['community']: r for r in board.get('reserve', [])}
+954309	    where = {(f['repo'], f['path']): f['id'] for f in files}
+954310	    core = {r['repo'] for r in graph.get('repos', []) if r.get('core')}
+954311	    reinforced, groups = {}, {}
+954313	    for res in newcode.get('results', []):
+954314	        cls_by_path = {}
+954315	        for u in res['units']:
+954316	            cls_by_path.setdefault(u['path'], []).append(u['cls'])
+954317	        for f in res['code_files']:
+954318	            fid = where.get((res['repo'], f.get('old_path') or f['path']), where.get((res['repo'], f['path'])))
+954319	            if fid is not None and col[fid] >= 0:
+954320	                r = reinforced.setdefault(col[fid], {'community': col[fid], 'files': 0, 'functions': 0})
+954321	                r['files'] += 1
+954322	                r['functions'] += f['new_or_changed_units']
+954324	            key = (res['repo'], os.path.dirname(f['path']) or '.')
+954325	            g = groups.setdefault(key, {'repo': res['repo'], 'folder': key[1], 'files': 0, 'lines': 0,
+954326	                                        'functions': 0, 'unique': 0, 'duplicates': 0, 'engine_maths': 0})
+954327	            g['files'] += 1
+954328	            g['lines'] += f.get('lines', 0)
+954329	            cl = cls_by_path.get(f['path'], [])
+954330	            g['functions'] += len(cl)
+954331	            g['unique'] += cl.count('unique')
+954332	            g['duplicates'] += sum(1 for c in cl if c.startswith('duplicate'))
+954333	            g['engine_maths'] += cl.count('engine-maths')
+954334	    on_board = sorted(board['pieces'], key=lambda p: (p['size'] / max_size + p['centrality'], p['id']))
+954335	    weakest = list(on_board)
+954336	    promoted, reserves = [], []
+954337	    for g in sorted(groups.values(), key=lambda g: (-g['files'], g['repo'], g['folder'])):
+954338	        g['score'] = round(g['files'] / max_size, 4)
+954339	        g['side'] = 'white' if g['repo'] in core else 'black'
+954340	        w = weakest[0] if weakest else None
+954341	        wscore = w['size'] / max_size + w['centrality'] if w else None
+954342	        if w and g['score'] > wscore:
+954343	            weakest.pop(0)
+954344	            g.update(displaces=w['id'], square=w['square'], displaced_label=w['label'], displaced_score=round(wscore, 4))
+954345	            promoted.append(g)
+954346	            moves.append('*%s@%s(x%s)' % (os.path.basename(g['folder']) or g['folder'], w['square'], w['id']))
+954348	            reserves.append(g)
+954349	    rein = []
+954350	    for c, r in sorted(reinforced.items()):
+954351	        p = by_comm.get(c)
+954352	        r.update(piece=p['id'] if p else None, square=p['square'] if p else None,
+954353	                 label=(p or reserve.get(c) or {}).get('label', 'community %d' % c), on_board=bool(p))
+954354	        rein.append(r)
+954355	    heads = ['%s %s..%s' % (r['repo'], r['base'][:7], r['head'][:7]) for r in newcode.get('results', [])]
+954356	    notation = '%s: %s%s+%d reserve%s, %d reinforced' % (
+954357	        ', '.join(heads) or 'no change', ' '.join(moves) + ('; ' if moves else ''), '', len(reserves),
+954358	        '' if len(reserves) == 1 else 's', len(rein))
+954359	    return {'schema': 'ci-chess-release-v1', 'cut': graph.get('cut'), 'largest_community': max_size,
+954360	            'weakest_on_board': {'id': on_board[0]['id'], 'square': on_board[0]['square'],
+954361	                                 'score': round(on_board[0]['size'] / max_size + on_board[0]['centrality'], 4)},
+954362	            'notation': notation, 'promoted': promoted, 'reserve': reserves, 'reinforced': rein,
+954363	            'rule': 'board.py rule 4: score = files / largest community + centrality; new folders have no edges in '
+954364	                    'the deployed graph, so centrality 0 (lower bound). Illustration, not a legal chess move.'}
+954365	GLYPH = {'king': 'K', 'queen': 'Q', 'rook': 'R', 'bishop': 'B', 'knight': 'N', 'pawn': 'P'}
+954366	UNI = {('white', 'king'): '♔', ('white', 'queen'): '♕', ('white', 'rook'): '♖',
+954367	       ('white', 'bishop'): '♗', ('white', 'knight'): '♘', ('white', 'pawn'): '♙',
+954368	       ('black', 'king'): '♚', ('black', 'queen'): '♛', ('black', 'rook'): '♜',
+954369	       ('black', 'bishop'): '♝', ('black', 'knight'): '♞', ('black', 'pawn'): '♟'}
+954370	def release_html(rel, board):
+954371	    E = lambda s: html.escape(str(s), quote=True)  # noqa: E731
+954373	    prom = {g['square']: g for g in rel['promoted']}
+954374	    rein = {r['square']: r for r in rel['reinforced'] if r['square']}
+954376	    for rank in range(8, 0, -1):
+954377	        for f in 'abcdefgh':
+954378	            sq = '%s%d' % (f, rank)
+954379	            dark = (ord(f) - 97 + rank) % 2 == 0
+954380	            p = by_sq.get(sq)
+954381	            cls = ['sq', 'd' if dark else 'l']
+954382	            body, tip = '', sq
+954383	            if sq in prom:
+954384	                g = prom[sq]
+954385	                cls.append('prom')
+954386	                body = '<span class="pc">★</span><span class="tag">NEW</span>'
+954387	                tip = '%s: %s (%d new files) would displace %s "%s"' % (sq, g['folder'], g['files'], g['displaces'],
+954388	                                                                         g['displaced_label'])
+954389	            elif p:
+954390	                body = '<span class="pc">%s</span>' % UNI[(p['side'], p['type'])]
+954391	                tip = '%s %s: %s' % (sq, p['id'], p['label'])
+954392	                if sq in rein:
+954393	                    cls.append('rein')
+954394	                    body += '<span class="tag">+%d</span>' % rein[sq]['functions']
+954395	                    tip += ' (+%d new/changed functions)' % rein[sq]['functions']
+954396	            cells.append('<div class="%s" title="%s" aria-label="%s">%s</div>' % (' '.join(cls), E(tip), E(tip), body))
+954397	    rows = ''.join('<tr><td>%s</td><td>%s</td><td>%d</td><td>%d</td><td>%d/%d/%d</td><td>%s %s</td></tr>' % (
+954398	        E(g['repo']), E(g['folder']), g['files'], g['lines'], g['unique'], g['duplicates'], g['engine_maths'],
+954399	        E(g['square']), E(g['displaces'])) for g in rel['promoted'])
+954400	    res = ''.join('<li><b>%s</b> %s: %d files, %d functions (%d unique)</li>' % (
+954401	        E(g['repo']), E(g['folder']), g['files'], g['functions'], g['unique']) for g in rel['reserve'][:60])
+954402	    return '''<!doctype html><html lang="en"><head><meta charset="utf-8">
+954403	<meta name="viewport" content="width=device-width,initial-scale=1"><title>Release as a chess move</title>
+954405	body{margin:0;font:15px/1.45 system-ui,sans-serif;background:#0d1117;color:#e6edf3;padding:16px;max-width:900px}
+954406	h1{font-size:20px;margin:0 0 6px}.note{color:#9aa7b4;font-size:13px}
+954407	.move{font:600 16px ui-monospace,monospace;background:#161b22;border:1px solid #30363d;border-radius:8px;padding:10px;margin:12px 0;overflow-wrap:anywhere}
+954408	.board{display:grid;grid-template-columns:repeat(8,1fr);width:min(100%%,480px);aspect-ratio:1;border:2px solid #30363d}
+954409	.sq{position:relative;display:flex;align-items:center;justify-content:center;font-size:clamp(20px,6vw,34px)}
+954410	.l{background:#e9dcc0;color:#111}.d{background:#9c7b55;color:#111}
+954411	.rein{box-shadow:inset 0 0 0 3px #2f81f7}.prom{box-shadow:inset 0 0 0 3px #f2cc60;background:#3b2f00;color:#f2cc60}
+954412	.tag{position:absolute;right:2px;bottom:1px;font:700 10px system-ui;background:#0d1117;color:#fff;border-radius:3px;padding:0 3px}
+954413	table{border-collapse:collapse;margin:10px 0;font-size:13px;width:100%%}td,th{border:1px solid #30363d;padding:4px 6px;text-align:left}
+954414	.key span{display:inline-block;width:14px;height:14px;vertical-align:middle;margin:0 4px 0 10px}
+954415	ul{padding-left:18px}.scroll{overflow-x:auto;max-width:100%%}td{overflow-wrap:anywhere}
+954417	<h1>This release as a chess move</h1>
+954418	<p class="note">%s</p>
+954419	<div class="move" aria-label="release notation">%s</div>
+954420	<p class="key"><span style="box-shadow:inset 0 0 0 3px #f2cc60"></span>promoted new community
+954421	<span style="box-shadow:inset 0 0 0 3px #2f81f7"></span>existing piece reinforced</p>
+954422	<div class="board" role="img" aria-label="chess board with promoted squares">%s</div>
+954423	<h2>Promoted (%d)</h2>
+954424	<div class="scroll"><table><tr><th>repo</th><th>folder</th><th>files</th><th>lines</th><th>unique/dup/engine</th><th>displaces</th></tr>%s</table></div>
+954425	<h2>New reserves (%d)</h2><ul>%s</ul>
+954426	<p class="note">Board cut %s. Largest community %d files; weakest piece on the board %s (%s, score %.4f).</p>
+954428	''' % (E(rel['rule']), E(rel['notation']), ''.join(cells), len(rel['promoted']), rows, len(rel['reserve']), res,
+954429	       E(rel['cut']), rel['largest_community'], E(rel['weakest_on_board']['id']),
+954430	       E(rel['weakest_on_board']['square']), rel['weakest_on_board']['score'])
+954431	def report(checks, rel):
+954432	    L = ['# Chess regression gate (ci-chess)', '', 'Generated by tools/explore/ci/chess_gate.py.', '',
+954433	         '| check | status | seconds | detail |', '|---|---|---|---|']
+954434	    L += ['| %s | %s | %.2f | %s |' % (c['name'], c['status'], c['seconds'], c['detail'].replace('|', '/'))
+954435	          for c in checks]
+954437	    if rel:
+954438	        L += ['## This release as a chess move', '', '`%s`' % rel['notation'], '', rel['rule'], '']
+954439	        for g in rel['promoted']:
+954440	            L.append('- PROMOTED %s `%s` (%d files, %d lines; %d unique, %d duplicate, %d engine-maths functions) '
+954441	                     'onto %s, displacing %s "%s"' % (g['repo'], g['folder'], g['files'], g['lines'], g['unique'],
+954442	                                                       g['duplicates'], g['engine_maths'], g['square'],
+954443	                                                       g['displaces'], g['displaced_label']))
+954444	        if rel['reserve']:
+954445	            L.append('- RESERVE: ' + ', '.join('`%s` (%d)' % (g['folder'], g['files']) for g in rel['reserve'][:20])
+954446	                     + (' and %d more' % (len(rel['reserve']) - 20) if len(rel['reserve']) > 20 else ''))
+954447	        for r in rel['reinforced']:
+954448	            L.append('- REINFORCED %s "%s": %d files, %d functions' % (r['piece'] or 'reserve', r['label'],
+954449	                                                                     r['files'], r['functions']))
+954451	    fails = [c for c in checks if c['status'] == 'FAIL']
+954452	    L.append('Result: %s' % ('FAIL (%s)' % ', '.join(c['name'] for c in fails) if fails else 'PASS'))
+954456	    ap.add_argument('--graph', default=None)
+954457	    ap.add_argument('--newcode', default=None, help='JSON written by newcode.py --json')
+954458	    ap.add_argument('--out-dir', default='.')
+954459	    ap.add_argument('--games', type=int, default=5)
+954460	    ap.add_argument('--ply-cap', type=int, default=60)
+954462	    gpath = a.graph if a.graph is not None else next((p for p in GRAPH_CANDIDATES if p and os.path.isfile(p)), None)
+954463	    graph = load(gpath) if gpath and os.path.isfile(gpath) else None
+954464	    os.makedirs(a.out_dir, exist_ok=True)
+954465	    keep = {}
+954466	    checks = [check_perft(), check_board(graph, keep), check_tournament(keep, a.games, a.ply_cap),
+954467	              check_page(graph, keep, a.out_dir)]
+954468	    rel = None
+954469	    if a.newcode and os.path.isfile(a.newcode) and graph is not None and keep.get('board', {}).get('cut') == graph.get('cut'):
+954470	        rel = release_view(load(a.newcode), graph, keep['board'])
+954471	        with open(os.path.join(a.out_dir, 'release.json'), 'w', encoding='utf-8') as fh:
+954472	            json.dump(rel, fh, indent=1)
+954473	        with open(os.path.join(a.out_dir, 'release-board.html'), 'w', encoding='utf-8') as fh:
+954474	            fh.write(release_html(rel, keep['board']))
+954475	    md = report(checks, rel)
+954476	    with open(os.path.join(a.out_dir, 'ci-chess.md'), 'w', encoding='utf-8') as fh:
+954477	        fh.write(md)
+954478	    with open(os.path.join(a.out_dir, 'ci-chess.json'), 'w', encoding='utf-8') as fh:
+954479	        json.dump({'schema': 'ci-chess-v1', 'graph': gpath, 'checks': checks,
+954480	                   'release': rel and rel['notation']}, fh, indent=1)
+954482	        print('%-10s %-4s %5.2fs %s' % (c['name'], c['status'], c['seconds'], c['detail']))
+954483	        print('release: %s' % rel['notation'])
+954484	    return 1 if any(c['status'] == 'FAIL' for c in checks) else 0
+954487	"""New-code hunter: lists only the files and functions that are new or changed since the last deployed commit,
+954488	and flags each new function as unique, a duplicate (exact or near, with the key of the original), or engine maths
+954489	that should import Ventus Grid Engine / bng.mjs instead of copying it.
+954490	    python tools/explore/ci/newcode.py [--repo DIR] [--base SHA] [--head REV] [--graph build_graph.json]
+954491	        [--units units.parquet] [--engine DIR] [--bng FILE] [--estate SRC] [--out ci-newcode.md] [--json FILE]
+954492	Advisory: exit 0 unless a new function is an EXACT duplicate of more than 20 lines (exit 1). Exit 2 = usage error.
+954493	Base commit (first that applies, recorded in the report):
+954494	  1. --base SHA (in CI: github.event.before);
+954495	  2. build_graph.json repos[<repo name>].commit, i.e. the commit the last deployed Explore Code cut read,
+954496	     if it exists locally and is an ancestor of --head;
+954497	  3. `git log` parent of --head (HEAD~1).
+954498	Units (functions, methods, classes, arrows) come from the VEDIC fingerprint extractor (vedic-/fingerprints/
+954499	extract.py, schema vedic-fingerprint-units-v1: exact_hash, struct_hash, 64-value MinHash) when it can be imported
+954500	(--vedic DIR, $VEDIC_FINGERPRINTS, or ../vedic-/fingerprints next to the repo). Without it a small built-in
+954501	extractor is used (Python ast; JS `function name(`, `name = function`, `name = (..) =>`, brace matched); its hashes
+954502	are not comparable with units.parquet, so the estate index is then skipped and the report says so.
+954503	Reference ("existing code") = units of the base tree of the repo (or the units.parquet rows of that repo at that
+954504	same commit), units.parquet rows of every other estate repo, Ventus Grid Engine engine/*.js and bng.mjs, plus new
+954505	units earlier in path order (a function pasted twice in one push is a duplicate of the first paste).
+954506	Classes, in this order:
+954507	  engine-maths     exact/structural/near (MinHash >= 0.8) match to a Grid Engine or bng.mjs unit, or the name of
+954508	                   an engine export with trig/maths calls, or an earth-radius constant (6371, 6378.137, 6378137)
+954509	                   used with trig. Not flagged where the file already imports the engine or bng.
+954510	  duplicate-exact  same exact_hash (tokens equal, comments and whitespace ignored) as a reference unit.
+954511	  duplicate-near   same struct_hash or MinHash Jaccard >= 0.8 (VEDIC rules.json cluster.near_jaccard), 25+ tokens.
+954512	  unique           anything else.
+954513	Keys follow clean/CONTRACT.md: <repo>@<commit> <path>:<first>-<last> <blob>.
+954516	COSMIC = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
+954519	MAX_BYTES = 1 << 20
+954520	NEAR = 0.8
+954521	NEAR_MIN_TOKENS = 25
+954522	BANDS, ROWS = 16, 4
+954523	FAIL_LINES = 20
+954524	EARTH = re.compile(r'(?<![\d.])(6371(?:\.0+)?|6371\.0088|6378\.137|6378137|6371000|6371008\.8)(?![\d])')
+954525	TRIG = re.compile(r'\b(?:Math\.|math\.|np\.)?(?:sin|cos|atan2|asin|acos|tan|sqrt|hypot)\s*\(')
+954526	# A real import statement (ES import / dynamic import / require) of an engine module or bng.mjs; a credit comment
+954527	# naming the engine is a copy, not an import.
+954528	IMPORTS_ENGINE = re.compile(r"(?m)^\s*(?:import\b[^;\n]*\bfrom\s*|.*\bimport\s*\(\s*|.*\brequire\s*\(\s*)['\"]"
+954529	                            r"[^'\"]*(?:ventus-grid-engine[^'\"]*|/engine/[\w-]+\.js|bng\.mjs)['\"]")
+954530	# Name matches count only for maths-specific export names (not generic ones such as index, at, within, record).
+954531	MATHS_NAME = re.compile(r'dist|km|bearing|haversine|^tm|bng|wgs|gridref|area|perimeter|circle|destination|voltage|'
+954532	                        r'current|power|kva|kvar|mva|loss|drop|capacity', re.I)
+954533	TEST_PATH = re.compile(r'(^|/)(test_[^/]*\.py|[^/]*_test\.py|[^/]*\.(test|spec)\.[jt]sx?|tests?/)')
+954534	DEFAULT_PATHS = {
+954535	    'vedic': [os.environ.get('VEDIC_FINGERPRINTS', ''), os.path.join(COSMIC, '..', 'vedic-', 'fingerprints'),
+954536	              os.path.join(COSMIC, '..', 'clones', 'vedic-', 'fingerprints'), '/home/claude/vedic-/fingerprints'],
+954537	    'units': [os.environ.get('VEDIC_UNITS', ''), os.path.join(COSMIC, '..', 'vedic-', 'fingerprints', 'out', 'units.parquet'),
+954538	              '/home/claude/vedic-/fingerprints/out/units.parquet'],
+954539	    'engine': [os.environ.get('GRID_ENGINE', ''), os.path.join(COSMIC, '..', 'clones', 'ventus-grid-engine'),
+954540	               os.path.join(COSMIC, '..', 'ventus-grid-engine'), '/home/claude/src/ventus-grid-engine'],
+954541	    'graph': [os.environ.get('EXPLORE_GRAPH', ''), os.path.join(COSMIC, '..', '_site', 'explore-code', 'build_graph.json'),
+954542	              '/tmp/site8/explore-code/build_graph.json'],
+954544	# Exported maths of ventus-grid-engine@ad56635 engine/*.js and bng.mjs, used only when the clone is absent (CI
+954545	# without it): a new function with one of these names and trig/maths calls is flagged engine-maths by name.
+954546	ENGINE_NAMES_FALLBACK = {
+954547	    'distancekm', 'haversine', 'haversineuk', 'initialbearingdeg', 'destinationpoint', 'destinationcirclepoints',
+954548	    'circlevertexcount', 'circlecapareakm2', 'polygonareakm2', 'polylineperimeterkm', 'voltagedropvolts',
+954549	    'droppercent', 'currenta', 'currentfrommvaatkv', 'apparentpowerkva', 'apparentpowermva', 'reactivepowerkvar',
+954550	    'correctionkvar', 'losseswatts', 'annuallosskwh', 'firmcapacitymva', 'tmforward', 'tminverse', 'bngtowgs84',
+954551	    'wgs84tobng', 'parsegridref', 'gridref'}
+954552	def first(paths, isdir=False):
+954554	        if p and (os.path.isdir(p) if isdir else os.path.exists(p)):
+954555	            return os.path.abspath(p)
+954557	def git(repo, *args, binary=False, check=True):
+954558	    r = subprocess.run(['git', '-C', repo] + list(args), capture_output=True)
+954559	    if check and r.returncode:
+954560	        raise RuntimeError('git %s: %s' % (' '.join(args), r.stderr.decode(errors='replace').strip()))
+954561	    return r.stdout if binary else r.stdout.decode('utf-8', 'replace')
+954564	def make_key(repo, commit, path, a, b, blob):
+954565	    return '%s@%s %s:%d-%d %s' % (repo, commit, path, a, b, blob or '-')
+954566	# ----------------------------------------------------------------------------------------------- extractors
+954567	class Extractor:
+954568	    """VEDIC extract.py when importable, else the built-in lite extractor. rows(path, text) -> unit dicts with
+954569	    name, kind, line_from, line_to, n_lines, n_tokens, exact_hash, struct_hash, minhash, calls."""
+954570	    def __init__(self, vedic_dir=None):
+954571	        self.X, self.name = None, 'builtin-lite'
+954572	        d = vedic_dir or first(DEFAULT_PATHS['vedic'], isdir=True)
+954573	        if d and os.path.exists(os.path.join(d, 'extract.py')):
+954575	                sys.path.insert(0, d)
+954576	                import extract as X  # noqa: E402
+954577	                self.X, self.name = X, 'vedic-extract (%s)' % X.SCHEMA
+954578	            except Exception as e:  # numpy/pyarrow missing etc.
+954579	                print('newcode: VEDIC extractor unavailable (%s); using builtin-lite' % e, file=sys.stderr)
+954581	                sys.path.remove(d)
+954583	    def vedic(self):
+954584	        return self.X is not None
+954585	    def rows(self, path, text):
+954586	        if not PARSE_EXT.search(path) or SKIP.search(path):
+954588	        if text.count('\n') and len(text) / (text.count('\n') + 1) > 400:
+954589	            return []  # minified, same rule as VEDIC
+954590	            if self.X:
+954591	                rows, _ = self.X.file_rows(path, text)
+954592	                out = self.X.finish_rows(rows, {'repo': '', 'commit': '', 'path': path, 'blob': ''})
+954593	                for r in out:
+954594	                    r['minhash'] = [int(v) for v in r['minhash']]
+954596	            return lite_rows(path, text)
+954598	_TOK = re.compile(r'"(?:\\.|[^"\\\n])*"|\'(?:\\.|[^\'\\\n])*\'|`(?:\\.|[^`\\])*`|[A-Za-z_$][\w$]*|\d[\w.]*|'
+954599	                  r'==+|!=+|<=|>=|=>|&&|\|\||\*\*|[^\s\w]')
+954600	_KW = set('''if else for while do return function var let const new class this typeof instanceof in of try catch
+954601	finally throw switch case break continue default async await yield import export from def lambda and or not is
+954602	None True False null undefined true false pass elif with as global nonlocal raise del self'''.split())
+954603	def _strip_comments(text, py):
+954604	    if py:
+954605	        return re.sub(r'(?m)#.*$', '', text)
+954606	    return re.sub(r'/\*.*?\*/|(?<![:\\])//[^\n]*', '', text, flags=re.S)
+954607	def _lite_hashes(body, py):
+954608	    toks = _TOK.findall(_strip_comments(body, py))
+954609	    struct = []
+954610	    for t in toks:
+954611	        if t[0] in '"\'`':
+954612	            struct.append('STR')
+954613	        elif t[0].isdigit():
+954614	            struct.append('NUM')
+954615	        elif re.match(r'[A-Za-z_$]', t):
+954616	            struct.append(t if t in _KW else 'ID')
+954617	            struct.append(t)
+954618	    return toks, struct
+954619	def _lite_minhash(struct):
+954620	    sh = {' '.join(struct[i:i + 5]) for i in range(max(1, len(struct) - 4))}
+954621	    return [min(int.from_bytes(hashlib.blake2b(s.encode(), digest_size=4, person=b'lite%04d' % k).digest(), 'big')
+954622	                for s in sh) for k in range(64)]
+954623	def lite_rows(path, text):
+954625	    py = path.lower().endswith('.py')
+954631	            if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
+954632	                a = min([node.lineno] + [d.lineno for d in node.decorator_list])
+954633	                spans.append((node.name, 'class' if isinstance(node, ast.ClassDef) else 'function', a, node.end_lineno))
+954635	        pat = re.compile(r'(?:\bfunction\s+([A-Za-z_$][\w$]*)\s*\(|\b([A-Za-z_$][\w$]*)\s*[=:]\s*(?:async\s+)?'
+954636	                         r'(?:function\b[^(]*\(|\([^()]*\)\s*=>\s*\{))')
+954637	        offs = [0]
+954639	            offs.append(offs[-1] + len(ln) + 1)
+954640	        import bisect
+954641	        for m in pat.finditer(text):
+954642	            name = m.group(1) or m.group(2)
+954643	            o = text.find('{', m.end() - 1)
+954644	            if o < 0:
+954645	            depth, i = 0, o
+954646	            while i < len(text):
+954647	                c = text[i]
+954648	                if c == '{':
+954649	                    depth += 1
+954650	                elif c == '}':
+954651	                    depth -= 1
+954652	                    if depth == 0:
+954655	            a = bisect.bisect_right(offs, m.start())
+954656	            b = bisect.bisect_right(offs, i)
+954657	            spans.append((name, 'function', a, b))
+954659	    for name, kind, a, b in spans:
+954660	        body = '\n'.join(lines[a - 1:b])
+954661	        toks, struct = _lite_hashes(body, py)
+954662	        if b - a + 1 < 3 or len(toks) < 12:
+954664	        calls = sorted(set(re.findall(r'([A-Za-z_$][\w$.]*)\s*\(', body)))[:50]
+954665	        out.append({'name': name, 'kind': kind, 'line_from': a, 'line_to': b, 'n_lines': b - a + 1,
+954666	                    'n_tokens': len(toks), 'exact_hash': sha(' '.join(toks)), 'struct_hash': sha(' '.join(struct)),
+954667	                    'minhash': _lite_minhash(struct), 'calls': calls})
+954669	# ----------------------------------------------------------------------------------------------- reference index
+954670	class Index:
+954671	    """Reference units: exact/struct hash maps and MinHash LSH buckets. Lower `prio` wins as the original."""
+954673	        self.units, self.exact, self.struct, self.buckets = [], {}, {}, {}
+954674	    def add(self, u, prio):
+954675	        u = dict(u, prio=prio)
+954676	        i = len(self.units)
+954677	        self.units.append(u)
+954678	        self.exact.setdefault(u['exact_hash'], []).append(i)
+954679	        if u.get('text_hash'):
+954680	            self.exact.setdefault(u['text_hash'], []).append(i)
+954681	        if u['n_tokens'] >= NEAR_MIN_TOKENS:
+954682	            self.struct.setdefault(u['struct_hash'], []).append(i)
+954683	            mh = u['minhash']
+954684	            for b in range(BANDS):
+954685	                self.buckets.setdefault((b, tuple(mh[b * ROWS:(b + 1) * ROWS])), []).append(i)
+954687	    def _best(cands):
+954688	        return min(cands, key=lambda u: (u['prio'], u['repo'], u['path'], u['line_from']))
+954689	    def _other(u, r):
+954690	        """False when r is u itself or nests with it (same file, overlapping line ranges)."""
+954691	        return not (r['repo'] == u['repo'] and r['commit'] == u['commit'] and r['path'] == u['path']
+954692	                    and r['line_from'] <= u['line_to'] and u['line_from'] <= r['line_to'])
+954693	    def match(self, u):
+954694	        """-> (relation, original unit, jaccard) or None."""
+954695	        hits = list(self.exact.get(u['exact_hash'], ())) + list(self.exact.get(u.get('text_hash') or '-', ()))
+954696	        ex = [self.units[i] for i in dict.fromkeys(hits) if self._other(u, self.units[i])]
+954698	            return 'exact', self._best(ex), 1.0
+954699	        if u['n_tokens'] < NEAR_MIN_TOKENS:
+954701	        st = [self.units[i] for i in self.struct.get(u['struct_hash'], ()) if self._other(u, self.units[i])]
+954702	        if st:
+954703	            return 'structural', self._best(st), 1.0
+954704	        mh = u['minhash']
+954706	        for b in range(BANDS):
+954707	            seen.update(self.buckets.get((b, tuple(mh[b * ROWS:(b + 1) * ROWS])), ()))
+954709	        for i in seen:
+954710	            r = self.units[i]
+954711	            if not self._other(u, r):
+954712	            j = sum(1 for x, y in zip(mh, r['minhash']) if x == y) / 64.0
+954713	            if j >= NEAR and (best is None or (-j, r['prio'], r['repo'], r['path']) < (-best[1], best[0]['prio'],
+954714	                                                                                     best[0]['repo'], best[0]['path'])):
+954715	                best = (r, j)
+954716	        return ('near', best[0], best[1]) if best else None
+954717	def tree_files(repo, rev):
+954718	    """[(path, blob, text)] of parseable code files at rev (VEDIC selection: <= 1 MB, no vendor/dist/min)."""
+954719	    raw = git(repo, 'ls-tree', '-r', '-l', '-z', rev, binary=True)
+954721	    for rec in raw.split(b'\0'):
+954723	        meta, path = rec.split(b'\t', 1)
+954724	        mode, typ, blob, size = meta.split()
+954725	        path = path.decode('utf-8', 'replace')
+954726	        if typ != b'blob' or not PARSE_EXT.search(path) or SKIP.search(path):
+954727	        if size == b'-' or not 0 < int(size) <= MAX_BYTES:
+954728	        items.append((path, blob.decode()))
+954731	    p = subprocess.run(['git', '-C', repo, 'cat-file', '--batch'], input=''.join(b + '\n' for _, b in items).encode(),
+954732	                       capture_output=True, check=True)
+954733	    data, pos = p.stdout, 0
+954734	    for path, blob in items:
+954735	        nl = data.index(b'\n', pos)
+954736	        size = int(data[pos:nl].split()[2])
+954737	        body = data[nl + 1:nl + 1 + size]
+954738	        pos = nl + 1 + size + 1
+954739	        if b'\0' in body[:8000]:
+954740	        out.append((path, blob, body.decode('utf-8', 'replace')))
+954741	def text_hash(path, text, a, b):
+954742	    """Context-free exact hash of lines a..b: comments stripped, whitespace collapsed. (VEDIC's Python exact_hash
+954743	    also carries DEDENT tokens of the block before the unit, so one function pasted after different code can
+954744	    get two exact_hash values; this hash does not.)"""
+954745	    body = '\n'.join(text.split('\n')[a - 1:b])
+954746	    return 't:' + sha(' '.join(_strip_comments(body, path.lower().endswith('.py')).split()))
+954747	def file_units(ex, repo_name, commit, path, blob, text):
+954748	    return [dict(u, repo=repo_name, commit=commit, path=path, blob=blob,
+954749	                 text_hash=text_hash(path, text, u['line_from'], u['line_to'])) for u in ex.rows(path, text)]
+954750	def load_parquet(path, skip_repos=()):
+954752	    cols = ['repo', 'commit', 'path', 'blob', 'name', 'kind', 'line_from', 'line_to', 'n_lines', 'n_tokens',
+954753	            'exact_hash', 'struct_hash', 'minhash']
+954754	    t = pq.read_table(path, columns=cols).to_pydict()
+954755	    for k in range(len(t['repo'])):
+954756	        if t['repo'][k] in skip_repos:
+954757	        out.append({c: t[c][k] for c in cols})
+954758	def engine_reference(ex, engine_dir, bng_path):
+954759	    """Units of ventus-grid-engine engine/*.js (exported maths) and bng.mjs, plus their exported names."""
+954760	    units, names = [], set()
+954761	    if engine_dir and os.path.isdir(os.path.join(engine_dir, 'engine')):
+954762	            commit = git(engine_dir, 'rev-parse', 'HEAD').strip()
+954763	        except RuntimeError:
+954764	            commit = '-'
+954765	        for fn in sorted(os.listdir(os.path.join(engine_dir, 'engine'))):
+954766	            if not fn.endswith('.js'):
+954767	            path = 'engine/' + fn
+954768	            text = open(os.path.join(engine_dir, path), encoding='utf-8', errors='replace').read()
+954769	            blob = git(engine_dir, 'hash-object', path, check=False).strip() or '-'
+954770	            names.update(n.lower() for n in re.findall(r'export\s+(?:async\s+)?function\s+([\w$]+)', text))
+954771	            units += file_units(ex, 'ventus-grid-engine', commit, path, blob, text)
+954772	    if bng_path and os.path.isfile(bng_path):
+954773	        text = open(bng_path, encoding='utf-8', errors='replace').read()
+954774	        d = os.path.dirname(bng_path)
+954775	        top = git(d, 'rev-parse', '--show-toplevel', check=False).strip()
+954776	        repo = os.path.basename(top) if top else 'bng'
+954777	        commit = git(d, 'rev-parse', 'HEAD', check=False).strip() or '-'
+954778	        rel = os.path.relpath(bng_path, top) if top else os.path.basename(bng_path)
+954779	        blob = git(d, 'hash-object', bng_path, check=False).strip() or '-'
+954780	        names.update(n.lower() for n in re.findall(r'export\s+(?:async\s+)?function\s+([\w$]+)', text))
+954781	        units += file_units(ex, repo, commit, rel, blob, text)
+954782	    return units, names
+954783	def find_bng():
+954784	    for p in (os.environ.get('BNG_MJS', ''),
+954785	              os.path.join(COSMIC, '..', 'clones', 'energy-transition-simulator', 'prototype', 'mod', 'engine', 'bng.mjs'),
+954786	              '/home/claude/src/energy-transition-simulator/prototype/mod/engine/bng.mjs',
+954787	              '/home/claude/lic/energy-transition-simulator/prototype/mod/engine/bng.mjs'):
+954788	        if p and os.path.isfile(p):
+954789	# ----------------------------------------------------------------------------------------------- the hunt
+954790	def resolve_base(repo, repo_name, head, base, graph):
+954791	    if base and not re.fullmatch(r'0+', base):
+954792	        return git(repo, 'rev-parse', base + '^{commit}').strip(), '--base'
+954793	    if graph:
+954794	        for r in graph.get('repos', []):
+954795	            c = r.get('commit')
+954796	            if r.get('repo') == repo_name and c:
+954797	                ok = subprocess.run(['git', '-C', repo, 'merge-base', '--is-ancestor', c, head],
+954798	                                    capture_output=True).returncode == 0
+954800	                    return c, 'build_graph cut %s repos[%s].commit' % (graph.get('cut'), repo_name)
+954801	    parent = git(repo, 'rev-parse', head + '~1', check=False).strip()
+954802	    if parent:
+954803	        return parent, 'git log parent of %s' % head
+954804	    return None, 'no base (first commit)'
+954805	def changed_files(repo, base, head):
+954806	    """[(status, old_path, path)] for code files added/modified/renamed between base and head."""
+954807	    raw = git(repo, 'diff', '--name-status', '-z', '-M', base, head, binary=True).decode('utf-8', 'replace')
+954808	    parts = raw.split('\0')
+954810	    while i < len(parts) and parts[i]:
+954811	        st = parts[i]
+954812	        if st[0] in 'RC':
+954813	            out.append((st[0], parts[i + 1], parts[i + 2]))
+954814	            i += 3
+954815	            out.append((st[0], parts[i + 1], parts[i + 1]))
+954817	def engine_flag(u, text, eng_index, eng_names, imports_engine):
+954818	    if imports_engine or TEST_PATH.search(u['path']):
+954820	    if eng_index is not None:
+954821	        m = eng_index.match(u)
+954823	            return {'by': m[0] + (' %.2f' % m[2] if m[0] == 'near' else ''), 'original': m[1]}
+954824	    body = '\n'.join(text.split('\n')[u['line_from'] - 1:u['line_to']])
+954825	    has_trig = bool(TRIG.search(body))
+954826	    nm = u['name'].lower().lstrip('_')
+954827	    if nm in eng_names and has_trig and MATHS_NAME.search(nm):
+954828	        return {'by': 'name of an engine export with trig/maths', 'original': None, 'name': nm}
+954829	    if has_trig and EARTH.search(body):
+954830	        guess = 'destinationpoint' if 'dest' in nm else 'initialbearingdeg' if 'bear' in nm else 'distancekm'
+954831	        return {'by': 'earth radius constant %s with trig' % EARTH.search(body).group(1), 'original': None,
+954832	                'name': guess}
+954833	def hunt(repo, repo_name, base, head, ex, ref_units, eng_units, eng_names):
+954834	    """Analyse one repo between base and head. ref_units: estate reference (other repos). Returns a result dict."""
+954835	    head_sha = git(repo, 'rev-parse', head + '^{commit}').strip()
+954836	    files = changed_files(repo, base, head_sha)
+954837	    code = [(s, o, p) for s, o, p in files if PARSE_EXT.search(p) and not SKIP.search(p)]
+954838	    idx = Index()
+954839	    for u in eng_units:
+954840	        idx.add(u, 0)
+954841	    for u in ref_units:
+954842	        idx.add(u, 2 if u['repo'] != repo_name else 1)
+954843	    eng_idx = Index()
+954844	        eng_idx.add(u, 0)
+954845	    eng_by_name = {}
+954846	        eng_by_name.setdefault(u['name'].lower(), u)
+954849	        for line in git(repo, 'ls-tree', '-r', head_sha, '--', *[p for _, _, p in code]).splitlines():
+954851	            blobs[path] = meta.split()[2]
+954852	    out_files, out_units = [], []
+954853	    for st, old, path in sorted(code, key=lambda x: x[2]):
+954854	        text = git(repo, 'show', '%s:%s' % (head_sha, path), check=False)
+954855	        units = file_units(ex, repo_name, head_sha, path, blobs.get(path, '-'), text)
+954856	        old_units = {}
+954857	        if st in 'MRC':
+954858	            otext = git(repo, 'show', '%s:%s' % (base, old), check=False)
+954859	            for ou in ex.rows(old, otext):
+954860	                old_units.setdefault(ou['name'], set()).add(ou['exact_hash'])
+954861	        imp = bool(IMPORTS_ENGINE.search(text))
+954862	        n_new = 0
+954863	        for u in sorted(units, key=lambda u: u['line_from']):
+954864	            if u['name'] in old_units and u['exact_hash'] in old_units[u['name']]:
+954865	            change = 'changed' if u['name'] in old_units else 'new'
+954866	            rec = {'path': path, 'name': u['name'], 'kind': u['kind'], 'change': change,
+954867	                   'lines': [u['line_from'], u['line_to']], 'n_lines': u['n_lines'], 'n_tokens': u['n_tokens'],
+954868	                   'key': make_key(repo_name, head_sha, path, u['line_from'], u['line_to'], u['blob'])}
+954869	            ef = engine_flag(u, text, eng_idx if eng_units else None, eng_names, imp)
+954870	            m = idx.match(u)
+954871	            if ef:
+954872	                orig = ef['original'] or eng_by_name.get(ef.get('name', ''))
+954873	                rec.update(cls='engine-maths', by=ef['by'],
+954874	                           original=make_key(orig['repo'], orig['commit'], orig['path'], orig['line_from'],
+954875	                                             orig['line_to'], orig['blob']) if orig else 'engine export ' + ef['name'])
+954876	                rec['exact'] = bool(m and m[0] == 'exact')
+954877	            elif m and m[0] == 'exact':
+954878	                rec.update(cls='duplicate-exact', by='exact', exact=True)
+954879	            elif m:
+954880	                rec.update(cls='duplicate-near', by=m[0] + (' %.2f' % m[2] if m[0] == 'near' else ''), exact=False)
+954882	                rec.update(cls='unique', exact=False)
+954883	            if m and 'original' not in rec:
+954884	                o = m[1]
+954885	                rec['original'] = make_key(o['repo'], o['commit'], o['path'], o['line_from'], o['line_to'], o['blob'])
+954886	            out_units.append(rec)
+954887	            n_new += 1
+954888	            idx.add(u, 3)  # later pastes in this push match this one
+954889	        out_files.append({'status': st, 'path': path, 'old_path': old if old != path else None,
+954890	                          'lines': text.count('\n') + (1 if text and not text.endswith('\n') else 0),
+954891	                          'units': len(units), 'new_or_changed_units': n_new})
+954892	    other = [{'status': s, 'path': p} for s, o, p in files if (s, o, p) not in code]
+954893	    return {'repo': repo_name, 'dir': repo, 'base': base, 'head': head_sha, 'code_files': out_files,
+954894	            'other_files': other, 'units': out_units}
+954895	def summarise(res):
+954897	    for u in res['units']:
+954898	        c[u['cls']] = c.get(u['cls'], 0) + 1
+954899	    fails = [u for u in res['units'] if u.get('exact') and u['n_lines'] > FAIL_LINES]
+954900	    return c, fails
+954901	def report(results, meta):
+954902	    L = ['# New code since the last deploy (ci-newcode)', '',
+954903	         'Generated by tools/explore/ci/newcode.py. Advisory: fails only on exact duplicates of more than %d lines.'
+954904	         % FAIL_LINES, '',
+954905	         '- extractor: %s' % meta['extractor'],
+954906	         '- estate index: %s' % meta['units'],
+954907	         '- Grid Engine reference: %s' % meta['engine'],
+954908	         '- bng.mjs reference: %s' % meta['bng'],
+954909	         '- estate clones: %s' % meta.get('estate', 'not requested'), '']
+954910	    total_fail = 0
+954911	    for res in results:
+954912	        c, fails = summarise(res)
+954913	        total_fail += len(fails)
+954914	        L += ['## %s %s..%s' % (res['repo'], res['base'][:7], res['head'][:7]), '',
+954915	              'Base from: %s.' % res['base_from'], '',
+954916	              '| files changed (code) | files changed (other) | new/changed functions | unique | exact dup | near dup | engine maths | exact dup > %d lines |' % FAIL_LINES,
+954917	              '|---|---|---|---|---|---|---|---|',
+954918	              '| %d | %d | %d | %d | %d | %d | %d | %d |' % (
+954919	                  len(res['code_files']), len(res['other_files']), len(res['units']), c.get('unique', 0),
+954920	                  c.get('duplicate-exact', 0), c.get('duplicate-near', 0), c.get('engine-maths', 0), len(fails)), '']
+954921	        if fails:
+954922	            L += ['### Blocking: exact duplicates over %d lines' % FAIL_LINES, '']
+954923	            L += ['- `%s` %s (%d lines) duplicates `%s`' % (u['path'], u['name'], u['n_lines'], u['original'])
+954924	                  for u in fails[:40]]
+954926	        eng = [u for u in res['units'] if u['cls'] == 'engine-maths']
+954927	        if eng:
+954928	            L += ['### Maths that should import Ventus Grid Engine or bng.mjs', '']
+954929	            L += ['- `%s:%d` %s (%s) -> `%s`' % (u['path'], u['lines'][0], u['name'], u['by'], u['original'])
+954930	                  for u in eng[:40]]
+954931	        dup = sorted([u for u in res['units'] if u['cls'].startswith('duplicate')],
+954932	                     key=lambda u: (-u['n_lines'], u['path'], u['lines'][0]))
+954933	        if dup:
+954934	            L += ['### Largest duplicates (top 25 of %d)' % len(dup), '']
+954935	            L += ['- %s `%s:%d` %s (%d lines, %s) = `%s`' % (u['cls'][10:], u['path'], u['lines'][0], u['name'],
+954936	                                                         u['n_lines'], u['by'], u['original']) for u in dup[:25]]
+954937	        top = {}
+954938	            d = os.path.dirname(f['path']) or '.'
+954939	            t = top.setdefault(d, [0, 0])
+954940	            t[0] += 1
+954941	            t[1] += f['new_or_changed_units']
+954942	        L += ['### New code by folder', '', '| folder | files | new/changed functions |', '|---|---|---|']
+954943	        L += ['| %s | %d | %d |' % (d, v[0], v[1]) for d, v in sorted(top.items(), key=lambda x: (-x[1][1], x[0]))[:30]]
+954944	    L.append('Result: %s' % ('FAIL (%d exact duplicates over %d lines)' % (total_fail, FAIL_LINES) if total_fail
+954945	                             else 'PASS (advisory findings only)'))
+954946	    return '\n'.join(L) + '\n', total_fail
+954947	    ap.add_argument('--repo', default=COSMIC, help='git checkout to hunt in (default: this cosmic checkout)')
+954948	    ap.add_argument('--name', default=None, help='repo name as in build_graph (default: folder name)')
+954949	    ap.add_argument('--base', default=None)
+954950	    ap.add_argument('--head', default='HEAD')
+954951	    ap.add_argument('--units', default=None, help="VEDIC units.parquet ('' to skip)")
+954952	    ap.add_argument('--vedic', default=None, help='vedic-/fingerprints folder (extract.py)')
+954953	    ap.add_argument('--engine', default=None, help="ventus-grid-engine checkout ('' to skip)")
+954954	    ap.add_argument('--bng', default=None, help="bng.mjs path ('' to skip)")
+954955	    ap.add_argument('--estate', default=None, help='also hunt every clone in this folder (base from build_graph)')
+954956	    ap.add_argument('--out', default='ci-newcode.md')
+954957	    ap.add_argument('--json', default=None, help='also write the full result as JSON')
+954958	    if not os.path.isdir(os.path.join(a.repo, '.git')) and not os.path.isfile(os.path.join(a.repo, '.git')):
+954959	        print('newcode: %s is not a git checkout' % a.repo, file=sys.stderr)
+954961	    graph_path = a.graph if a.graph is not None else first(DEFAULT_PATHS['graph'])
+954962	    graph = None
+954963	    if graph_path and os.path.isfile(graph_path):
+954964	        with open(graph_path, encoding='utf-8') as fh:
+954966	    ex = Extractor(a.vedic)
+954967	    engine_dir = a.engine if a.engine is not None else first(DEFAULT_PATHS['engine'], isdir=True)
+954968	    bng = a.bng if a.bng is not None else find_bng()
+954969	    eng_units, eng_names = engine_reference(ex, engine_dir, bng)
+954970	    if not eng_names:
+954971	        eng_names = set(ENGINE_NAMES_FALLBACK)
+954972	    units_path = a.units if a.units is not None else first(DEFAULT_PATHS['units'])
+954973	    use_parquet = bool(units_path and os.path.isfile(units_path) and ex.vedic)
+954974	    parquet = []
+954975	    if use_parquet:
+954976	            parquet = load_parquet(units_path)
+954978	            print('newcode: cannot read %s (%s)' % (units_path, e), file=sys.stderr)
+954979	            use_parquet = False
+954980	    parquet_commits = {(u['repo'], u['commit']) for u in parquet}
+954981	    targets = [(os.path.abspath(a.repo), a.name or os.path.basename(os.path.abspath(a.repo)), a.base)]
+954982	    if a.estate:
+954983	        for d in sorted(os.listdir(a.estate)):
+954984	            p = os.path.join(a.estate, d)
+954985	            if os.path.isdir(os.path.join(p, '.git')) and os.path.abspath(p) != targets[0][0]:
+954986	                targets.append((os.path.abspath(p), d, None))
+954988	    estate = {'checked': 0, 'at_cut': 0, 'no_cut': 0}
+954989	    for repo, name, base_arg in targets:
+954990	        head = a.head if repo == targets[0][0] else 'HEAD'
+954991	            head_sha = git(repo, 'rev-parse', head + '^{commit}').strip()
+954992	            base, base_from = resolve_base(repo, name, head_sha, base_arg, graph if (base_arg is None) else None)
+954993	        except RuntimeError as e:
+954994	            print('newcode: %s: %s' % (name, e), file=sys.stderr)
+954995	        if repo != targets[0][0]:
+954996	            estate['checked'] += 1
+954997	            if not base_from.startswith('build_graph'):
+954998	                estate['no_cut'] += 1
+954999	                continue  # estate clones: only against a deployed cut
+955000	            if base == head_sha:
+955001	                estate['at_cut'] += 1
+955002	        if not base or base == head_sha:
+955003	            if repo == targets[0][0]:
+955004	                results.append({'repo': name, 'dir': repo, 'base': base or head_sha, 'head': head_sha,
+955005	                                'base_from': base_from, 'code_files': [], 'other_files': [], 'units': []})
+955006	        # reference: other repos from parquet; this repo's base tree from parquet if same commit, else extracted
+955007	        ref = [u for u in parquet if u['repo'] != name]
+955008	        if (name, base) in parquet_commits:
+955009	            ref += [u for u in parquet if u['repo'] == name and u['commit'] == base]
+955010	            for path, blob, text in tree_files(repo, base):
+955011	                ref += file_units(ex, name, base, path, blob, text)
+955012	        res = hunt(repo, name, base, head_sha, ex, ref, eng_units, eng_names)
+955013	        res['base_from'] = base_from
+955014	        results.append(res)
+955015	    meta = {'extractor': ex.name,
+955016	            'units': ('%s (%d units)' % (units_path, len(parquet))) if use_parquet else
+955017	                     ('skipped (%s)' % ('builtin-lite hashes are not comparable' if units_path and not ex.vedic
+955018	                                        else 'no units.parquet')),
+955019	            'engine': ('%s (%d units)' % (engine_dir, sum(1 for u in eng_units if u['repo'] == 'ventus-grid-engine'))
+955020	                       if engine_dir else 'absent; export-name list used (%d names)' % len(ENGINE_NAMES_FALLBACK)),
+955021	            'bng': bng or 'absent',
+955022	            'graph': graph_path if graph else None,
+955023	            'estate': ('%d clones checked: %d unchanged since the cut, %d not in the cut, %d with new code'
+955024	                       % (estate['checked'], estate['at_cut'], estate['no_cut'],
+955025	                          estate['checked'] - estate['at_cut'] - estate['no_cut'])) if a.estate else 'not requested'}
+955026	    md, fails = report(results, meta)
+955029	        with open(a.json, 'w', encoding='utf-8') as fh:
+955030	            json.dump({'schema': 'ci-newcode-v1', 'meta': meta, 'results': [
+955031	                {k: v for k, v in r.items() if k != 'dir'} for r in results]}, fh, indent=1)
+955032	    print('newcode: %d repo(s), %d new/changed functions, %d blocking -> %s' % (
+955033	        len(results), sum(len(r['units']) for r in results), fails, a.out))
+955035	"""Tests for tools/explore/ci (GAUNTLET-17): newcode.py, chess_gate.py and the proposed workflow.
+955036	Run: python3 -m pytest -q tools/explore/ci/test_ci.py
+955037	Everything runs on temporary git repos and synthetic graphs; no network. The proposed workflow is checked
+955038	only if PROPOSED_WORKFLOW (default /tmp/vk/ci/workflow.yml) exists.
+955043	import newcode  # noqa: E402
+955044	import chess_gate  # noqa: E402
+955045	LONG = textwrap.dedent('''
+955046	def settle_cable_rating(load_kw, length_m, derate):
+955047	    """Long enough to be a blocking duplicate when pasted."""
+955049	    for step in range(10):
+955050	        total += load_kw * step
+955051	        total -= length_m / (step + 1)
+955052	        if total > 1000:
+955053	            total = total / 2
+955054	        elif total < -1000:
+955055	            total = -total
+955056	            total = total * derate
+955057	    values = [total * k for k in range(5)]
+955058	    best = max(values)
+955059	    worst = min(values)
+955060	    spread = best - worst
+955061	    if spread > 10:
+955062	        spread = spread ** 0.5
+955063	    result = {"best": best, "worst": worst, "spread": spread}
+955064	    result["ok"] = spread < 50
+955065	    result["n"] = len(values)
+955068	SHORT = textwrap.dedent('''
+955069	def tiny_helper(a, b, c):
+955070	    x = a + b * c
+955071	    y = x - a / (b + 1)
+955072	    return {"x": x, "y": y}
+955073	UNIQUE = textwrap.dedent('''
+955074	def brand_new_thing(items):
+955076	    for name, value in items:
+955077	        seen.setdefault(name, []).append(value * 3 - 1)
+955078	    return sorted(seen.items(), key=lambda kv: (-len(kv[1]), kv[0]))
+955079	FRESH = textwrap.dedent('''
+955080	class Ledger:
+955082	        self.total = 0.0
+955083	    def post(self, who, amount, note=''):
+955084	        if not who:
+955085	            raise ValueError('who')
+955086	        self.rows.append((who, amount, note))
+955087	        self.total += amount
+955088	        return len(self.rows)
+955089	HAVERSINE_JS = textwrap.dedent('''
+955090	function greatCircle(lat1, lon1, lat2, lon2) {
+955091	  var R = 6371;
+955092	  var dLat = (lat2 - lat1) * Math.PI / 180, dLon = (lon2 - lon1) * Math.PI / 180;
+955093	  var a = Math.sin(dLat / 2) * Math.sin(dLat / 2) + Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * Math.sin(dLon / 2) * Math.sin(dLon / 2);
+955095	ENGINE_JS = textwrap.dedent('''
+955097	  const R = 6378.137;
+955098	  const p1 = lat1 * Math.PI / 180, p2 = lat2 * Math.PI / 180;
+955099	  const dp = p2 - p1, dl = (lon2 - lon1) * Math.PI / 180;
+955100	  const a = Math.sin(dp / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2;
+955101	  return 2 * R * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+955102	def sh(cwd, *args):
+955103	    return subprocess.run(args, cwd=cwd, check=True, capture_output=True, text=True).stdout.strip()
+955104	def commit(repo, files, msg):
+955105	    for path, text in files.items():
+955106	        p = os.path.join(repo, path)
+955110	    sh(repo, 'git', 'add', '-A')
+955111	    sh(repo, 'git', '-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-qm', msg)
+955112	    return sh(repo, 'git', 'rev-parse', 'HEAD')
+955115	    repo = tmp_path / 'demo'
+955117	    sh(repo, 'git', 'init', '-q')
+955118	    base = commit(repo, {'lib/a.py': LONG + '\n' + SHORT, 'lib/keep.py': UNIQUE.replace('brand_new_thing', 'old_one')},
+955119	                  'base')
+955120	    head = commit(repo, {
+955121	        'lib/a.py': LONG + '\n' + SHORT + '\n' + UNIQUE.replace('brand_new_thing', 'added_in_a'),
+955122	        'app/copy.py': LONG,                       # exact duplicate > 20 lines -> blocking
+955123	        'app/small.py': SHORT,                     # exact duplicate < 20 lines -> advisory
+955124	        'app/new.py': FRESH,                       # unique
+955125	        'app/renamed.py': UNIQUE,                  # same body as base lib/keep.py old_one -> structural near
+955126	        'app/geo.js': HAVERSINE_JS,                # engine maths by constant
+955127	        'app/uses.js': "import { distanceKm } from '../engine/v9-geodesy.js';\n" + HAVERSINE_JS.replace('greatCircle', 'local'),
+955128	        'app/test_geo.py': 'def test_x():\n    R = 6371\n    import math\n    return math.sin(1) * math.cos(2) * R + 1 + 2 + 3\n',
+955129	        'README.md': 'docs\n',
+955130	    }, 'head')
+955131	    eng = tmp_path / 'ventus-grid-engine'
+955132	    (eng / 'engine').mkdir(parents=True)
+955133	    sh(eng, 'git', 'init', '-q')
+955134	    commit(eng, {'engine/v9-geodesy.js': ENGINE_JS}, 'engine')
+955135	    return {'repo': str(repo), 'base': base, 'head': head, 'engine': str(eng), 'tmp': tmp_path}
+955136	def run_newcode(r, *extra):
+955137	    out = os.path.join(r['tmp'], 'ci-newcode.md')
+955138	    js = os.path.join(r['tmp'], 'ci-newcode.json')
+955139	    rc = newcode.main(['--repo', r['repo'], '--base', r['base'], '--graph', '', '--units', '', '--bng', '',
+955140	                       '--engine', r['engine'], '--out', out, '--json', js] + list(extra))
+955141	    return rc, open(out).read(), json.load(open(js))
+955142	def by_name(doc):
+955143	    return {(u['path'], u['name']): u for u in doc['results'][0]['units']}
+955144	@pytest.mark.parametrize('lite', [False, True])
+955145	def test_newcode_classes_and_exit(repos, lite):
+955146	    rc, md, doc = run_newcode(repos, *(['--vedic', '/nonexistent'] if lite else []))
+955147	    u = by_name(doc)
+955148	    assert rc == 1, 'exact duplicate over 20 lines must exit 1'
+955149	    cp = u[('app/copy.py', 'settle_cable_rating')]
+955150	    assert cp['cls'] == 'duplicate-exact' and cp['exact'] and cp['n_lines'] > 20
+955151	    assert cp['original'].startswith('demo@%s lib/a.py:' % repos['base'])
+955152	    assert u[('app/small.py', 'tiny_helper')]['cls'] == 'duplicate-exact'
+955153	    assert u[('app/new.py', 'post')]['cls'] == 'unique'
+955154	    rn = u[('app/renamed.py', 'brand_new_thing')]
+955155	    assert rn['cls'] == 'duplicate-near' and 'lib/keep.py' in rn['original']
+955156	    geo = u[('app/geo.js', 'greatCircle')]
+955157	    assert geo['cls'] == 'engine-maths' and 'ventus-grid-engine' in geo['original']
+955158	    assert u[('app/uses.js', 'local')]['cls'] != 'engine-maths', 'a file that imports the engine is not flagged'
+955159	    assert u[('app/test_geo.py', 'test_x')]['cls'] != 'engine-maths', 'tests are not flagged'
+955160	    # only new code: the unchanged functions of lib/a.py are not listed, the added one is
+955161	    assert ('lib/a.py', 'settle_cable_rating') not in u and ('lib/a.py', 'tiny_helper') not in u
+955162	    assert u[('lib/a.py', 'added_in_a')]['change'] == 'new'
+955163	    assert ('lib/keep.py', 'old_one') not in u
+955164	    assert 'Blocking: exact duplicates over 20 lines' in md and 'Result: FAIL' in md
+955165	    assert doc['results'][0]['other_files'] == [{'status': 'A', 'path': 'README.md'}]
+955166	    assert ('vedic' in doc['meta']['extractor']) != lite or not os.path.isdir('/home/claude/vedic-/fingerprints')
+955167	def test_changed_function_and_advisory_exit(repos):
+955168	    head2 = commit(repos['repo'], {'app/copy.py': '# removed\n', 'lib/a.py': LONG.replace('step + 1', 'step + 2') + SHORT},
+955169	                   'tweak')
+955170	    rc = newcode.main(['--repo', repos['repo'], '--base', repos['head'], '--graph', '', '--units', '', '--bng', '',
+955171	                       '--engine', repos['engine'], '--out', os.path.join(repos['tmp'], 'x.md'),
+955172	                       '--json', os.path.join(repos['tmp'], 'x.json')])
+955173	    doc = json.load(open(os.path.join(repos['tmp'], 'x.json')))
+955174	    assert doc['results'][0]['head'] == head2
+955175	    assert u[('lib/a.py', 'settle_cable_rating')]['change'] == 'changed'
+955176	    assert ('lib/a.py', 'tiny_helper') not in u
+955177	    assert rc == 0, 'no exact duplicate over 20 lines -> advisory exit 0'
+955178	def test_base_from_graph_and_parent(repos):
+955179	    g = {'cut': 'T', 'repos': [{'repo': 'demo', 'commit': repos['base']}]}
+955180	    b, why = newcode.resolve_base(repos['repo'], 'demo', repos['head'], None, g)
+955181	    assert b == repos['base'] and why.startswith('build_graph cut T')
+955182	    b, why = newcode.resolve_base(repos['repo'], 'demo', repos['head'], None, None)
+955183	    assert b == repos['base'] and 'parent' in why
+955184	    b, why = newcode.resolve_base(repos['repo'], 'demo', repos['head'], '0' * 40, g)
+955185	    assert b == repos['base'], 'an all-zero github.event.before falls through to the graph'
+955186	def test_index_ignores_self_and_nested_units():
+955187	    u = {'repo': 'r', 'commit': 'c', 'path': 'p', 'line_from': 10, 'line_to': 20, 'exact_hash': 'h',
+955188	         'struct_hash': 's', 'n_tokens': 40, 'minhash': [1] * 64, 'blob': 'b'}
+955189	    idx = newcode.Index()
+955190	    idx.add(dict(u, line_from=5, line_to=30, exact_hash='other'), 3)  # the enclosing unit, same file
+955191	    assert idx.match(u) is None
+955192	    idx.add(dict(u, path='q'), 2)
+955193	    rel, orig, j = idx.match(u)
+955194	    assert rel == 'exact' and orig['path'] == 'q'
+955195	def test_imports_engine_regex():
+955196	    assert newcode.IMPORTS_ENGINE.search("import { distanceKm } from '../engine/v9-geodesy.js';")
+955197	    assert newcode.IMPORTS_ENGINE.search("const m = await import('./world/bng.mjs');")
+955198	    assert not newcode.IMPORTS_ENGINE.search('/* ported from Ventusltd/ventus-grid-engine engine/v9-geodesy.js */')
+955199	def test_lite_extractor_js_and_py():
+955200	    rows = newcode.lite_rows('x.js', HAVERSINE_JS)
+955201	    assert [r['name'] for r in rows] == ['greatCircle'] and rows[0]['line_from'] == 2
+955202	    rows = newcode.lite_rows('x.py', LONG)
+955203	    assert rows[0]['name'] == 'settle_cable_rating' and rows[0]['n_lines'] > 20
+955204	# ------------------------------------------------------------------------------------------------ chess gate
+955206	    """n_comm communities of 3-6 files, each an import chain (separate components, so label propagation keeps them)."""
+955209	        size = 3 + (k % 4)
+955212	            fid = len(files)
+955213	            files.append({'id': fid, 'repo': 'core' if k % 2 == 0 else 'other', 'path': 'c%d/f%d.py' % (k, j),
+955214	                          'lines': 10 + j, 'role': 'transform', 'reachable': True, 'canonical_status': 'unique',
+955215	                          'name_words': ['alpha%d' % k, 'beta%d' % k, 'gamma%d' % k], 'title': 'f%d' % fid})
+955216	            ids.append(fid)
+955217	        for a, b in zip(ids, ids[1:]):
+955218	            edges.append([a, b, 'import', 'x'])
+955219	    return {'schema': 'explore-build-graph-v1', 'cut': 'SYN', 'files': files, 'edges': edges,
+955220	            'repos': [{'repo': 'core', 'core': True, 'commit': 'a' * 40}, {'repo': 'other', 'core': False}],
+955221	            'roles': [{'id': 'transform', 'title': 'Transform', 'colour': '#0f8'}]}
+955222	def test_gate_checks_pass_on_synthetic_graph(tmp_path):
+955223	    g = synthetic_graph()
+955224	    assert chess_gate.check_perft()['status'] == 'PASS'
+955225	    b = chess_gate.check_board(g, keep)
+955226	    assert b['status'] == 'PASS', b
+955227	    t = chess_gate.check_tournament(keep, 2, 30)
+955228	    assert t['status'] == 'PASS', t
+955229	    p = chess_gate.check_page(g, keep, str(tmp_path))
+955230	    assert p['status'] == 'PASS', p
+955231	    assert (tmp_path / 'chess' / 'index.html').read_text().lower().startswith('<!doctype html')
+955232	def test_board_skip_without_graph():
+955233	    assert chess_gate.check_board(None, {})['status'] == 'SKIP'
+955234	def test_replay_catches_tampering():
+955235	    chess_gate.check_board(g, keep)
+955236	    chess_gate.check_tournament(keep, 1, 20)
+955237	    game = keep['games']['games'][0]
+955238	    by_id = {p['id']: p for p in keep['board']['pieces']}
+955239	    assert chess_gate.replay(game, by_id, 20) == []
+955240	    bad = copy.deepcopy(game)
+955241	    bad['moves'][0]['to'] = 'e5'                  # a pawn cannot jump three squares
+955242	    assert 'not legal' in chess_gate.replay(bad, by_id, 20)[0]
+955243	    bad['moves'][0]['piece'] = 'w-q'
+955244	    assert 'piece' in chess_gate.replay(bad, by_id, 20)[0]
+955245	    bad['result'] = {'1-0': '0-1', '0-1': '1-0', '1/2-1/2': '1-0'}[game['result']]
+955246	    assert 'result' in chess_gate.replay(bad, by_id, 20)[0]
+955247	def test_crash_is_reported_as_fail():
+955248	    r = chess_gate.check_tournament({'board': {'pieces': []}}, 1, 10)
+955249	    assert r['status'] in ('FAIL', 'PASS') and 'name' in r
+955250	def test_release_view_promote_reserve_reinforce(tmp_path):
+955251	    newcode_doc = {'results': [{
+955252	        'repo': 'core', 'base': 'a' * 40, 'head': 'b' * 40,
+955253	        'code_files': ([{'status': 'M', 'path': 'c0/f0.py', 'old_path': None, 'lines': 12, 'new_or_changed_units': 2}]
+955254	                       + [{'status': 'A', 'path': 'big/n%d.py' % i, 'old_path': None, 'lines': 5,
+955255	                           'new_or_changed_units': 1} for i in range(30)]
+955256	                       + [{'status': 'A', 'path': 'small/s.py', 'old_path': None, 'lines': 3, 'new_or_changed_units': 1}]),
+955257	        'units': [{'path': 'big/n0.py', 'cls': 'unique'}, {'path': 'big/n1.py', 'cls': 'duplicate-exact'},
+955258	                  {'path': 'small/s.py', 'cls': 'engine-maths'}]}]}
+955259	    rel = chess_gate.release_view(newcode_doc, g, keep['board'])
+955260	    assert [p['folder'] for p in rel['promoted']] == ['big']
+955261	    assert rel['promoted'][0]['displaces'] == rel['weakest_on_board']['id']
+955262	    assert [r['folder'] for r in rel['reserve']] == ['small'] and rel['reserve'][0]['engine_maths'] == 1
+955263	    assert rel['reinforced'] and rel['reinforced'][0]['functions'] == 2 and rel['reinforced'][0]['on_board']
+955264	    assert '*big@' in rel['notation'] and '+1 reserve,' in rel['notation'] and 'not a legal chess move' in rel['rule']
+955265	    page = chess_gate.release_html(rel, keep['board'])
+955266	    assert page.startswith('<!doctype html>') and 'NEW' in page and 'class="scroll"' in page
+955267	def test_gate_main_writes_reports(tmp_path, repos):
+955268	    gpath = tmp_path / 'g.json'
+955269	    gpath.write_text(json.dumps(synthetic_graph()))
+955270	    rc = chess_gate.main(['--graph', str(gpath), '--out-dir', str(tmp_path / 'o'), '--games', '1', '--ply-cap', '16'])
+955272	    md = (tmp_path / 'o' / 'ci-chess.md').read_text()
+955273	    assert '| perft | PASS' in md and 'Result: PASS' in md
+955274	WORKFLOW = os.environ.get('PROPOSED_WORKFLOW', '/tmp/vk/ci/workflow.yml')
+955275	@pytest.mark.skipif(not os.path.exists(WORKFLOW), reason='proposed workflow not present')
+955276	def test_proposed_workflow_is_advisory():
+955277	    yaml = pytest.importorskip('yaml')
+955278	    d = yaml.safe_load(open(WORKFLOW))
+955279	    on = d.get('on', d.get(True))
+955280	    assert 'push' in on
+955281	    steps = d['jobs']['newcode-and-chess']['steps']
+955282	    tools = [s for s in steps if 'python cosmic/tools/explore/ci/' in s.get('run', '')]
+955283	    assert len(tools) == 2 and all(s.get('continue-on-error') is True for s in tools)
+955284	    assert any('GITHUB_STEP_SUMMARY' in s.get('run', '') and s.get('if') == 'always()' for s in steps)
+955285	"""UI pass for the CI advice: screenshots + measured issues for the chess page, the release board and Pilot.
+955286	    python tools/explore/ci/ui_shots.py --chess DIR_WITH_chess/index.html --out /tmp/vk/ci/shots
+955287	Pilot is published exactly as W10's test does (theme/inject.py copy_assets + sync_pilot into a temp site) and
+955288	opened with ?offline=1, so no external host is contacted. Viewports: 390x844 (touch, mobile) and 1366x768.
+955289	Per page and viewport it writes <name>-<w>x<h>.png (first screen) and -full.png, and ui-metrics.json with:
+955290	sideways overflow, tap targets under 44 px (visible, interactive), text under 12 px, console errors, the largest
+955291	fixed overlay share of the first screen, and controls without an accessible name.
+955301	THEME = HERE.parent / 'theme'
+955302	VIEWPORTS = [(390, 844), (1366, 768)]
+955303	PROBE = r"""() => {
+955304	  const vw = innerWidth, vh = innerHeight, out = {};
+955305	  out.overflowX = document.documentElement.scrollWidth - vw;
+955306	  const vis = e => { const r = e.getBoundingClientRect(), s = getComputedStyle(e);
+955307	    return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none' && +s.opacity > 0.05 &&
+955308	           r.bottom > 0 && r.right > 0 && r.top < vh && r.left < vw; };
+955309	  const name = e => (e.getAttribute('aria-label') || e.title || e.innerText || e.value || e.alt || '').trim();
+955310	  const desc = e => (e.id ? '#' + e.id : e.tagName.toLowerCase() + (e.className && typeof e.className === 'string' ? '.' + e.className.trim().split(/\s+/).slice(0,2).join('.') : '')) + ' "' + name(e).slice(0, 24) + '"';
+955311	  const ctl = [...document.querySelectorAll('a[href],button,input,select,textarea,summary,[role=button],[onclick],[tabindex]:not([tabindex="-1"])')].filter(vis);
+955312	  out.controls = ctl.length;
+955313	  out.smallTargets = ctl.map(e => [e, e.getBoundingClientRect()]).filter(([e, r]) => r.width < 44 || r.height < 44)
+955314	     .map(([e, r]) => desc(e) + ' ' + Math.round(r.width) + 'x' + Math.round(r.height)).slice(0, 25);
+955315	  out.smallTargetCount = ctl.filter(e => { const r = e.getBoundingClientRect(); return r.width < 44 || r.height < 44; }).length;
+955316	  out.unnamed = ctl.filter(e => !name(e) && !e.getAttribute('aria-labelledby')).map(desc).slice(0, 15);
+955317	  const texts = [...document.querySelectorAll('body *')].filter(e => e.childNodes.length && [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim()) && vis(e));
+955318	  const small = texts.filter(e => parseFloat(getComputedStyle(e).fontSize) < 12);
+955319	  out.smallText = small.length; out.textNodes = texts.length;
+955320	  out.smallTextSamples = small.slice(0, 8).map(e => desc(e) + ' ' + getComputedStyle(e).fontSize);
+955321	  let best = 0, bestDesc = '';
+955323	    const s = getComputedStyle(e); if (s.position !== 'fixed' && s.position !== 'sticky') continue; if (!vis(e)) continue;
+955324	    const r = e.getBoundingClientRect();
+955325	    const a = Math.max(0, Math.min(r.right, vw) - Math.max(r.left, 0)) * Math.max(0, Math.min(r.bottom, vh) - Math.max(r.top, 0));
+955326	    if (a / (vw * vh) > best && a / (vw * vh) < 0.98) { best = a / (vw * vh); bestDesc = desc(e); }
+955328	  out.fixedOverlayShare = Math.round(best * 100) / 100; out.fixedOverlay = bestDesc;
+955329	  out.title = document.title; out.h1 = (document.querySelector('h1') || {}).innerText || '';
+955330	  out.docHeightScreens = Math.round(document.documentElement.scrollHeight / vh * 10) / 10;
+955337	    handler = functools.partial(Quiet, directory=str(root))
+955338	    srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), handler)
+955339	    srv.daemon_threads = True
+955341	    return srv, 'http://127.0.0.1:%d/' % srv.server_address[1]
+955342	def build_site(chess_dir):
+955343	    tmp = Path(tempfile.mkdtemp(prefix='ci-ui-'))
+955344	    spec = importlib.util.spec_from_file_location('inject', THEME / 'inject.py')
+955345	    inj = importlib.util.module_from_spec(spec)
+955346	    spec.loader.exec_module(inj)
+955347	    vers = inj.copy_assets(tmp)
+955348	    inj.sync_pilot(tmp, vers)
+955349	    (tmp / 'index.html').write_text('<!doctype html><title>Explore Code</title><p>hub</p>')
+955351	    pi = tmp / 'theme' / 'play-index.json'
+955352	    if not pi.exists():
+955353	        pi.write_text('{}')
+955354	    if chess_dir and (Path(chess_dir) / 'chess' / 'index.html').exists():
+955355	        shutil.copytree(Path(chess_dir) / 'chess', tmp / 'chess')
+955356	    if chess_dir and (Path(chess_dir) / 'release-board.html').exists():
+955357	        shutil.copy(Path(chess_dir) / 'release-board.html', tmp / 'release-board.html')
+955359	def chromium():
+955360	    for c in sorted(Path('/opt/pw-browsers').glob('chromium-*/chrome-linux64/chrome')):
+955361	        return str(c)
+955362	    ap.add_argument('--chess', default='/tmp/vk/ci', help='folder holding chess/index.html and release-board.html')
+955363	    ap.add_argument('--out', default='/tmp/vk/ci/shots')
+955367	    site = build_site(a.chess)
+955368	    srv, base = serve(site)
+955369	    pages = [('chess', 'chess/index.html'), ('release', 'release-board.html'), ('pilot', 'pilot/index.html?offline=1')]
+955371	    ch = chromium()
+955373	        b = p.chromium.launch(**({'executable_path': ch} if ch else {}))
+955374	        for name, path in pages:
+955375	            if not (site / path.split('?')[0]).exists():
+955376	            for w, h in VIEWPORTS:
+955377	                ctx = b.new_context(viewport={'width': w, 'height': h}, has_touch=w < 900, is_mobile=w < 900)
+955379	                errs, ext = [], []
+955380	                pg.on('console', lambda m: errs.append(m.text) if m.type == 'error' else None)
+955381	                pg.on('pageerror', lambda e: errs.append(str(e)))
+955382	                pg.on('request', lambda r: ext.append(r.url) if not r.url.startswith(('http://127.0.0.1', 'data:', 'blob:')) else None)
+955383	                pg.goto(base + path, wait_until='load')
+955384	                pg.wait_for_timeout(1500)
+955385	                stem = '%s-%dx%d' % (name, w, h)
+955386	                pg.screenshot(path=str(out / (stem + '.png')))
+955387	                pg.screenshot(path=str(out / (stem + '-full.png')), full_page=True)
+955388	                m = pg.evaluate(PROBE)
+955389	                m['console_errors'] = errs[:10]
+955390	                m['external_requests'] = sorted(set(ext))[:10]
+955391	                metrics[stem] = m
+955395	    shutil.rmtree(site, ignore_errors=True)
+955396	    (out / 'ui-metrics.json').write_text(json.dumps(metrics, indent=1))
+955397	    for k, m in metrics.items():
+955398	        print('%-22s overflowX=%s small targets %d/%d small text %d/%d overlay %.2f errors %d' % (
+955399	            k, m['overflowX'], m['smallTargetCount'], m['controls'], m['smallText'], m['textNodes'],
+955400	            m['fixedOverlayShare'], len(m['console_errors'])))
+955642	    # Kuiper intelligence modes (K3): identity, VEDIC words, element and Faraday pulse need identity/, periodic/ and
+955643	    # laws/ from this same build, so they are added to kuiper/ here, after those extras ran.
+955644	    {'slug': 'kuiper-overlays', 'title': 'Kuiper overlay modes from identity, periodic and laws (repokuiper/kuiper_overlays.py)',
+955645	     'when': 'pre', 'files': ['repokuiper/kuiper_overlays.py'], 'args': {'--graph': '{graph}', '--site': '{site}', '--src': '?{src}'}},
+955649	    {'slug': 'pilot', 'title': 'Drone View: fly over the places the code names', 'href': 'pilot/index.html',
+956156	moves another one (one exception: in the rare case of a 32-bit ordinal collision between siblings, break_ties()
+956157	gives the later one, by full hash, the next 32-bit window of its own hash). A position is stable for a given
+956158	simulation time t (orbits turn with t); a rename is a new path, so a renamed file gets a new ordinal and a new place. layout() below is the reference implementation; repokuiper.js computes the same
+956177	# Plugin modules (contract /tmp/vk/kuiper4/CONTRACT.md, window.KUIPER in repokuiper.js): each repokuiper-<name>.js
+956178	# (+ .css) that exists beside this file is tagged on every page in this order and copied to <out>; an optional
+956179	# kuiper_<name>.py with build(ctx) -> {filename: obj} writes that module's small data JSON from the same build cut.
+956180	MODULES = ("nav", "overlays", "galaxy")
+956195	def ordinal_window(path: str, w: int) -> int:
+956196	    """32-bit window w of sha256(path); window 0 is the ordinal."""
+956197	    h = hashlib.sha256(path.encode("utf-8")).hexdigest()
+956198	    return int(h[8 * w:8 * w + 8], 16)
+956199	def break_ties(rows, paths, parent_ix=1, key_ix=2):
+956200	    """32-bit ordinals can collide (about 0.07% for 2,439 paths); two siblings with the same k would sit on the same
+956201	    spot. Within one parent, colliders are ordered by their full sha256; the first keeps k, each later one takes the
+956202	    next 32-bit window of its own hash that no sibling uses. Deterministic, and nothing else moves. Returns the count."""
+956203	    seen, groups = {}, {}
+956205	        groups.setdefault((r[parent_ix], r[key_ix]), []).append(i)
+956206	        seen.setdefault(r[parent_ix], set()).add(r[key_ix])
+956208	    for (parent, _k), ix in sorted(groups.items(), key=lambda kv: (str(kv[0][0]), kv[0][1])):
+956209	        if len(ix) < 2:
+956210	        ix.sort(key=lambda i: hashlib.sha256(paths[i].encode("utf-8")).hexdigest())
+956211	        for i in ix[1:]:
+956212	            w = 1
+956213	            while ordinal_window(paths[i], w) in seen[parent] and w < 7:
+956214	                w += 1
+956215	            rows[i][key_ix] = ordinal_window(paths[i], w)
+956216	            seen[parent].add(rows[i][key_ix])
+956286	    break_ties(folders, [""] + [p + "/" for p in dirs])
+956287	    break_ties(out_files, [f["path"] for f in files])
+956334	    break_ties(files, [f[0] for f in files])
+956349	<link rel="stylesheet" href="repokuiper.css">{mod_css}
+956359	<script src="repokuiper.js"></script>{mod_js}
+956385	def modules():
+956386	    return [m for m in MODULES if os.path.isfile(os.path.join(HERE, f"repokuiper-{m}.js"))]
+956387	def module_tags():
+956388	    css = "".join(f'\n<link rel="stylesheet" href="repokuiper-{m}.css">' for m in modules()
+956389	                  if os.path.isfile(os.path.join(HERE, f"repokuiper-{m}.css")))
+956390	    js = "".join(f'\n<script src="repokuiper-{m}.js"></script>' for m in modules())
+956391	    return css, js
+956392	_SAFE_NAME = re.compile(r"^[A-Za-z0-9_.-]+\.json$")
+956393	def run_hooks(g, per_repo, idx, out, src=""):
+956394	    """Call each kuiper_<name>.py build(ctx); a failing hook is reported and its data left out (the mode hides).
+956395	    A module may also define cluster_index(idx, result) to regroup the index universe (K4: one folder per repo
+956396	    community); it runs before index.html/index.json are written and a failure leaves the index flat."""
+956399	    for m in MODULES:
+956400	        path = os.path.join(HERE, f"kuiper_{m}.py")
+956401	        if not os.path.isfile(path):
+956402	            spec = importlib.util.spec_from_file_location(f"kuiper_{m}", path)
+956405	            res = mod.build({"graph": g, "per_repo": per_repo, "index": idx, "slug": slug, "out": out,
+956406	                             "extras_dir": os.path.dirname(HERE), "src": src}) or {}
+956407	            for fname, obj in sorted(res.items()):
+956408	                if not _SAFE_NAME.match(fname) or fname in ("index.json",) or any(fname == slug(r) + ".json" for r in per_repo):
+956409	                    raise ValueError(f"refusing output name {fname!r}")
+956410	                with open(os.path.join(out, fname), "w", encoding="utf-8") as fh:
+956411	                    json.dump(obj, fh, separators=(",", ":"), ensure_ascii=False, sort_keys=True)
+956412	                written[fname] = m
+956413	            if hasattr(mod, "cluster_index") and "index.galaxy.json" in res:
+956414	                trial = json.loads(json.dumps(idx))
+956415	                mod.cluster_index(trial, res["index.galaxy.json"])
+956416	                assert len(trial["files"]) == len(idx["files"])
+956417	                assert all(trial["folders"][i][1] < i for i in range(1, len(trial["folders"])))
+956418	                idx.clear()
+956419	                idx.update(trial)
+956420	        except Exception as e:  # noqa: BLE001 - a module's data is optional by contract
+956421	            print(f"repokuiper: warning: module {m} data hook failed ({type(e).__name__}: {e}); its mode stays hidden",
+956441	    mod_css, mod_js = module_tags()
+956442	    page = PAGE.format(mod_css=mod_css, mod_js=mod_js, title=html.escape(title), desc=html.escape(desc), json=name + ".json",
+956477	    run_hooks(g, per_repo, idx, out, src)
+956479	    assets = ["repokuiper.js", "repokuiper.css"]
+956480	    for m in modules():
+956481	        assets += [a for a in (f"repokuiper-{m}.js", f"repokuiper-{m}.css") if os.path.isfile(os.path.join(HERE, a))]
+956482	    for asset in assets:
+956506	"""kuiper_galaxy: the estate galaxy for kuiper/index.html (K4 build hook, contract v1 section 2).
+956507	    build(ctx) -> {"index.galaxy.json": {...}}
+956508	Everything comes from the build cut in ctx (the explore-build-graph-v1 dict and the per-repo data build.py made):
+956509	no network, no other source, no code text (photon rule), no stored positions (placement law).
+956510	  communities  repositories that link to each other, found by greedy modularity (Clauset-Newman-Moore) on the
+956511	               count of resolved cross-repository edges; ties broken by name, so the same cut gives the same groups.
+956512	               A group is named after its hub (the member with the most cross-repository edges). Repositories with
+956513	               no cross-repository edge share one group, "standalone".
+956514	  arcs         one per linked pair of repositories: [a, b, edges a->b, edges b->a, commonest kind, example key]
+956515	               where the example key names one real edge as "<repo>/<path> -> <repo>/<path>".
+956516	  tour         5-8 stops, each a plain sentence plus the key that backs it (Kuiper's first law).
+956517	cluster_index(index, galaxy) is for build.py (K1): it turns the communities into the index page's folders, so the
+956518	core engine places each group by the ordinal of its name and each repository by the ordinal of its own name inside
+956519	it, with the same law as every other Kuiper. Without it the index stays one flat disc and the galaxy still works.
+956520	SCHEMA = "repokuiper-galaxy-v1"
+956521	RULES = ("galaxy-communities-v1: greedy modularity (Clauset-Newman-Moore) on resolved cross-repository edge counts "
+956522	         "(all edge kinds, both directions summed), merge while modularity rises, ties by name; hub = member with the "
+956523	         "most cross-repository edges; repositories with none share the group 'standalone'")
+956524	STANDALONE = "standalone"
+956525	def ordinal(s: str) -> int:
+956526	    return int(hashlib.sha256(s.encode("utf-8")).hexdigest()[:8], 16)
+956527	def _pair_weights(graph, repos):
+956528	    """{(a, b): n} undirected, a < b, plus directed counts, kinds and one example edge per direction."""
+956529	    by_id = {f["id"]: f for f in graph.get("files", [])}
+956530	    und, dirc, kinds, ex = Counter(), Counter(), defaultdict(Counter), {}
+956531	    for e in graph.get("edges", []):
+956532	        fa, fb = by_id.get(e[0]), by_id.get(e[1])
+956533	        if not fa or not fb:
+956534	        ra, rb = fa["repo"], fb["repo"]
+956535	        if ra == rb or ra not in repos or rb not in repos:
+956536	        p = (ra, rb) if ra < rb else (rb, ra)
+956537	        und[p] += 1
+956538	        dirc[(ra, rb)] += 1
+956539	        kinds[p][e[2]] += 1
+956540	        k = (ra, rb)
+956541	        cand = (fa["path"], fb["path"])
+956542	        if k not in ex or cand < ex[k]:          # smallest path pair: stable across runs
+956543	            ex[k] = cand
+956544	    return und, dirc, kinds, ex
+956545	def communities(und, repos):
+956546	    """Greedy modularity merge. Returns [[label, hub, [members sorted]], ...] largest first, standalone last."""
+956547	    deg = Counter()
+956548	    for (a, b), n in und.items():
+956549	        deg[a] += n
+956550	        deg[b] += n
+956551	    linked = sorted(r for r in repos if deg[r])
+956552	    m = float(sum(und.values()))
+956553	    com = {r: r for r in linked}
+956554	    members = {r: {r} for r in linked}
+956555	    while m > 0:
+956556	        tot = {c: sum(deg[x] for x in ms) for c, ms in members.items()}
+956557	        between = Counter()
+956558	        for (a, b), n in und.items():
+956559	            ca, cb = com[a], com[b]
+956560	            if ca != cb:
+956561	                between[(ca, cb) if ca < cb else (cb, ca)] += n
+956562	        for (c1, c2) in sorted(between):
+956563	            dq = between[(c1, c2)] / m - tot[c1] * tot[c2] / (2 * m * m)
+956564	            if dq > 1e-12 and (best is None or dq > best[0] + 1e-12):
+956565	                best = (dq, c1, c2)
+956566	        if best is None:
+956568	        _, c1, c2 = best
+956569	        for x in members[c2]:
+956570	            com[x] = c1
+956571	        members[c1] |= members.pop(c2)
+956573	    for ms in members.values():
+956574	        hub = sorted(ms, key=lambda r: (-deg[r], r))[0]
+956575	        groups.append([hub, hub, sorted(ms)])
+956576	    groups.sort(key=lambda g: (-len(g[2]), g[1]))
+956577	    alone = sorted(r for r in repos if not deg[r])
+956578	    if alone:
+956579	        groups.append([STANDALONE, "", alone])
+956580	    return groups, deg
+956581	def _commit(graph, repo):
+956582	    for r in graph.get("repos", []):
+956583	        if r["repo"] == repo:
+956584	            return r.get("commit", "")
+956586	def tour(graph, per_repo, groups, arcs, deg):
+956587	    """5-8 stops. Each: {kind, target, text, key}. Targets are names/paths, never indices or positions."""
+956588	    cut = graph.get("cut", "")
+956589	    nfiles = sum(d["counts"]["files"] for d in per_repo.values())
+956590	    nlines = sum(d["counts"]["lines"] for d in per_repo.values())
+956591	    nreach = sum(d["counts"]["reachable"] for d in per_repo.values())
+956592	    stops = [{
+956593	        "kind": "galaxy", "target": "", "title": "The whole estate",
+956594	        "text": f"Each star here is one public repository: {len(per_repo)} of them, {nfiles:,} files and "
+956595	                f"{nlines:,} lines. A star's place comes from the sha256 of its name, so it never moves when others change.",
+956596	        "key": f"build cut {cut}; k = sha256(repository name)[:32 bits]"}]
+956597	    linked = [g for g in groups if g[0] != STANDALONE]
+956598	    if linked:
+956599	        g = max(linked, key=lambda g: (sum(per_repo[r]["counts"]["files"] for r in g[2]), g[1]))
+956600	        inside = sum(a[2] + a[3] for a in arcs if a[0] in g[2] and a[1] in g[2])
+956601	        stops.append({
+956602	            "kind": "cluster", "target": g[0], "title": "Repositories that link gather together",
+956603	            "text": f"Repositories that link to each other sit in one group. The {g[0]} group holds {len(g[2])} "
+956604	                    f"repositories joined by {inside:,} links between them.",
+956605	            "key": f"{g[1]}@{_commit(graph, g[1])[:12]} is the hub; {RULES.split(':')[0]}"})
+956606	    big = max(per_repo, key=lambda r: (per_repo[r]["counts"]["files"], r))
+956607	    c = per_repo[big]["counts"]
+956608	    stops.append({
+956609	        "kind": "repo", "target": big, "title": f"{big}, the largest",
+956610	        "text": f"{big} is the largest repository: {c['files']:,} files and {c['lines']:,} lines, "
+956611	                f"{c['reachable']:,} of them reachable from {c['entries']:,} entry points.",
+956612	        "key": f"{big}@{per_repo[big]['commit'][:12]}"})
+956613	    if arcs:
+956614	        a = max(arcs, key=lambda a: (a[2] + a[3], a[0], a[1]))
+956615	        src, dst, n = (a[0], a[1], a[2]) if a[2] >= a[3] else (a[1], a[0], a[3])
+956616	        exk = a[5] if a[2] >= a[3] else a[6]
+956617	            "kind": "arc", "target": [src, dst], "title": "The brightest arc",
+956618	            "text": f"Faint arcs join repositories whose files point at each other. The brightest runs from {src} "
+956619	                    f"to {dst}: {n:,} links, mostly of the kind '{a[4]}'.",
+956620	            "key": f"{src}@{per_repo[src]['commit'][:7]} {exk.split(' -> ')[0].split('/', 1)[1]} -> "
+956621	                   f"{dst}@{per_repo[dst]['commit'][:7]} {exk.split(' -> ')[1].split('/', 1)[1]}"})
+956622	    # a file deep inside the largest repository: the one reached from the most entry points
+956623	    d = per_repo[big]
+956624	    paths = _folder_paths(d["folders"])
+956625	    best = max(range(len(d["files"])), key=lambda i: (d["files"][i][10] or 0, -i)) if d["files"] else None
+956626	    if best is not None:
+956627	        f = d["files"][best]
+956628	        p = (paths[f[1]] + "/" if paths[f[1]] else "") + f[0]
+956629	            "kind": "file", "target": [big, p], "title": "Inside a repository",
+956630	            "text": f"Zoom into a star and it opens into folders and files. {f[0]} is reached from {f[10]:,} entry "
+956631	                    f"points, more than any other file in {big}.",
+956632	            "key": f"{big}@{d['commit'][:12]} {p}:1-{f[3]}" + (f" blob {f[9]}" if f[9] else "")})
+956633	    if nfiles - nreach:
+956634	        # the repository with most unreached files, other than the largest (already a stop) when there is a choice
+956635	        pool = [r for r in per_repo if r != big and per_repo[r]["counts"]["files"] > per_repo[r]["counts"]["reachable"]]
+956636	        dim = max(pool or [big], key=lambda r: (per_repo[r]["counts"]["files"] - per_repo[r]["counts"]["reachable"], r))
+956637	        u = per_repo[dim]["counts"]["files"] - per_repo[dim]["counts"]["reachable"]
+956638	            "kind": "repo", "target": dim, "title": "Dim stars",
+956639	            "text": f"Dim bodies are files that no entry point reaches: {nfiles - nreach:,} of {nfiles:,} in the estate. "
+956640	                    f"{dim} holds {u:,} of them.",
+956641	            "key": f"reachable flag in build_graph.json, cut {cut}; {dim}@{per_repo[dim]['commit'][:12]}"})
+956642	    # stop 7 (a real place) is added in the browser from Drone View's own places.json when it loads
+956643	        "kind": "end", "target": "", "title": "Your turn",
+956644	        "text": "Tap any star for its card, pinch or scroll to zoom, drag to pan, back to pull out. "
+956645	                "Keys: w tour, g arcs, f find, r random star, e edges, l names, h home.",
+956646	        "key": "every card shows its key: repository@commit, path, blob and ordinal"})
+956647	    return stops[:8]
+956648	def _folder_paths(folders):
+956649	def galaxy(graph, per_repo):
+956651	    und, dirc, kinds, ex = _pair_weights(graph, repos)
+956652	    groups, deg = communities(und, repos)
+956653	    arcs = []
+956654	    for (a, b) in sorted(und):
+956655	        kind = sorted(kinds[(a, b)].items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+956656	        exa = ex.get((a, b))
+956657	        exb = ex.get((b, a))
+956658	        arcs.append([a, b, dirc[(a, b)], dirc[(b, a)], kind,
+956659	                     f"{a}/{exa[0]} -> {b}/{exa[1]}" if exa else "", f"{b}/{exb[0]} -> {a}/{exb[1]}" if exb else ""])
+956660	        "schema": SCHEMA, "cut": graph.get("cut", ""), "rules": RULES,
+956661	        "fields": {"communities": ["label", "hub", "members"],
+956662	                   "arcs": ["a", "b", "edges a->b", "edges b->a", "commonest kind", "example a->b", "example b->a"]},
+956663	        "communities": groups, "degree": {r: deg[r] for r in sorted(repos) if deg[r]},
+956664	        "arcs": arcs, "tour": tour(graph, per_repo, groups, arcs, deg),
+956665	def cluster_index(index, gal):
+956666	    """For build.py: make each community a folder of the index universe (key = ordinal('group:' + label)) and put
+956667	    each repository in its group. Positions stay computed from ordinals in the browser; nothing is stored."""
+956669	    for label, _hub, members in gal["communities"]:
+956670	        folders.append([label, 0, ordinal("group:" + label)])
+956671	        for r in members:
+956672	            where[r] = len(folders) - 1
+956673	    for f in index["files"]:
+956674	        f[1] = where.get(f[0], 0)
+956675	    index["folders"] = folders
+956676	    index["band"] = [0.08, 0.86]
+956677	    index["law"] = ("k = sha256(name)[:32 bits]; u = k/2^32; theta = frac(k*0.6180339887498949)*2pi; group k from "
+956678	                    "'group:'+label, d = R0*(0.44+0.40*sqrt(u)), R = 0.24*R0; repository d = R*(0.08+0.86*sqrt(u)); R0 = 1000")
+956680	def build(ctx):
+956681	    gal = galaxy(ctx["graph"], ctx["per_repo"])
+956682	    return {"index.galaxy.json": gal}
+956683	"""kuiper_overlays: intelligence overlays for every repository Kuiper (K3, ALBEDO-47).
+956684	Build hook of the Kuiper-4 plugin contract: build(ctx) -> {filename: JSON object}. For each repository it writes
+956685	<slug>.overlays.json (a manifest: titles, legends, keys) and, per mode, <slug>.ov-<mode>.json, fetched only when
+956686	that mode is chosen; index.overlays.json (inline) serves the estate page. Every mode is a small per-body column (index =
+956687	position of the body in <slug>.json's files list) plus its own legend and the key of its source:
+956688	    community  lab communities (lab/communities.json, matched through lab/keys.json)
+956689	    drift      near-copy families and links (lab/drift.json; CANDIDATE)
+956690	    clarity    unique / copy / via / unreached (clarity/clarity.json)
+956691	    identity   unique / family-shared / near-copy-of verdicts (identity/identity-files.json)
+956692	    words      VEDIC words of the file's function clusters (identity-files.json 'vedic' candidates), with the
+956693	               GG2050-VEDIC id from vedic-@<graph commit>:data/dictionary.json where one exists (needs --src clones)
+956694	    element    periodic element of the code (periodic/periodic.json)
+956695	    importance size by lab importance (lab/importance.json)
+956696	    faraday    the measured Faraday rate (laws/laws.json law FA, only when it HOLDS)
+956697	Kuiper's first law: a mode is emitted only when its source lines up with the graph (same cut, or lab keys that name
+956698	repo@commit:path); otherwise it is left out and the page hides it. Photon rule: ids, short labels, numbers; never
+956699	code text. Positions are never stored. Readers are reused from tools/explore/visualise.py where they exist.
+956700	Standalone (to refresh after later extras have run):  python3 kuiper_overlays.py --graph G --site S [--out S/kuiper]
+956701	SCHEMA = 'repokuiper-overlays-v1'
+956702	MAX_WORDS = 3
+956703	DIM = '#2f343d'
+956704	OTHER = '#4c5a65'  # every category past the site palette
+956706	VERDICTS = [['unique', 'Unique', '#00ffff'], ['family-shared', 'Shares function families', '#66ccff'],
+956707	            ['near-copy-of', 'Near copy of another file', '#ffae00']]
+956708	WORD_COLOURS = ['#4c5a65', '#66ccff', '#00ffff', '#ffffff']  # 0 words .. 3 words
+956709	def _vis(extras_dir):
+956710	    """tools/explore/visualise.py, for its tested readers (lab, clarity, periodic, laws). None if unavailable."""
+956711	    for d in (extras_dir, os.path.dirname(HERE)):
+956712	        if d and os.path.isfile(os.path.join(d, 'visualise.py')):
+956713	            if d not in sys.path:
+956714	                import visualise  # noqa: E402
+956715	                return visualise
+956716	            except Exception as e:  # a broken sibling must not break the Kuiper build
+956717	                print('kuiper_overlays: visualise.py not importable (%s)' % e, file=sys.stderr)
+956719	def _load(p):
+956720	        with open(p, encoding='utf-8') as fh:
+956721	            return json.load(fh)
+956723	def _exists(p):
+956724	    return bool(p) and os.path.exists(p)
+956725	def _key(site, rel, cut):
+956726	    return {'source': rel, 'cut': cut or ''}
+956727	class Join:
+956728	    """graph file id -> (repo, body index in <slug>.json). Bodies are sorted by path, as build.py writes them."""
+956729	    def __init__(self, g, per_repo):
+956730	        by = defaultdict(list)
+956731	        for gid, f in enumerate(g['files']):
+956732	            if f.get('repo') in per_repo:
+956733	                by[f['repo']].append((f['path'], gid))
+956734	        self.map = {}
+956735	        self.n = {}
+956736	        for repo, lst in by.items():
+956737	            lst.sort()
+956738	            names = [b[0] for b in per_repo[repo]['files']]
+956739	            if len(lst) != len(names) or any(p.rpartition('/')[2] != n for (p, _), n in zip(lst, names)):
+956740	                print('kuiper_overlays: %s bodies do not line up with the graph; skipped' % repo, file=sys.stderr)
+956741	            self.n[repo] = len(lst)
+956742	            for i, (_, gid) in enumerate(lst):
+956743	                self.map[gid] = (repo, i)
+956744	    def column(self, col, default=-1):
+956745	        """Graph-indexed column -> {repo: [value per body]}."""
+956746	        out = {r: [default] * n for r, n in self.n.items()}
+956747	        for gid, v in enumerate(col):
+956748	            hit = self.map.get(gid)
+956750	                out[hit[0]][hit[1]] = v
+956751	def _cats_local(col_by_repo, cats, palette, pattern):
+956752	    """Per repo: renumber categories to those present, largest first; the largest get the site palette."""
+956754	    for repo, col in col_by_repo.items():
+956755	        cnt = Counter(v for v in col if v >= 0)
+956756	        if not cnt:
+956757	        order = [c for c, _ in sorted(cnt.items(), key=lambda kv: (-kv[1], kv[0]))]
+956758	        ix = {c: k for k, c in enumerate(order)}
+956759	        leg = []
+956760	        for k, c in enumerate(order):
+956761	            colour = palette[k] if k < len(palette) else OTHER  # few colours: fewer canvas batches, readable legend
+956762	            leg.append([cats[c][0], colour, cnt[c]])
+956763	        res[repo] = (leg, [ix.get(v, -1) for v in col], order)
+956765	def mode_community(vis, lab, g, J, pal):
+956766	    ov = vis.read_lab(lab, g).get('community') if vis else None
+956767	    if not ov:
+956769	    hub_of = {k: c[2] for k, c in enumerate(ov['cats'])}
+956770	    for repo, (leg, v, order) in _cats_local(J.column(ov['v']), ov['cats'], pal,
+956771	                                             lambda c: vis.pattern_colour('community:%d' % c)).items():
+956772	            hit = J.map.get(hub_of.get(c, -1))
+956773	            leg[k].append(hit[1] if hit and hit[0] == repo else -1)  # hub body inside this repository, else -1
+956774	        out[repo] = {'title': 'Lab communities', 'state': 'measurement', 'legend': leg, 'v': v,
+956775	                     'key': _key(None, 'lab/communities.json', ov.get('cut')), 'rules': ov.get('rules', '')[:160]}
+956776	def mode_drift(vis, lab, g, J, pal):
+956777	    ov = vis.read_lab(lab, g).get('drift') if vis else None
+956778	    fam = J.column(ov['fam'])
+956779	    links, outside = defaultdict(list), defaultdict(Counter)
+956780	    e = ov['e']
+956781	    for k in range(0, len(e) - 2, 3):
+956782	        a, b, s = J.map.get(e[k]), J.map.get(e[k + 1]), e[k + 2]
+956783	        if a and b and a[0] == b[0]:
+956784	            links[a[0]].append([a[1], b[1], int(s)])
+956785	            for x, y in ((a, b), (b, a)):
+956786	                if x and y:
+956787	                    outside[x[0]][(x[1], y[0])] += 1
+956788	    safe = defaultdict(list)
+956789	    for gid in ov.get('safe') or []:
+956790	        hit = J.map.get(gid)
+956791	            safe[hit[0]].append(hit[1])
+956792	    cats = defaultdict(lambda: ['family'])
+956793	    for repo, (leg, v, order) in _cats_local(fam, cats, pal, lambda c: vis.pattern_colour('family:%d' % c)).items():
+956794	            leg[k][0] = 'family %d' % c
+956795	        xs = sorted([i, r, n] for (i, r), n in outside[repo].items())
+956796	        out[repo] = {'title': 'Near-copy drift', 'state': 'CANDIDATE', 'legend': leg, 'v': v,
+956797	                     'links': sorted(links[repo]), 'outside': xs, 'safe': sorted(safe[repo]),
+956798	                     'key': _key(None, 'lab/drift.json', ov.get('cut')), 'rules': ov.get('rules', '')[:160]}
+956799	def mode_clarity(vis, p, g, J):
+956800	    ov = vis.read_clarity(p, g) if vis and _exists(p) else None
+956801	    for repo, v in J.column(ov['v']).items():
+956802	        cnt = Counter(x for x in v if x >= 0)
+956803	        leg = [[c[0], c[1], cnt.get(k, 0)] for k, c in enumerate(ov['cats'])]
+956804	        out[repo] = {'title': 'Clarity', 'state': 'measurement', 'legend': leg, 'v': v,
+956805	                     'key': _key(None, 'clarity/clarity.json', ov.get('cut'))}
+956806	def mode_periodic(vis, p, g, J):
+956807	    ov = vis.read_periodic(p, g) if vis and _exists(p) else None
+956808	    per_ix = {c[2]: k for k, c in enumerate(ov['cats'])}
+956809	    for repo, col in J.column(ov['v']).items():
+956810	        used = sorted({x for x in col if x >= 0})
+956811	        if not used:
+956812	        ix = {e: k for k, e in enumerate(used)}
+956813	        els = [[x[0], x[1], str(x[2])[:40], x[3], x[4]] for x in (ov['els'][e] for e in used)]  # sym,num,title,period,status
+956814	        v = [ix.get(x, -1) for x in col]
+956815	        cnt = Counter(ov['els'][x][3] for x in col if x >= 0)
+956816	        leg = [[c[0], c[1], cnt.get(c[2], 0)] for c in ov['cats'] if cnt.get(c[2])]
+956817	        lix = {c[0]: k for k, c in enumerate(leg)}
+956818	        pc = [lix[ov['cats'][per_ix[e[3]]][0]] for e in els]  # element -> legend row (its period)
+956819	        out[repo] = {'title': 'Periodic element', 'state': 'measurement; CANDIDATE where marked', 'legend': leg,
+956820	                     'v': v, 'els': els, 'el_row': pc, 'key': _key(None, 'periodic/periodic.json', ov.get('cut'))}
+956821	def mode_importance(vis, lab, g, J):
+956822	    d = _load(os.path.join(lab, 'importance.json'))
+956823	    if not d or not vis:
+956824	    keys = (_load(os.path.join(lab, 'keys.json')) or {}).get('k')
+956825	    al = vis.aligner(g, d.get('cut'), int(d.get('n') or 0) or None, keys)
+956826	    cols = d.get('cols') or {}
+956827	    pr, bt = cols.get('pr') or [], cols.get('bt') or []
+956828	    if al is None or not pr:
+956829	    col = [-1] * len(g['files'])
+956830	    for i in range(len(pr)):
+956833	            col[j] = max(int(pr[i] or 0), int(bt[i] or 0) if i < len(bt) else 0)
+956834	    for repo, v in J.column(col).items():
+956835	        if max(v) <= 0:
+956836	        out[repo] = {'title': 'Importance (size)', 'state': 'measurement', 'size': True,
+956837	                     'legend': [['least important', '#2f343d', 0], ['most important', '#00ffff', 1000]], 'v': v,
+956838	                     'key': _key(None, 'lab/importance.json', d.get('cut')), 'rules': (d.get('scale') or '')[:120]}
+956839	def mode_identity(p, g, J, src=None):
+956840	    d = _load(p) if _exists(p) else None
+956841	    if not d or (d.get('graph') or {}).get('cut') != g.get('cut'):
+956843	            print('kuiper_overlays: identity is from another cut; identity and words left out', file=sys.stderr)
+956844	        return {}, {}
+956845	    vix = {v[0]: k for k, v in enumerate(VERDICTS)}
+956846	    vids, vkey = vedic_ids(g, src)
+956847	    ident, words = {}, {}
+956848	    cols = {r: {'v': [-1] * n, 'sim': [0] * n, 'of': {}, 'w': [[] for _ in range(n)]} for r, n in J.n.items()}
+956849	    for sid, f in (d.get('files') or {}).items():
+956850	        hit = J.map.get(int(sid))
+956852	        c = cols[hit[0]]
+956853	        ver = f.get('verdict') or {}
+956854	        c['v'][hit[1]] = vix.get(ver.get('verdict'), -1)
+956855	        if ver.get('similarity'):
+956856	            c['sim'][hit[1]] = int(round(100 * float(ver['similarity'])))
+956857	        of = J.map.get(ver.get('of_file')) if isinstance(ver.get('of_file'), int) else None
+956858	        if of:
+956859	            c['of'][hit[1]] = [of[0] if of[0] != hit[0] else '', of[1]]
+956860	        cand = sorted((f.get('vedic') or {}).get('candidates') or [], key=lambda x: -float(x.get('score') or 0))
+956862	        for x in cand:
+956863	            w = str(x.get('word') or '').strip().upper()[:32]
+956864	            if w and w not in seen:
+956865	                seen.append(w)
+956866	            if len(seen) >= MAX_WORDS:
+956867	        c['w'][hit[1]] = seen
+956868	    key = {'source': 'identity/identity-files.json', 'cut': g.get('cut', ''),
+956869	           'graph_sha256': (d.get('graph') or {}).get('sha256', '')}
+956870	    for repo, c in cols.items():
+956871	        cnt = Counter(x for x in c['v'] if x >= 0)
+956873	            ident[repo] = {'title': 'Identity', 'state': 'measurement',
+956874	                           'legend': [[t, col, cnt.get(k, 0)] for k, (_, t, col) in enumerate(VERDICTS)],
+956875	                           'v': c['v'], 'sim': c['sim'], 'of': sorted([i] + o for i, o in c['of'].items()), 'key': key}
+956876	        dic, fw = [], []
+956877	        dix = {}
+956878	        for ws in c['w']:
+956879	            row = []
+956880	            for w in ws:
+956881	                if w not in dix:
+956882	                    dix[w] = len(dic)
+956883	                    dic.append([w, vids.get(w, '')])  # VEDIC word and its GG2050-VEDIC id where the dictionary has one
+956884	                row.append(dix[w])
+956885	            fw.append(row)
+956886	        if dic:
+956887	            n = Counter(len(r) for r in fw)
+956888	            words[repo] = {'title': 'VEDIC words', 'state': 'CANDIDATE: VEDIC words for this file\'s function clusters',
+956889	                           'legend': [['%d word%s' % (k, '' if k == 1 else 's'), WORD_COLOURS[k], n.get(k, 0)]
+956890	                                      for k in range(MAX_WORDS + 1)],
+956891	                           'v': [len(r) for r in fw], 'dict': dic, 'fw': fw, 'key': key}
+956892	            if vkey:
+956893	                words[repo]['ids_key'] = vkey
+956894	    return ident, words
+956895	VEDIC_REPO = 'vedic-'
+956896	VEDIC_DICT = 'data/dictionary.json'
+956897	def vedic_ids(g, src):
+956898	    """VEDIC dictionary word -> GG2050-VEDIC id, read from the vedic- clone AT THE GRAPH'S COMMIT (same cut,
+956899	    read-only `git show`). Returns ({}, None) when there is no clone or no dictionary at that commit."""
+956900	    meta = next((r for r in g.get('repos') or [] if r.get('repo') == VEDIC_REPO), None)
+956901	    path = os.path.join(src or '', VEDIC_REPO)
+956902	    if not meta or not src or not os.path.isdir(path):
+956904	        raw = subprocess.run(['git', '-C', path, 'show', '%s:%s' % (meta['commit'], VEDIC_DICT)],
+956905	                             capture_output=True, check=True, timeout=60).stdout
+956906	        d = json.loads(raw.decode('utf-8'))
+956907	    except (subprocess.SubprocessError, OSError, ValueError):
+956909	    for e in d.get('entries') or []:
+956910	        w, gid = str(e.get('word') or '').strip().upper(), str(e.get('gg_id') or '')
+956911	        if w and gid.startswith('GG2050-VEDIC-') and w not in ids:
+956912	            ids[w] = gid
+956913	    return ids, {'source': '%s@%s:%s' % (VEDIC_REPO, meta['commit'], VEDIC_DICT), 'cut': g.get('cut', '')}
+956914	def faraday(vis, p, g):
+956915	    if not vis or not _exists(p):
+956916	        fa = vis.read_faraday(p, g)
+956917	    except (OSError, ValueError, KeyError, TypeError):
+956918	    if not fa or fa.get('cut') != g.get('cut'):
+956919	        return None  # same build cut or nothing
+956920	    return {'title': 'Faraday pulse', 'state': 'law HOLDS (analogy, not physics)', 'k': fa['k'], 'n': fa['n'],
+956921	            'p': fa['p'], 'lift': fa.get('lift'), 'law': str(fa.get('law') or '')[:160],
+956922	            'key': {'source': 'laws/laws.json FA', 'cut': fa.get('cut', '')}}
+956923	def index_modes(per_repo_modes, index):
+956924	    """Estate page: one aggregate per repository body (bodies are repositories, in index.json order)."""
+956925	    repos = [b[0] for b in index.get('files') or []]
+956926	    modes = {}
+956927	    def share(mode, good, title, legend_title):
+956930	            m = per_repo_modes.get(r, {}).get(mode)
+956932	                vals.append(-1)
+956933	            n = sum(1 for x in m['v'] if x >= 0)
+956934	            vals.append(int(round(100 * sum(1 for x in m['v'] if x == good) / n)) if n else -1)
+956935	        if any(v >= 0 for v in vals):
+956936	            src = next(per_repo_modes[r][mode]['key'] for r in repos if mode in per_repo_modes.get(r, {}))
+956937	            modes[mode] = {'title': title, 'state': 'measurement', 'pct': True, 'v': vals, 'key': src,
+956938	                           'legend': [[legend_title + ' 0%', '#2f343d', 0], [legend_title + ' 100%', '#00ffff', 100]]}
+956939	    share('identity', 0, 'Identity: share of unique files', 'unique')
+956940	    share('clarity', 0, 'Clarity: share unique and in use', 'core')
+956941	    return modes
+956942	    g, per_repo, out = ctx['graph'], ctx['per_repo'], ctx.get('out') or ''
+956943	    slug = ctx.get('slug') or (lambda r: r.lower())
+956944	    site = ctx.get('site') or os.path.dirname(os.path.abspath(out))
+956945	    vis = _vis(ctx.get('extras_dir'))
+956946	    J = Join(g, per_repo)
+956947	    pal = list(getattr(vis, 'TOPIC_COLOURS', ['#00ffff', '#66ccff', '#ffffff']))
+956948	    lab = os.path.join(site, 'lab')
+956949	    modes = defaultdict(dict)
+956950	    def put(name, res):
+956951	        for repo, m in res.items():
+956952	            modes[repo][name] = m
+956953	    steps = [
+956954	        ('community', lambda: mode_community(vis, lab, g, J, pal) if os.path.isdir(lab) else {}),
+956955	        ('drift', lambda: mode_drift(vis, lab, g, J, pal) if os.path.isdir(lab) else {}),
+956956	        ('clarity', lambda: mode_clarity(vis, os.path.join(site, 'clarity', 'clarity.json'), g, J)),
+956957	        ('element', lambda: mode_periodic(vis, os.path.join(site, 'periodic', 'periodic.json'), g, J)),
+956958	        ('importance', lambda: mode_importance(vis, lab, g, J) if os.path.isdir(lab) else {}),
+956960	    for name, fn in steps:
+956961	            put(name, fn())
+956962	        except Exception as e:  # one bad source hides one mode, never the page
+956963	            print('kuiper_overlays: %s left out (%s: %s)' % (name, type(e).__name__, e), file=sys.stderr)
+956964	        ident, words = mode_identity(os.path.join(site, 'identity', 'identity-files.json'), g, J,
+956965	                                     ctx.get('src') or os.environ.get('EXPLORE_SRC', ''))
+956966	        put('identity', ident)
+956967	        put('words', words)
+956969	        print('kuiper_overlays: identity left out (%s: %s)' % (type(e).__name__, e), file=sys.stderr)
+956970	    fa = faraday(vis, os.path.join(site, 'laws', 'laws.json'), g)
+956972	    for repo in per_repo:
+956973	        man = {}
+956974	        for name, m in sorted(modes.get(repo, {}).items()):
+956975	            fn = '%s.ov-%s.json' % (slug(repo), name)
+956976	            files[fn] = (dict(m, schema=SCHEMA, mode=name, repo=repo, n=len(per_repo[repo]['files'])))
+956977	            man[name] = {k: files[fn][k] for k in ('title', 'state', 'legend', 'key', 'size') if k in files[fn]}
+956978	            man[name]['file'] = 'ov-' + name
+956979	            if len(man[name]['legend']) > 12:  # the manifest stays small; the mode file has every row
+956980	                man[name]['legend'] = man[name]['legend'][:12] + [['%d more' % (len(m['legend']) - 12), DIM, 0]]
+956981	        if fa:
+956982	            man['faraday'] = fa
+956983	        files[slug(repo) + '.overlays.json'] = {'schema': SCHEMA, 'repo': repo, 'cut': g.get('cut', ''),
+956984	                                                'n': len(per_repo[repo]['files']), 'modes': man}
+956985	    idx = ctx.get('index')
+956986	    if idx:
+956987	        files['index.overlays.json'] = ({'schema': SCHEMA, 'repo': '', 'cut': g.get('cut', ''), 'inline': True,
+956988	                                              'n': len(idx.get('files') or []), 'modes': index_modes(modes, idx)})
+956991	    ap.add_argument('--site', required=True, help='explore-code folder holding lab/, clarity/, identity/, periodic/')
+956992	    ap.add_argument('--out', help='kuiper folder (default <site>/kuiper)')
+956993	    ap.add_argument('--src', default=os.environ.get('EXPLORE_SRC', ''), help='folder of clones (for VEDIC ids)')
+956994	    out = a.out or os.path.join(a.site, 'kuiper')
+956995	    g = _load(a.graph)
+956996	        sys.exit('kuiper_overlays: cannot read %s' % a.graph)
+956997	    for meta in g.get('repos') or []:
+956998	        d = _load(os.path.join(out, meta['repo'].lower() + '.json'))
+956999	        if d and d.get('repo') == meta['repo']:
+957000	            per_repo[meta['repo']] = d
+957001	    res = build({'graph': g, 'per_repo': per_repo, 'index': _load(os.path.join(out, 'index.json')), 'out': out,
+957002	                 'site': a.site, 'src': a.src, 'extras_dir': os.path.dirname(HERE), 'slug': lambda r: r.lower()})
+957003	    big = 0
+957004	    for name, obj in res.items():
+957005	        s = json.dumps(obj, separators=(',', ':'), ensure_ascii=False)
+957006	        big = max(big, len(s))
+957007	        with open(os.path.join(out, name), 'w', encoding='utf-8') as fh:
+957008	            fh.write(s)
+957009	    print('kuiper_overlays: wrote %d files to %s; largest %d bytes' % (len(res), out, big))
+957010	// repokuiper-galaxy.js (K4, ACCRETION-52): the estate galaxy on kuiper/index.html, built on window.KUIPER (CONTRACT v1).
+957011	//  * every public repository is one star; groups of repositories that link to each other come from
+957012	//    index.galaxy.json (kuiper_galaxy.py, same build cut) and, when build.py applies cluster_index(), are the
+957013	//    index universe's folders, so the core places them by ordinal like any folder
+957014	//  * cross-repository links drawn as faint arcs (g), brighter for the selected star
+957015	//  * zoom into a star and it opens into its own folders and files: the repository's <slug>.json is fetched once
+957016	//    and drawn inside the star with the same placement law (positions computed from ordinals, never stored)
+957017	//  * a card for every file inside (key, blob, ordinal, uses/used by, links to its section page, its own Kuiper,
+957018	//    GitHub, and to Drone View / See Through where the file names a real place)
+957019	//  * a guided tour (w): 5-8 stops, a plain sentence and the key behind it at each
+957020	// On repository pages it does nothing.
+957023	if (!window.KUIPER) return;
+957024	window.KUIPER.use('galaxy', function galaxy(K) {
+957025	  if (!K.isIndex) return;
+957026	  const D = K.D, A = K.arr, esc = K.esc, fmt = K.fmt, TAU = Math.PI * 2, R0 = 1000;
+957027	  const CI = 0.44, CS = 0.40, CR = 0.24, PHI = 0.6180339887498949;
+957028	  const PLACES_URL = '../pilot/places.json', DRONE = '../pilot/index.html', ST_INDEX = '../seethrough/index.json';
+957029	  const ST_LIVE = 'https://ventusltd.github.io/kuiper-belt/see-through/';
+957030	  const OPEN_PX = 70, PREFETCH_PX = 36, FIT = 0.92;   // a star opens once its radius passes OPEN_PX on screen
+957031	  const NB = D.files.length;
+957032	  const nameIx = new Map(); for (let i = 0; i < NB; i++) nameIx.set(D.files[i][0], i);
+957033	  const slugOf = (i) => String(D.files[i][14] || '').replace(/\.html$/, '');
+957034	  let G = null;                       // index.galaxy.json
+957035	  let pinned = false, tourSel = -1, flightUntil = 0;   // no auto-unpause while one of our flights is under way
+957036	  let showArcs = true, inner = null, pausedByMe = false, tourAt = -1, tourArc = null, active = -1, activeA = 0;
+957037	  const repoData = new Map();         // body index -> prepared interior (or a pending promise)
+957038	  let arcA = null, arcB = null, arcN = null, arcBin = null, arcMeta = [];
+957039	  let places = null, placesP = null;  // {byKey: Map 'repo/path' -> [{t,i,name}], byRepo: Map repo -> {drone: Map, st: Map}}
+957040	  let stops = [];
+957041	  // ------------------------------------------------------------------ data: galaxy file
+957042	  K.loadJSON('galaxy').then((g) => {
+957043	    if (!g || !Array.isArray(g.arcs)) { K.setButtonOn('gx-arcs', false); hideBtn('gx-arcs'); hideBtn('gx-tour'); return; }
+957044	    G = g;
+957045	    const n = g.arcs.length; arcA = new Int16Array(n); arcB = new Int16Array(n); arcN = new Int32Array(n); arcBin = new Uint8Array(n);
+957047	    for (const a of g.arcs) {
+957048	      const ia = nameIx.get(a[0]), ib = nameIx.get(a[1]);
+957049	      if (ia == null || ib == null) continue;
+957050	      arcA[k] = ia; arcB[k] = ib; arcN[k] = a[2] + a[3]; arcBin[k] = arcN[k] >= 100 ? 2 : arcN[k] >= 10 ? 1 : 0;
+957051	      arcMeta[k] = a; k++;
+957052	    arcA = arcA.subarray(0, k); arcB = arcB.subarray(0, k);
+957053	    stops = (g.tour || []).slice();
+957054	    K.redraw();
+957055	    if (/^#gx=tour$/.test(location.hash)) startTour();
+957057	  const groupOf = (name) => { if (!G) return null; for (const c of G.communities) if (c[2].includes(name)) return c; return null; };
+957058	  function hideBtn(id) { const b = document.getElementById('kb-' + id); if (b) b.hidden = true; }
+957059	  // ------------------------------------------------------------------ data: one repository's interior (lazy)
+957060	  function loadRepo(i) {
+957061	    if (repoData.has(i)) { const r = repoData.get(i); return r.then ? r : Promise.resolve(r); }
+957062	    const p = fetch(slugOf(i) + '.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+957063	      .then((d) => { const r = prep(d); repoData.set(i, r); K.redraw(); return r; })
+957064	      .catch(() => { const r = { failed: true }; repoData.set(i, r); return r; });
+957065	    repoData.set(i, p);
+957068	    const nf = d.folders.length, nb = d.files.length, [FI, FS] = d.band || [0.04, 0.34];
+957069	    const r = { d, nf, nb, fpar: new Int32Array(nf), fx: new Float64Array(nf), fy: new Float64Array(nf), fr: new Float64Array(nf),
+957070	      fdep: new Uint8Array(nf), fsub: new Int32Array(nf), fcol: new Int16Array(nf), fstart: new Int32Array(nf + 1), forder: new Int32Array(nb),
+957071	      kstart: new Int32Array(nf + 1), korder: new Int32Array(Math.max(1, nf - 1)),
+957072	      bx: new Float64Array(nb), by: new Float64Array(nb), brw: new Float64Array(nb), bfo: new Int32Array(nb), brole: new Int16Array(nb), breach: new Uint8Array(nb),
+957073	      // per-frame buffers (allocated once per repository, reused every frame)
+957074	      dI: new Int32Array(nb), dX: new Float32Array(nb), dY: new Float32Array(nb), dR: new Float32Array(nb), dn: 0,
+957075	      hF: new Int32Array(nf), hX: new Float32Array(nf), hY: new Float32Array(nf), hR: new Float32Array(nf), hn: 0,
+957076	      stack: new Int32Array(nf + 1), dots: new Float32Array(nf * 4), cols: (d.roles || []).map((x) => x[2] || '#4c5a65'), paths: null, bout: null, bin: null };
+957077	    const key2u = (k) => k / 4294967296, key2th = (k) => ((k * PHI) % 1) * TAU;
+957078	    r.fr[0] = R0;
+957079	    for (let f = 1; f < nf; f++) {   // the law at t = 0, as build.py layout() and repokuiper.js place(0)
+957080	      const [, p, k] = d.folders[f], th = key2th(k), dd = r.fr[p] * (CI + CS * Math.sqrt(key2u(k)));
+957081	      r.fpar[f] = p; r.fdep[f] = Math.min(255, r.fdep[p] + 1); r.fr[f] = r.fr[p] * CR;
+957082	      r.fx[f] = r.fx[p] + dd * Math.cos(th); r.fy[f] = r.fy[p] + dd * Math.sin(th);
+957083	    r.fpar[0] = -1;
+957084	    const nfiles = new Int32Array(nf), nkids = new Int32Array(nf);
+957085	    for (let j = 0; j < nb; j++) {
+957086	      const f = d.files[j], fo = f[1], th = key2th(f[2]), dd = r.fr[fo] * (FI + FS * Math.sqrt(key2u(f[2])));
+957087	      r.bfo[j] = fo; nfiles[fo]++;
+957088	      r.bx[j] = r.fx[fo] + dd * Math.cos(th); r.by[j] = r.fy[fo] + dd * Math.sin(th);
+957089	      r.brw[j] = r.fr[fo] * 0.018 * Math.min(4, Math.max(0.45, Math.sqrt(Math.max(1, f[3])) / 8));
+957090	      r.brole[j] = f[4]; r.breach[j] = f[5] & 1;
+957091	    for (let f = 1; f < nf; f++) nkids[r.fpar[f]]++;
+957092	    for (let f = 0; f < nf; f++) { r.fstart[f + 1] = r.fstart[f] + nfiles[f]; r.kstart[f + 1] = r.kstart[f] + nkids[f]; }
+957093	    const fp = r.fstart.slice(0, nf), kp = r.kstart.slice(0, nf);
+957094	    for (let j = 0; j < nb; j++) r.forder[fp[r.bfo[j]]++] = j;
+957095	    for (let f = 1; f < nf; f++) r.korder[kp[r.fpar[f]]++] = f;
+957096	    const tally = new Map();
+957097	    for (let j = 0; j < nb; j++) for (let f = r.bfo[j]; f >= 0; f = r.fpar[f]) {
+957098	      r.fsub[f]++; const key = f * 64 + (r.brole[j] & 63); tally.set(key, (tally.get(key) || 0) + 1);
+957099	    const best = new Int32Array(nf);
+957100	    for (const [key, n] of tally) { const f = Math.floor(key / 64); if (n > best[f]) { best[f] = n; r.fcol[f] = key % 64; } }
+957102	  const ready = (i) => { const r = repoData.get(i); return r && !r.then && !r.failed ? r : null; };
+957103	  function folderPaths(r) {
+957104	    if (!r.paths) { r.paths = ['']; for (let f = 1; f < r.nf; f++) { const p = r.paths[r.fpar[f]]; r.paths.push(p ? p + '/' + r.d.folders[f][0] : r.d.folders[f][0]); } }
+957105	    return r.paths;
+957106	  const filePath = (r, j) => { const p = folderPaths(r)[r.bfo[j]]; return (p ? p + '/' : '') + r.d.files[j][0]; };
+957107	  // ------------------------------------------------------------------ data: real places (Drone View, See Through)
+957108	  function loadPlaces() {
+957109	    if (placesP) return placesP;
+957110	    const byKey = new Map(), byRepo = new Map();
+957111	    const add = (repo, path, item) => {
+957112	      const k = repo + '/' + path; (byKey.get(k) || byKey.set(k, []).get(k)).push(item);
+957113	      const R = byRepo.get(repo) || byRepo.set(repo, { drone: new Map(), st: new Map() }).get(repo);
+957114	      const m = item.t === 'drone' ? R.drone : R.st, id = item.t === 'drone' ? item.i : item.name;
+957115	      const e = m.get(id) || m.set(id, { name: item.name, i: item.i, n: 0 }).get(id); e.n++;
+957117	    const get = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+957118	    let stBase = ST_LIVE, top = null;
+957119	    placesP = Promise.all([get(PLACES_URL), get(ST_INDEX)]).then(([pl, st]) => {
+957120	      const re = /^([^@\s]+)@\S+ (.+):\d+-\d+(?: \S+)?$/;
+957121	      for (const p of (pl && pl.places) || []) {
+957122	        let n = 0, k0 = '';
+957123	        for (const f of p.files || []) {
+957124	          const m = re.exec(f.key || ''); if (!m || !nameIx.has(m[1])) continue;
+957125	          add(m[1], m[2], { t: 'drone', i: p.i, name: p.name }); n++; if (!k0) k0 = f.key;
+957127	        if (n && (!top || n > top.n)) top = { name: p.name, i: p.i, n, key: k0, lat: p.lat, lon: p.lon };
+957129	      if (st && st.files) {
+957130	        if (st.base) stBase = st.base;
+957131	        for (const id in st.files) {
+957132	          const v = st.files[id], k = String(v.k || ''), s = k.indexOf('/'); if (s < 0 || !nameIx.has(k.slice(0, s))) continue;
+957133	          const seen = new Set();
+957134	          for (const m of v.m || []) if (!seen.has(m[0])) { seen.add(m[0]); add(k.slice(0, s), k.slice(s + 1), { t: 'st', name: m[0] }); }
+957135	      places = { byKey, byRepo, stBase, top };
+957136	      return places;
+957138	    return placesP;
+957139	  const droneHref = (i) => `${DRONE}#place=${i}`;
+957140	  const stHref = (name) => `${(places && places.stBase) || ST_LIVE}#sub=${encodeURIComponent(name)}&view=3d`;
+957141	  function placesHtml(items, label) {
+957142	    if (!items || !items.length) return '';
+957143	    const dr = [], st = [], sd = new Set(), ss = new Set();
+957145	      if (it.t === 'drone' && !sd.has(it.i)) { sd.add(it.i); dr.push(`<a href="${droneHref(it.i)}">${esc(it.name)}</a>`); }
+957146	      if (it.t === 'st' && !ss.has(it.name)) { ss.add(it.name); st.push(`<a href="${esc(stHref(it.name))}" rel="noopener">${esc(it.name)}</a>`); }
+957147	    return `<div class="gx-places"><div class="gx-sub">${label}</div>`
+957148	      + (dr.length ? `<div>Drone View: ${dr.slice(0, 8).join(', ')}${dr.length > 8 ? ` (+${dr.length - 8})` : ''}</div>` : '')
+957149	      + (st.length ? `<div>See Through: ${st.slice(0, 8).join(', ')}${st.length > 8 ? ` (+${st.length - 8})` : ''}</div>` : '') + '</div>';
+957150	  function repoPlacesHtml(name) {
+957151	    const R = places && places.byRepo.get(name); if (!R) return '';
+957153	    for (const e of [...R.drone.values()].sort((a, b) => b.n - a.n)) items.push({ t: 'drone', i: e.i, name: e.name + ' (' + e.n + ')' });
+957154	    for (const e of [...R.st.values()].sort((a, b) => b.n - a.n)) items.push({ t: 'st', name: e.name });
+957155	    return placesHtml(items, 'Real places its files name (number of files):');
+957156	  // ------------------------------------------------------------------ camera helpers (world = index universe)
+957157	  function pauseForInside(on) {
+957158	    if (on && !K.paused) { K.setPaused(true); pausedByMe = true; }
+957159	    else if (!on && pausedByMe && tourAt < 0 && performance.now() > flightUntil) { pausedByMe = false; if (K.paused) K.setPaused(false); }
+957160	  function flyWorld(wx, wy, s, ms) {
+957161	    pinned = true; flightUntil = performance.now() + (ms == null ? 900 : ms + 200);
+957162	    if (!tour.hidden && K.W < 760) wy += (tour.offsetHeight / 2) / s;   // keep the target clear of the tour sheet
+957163	    K.flyTo(0, wx - A.fx[0], wy - A.fy[0], s, ms); K.redraw();
+957164	  const fitS = (worldR, frac) => { const v = K.view(); return Math.min(v.w, v.h) * (frac || 0.46) / Math.max(1e-9, worldR); };
+957165	  const unitW = (i) => A.brw[i] * FIT / R0;               // world units per interior unit
+957166	  function enterRepo(i, f) {
+957167	    pauseForInside(true);
+957168	    return loadRepo(i).then((r) => {
+957169	      if (r.failed) { toast(`${D.files[i][0]}: its Kuiper data did not load`); return null; }
+957170	      goFolder(i, f || 0); return r;
+957171	  function goFolder(i, f) {
+957172	    const r = ready(i); if (!r) return;
+957173	    const u = unitW(i);
+957174	    inner = { i, f };
+957175	    flyWorld(A.bx[i] + r.fx[f] * u, A.by[i] + r.fy[f] * u, fitS(r.fr[f] * u));
+957176	    showPath();
+957177	  function goFile(i, j, noCard) {
+957178	    const u = unitW(i), f = r.bfo[j];
+957179	    const s = fitS(r.fr[f] * u, 0.9), v = K.view();
+957180	    const narrow = K.W < 760, shift = noCard ? 0 : narrow ? (K.H * 0.22) / s : -(Math.min(380, K.W * 0.3) / 2) / s;   // clear of the card
+957181	    flyWorld(A.bx[i] + r.bx[j] * u + (narrow ? 0 : -shift), A.by[i] + r.by[j] * u + (narrow ? shift : 0), s);
+957182	    void v; if (noCard) { gxSel = { i, j }; closeFileCard(true); } else fileCard(i, j); showPath();
+957183	  function leaveRepo() {
+957184	    const i = inner ? inner.i : active; inner = null; showPath();
+957185	    if (i >= 0) flyWorld(A.bx[i], A.by[i], fitS(A.brw[i] * 5));
+957186	    pauseForInside(false);
+957187	  // motion we paused for an open star resumes once no star is open, no tour runs and our flight has landed
+957188	  K.onFrame((now) => { if (pausedByMe && active < 0 && tourAt < 0 && now > flightUntil) pauseForInside(false); });
+957189	  // ------------------------------------------------------------------ overlays
+957190	  K.addOverlay('gx-arcs', { z: 'under', draw(g) {
+957191	    if (!arcA || (!showArcs && K.sel < 0 && !tourArc && tourSel < 0)) return;
+957192	    const fade = 1 - activeA;
+957193	    if (fade <= 0.02) return;
+957194	    const W = K.W, H = K.H, AL = [0.07, 0.14, 0.26], LW = [0.7, 1.1, 1.7];
+957195	    const pass = (bin, hiOnly) => {
+957196	      g.beginPath(); let any = false;
+957197	      for (let k = 0; k < arcA.length; k++) {
+957198	        const a = arcA[k], b = arcB[k];
+957199	        const hs = K.sel >= 0 ? K.sel : tourSel;
+957200	        const hi = (hs >= 0 && (a === hs || b === hs)) || (tourArc && ((a === tourArc[0] && b === tourArc[1]) || (a === tourArc[1] && b === tourArc[0])));
+957201	        if (hiOnly ? !hi : (arcBin[k] !== bin || !showArcs)) continue;
+957202	        const p = K.toScreen(A.bx[a], A.by[a]), q = K.toScreen(A.bx[b], A.by[b]);
+957203	        const mnx = Math.min(p[0], q[0]), mxx = Math.max(p[0], q[0]), mny = Math.min(p[1], q[1]), mxy = Math.max(p[1], q[1]);
+957204	        if (mxx < -40 || mnx > W + 40 || mxy < -40 || mny > H + 40) continue;
+957205	        const cx = (p[0] + q[0]) / 2 - (q[1] - p[1]) * 0.2, cy = (p[1] + q[1]) / 2 + (q[0] - p[0]) * 0.2;
+957206	        g.moveTo(p[0], p[1]); g.quadraticCurveTo(cx, cy, q[0], q[1]); any = true;
+957207	      if (any) g.stroke();
+957208	    g.strokeStyle = '#66ccff';
+957209	    for (let bin = 0; bin < 3; bin++) { g.globalAlpha = AL[bin] * fade; g.lineWidth = LW[bin]; pass(bin, false); }
+957210	    g.globalAlpha = 0.85 * fade; g.lineWidth = 1.6; g.strokeStyle = '#00ffff'; pass(0, true);
+957211	    g.globalAlpha = 1; g.lineWidth = 1;
+957213	  K.addOverlay('gx-ring', { z: 'over', draw(g) {   // the tour's star on phones (no card there)
+957214	    if (tourSel < 0 || active === tourSel) return;
+957215	    const p = K.toScreen(A.bx[tourSel], A.by[tourSel]), r = Math.max(2, A.brw[tourSel] * K.cam.s);
+957216	    g.strokeStyle = '#fff'; g.lineWidth = 1.5; g.beginPath(); g.arc(p[0], p[1], r + 6, 0, TAU); g.stroke();
+957217	  // the star that is open: the biggest on screen past OPEN_PX; its interior is drawn over its disc
+957218	  K.addOverlay('gx-inside', { z: 'over', keep: true, draw(g) {
+957219	    const W = K.W, H = K.H, s = K.cam.s;
+957220	    let best = -1, bestR = 0;
+957221	    for (let i = 0; i < NB; i++) {
+957222	      const rs = A.brw[i] * s; if (rs < PREFETCH_PX) continue;
+957223	      const p = K.toScreen(A.bx[i], A.by[i]);
+957224	      if (p[0] + rs < 0 || p[0] - rs > W || p[1] + rs < 0 || p[1] - rs > H) continue;
+957225	      if (!repoData.has(i)) loadRepo(i);
+957226	      if (rs > bestR) { bestR = rs; best = i; }
+957227	    const was = active;
+957228	    active = bestR >= OPEN_PX ? best : -1;
+957229	    activeA = active < 0 ? 0 : Math.min(1, (bestR - OPEN_PX) / 90);
+957230	    if (active !== was) {
+957231	      if (active >= 0) pauseForInside(true);
+957232	      else if (performance.now() > flightUntil) { if (inner) { inner = null; showPath(); } pauseForInside(false); }
+957233	      if (active >= 0 && (!inner || inner.i !== active) && performance.now() > flightUntil) { inner = { i: active, f: 0 }; showPath(); }
+957234	    if (active < 0) return;
+957235	    const r = ready(active); if (!r) return drawLoading(g, active, bestR);
+957236	    drawInside(g, active, r, activeA);
+957237	  function drawLoading(g, i, rs) {
+957238	    const p = K.toScreen(A.bx[i], A.by[i]);
+957239	    g.globalAlpha = 0.8; g.strokeStyle = '#00ffff'; g.lineWidth = 1.5;
+957240	    const turn = K.reducedMotion ? 0.75 : (performance.now() / 600) % 1;   // reduced motion: a still arc
+957241	    g.beginPath(); g.arc(p[0], p[1], rs + 4, -Math.PI / 2, -Math.PI / 2 + turn * TAU); g.stroke();
+957242	    g.lineWidth = 1; g.globalAlpha = 1;
+957243	    if (!K.reducedMotion) K.redraw();   // keep the spinner turning until the data is in
+957244	  function drawInside(g, i, r, a) {
+957245	    const W = K.W, H = K.H, u = unitW(i);
+957246	    const p0 = K.toScreen(A.bx[i], A.by[i]), px = K.toScreen(A.bx[i] + u, A.by[i]), py = K.toScreen(A.bx[i], A.by[i] + u);
+957247	    const ax = px[0] - p0[0], ay = px[1] - p0[1], bxv = py[0] - p0[0], byv = py[1] - p0[1];   // screen per interior unit
+957248	    const sc = Math.hypot(ax, ay), rs = R0 * sc / FIT, lod = Math.max(gxLod, K.lodPx || 7);
+957250	    const minDim = Math.min(W, H);
+957251	    g.globalAlpha = a; g.fillStyle = '#000'; g.beginPath(); g.arc(p0[0], p0[1], rs + 1, 0, TAU); g.fill();
+957252	    g.strokeStyle = '#2f343d'; g.beginPath(); g.arc(p0[0], p0[1], rs + 1, 0, TAU); g.stroke();
+957253	    // walk the folder tree; a folder smaller than lod on screen is one dot (level of detail)
+957254	    r.dn = 0; r.hn = 0;
+957255	    const st = r.stack; let top = 0; st[top++] = 0;
+957256	    let deep = 0, deepDep = -1;
+957257	    g.beginPath(); g.strokeStyle = '#a6adbb'; g.globalAlpha = 0.18 * a;
+957258	    const dots = r.dots; let dn = 0;
+957259	    while (top > 0) {
+957260	      const f = st[--top];
+957261	      const X = p0[0] + r.fx[f] * ax + r.fy[f] * bxv, Y = p0[1] + r.fx[f] * ay + r.fy[f] * byv, R = r.fr[f] * sc;
+957262	      if (X + R < 0 || X - R > W || Y + R < 0 || Y - R > H) continue;
+957263	      if (f > 0 && R < lod) {
+957264	        if (r.fsub[f]) { dots[dn] = X; dots[dn + 1] = Y; dots[dn + 2] = Math.max(1.2, Math.min(R * 0.5, 1 + Math.sqrt(r.fsub[f]) * 0.6)); dots[dn + 3] = r.fcol[f]; dn += 4; r.hF[r.hn] = f; r.hX[r.hn] = X; r.hY[r.hn] = Y; r.hR[r.hn] = -1; r.hn++; }
+957266	      if (f > 0) { g.moveTo(X + R, Y); g.arc(X, Y, R, 0, TAU); r.hF[r.hn] = f; r.hX[r.hn] = X; r.hY[r.hn] = Y; r.hR[r.hn] = R; r.hn++; }
+957267	      const cx = W / 2, cy = (K.safeTop + H) / 2;
+957268	      if (R > minDim * 0.3 && Math.hypot(X - cx, Y - cy) < R * 0.8 && r.fdep[f] > deepDep) { deep = f; deepDep = r.fdep[f]; }
+957269	      for (let q = r.fstart[f]; q < r.fstart[f + 1]; q++) {
+957270	        const j = r.forder[q], x = p0[0] + r.bx[j] * ax + r.by[j] * bxv, y = p0[1] + r.bx[j] * ay + r.by[j] * byv;
+957271	        const rr = Math.max(0.8, r.brw[j] * sc);
+957272	        if (x < -rr - 40 || x > W + rr + 40 || y < -rr - 40 || y > H + rr + 40) continue;
+957273	        r.dI[r.dn] = j; r.dX[r.dn] = x; r.dY[r.dn] = y; r.dR[r.dn] = rr; r.dn++;
+957274	      for (let q = r.kstart[f]; q < r.kstart[f + 1]; q++) st[top++] = r.korder[q];
+957276	    if (inner && inner.i === i && !pinned && !tweening() && deep !== inner.f) { inner.f = deep; showPath(); }
+957277	    // folder dots, then bodies, batched by role colour and reach
+957278	    for (let c = 0; c < r.cols.length; c++) {
+957279	      g.fillStyle = r.cols[c];
+957280	      g.globalAlpha = 0.75 * a; g.beginPath(); let any = false;
+957281	      for (let k = 0; k < dn; k += 4) if (dots[k + 3] === c) { g.moveTo(dots[k] + dots[k + 2], dots[k + 1]); g.arc(dots[k], dots[k + 1], dots[k + 2], 0, TAU); any = true; }
+957282	      if (any) g.fill();
+957283	      for (let reach = 1; reach >= 0; reach--) {
+957284	        g.globalAlpha = (reach ? 1 : 0.3) * a; g.beginPath(); any = false;
+957285	        for (let k = 0; k < r.dn; k++) {
+957286	          const j = r.dI[k]; if (r.brole[j] !== c || r.breach[j] !== reach) continue;
+957287	          const x = r.dX[k], y = r.dY[k], rr = r.dR[k];
+957288	          if (rr < 1.6) g.rect(x - rr, y - rr, 2 * rr, 2 * rr); else { g.moveTo(x + rr, y); g.arc(x, y, rr, 0, TAU); }
+957289	          any = true;
+957290	        if (any) g.fill();
+957291	    // labels that never overlap: folders (largest first), then files (largest first)
+957292	    g.font = '11px ui-monospace,Menlo,monospace'; g.textAlign = 'left';
+957293	    const placed = [], fits = (b) => !placed.some((p) => b[0] < p[2] && b[2] > p[0] && b[1] < p[3] && b[3] > p[1]);
+957294	    const fl = []; for (let k = 0; k < r.hn; k++) if (r.hR[k] > 34) fl.push(k);
+957295	    fl.sort((x, y) => r.hR[y] - r.hR[x]);
+957297	    g.fillStyle = '#a6adbb';
+957298	    for (const k of fl) {
+957299	      if (n >= 40) break;
+957300	      const t = r.d.folders[r.hF[k]][0], w = g.measureText(t).width, x = r.hX[k] - w / 2, y = Math.max(K.safeTop + 12, r.hY[k] - r.hR[k] - 4);
+957301	      const b = [x - 2, y - 11, x + w + 2, y + 3]; if (!fits(b)) continue;
+957302	      placed.push(b); g.globalAlpha = 0.8 * a; g.fillText(t, x, y); n++;
+957303	    const lab = []; for (let k = 0; k < r.dn; k++) if (r.dR[k] > 3.2) lab.push(k);
+957304	    lab.sort((x, y) => r.dR[y] - r.dR[x]);
+957305	    g.fillStyle = '#fff'; n = 0;
+957306	    for (const k of lab) {
+957307	      if (n >= 90) break;
+957308	      const j = r.dI[k], t = r.d.files[j][0], w = g.measureText(t).width, x = r.dX[k] + r.dR[k] + 4, y = r.dY[k] + 4;
+957309	      placed.push(b); g.globalAlpha = (r.breach[j] ? 0.9 : 0.55) * a; g.fillText(t, x, y); n++;
+957310	    if (gxSel && gxSel.i === i) {
+957311	      const j = gxSel.j, x = p0[0] + r.bx[j] * ax + r.by[j] * bxv, y = p0[1] + r.bx[j] * ay + r.by[j] * byv, rr = Math.max(0.8, r.brw[j] * sc);
+957312	      g.globalAlpha = a; g.strokeStyle = '#fff'; g.lineWidth = 1.5; g.beginPath(); g.arc(x, y, rr + 5, 0, TAU); g.stroke(); g.lineWidth = 1;
+957314	    // own frame budget: the core draws a slow overlay only every other frame, so keep this one under ~3 ms
+957315	    const ms = performance.now() - t0; gxMs = gxMs ? gxMs * 0.85 + ms * 0.15 : ms;
+957316	    if (gxMs > 3 && gxLod < 24) gxLod = Math.min(24, gxLod * 1.15); else if (gxMs < 1.5 && gxLod > 7) gxLod = Math.max(7, gxLod / 1.1);
+957317	  let gxLod = 7, gxMs = 0;
+957318	  let lastCam = '';
+957319	  const tweening = () => { const c = K.cam.x + ',' + K.cam.y + ',' + K.cam.s; const m = c !== lastCam; lastCam = c; return m; };
+957320	  // ------------------------------------------------------------------ taps inside an open star
+957321	  K.on('tap', (sx, sy) => {
+957322	    if (active < 0 || activeA < 0.5) return false;
+957323	    const r = ready(active); if (!r) return false;
+957324	    let best = -1, bd = 1e9;
+957325	    for (let k = 0; k < r.dn; k++) {
+957326	      const d = Math.hypot(r.dX[k] - sx, r.dY[k] - sy);
+957327	      if (d < Math.max(r.dR[k] + 6, 14) && d - r.dR[k] < bd) { bd = Math.max(0, d - r.dR[k]); best = r.dI[k]; }
+957328	    if (best >= 0) { inner = { i: active, f: r.bfo[best] }; fileCard(active, best); showPath(); K.redraw(); return true; }
+957329	    let bf = -1, bdep = -1;
+957330	    for (let k = 0; k < r.hn; k++) {
+957331	      const f = r.hF[k], R = r.hR[k] < 0 ? 16 : r.hR[k];
+957332	      if (r.hR[k] >= 0 && r.hR[k] < 14) continue;
+957333	      if (Math.hypot(r.hX[k] - sx, r.hY[k] - sy) <= R && r.fdep[f] > bdep && f !== (inner && inner.f)) { bf = f; bdep = r.fdep[f]; }
+957334	    if (bf >= 0) { closeFileCard(); goFolder(active, bf); return true; }
+957335	    const p = K.toScreen(A.bx[active], A.by[active]);
+957336	    if (Math.hypot(p[0] - sx, p[1] - sy) < A.brw[active] * K.cam.s) { closeFileCard(); return true; }   // empty space inside
+957338	  // ------------------------------------------------------------------ card: a file inside a star (own panel)
+957339	  const card = K.panel('gx-card'); card.classList.add('gx-card'); card.setAttribute('role', 'dialog'); card.setAttribute('aria-label', 'file card');
+957340	  let gxSel = null;
+957341	  function fileCard(i, j) {
+957342	    K.closeCard(); gxSel = { i, j };
+957343	    const d = r.d, f = d.files[j], p = filePath(r, j), ro = (d.roles || [])[f[4]] || ['other', 'Other', '#4c5a65'];
+957344	    if (!r.bout) { r.bout = d.files.map(() => []); r.bin = d.files.map(() => []); for (const e of d.edges) { r.bout[e[0]].push(e[1]); r.bin[e[1]].push(e[0]); } }
+957345	    const gh = `${d.gh}/blob/${d.commit}/${p.split('/').map(encodeURIComponent).join('/')}`;
+957346	    const fl = [f[12], fmt(f[3]) + ' lines', (f[5] & 1) ? 'reachable' : 'unreached', (f[5] & 2) ? 'entry point' : '', (f[5] & 4) ? 'pure' : '',
+957347	      f[10] ? 'reached from ' + fmt(f[10]) + ' entries' : '', (f[11] || []).length ? f[11].length + ' functions' : ''].filter(Boolean).join(' &middot; ');
+957348	    const list = (arr, label) => arr.length ? `<div class="gx-sub">${label} (${arr.length}):</div><ul>${arr.slice(0, 10).map((k) => `<li><a href="#" data-gx-file="${k}">${esc(filePath(r, k))}</a></li>`).join('')}${arr.length > 10 ? '<li>&hellip;</li>' : ''}</ul>` : '';
+957349	    card.innerHTML = '<button class="gx-x" data-gx-close aria-label="close">&#215;</button>'
+957350	      + `<h2>${esc(f[7] || f[0])}</h2><div class="gx-sub"><span class="gx-chip" style="background:${esc(ro[2])}"></span>${esc(ro[1])} &middot; in <b>${esc(d.repo)}</b></div>`
+957351	      + (f[8] ? `<p class="gx-syn">${esc(f[8])}</p>` : '')
+957352	      + `<div class="gx-key">${esc(d.repo)}@${esc(d.commit.slice(0, 12))} ${esc(p)}:1-${f[3]}<br>blob ${f[9] ? esc(f[9]) : '<span class="gx-sub">not read: no clone holds this commit</span>'}<br>ordinal k = ${f[2]} (sha256(path)[:32 bits])</div>`
+957353	      + `<div class="gx-sub">${fl}</div>` + list(r.bout[j], 'uses') + list(r.bin[j], 'used by')
+957354	      + `<div id="gx-fpl"></div><div class="gx-links">${f[6] ? `<a href="${esc(D.base + f[6])}">section page</a>` : ''}`
+957355	      + `<a href="${esc(slugOf(i))}.html#file=${encodeURIComponent(p)}">its Kuiper &#8594;</a><a href="${esc(gh + '#L1-L' + f[3])}" rel="noopener">GitHub</a></div>`;
+957356	    card.hidden = false;
+957357	    loadPlaces().then(() => { const el = document.getElementById('gx-fpl'); if (el && gxSel && gxSel.i === i && gxSel.j === j) el.innerHTML = placesHtml(places.byKey.get(d.repo + '/' + p), 'This file names real places:'); });
+957358	  function closeFileCard(keepSel) { if (!keepSel) gxSel = null; if (!card.hidden) card.hidden = true; K.redraw(); }
+957359	  K.on('select', () => closeFileCard());
+957360	  // ------------------------------------------------------------------ card section: a repository star
+957361	  K.addCardSection('galaxy', (i) => {
+957362	    const name = D.files[i][0], gr = groupOf(name);
+957363	    let h = '<div class="gx-repo">';
+957364	    h += `<div class="gx-links"><a href="#" data-gx-enter="${i}"><b>zoom inside &#8594;</b></a></div>`;
+957365	    if (gr) h += `<div class="gx-sub">group: <b>${esc(gr[0])}</b> (${gr[2].length} repositor${gr[2].length === 1 ? 'y' : 'ies'})</div>`;
+957366	    if (arcA) {
+957368	        const a = arcMeta[k]; if (a[0] !== name && a[1] !== name) continue;
+957369	        const other = a[0] === name ? a[1] : a[0], out = a[0] === name ? a[2] : a[3], inn = a[0] === name ? a[3] : a[2];
+957370	        const ex = (a[0] === name ? a[5] : a[6]) || (a[0] === name ? a[6] : a[5]);
+957371	        rows.push([out + inn, `<li><a href="#" data-sel="${nameIx.get(other)}">${esc(other)}</a> ${fmt(out)} out &middot; ${fmt(inn)} in<div class="gx-key">${esc(ex)}</div></li>`]);
+957372	      rows.sort((x, y) => y[0] - x[0]);
+957373	      if (rows.length) h += `<div class="gx-sub">links with ${rows.length} other repositor${rows.length === 1 ? 'y' : 'ies'} (example edge as key):</div><ul class="gx-arcs">${rows.slice(0, 6).map((x) => x[1]).join('')}</ul>`;
+957374	      else h += '<div class="gx-sub">no resolved links to other repositories in this cut</div>';
+957375	    h += `<div id="gx-rpl-${i}">${places ? repoPlacesHtml(name) : ''}</div></div>`;
+957376	    if (!places) loadPlaces().then(() => { const el = document.getElementById('gx-rpl-' + i); if (el) el.innerHTML = repoPlacesHtml(name); });
+957378	  // ------------------------------------------------------------------ breadcrumb inside a star
+957379	  const path = K.panel('gx-path'); path.classList.add('gx-path');
+957380	  let lastPath = '';
+957381	  function showPath() {
+957382	    let h = '';
+957383	    if (inner) {
+957384	      const r = ready(inner.i), parts = [];
+957385	      if (r) for (let f = inner.f; f > 0; f = r.fpar[f]) parts.unshift(f);
+957386	      h = `<a href="#" data-gx-out>galaxy</a> / <a href="#" data-gx-folder="0">${esc(D.files[inner.i][0])}</a>`
+957387	        + parts.map((f) => ` / <a href="#" data-gx-folder="${f}">${esc(r.d.folders[f][0])}</a>`).join('');
+957388	    if (h === lastPath) return;
+957389	    lastPath = h; path.innerHTML = h; path.hidden = !h;
+957390	  // ------------------------------------------------------------------ guided tour
+957391	  const tour = K.panel('gx-tour'); tour.classList.add('gx-tour'); tour.setAttribute('role', 'dialog'); tour.setAttribute('aria-label', 'guided tour');
+957392	  function startTour() {
+957393	    if (!stops.length) return;
+957394	    loadPlaces().then((pl) => {
+957395	      const t = pl && pl.top;
+957396	      if (t && !stops.some((s) => s.kind === 'place')) {
+957397	        const m = /^([^@\s]+)@\S+ (.+):\d+-\d+(?: \S+)?$/.exec(t.key);
+957398	        const at = Math.max(0, stops.length - 1);
+957399	        if (m) stops.splice(at, 0, { kind: 'place', target: [m[1], m[2]], place: t.i, title: 'Code that names real places',
+957400	          text: `Some files write down real coordinates. ${t.name} is named in ${t.n} file${t.n === 1 ? '' : 's'}; Drone View flies you over it.`,
+957401	          key: t.key });
+957402	        if (stops.length > 8) stops.splice(stops.length - 2, 1);
+957403	        if (tourAt >= 0) renderTour();
+957404	    K.setButtonOn('gx-tour', true); tourAt = 0; pauseForInside(true); go(stops[0]); renderTour();
+957405	  function stopTour() { tourAt = -1; tourArc = null; tourSel = -1; tour.hidden = true; K.setButtonOn('gx-tour', false); if (active < 0) pauseForInside(false); K.redraw(); }
+957406	  function step(dlt) { if (tourAt < 0) return; tourAt = Math.max(0, Math.min(stops.length - 1, tourAt + dlt)); go(stops[tourAt]); renderTour(); }
+957407	  function renderTour() {
+957408	    const s = stops[tourAt]; if (!s) return;
+957409	    let extra = '';
+957410	    if (s.kind === 'place') extra = `<a href="${droneHref(s.place)}">open Drone View &#8594;</a>`;
+957411	    tour.innerHTML = `<div class="gx-tn">stop ${tourAt + 1} of ${stops.length}</div><h2>${esc(s.title)}</h2><p>${esc(s.text)}</p>`
+957412	      + `<div class="gx-key">key: ${esc(s.key)}</div><div class="gx-tb">`
+957413	      + `<button data-gx-t="-1" ${tourAt === 0 ? 'disabled' : ''}>&#8592; back</button>`
+957414	      + (tourAt < stops.length - 1 ? '<button data-gx-t="1" class="gx-next">next &#8594;</button>' : '<button data-gx-t="end" class="gx-next">finish</button>')
+957415	      + `${extra}<button data-gx-t="end" aria-label="close tour">&#215;</button></div>`;
+957416	    tour.hidden = false;
+957417	    const nx = tour.querySelector('.gx-next'); if (nx && document.activeElement && tour.contains(document.activeElement) === false) { /* keep focus where it is */ }
+957418	  function go(s) {
+957419	    tourArc = null; tourSel = -1; closeFileCard();
+957420	    const narrow = K.W < 760;
+957421	    const ix = typeof s.target === 'string' ? nameIx.get(s.target) : null;
+957422	    switch (s.kind) {
+957423	      case 'galaxy': case 'end': inner = null; showPath(); pauseForInside(false); K.closeCard(); K.home(); break;
+957424	      case 'cluster': {
+957425	        inner = null; showPath(); pauseForInside(false); K.closeCard();
+957426	        const f = D.folders.findIndex((x, k) => k > 0 && x[0] === s.target);
+957427	        if (f > 0) K.travel(f);
+957428	        else { const gr = groupOf(s.target); if (gr && gr[1] && nameIx.has(gr[1])) { const h = nameIx.get(gr[1]); flyWorld(A.bx[h], A.by[h], fitS(A.brw[h] * 12)); } }
+957430	      case 'repo':
+957431	        if (ix == null) break;
+957432	        inner = null; showPath(); pauseForInside(false);
+957433	        if (narrow) { K.closeCard(); tourSel = ix; } else K.select(ix);
+957434	        flyWorld(A.bx[ix], A.by[ix], fitS(A.brw[ix] * 3, 0.4)); break;
+957435	      case 'arc': {
+957436	        const a = nameIx.get(s.target[0]), b = nameIx.get(s.target[1]); if (a == null || b == null) break;
+957437	        tourArc = [a, b];
+957438	        const dx = A.bx[b] - A.bx[a], dy = A.by[b] - A.by[a];
+957439	        flyWorld((A.bx[a] + A.bx[b]) / 2 - dy * 0.1, (A.by[a] + A.by[b]) / 2 + dx * 0.1, fitS(Math.hypot(dx, dy) * 0.62 + A.brw[a] + A.brw[b], 0.46));
+957440	      case 'file': case 'place': {
+957441	        const i = nameIx.get(s.target[0]); if (i == null) break;
+957442	        K.closeCard(); pauseForInside(true);
+957443	        loadRepo(i).then((r) => {
+957444	          if (r.failed || tourAt < 0) return;
+957445	          const j = r.d.files.findIndex((f, k) => filePath(r, k) === s.target[1]);
+957446	          if (j >= 0) goFile(i, j, narrow); else goFolder(i, 0);
+957448	  // ------------------------------------------------------------------ toolbar, keys, clicks
+957449	  K.addButton({ id: 'gx-tour', label: 'tour', title: 'guided tour of the estate (w)', toggle: true, onClick: (on) => (on ? startTour() : stopTour()) });
+957450	  K.addButton({ id: 'gx-arcs', label: 'arcs', title: 'links between repositories as faint arcs (g)', toggle: true, onClick: (on) => { showArcs = on; K.redraw(); } });
+957451	  K.setButtonOn('gx-arcs', showArcs);
+957452	  K.addKey('w', () => { if (tourAt >= 0) stopTour(); else startTour(); return true; });
+957453	  K.addKey('g', () => { showArcs = !showArcs; K.setButtonOn('gx-arcs', showArcs); K.redraw(); return true; });
+957454	  K.addKey('n', () => { if (tourAt < 0) return false; step(1); return true; });
+957455	  K.addKey('b', () => { if (tourAt < 0) return false; step(-1); return true; });
+957456	  K.addKey('Escape', () => {
+957457	    if (!card.hidden) { closeFileCard(); return true; }
+957458	    if (tourAt >= 0) { stopTour(); return true; }
+957459	  K.addKey('Backspace', (ev) => {
+957460	    if (!inner && active < 0) return false;
+957461	    if (ev && ev.preventDefault) ev.preventDefault();
+957462	    if (!card.hidden) closeFileCard();
+957463	    const r = inner && ready(inner.i);
+957464	    if (inner && r && inner.f > 0) goFolder(inner.i, r.fpar[inner.f]);
+957465	    else leaveRepo();
+957467	  document.addEventListener('click', (e) => {
+957468	    const el = e.target.closest('[data-gx-enter],[data-gx-file],[data-gx-folder],[data-gx-out],[data-gx-close],[data-gx-t]');
+957471	    if (el.dataset.gxEnter != null) { const i = +el.dataset.gxEnter; K.closeCard(); enterRepo(i, 0); }
+957472	    else if (el.dataset.gxFile != null && gxSel) { const i = gxSel.i; goFile(i, +el.dataset.gxFile); }
+957473	    else if (el.dataset.gxFolder != null && inner) { closeFileCard(); goFolder(inner.i, +el.dataset.gxFolder); }
+957474	    else if (el.hasAttribute('data-gx-out')) { closeFileCard(); leaveRepo(); K.home(); }
+957475	    else if (el.hasAttribute('data-gx-close')) closeFileCard();
+957476	    else if (el.dataset.gxT != null) { const v = el.dataset.gxT; if (v === 'end') stopTour(); else step(+v); }
+957477	  // ------------------------------------------------------------------ small things
+957478	  const sky = document.getElementById('sky');   // the user's own pan/zoom: the breadcrumb follows the view again
+957479	  if (sky) for (const ev of ['pointerdown', 'wheel']) sky.addEventListener(ev, () => { pinned = false; }, { passive: true });
+957480	  let toastT = 0;
+957481	  function toast(msg) { const t = K.panel('gx-toast'); t.classList.add('gx-toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => { t.hidden = true; }, 3500); }
+957482	  const m = /^#gx=([^&]+)$/.exec(location.hash);
+957483	  if (m && m[1] !== 'tour') { const i = nameIx.get(decodeURIComponent(m[1])); if (i != null) { K.select(i); enterRepo(i, 0); } }
+957484	  // self-test surface (read by test_repokuiper_galaxy.py's Playwright check)
+957485	  window.__gx = {
+957486	    get G() { return G; }, get active() { return active; }, get inner() { return inner && { i: inner.i, f: inner.f }; },
+957487	    get tourAt() { return tourAt; }, get sel() { return gxSel && { i: gxSel.i, j: gxSel.j }; }, get stops() { return stops.length; }, get arcs() { return arcA ? arcA.length : 0; },
+957488	    loaded: (i) => !!ready(i), enterRepo, goFolder, goFile, startTour, stopTour, step, loadPlaces,
+957489	    drawn: () => { const r = active >= 0 && ready(active); return r ? { files: r.dn, folders: r.hn } : null; },
+957490	    drawnFiles: (n) => { const r = active >= 0 && ready(active), o = []; if (r) for (let k = 0; k < r.dn && o.length < (n || 20); k++) o.push([r.dI[k], r.dX[k], r.dY[k], r.dR[k]]); return o; },
+957491	    layout0(i) { const r = ready(i); if (!r) return null; const f = [], b = []; for (let k = 0; k < r.nf; k++) f.push([r.fx[k], r.fy[k], r.fr[k]]); for (let k = 0; k < r.nb; k++) b.push([r.bx[k], r.by[k]]); return { folders: f, files: b }; },
+957492	    screenOfFile(i, j) { const r = ready(i); if (!r) return null; const u = unitW(i); return K.toScreen(A.bx[i] + r.bx[j] * u, A.by[i] + r.by[j] * u); },
+957496	// repokuiper-nav.js (K2, WAYFINDER-38): navigation and UX for a Kuiper universe, built on window.KUIPER
+957497	// (CONTRACT v1). Ranked search over folders, files and functions; a folder browser with breadcrumbs; smooth
+957498	// two-phase travel (pull out to the common ancestor, then dive in); keyboard; deep links (#file=, #folder=, &fn=)
+957499	// kept in browser history; a trail of visited places; a one-time onboarding hint; "random star"; phone zoom
+957500	// controls and two-finger rotate (only when the core offers cam.r). Positions come from the core; nothing is stored
+957501	// but the trail (sessionStorage) and the hint flag (localStorage). Vanilla, no dependencies.
+957502	// ------------------------------------------------------------------ pure helpers (also unit-tested from node)
+957503	function parseHash(h) {
+957505	  String(h || '').replace(/^#/, '').split('&').forEach((kv) => {
+957506	    if (!kv) return;
+957507	    const j = kv.indexOf('='), k = j < 0 ? kv : kv.slice(0, j), v = j < 0 ? '' : kv.slice(j + 1);
+957508	    try { out[decodeURIComponent(k)] = decodeURIComponent(v.replace(/\+/g, ' ')); } catch (e) { /* malformed: skip */ }
+957509	const encPath = (p) => String(p).split('/').map(encodeURIComponent).join('/');
+957510	function makeHash(kind, path, fn) {
+957511	  if (kind === 'file') return '#file=' + encPath(path) + (fn ? '&fn=' + encodeURIComponent(fn) : '');
+957512	  if (kind === 'folder') return path ? '#folder=' + encPath(path) : '';
+957514	// score a lowercased haystack against a lowercased query: higher is better, -1 = no match.
+957515	// exact name 1000, name prefix 800, name substring 600 (earlier is better), path substring 400, then a
+957516	// subsequence match over the path (fuzzy) 0..200 by compactness. Shorter paths win ties.
+957517	function score(name, path, q, noFuzzy) {
+957518	  if (!q) return 0;
+957519	  let s = -1;
+957520	  if (name === q) s = 1000;
+957521	  else if (name.startsWith(q)) s = 800;
+957522	  else { const k = name.indexOf(q); if (k >= 0) s = 600 - Math.min(100, k); else { const m = path.indexOf(q); if (m >= 0) s = 400 - Math.min(100, m); } }
+957523	  if (s < 0) {
+957524	    if (noFuzzy) return -1;
+957525	    let j = 0, first = -1, lastHit = -1;
+957526	    for (let i = 0; i < path.length && j < q.length; i++) if (path[i] === q[j]) { if (first < 0) first = i; lastHit = i; j++; }
+957527	    if (j < q.length) return -1;
+957528	    s = Math.max(1, 200 - (lastHit - first - q.length + 1) * 4);
+957529	  return s - Math.min(60, path.length / 4);
+957530	function commonAncestor(a, b, fpar, fdepth) {
+957531	  while (fdepth[a] > fdepth[b]) a = fpar[a];
+957532	  while (fdepth[b] > fdepth[a]) b = fpar[b];
+957533	  while (a !== b && a >= 0 && b >= 0) { a = fpar[a]; b = fpar[b]; }
+957534	  return a < 0 ? 0 : a;
+957535	const api = { parseHash, makeHash, score, commonAncestor, encPath };
+957536	if (typeof window !== 'undefined') window.__rkNav = api;
+957537	if (typeof module !== 'undefined' && module.exports) module.exports = api;
+957538	if (typeof window === 'undefined' || !window.KUIPER || typeof document === 'undefined') return;
+957539	// ------------------------------------------------------------------ the module
+957540	window.KUIPER.use('nav', function nav(K) {
+957541	  const D = K.D, A = K.arr, idx = !!K.isIndex;
+957542	  const PAGE = (location.pathname.split('/').pop() || 'index.html');
+957543	  const reduced = () => !!K.reducedMotion;
+957544	  const esc = K.esc;
+957545	  const fit = (f) => { const v = K.view(); return Math.min(v.w, v.h) * 0.46 / Math.max(1e-9, A.fr[f]); };
+957546	  const fname = (f) => (f === 0 ? (D.repo || 'all repositories') : D.folders[f][0]);
+957547	  const bodyName = (i) => D.files[i][0];
+957548	  // ---------------------------------------------------------------- search index (built once, lowercased)
+957549	  // kinds: 0 folder (i = folder), 1 file (i = body), 2 function (i = body, m = moon index)
+957550	  const IX = [];
+957551	  for (let f = 1; f < K.NF; f++) { const p = K.folderPath(f); IX.push([0, f, -1, D.folders[f][0].toLowerCase(), p.toLowerCase()]); }
+957552	  for (let i = 0; i < K.NB; i++) {
+957553	    const p = idx ? bodyName(i) : K.bodyPath(i), t = (D.files[i][7] || '').toLowerCase();
+957554	    IX.push([1, i, -1, bodyName(i).toLowerCase(), (p + ' ' + t).toLowerCase()]);
+957555	    const fns = D.files[i][11] || [];
+957556	    for (let m = 0; m < fns.length; m++) { const n = String(fns[m]).split('(')[0]; IX.push([2, i, m, n.toLowerCase(), (n + ' ' + p).toLowerCase()]); }
+957557	  const IXF = IX.filter((e) => e[0] !== 2);   // folders and files only
+957558	  let lastQ = '', lastHits = IX;
+957559	  function search(q) {
+957560	    q = q.trim().toLowerCase();
+957561	    if (!q) return [];
+957562	    // pass 1: exact / prefix / substring only; pass 2 (fuzzy subsequence) only when pass 1 finds too little.
+957563	    // Keep a running floor so a common query over ~20k functions does not sort them all.
+957564	    let res = [];
+957565	    const add = (s, e) => { res.push([s + (e[0] === 1 ? 5 : e[0] === 0 ? 3 : 0), e]); if (res.length > 600) { res.sort((a, b) => b[0] - a[0]); res.length = 60; } };
+957566	    // typing extends the query: only the previous query's matches can still match
+957567	    const pool = q.length < 2 ? IXF : (lastQ && q.startsWith(lastQ)) ? lastHits : IX, hits = [];
+957568	    for (const e of pool) { const s = score(e[3], e[4], q, true); if (s >= 0) { hits.push(e); add(s, e); } }
+957569	    if (q.length < 2) { lastQ = ''; lastHits = IX; } else { lastQ = q; lastHits = hits; }
+957570	    // fuzzy only over files and folders (not ~20k functions), and only when the plain match finds very little
+957571	    if (res.length < 12 && q.length > 1) {
+957572	      const seen = new Set(res.map((r) => r[1]));
+957573	      for (const e of IXF) { if (seen.has(e)) continue; const s = score(e[3], e[4], q); if (s >= 0) add(s, e); }
+957574	    res.sort((a, b) => b[0] - a[0]);
+957575	    return res.slice(0, 60).map((r) => r[1]);
+957576	  // ---------------------------------------------------------------- flight: pull out to the common ancestor, then dive
+957577	  let flightTimer = 0, flightToken = 0;
+957578	  function land(f, i, moon) {
+957579	    if (i == null || i < 0) { K.closeCard(); K.travel(f); }
+957580	    else { K.centreOn(i); K.select(i, moon == null ? -1 : moon); }
+957581	  function fly(f, i, moon) {
+957582	    clearTimeout(flightTimer); const tok = ++flightToken;
+957583	    if (i != null && i >= 0) f = A.bfo[i];
+957584	    const from = K.focus, anc = commonAncestor(from, f, A.fpar, A.fdepth);
+957585	    const hops = (A.fdepth[from] - A.fdepth[anc]) + (A.fdepth[f] - A.fdepth[anc]);
+957586	    if (reduced() || hops <= 1 || anc === f || anc === from) { land(f, i, moon); return; }
+957587	    const ms = Math.min(700, 300 + 70 * hops);
+957588	    K.flyTo(anc, 0, 0, fit(anc) * 0.85, ms);
+957589	    flightTimer = setTimeout(() => { if (tok === flightToken) land(f, i, moon); }, ms + 40);
+957590	  const goFile = (i, moon) => fly(null, i, moon);
+957591	  const goFolder = (f) => fly(f, -1);
+957592	  // ---------------------------------------------------------------- deep links + browser history
+957593	  let applying = false, syncTimer = 0;
+957594	  function current() {
+957595	    if (K.sel >= 0) {
+957596	      const fns = D.files[K.sel][11] || [];
+957597	      return makeHash('file', idx ? bodyName(K.sel) : K.bodyPath(K.sel), K.selMoon >= 0 && fns[K.selMoon] ? String(fns[K.selMoon]).split('(')[0] : '');
+957598	    return makeHash('folder', K.focus > 0 ? K.folderPath(K.focus) : '');
+957599	  function syncHash() {
+957600	    clearTimeout(syncTimer);
+957601	    syncTimer = setTimeout(() => {
+957602	      if (applying) return;
+957603	      const h = current(), now = location.hash;
+957604	      if (h === now || (!h && !now)) return;
+957605	      try { history.pushState(null, '', h || (location.pathname + location.search)); } catch (e) { /* file:// or sandbox */ }
+957606	    }, 80);
+957607	  function applyHash(initial) {
+957608	    const q = parseHash(location.hash), path = q.file != null ? q.file : q.folder;
+957609	    if (path == null || path === '') {
+957610	      if (!initial) { applying = true; K.closeCard(); K.home(); setTimeout(() => { applying = false; }, 120); }
+957612	    const hit = K.findPath(path);
+957613	    if (!hit) { toast('Not in this universe: ' + path); return; }
+957614	    applying = true;
+957615	    if (hit.kind === 'file') {
+957616	      let moon = -1;
+957617	      if (q.fn) { const fns = D.files[hit.i][11] || []; moon = fns.findIndex((s) => String(s).split('(')[0] === q.fn); }
+957618	      initial || reduced() ? land(null, hit.i, moon) : goFile(hit.i, moon);
+957620	      initial || reduced() ? land(hit.i, -1) : goFolder(hit.i);
+957621	    setTimeout(() => { applying = false; }, 900);
+957622	  window.addEventListener('popstate', () => applyHash(false));
+957623	  window.addEventListener('hashchange', () => { if (!applying) applyHash(false); });
+957624	  // ---------------------------------------------------------------- trail (visited places, this tab only)
+957625	  const TKEY = 'kuiper-nav-trail:' + PAGE;
+957626	  let trail = [];
+957627	  try { trail = JSON.parse(sessionStorage.getItem(TKEY) || '[]').filter((x) => Array.isArray(x)); } catch (e) { trail = []; }
+957628	  function remember(kind, path) {
+957629	    if (!path) return;
+957630	    trail = trail.filter((x) => !(x[0] === kind && x[1] === path));
+957631	    trail.unshift([kind, path]); if (trail.length > 30) trail.length = 30;
+957632	    try { sessionStorage.setItem(TKEY, JSON.stringify(trail)); } catch (e) { /* private mode */ }
+957633	    if (!trailPanel.hidden) drawTrail();
+957634	  // ---------------------------------------------------------------- panels
+957635	  const searchPanel = K.panel('nav-search'), trailPanel = K.panel('nav-trail'), hintPanel = K.panel('nav-hint');
+957636	  const toastEl = document.createElement('div'); toastEl.className = 'nav-toast'; toastEl.hidden = true;
+957637	  toastEl.setAttribute('role', 'status'); document.body.appendChild(toastEl);
+957638	  let toastTimer = 0;
+957639	  function toast(msg) { toastEl.textContent = msg; toastEl.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => { toastEl.hidden = true; }, 2600); }
+957640	  searchPanel.classList.add('nav-panel');
+957641	  searchPanel.innerHTML = '<div class="nav-row"><input class="nav-q" type="search" enterkeyhint="go" autocomplete="off" spellcheck="false"'
+957642	    + ' aria-label="search this universe" placeholder="' + (idx ? 'repository name' : 'file, folder or function') + '">'
+957643	    + '<button class="nav-btn" data-nav="close" title="close (Esc)">&#215;</button></div>'
+957644	    + '<div class="nav-crumbs"></div><ol class="nav-list" role="listbox"></ol>';
+957645	  const qEl = searchPanel.querySelector('.nav-q'), listEl = searchPanel.querySelector('.nav-list'), crumbsEl = searchPanel.querySelector('.nav-crumbs');
+957646	  let rows = [], cursor = 0, browseAt = 0;
+957647	  const kindTag = ['folder', '', 'fn'];
+957648	  function rowHtml(e, n) {
+957649	    const [k, i, m] = e;
+957650	    let main, sub;
+957651	    if (k === 0) { main = esc(D.folders[i][0]) + '/'; sub = esc(K.folderPath(i)) + ' &middot; ' + K.fmt(A.fsub[i]) + ' bodies'; }
+957652	    else if (k === 1) { main = esc(bodyName(i)); sub = esc(idx ? (D.files[i][7] || '') : K.bodyPath(i)) + ' &middot; ' + K.fmt(D.files[i][3]) + ' lines'; }
+957653	    else { main = esc(String(D.files[i][11][m]).split('(')[0]) + '()'; sub = 'in ' + esc(idx ? bodyName(i) : K.bodyPath(i)); }
+957654	    const col = k === 0 ? '' : (D.roles[D.files[i][4]] || ['', '', '#a6adbb'])[2];
+957655	    return `<li role="option" data-nav-row="${n}"${n === cursor ? ' class="on" aria-selected="true"' : ''}>`
+957656	      + `<span class="nav-dot${k === 0 ? ' nav-ring' : ''}"${col ? ` style="background:${esc(col)}"` : ''}></span>`
+957657	      + `<span class="nav-main">${main}${kindTag[k] ? ` <em>${kindTag[k]}</em>` : ''}</span><span class="nav-sub">${sub}</span></li>`;
+957658	  function browse(f) {               // empty query: the folder browser, with breadcrumbs
+957659	    browseAt = f;
+957660	    const chain = []; for (let j = f; j >= 0; j = A.fpar[j]) chain.unshift(j);
+957661	    crumbsEl.innerHTML = chain.map((j) => `<a href="#" data-nav-browse="${j}">${esc(fname(j))}</a>`).join(' / ')
+957662	      + (f > 0 ? ` <a href="#" class="nav-go" data-nav-gofolder="${f}">travel here &#8594;</a>` : '');
+957663	    crumbsEl.hidden = false;
+957664	    const kids = [...A.fkids[f]].sort((a, b) => D.folders[a][0].localeCompare(D.folders[b][0]));
+957665	    const files = []; for (let i = 0; i < K.NB; i++) if (A.bfo[i] === f) files.push(i);
+957666	    files.sort((a, b) => bodyName(a).localeCompare(bodyName(b)));
+957667	    rows = kids.map((j) => [0, j, -1]).concat(files.map((i) => [1, i, -1]));
+957668	    cursor = Math.min(cursor, Math.max(0, rows.length - 1));
+957669	    listEl.innerHTML = rows.slice(0, 400).map(rowHtml).join('') || '<li class="nav-empty">empty folder</li>';
+957671	    const q = qEl.value;
+957672	    if (!q.trim()) { browse(browseAt); return; }
+957673	    crumbsEl.hidden = true;
+957674	    rows = search(q); cursor = Math.min(cursor, Math.max(0, rows.length - 1));
+957675	    listEl.innerHTML = rows.map(rowHtml).join('') || '<li class="nav-empty">nothing matches</li>';
+957676	  function moveCursor(d) {
+957678	    cursor = (cursor + d + rows.length) % rows.length;
+957679	    listEl.querySelectorAll('li.on').forEach((li) => { li.classList.remove('on'); li.removeAttribute('aria-selected'); });
+957680	    const li = listEl.querySelector(`[data-nav-row="${cursor}"]`);
+957681	    if (li) { li.classList.add('on'); li.setAttribute('aria-selected', 'true'); li.scrollIntoView({ block: 'nearest' }); }
+957682	  function choose(n, keepOpen) {
+957683	    const e = rows[n]; if (!e) return;
+957684	    if (!qEl.value.trim() && e[0] === 0 && keepOpen) { cursor = 0; browse(e[1]); return; }  // browsing: step into the folder
+957685	    closePanels();
+957686	    if (e[0] === 0) goFolder(e[1]); else goFile(e[1], e[0] === 2 ? e[2] : -1);
+957687	  function openSearch() {
+957688	    trailPanel.hidden = true;
+957689	    if (searchPanel.hidden) { qEl.value = ''; cursor = 0; browseAt = K.sel >= 0 ? A.bfo[K.sel] : K.focus; refresh(); }
+957690	    searchPanel.hidden = false; K.setButtonOn('nav-search', true);
+957691	    setTimeout(() => qEl.focus(), 0);
+957692	  let rq = 0;
+957693	  qEl.addEventListener('input', () => { cursor = 0; cancelAnimationFrame(rq); rq = requestAnimationFrame(refresh); });
+957694	  qEl.addEventListener('keydown', (e) => {
+957695	    e.stopPropagation();             // typing here must never reach the universe's keys
+957696	    if (e.key === 'ArrowDown') { e.preventDefault(); moveCursor(1); }
+957697	    else if (e.key === 'ArrowUp') { e.preventDefault(); moveCursor(-1); }
+957698	    else if (e.key === 'Enter') { e.preventDefault(); choose(cursor, true); }
+957699	    else if (e.key === 'Escape') { e.preventDefault(); closePanels(); }
+957700	    else if (e.key === 'Backspace' && !qEl.value && browseAt > 0) { e.preventDefault(); cursor = 0; browse(A.fpar[browseAt]); }
+957701	  trailPanel.classList.add('nav-panel');
+957702	  function drawTrail() {
+957703	    const items = trail.map((x, n) => {
+957704	      const hit = K.findPath(x[1]); if (!hit) return '';
+957705	      const label = x[0] === 'file' ? esc(x[1].split('/').pop()) : esc(x[1].split('/').pop()) + '/';
+957706	      return `<li data-nav-trail="${n}"><span class="nav-main">${label}</span><span class="nav-sub">${esc(x[1])}</span></li>`;
+957708	    trailPanel.innerHTML = '<div class="nav-row"><b class="nav-title">Trail</b><span class="nav-sub">places visited in this tab, newest first</span>'
+957709	      + '<button class="nav-btn" data-nav="close" title="close (Esc)">&#215;</button></div>'
+957710	      + `<ol class="nav-list">${items || '<li class="nav-empty">nothing yet: tap a star or travel into a ring</li>'}</ol>`
+957711	      + (items ? '<div class="nav-row"><button class="nav-btn nav-wide" data-nav="clear-trail">clear trail</button></div>' : '');
+957712	  function openTrail() {
+957713	    searchPanel.hidden = true; K.setButtonOn('nav-search', false);
+957714	    const show = trailPanel.hidden; trailPanel.hidden = !show; K.setButtonOn('nav-trail', show);
+957715	    if (show) drawTrail();
+957716	  function closePanels() {
+957717	    const was = !searchPanel.hidden || !trailPanel.hidden || !hintPanel.hidden;
+957718	    searchPanel.hidden = true; trailPanel.hidden = true; dismissHint();
+957719	    K.setButtonOn('nav-search', false); K.setButtonOn('nav-trail', false);
+957720	    if (document.activeElement === qEl) qEl.blur();
+957721	    return was;
+957722	  // ---------------------------------------------------------------- onboarding hint (once per browser)
+957723	  const HKEY = 'kuiper-nav-hint-v1';
+957724	  let hintSeen = true; try { hintSeen = localStorage.getItem(HKEY) === '1'; } catch (e) { hintSeen = true; }
+957725	  hintPanel.classList.add('nav-hint');
+957726	  hintPanel.innerHTML = idx
+957727	    ? '<p><b>Every star is a repository.</b> Tap one for its card, then open its own universe.</p>'
+957728	      + '<p>Pinch or scroll to zoom, drag to pan. <b>Search</b> finds a repository by name; <b>random</b> picks one for you.</p>'
+957729	      + '<button class="nav-btn nav-wide" data-nav="hint-ok">got it</button>'
+957730	    : '<p><b>Every star is a file; every ring is a folder.</b> Tap a star for its card. Tap inside a ring to travel in; <b>back</b> pulls out.</p>'
+957731	      + '<p>Pinch or scroll to zoom, drag to pan. <b>Search</b> finds any file, folder or function; <b>random</b> takes you somewhere new.</p>'
+957732	      + '<p class="nav-sub">Keys: / search, r random, t trail, arrows pan, [ ] neighbours, c copy link, ? the law.</p>'
+957733	      + '<button class="nav-btn nav-wide" data-nav="hint-ok">got it</button>';
+957734	  function dismissHint() {
+957735	    if (hintPanel.hidden) return;
+957736	    hintPanel.hidden = true; try { localStorage.setItem(HKEY, '1'); } catch (e) { /* ignore */ }
+957737	  // ---------------------------------------------------------------- toolbar buttons and phone controls
+957738	  K.addButton({ id: 'nav-search', label: 'search', title: 'search files, folders and functions (/ or f)', toggle: true,
+957739	    onClick: (on) => (searchPanel.hidden ? openSearch() : closePanels()) });
+957740	  K.addButton({ id: 'nav-random', label: 'random', title: 'fly to a random star (r)', onClick: () => randomStar() });
+957741	  K.addButton({ id: 'nav-trail', label: 'trail', title: 'places visited (t)', toggle: true, onClick: () => openTrail() });
+957742	  const canRotate = !!(K.cam && 'r' in K.cam);
+957743	  const pad = document.createElement('div');
+957744	  pad.className = 'nav-pad'; pad.setAttribute('aria-label', 'zoom controls');
+957745	  pad.innerHTML = '<button class="nav-btn" data-nav="zin" title="zoom in (+)" aria-label="zoom in">+</button>'
+957746	    + '<button class="nav-btn" data-nav="zout" title="zoom out (-)" aria-label="zoom out">&#8722;</button>'
+957747	    + (canRotate ? '<button class="nav-btn" data-nav="rot0" title="reset rotation" aria-label="reset rotation">N</button>' : '');
+957748	  document.body.appendChild(pad);
+957749	  function placePad() {
+957750	    const hud = document.getElementById('hud');   // read its geometry only: the toolbar may have wrapped after buttons were added
+957751	    const top = Math.max(K.safeTop || 0, hud ? Math.round(hud.getBoundingClientRect().bottom) : 0) + 8;
+957752	    pad.style.top = top + 'px';
+957753	    for (const p of [searchPanel, trailPanel]) p.style.top = top - 4 + 'px';
+957754	    pad.classList.toggle('nav-pad-card', K.sel >= 0 && K.W >= 760);
+957755	  placePad(); requestAnimationFrame(placePad);
+957756	  K.on('resize', placePad);
+957757	  function zoomBy(f) {
+957758	    const v = K.view();
+957759	    if (reduced()) { K.zoomAt(v.cx, v.cy, f); K.redraw(); return; }
+957760	    let n = 0; const steps = 8, k = Math.pow(f, 1 / steps);
+957761	    const tick = () => { K.zoomAt(v.cx, v.cy, k); K.redraw(); if (++n < steps) requestAnimationFrame(tick); };
+957762	    requestAnimationFrame(tick);
+957763	  function pan(dx, dy) { const c = K.cam; K.setCam({ x: c.x + dx / c.s, y: c.y + dy / c.s, s: c.s }); K.redraw(); }
+957764	  function rotate(da) { if (!canRotate) return false; K.setCam({ r: (K.cam.r || 0) + da }); K.redraw(); return true; }
+957765	  function randomStar() {
+957766	    if (!K.NB) return;
+957767	    const recent = new Set(trail.slice(0, 10).map((x) => x[1]));
+957769	    for (let tries = 0; tries < 12; tries++) {
+957770	      i = Math.floor(Math.random() * K.NB);
+957771	      if (!recent.has(idx ? bodyName(i) : K.bodyPath(i))) break;
+957772	    closePanels(); goFile(i, -1);
+957773	  function neighbour(d) {
+957774	    const f = K.sel >= 0 ? A.bfo[K.sel] : K.focus, sib = [];
+957775	    for (let i = 0; i < K.NB; i++) if (A.bfo[i] === f) sib.push(i);
+957776	    if (!sib.length) { toast('No stars directly in ' + fname(f) + '/'); return; }
+957777	    sib.sort((a, b) => bodyName(a).localeCompare(bodyName(b)));
+957778	    const at = sib.indexOf(K.sel), n = at < 0 ? (d > 0 ? 0 : sib.length - 1) : (at + d + sib.length) % sib.length;
+957779	    K.centreOn(sib[n]); K.select(sib[n], -1);
+957780	  function copyLink() {
+957781	    const url = location.href.split('#')[0] + current();
+957782	    const ok = () => toast('Link copied: ' + (current() || 'this universe'));
+957783	    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(ok, () => toast(url));
+957784	    else toast(url);
+957785	  // ---------------------------------------------------------------- card section: the body's place, its neighbours, a link
+957786	  K.addCardSection('nav', (i, moon) => {
+957787	    if (idx) return `<div class="nav-card"><a href="#" data-nav="copy">copy link</a></div>`;
+957788	    const chain = []; for (let j = A.bfo[i]; j >= 0; j = A.fpar[j]) chain.unshift(j);
+957789	    return '<div class="nav-card"><div class="nav-sub">where: ' + chain.map((j) => `<a href="#" data-nav-gofolder="${j}">${esc(fname(j))}</a>`).join(' / ')
+957790	      + '</div><div class="nav-links"><a href="#" data-nav="prev">&#8592; neighbour</a><a href="#" data-nav="next">neighbour &#8594;</a>'
+957791	      + '<a href="#" data-nav="copy">copy link</a></div></div>';
+957792	  // ---------------------------------------------------------------- keys (registered keys run before the core's)
+957793	  const keymap = {
+957794	    '/': () => { openSearch(); return true; },
+957795	    'f': () => { if (searchPanel.hidden) openSearch(); else closePanels(); return true; },
+957796	    'r': () => { randomStar(); return true; },
+957797	    't': () => { openTrail(); return true; },
+957798	    'c': () => { copyLink(); return true; },
+957799	    '[': () => { neighbour(-1); return true; },
+957800	    ']': () => { neighbour(1); return true; },
+957801	    'ArrowLeft': (e) => { pan(-(e && e.shiftKey ? 240 : 80), 0); return true; },
+957802	    'ArrowRight': (e) => { pan(e && e.shiftKey ? 240 : 80, 0); return true; },
+957803	    'ArrowUp': (e) => { pan(0, -(e && e.shiftKey ? 240 : 80)); return true; },
+957804	    'ArrowDown': (e) => { pan(0, e && e.shiftKey ? 240 : 80); return true; },
+957805	    ',': () => rotate(-Math.PI / 24),
+957806	    '.': () => rotate(Math.PI / 24),
+957807	    'Escape': () => { closePanels(); return false; },   // let the core close its own card too
+957808	  for (const k in keymap) K.addKey(k, (ev) => { if (ev && ev.preventDefault && k !== 'Escape' && k !== ',' && k !== '.') ev.preventDefault(); return keymap[k](ev); });
+957809	  // ---------------------------------------------------------------- two-finger rotate (only when the core has cam.r)
+957810	  if (canRotate) {
+957811	    const cv = document.getElementById('sky'), P = new Map(); let rot = null;
+957812	    const ang = () => { const [a, b] = [...P.values()]; return Math.atan2(b[1] - a[1], b[0] - a[0]); };
+957813	    cv.addEventListener('pointerdown', (e) => { P.set(e.pointerId, [e.clientX, e.clientY]); if (P.size === 2) rot = { a: ang(), r: K.cam.r || 0 }; });
+957814	    cv.addEventListener('pointermove', (e) => {
+957815	      if (!P.has(e.pointerId)) return; P.set(e.pointerId, [e.clientX, e.clientY]);
+957816	      if (rot && P.size === 2) { let d = ang() - rot.a; if (Math.abs(d) > 0.06) K.setCam({ r: rot.r + d }); }
+957817	    const up = (e) => { P.delete(e.pointerId); if (P.size < 2) rot = null; };
+957819	  // ---------------------------------------------------------------- clicks inside nav UI
+957820	    const el = e.target.closest('[data-nav],[data-nav-row],[data-nav-trail],[data-nav-browse],[data-nav-gofolder]');
+957821	    if (!el) { if (!hintPanel.hidden && !e.target.closest('.kp')) dismissHint(); return; }
+957823	    const d = el.dataset;
+957824	    if (d.navRow != null) { cursor = +d.navRow; choose(cursor, true); return; }
+957825	    if (d.navTrail != null) { const x = trail[+d.navTrail]; const hit = x && K.findPath(x[1]); if (hit) { closePanels(); hit.kind === 'file' ? goFile(hit.i, -1) : goFolder(hit.i); } return; }
+957826	    if (d.navBrowse != null) { cursor = 0; qEl.value = ''; browse(+d.navBrowse); return; }
+957827	    if (d.navGofolder != null) { closePanels(); goFolder(+d.navGofolder); return; }
+957828	    switch (d.nav) {
+957829	      case 'close': closePanels(); break;
+957830	      case 'clear-trail': trail = []; try { sessionStorage.removeItem(TKEY); } catch (x) { /* ignore */ } drawTrail(); break;
+957831	      case 'hint-ok': dismissHint(); break;
+957832	      case 'zin': zoomBy(1.8); break;
+957833	      case 'zout': zoomBy(1 / 1.8); break;
+957834	      case 'rot0': K.setCam({ r: 0 }); K.redraw(); break;
+957835	      case 'prev': if (K.sel >= 0) neighbour(-1); break;
+957836	      case 'next': if (K.sel >= 0) neighbour(1); break;
+957837	      case 'copy': copyLink(); break;
+957839	  // ---------------------------------------------------------------- events -> hash, trail, controls
+957840	  K.on('select', (i) => { remember('file', idx ? bodyName(i) : K.bodyPath(i)); syncHash(); placePad(); dismissHint(); });
+957841	  K.on('deselect', () => { syncHash(); placePad(); });
+957842	  K.on('travel', (f) => { if (f > 0) remember('folder', K.folderPath(f)); syncHash(); });
+957843	  K.on('tap', () => { dismissHint(); return false; });
+957845	  if (location.hash) applyHash(true);
+957846	  if (!hintSeen && !location.hash) hintPanel.hidden = false;
+957847	  // self-test surface for Playwright (read-only helpers)
+957848	  window.__rkNav = Object.assign(api, {
+957849	    ready: true, search: (q) => search(q).map((e) => [e[0], e[1], e[2]]), goFile, goFolder, randomStar,
+957850	    openSearch, closePanels, current, trail: () => trail.slice(), canRotate,
+957851	// repokuiper-overlays.js (K3, ALBEDO-47): intelligence overlays for a repository Kuiper.
+957852	// Colour/size modes from the estate's own data, each with a legend and the key of its source (Kuiper's first law:
+957853	// no claim without a key). The manifest <page>.overlays.json lists the modes the build could line up with this cut;
+957854	// each mode's column <page>.ov-<mode>.json is fetched the first time that mode is chosen. A mode whose data is
+957855	// missing is not offered. "Entry points and reach" needs no extra data: it uses the page's own flags and edges.
+957856	// Positions are never touched or stored here; the core computes them from the ordinal law.
+957857	if (!window.KUIPER || !window.KUIPER.use) return;
+957858	window.KUIPER.use('overlays', (K) => {
+957859	  const esc = K.esc, fmt = K.fmt;
+957860	  const DIM = '#2f343d', ROLE = 'role';
+957861	  const reduce = () => K.reducedMotion || matchMedia('(prefers-reduced-motion: reduce)').matches;
+957862	  let man = null;                 // manifest {modes:{name:{title,state,legend,key,file,size}}}
+957863	  const data = {};                // name -> loaded mode object (or inline)
+957864	  let mode = ROLE, only = -1;     // only: legend row isolated (-1 = all)
+957865	  let reach = null;               // computed on first use: {n:Int32Array(per body entries reaching), pairs:Int32Array}
+957866	  let panel = null, btn = null, pulse0 = 0;
+957867	  // ------------------------------------------------------------ reach (from the page's own data)
+957868	  function computeReach() {
+957869	    if (reach) return reach;
+957870	    const NB = K.NB, out = K.arr.bout, ent = K.arr.bentry;
+957871	    const n = new Int32Array(NB), seen = new Int32Array(NB).fill(-1), pairs = [];
+957872	    const CAP = 6000;
+957873	    for (let e = 0; e < NB; e++) {
+957874	      if (!ent[e]) continue;
+957875	      const q = [e]; seen[e] = e;
+957876	      for (let h = 0; h < q.length; h++) {
+957877	        const a = q[h], o = out[a];
+957878	        for (let j = 0; j < o.length; j++) {
+957879	          const b = o[j];
+957880	          if (seen[b] === e) continue;
+957881	          seen[b] = e; n[b]++; q.push(b);
+957882	          if (pairs.length < CAP * 2) pairs.push(e, b);
+957883	    let mx = 1; for (let i = 0; i < NB; i++) if (n[i] > mx) mx = n[i];
+957884	    reach = { n, pairs: Int32Array.from(pairs), max: mx };
+957885	    return reach;
+957886	  const hasReach = () => !K.isIndex && K.D.edges && K.D.edges.length && K.D.files.some((f) => f[5] & 2);
+957887	  // ------------------------------------------------------------ modes
+957888	  function modeList() {
+957889	    const L = [[ROLE, 'Role (default)']];
+957890	    if (hasReach()) L.push(['reach', 'Entry points and reach']);
+957891	    const m = (man && man.modes) || {};
+957892	    for (const k of ['community', 'drift', 'clarity', 'identity', 'words', 'element', 'importance', 'faraday']) {
+957893	      if (m[k] && (k !== 'faraday' || !K.isIndex)) L.push([k, m[k].title]);
+957895	  function load(name) {
+957896	    if (data[name] || name === ROLE || name === 'reach') return Promise.resolve(data[name] || null);
+957897	    const m = man.modes[name];
+957898	    if (name === 'faraday' || man.inline) { data[name] = m; return Promise.resolve(m); }
+957899	    return K.loadJSON(m.file).then((d) => {
+957900	      if (d && Array.isArray(d.v) && d.v.length === K.NB) data[name] = d;
+957901	      return data[name] || null;
+957902	  const ramp = (x) => {          // 0..1 -> #2f343d .. #00ffff through #66ccff (site palette only), 7 steps (few batches)
+957903	    x = Math.round(Math.max(0, Math.min(1, x)) * 6) / 6;
+957904	    const a = [0x2f, 0x34, 0x3d], b = [0x66, 0xcc, 0xff], c = [0x00, 0xff, 0xff];
+957905	    const [p, q, k] = x < 0.5 ? [a, b, x * 2] : [b, c, (x - 0.5) * 2];
+957906	    return '#' + p.map((v, i) => Math.round(v + (q[i] - v) * k).toString(16).padStart(2, '0')).join('');
+957907	  function styler(name) {
+957908	    const d = data[name];
+957909	    const off = { col: DIM, alpha: 0.35 };
+957910	    if (name === 'reach') {
+957911	      const R = computeReach(), ent = K.arr.bentry;
+957912	      return (i) => {
+957913	        if (ent[i]) return (only < 0 || only === 0) ? { col: '#ffffff', scale: 1.5 } : off;
+957914	        const k = R.n[i] ? 1 : 2;
+957915	        if (only >= 0 && only !== k) return off;
+957916	        return R.n[i] ? { col: ramp(0.35 + 0.65 * R.n[i] / R.max) } : off;
+957918	    if (name === 'faraday') return (i) => (K.arr.bin[i].length ? { col: '#66ccff', scale: 1 + Math.min(1, K.arr.bin[i].length / 8) } : off);
+957919	    if (!d) return null;
+957920	    if (d.size) return (i) => (d.v[i] >= 0 ? { scale: 0.45 + 1.6 * d.v[i] / 1000, alpha: 0.4 + 0.6 * d.v[i] / 1000 } : { scale: 0.45, alpha: 0.3 });
+957921	    if (d.pct) return (i) => (d.v[i] >= 0 ? { col: ramp(d.v[i] / 100) } : off);
+957922	    const row = name === 'element' ? (i) => (d.v[i] >= 0 ? d.el_row[d.v[i]] : -1) : (i) => d.v[i];
+957923	    return (i) => {
+957924	      const r = row(i);
+957925	      if (r < 0 || r == null || (only >= 0 && r !== only)) return off;
+957926	      const L = d.legend[r];
+957927	      return L ? { col: L[1] } : off;
+957928	  function legendFor(name) {
+957929	    if (name === ROLE) return '';
+957930	    let rows, title, key, state;
+957931	      const R = computeReach();
+957932	      let reached = 0; for (let i = 0; i < K.NB; i++) if (R.n[i]) reached++;
+957933	      const ents = K.D.files.filter((f) => f[5] & 2).length;
+957934	      rows = [['entry point', '#ffffff', ents], ['reached (brighter = from more entries)', '#66ccff', reached],
+957935	        ['not reached through edges inside this repository', DIM, K.NB - reached - ents]];
+957936	      title = 'Entry points and reach'; state = 'rays: entry to every file it reaches through resolved edges';
+957937	      key = { source: 'this page: flags and edges', cut: K.D.cut };
+957938	    } else if (name === 'faraday') {
+957939	      const f = man.modes.faraday;
+957940	      title = f.title; state = f.state; key = f.key;
+957941	      rows = [['used by others: pulses its users when selected', '#66ccff', ''],
+957942	        ['measured: users changed with the used file in ' + Math.round(f.p * 100) + '% of ' + fmt(f.n) + ' cases', '#00ffff', '']];
+957943	      const d = data[name] || man.modes[name];
+957944	      rows = d.legend; title = d.title; key = d.key; state = d.state;
+957945	    const sized = (data[name] || {}).size;
+957946	    const lis = rows.map((r, k) => {
+957947	      const n = r[2] === '' || r[2] == null ? '' : ' <span class="ov-n">' + fmt(r[2]) + '</span>';
+957948	      const hub = r[3] >= 0 ? ' <a class="ov-hub" data-ovsel="' + r[3] + '" href="#">hub</a>' : '';
+957949	      const cls = only === k ? ' class="ov-on"' : (only >= 0 ? ' class="ov-off"' : '');
+957950	      return '<li' + cls + '><button type="button" data-ovcat="' + k + '"' + (sized ? ' disabled' : '') + '><i style="background:' +
+957951	        esc(r[1]) + '"></i>' + esc(r[0]) + n + '</button>' + hub + '</li>';
+957952	    return '<div class="ov-leg"><b>' + esc(title) + '</b>' + (state ? ' <span class="ov-state">' + esc(state) + '</span>' : '') +
+957953	      '<ol>' + lis + '</ol><p class="ov-key">key: ' + esc(key.source) + (key.cut ? ' @ ' + esc(key.cut) : '') +
+957954	      (only >= 0 ? ' &middot; <a href="#" data-ovcat="-1">show all</a>' : '') + '</p></div>';
+957955	  function setMode(name) {
+957956	    if (name !== ROLE && !modeList().some((m) => m[0] === name)) name = ROLE;
+957957	    return load(name).then(() => {
+957958	      if (name !== ROLE && name !== 'reach' && name !== 'faraday' && !data[name]) name = ROLE;  // data missing: hide
+957959	      if (mode !== name) only = -1;
+957960	      mode = name;
+957961	      const fn = name === ROLE ? null : styler(name);
+957962	      K.setStyler(fn ? 'ov-' + name : null, fn);
+957963	      K.legend(legendFor(name));
+957964	      if (btn) btn.textContent = name === ROLE ? 'colour' : 'colour: ' + shortName(name);
+957965	      renderPanel();
+957966	      K.emit('ov:mode', name);
+957967	      K.redraw();
+957968	  const shortName = (n) => ({ reach: 'reach', community: 'community', drift: 'drift', clarity: 'clarity', identity: 'identity',
+957969	    words: 'words', element: 'element', importance: 'size', faraday: 'faraday' }[n] || n);
+957970	  // ------------------------------------------------------------ panel (mode picker)
+957971	  function renderPanel() {
+957973	    panel.innerHTML = '<p class="ov-h">Colour and size by</p><ul class="ov-modes">' + modeList().map(([k, t]) =>
+957974	      '<li><button type="button" data-ovmode="' + k + '" aria-pressed="' + (k === mode) + '">' + esc(t) + '</button></li>').join('') +
+957975	      '</ul><p class="ov-note">Each mode is measured on this build cut; a mode without data for it is not offered.</p>';
+957976	  document.addEventListener('click', (ev) => {
+957977	    const t = ev.target.closest('[data-ovmode],[data-ovcat],[data-ovsel]');
+957979	    ev.preventDefault();
+957980	    if (t.dataset.ovmode) { setMode(t.dataset.ovmode); if (K.W < 760) { panel.hidden = true; K.setButtonOn('ov', false); } return; }
+957981	    if (t.dataset.ovsel) { K.select(+t.dataset.ovsel); return; }
+957982	    const c = +t.dataset.ovcat;
+957983	    only = (c < 0 || c === only) ? -1 : c;
+957984	    const fn = styler(mode);
+957985	    if (fn) K.setStyler('ov-' + mode, fn);
+957986	    K.legend(legendFor(mode)); K.redraw();
+957987	  // ------------------------------------------------------------ card
+957988	  const link = (i) => '<a data-sel="' + i + '">' + esc(K.D.files[i][0]) + '</a>';
+957989	  K.addCardSection('overlays', (i) => {
+957990	    if (K.isIndex || i < 0) {
+957991	      if (K.isIndex && i >= 0 && man) {
+957992	        const b = [];
+957993	        for (const [k, m] of Object.entries(man.modes)) if (m.v && m.v[i] >= 0) b.push(esc(m.title) + ': <b>' + m.v[i] + '%</b>');
+957994	        return b.length ? '<div class="ov-card">' + b.join('<br>') + '</div>' : '';
+957997	    const add = (name, html) => parts.push('<li' + (name === mode ? ' class="ov-cur"' : '') + '>' + html + '</li>');
+957998	    if (mode === 'reach' || reach) {
+957999	      add('reach', K.arr.bentry[i] ? 'Entry point: reaches <b>' + fmt(countFrom(i)) + '</b> files here' :
+958000	        'Reached from <b>' + fmt(R.n[i]) + '</b> entry point' + (R.n[i] === 1 ? '' : 's') + ' through edges inside this repository');
+958001	    let d = data.community;
+958002	    if (d && d.v[i] >= 0) add('community', 'Community: <b>' + esc(d.legend[d.v[i]][0]) + '</b>' + (d.legend[d.v[i]][3] >= 0 && d.legend[d.v[i]][3] !== i ? ' (hub ' + link(d.legend[d.v[i]][3]) + ')' : ''));
+958003	    d = data.drift;
+958005	      const near = [];
+958006	      for (const [a, b, s] of d.links) if (a === i || b === i) near.push(link(a === i ? b : a) + ' ' + Math.round(s / 10) + '%');
+958007	      const outs = d.outside.filter((x) => x[0] === i).map((x) => esc(x[1]) + ' &times;' + x[2]);
+958008	      if (d.v[i] >= 0 || near.length || outs.length) {
+958009	        add('drift', 'Near copies (CANDIDATE): ' + (d.v[i] >= 0 ? esc(d.legend[d.v[i]][0]) + '; ' : '') +
+958010	          (near.slice(0, 8).join(', ') || 'none here') + (outs.length ? '; in other repositories: ' + outs.slice(0, 4).join(', ') : '') +
+958011	          (d.safe.indexOf(i) >= 0 ? '; <b>safe to review</b>' : ''));
+958012	    d = data.clarity;
+958013	    if (d && d.v[i] >= 0) add('clarity', 'Clarity: <b>' + esc(d.legend[d.v[i]][0]) + '</b>');
+958014	    d = data.identity;
+958015	    if (d && d.v[i] >= 0) {
+958016	      const of = d.of.find((x) => x[0] === i);
+958017	      add('identity', 'Identity: <b>' + esc(d.legend[d.v[i]][0]) + '</b>' + (d.sim[i] ? ' (' + d.sim[i] + '% of lines)' : '') +
+958018	        (of ? ' &middot; of ' + (of[1] ? esc(of[1]) + ' file' : link(of[2])) : ''));
+958019	    d = data.words;
+958020	    if (d && d.fw[i].length) {
+958021	      const fns = K.D.files[i][11] || [];
+958022	      add('words', 'VEDIC words (CANDIDATE): ' + d.fw[i].map((w) => {
+958023	        const [word, id] = d.dict[w], lw = word.toLowerCase();
+958024	        const hit = fns.filter((f) => f.toLowerCase().indexOf(lw) >= 0).slice(0, 3);
+958025	        return '<b>' + esc(word) + '</b>' + (id ? ' <span class="ov-id">' + esc(id) + '</span>' : '') +
+958026	          (hit.length ? ' in ' + hit.map((f) => '<code>' + esc(f) + '</code>').join(', ') : '');
+958027	      }).join('; ') + (d.ids_key ? '<br><span class="ov-key">ids: ' + esc(d.ids_key.source) + '</span>' : ''));
+958028	    d = data.element;
+958029	      const e = d.els[d.v[i]];
+958030	      add('element', 'Element: <b>' + esc(e[0] || '?') + (e[1] ? ' ' + e[1] : '') + '</b> ' + esc(e[2]) +
+958031	        (e[4] && e[4] !== 'numbered' ? ' <span class="ov-state">' + esc(String(e[4]).toUpperCase()) + '</span>' : ''));
+958032	    d = data.importance;
+958033	    if (d && d.v[i] >= 0) add('importance', 'Importance: <b>' + d.v[i] + '</b> / 1000');
+958034	    if (mode === 'faraday' && man.modes.faraday) {
+958035	      const u = K.arr.bin[i].length, f = man.modes.faraday;
+958036	      add('faraday', u ? 'Faraday pulse: <b>' + u + '</b> file' + (u === 1 ? '' : 's') + ' here use this one; in the estate, users changed with the used file in <b>' +
+958037	        Math.round(f.p * 100) + '%</b> of ' + fmt(f.n) + ' measured cases' : 'Faraday pulse: no file here uses this one');
+958038	    if (!parts.length) return '';
+958039	    const keys = Object.keys(data).filter((k) => data[k].key).map((k) => esc(data[k].key.source)).join(', ');
+958040	    return '<div class="ov-card"><ul>' + parts.join('') + '</ul>' + (keys ? '<p class="ov-key">keys: ' + keys + ' @ ' + esc(man.cut || K.D.cut) + '</p>' : '') + '</div>';
+958041	  function countFrom(e) { const P = computeReach().pairs; let c = 0; for (let k = 0; k < P.length; k += 2) if (P[k] === e) c++; return c; }
+958042	  // ------------------------------------------------------------ drawing (allocation-free per frame)
+958043	  const box = { x0: 0, y0: 0, s: 1, cx: 0, cy: 0 };
+958044	  function frameBox() {
+958045	    const v = K.view(), c = K.cam, a = K.arr;
+958046	    box.s = c.s; box.cx = v.cx; box.cy = v.cy;
+958047	    box.x0 = a.fx[K.follow] + c.x; box.y0 = a.fy[K.follow] + c.y;
+958048	  const SX = (wx) => (wx - box.x0) * box.s + box.cx, SY = (wy) => (wy - box.y0) * box.s + box.cy;
+958049	  const onScreen = (x, y) => x > -40 && y > -40 && x < K.W + 40 && y < K.H + 40;
+958050	  K.addOverlay('ov-links', { z: 'under', draw(g) {
+958051	    if (K.isIndex || (mode !== 'reach' && mode !== 'drift')) return;
+958052	    const a = K.arr; frameBox();
+958053	    const sel = K.sel;
+958054	    if (mode === 'reach') {
+958055	      const P = computeReach().pairs;
+958056	      g.lineWidth = 1; g.strokeStyle = '#66ccff';
+958057	      g.globalAlpha = sel >= 0 ? 0.55 : 0.12;
+958059	      let drawn = 0;
+958060	      for (let k = 0; k < P.length && drawn < (sel >= 0 ? 3000 : 1200); k += 2) {
+958061	        const e = P[k], b = P[k + 1];
+958062	        if (sel >= 0 && e !== sel && b !== sel) continue;
+958063	        const x1 = SX(a.bx[e]), y1 = SY(a.by[e]), x2 = SX(a.bx[b]), y2 = SY(a.by[b]);
+958064	        if (!onScreen(x1, y1) && !onScreen(x2, y2)) continue;
+958065	        g.moveTo(x1, y1); g.lineTo(x2, y2); drawn++;
+958066	      g.stroke(); g.globalAlpha = 1;
+958067	    const d = data.drift; if (!d) return;
+958068	    g.lineWidth = 1.2; g.strokeStyle = '#ffae00'; g.setLineDash && g.setLineDash([4, 4]);
+958069	    g.globalAlpha = 0.5; g.beginPath();
+958070	    for (const L of d.links) {
+958071	      const [p, q] = L;
+958072	      if (sel >= 0 && p !== sel && q !== sel) continue;
+958073	      if (only >= 0 && d.v[p] !== only) continue;
+958074	      const x1 = SX(a.bx[p]), y1 = SY(a.by[p]), x2 = SX(a.bx[q]), y2 = SY(a.by[q]);
+958075	      if (!onScreen(x1, y1) && !onScreen(x2, y2)) continue;
+958076	      g.moveTo(x1, y1); g.lineTo(x2, y2);
+958077	    g.stroke(); g.setLineDash && g.setLineDash([]); g.globalAlpha = 1;
+958078	  K.addOverlay('ov-marks', { z: 'over', draw(g) {
+958079	    if (K.isIndex) return;
+958080	    const sel = K.sel, a = K.arr;
+958081	    if (sel < 0) return;
+958082	    frameBox();
+958083	    if (mode === 'faraday') {
+958084	      const users = a.bin[sel]; if (!users.length) return;
+958085	      const ph = reduce() ? 0.5 : ((performance.now() - pulse0) % 1600) / 1600;
+958086	      g.strokeStyle = '#00ffff'; g.lineWidth = 1.5;
+958087	      g.globalAlpha = reduce() ? 0.8 : 1 - ph;
+958088	      for (let j = 0; j < users.length; j++) {
+958089	        const u = users[j], x = SX(a.bx[u]), y = SY(a.by[u]);
+958090	        if (!onScreen(x, y)) continue;
+958091	        const r = Math.max(4, a.brw[u] * box.s) * (1.4 + 2.2 * ph);
+958092	        g.moveTo(x + r, y); g.arc(x, y, r, 0, Math.PI * 2);
+958093	    } else if (mode === 'words' && data.words && data.words.fw[sel].length) {
+958094	      const d = data.words, x = SX(a.bx[sel]), y = SY(a.by[sel]);
+958095	      if (!onScreen(x, y)) return;
+958096	      const r = Math.max(8, a.brw[sel] * box.s) + 14;
+958097	      g.font = '12px system-ui, sans-serif'; g.fillStyle = '#00ffff'; g.textAlign = 'center';
+958098	      const w = d.fw[sel];
+958099	      for (let k = 0; k < w.length; k++) {
+958100	        const ang = -Math.PI / 2 + (k - (w.length - 1) / 2) * 0.7;
+958101	        g.fillText(d.dict[w[k]][0], x + r * 1.6 * Math.cos(ang), y + r * 1.6 * Math.sin(ang));
+958102	      g.textAlign = 'start';
+958103	  K.onFrame(() => mode === 'faraday' && K.sel >= 0 && !reduce());
+958104	  K.on('select', () => { pulse0 = performance.now(); });
+958105	  // ------------------------------------------------------------ start
+958106	  function start(m) {
+958107	    man = m && m.modes ? m : { modes: {} };
+958108	    if (man.inline) for (const k in man.modes) data[k] = man.modes[k];
+958109	    if (modeList().length < 2) return;            // nothing to offer: no button, no legend
+958110	    panel = K.panel('ov');
+958111	    btn = K.addButton({ id: 'ov', label: 'colour', title: 'colour and size modes (c)', key: 'c', toggle: true,
+958112	      onClick(on) { panel.hidden = !on; if (on) renderPanel(); } });
+958113	    K.addKey('m', () => {                          // m: next mode
+958114	      const L = modeList(), k = L.findIndex((x) => x[0] === mode);
+958115	      setMode(L[(k + 1) % L.length][0]); return true;
+958116	    K.addKey('Escape', () => { if (panel && !panel.hidden) { panel.hidden = true; K.setButtonOn('ov', false); return true; } return false; });
+958117	    const want = (location.hash.match(/[#&]mode=([\w-]+)/) || [])[1];
+958118	    if (want) setMode(want);
+958119	  K.loadJSON('overlays').then(start, () => start(null));
+958126	// window.KUIPER is the plugin API (contract: /tmp/vk/kuiper4/CONTRACT.md, mirrored in build.py MODULES).
+958127	// Modules repokuiper-<name>.js register with KUIPER.use(name, (K) => {...}); they run once the data is in.
+958131	const cv = $('sky'), g = cv.getContext('2d', { alpha: false });
+958135	const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+958136	let D = null, NF = 0, NB = 0, ready = false;
+958139	let fsub, fcol, fsmall, frep, erep;                                          // level of detail per folder
+958140	let bsx, bsy, bsr, vis, nvis = 0, lw;                                  // per-frame screen cache (no per-frame allocation)
+958141	let dcol = null, dalpha = null, dscale = null, stylerName = null;      // display style (a plugin colour/size mode)
+958142	// Frame budget (large repositories, e.g. globalgrid2050 ~2,450 files / ~850 folders):
+958143	//  1. level of detail: a folder whose ring is smaller than lodPx on screen is drawn as one dot, and edges into it are
+958144	//     bundled into one arc per folder pair; lodPx grows while frames take longer than BUDGET_MS and shrinks back;
+958145	//  2. when the detail limit is reached, the canvas resolution steps down (res 1 -> 0.5 of the device ratio);
+958146	//  3. idle orbit motion is paced to 30 frames a second while frames are expensive (interaction stays at 60).
+958147	const LOD_MIN = 7, LOD_MAX = 48, BUDGET_MS = 24, EDGE_BUDGET = 900;  // ~40 frames a second
+958148	let edgePx = LOD_MIN, lodPx = LOD_MIN, emaMs = 0, lastSig = '', res = 1, cheap = 0, lastDraw = 0, dirty = true, paced = false;
+958150	const cam = { x: 0, y: 0, s: 1, r: 0 };   // r: rotation in radians (K2 two-finger rotate)
+958151	let cR = 1, sR = 0;
+958153	let t = 0, paused = RM, last = performance.now();
+958157	// ------------------------------------------------------------------ plugin registry
+958158	const H_ = { frame: [], overlays: [], cards: [], keys: {}, ev: {}, uses: [], panels: [] };
+958159	const emit = (e, ...a) => { let r = false; for (const f of (H_.ev[e] || [])) { try { if (f(...a) === true) r = true; } catch (x) { console.warn('kuiper ' + e, x); } } return r; };
+958179	  bsx = new Float64Array(NB); bsy = new Float64Array(NB); bsr = new Float64Array(NB); vis = new Int32Array(NB);
+958180	  lw = new Float32Array(NB).fill(-1);
+958191	  fsub = new Int32Array(NF); fsmall = new Uint8Array(NF); frep = new Int32Array(NF); erep = new Int32Array(NF);
+958192	  for (let i = 0; i < NB; i++) { let f = bfo[i]; while (f >= 0) { fsub[f]++; f = fpar[f]; } }
+958193	  restyle();
+958196	// display colour/alpha/size per body: role colour unless a plugin styler is active; folder dots take the most common
+958197	function restyle() {
+958198	  dcol = bcol.slice(); dalpha = null; dscale = null;
+958199	  const fn = H_.styler;
+958200	  if (fn) {
+958201	    dalpha = new Float32Array(NB).fill(NaN); dscale = new Float32Array(NB).fill(1);
+958202	      let s = null; try { s = fn(i); } catch (e) { s = null; }
+958203	      if (!s) continue;
+958204	      if (s.col) dcol[i] = s.col;
+958205	      if (s.alpha != null) dalpha[i] = Math.max(0.03, Math.min(1, s.alpha));
+958206	      if (s.scale != null) dscale[i] = Math.max(0.2, Math.min(6, s.scale));
+958207	  fcol = new Array(NF).fill('#a6adbb');
+958209	  for (let i = 0; i < NB; i++) { let f = bfo[i]; while (f >= 0) { tally[f][dcol[i]] = (tally[f][dcol[i]] || 0) + 1; f = fpar[f]; } }
+958219	let pathMap = null;
+958220	function findPath(p) {
+958221	  if (!pathMap) {
+958222	    pathMap = new Map();
+958223	    for (let i = 0; i < NF; i++) pathMap.set('d:' + fpath[i], i);
+958224	    for (let i = 0; i < NB; i++) pathMap.set('f:' + (IDX ? D.files[i][0] : bodyPath(i)), i);
+958225	  p = String(p || '').replace(/^\/+|\/+$/g, '');
+958226	  if (pathMap.has('f:' + p)) return { kind: 'file', i: pathMap.get('f:' + p) };
+958227	  if (pathMap.has('d:' + p)) return { kind: 'folder', i: pathMap.get('d:' + p) };
+958237	function toScreen(wx, wy, v) { v = v || view(); const c = Math.cos(cam.r), n = Math.sin(cam.r), dx = (wx - camX()) * cam.s, dy = (wy - camY()) * cam.s; return [dx * c - dy * n + v.cx, dx * n + dy * c + v.cy]; }
+958238	function toWorld(sx, sy, v) { v = v || view(); const c = Math.cos(cam.r), n = Math.sin(cam.r), dx = sx - v.cx, dy = sy - v.cy; return [(dx * c + dy * n) / cam.s + camX(), (-dx * n + dy * c) / cam.s + camY()]; }
+958239	// a screen-space drag (dx, dy) as a world-space camera offset, honouring rotation
+958240	function panBy(dx, dy) { const c = Math.cos(cam.r), n = Math.sin(cam.r); return [(dx * c + dy * n) / cam.s, (-dx * n + dy * c) / cam.s]; }
+958245	  ms = RM ? 0 : (ms == null ? 650 : ms);
+958246	  if (ms <= 0) { tween = null; cam.x = ox; cam.y = oy; cam.s = s; dirty = true; return; }
+958247	  tween = { t0: performance.now(), ms, x0: cam.x, y0: cam.y, l0: Math.log(cam.s), x1: ox, y1: oy, l1: Math.log(s) };
+958248	function travel(i) { focus = i; flyTo(i, 0, 0, fitScale(i)); crumb(); emit('travel', i); }
+958251	function goHome() { closeCard(); travel(home); }
+958257	  if (k >= 1) { tween = null; emit('camera'); }
+958266	const ovMs = {};
+958267	function overlays(z) {
+958268	  for (const o of H_.overlays) {
+958269	    if (o.z !== z) continue;
+958270	    const st = ovMs[o.name] || (ovMs[o.name] = { ema: 0, skip: false });
+958271	    if (!o.keep && st.ema > 4 && (st.skip = !st.skip)) continue;   // a slow overlay draws every other frame (keep: never)
+958273	    try { o.draw(g, K); } catch (e) { console.warn('kuiper overlay ' + o.name, e); }
+958275	    const ms = performance.now() - t0; st.ema = st.ema ? st.ema * 0.9 + ms * 0.1 : ms;
+958278	  const cx = camX(), cy = camY(), s = cam.s, vcx = v.cx, vcy = v.cy;
+958279	  cR = Math.cos(cam.r); sR = Math.sin(cam.r);
+958280	  const SX = (wx, wy) => ((wx - cx) * cR - (wy - cy) * sR) * s + vcx, SY = (wx, wy) => ((wx - cx) * sR + (wy - cy) * cR) * s + vcy;
+958283	  // stars: fixed by a seeded generator, drifting with the camera for depth (one path)
+958284	  const ox = cx * s * 0.004, oy = cy * s * 0.004;
+958285	  g.fillStyle = '#fff'; g.globalAlpha = 0.35; g.beginPath();
+958286	  for (const [a, b, c] of STARS) {
+958288	    const z = c > 0.85 ? 1.5 : 1; g.rect(x, y, z, z);
+958289	  g.fill();
+958290	  // orbits: every folder is a ring around its own centre (one path for the plain rings)
+958292	  let labels = 0; const flabels = [];
+958293	  g.globalAlpha = 0.16; g.strokeStyle = '#a6adbb'; g.beginPath();
+958294	  const big6 = 6 * Math.max(W, H);
+958295	    const R = fr[i] * s; if (R < 3) continue;
+958296	    const sx = SX(fx[i], fy[i]), sy = SY(fx[i], fy[i]);
+958298	    if (R > big6 && i !== focus) continue;
+958299	    if (i !== focus) { g.moveTo(sx + R, sy); g.arc(sx, sy, R, 0, TAU); }
+958300	    if (i > 0 && R > (showNames ? 26 : 60) && labels < 120) { labels++; flabels.push(i, sx, sy, R); }
+958302	  if (focus >= 0 && fr[focus] * s >= 3) {
+958303	    const sx = SX(fx[focus], fy[focus]), sy = SY(fx[focus], fy[focus]);
+958304	    g.globalAlpha = 0.55; g.strokeStyle = '#00ffff'; g.beginPath(); g.arc(sx, sy, fr[focus] * s, 0, TAU); g.stroke();
+958305	  g.font = '11px ui-monospace,Menlo,monospace'; g.textAlign = 'center';
+958306	  for (let j = 0; j < flabels.length; j += 4) {
+958307	    const i = flabels[j], isF = i === focus;
+958308	    g.globalAlpha = isF ? 0.95 : 0.7; g.fillStyle = isF ? '#00ffff' : '#a6adbb';
+958309	    g.fillText(D.folders[i][0] + (IDX ? '' : '/'), flabels[j + 1], Math.max(safeTop + 12, flabels[j + 2] - flabels[j + 3] - 4));
+958311	  // level of detail: fsmall 1 = folder drawn as one dot, 2 = inside such a folder; frep = the dot that stands for it
+958313	    if (p >= 0 && fsmall[p]) { fsmall[i] = 2; frep[i] = frep[p]; continue; }
+958314	    if (fr[i] * s >= lodPx || i === focus) { fsmall[i] = 0; frep[i] = -1; continue; }
+958315	    fsmall[i] = 1; frep[i] = i;
+958316	  // screen positions of every body not hidden inside a dot, once per frame
+958317	  nvis = 0;
+958318	    bsx[i] = SX(bx[i], by[i]); bsy[i] = SY(bx[i], by[i]);
+958319	    bsr[i] = Math.max(0.9, brw[i] * s * (dscale ? dscale[i] : 1));
+958321	    const r = bsr[i];
+958322	    if (bsx[i] < -r - 60 || bsx[i] > W + r + 60 || bsy[i] < -r - 60 || bsy[i] > H + r + 60) continue;
+958323	    vis[nvis++] = i;
+958324	  // edges, on demand, plus the selected body's own edges always. Edges into folders drawn as dots are bundled:
+958325	  // one arc per pair of dots, wider for more edges (level of detail for edges too)
+958327	  const curve = (x1, y1, x2, y2) => { g.moveTo(x1, y1); g.quadraticCurveTo((x1 + x2) / 2 - (y2 - y1) * 0.18, (y1 + y2) / 2 + (x2 - x1) * 0.18, x2, y2); };
+958328	  const arcs = (pairs, col, alpha, w) => {
+958331	    for (const [a, b] of pairs) { curve(bsx[a], bsy[a], bsx[b], bsy[b]); if (++n % 48 === 0) { g.stroke(); g.beginPath(); } }
+958332	  overlays('under');
+958333	  if (showEdges) {
+958334	    // edges have their own detail threshold (edgePx >= lodPx) that keeps the drawn arcs near EDGE_BUDGET
+958335	    const ep = Math.max(lodPx, edgePx);
+958336	    for (let i = 0; i < NF; i++) {
+958337	      const p = fpar[i];
+958338	      erep[i] = (p >= 0 && erep[p] >= 0) ? erep[p] : (frep[i] >= 0 ? frep[i] : (i !== focus && fr[i] * s < ep ? i : -1));
+958339	    const bundles = new Map(), single = [];
+958340	    const fsx = (f) => SX(fx[f], fy[f]), fsy = (f) => SY(fx[f], fy[f]);
+958341	    for (const [a, b] of D.edges) {
+958342	      const ra = erep[bfo[a]], rb = erep[bfo[b]];
+958343	      if (ra < 0 && rb < 0) { if (onScr(bsx[a], bsy[a]) || onScr(bsx[b], bsy[b])) single.push(a, b); continue; }
+958344	      if (ra >= 0 && ra === rb) continue;
+958345	      const ka = ra >= 0 ? ra : NF + a, kb = rb >= 0 ? rb : NF + b, key = ka < kb ? ka * 1e6 + kb : kb * 1e6 + ka;
+958346	      bundles.set(key, (bundles.get(key) || 0) + 1);
+958347	    g.globalAlpha = 0.14; g.strokeStyle = '#66ccff'; g.lineWidth = 1; g.beginPath();
+958348	    for (let j = 0, n = 0; j < single.length; j += 2) { curve(bsx[single[j]], bsy[single[j]], bsx[single[j + 1]], bsy[single[j + 1]]); if (++n % 48 === 0) { g.stroke(); g.beginPath(); } }
+958349	    const tiers = [[], [], []];
+958350	    for (const [key, n] of bundles) {
+958351	      const ka = Math.floor(key / 1e6), kb = key - ka * 1e6;
+958352	      const x1 = ka < NF ? fsx(ka) : bsx[ka - NF], y1 = ka < NF ? fsy(ka) : bsy[ka - NF];
+958353	      const x2 = kb < NF ? fsx(kb) : bsx[kb - NF], y2 = kb < NF ? fsy(kb) : bsy[kb - NF];
+958354	      if (!onScr(x1, y1) && !onScr(x2, y2)) continue;
+958355	      tiers[n >= 12 ? 2 : n >= 3 ? 1 : 0].push(x1, y1, x2, y2);
+958356	    const drawn = single.length / 2 + (tiers[0].length + tiers[1].length + tiers[2].length) / 4;
+958357	    if (drawn > EDGE_BUDGET && edgePx < 400) { edgePx = Math.max(lodPx, edgePx) * 1.25; dirty = true; }
+958358	    else if (drawn < EDGE_BUDGET * 0.4 && edgePx > lodPx) { edgePx = Math.max(lodPx, edgePx / 1.1); dirty = true; }
+958359	    tiers.forEach((a, k) => {
+958360	      g.globalAlpha = [0.14, 0.2, 0.28][k]; g.lineWidth = [1, 1.8, 3][k]; g.beginPath();
+958361	      for (let j = 0, n = 0; j < a.length; j += 4) { curve(a[j], a[j + 1], a[j + 2], a[j + 3]); if (++n % 48 === 0) { g.stroke(); g.beginPath(); } }
+958363	  if (sel >= 0) { arcs(bout[sel].map((b) => [sel, b]), '#66ccff', 0.85, 1.4); arcs(bin[sel].map((a) => [a, sel]), '#00ffff', 0.85, 1.4); }
+958365	  // folder dots, batched by colour
+958366	  const dots = {};
+958367	    if (fsmall[i] !== 1 || !fsub[i]) continue;
+958369	    const r = Math.max(1.2, Math.min(fr[i] * s * 0.5, 1 + Math.sqrt(fsub[i]) * 0.6));
+958370	    (dots[fcol[i]] || (dots[fcol[i]] = [])).push(sx, sy, r);
+958371	  g.globalAlpha = xray ? 0.5 : 0.75;
+958372	  for (const c in dots) {
+958373	    const a = dots[c]; g.fillStyle = c; g.beginPath();
+958374	    for (let j = 0; j < a.length; j += 3) { g.moveTo(a[j] + a[j + 2], a[j + 1]); g.arc(a[j], a[j + 1], a[j + 2], 0, TAU); }
+958376	  // bodies, batched by colour and brightness
+958378	  for (let n = 0; n < nvis; n++) {
+958379	    const i = vis[n], sx = bsx[i], sy = bsy[i], r = bsr[i];
+958380	    const al = dalpha && dalpha[i] === dalpha[i] ? dalpha[i] : (xray ? 0.5 : breach[i] ? 1 : 0.3);
+958381	    const k = dcol[i] + '|' + al.toFixed(2);
+958387	    const a = buckets[k], bar = k.lastIndexOf('|');
+958388	    g.globalAlpha = +k.slice(bar + 1); g.fillStyle = k.slice(0, bar); g.beginPath();
+958396	  // Labels never overlap: biggest bodies (and the selected one) first; a label that would collide with one already
+958397	  // drawn is left out until the user zooms in and the bodies spread apart. Text widths are measured once per body.
+958399	  for (let j = 0; j < labels2.length; j += 4) order.push(j);
+958400	  order.sort((a, b) => (labels2[b] === sel) - (labels2[a] === sel) || labels2[b + 3] - labels2[a + 3]);
+958402	  for (const j of order) {
+958403	    const i = labels2[j], text = D.files[i][0], x = labels2[j + 1] + labels2[j + 3] + 4, y = labels2[j + 2] + 4;
+958404	    if (lw[i] < 0) lw[i] = g.measureText(text).width;
+958405	    const box = [x - 2, y - 11, x + lw[i] + 2, y + 3];
+958406	    let clash = false;
+958407	    for (let q = 0; q < placed.length; q++) { const p = placed[q]; if (box[0] < p[2] && box[2] > p[0] && box[1] < p[3] && box[3] > p[1]) { clash = true; break; } }
+958408	    if (clash) continue;
+958409	    placed.push(box); g.globalAlpha = breach[i] ? 0.9 : 0.55; g.fillText(text, x, y);
+958412	  big.sort((a, b) => b[3] - a[3]);
+958415	    g.fillStyle = dcol[i];
+958419	      if (r > 34 && j < 40) { g.globalAlpha = 0.7; g.fillStyle = '#a6adbb'; g.font = '10px ui-monospace,Menlo,monospace'; g.fillText(D.files[i][11][j].split('(')[0], ms[j][0] + 4, ms[j][1] + 3); g.fillStyle = dcol[i]; }
+958421	    const sx = bsx[sel], sy = bsy[sel], r = bsr[sel];
+958424	  overlays('over');
+958425	  overlays('hud');
+958426	  g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
+958431	  for (const f of H_.frame) { try { if (f(now, dt) === true) dirty = true; } catch (e) { console.warn('kuiper onFrame', e); } }
+958433	  const sig = [cam.x, cam.y, cam.s, cam.r, follow, focus, sel, selMoon, showEdges, showNames, xray, W, H, safeTop, res].join();
+958434	  const still = sig === lastSig && !tween && !dirty;
+958435	  // idle orbit motion only (no input, no tween): paced to 30 frames a second while frames are expensive
+958436	  if (emaMs > BUDGET_MS * 0.7) paced = true; else if (emaMs < BUDGET_MS * 0.45) paced = false;
+958437	  const idleGap = paced ? 32 : 0;
+958438	  if (!(still && (paused || now - lastDraw < idleGap))) {
+958439	    lastSig = sig; dirty = false; lastDraw = now;
+958444	    // frame budget: the frame interval includes the GPU/raster time the draw call itself does not show, but a screen
+958445	    // capped at 30 Hz (phone low-power mode) is not slowness: cost = draw time + the interval beyond the usual one
+958446	    const base = Math.min(34, Math.max(8, pct(dtMs.slice(-120), 0.1)));
+958447	    const cost = ms + Math.max(0, dt - base);
+958449	    if (emaMs > BUDGET_MS && lodPx < LOD_MAX) { lodPx = Math.min(LOD_MAX, lodPx * 1.15); cheap = 0; }
+958450	    else if (emaMs > BUDGET_MS * 1.3 && res > 0.5) { res = Math.max(0.5, res * 0.8); cheap = 0; emaMs = BUDGET_MS; resize(); }
+958451	    else if (emaMs < BUDGET_MS * 0.5) {
+958452	      if (res < 1 && ++cheap > 90) { res = Math.min(1, res * 1.25); cheap = 0; resize(); }
+958453	      else if (res >= 1 && lodPx > LOD_MIN) lodPx = Math.max(LOD_MIN, lodPx / 1.05);
+958461	    const [x, y] = toScreen(bx[i], by[i], v), r = Math.max(0.9, brw[i] * cam.s * (dscale ? dscale[i] : 1));
+958477	  if (emit('tap', sx, sy)) return;
+958485	  sel = i; selMoon = moon == null ? -1 : moon; dirty = true;
+958487	  let h = '<button class="x" data-close aria-label="close">&#215;</button>';
+958509	  for (const s of H_.cards) {
+958510	    let x = ''; try { x = s.fn(i, selMoon) || ''; } catch (e) { console.warn('kuiper card ' + s.name, e); }
+958511	    if (x) h += `<section class="kc" data-kc="${esc(s.name)}">${x}</section>`;
+958513	  emit('select', i, selMoon);
+958514	function closeCard() { const was = sel; sel = -1; selMoon = -1; $('card').hidden = true; dirty = true; if (was >= 0) emit('deselect'); }
+958524	    + ` <span style="color:#a6adbb">&middot; ${fmt(fsub[focus])} bodies here</span>`;
+958527	  for (const f of (H_.keys[k] || [])) { try { if (f(ev) === true) return true; } catch (e) { console.warn('kuiper key ' + k, e); } }
+958530	    case 'Escape': closeCard(); $('find').hidden = true; $('help').hidden = true; for (const p of H_.panels) if (p.dataset.esc !== '0') p.hidden = true; break;
+958531	    case 'h': goHome(); break;
+958554	  DPR = Math.max(0.75, Math.min(2, window.devicePixelRatio || 1) * res);
+958560	  for (const p of H_.panels) if (p.dataset.top !== '0') p.style.top = (safeTop + 4) + 'px';
+958561	  if (ready) emit('resize');
+958563	const pts = new Map(); let drag = null, pinch = null, wheelT = 0;
+958577	    const [px, py] = panBy(mx - pinch.mx, my - pinch.my); cam.x -= px; cam.y -= py; pinch.mx = mx; pinch.my = my;
+958581	    if (drag.moved) { const [px, py] = panBy(dx, dy); cam.x = drag.cx - px; cam.y = drag.cy - py; }
+958584	  const moved = (drag && drag.moved) || pinch;
+958587	  if (pts.size === 1) { const [p] = [...pts.values()]; drag = { x: p[0], y: p[1], cx: cam.x, cy: cam.y, t: 0, moved: true }; } else if (pts.size === 0) { drag = null; if (moved) emit('camera'); }
+958590	cv.addEventListener('wheel', (e) => {
+958591	  e.preventDefault(); zoomAt(e.clientX, e.clientY, Math.exp(-e.deltaY * (e.deltaMode ? 0.05 : 0.0015)));
+958592	  clearTimeout(wheelT); wheelT = setTimeout(() => emit('camera'), 200);
+958595	  if (e.target && (e.target.id === 'q' || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable)) { if (e.key === 'Escape') key('Escape'); return; }
+958607	// ------------------------------------------------------------------ window.KUIPER: the plugin API (CONTRACT.md v1)
+958608	const pageBase = (document.body.dataset.json || '').replace(/\.json$/, '');
+958609	const jsonCache = {};
+958610	let legendEl = null;
+958611	const K = {
+958612	  version: 1,
+958613	  use(name, init) { H_.uses.push([name, init]); if (ready) runUse(name, init); },
+958614	  get D() { return D; }, get isIndex() { return IDX; }, get ready() { return ready; }, get NB() { return NB; }, get NF() { return NF; },
+958615	  get t() { return t; }, get W() { return W; }, get H() { return H; }, get safeTop() { return safeTop; }, get cam() { return cam; },
+958616	  get focus() { return focus; }, get sel() { return sel; }, get selMoon() { return selMoon; }, get follow() { return follow; },
+958617	  get homeFolder() { return home; }, get lodPx() { return lodPx; }, get paused() { return paused; }, get reducedMotion() { return RM; },
+958618	  get styler() { return stylerName; }, get edges() { return showEdges; },
+958619	  get arr() { return { fx, fy, fr, fpar, fdepth, fkids, fsub, fpath, bx, by, brw, bfo, breach, bentry, bout, bin, bsx, bsy, bsr, dcol }; },
+958620	  bodyPath, folderPath: (f) => fpath[f], findPath, view, toScreen, toWorld, collapsed,
+958621	  visibleBodies() { return Array.from(vis.subarray(0, nvis)); },
+958622	  select(i, moon) { select(i, moon); }, closeCard, travel, centreOn, pullBack, home: goHome, flyTo, zoomAt,
+958623	  goHome,
+958624	  setCam(c) { tween = null; if (c.x != null) cam.x = c.x; if (c.y != null) cam.y = c.y; if (c.s != null) cam.s = c.s; if (c.r != null) cam.r = c.r; dirty = true; },
+958625	  setPaused(b) { paused = !!b; setOn('p', paused); dirty = true; },
+958626	  setEdges(b) { showEdges = !!b; setOn('e', showEdges); },
+958627	  redraw() { dirty = true; },
+958628	  onFrame(fn) { H_.frame.push(fn); },
+958629	  addOverlay(name, o) { H_.overlays = H_.overlays.filter((x) => x.name !== name); H_.overlays.push({ name, z: o.z || 'over', draw: o.draw, keep: !!o.keep }); dirty = true; },
+958630	  removeOverlay(name) { H_.overlays = H_.overlays.filter((x) => x.name !== name); dirty = true; },
+958631	  setStyler(name, fn) { if (typeof name === 'function') { fn = name; name = 'custom'; } stylerName = fn ? name : null; H_.styler = fn || null; if (D) restyle(); emit('style', stylerName); },
+958632	  restyle() { if (D) restyle(); },
+958633	  addCardSection(name, fn) { H_.cards.push({ name, fn }); },
+958634	  addButton(o) {
+958635	    const b = document.createElement('button'); b.type = 'button'; b.id = 'kb-' + o.id; b.textContent = o.label; b.title = o.title || o.label;
+958636	    b.dataset.mod = o.id;
+958637	    b.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); const on = o.toggle ? !b.classList.contains('on') : true; if (o.toggle) b.classList.toggle('on', on); if (o.onClick) o.onClick(on); });
+958638	    const tools = $('tools'), upEl = $('up'), helpB = tools.querySelector('button[data-k="?"]');
+958639	    tools.insertBefore(b, helpB || upEl || null);
+958640	    if (o.key) K.addKey(o.key, () => { b.click(); return true; });
+958644	  setButtonOn(id, on) { const b = $('kb-' + id); if (b) b.classList.toggle('on', !!on); },
+958645	  addKey(k, fn) { (H_.keys[k] || (H_.keys[k] = [])).push(fn); },
+958646	  on(e, fn) { (H_.ev[e] || (H_.ev[e] = [])).push(fn); },
+958647	  emit,
+958648	  panel(id) {
+958649	    let p = $('kp-' + id); if (p) return p;
+958650	    p = document.createElement('div'); p.className = 'kp'; p.id = 'kp-' + id; p.hidden = true;
+958651	    p.style.top = (safeTop + 4) + 'px';
+958652	    document.body.appendChild(p); H_.panels.push(p); return p;
+958653	  legend(html) {
+958654	    if (!legendEl) { legendEl = document.createElement('div'); legendEl.id = 'kp-legend'; legendEl.className = 'kp kp-legend'; document.body.appendChild(legendEl); }
+958655	    legendEl.innerHTML = html || ''; legendEl.hidden = !html;
+958656	  loadJSON(suffix) {
+958657	    const url = pageBase + '.' + suffix + '.json';
+958658	    return jsonCache[url] || (jsonCache[url] = fetch(url).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+958659	  async ordinal(path) {
+958660	    if (!(window.crypto && crypto.subtle)) return null;
+958661	    const h = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(path)));
+958662	    return ((h[0] << 24) >>> 0) + (h[1] << 16) + (h[2] << 8) + h[3];
+958663	  esc, fmt,
+958664	  perf() { const o = {}; for (const k in ovMs) o[k] = +ovMs[k].ema.toFixed(2); return { lodPx, emaMs, res, dpr: DPR, ...window.__rk.stats(), overlays: o }; },
+958665	function runUse(name, init) { try { init(K); } catch (e) { console.error('kuiper module ' + name + ' failed', e); } }
+958666	window.KUIPER = K;
+958673	  lod() { return { px: lodPx, ema: emaMs, res, dpr: DPR }; },
+958675	  // flush = read one pixel after each frame, forcing the raster work into the measurement (true cost, not just JS)
+958676	  bench(n, flush) { const a = []; for (let k = 0; k < n; k++) { const t0 = performance.now(); t += 1 / 60; place(t); draw(); if (flush) g.getImageData(0, 0, 1, 1); a.push(performance.now() - t0); } return { frames: n, mean: a.reduce((x, y) => x + y, 0) / n, p50: pct(a, 0.5), p95: pct(a, 0.95) }; },
+958677	  setLod(px, r) { if (px != null) lodPx = px; if (r != null) { res = r; resize(); } },
+958678	  zoom(f) { zoomAt(W / 2, H / 2, f); },
+958686	  ready = true;
+958687	  for (const [name, init] of H_.uses) runUse(name, init);
+958776	# ---------------------------------------------------------------- plugin API (window.KUIPER, CONTRACT.md v1)
+958777	JS = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "repokuiper.js"), encoding="utf-8").read()
+958778	def test_plugin_api_surface():
+958779	    assert "window.KUIPER = K" in JS
+958780	    for name in ("use(", "onFrame(", "addOverlay(", "setStyler(", "addCardSection(", "addButton(", "addKey(",
+958781	                 "on(", "panel(", "legend(", "loadJSON(", "findPath", "visibleBodies(", "flyTo", "redraw("):
+958782	        assert name in JS, name
+958783	def test_modules_tagged_in_contract_order(built):
+958784	    page = open(out / "gridatlas.html", encoding="utf-8").read()
+958785	    present = build.modules()
+958786	    pos = [page.index(f'src="repokuiper-{m}.js"') for m in present]
+958787	    assert pos == sorted(pos)
+958788	    assert all(page.index('src="repokuiper.js"') < p for p in pos)
+958789	    for m in present:
+958790	        assert os.path.exists(out / f"repokuiper-{m}.js")
+958791	def test_failing_hook_hides_data_not_build(tmp_path, monkeypatch, capsys):
+958792	    g = __import__("test_no_tmp").tiny_graph()
+958793	    hook = tmp_path / "kuiper_nav.py"
+958794	    hook.write_text("def build(ctx):\n    raise RuntimeError('boom')\n")
+958795	    real = build.HERE
+958796	    monkeypatch.setattr(build, "HERE", str(tmp_path))
+958797	    for a in ("repokuiper.js", "repokuiper.css"):
+958798	        (tmp_path / a).write_text(open(os.path.join(real, a), encoding="utf-8").read())
+958800	    build.build(graph=g, src="", out=str(out))
+958801	    assert (out / "demo.html").exists() and "module nav data hook failed" in capsys.readouterr().err
+958802	def test_hook_cannot_overwrite_core_json(tmp_path, monkeypatch):
+958803	    (tmp_path / "kuiper_overlays.py").write_text("def build(ctx):\n    return {'demo.json': {}, 'demo.overlays.json': {'a': 1}}\n")
+958804	    assert json.load(open(out / "demo.json"))["files"]          # core data intact
+958805	def test_ordinal_collisions_broken_by_full_hash():
+958806	    rows = [["a.js", 1, 7], ["b.js", 1, 7], ["c.js", 2, 7], ["d.js", 1, 9]]
+958807	    paths = ["x/a.js", "x/b.js", "y/c.js", "x/d.js"]
+958808	    fixed = build.break_ties(rows, paths)
+958809	    assert fixed == 1
+958810	    first = min(("x/a.js", 0), ("x/b.js", 1), key=lambda p: __import__("hashlib").sha256(p[0].encode()).hexdigest())[1]
+958811	    assert rows[first][2] == 7                       # first by full hash keeps its ordinal
+958812	    other = 1 - first
+958813	    assert rows[other][2] == build.ordinal_window(paths[other], 1)
+958814	    assert rows[2][2] == 7 and rows[3][2] == 9       # other parents and non-colliders untouched
+958815	    again = [["a.js", 1, 7], ["b.js", 1, 7], ["c.js", 2, 7], ["d.js", 1, 9]]
+958816	    build.break_ties(again, paths)
+958817	    assert again == rows                             # deterministic
+958818	def test_no_sibling_ordinals_collide_in_real_data(built):
+958819	    _, per = built
+958820	        for rows in (d["folders"], d["files"]):
+958821	            keys = [(r[1], r[2]) for r in rows[1 if rows is d["folders"] else 0:]]
+958822	            assert len(keys) == len(set(keys)), repo
+958823	"""Tests for the K4 estate galaxy: kuiper_galaxy.py (build hook) and repokuiper-galaxy.js/.css. pytest, no network.
+958824	The Playwright part (skipped when Playwright or Chromium is missing) serves a synthetic build over 127.0.0.1 and checks
+958825	the galaxy in the browser at 390x844 and 1366x768: no page errors, arcs and tour loaded, a star opens into its own
+958826	folders and files with the SAME positions as build.py layout() (the placement law), a tour runs to the end, no
+958827	sideways scroll.
+958828	import build as kb  # noqa: E402
+958829	import kuiper_galaxy as kg  # noqa: E402
+958831	PALETTE = {'#000', '#0b0e14', '#2f343d', '#fff', '#a6adbb', '#66ccff', '#00ffff'}
+958832	    """Five repositories: alpha<->beta linked hard, gamma linked to beta once, delta and epsilon alone."""
+958833	    tree = {'alpha': ['a/x.js', 'a/y.js', 'a/deep/er/z.js', 'b/z.py', 'main.html'], 'beta': ['m.js', 'n/o.js', 'n/p.js'],
+958834	            'gamma': ['g.py', 'h/i.py'], 'delta': ['d.md'], 'epsilon': ['e/f.js', 'e/g.js']}
+958835	    for repo, paths in tree.items():
+958836	        for p in paths:
+958837	            files.append({'id': len(files), 'repo': repo, 'path': p, 'lines': 10 + 7 * len(files), 'role': 'logic',
+958838	                          'reachable': len(files) % 3 != 0, 'entry': p.endswith('.html'), 'signatures': ['def run(x)'],
+958839	                          'section': 1, 'title': p, 'synopsis': 'A file.', 'reached_from_entries': len(files) % 4})
+958840	    ix = {(f['repo'], f['path']): f['id'] for f in files}
+958841	    edges = [[ix['alpha', 'a/x.js'], ix['beta', 'm.js'], 'import'], [ix['alpha', 'a/y.js'], ix['beta', 'm.js'], 'import'],
+958842	             [ix['beta', 'n/o.js'], ix['alpha', 'a/x.js'], 'link'], [ix['gamma', 'g.py'], ix['beta', 'n/p.js'], 'link'],
+958843	             [ix['alpha', 'main.html'], ix['alpha', 'a/x.js'], 'script-src']]
+958844	    return {'cut': CUT, 'base': 'https://example.invalid/explore-code/', 'files': files, 'edges': edges,
+958845	            'repos': [{'repo': r, 'commit': c * 40} for r, c in zip(tree, 'abcde')],
+958846	            'roles': [{'id': 'logic', 'title': 'Logic', 'colour': '#66ccff'}],
+958847	            'sections': [{'section': 1, 'url': 's/0001.html'}]}
+958850	    g = graph()
+958851	    site = tmp_path / 'explore-code'
+958852	    out = site / 'kuiper'
+958853	    per = kb.build(graph=g, out=str(out), src='')
+958854	    gal = kg.build({'graph': g, 'per_repo': per, 'index': json.load(open(out / 'index.json')), 'out': str(out),
+958855	                    'slug': kb.slug, 'extras_dir': os.path.dirname(HERE)})['index.galaxy.json']
+958856	    return g, per, gal, site
+958857	# ------------------------------------------------------------------ the build hook
+958858	def test_communities_arcs_and_determinism(built):
+958859	    g, per, gal, _ = built
+958860	    groups = {c[0]: c[2] for c in gal['communities']}
+958861	    assert groups[kg.STANDALONE] == ['delta', 'epsilon']
+958862	    linked = [c for c in gal['communities'] if c[0] != kg.STANDALONE]
+958863	    assert sorted(r for c in linked for r in c[2]) == ['alpha', 'beta', 'gamma']
+958864	    arcs = {(a[0], a[1]): a for a in gal['arcs']}
+958865	    assert arcs['alpha', 'beta'][2:4] == [2, 1] and arcs['beta', 'gamma'][2:4] == [0, 1]
+958866	    assert arcs['alpha', 'beta'][5] == 'alpha/a/x.js -> beta/m.js'     # a real edge, named by keys
+958867	    assert ('alpha', 'alpha') not in arcs                               # inside-repo edges are not arcs
+958868	    again = kg.galaxy(graph(), per)
+958869	    assert json.dumps(again, sort_keys=True) == json.dumps(gal, sort_keys=True)
+958870	def test_tour_stops_have_keys_and_no_positions(built):
+958871	    _, per, gal, _ = built
+958872	    stops = gal['tour']
+958873	    assert 5 <= len(stops) <= 8
+958874	    for s in stops:
+958875	        assert s['text'] and s['key'] and s['title'], s
+958876	        assert not re.search(r'\b(x|y|theta|pos)\s*[:=]', json.dumps(s))
+958877	    kinds = [s['kind'] for s in stops]
+958878	    assert kinds[0] == 'galaxy' and kinds[-1] == 'end' and 'file' in kinds and 'arc' in kinds
+958879	    f = next(s for s in stops if s['kind'] == 'file')
+958880	    repo, path = f['target']
+958881	    assert repo in per and f['key'].startswith(f"{repo}@{per[repo]['commit'][:12]} {path}:1-")
+958882	def test_photon_rule_and_budget(built):
+958883	    g, _, gal, _ = built
+958884	    text = json.dumps(gal)
+958885	    assert len(text) <= 200_000
+958886	    assert 'def run' not in text and 'signatures' not in text            # no code text
+958887	    for word in ('god', 'divine', 'sacred', 'holy', 'prayer', 'worship'):
+958888	        assert not re.search(r'\b%s\b' % word, json.dumps(gal['tour']).lower())
+958889	def test_cluster_index_uses_the_law(built):
+958890	    _, _, gal, site = built
+958891	    idx = json.load(open(site / 'kuiper' / 'index.json'))
+958892	    kg.cluster_index(idx, gal)
+958893	    labels = [c[0] for c in gal['communities']]
+958894	    assert [f[0] for f in idx['folders'][1:]] == labels
+958895	    for name, parent, key in idx['folders'][1:]:
+958896	        assert parent == 0 and key == kb.ordinal('group:' + name)
+958897	    where = {r: i + 1 for i, c in enumerate(gal['communities']) for r in c[2]}
+958898	    assert all(f[1] == where[f[0]] for f in idx['files'])
+958899	    fx, files = kb.layout(idx['folders'], idx['files'], band=idx['band'])
+958900	    assert len(files) == len(idx['files']) and 'positions' not in idx and 'xy' not in json.dumps(idx)
+958901	def test_failing_input_leaves_no_galaxy(tmp_path):
+958902	    per = kb.build(graph=g, out=str(tmp_path / 'k'), src='')
+958903	    g2 = dict(g, edges=[])
+958904	    gal = kg.galaxy(g2, per)
+958905	    assert gal['arcs'] == [] and [c[0] for c in gal['communities']] == [kg.STANDALONE]
+958906	    assert 5 <= len(gal['tour']) <= 8
+958907	# ------------------------------------------------------------------ the page module
+958908	def test_js_and_css_rules():
+958909	    js = open(os.path.join(HERE, 'repokuiper-galaxy.js'), encoding='utf-8').read()
+958910	    css = open(os.path.join(HERE, 'repokuiper-galaxy.css'), encoding='utf-8').read()
+958911	    assert "KUIPER.use('galaxy'" in js and 'if (!K.isIndex) return;' in js
+958912	    assert not re.search(r'<script|import\s|cdn|unpkg|jsdelivr', js, re.I)
+958913	    assert not re.search(r'fetch\(', js.split("K.addOverlay('gx-inside'")[1].split('function drawLoading')[0])  # no fetch per frame
+958915	    for c in {c.lower() for c in re.findall(r'#[0-9a-fA-F]{3,8}\b', css)}:   # palette, optionally with alpha
+958916	        assert (c[:4] if len(c) in (4, 5) else c[:7]) in PALETTE, c
+958917	    for sel in re.findall(r'(^|})\s*([^{}@]+)\{', css):
+958918	        for part in sel[1].split(','):
+958919	            p = part.strip()
+958920	            if p and not p.startswith(('from', 'to')):
+958921	                assert p.startswith(('#kp-gx-', '.gx-')), p
+958922	# ------------------------------------------------------------------ the browser
+958923	def _serve(folder):
+958924	    class Q(http.server.SimpleHTTPRequestHandler):
+958925	    srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Q, directory=str(folder)))
+958927	@pytest.mark.parametrize('size', [(390, 844), (1366, 768)])
+958928	def test_browser_galaxy(built, size):
+958929	    sync = pytest.importorskip('playwright.sync_api')
+958930	    g, per, gal, site = built
+958931	    idx = json.load(open(out / 'index.json'))
+958932	    kg.cluster_index(idx, json.load(open(out / 'index.galaxy.json')))
+958933	    json.dump(idx, open(out / 'index.json', 'w'))
+958934	    srv = _serve(site)
+958935	        with sync.sync_playwright() as p:
+958937	            except Exception as e:  # noqa: BLE001
+958938	                pytest.skip(f'no chromium: {e}')
+958939	            pg = b.new_page(viewport={'width': size[0], 'height': size[1]})
+958940	            errs = []
+958942	            pg.goto(f'http://127.0.0.1:{srv.server_port}/kuiper/index.html')
+958943	            pg.wait_for_function('window.__gx && window.__gx.G', timeout=15000)
+958944	            assert pg.evaluate('__gx.arcs') == len(gal['arcs'])
+958945	            i = pg.evaluate("KUIPER.D.files.findIndex(f => f[0] === 'alpha')")
+958946	            pg.evaluate(f'__gx.enterRepo({i}, 0)')
+958947	            pg.wait_for_function(f'__gx.loaded({i}) && __gx.active === {i}', timeout=15000)
+958948	            lay = pg.evaluate(f'__gx.layout0({i})')
+958949	            d = per['alpha']
+958950	            fx, files = kb.layout(d['folders'], d['files'], band=d['band'])
+958951	            for a, b2 in zip(lay['folders'], fx):
+958952	                assert all(abs(u - v) < 1e-6 for u, v in zip(a, b2))
+958953	            for a, b2 in zip(lay['files'], files):
+958954	            pg.wait_for_timeout(900)
+958955	            pg.evaluate('KUIPER.redraw()')
+958956	            pg.wait_for_timeout(200)
+958957	            assert pg.evaluate('__gx.drawn().files') >= 1
+958958	            pg.evaluate('__gx.startTour()')
+958959	            for _ in range(len(gal['tour']) + 1):
+958960	                pg.evaluate('__gx.step(1)')
+958961	                pg.wait_for_timeout(250)
+958962	            assert pg.evaluate('__gx.tourAt') == pg.evaluate('__gx.stops') - 1
+958963	            pg.keyboard.press('Escape')
+958964	            assert pg.evaluate('__gx.tourAt') == -1
+958965	            assert pg.evaluate('document.documentElement.scrollWidth') <= size[0]
+958970	"""Tests for the K2 navigation module (repokuiper-nav.js / .css). No network.
+958971	Static rules (palette, no CDN, scoped CSS, 44px taps, plugin registration) always run; the pure helpers
+958972	(hash parsing, ranking, common ancestor) run under node when it is installed."""
+958973	JS = os.path.join(HERE, "repokuiper-nav.js")
+958974	CSS = os.path.join(HERE, "repokuiper-nav.css")
+958975	PALETTE = {"#000", "#0b0e14", "#2f343d", "#fff", "#a6adbb", "#66ccff", "#00ffff"}
+958976	CORE_IDS = ["sky", "hud", "line1", "line2", "crumb", "tools", "card", "find", "q", "list", "help", "err"]
+958978	    with open(p, encoding="utf-8") as f:
+958980	def test_files_exist():
+958981	    assert os.path.isfile(JS) and os.path.isfile(CSS)
+958982	def test_registers_as_plugin_and_no_network():
+958983	    s = read(JS)
+958984	    assert "KUIPER.use('nav'" in s
+958985	    assert not re.search(r"https?://", s), "no absolute URLs (no CDN, no network)"
+958986	    assert "fetch(" not in s, "nav loads no data"
+958987	    assert "eval(" not in s and "innerHTML = location" not in s
+958988	def test_css_palette_only():
+958989	    s = re.sub(r"/\*.*?\*/", "", read(CSS), flags=re.S)
+958990	    cols = {c.lower() for c in re.findall(r"#[0-9a-fA-F]{3,8}\b", s)}
+958991	    # #000c etc. are palette black with alpha
+958992	    base = {c[:4] if len(c) == 5 else c for c in cols}
+958993	    assert base <= PALETTE, base - PALETTE
+958994	def test_css_does_not_restyle_core_ids():
+958995	    for sel in re.findall(r"([^{}]+)\{", s):
+958996	        if sel.strip().startswith("@"):
+958997	        for cid in CORE_IDS:
+958998	            assert not re.search(r"#%s(?![\w-])" % re.escape(cid), sel), (cid, sel)
+958999	        for part in sel.split(","):
+959001	            assert part.startswith(("#kp-nav-", ".nav-")), part
+959002	def test_tap_targets_44px():
+959003	    s = read(CSS)
+959004	    assert re.search(r"\.nav-btn\{[^}]*min-height:44px", s)
+959005	    assert re.search(r"\.nav-list li\{[^}]*min-height:44px", s)
+959006	    assert "font-size:16px" in s  # search input: no iOS zoom-on-focus
+959007	def test_input_keys_do_not_reach_core():
+959008	    assert "e.stopPropagation();" in s.split("qEl.addEventListener('keydown'")[1][:200]
+959009	def test_reduced_motion_respected():
+959010	    assert "K.reducedMotion" in s and "reduced()" in s
+959011	NODE = shutil.which("node")
+959012	@pytest.mark.skipif(not NODE, reason="node not installed")
+959013	def test_pure_helpers_under_node():
+959014	    prog = r"""
+959015	const n = require(process.argv[1]);
+959017	out.h1 = n.parseHash('#file=src/a%20b/c.js&fn=run');
+959018	out.h2 = n.parseHash('#folder=docs');
+959019	out.h3 = n.parseHash('#bad=%E0%A4%A&file=x');
+959020	out.m1 = n.makeHash('file', 'src/a b/c.js', 'run');
+959021	out.m2 = n.makeHash('folder', '');
+959022	out.round = n.parseHash(n.makeHash('file', 'a/b c#d.js')).file;
+959023	const L = (s) => s.toLowerCase();
+959024	out.s_exact = n.score('build.py', 'tools/build.py', 'build.py');
+959025	out.s_prefix = n.score('build.py', 'tools/build.py', 'bui');
+959026	out.s_sub = n.score('rebuild.py', 'tools/rebuild.py', 'build');
+959027	out.s_path = n.score('x.py', 'build/x.py', 'build');
+959028	out.s_fuzzy = n.score('repokuiper.js', 'tools/repokuiper.js', 'rkjs');
+959029	out.s_none = n.score('a.py', 'b/a.py', 'zzz');
+959030	// folders: 0 root, 1 a (0), 2 b (1), 3 c (1), 4 d (0)
+959031	const fpar = [-1, 0, 1, 1, 0], fdepth = [0, 1, 2, 2, 1];
+959032	out.ca1 = n.commonAncestor(2, 3, fpar, fdepth);
+959033	out.ca2 = n.commonAncestor(2, 4, fpar, fdepth);
+959034	out.ca3 = n.commonAncestor(2, 1, fpar, fdepth);
+959036	    r = subprocess.run([NODE, "-e", prog, JS], capture_output=True, text=True, timeout=30)
+959037	    assert r.returncode == 0, r.stderr
+959038	    o = json.loads(r.stdout)
+959039	    assert o["h1"] == {"file": "src/a b/c.js", "fn": "run"}
+959040	    assert o["h2"] == {"folder": "docs"}
+959041	    assert o["h3"] == {"file": "x"}
+959042	    assert o["m1"] == "#file=src/a%20b/c.js&fn=run"
+959043	    assert o["m2"] == ""
+959044	    assert o["round"] == "a/b c#d.js"
+959045	    assert o["s_exact"] > o["s_prefix"] > o["s_sub"] > o["s_path"] > o["s_fuzzy"] > 0
+959046	    assert o["s_none"] == -1
+959047	    assert (o["ca1"], o["ca2"], o["ca3"]) == (1, 0, 1)
+959048	"""Tests for kuiper_overlays.py (K3 overlays build hook). pytest, no network."""
+959049	import kuiper_overlays as ko  # noqa: E402
+959050	    for repo, paths in (('alpha', ['a/x.js', 'a/y.js', 'b/z.py', 'main.html']), ('beta', ['m.js', 'n/o.js'])):
+959051	            files.append({'id': len(files), 'repo': repo, 'path': p, 'lines': 10, 'role': 'logic',
+959052	                          'reachable': True, 'entry': p == 'main.html', 'signatures': ['def clampValue(x)'],
+959053	                          'section': '', 'title': p})
+959054	    return {'cut': CUT, 'base': '', 'files': files, 'edges': [[3, 0, 'load'], [0, 1, 'import'], [4, 5, 'import']],
+959055	            'repos': [{'repo': 'alpha', 'commit': 'a' * 40}, {'repo': 'beta', 'commit': 'b' * 40}],
+959056	            'roles': [{'id': 'logic', 'title': 'Logic', 'colour': '#66ccff'}], 'sections': []}
+959057	def site(tmp, g, cut=CUT, vedic=True):
+959058	    s = tmp / 'explore-code'
+959059	    (s / 'lab').mkdir(parents=True)
+959060	    keys = ['%s@%s:%s' % (f['repo'], 'c' * 12, f['path']) for f in g['files']]
+959061	    (s / 'lab' / 'keys.json').write_text(json.dumps({'cut': cut, 'k': keys}))
+959062	    (s / 'lab' / 'communities.json').write_text(json.dumps({
+959063	        'cut': cut, 'n': str(len(keys)), 'rules': 'r', 'cols': {'c': [0, 0, 1, 0, 1, -1]},
+959064	        'legend': {'c': ['id', 'label', 'size', 'hub_file'], 'rows': [[0, 'maps', 3, 3], [1, 'data', 2, 2]]}}))
+959065	    (s / 'lab' / 'drift.json').write_text(json.dumps({
+959066	        'cut': cut, 'n': str(len(keys)), 'rules': 'r', 'cols': {'fam': [0, 0, -1, -1, 0, -1]},
+959067	        'edges': [0, 1, 900, 0, 4, 800], 'safe_review': [1]}))
+959068	    (s / 'clarity').mkdir()
+959069	    (s / 'clarity' / 'clarity.json').write_text(json.dumps({
+959070	        'cut': cut, 'categories': ['core', 'copy'], 'titles': {'core': 'Unique', 'copy': 'Copy'},
+959071	        'file_category': ['core', 'copy', 'core', 'core', 'copy', 'core']}))
+959072	    (s / 'identity').mkdir()
+959073	    fl = {}
+959075	        fl[str(f['id'])] = {'verdict': {'verdict': 'near-copy-of' if f['id'] == 1 else 'unique',
+959076	                                        'of_file': 0 if f['id'] == 1 else None, 'similarity': 0.9 if f['id'] == 1 else None},
+959077	                            'vedic': {'candidates': [{'word': 'CLAMP', 'score': 60}, {'word': 'VALUE', 'score': 50}] if vedic else []}}
+959078	    (s / 'identity' / 'identity-files.json').write_text(json.dumps({'graph': {'cut': cut, 'sha256': 'f' * 64}, 'files': fl}))
+959080	def run(tmp, g, s, src=''):
+959081	    out = s / 'kuiper'
+959082	    return ko.build({'graph': g, 'per_repo': per, 'index': idx, 'out': str(out), 'site': str(s), 'src': src,
+959083	                     'extras_dir': os.path.dirname(HERE), 'slug': kb.slug})
+959084	def test_modes_line_up_with_bodies(tmp_path):
+959085	    res = run(tmp_path, g, site(tmp_path, g))
+959086	    man = res['alpha.overlays.json']
+959087	    assert {'community', 'drift', 'clarity', 'identity', 'words'} <= set(man['modes'])
+959088	    for name, m in man['modes'].items():
+959089	        d = res['alpha.ov-%s.json' % m['file'][3:]] if 'file' in m else None
+959090	            assert len(d['v']) == man['n'] == 4
+959091	            assert d['key']['source'] and d['key']['cut'] == CUT     # no claim without a key
+959092	    # bodies sorted by path: a/x.js(0) a/y.js(1) b/z.py(2) main.html(3)
+959093	    com = res['alpha.ov-community.json']
+959094	    assert [com['legend'][v][0] for v in com['v']] == ['maps', 'maps', 'data', 'maps']
+959095	    assert com['legend'][0][3] == 3                          # hub main.html is body 3 of alpha
+959096	    dr = res['alpha.ov-drift.json']
+959097	    assert dr['links'] == [[0, 1, 900]] and dr['safe'] == [1] and dr['outside'] == [[0, 'beta', 1]]
+959098	    idn = res['alpha.ov-identity.json']
+959099	    assert idn['v'][1] == 2 and idn['sim'][1] == 90 and idn['of'] == [[1, '', 0]]
+959100	    w = res['alpha.ov-words.json']
+959101	    assert [w['dict'][k][0] for k in w['fw'][0]] == ['CLAMP', 'VALUE']
+959102	    assert w['title'] == 'VEDIC words'
+959103	    assert 'identity' in res['index.overlays.json']['modes']
+959104	def test_other_cut_hides_modes(tmp_path):
+959105	    s = site(tmp_path, g, cut='1999-01-01T00:00:00+00:00')
+959106	    os.remove(s / 'lab' / 'keys.json')                       # without keys the cut must match
+959107	    res = run(tmp_path, g, s)
+959108	    assert res['alpha.overlays.json']['modes'] == {}
+959109	    assert not [k for k in res if '.ov-' in k]
+959110	def test_missing_sources_hide_modes(tmp_path):
+959111	    s = tmp_path / 'explore-code'
+959112	    s.mkdir()
+959113	    assert res['beta.overlays.json']['modes'] == {}
+959114	def test_photon_rule_and_real_names_kept(tmp_path):
+959115	    s = site(tmp_path, g)
+959116	    c = json.load(open(s / 'lab' / 'communities.json'))
+959117	    c['legend']['rows'][0][1] = 'shared VEDIC fingerprints'
+959118	    (s / 'lab' / 'communities.json').write_text(json.dumps(c))
+959119	    blob = json.dumps(res)
+959120	    assert 'shared VEDIC fingerprints' in blob               # real tool names are shown as they are
+959121	    assert 'def clampValue' not in blob                      # no code text
+959122	        assert len(json.dumps(obj, separators=(',', ':'))) <= 60000, name
+959123	def test_vedic_ids_from_dictionary_at_graph_commit(tmp_path):
+959124	    src = tmp_path / 'src'
+959125	    repo = src / 'vedic-'
+959126	    (repo / 'data').mkdir(parents=True)
+959127	    (repo / 'data' / 'dictionary.json').write_text(json.dumps({'entries': [
+959128	        {'word': 'CLAMP', 'gg_id': 'GG2050-VEDIC-000042'}]}))
+959129	    git = ['git', '-C', str(repo), '-c', 'user.email=t@t', '-c', 'user.name=t']
+959130	    subprocess.run(['git', 'init', '-q', str(repo)], check=True)
+959131	    subprocess.run(git + ['add', '.'], check=True)
+959132	    subprocess.run(git + ['commit', '-qm', 'd'], check=True)
+959133	    head = subprocess.run(git + ['rev-parse', 'HEAD'], capture_output=True, check=True, text=True).stdout.strip()
+959134	    g['repos'].append({'repo': 'vedic-', 'commit': head})
+959135	    res = run(tmp_path, g, site(tmp_path, g), src=str(src))
+959136	    assert dict(map(tuple, w['dict'])) == {'CLAMP': 'GG2050-VEDIC-000042', 'VALUE': ''}
+959137	    assert w['ids_key']['source'] == 'vedic-@%s:data/dictionary.json' % head
+959138	    g['repos'][-1]['commit'] = '0' * 40                      # another commit: no ids, words still shown
+959139	    res = run(tmp_path / 'b', g, site(tmp_path / 'b', g), src=str(src)) if (tmp_path / 'b').mkdir() is None else None
+959140	    assert all(not x[1] for x in res['alpha.ov-words.json']['dict'])
+959141	REAL = os.environ.get('KUIPER_SITE', '')
+959142	@pytest.mark.skipif(not (REAL and os.path.isdir(os.path.join(REAL, 'kuiper'))), reason='KUIPER_SITE not set')
+959143	def test_real_site_budget(tmp_path):
+959144	    g = json.load(open(os.path.join(REAL, 'build_graph.json')))
+959145	    out = tmp_path / 'kuiper'
+959146	    res = ko.build({'graph': g, 'per_repo': per, 'index': json.load(open(out / 'index.json')), 'out': str(out),
+959147	                    'site': REAL, 'extras_dir': os.path.dirname(HERE), 'slug': kb.slug})
+959148	        assert len(json.dumps(obj, separators=(',', ':'), ensure_ascii=False).encode()) <= 60000, name
+959155	ALL_SIZES = [("phone", 390, 844, True), ("tablet", 820, 1180, True), ("laptop", 1366, 768, False), ("desktop", 1920, 1080, False)]
+959156	SIZES = [s for s in ALL_SIZES if s[0] in ("phone", "laptop")] if os.environ.get("RK_ALL_SIZES") != "1" else ALL_SIZES
+959172	            ctx.add_init_script("try { localStorage.setItem('kuiper-nav-hint-v1', '1'); } catch (e) {}")  # returning visitor
+959176	                # a 404 for a sibling site section (../seethrough/, ../pilot/: present on the live site, optional links)
+959177	                # is not an error of this page; a 404 for a Kuiper file beside the page is
+959178	                page.on("console", lambda m, e=errors: m.type == "error" and not m.text.startswith("Failed to load resource") and e.append(m.text))
+959179	                page.on("response", lambda r, e=errors: r.status >= 400 and "/" not in r.url.split("/", 3)[3] and e.append(f"{r.status} {r.url}"))
+959187	                       "draw_ms_mean": round(bench["mean"], 2), "draw_ms_p50": round(bench["p50"], 2), "draw_ms_p95": round(bench["p95"], 2),
+959188	                       "sideways": page.evaluate("document.documentElement.scrollWidth > innerWidth + 1"),
+959189	                       "kuiper_api": page.evaluate("!!(window.KUIPER && KUIPER.ready && KUIPER.version === 1)"),
+959190	                       "modules": page.evaluate("[...document.scripts].map(s => s.getAttribute('src')).filter(s => s && s.startsWith('repokuiper-'))"),
+959191	                       "lod": page.evaluate("__rk.lod()")}
+959214	                fail = bool(errors) or rec["sideways"] or not rec["kuiper_api"] or rec["draw_ms_p50"] > 16 or rec.get("layout_max_diff", 0) > 1e-9 or rec.get("card_open") is False
+959241	# Pilot-200 modules (W10 CAPSTAN-41): every theme/pilot-<name>.js / .css is copied to pilot/ and tagged into the page
+959242	# at the markers below, in contract order (CONTRACT.md section 1: plain tags, no defer). Absent modules get no tag.
+959243	PILOT_MODULE_ORDER = ('estate', 'goto', 'modes', 'ukpn', 'grid', 'repd', 'vicinity', 'lightning', 'nav')
+959244	PILOT_MODULE_RE = re.compile(r'^pilot-([a-z0-9]+)\.(js|css)$')
+959245	PILOT_CSS_MARK, PILOT_JS_MARK = '<!--pilot-module-css-->', '<!--pilot-module-js-->'
+959246	DRONE_ALIAS = ('drone/index.html', '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Drone View</title>'
+959247	               '<meta http-equiv="refresh" content="0; url=../pilot/index.html"><link rel="canonical" href="../pilot/index.html"></head>'
+959248	               '<body><p><a href="../pilot/index.html">Open Drone View</a></p><script>location.replace("../pilot/index.html"+location.search+location.hash)</script></body></html>')
+959263	def pilot_modules(here: Path = HERE) -> list[tuple[str, str]]:
+959264	    """[(name, ext)] of shipped Pilot modules, contract order first, then any others by name."""
+959266	    for f in here.iterdir():
+959267	        m = PILOT_MODULE_RE.match(f.name)
+959268	        if m and f.is_file():
+959269	            found.setdefault(m.group(1), set()).add(m.group(2))
+959270	    rank = {n: i for i, n in enumerate(PILOT_MODULE_ORDER)}
+959271	    names = sorted(found, key=lambda n: (rank.get(n, len(rank)), n))
+959272	    return [(n, e) for n in names for e in ('css', 'js') if e in found[n]]
+959273	def pilot_module_html(page: str, here: Path = HERE) -> str:
+959274	    """Cache-bust the module tags written literally in pilot.html (so Explore Code's build sees the edges), drop a
+959275	    tag whose file is missing, and add after the markers only modules found on disk but not tagged. Also versions
+959276	    pilot.css / pilot.js."""
+959277	    mods = pilot_modules(here)
+959278	    have = {(n, e) for n, e in mods}
+959279	    tag_re = re.compile(r'<link rel="stylesheet" href="pilot-([a-z0-9]+)\.css">|<script src="pilot-([a-z0-9]+)\.js"></script>\n?')
+959280	    tagged = set()
+959281	    def bust(m):
+959282	        n, e = (m.group(1), 'css') if m.group(1) else (m.group(2), 'js')
+959283	        if (n, e) not in have:
+959285	        tagged.add((n, e))
+959286	        v = _ver(here / f'pilot-{n}.{e}')
+959287	        return (f'<link rel="stylesheet" href="pilot-{n}.css?v={v}">' if e == 'css'
+959288	                else f'<script src="pilot-{n}.js?v={v}"></script>' + ('\n' if m.group(0).endswith('\n') else ''))
+959289	    page = tag_re.sub(bust, page)
+959290	    css = ''.join(f'<link rel="stylesheet" href="pilot-{n}.css?v={_ver(here / f"pilot-{n}.css")}">' for n, e in mods if e == 'css' and (n, e) not in tagged)
+959291	    js = ''.join(f'<script src="pilot-{n}.js?v={_ver(here / f"pilot-{n}.js")}"></script>' for n, e in mods if e == 'js' and (n, e) not in tagged)
+959292	    if css:
+959293	        page = page.replace(PILOT_CSS_MARK, PILOT_CSS_MARK + css, 1)
+959294	    if js:
+959295	        page = page.replace(PILOT_JS_MARK, PILOT_JS_MARK + js, 1)
+959296	    for core in ('pilot.css', 'pilot.js'):
+959297	        if (here / core).is_file():
+959298	            page = re.sub(r'((?:href|src)=")' + re.escape(core) + '"', r'\g<1>' + core + '?v=' + _ver(here / core) + '"', page, count=1)
+959304	    files = list(PILOT_FILES) + [(f'pilot-{n}.{e}', f'pilot/pilot-{n}.{e}') for n, e in pilot_modules(HERE)]
+959305	    for src_name, dst_rel in files:
+959311	    new = inject_html(pilot_module_html(src_page.read_text(encoding='utf-8'), HERE), page_tags(PILOT_PAGE[1], '../', vers))
+959413	        if rel.startswith('theme/') or rel == DRONE_ALIAS[0]:
+959422	    if ide and (site / 'pilot' / 'index.html').is_file():   # Drone View: a short link to the Pilot page
+959423	        a = site / DRONE_ALIAS[0]
+959424	        if not a.exists() or a.read_text(encoding='utf-8') != DRONE_ALIAS[1]:
+959425	            a.parent.mkdir(parents=True, exist_ok=True); a.write_text(DRONE_ALIAS[1], encoding='utf-8')
+959435	/* Pilot module "estate" (W10 / CAPSTAN-41): estate originals vendored VERBATIM, as PILOT.estate. GENERATED by
+959436	   theme/pilot_estate.py; do not edit by hand. Each block below is the pinned source with only the leading
+959437	   `export ` keyword removed and each `import {..} from` turned into `const {..} = <earlier block>` (identity kept for
+959438	   Modular Star / Spiders); test_pilot_geo.py checks it byte for byte.
+959439	   PILOT.geo = PILOT.estate.geo: the ONE geodesy for Drone View. Earth model R_ATLAS = 6378.137 km, as GridAtlas, the
+959440	   Ventus Grid Engine and Pipeline News, so the same two points give the same number everywhere; a screening
+959441	   approximation (about 0.1 % from the ellipsoid in the UK). Every distance is straight-line, never a route.
+959442	   geo: Ventusltd/grid-distance-maths@8e91b07d8312acca5bcaef43e839f06a3b1d642a src/geodesy.mjs (file sha256 69234c6996c547551237284f87f29d47f05e85916c463f91dc6928f34aaeede3, Apache-2.0, Ventus Ltd)
+959443	   engine: Ventusltd/ventus-grid-engine@ad566356a44e006682e956483d569f31ddbb9630 engine/v9-geodesy.js (file sha256 af9b5a8796b51a1e4368491b98961a197adec539f2fa0f3ed226552a876864bb, Apache-2.0, Ventus Ltd)
+959444	   nearest: Ventusltd/ventus-grid-engine@69b4e88c8464f0310bd67e47ec83ee8afa9e1921 engine/v9-nearest-search.js (file sha256 28cc8b973f9c294882ceffa9e27c3a2f14062e5263a8f82a08f5a861fb2b43fc, Apache-2.0, Ventus Ltd)
+959445	   deeplink: Ventusltd/ventus-grid-engine@69b4e88c8464f0310bd67e47ec83ee8afa9e1921 deeplink/contract.js (file sha256 ed436968f622c865b8457a6d99d546fa6a84d8f5e056c78b2761c9e4187e7ad7, Apache-2.0, Ventus Ltd)
+959446	   lightning: Ventusltd/ventus-grid-engine@69b4e88c8464f0310bd67e47ec83ee8afa9e1921 engine/lightning-click-context.js (file sha256 a4375943d9fa1cc429ec31667ddaad5987dad1f069871691e591727a8655a229, Apache-2.0, Ventus Ltd)
+959450	  // ==== geo: Ventusltd/grid-distance-maths@8e91b07d8312acca5bcaef43e839f06a3b1d642a src/geodesy.mjs (verbatim, export keywords removed)
+959451	  var geo = (function () {
+959452	// >>> geo begin
+959467	const R_MEAN = 6371.0088;
+959472	const R_UK = 6384.7272;
+959473	const WGS84 = Object.freeze({
+959483	function curvatureKm(latDeg) {
+959490	function localScaleKm(latDeg) {
+959499	function distanceKm(lon1, lat1, lon2, lat2, radius = R_ATLAS) {
+959510	function distanceEllipsoidalKm(lon1, lat1, lon2, lat2) {
+959542	function pathLengthKm(coords, radius = R_ATLAS) {
+959556	function destinationPoint(lon, lat, km, bearingDeg, radius = R_ATLAS) {
+959576	function distanceToSegmentKm(lon, lat, aLon, aLat, bLon, bLat, radius = R_ATLAS) {
+959589	function distanceToLineKm(lon, lat, coords, radius = R_ATLAS) {
+959605	function geodesicCircle(lon, lat, radiusKm, vertices = 128, radius = R_ATLAS) {
+959612	function circleApproximationError(vertices) {
+959616	function polygonAreaKm2(coords, radius = R_ATLAS) {
+959627	function areaUnits(areaKm2) {
+959640	class SpatialIndex {
+959743	const STRAIGHT_LINE_CAVEAT = Object.freeze({
+959753	// <<< geo end
+959754	    return { R_ATLAS: R_ATLAS, R_MEAN: R_MEAN, R_UK: R_UK, WGS84: WGS84, curvatureKm: curvatureKm, localScaleKm: localScaleKm, distanceKm: distanceKm, distanceEllipsoidalKm: distanceEllipsoidalKm, pathLengthKm: pathLengthKm, initialBearingDeg: initialBearingDeg, destinationPoint: destinationPoint, distanceToSegmentKm: distanceToSegmentKm, distanceToLineKm: distanceToLineKm, geodesicCircle: geodesicCircle, circleApproximationError: circleApproximationError, polygonAreaKm2: polygonAreaKm2, areaUnits: areaUnits, SpatialIndex: SpatialIndex, STRAIGHT_LINE_CAVEAT: STRAIGHT_LINE_CAVEAT };
+959756	  // ==== engine: Ventusltd/ventus-grid-engine@ad566356a44e006682e956483d569f31ddbb9630 engine/v9-geodesy.js (verbatim, export keywords removed)
+959757	  var engine = (function () {
+959758	// >>> engine begin
+959857	// <<< engine end
+959858	    return { EARTH_RADIUS_KM: EARTH_RADIUS_KM, distanceKm: distanceKm, representativePoint: representativePoint, voltagesKv: voltagesKv, destinationPoint: destinationPoint, initialBearingDeg: initialBearingDeg, schema: schema };
+959859	  // ==== nearest: Ventusltd/ventus-grid-engine@69b4e88c8464f0310bd67e47ec83ee8afa9e1921 engine/v9-nearest-search.js (verbatim, export keywords removed)
+959860	  var nearest = (function () {
+959861	// >>> nearest begin
+959888	const { distanceKm } = engine;
+959899	function index(points) {
+959930	const schema = 'gridatlas.module.substation-lookup.v1';
+959931	// <<< nearest end
+959932	    return { normalise: normalise, index: index, schema: schema };
+959933	  // ==== deeplink: Ventusltd/ventus-grid-engine@69b4e88c8464f0310bd67e47ec83ee8afa9e1921 deeplink/contract.js (verbatim, export keywords removed)
+959934	  var deeplink = (function () {
+959935	// >>> deeplink begin
+959955	const IDENTITY_PARAM = 'repd_ref';
+959957	const PARAMS = Object.freeze({
+959966	const BUCKETS = Object.freeze([
+959974	const REPD_LAYER_IDS = Object.freeze([
+959992	const LAYER_ID_FOR_BUCKET = Object.freeze({
+960000	function layerIdForBucket(tech) {
+960005	function bucketHasLayer(tech) {
+960019	const CANONICAL_RECEIVER = 'https://ventusltd.github.io/gridatlas/atlas/';
+960020	const RETIRED_RECEIVERS = Object.freeze([
+960026	function isRetiredReceiver(base) {
+960046	function auditProjectRows(rows, options) {
+960081	function buildDeepLink(base, project) {
+960103	function parseDeepLink(href) {
+960120	// <<< deeplink end
+960121	    return { IDENTITY_PARAM: IDENTITY_PARAM, PARAMS: PARAMS, CANONICAL_RECEIVER: CANONICAL_RECEIVER, RETIRED_RECEIVERS: RETIRED_RECEIVERS, isRetiredReceiver: isRetiredReceiver, buildDeepLink: buildDeepLink, parseDeepLink: parseDeepLink };
+960122	  // ==== lightning: Ventusltd/ventus-grid-engine@69b4e88c8464f0310bd67e47ec83ee8afa9e1921 engine/lightning-click-context.js (verbatim, export keywords removed)
+960123	  var lightning = (function () {
+960124	// >>> lightning begin
+960125	 * Lightning -> real-grid and solar-project context, proof-of-concept engine seam.
+960126	 * Source optical flash != confirmed ground strike. Nearby != connected/affected.
+960127	 * Reuses Grid Engine's actual geodesy, nearest search and MAP deep-link contract.
+960128	 * No DOM/network, no solver, no attempt to modify GridAtlas or Pipeline News.
+960129	const { distanceKm, voltagesKv, representativePoint } = engine;
+960130	const { index: indexSubstations } = nearest;
+960131	const { buildDeepLink } = deeplink;
+960132	const schema = 'ventus-grid-engine.lightning-click-context.v1';
+960133	const caveat = 'Satellite optical lightning detection, NOT a confirmed ground strike. Proximity does not establish a strike, electrical coupling, physical fault, network connectivity or solar-farm damage.';
+960134	const finite = (x) => typeof x === 'number' && Number.isFinite(x);
+960135	const validPoint = (lon,lat) => finite(lon) && finite(lat)
+960136	  && lon >= -180 && lon <= 180 && lat >= -90 && lat <= 90;
+960137	const optical = f => {
+960138	  if (f?.type !== 'Feature' || f?.geometry?.type !== 'Point'
+960139	     || !Array.isArray(f.geometry.coordinates)) throw new Error('Expected optical-flash GeoJSON Point');
+960140	  const [lon,lat] = f.geometry.coordinates;
+960141	  if (!validPoint(lon,lat) || f.geometry.coordinates.length < 2)
+960142	    throw new Error('Invalid optical-flash coordinates');
+960143	  if (f.properties?.observation_kind !== 'optical_lightning_flash')
+960144	    throw new Error('Not an optical lightning flash');
+960145	  if (f.id === undefined || f.id === null || !String(f.id).trim())
+960146	    throw new Error('Missing authentic optical flash id');
+960147	  const timeMs=Date.parse(f.properties?.time_utc);
+960148	  if (!Number.isFinite(timeMs)) throw new Error('Missing genuine optical UTC time');
+960149	  return {id:String(f.id),lon,lat,time_utc:new Date(timeMs).toISOString(),
+960150	    kind:'optical_lightning_flash',source:'EUMETSAT MTG LI L2-LFL'};
+960151	const rowLocation = (row) => {
+960152	  const p=row?.location, geom=row?.geometry;
+960153	  // Reuse the estate's existing polygon/MultiPolygon representative-point
+960154	  // contract. The original GridAtlas OSM substation layer is GeoJSON and
+960155	  // cannot be presumed to consist entirely of Point features.
+960156	  const centre=representativePoint(geom);
+960157	  const lon=p?.lon ?? p?.longitude ?? centre?.[0] ?? row?.longitude;
+960158	  const lat=p?.lat ?? p?.latitude ?? centre?.[1] ?? row?.latitude;
+960159	  return validPoint(lon,lat)?{lon,lat}:null;
+960160	const positive = n => finite(n) && n>0;
+960161	const capacityOf = project => {
+960162	  if (project?.capacity_mw == null || project?.capacity_mw === '') return null;
+960163	  const n=Number(project.capacity_mw);
+960164	  return positive(n)?n:null;
+960165	const solarProject = (project) => {
+960166	  // Real Pipeline News solar-part-00X.geojson has source fields inside
+960167	  // Feature.properties; the compact project index has them at the root.
+960168	  // Both are allowed, but identity and coordinates must genuinely exist.
+960169	  const p=project?.type==='Feature' ? project.properties : project;
+960170	  const t=String(p?.technology||p?.repd_technology||'').toLowerCase();
+960171	  if(!t.includes('solar'))return null;
+960172	  const location=rowLocation(project);
+960173	  if(!location || (p?.geometry_status && p.geometry_status!=='valid'))return null;
+960174	  const repdRef=String(p?.repd_ref??'').trim();
+960175	  if(!/^[0-9]+$/.test(repdRef))return null;
+960176	  const mw=capacityOf(p);
+960177	  return {repd_ref:repdRef,name:String(p.name||'Unnamed REPD solar project'),
+960178	    location,capacity_mw:mw,technology:'solar'};
+960179	 * Size represents registered capacity (MW), NOT real hectares, lightning intensity
+960180	 * or electrical susceptibility. Minimum touch target must be supplied by the UI.
+960181	function solarMarkerRadiusPx(capacityMw) {
+960182	  return positive(capacityMw)?Math.min(16,Math.max(5,5+2*Math.sqrt(capacityMw/10))):5;
+960183	const lightningMarker = Object.freeze({
+960184	  visible_radius_px:7,touch_target_diameter_css_px:44,
+960185	  note:'Draw a larger invisible hit layer; never change the real lon/lat.'
+960186	/** Index genuine available data ONCE; never download a 35.7MB register to handle click. */
+960187	function createLightningContextEngine({substations=[],solarProjects=[]}={}) {
+960188	  if(!Array.isArray(substations)||!Array.isArray(solarProjects))
+960189	    throw new TypeError('Expected bounded arrays of actual data');
+960190	  const locatedSubstations=substations.map(p=>{
+960191	    // Accept the existing GridAtlas substation GeoJSON as well as the
+960192	    // normalised Grid Engine point contract. Do not infer kV from magnitude.
+960193	    const location=rowLocation(p);
+960194	    if(!location)return null;
+960195	    const meta=p.type==='Feature'?p.properties||{}:p;
+960196	    const kv=Array.isArray(meta.voltages_kv)?meta.voltages_kv:voltagesKv(meta);
+960197	    return {...meta,name:meta.name||p.name||null,code:meta.code||p.id||null,
+960198	      location,voltages_kv:kv};
+960200	  const subIndex=indexSubstations(locatedSubstations);
+960201	  const solar=solarProjects.map(solarProject).filter(Boolean);
+960203	    dataset_summary:Object.freeze({
+960204	      total_substations:substations.length,located_substations:subIndex.located,
+960205	      total_solar_records:solarProjects.length,locatable_repd_solar_projects:solar.length
+960207	    selectFlash(feature,{radiusKm=20,substationLimit=5,solarLimit=15,minimumKv=0}={}) {
+960208	      const event=optical(feature);
+960209	      if(!positive(radiusKm)||radiusKm>500||!Number.isInteger(substationLimit)||substationLimit<1
+960210	         ||substationLimit>25||!Number.isInteger(solarLimit)||solarLimit<1||solarLimit>50
+960211	         ||!finite(minimumKv)||minimumKv<0)
+960212	        throw new RangeError('Invalid bounded location search options');
+960213	      const nearest=subIndex.nearest(event.lon,event.lat,{minimumKv,limit:substationLimit});
+960214	      const matches=(Array.isArray(nearest)?nearest:(nearest?[nearest]:[])).map(x=>({
+960215	        name:x.point.name||null,
+960216	        source_site_id:x.point.code||x.point.site_code||null,
+960217	        voltages_kv:x.point.voltages_kv,
+960218	        km:x.km,
+960219	        location:x.point.location,
+960220	        note:'Straight-line proximity only; no known electrical connection, protection path or risk.'
+960222	      const nearby=solar.map(p=>({...p,km:distanceKm(event.lon,event.lat,p.location.lon,p.location.lat)}))
+960223	        .filter(p=>p.km<=radiusKm)
+960224	        .sort((a,b)=>a.km-b.km||a.repd_ref.localeCompare(b.repd_ref))
+960225	        .slice(0,solarLimit)
+960226	        .map(p=>{
+960227	          // The established GridAtlas receiver knows these genuine project
+960228	          // parameters; repd_ref remains the identity, never a flash ID.
+960229	          const url=new URL(buildDeepLink({
+960230	            repd_ref:p.repd_ref,technology:p.technology,
+960231	            latitude:p.location.lat,longitude:p.location.lon,zoom:12
+960233	          url.searchParams.set('project',p.name);
+960234	          if(p.capacity_mw!==null)url.searchParams.set('capacity_mw',String(p.capacity_mw));
+960235	          return {...p,marker_radius_px:solarMarkerRadiusPx(p.capacity_mw),
+960236	            gridatlas_project_url:url.href,
+960237	            note:'Registered project centroid/point; distance does not establish a strike or fault.'};
+960238	      return {schema,event,substations:matches,nearby_solar:nearby,
+960239	        search:{radius_km:radiusKm,minimum_substation_kv:minimumKv,
+960240	          scanned_geolocated_substations:subIndex.located,
+960241	          scanned_repd_solar_projects:solar.length},
+960242	        status:'GEOGRAPHICAL_CONTEXT_ONLY',warning:caveat};
+960243	 * Post-event diligence prompt, NOT evidence of damage or a diagnosed fault.
+960244	 * Works only with a real optical observation and actually located source
+960245	 * records. No site topology, overhead line or weather is inferred from pixels.
+960246	function postEventDiligence(context,{
+960247	  selectedRepdRef=null,overheadLineProximity='unknown',wetWeather='unknown'
+960248	}={}) {
+960249	  if(!context?.event||context.event.kind!=='optical_lightning_flash')
+960250	    throw new Error('Diligence requires actual selected optical-flash context');
+960251	  if(!['unknown','nearby','not_reported_nearby'].includes(overheadLineProximity))
+960252	    throw new RangeError('overheadLineProximity');
+960253	  if(!['unknown','wet','dry'].includes(wetWeather))throw new RangeError('wetWeather');
+960254	  const site=selectedRepdRef==null?null:context.nearby_solar
+960255	    .find(p=>p.repd_ref===String(selectedRepdRef));
+960256	  if(selectedRepdRef!=null&&!site)throw new Error('Select a genuine nearby REPD project');
+960257	  const actions=[
+960258	    'Review IMD alarm/event logs and insulation-resistance trend, where an IMD is installed.',
+960259	    'Review inverter RCMU/residual-current and protection-trip logs around the observation time.',
+960260	    'Check SPD status indicators and surge counters; inspect and replace operated units under site procedures.',
+960261	    'Consider safe, suitably authorised insulation-resistance testing of DC strings and AC feeders.',
+960262	    'Check earthing and bonding continuity, especially long AC runs and known overhead-line interfaces.',
+960263	    'Inspect connectors and cable terminations; use thermography where appropriate.',
+960264	    'Record weather and moisture conditions and compare with site-specific PV-to-earth leakage/capacitance history.'
+960266	    schema:'ventus-grid-engine.post-event-diligence.v1',
+960267	    observation:context.event,
+960268	    site:site?{repd_ref:site.repd_ref,name:site.name,distance_km:site.km}:null,
+960269	    assumed_inputs:{overheadLineProximity,wetWeather},
+960270	    actions,
+960271	    recommendation:'Observed lightning activity near a mapped asset: consider a post-event inspection as engineering diligence, not as a diagnosis.',
+960272	    overhead_note:overheadLineProximity==='nearby'
+960273	      ?'Overhead line/pylon proximity was explicitly supplied; consider earth-potential rise and conducted surge paths.'
+960274	      :'Overhead line/pylon proximity UNKNOWN or not reported; it is NOT inferred from the optical flash.',
+960275	    weather_note:wetWeather==='wet'
+960276	      ?'Wet conditions explicitly supplied; review site-specific leakage and capacitance, not a universal multiplier.'
+960277	      :'Weather not established by the optical observation; do not infer moisture or PV-to-earth capacitance.',
+960278	    solver_status:'NOT_RUN',
+960279	    causation_established:false,
+960280	    other_possible_causes:['Grid switching transients','Equipment failure',
+960281	      'Insulation ageing/degradation','Moisture ingress','Second IT earth fault'],
+960282	    disclaimer:'EUMETSAT optical flash, NOT necessarily a ground strike or evidence any asset was hit. Other sources may cause surges, currents or damage. Inspection is a diligence recommendation, NOT a fault diagnosis.'
+960283	 * Scenario SETUP, not an electrical calculation. A user must specify the actual
+960284	 * inverter earthing topology and hypothetical surge. Never infer from LI pixels.
+960285	function lightningElectricalScenario(context,{
+960286	  acEarthing='unspecified',dcReference='unspecified',
+960287	  inverterIsolation='unspecified',selectedRepdRef=null
+960288	    throw new Error('Scenario requires actual selected optical-flash context');
+960289	  if(!['IT','TN','TT','unspecified'].includes(acEarthing))throw new RangeError('acEarthing');
+960290	  if(!['floating','functional_earthed','unspecified'].includes(dcReference))
+960291	    throw new RangeError('dcReference');
+960292	  if(!['transformerless','isolated','unspecified'].includes(inverterIsolation))
+960293	    throw new RangeError('inverterIsolation');
+960294	  const selected=selectedRepdRef==null?null:context.nearby_solar
+960295	  if(selectedRepdRef!=null&&!selected)throw new Error('Select a genuine nearby REPD project');
+960296	  const base=['Actual installation SLD, voltage classes, inverter manufacturer/model and galvanic isolation',
+960297	    'Cable circuit lengths/geometry, sheath/screen/PE connections, insulation withstand and locations',
+960298	    'Transformer windings, earth electrode/bonding impedances incl. impulse/frequency dependence',
+960299	    'SPD types, placement, protective ratings and equipment withstand curves',
+960300	    'Assumed surge injection point, waveform/current magnitude and return path — NOT from satellite data'];
+960301	  const scenarios=[
+960302	    {id:'induced_surge',label:'Hypothetical nearby induced surge',needs:[
+960303	      'Mutual electromagnetic coupling, conductor loop areas and cable/shield transients',...base]},
+960304	    {id:'earth_potential_rise',label:'Assumed attachment and earth potential rise',needs:[
+960305	      'Manually defined hypothetical attachment location and soil/earth-grid impedance',...base]},
+960306	    {id:'it_ac_first_second_fault',label:'IT AC first and second earth fault',applicable:acEarthing==='IT',
+960307	      needs:['IMD function and setpoints, first-fault current return paths, second independent earth fault',
+960308	        'Isolation/disconnection protection, anti-PID functional earthing interactions',...base]},
+960309	    {id:'floating_dc_string',label:'Floating DC string-to-earth and second fault',
+960310	      applicable:dcReference==='floating',
+960311	      needs:['DC polarity-to-PE leakage/capacitance, module frame/structures and combiner protection',
+960312	        'Arc/insulation monitoring; inverter common-mode model when actually available',...base]},
+960313	    {id:'ac_dc_coupled',label:'Hypothetical AC/inverter/DC/PE transient coupling',
+960314	      needs:['Manufacturer-validated inverter common-mode and DC/AC isolation equivalent circuits',...base]}
+960315	  return {schema:'ventus-grid-engine.lightning-electrical-scenario.v1',
+960316	    source_observation:context.event,
+960317	    site:selected?{repd_ref:selected.repd_ref,name:selected.name,capacity_mw:selected.capacity_mw}:null,
+960318	    assumed_configuration:{acEarthing,dcReference,inverterIsolation},
+960319	    candidate_scenarios:scenarios,
+960320	    solver_status:'NOT_RUN',results:null,causation_established:false,
+960321	    disclaimer:'Parametric thought experiment only: NOT a measured strike, diagnosed site fault, protection study, safety/compliance assessment or asset risk score.'};
+960322	// <<< lightning end
+960323	    return { schema: schema, caveat: caveat, solarMarkerRadiusPx: solarMarkerRadiusPx, lightningMarker: lightningMarker, createLightningContextEngine: createLightningContextEngine, postEventDiligence: postEventDiligence, lightningElectricalScenario: lightningElectricalScenario };
+960324	  // ==== glue (W10): PILOT-order helpers and wiring; no maths of its own
+960325	  geo.SOURCE = 'Ventusltd/grid-distance-maths@8e91b07d8312acca5bcaef43e839f06a3b1d642a src/geodesy.mjs';
+960326	  geo.EARTH_NOTE = 'Distances use a sphere of radius 6378.137 km (as GridAtlas and the Ventus Grid Engine): a screening approximation, about 0.1 % from the ellipsoid.';
+960327	  // PILOT order is lat-first; the estate's functions are lon-first. distM/bearing use the ENGINE's own distanceKm /
+960328	  // initialBearingDeg (families 511 / 8770; 1-ulp parity with GridAtlas and the engine).
+960329	  geo.distM = function (lat1, lon1, lat2, lon2) { return engine.distanceKm(lon1, lat1, lon2, lat2) * 1000; };
+960330	  geo.bearing = function (lat1, lon1, lat2, lon2) { return engine.initialBearingDeg(lon1, lat1, lon2, lat2); };
+960331	  geo.caveatText = function (keys) { return (keys || ['distance', 'coverage']).map(function (k) { return geo.STRAIGHT_LINE_CAVEAT[k]; }).join(' '); };
+960332	  var estate = { geo: geo, voltagesKv: engine.voltagesKv, engine: engine, nearest: nearest, deeplink: deeplink, lightning: lightning };
+960333	  if (typeof module !== 'undefined' && module.exports) module.exports = estate;
+960334	  if (typeof window === 'undefined' || !window.PILOT) return;
+960335	  var P = window.PILOT;
+960336	  P.module('estate', { version: '1', owner: 'W10' });
+960337	  P.estate = estate;
+960338	  P.geo = geo;
+960339	  P.dist = geo.distM;          // one earth radius for every module (review finding 2)
+960340	  P.bearing = geo.bearing;
+960341	/* Pilot module "goto" (W02 / WAYPOINT-27): fly to anywhere.
+960342	   Tap-to-fly, overview map picker, address/postcode/place search, lat/lon and OS grid reference entry.
+960343	   Builds only against window.PILOT (CONTRACT.md v1).
+960344	   Sources reused:
+960345	   Licence: Apache-2.0 for this file, with the grants noted per item (see theme/LICENSE-MANIFEST.md).
+960346	   - OS National Grid maths, all 11 functions (invert3, apply, toCart, fromCart, meridional, tmForward, tmInverse,
+960347	     bngToWgs84, wgs84ToBng, parseGridRef, gridRef) = bng.mjs:45-212, Modular Star families 144670-144680.
+960348	     Originally CERN-OHL-S-2.0 (Ventusltd/globalgrid2050@9a12d0e24526a90dc1c75ac7d372c95e58d0c8ad solar-design-studio/202609271853-site-world/world/bng.mjs). Ventus Ltd additionally licenses this material under Apache-2.0 to the extent it holds the rights, effective 2026-12-05. Third-party material is excluded.
+960349	     ES5 rewrite; parity with bng.mjs is checked by theme/test_pilot_bng.py (max 1.2e-10 m, 0 grid-reference
+960350	     differences over a GB lattice). Method: Transverse Mercator on Airy 1830 + 7-parameter Helmert OSGB36<->WGS84,
+960351	     after Ordnance Survey, "A guide to coordinate systems in Great Britain" v3.6, Annexes B and C (a published method,
+960352	     not third-party code). Helmert is about 3.5 m from the definitive OSTN15, and every grid-ref readout here says so.
+960353	   - Geocoder lanes from Ventusltd/gridatlas@f944f8dcbc09cd09c0895f0126682ec241cd576f atlas/cartridges/202611180026-place-global-search-v9-5.js (Apache-2.0): postcodes.io
+960354	     (postcode, outcode, places) first, then Nominatim / OpenStreetMap; results are "Location only".
+960355	   Photon rule: nothing bundled; each search is one live request; recent targets stay in this browser only. */
+960356	  if (!window.PILOT) return;
+960357	  var P = window.PILOT, D = document, W = window;
+960358	  P.module('goto', { version: '1', owner: 'W02' });
+960359	  // ---------------------------------------------------------------- OS National Grid (pure maths)
+960360	  var AIRY_A = 6377563.396, AIRY_B = 6356256.909, WGS_A = 6378137.0, WGS_B = 6356752.3141, F0 = 0.9996012717;
+960361	  var RAD = Math.PI / 180, SEC = RAD / 3600, LAT0 = 49 * RAD, LON0 = -2 * RAD, E0 = 400000, N0 = -100000;
+960362	  var AIRY_E2 = 1 - (AIRY_B * AIRY_B) / (AIRY_A * AIRY_A), WGS_E2 = 1 - (WGS_B * WGS_B) / (WGS_A * WGS_A);
+960363	  var NN = (AIRY_A - AIRY_B) / (AIRY_A + AIRY_B);
+960364	  var T = [446.448, -125.157, 542.060], RX = 0.1502 * SEC, RY = 0.2470 * SEC, RZ = 0.8421 * SEC, S = 1 - 20.4894e-6;
+960365	  var M = [[S, -RZ, RY], [RZ, S, -RX], [-RY, RX, S]];
+960366	  function invert3(m) {
+960367	    var a = m[0][0], b = m[0][1], c = m[0][2], d = m[1][0], e = m[1][1], f = m[1][2], g = m[2][0], h = m[2][1], i = m[2][2];
+960368	    var A = e * i - f * h, B = -(d * i - f * g), C = d * h - e * g, det = a * A + b * B + c * C;
+960369	    return [[A / det, -(b * i - c * h) / det, (b * f - c * e) / det], [B / det, (a * i - c * g) / det, -(a * f - c * d) / det],
+960370	      [C / det, -(a * h - b * g) / det, (a * e - b * d) / det]];
+960371	  var MI = invert3(M);
+960372	  function apply(m, v) { return [m[0][0] * v[0] + m[0][1] * v[1] + m[0][2] * v[2], m[1][0] * v[0] + m[1][1] * v[1] + m[1][2] * v[2], m[2][0] * v[0] + m[2][1] * v[1] + m[2][2] * v[2]]; }
+960373	  function toCart(lat, lon, h, a, e2) { var s = Math.sin(lat), c = Math.cos(lat), nu = a / Math.sqrt(1 - e2 * s * s);
+960374	    return [(nu + h) * c * Math.cos(lon), (nu + h) * c * Math.sin(lon), (nu * (1 - e2) + h) * s]; }
+960375	  function fromCart(x, y, z, a, e2) {
+960376	    var p = Math.hypot(x, y), lat = Math.atan2(z, p * (1 - e2)), nu, k;
+960377	    for (k = 0; k < 12; k++) { nu = a / Math.sqrt(1 - e2 * Math.pow(Math.sin(lat), 2)); var nx = Math.atan2(z + e2 * nu * Math.sin(lat), p), done = Math.abs(nx - lat) < 1e-12; lat = nx; if (done) break; }
+960378	    nu = a / Math.sqrt(1 - e2 * Math.pow(Math.sin(lat), 2));
+960379	    var h = Math.abs(Math.cos(lat)) > 1e-9 ? p / Math.cos(lat) - nu : Math.abs(z) - nu * (1 - e2);
+960380	    return { lat: lat, lon: Math.atan2(y, x), h: h };
+960381	  function meridional(lat) {
+960382	    var n = NN, dl = lat - LAT0, sl = lat + LAT0;
+960383	    return AIRY_B * F0 * ((1 + n + 1.25 * n * n + 1.25 * n * n * n) * dl - (3 * n + 3 * n * n + 21 / 8 * n * n * n) * Math.sin(dl) * Math.cos(sl)
+960384	      + (15 / 8 * n * n + 15 / 8 * n * n * n) * Math.sin(2 * dl) * Math.cos(2 * sl) - 35 / 24 * n * n * n * Math.sin(3 * dl) * Math.cos(3 * sl));
+960385	  function tmForward(lat, lon) {
+960386	    var s = Math.sin(lat), c = Math.cos(lat), t = Math.tan(lat), t2 = t * t;
+960387	    var nu = AIRY_A * F0 / Math.sqrt(1 - AIRY_E2 * s * s), rho = AIRY_A * F0 * (1 - AIRY_E2) / Math.pow(1 - AIRY_E2 * s * s, 1.5), eta2 = nu / rho - 1;
+960388	    var I = meridional(lat) + N0, II = nu / 2 * s * c, III = nu / 24 * s * Math.pow(c, 3) * (5 - t2 + 9 * eta2), IIIA = nu / 720 * s * Math.pow(c, 5) * (61 - 58 * t2 + t2 * t2);
+960389	    var IV = nu * c, V = nu / 6 * Math.pow(c, 3) * (nu / rho - t2), VI = nu / 120 * Math.pow(c, 5) * (5 - 18 * t2 + t2 * t2 + 14 * eta2 - 58 * t2 * eta2), dl = lon - LON0;
+960390	    return { e: E0 + IV * dl + V * Math.pow(dl, 3) + VI * Math.pow(dl, 5), n: I + II * dl * dl + III * Math.pow(dl, 4) + IIIA * Math.pow(dl, 6) };
+960391	  function tmInverse(E, N) {
+960392	    var lat = LAT0, m = 0, k;
+960393	    for (k = 0; k < 100 && Math.abs(N - N0 - m) >= 0.00001; k++) { lat += (N - N0 - m) / (AIRY_A * F0); m = meridional(lat); }
+960394	    var nu = AIRY_A * F0 / Math.sqrt(1 - AIRY_E2 * s * s), rho = AIRY_A * F0 * (1 - AIRY_E2) / Math.pow(1 - AIRY_E2 * s * s, 1.5), eta2 = nu / rho - 1, de = E - E0;
+960395	    var VII = t / (2 * rho * nu), VIII = t / (24 * rho * Math.pow(nu, 3)) * (5 + 3 * t2 + eta2 - 9 * t2 * eta2), IX = t / (720 * rho * Math.pow(nu, 5)) * (61 + 90 * t2 + 45 * t2 * t2);
+960396	    var X = 1 / (c * nu), XI = 1 / (c * 6 * Math.pow(nu, 3)) * (nu / rho + 2 * t2), XII = 1 / (c * 120 * Math.pow(nu, 5)) * (5 + 28 * t2 + 24 * t2 * t2);
+960397	    var XIIA = 1 / (c * 5040 * Math.pow(nu, 7)) * (61 + 662 * t2 + 1320 * t2 * t2 + 720 * t2 * t2 * t2);
+960398	    return { lat: lat - VII * de * de + VIII * Math.pow(de, 4) - IX * Math.pow(de, 6), lon: LON0 + X * de - XI * Math.pow(de, 3) + XII * Math.pow(de, 5) - XIIA * Math.pow(de, 7) };
+960399	  function bngToWgs84(e, n) {
+960400	    var g = tmInverse(e, n), p = apply(M, toCart(g.lat, g.lon, 0, AIRY_A, AIRY_E2));
+960401	    var w = fromCart(p[0] + T[0], p[1] + T[1], p[2] + T[2], WGS_A, WGS_E2);
+960402	    return { lat: w.lat / RAD, lon: w.lon / RAD };
+960403	  function wgs84ToBng(lat, lon) {
+960404	    var la = lat * RAD, lo = lon * RAD, h = 0, g = null, k;
+960405	    for (k = 0; k < 4; k++) { var w = toCart(la, lo, h, WGS_A, WGS_E2), p = apply(MI, [w[0] - T[0], w[1] - T[1], w[2] - T[2]]);
+960406	      g = fromCart(p[0], p[1], p[2], AIRY_A, AIRY_E2); if (Math.abs(g.h) < 1e-6) break; h -= g.h; }
+960407	    var r0 = tmForward(g.lat, g.lon), r = r0;
+960408	    for (k = 0; k < 3; k++) { var back = tmInverse(r.e, r.n), b = tmForward(back.lat, back.lon); r = { e: r.e + (r0.e - b.e), n: r.n + (r0.n - b.n) }; }
+960409	    return { e: r.e, n: r.n };
+960410	  var LETTERS = 'ABCDEFGHJKLMNOPQRSTUVWXYZ';
+960411	  function parseGridRef(ref) {
+960412	    var s = String(ref == null ? '' : ref).toUpperCase().replace(/[\s,]+/g, ' ').trim();
+960413	    var m = /^([A-HJ-Z])([A-HJ-Z])\s*(\d*)\s*(\d*)$/.exec(s);
+960414	    if (!m) throw new Error('not a grid reference: ' + ref);
+960415	    var l1 = LETTERS.indexOf(m[1]), l2 = LETTERS.indexOf(m[2]);
+960416	    var e100 = ((l1 - 2) % 5) * 5 + (l2 % 5), n100 = (19 - Math.floor(l1 / 5) * 5) - Math.floor(l2 / 5);
+960417	    var de = m[3], dn = m[4];
+960418	    if (!dn) { if (de.length % 2) throw new Error('odd number of digits: ' + ref); dn = de.slice(de.length / 2); de = de.slice(0, de.length / 2); }
+960419	    if (de.length !== dn.length || de.length > 5) throw new Error('unbalanced digits: ' + ref);
+960420	    if (e100 < 0 || e100 > 6 || n100 < 0 || n100 > 12) throw new Error('square outside the grid: ' + ref);
+960421	    var pad = function (d) { return d ? Number((d + '00000').slice(0, 5)) : 0; };
+960422	    return { e: e100 * 100000 + pad(de), n: n100 * 100000 + pad(dn), digits: de.length * 2 };
+960424	    if (digits == null) digits = 10;
+960425	    if (!(e >= 0 && e < 700000 && n >= 0 && n < 1300000)) throw new Error('outside the grid: ' + e + ', ' + n);
+960426	    var e100 = Math.floor(e / 100000), n100 = Math.floor(n / 100000);
+960427	    var l1 = (19 - n100) - ((19 - n100) % 5) + Math.floor((e100 + 10) / 5), l2 = ((19 - n100) * 5) % 25 + (e100 % 5);
+960428	    var sq = LETTERS[l1] + LETTERS[l2];
+960429	    if (!digits) return sq;
+960430	    var k = digits / 2, div = Math.pow(10, 5 - k), fmt = function (v) { var t = String(Math.floor((v % 100000) / div)); while (t.length < k) t = '0' + t; return t; };
+960431	    return sq + ' ' + fmt(e) + ' ' + fmt(n);
+960432	  // Grid ref of a WGS84 point, or '' outside the National Grid (the grid covers GB; Helmert drifts far from it).
+960433	  function refOf(lat, lon, digits) {
+960434	    if (!(lat > 49 && lat < 61.5 && lon > -9.5 && lon < 2.5)) return '';
+960435	    try { var t = wgs84ToBng(lat, lon); return gridRef(t.e, t.n, digits == null ? 10 : digits); } catch (e) { return ''; }
+960436	  // ---------------------------------------------------------------- query classifier + coordinate resolver
+960437	  var FULL_POSTCODE = /^[A-Z]{1,2}[0-9][A-Z0-9]?[0-9][A-Z]{2}$/, OUTCODE = /^[A-Z]{1,2}[0-9][A-Z0-9]?$/;   // as GridAtlas
+960438	  var NUM = '([-+]?\\d+(?:\\.\\d+)?)';
+960439	  var RE_DEC = new RegExp('^' + NUM + '\\s*[,;\\s]\\s*' + NUM + '$');
+960440	  var RE_DMS = /^(\d+(?:\.\d+)?)\s*[°d\s]\s*(?:(\d+(?:\.\d+)?)\s*['′m\s]\s*)?(?:(\d+(?:\.\d+)?)\s*(?:["″]|''|s)?\s*)?([NS])[\s,;]*(\d+(?:\.\d+)?)\s*[°d\s]\s*(?:(\d+(?:\.\d+)?)\s*['′m\s]\s*)?(?:(\d+(?:\.\d+)?)\s*(?:["″]|''|s)?\s*)?([EW])$/i;
+960441	  var RE_EN = /^(\d{6}(?:\.\d+)?)\s*[,;\s]\s*(\d{6,7}(?:\.\d+)?)$/;
+960442	  var RE_REF = /^[A-HJ-Z]{2}\s*(\d+\s*\d*)?$/i;
+960443	  function compact(s) { return String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, ''); }
+960444	  function classify(text) {
+960445	    var s = String(text == null ? '' : text).trim().replace(/\s+/g, ' ');
+960446	    if (s.length < 2) return { kind: 'empty' };
+960447	    var m = RE_EN.exec(s);
+960448	    if (m) return { kind: 'bng-en', e: +m[1], n: +m[2] };
+960449	    m = RE_DEC.exec(s);
+960450	    if (m) { var la = +m[1], lo = +m[2];
+960451	      if (Math.abs(la) <= 90 && Math.abs(lo) <= 180) return { kind: 'latlon', lat: la, lon: lo };
+960452	      return { kind: 'bad', why: 'Latitude must be within ±90 and longitude within ±180.' }; }
+960453	    m = RE_DMS.exec(s);
+960454	    if (m) { var dms = function (d, mi, se, h) { var v = +d + (+mi || 0) / 60 + (+se || 0) / 3600; return /[SW]/i.test(h) ? -v : v; };
+960455	      var a = dms(m[1], m[2], m[3], m[4]), b = dms(m[5], m[6], m[7], m[8]);
+960456	      if (Math.abs(a) <= 90 && Math.abs(b) <= 180) return { kind: 'latlon', lat: a, lon: b };
+960457	    var c = compact(s);
+960458	    if (FULL_POSTCODE.test(c)) return { kind: 'postcode', q: c };
+960459	    var isOut = OUTCODE.test(c) && /\d/.test(c), gref = null, gerr = '';
+960460	    if (RE_REF.test(s) && /\d/.test(s)) { try { gref = parseGridRef(s); } catch (e) { gerr = e.message.replace(/:.*/, ''); } }
+960461	    // "TQ12" is both Torquay's outcode and a 10 km grid square: search the outcode and offer the square too.
+960462	    if (isOut) return gref ? { kind: 'outcode', q: c, alt: { kind: 'bng-ref', e: gref.e, n: gref.n, digits: gref.digits } } : { kind: 'outcode', q: c };
+960463	    if (gref) return { kind: 'bng-ref', e: gref.e, n: gref.n, digits: gref.digits };
+960464	    if (gerr) return { kind: 'bad', why: 'Not a valid OS grid reference (' + gerr + ').' };
+960465	    return { kind: 'place', q: s };
+960466	  var HELMERT = 'OS grid via Helmert (about 3.5 m from OSTN15)';
+960467	  function resolveCoord(k) {
+960468	    if (k.kind === 'latlon') return { lat: k.lat, lon: k.lon, label: k.lat.toFixed(5) + ', ' + k.lon.toFixed(5), sublabel: 'Latitude, longitude (WGS84)', provider: 'typed coordinate' };
+960469	    if (k.kind === 'bng-ref' || k.kind === 'bng-en') {
+960470	      if (!(k.e >= 0 && k.e < 700000 && k.n >= 0 && k.n < 1300000)) return { error: 'That easting/northing is outside the British National Grid.' };
+960471	      var half = k.kind === 'bng-ref' && k.digits < 10 ? Math.pow(10, 5 - k.digits / 2) / 2 : 0;   // centre of the square, not its corner
+960472	      var w = bngToWgs84(k.e + half, k.n + half);
+960473	      return { lat: w.lat, lon: w.lon, label: k.kind === 'bng-ref' ? gridRef(k.e, k.n, k.digits) : 'E ' + Math.round(k.e) + ' N ' + Math.round(k.n),
+960474	        sublabel: HELMERT, provider: 'typed OS grid reference', gr: k.kind === 'bng-ref' ? gridRef(k.e, k.n, k.digits).replace(/ /g, '') : '' };
+960476	  // ---------------------------------------------------------------- geocoder lanes (GridAtlas providers)
+960477	  var PC = 'https://api.postcodes.io', NOM = 'https://nominatim.openstreetmap.org/search';
+960479	    if (P.data && P.data.fetchJSON) return P.data.fetchJSON(url, { cache: true, timeout: 15000 });
+960480	    return fetch(url, { cache: 'default', headers: { Accept: 'application/json' } }).then(function (r) { if (!r.ok) { var e = new Error(new URL(url).host + ' ' + r.status); e.status = r.status; throw e; } return r.json(); });
+960481	  function pcGet(path) {
+960482	    return getJSON(PC + path).then(function (b) { return b && b.result != null ? b.result : null; }, function (e) { if (e && (e.status === 404 || / 404\b/.test(e.message))) return null; throw e; });
+960483	  function join() { return Array.prototype.filter.call(arguments, Boolean).join(' · '); }
+960484	  function arr(v) { return Array.isArray(v) ? v.join(', ') : v; }
+960485	  function ukLane(k) {
+960486	    if (k.kind === 'postcode') return pcGet('/postcodes/' + encodeURIComponent(k.q)).then(function (r) {
+960487	      return r && isFinite(r.latitude) && isFinite(r.longitude) && r.latitude !== null ? [{ kind: 'postcode', provider: 'postcodes.io', label: r.postcode, sublabel: join(r.admin_district, r.admin_county, r.region), lat: r.latitude, lon: r.longitude, pc: compact(r.postcode) }] : []; });
+960488	    if (k.kind === 'outcode') return pcGet('/outcodes/' + encodeURIComponent(k.q)).then(function (r) {
+960489	      return r && r.latitude != null && isFinite(r.latitude) ? [{ kind: 'postcode_district', provider: 'postcodes.io', label: r.outcode, sublabel: join(arr(r.admin_district), arr(r.region)), lat: r.latitude, lon: r.longitude, pc: r.outcode }] : []; });
+960490	    return pcGet('/places?q=' + encodeURIComponent(k.q) + '&limit=8').then(function (list) {
+960491	      return (Array.isArray(list) ? list : []).filter(function (p) { return isFinite(p.latitude) && isFinite(p.longitude) && p.latitude !== null; })
+960492	        .map(function (p) { return { kind: 'place', provider: 'postcodes.io', label: p.name_1, sublabel: join(p.local_type, p.county_unitary, p.region), lat: p.latitude, lon: p.longitude }; }); });
+960493	  // Nominatim usage policy: at most one request a second, only on an explicit search (never per keystroke).
+960494	  var nomLast = 0, nomQ = Promise.resolve();
+960495	  function nomLane(q) {
+960496	    var run = function () {
+960497	      var wait = Math.max(0, nomLast + 1100 - Date.now());
+960498	      return new Promise(function (res) { setTimeout(res, wait); }).then(function () {
+960499	        nomLast = Date.now();
+960500	        var u = new URL(NOM); u.searchParams.set('format', 'jsonv2'); u.searchParams.set('limit', '8'); u.searchParams.set('addressdetails', '1');
+960501	        u.searchParams.set('accept-language', 'en'); u.searchParams.set('q', q);
+960502	        return getJSON(u.toString());
+960503	      }).then(function (body) {
+960504	        return (Array.isArray(body) ? body : []).map(function (r) {
+960505	          var lat = Number(r.lat), lon = Number(r.lon), disp = String(r.display_name || '').trim(), a = r.address || {};
+960506	          return { kind: 'global_place', provider: 'Nominatim / OpenStreetMap', label: String(r.name || a.city || a.town || a.village || disp.split(',')[0] || q).trim(), sublabel: disp || q, lat: lat, lon: lon };
+960507	        }).filter(function (r) { return isFinite(r.lat) && isFinite(r.lon); });
+960509	    var p = nomQ.then(run, run); nomQ = p.catch(function () {}); return p;
+960510	  function dedupe(uk, gl) { return gl.filter(function (g) { return !uk.some(function (u) { return String(g.label).trim().toLowerCase() === String(u.label).trim().toLowerCase() && Math.abs(g.lat - u.lat) < 0.03 && Math.abs(g.lon - u.lon) < 0.03; }); }); }
+960511	  function search(text) {
+960512	    var k = classify(text);
+960513	    if (k.kind === 'empty') return Promise.resolve({ results: [], msg: 'Type a place, postcode, lat,lon or grid reference.' });
+960514	    if (k.kind === 'bad') return Promise.resolve({ results: [], msg: k.why });
+960515	    var c = resolveCoord(k);
+960516	    if (c) return Promise.resolve(c.error ? { results: [], msg: c.error } : { results: [c], direct: true });
+960517	    if (P.offline) return Promise.resolve({ results: [], msg: 'Offline: address search needs postcodes.io / OpenStreetMap. Coordinates and grid references still work.' });
+960518	    var uk = [];
+960519	    return ukLane(k).catch(function (e) { return { err: e }; }).then(function (r) {
+960520	      var errs = [];
+960521	      if (r && r.err) errs.push('postcodes.io unavailable'); else uk = r || [];
+960522	      var alt = k.alt ? resolveCoord(k.alt) : null; if (alt && alt.error) alt = null;
+960523	      if (k.kind === 'postcode' || k.kind === 'outcode') {
+960524	        var out = uk.concat(alt ? [alt] : []);
+960525	        return out.length ? { results: out, msg: errs.length ? 'postcodes.io could not be reached.' : '' } : { results: [], msg: errs.length ? 'postcodes.io could not be reached.' : 'No such postcode on postcodes.io.' };
+960526	      return nomLane(k.q).then(function (gl) { return { results: uk.concat(dedupe(uk, gl)).slice(0, 10) }; },
+960527	        function () { errs.push('OpenStreetMap search unavailable'); return { results: uk, msg: errs.join('; ') }; })
+960528	        .then(function (o) { if (!o.results.length && !o.msg) o.msg = 'No postcode, address or place match.'; else if (errs.length && !o.msg) o.msg = errs.join('; '); return o; });
+960529	  // expose pure helpers for tests and other modules (through PILOT only)
+960530	  P.goto = { classify: classify, resolveCoord: resolveCoord, parseGridRef: parseGridRef, gridRef: gridRef, bngToWgs84: bngToWgs84, wgs84ToBng: wgs84ToBng, refOf: refOf, search: search, _tm: { tmForward: tmForward, tmInverse: tmInverse } };
+960531	  // ---------------------------------------------------------------- UI helpers
+960532	  function el(tag, attrs, text) {
+960534	    if (attrs) Object.keys(attrs).forEach(function (k) { if (k === 'class') e.className = attrs[k]; else e.setAttribute(k, attrs[k]); });
+960537	  var REDUCED = !!P.reduced || (W.matchMedia && W.matchMedia('(prefers-reduced-motion: reduce)').matches);
+960538	  function fmtLL(lat, lon) { return lat.toFixed(5) + ', ' + lon.toFixed(5); }
+960539	  // ---------------------------------------------------------------- recent targets (this browser only)
+960540	  var RKEY = 'pilot-goto-recent';
+960541	  function recent() { try { var a = JSON.parse(localStorage.getItem(RKEY) || '[]'); return Array.isArray(a) ? a.filter(function (r) { return r && isFinite(r.lat) && isFinite(r.lon); }).slice(0, 8) : []; } catch (e) { return []; } }
+960542	  function remember(r) {
+960543	    try { var a = recent().filter(function (x) { return !(Math.abs(x.lat - r.lat) < 1e-5 && Math.abs(x.lon - r.lon) < 1e-5); });
+960544	      a.unshift({ label: String(r.label || '').slice(0, 80), sublabel: String(r.sublabel || '').slice(0, 120), provider: String(r.provider || '').slice(0, 40), lat: +r.lat, lon: +r.lon });
+960545	      localStorage.setItem(RKEY, JSON.stringify(a.slice(0, 8))); } catch (e) {}
+960546	  // ---------------------------------------------------------------- go (the one way this module flies)
+960547	  var arrivalLine = null;
+960548	  function go(r) {
+960549	    if (!r || !isFinite(r.lat) || !isFinite(r.lon)) return Promise.resolve(null);
+960550	    remember(r);
+960551	    if (r.gr) P.hash('gr', r.gr); else P.hash('gr', null);
+960552	    if (r.pc) P.hash('pc', r.pc); else P.hash('pc', null);
+960553	    var gr = refOf(r.lat, r.lon, 10);
+960554	    var html = '<p class="p-goto-ll">' + P.esc(fmtLL(r.lat, r.lon)) + (gr ? ' · ' + P.esc(gr) + ' <span class="p-goto-dim">(' + P.esc(HELMERT) + ')</span>' : '') + '</p>'
+960555	      + (r.sublabel ? '<p>' + P.esc(r.sublabel) + '</p>' : '')
+960556	      + '<p class="p-goto-dim">Location only · ' + P.esc(r.provider || 'typed coordinate') + ' · no asset identity claimed</p>';
+960557	    arrivalLine = { title: String(r.label || fmtLL(r.lat, r.lon)), html: html, lat: r.lat, lon: r.lon, cap: 'GO TO' };
+960558	    var tag = String(r.label || '').slice(0, 40);
+960559	    var pr = P.flyTo(r.lat, r.lon, { label: tag || undefined, source: 'goto' });
+960560	    P.card(arrivalLine);
+960561	    lastTarget = { lat: r.lat, lon: r.lon };
+960562	    return Promise.resolve(pr).then(function (x) { return x; }, function () { return null; });
+960563	  var lastTarget = null;
+960564	  // ---------------------------------------------------------------- search panel
+960565	  var ui = {};
+960567	    var body = P.panel('goto', '', { title: 'Go to', open: false });
+960570	    var form = el('form', { class: 'p-goto-form', role: 'search', 'aria-label': 'Fly to a place, postcode, coordinate or grid reference' });
+960571	    var lab = el('label', { class: 'p-goto-lab', for: 'p-goto-q' }, 'Place, address, postcode, lat,lon or OS grid ref');
+960572	    var row = el('div', { class: 'p-goto-row' });
+960573	    var q = el('input', { id: 'p-goto-q', class: 'p-goto-q', type: 'search', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', enterkeyhint: 'go', placeholder: 'e.g. SW1A 1AA · TQ 30080 80390 · 51.5, -0.12' });
+960574	    var b = el('button', { type: 'submit', class: 'pbtn p-goto-go' }, 'Go');
+960575	    row.appendChild(q); row.appendChild(b);
+960576	    var st = el('p', { class: 'p-goto-status', role: 'status', 'aria-live': 'polite' });
+960577	    var list = el('ol', { class: 'p-goto-results', 'aria-label': 'Results' });
+960578	    var rh = el('div', { class: 'p-goto-recent' });
+960579	    var tools = el('div', { class: 'p-goto-row' });
+960580	    var mapb = el('button', { type: 'button', class: 'pbtn p-goto-mapbtn' }, 'Pick on map');
+960581	    var here = el('button', { type: 'button', class: 'pbtn p-goto-here' }, 'Where am I');
+960582	    tools.appendChild(mapb); tools.appendChild(here);
+960583	    form.appendChild(lab); form.appendChild(row); form.appendChild(tools); form.appendChild(st); form.appendChild(list); form.appendChild(rh);
+960584	    body.appendChild(form);
+960585	    var foot = el('p', { class: 'p-goto-dim p-goto-foot' }, 'Search: postcodes.io, then Nominatim / OpenStreetMap, as in GridAtlas. Grid references: ' + HELMERT + '. Location only; no asset identity claimed.');
+960586	    body.appendChild(foot);
+960587	    ui = { body: body, form: form, q: q, st: st, list: list, rh: rh };
+960588	    form.addEventListener('submit', function (e) { e.preventDefault(); run(q.value); });
+960589	    mapb.addEventListener('click', function () { openOverview(); });
+960590	    here.addEventListener('click', function () {
+960591	      var c = P.camLL(), gr = refOf(c.lat, c.lon, 10);
+960592	      st.textContent = 'You are at ' + fmtLL(c.lat, c.lon) + (gr ? ' · ' + gr : '') + ' · ' + Math.round(c.agl) + ' m above ground.';
+960593	    renderRecent();
+960594	  function resultButton(r, i, onPick) {
+960595	    var li = el('li'), btn = el('button', { type: 'button', class: 'p-goto-res' });
+960596	    btn.appendChild(el('b', null, r.label || fmtLL(r.lat, r.lon)));
+960597	    if (r.sublabel) btn.appendChild(el('span', null, r.sublabel));
+960598	    btn.appendChild(el('small', null, (r.provider || '') + ' · ' + fmtLL(r.lat, r.lon)));
+960599	    btn.addEventListener('click', function () { onPick(r); });
+960600	    li.appendChild(btn); return li;
+960601	  function renderRecent() {
+960602	    if (!ui.rh) return;
+960603	    ui.rh.textContent = '';
+960604	    var a = recent(); if (!a.length) return;
+960605	    var h = el('p', { class: 'p-goto-cap' }, 'RECENT (kept in this browser only)');
+960606	    var clr = el('button', { type: 'button', class: 'pbtn p-goto-clear' }, 'Clear');
+960607	    clr.addEventListener('click', function () { try { localStorage.removeItem(RKEY); } catch (e) {} renderRecent(); });
+960608	    var top = el('div', { class: 'p-goto-row' }); top.appendChild(h); top.appendChild(clr);
+960609	    var ol = el('ol', { class: 'p-goto-results' });
+960610	    a.forEach(function (r, i) { ol.appendChild(resultButton(r, i, pick)); });
+960611	    ui.rh.appendChild(top); ui.rh.appendChild(ol);
+960612	  function pick(r) { P.closePanel(); go(r).then(function () { renderRecent(); }); renderRecent(); }
+960613	  var seq = 0;
+960614	  function run(text) {
+960615	    var my = ++seq;
+960616	    ui.st.textContent = 'Searching…'; ui.list.textContent = '';
+960617	    return search(text).then(function (o) {
+960618	      if (my !== seq) return o;
+960619	      ui.list.textContent = '';
+960620	      if (o.direct && o.results.length) { ui.st.textContent = 'Flying to ' + o.results[0].label + '.'; pick(o.results[0]); return o; }
+960621	      o.results.forEach(function (r, i) { ui.list.appendChild(resultButton(r, i, pick)); });
+960622	      ui.st.textContent = (o.results.length ? o.results.length + ' result' + (o.results.length > 1 ? 's' : '') + '. ' : '') + (o.msg || '');
+960623	      if (o.results.length === 1 && (o.results[0].kind === 'postcode')) pick(o.results[0]);
+960625	    }, function (e) { if (my === seq) ui.st.textContent = 'Search failed (' + (e && e.message || e) + ').'; });
+960626	  function openSearch() { P.openPanel('goto'); setTimeout(function () { if (ui.q) { ui.q.focus(); ui.q.select(); } }, 30); }
+960627	  // ---------------------------------------------------------------- tap-to-fly
+960628	  var chip = null, chipTimer = 0, tapAt = null;
+960629	  function hideChip() { clearTimeout(chipTimer); P.hud('bottom:goto', null); chip = null; P.removeLayer('goto-mark'); }
+960630	  function onTap(t) {
+960631	    if (!t || !isFinite(t.lat) || !isFinite(t.lon)) return;
+960632	    var now = Date.now();
+960633	    if (tapAt && now - tapAt.t < 450 && Math.hypot(t.sx - tapAt.sx, t.sy - tapAt.sy) < 30) { tapAt = null; hideChip(); go({ lat: tapAt0.lat, lon: tapAt0.lon, label: 'Tapped point', provider: 'tap on the ground' }); return; }
+960634	    tapAt = { t: now, sx: t.sx, sy: t.sy }; tapAt0 = { lat: t.lat, lon: t.lon };
+960635	    var gr = refOf(t.lat, t.lon, 8), d = P.camLL ? P.dist(P.camLL().lat, P.camLL().lon, t.lat, t.lon) : 0;
+960636	    var slot = P.hud('bottom:goto', '<div class="p-goto-chip"><span class="p-goto-chipt">' + P.esc(fmtLL(t.lat, t.lon)) + (gr ? '<br>' + P.esc(gr) : '') + ' · ' + P.esc(d < 1000 ? Math.round(d) + ' m' : (d / 1000).toFixed(1) + ' km') + '</span>'
+960637	      + '<button type="button" class="pbtn p-goto-fly">Fly here</button><button type="button" class="pbtn p-goto-x" aria-label="Dismiss">×</button></div>');
+960638	    if (!slot) return;
+960639	    var fb = slot.querySelector('.p-goto-fly'), xb = slot.querySelector('.p-goto-x');
+960640	    var target = { lat: t.lat, lon: t.lon, label: 'Tapped point', provider: 'tap on the ground' };
+960641	    if (fb) fb.addEventListener('click', function () { hideChip(); go(target); });
+960642	    if (xb) xb.addEventListener('click', hideChip);
+960643	    mark(t.lat, t.lon);
+960644	    clearTimeout(chipTimer); chipTimer = setTimeout(hideChip, 6000);
+960645	  var tapAt0 = null;
+960646	  function mark(lat, lon) {
+960647	    var t0 = performance.now();
+960648	    P.removeLayer('goto-mark');
+960649	    P.addLayer({ id: 'goto-mark', title: 'Tapped point', order: 90, visible: true, draw: function (g, v, now) {
+960650	      var p = v.project(lat, lon, null); if (!p) return;
+960651	      var u = REDUCED ? 0.5 : ((now - t0) % 1200) / 1200;
+960652	      g.save(); g.strokeStyle = '#00ffff'; g.lineWidth = 2; g.globalAlpha = 1 - u * 0.8;
+960653	      g.beginPath(); g.arc(p.x, p.y, 6 + u * 22, 0, Math.PI * 2); g.stroke();
+960654	      g.globalAlpha = 1; g.fillStyle = '#00ffff'; g.beginPath(); g.arc(p.x, p.y, 3, 0, Math.PI * 2); g.fill(); g.restore();
+960656	  // ---------------------------------------------------------------- overview map picker (OSM raster tiles)
+960657	  var OSM = 'https://tile.openstreetmap.org/', ov = null;
+960658	  function lon2x(lon, z) { return (lon + 180) / 360 * 256 * Math.pow(2, z); }
+960659	  function lat2y(lat, z) { var r = lat * RAD; return (1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2 * 256 * Math.pow(2, z); }
+960660	  function x2lon(x, z) { return x / (256 * Math.pow(2, z)) * 360 - 180; }
+960661	  function y2lat(y, z) { var n = Math.PI - 2 * Math.PI * y / (256 * Math.pow(2, z)); return Math.atan(Math.sinh(n)) / RAD; }
+960662	  P.goto.tileMaths = { lon2x: lon2x, lat2y: lat2y, x2lon: x2lon, y2lat: y2lat };
+960663	  function openOverview() {
+960664	    if (ov) { ov.root.hidden = false; centreOnCam(); draw(); ov.root.focus(); return; }
+960665	    var root = el('div', { class: 'p-goto-ov', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Overview map: tap a point to fly there', tabindex: '-1' });
+960666	    var tiles = el('div', { class: 'p-goto-tiles' });
+960667	    var cross = el('div', { class: 'p-goto-cross', 'aria-hidden': 'true' });
+960668	    var me = el('div', { class: 'p-goto-me', 'aria-hidden': 'true', title: 'You' });
+960669	    var pin = el('div', { class: 'p-goto-pin', 'aria-hidden': 'true' }); pin.hidden = true;
+960670	    var bar = el('div', { class: 'p-goto-ovbar' });
+960671	    var close = el('button', { type: 'button', class: 'pbtn p-goto-ovclose', 'aria-label': 'Close overview map' }, '× Close');
+960672	    var zin = el('button', { type: 'button', class: 'pbtn', 'aria-label': 'Zoom in' }, '+');
+960673	    var zout = el('button', { type: 'button', class: 'pbtn', 'aria-label': 'Zoom out' }, '−');
+960674	    bar.appendChild(close); bar.appendChild(zout); bar.appendChild(zin);
+960675	    var info = el('div', { class: 'p-goto-ovinfo' });
+960676	    var txt = el('p', { class: 'p-goto-ovtxt', 'aria-live': 'polite' }, 'Tap the map to choose a point, or drag to pan.');
+960677	    var fly = el('button', { type: 'button', class: 'pbtn p-goto-ovfly' }, 'Fly here'); fly.disabled = true;
+960678	    info.appendChild(txt); info.appendChild(fly);
+960679	    var attr = el('p', { class: 'p-goto-attr' });
+960680	    attr.appendChild(D.createTextNode('© ')); var al = el('a', { href: 'https://www.openstreetmap.org/copyright', target: '_blank', rel: 'noopener' }, 'OpenStreetMap contributors'); attr.appendChild(al);
+960681	    root.appendChild(tiles); root.appendChild(me); root.appendChild(pin); root.appendChild(cross); root.appendChild(bar); root.appendChild(info); root.appendChild(attr);
+960682	    D.body.appendChild(root);
+960683	    ov = { root: root, tiles: tiles, me: me, pin: pin, txt: txt, fly: fly, z: 7, cx: 0, cy: 0, sel: null, imgs: {}, opener: D.activeElement };
+960684	    centreOnCam();
+960685	    close.addEventListener('click', closeOverview);
+960686	    zin.addEventListener('click', function () { zoomBy(1); });
+960687	    zout.addEventListener('click', function () { zoomBy(-1); });
+960688	    fly.addEventListener('click', function () { if (!ov.sel) return; var s = ov.sel; closeOverview(); go({ lat: s.lat, lon: s.lon, label: 'Picked on map', provider: 'overview map pick' }); });
+960689	    // pointer: drag pans, a still tap picks, two fingers zoom
+960690	    var pts = {}, startD = 0, startZ = 0, moved = false, down = null;
+960691	    tiles.addEventListener('pointerdown', function (e) { pts[e.pointerId] = [e.clientX, e.clientY]; tiles.setPointerCapture(e.pointerId); var k = Object.keys(pts);
+960692	      if (k.length === 1) { down = [e.clientX, e.clientY]; moved = false; } else if (k.length === 2) { startD = Math.hypot(pts[k[0]][0] - pts[k[1]][0], pts[k[0]][1] - pts[k[1]][1]); startZ = ov.z; moved = true; } e.preventDefault(); });
+960693	    tiles.addEventListener('pointermove', function (e) { if (!pts[e.pointerId]) return; var prev = pts[e.pointerId]; pts[e.pointerId] = [e.clientX, e.clientY]; var k = Object.keys(pts);
+960694	      if (k.length === 1) { if (down && Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 6) moved = true; if (moved) { ov.cx -= e.clientX - prev[0]; ov.cy -= e.clientY - prev[1]; draw(); } }
+960695	      else if (k.length === 2 && startD) { var d = Math.hypot(pts[k[0]][0] - pts[k[1]][0], pts[k[0]][1] - pts[k[1]][1]); var nz = Math.round(startZ + Math.log2(d / startD)); if (nz !== ov.z) setZoom(nz); } });
+960696	    var up = function (e) { var was = pts[e.pointerId]; delete pts[e.pointerId]; if (!Object.keys(pts).length) { startD = 0; if (!moved && was) selectAt(e.clientX, e.clientY); down = null; } };
+960697	    tiles.addEventListener('pointerup', up); tiles.addEventListener('pointercancel', function (e) { delete pts[e.pointerId]; });
+960698	    tiles.addEventListener('wheel', function (e) { e.preventDefault(); zoomBy(e.deltaY < 0 ? 1 : -1); }, { passive: false });
+960699	    root.addEventListener('keydown', function (e) {
+960700	      var k = e.key, step = 80;
+960701	      if (k === 'Escape') { e.preventDefault(); closeOverview(); return; }
+960702	      if (e.target && e.target.tagName === 'BUTTON' && (k === 'Enter' || k === ' ')) return;
+960703	      if (k === 'ArrowLeft') ov.cx -= step; else if (k === 'ArrowRight') ov.cx += step; else if (k === 'ArrowUp') ov.cy -= step; else if (k === 'ArrowDown') ov.cy += step;
+960704	      else if (k === '+' || k === '=') { zoomBy(1); e.preventDefault(); return; } else if (k === '-') { zoomBy(-1); e.preventDefault(); return; }
+960705	      else if (k === 'Enter') { var r = root.getBoundingClientRect(); selectAt(r.left + r.width / 2, r.top + r.height / 2); if (ov.sel) fly.click(); e.preventDefault(); return; }
+960706	      else if (k === 'Tab') { trap(e, root); return; } else return;
+960707	      e.preventDefault(); draw();
+960708	    W.addEventListener('resize', function () { if (ov && !ov.root.hidden) draw(); });
+960709	    draw(); root.focus();
+960710	  function trap(e, root) {
+960711	    var f = Array.prototype.filter.call(root.querySelectorAll('button:not([disabled]), a[href], [tabindex="-1"]'), function (x) { return x.offsetParent !== null || x === root; });
+960712	    if (!f.length) return; var first = f[0], last = f[f.length - 1];
+960713	    if (e.shiftKey && D.activeElement === first) { e.preventDefault(); last.focus(); } else if (!e.shiftKey && D.activeElement === last) { e.preventDefault(); first.focus(); }
+960714	  function centreOnCam() { var c = P.camLL(); ov.z = c.alt > 4000 ? 8 : 11; ov.cx = lon2x(c.lon, ov.z); ov.cy = lat2y(c.lat, ov.z); }
+960715	  function setZoom(nz, ax, ay) {
+960716	    nz = Math.max(5, Math.min(17, nz)); if (nz === ov.z) return;
+960717	    var f = Math.pow(2, nz - ov.z); ov.cx *= f; ov.cy *= f; ov.z = nz; draw();
+960718	  function zoomBy(d) { setZoom(ov.z + d); }
+960719	  function screenToLL(sx, sy) { var r = ov.root.getBoundingClientRect(); var x = ov.cx + (sx - r.left - r.width / 2), y = ov.cy + (sy - r.top - r.height / 2); return { lat: y2lat(y, ov.z), lon: x2lon(x, ov.z) }; }
+960720	  function llToScreen(lat, lon) { var r = ov.root.getBoundingClientRect(); return [lon2x(lon, ov.z) - ov.cx + r.width / 2, lat2y(lat, ov.z) - ov.cy + r.height / 2]; }
+960721	  function selectAt(sx, sy) {
+960722	    var ll = screenToLL(sx, sy); if (!(Math.abs(ll.lat) < 85)) return;
+960723	    ov.sel = ll; var gr = refOf(ll.lat, ll.lon, 8), c = P.camLL(), d = P.dist(c.lat, c.lon, ll.lat, ll.lon);
+960724	    ov.txt.textContent = fmtLL(ll.lat, ll.lon) + (gr ? ' · ' + gr : '') + ' · ' + (d < 1000 ? Math.round(d) + ' m' : (d / 1000).toFixed(1) + ' km') + ' away';
+960725	    ov.fly.disabled = false; draw();
+960727	    if (!ov) return;
+960728	    var r = ov.root.getBoundingClientRect(), w = r.width, h = r.height, z = ov.z, n = Math.pow(2, z);
+960729	    var x0 = Math.floor((ov.cx - w / 2) / 256), x1 = Math.floor((ov.cx + w / 2) / 256), y0 = Math.max(0, Math.floor((ov.cy - h / 2) / 256)), y1 = Math.min(n - 1, Math.floor((ov.cy + h / 2) / 256));
+960730	    var want = {};
+960731	    for (var ty = y0; ty <= y1; ty++) for (var tx = x0; tx <= x1; tx++) {
+960732	      var wx = ((tx % n) + n) % n, key = z + '/' + tx + '/' + ty; want[key] = 1;
+960733	      var im = ov.imgs[key];
+960734	      if (!im) { im = el('img', { class: 'p-goto-tile', alt: '', draggable: 'false', decoding: 'async' }); im.src = OSM + z + '/' + wx + '/' + ty + '.png'; ov.tiles.appendChild(im); ov.imgs[key] = im; }
+960735	      im.style.transform = 'translate(' + Math.round(tx * 256 - ov.cx + w / 2) + 'px,' + Math.round(ty * 256 - ov.cy + h / 2) + 'px)';
+960736	    Object.keys(ov.imgs).forEach(function (k) { if (!want[k]) { ov.imgs[k].remove(); delete ov.imgs[k]; } });
+960737	    var c = P.camLL(), m = llToScreen(c.lat, c.lon); ov.me.style.transform = 'translate(' + Math.round(m[0]) + 'px,' + Math.round(m[1]) + 'px) rotate(' + Math.round(c.hdg || 0) + 'deg)';
+960738	    if (ov.sel) { var s = llToScreen(ov.sel.lat, ov.sel.lon); ov.pin.hidden = false; ov.pin.style.transform = 'translate(' + Math.round(s[0]) + 'px,' + Math.round(s[1]) + 'px)'; } else ov.pin.hidden = true;
+960739	  function closeOverview() { if (!ov) return; ov.root.hidden = true; ov.sel = null; ov.fly.disabled = true; ov.txt.textContent = 'Tap the map to choose a point, or drag to pan.'; try { (ov.opener && ov.opener.focus) ? ov.opener.focus() : 0; } catch (e) {} }
+960740	  P.goto.openOverview = openOverview; P.goto.closeOverview = closeOverview; P.goto.go = go;
+960741	  // ---------------------------------------------------------------- live grid-ref HUD
+960742	  var hudT = 0, hudLast = '';
+960743	  function hudTick(dt, now) {
+960744	    now = now || performance.now(); if (now - hudT < 250) return; hudT = now;
+960745	    var c = P.camLL(); if (!c) return;
+960746	    var gr = refOf(c.lat, c.lon, 8), s = gr ? 'OS ' + gr : 'OS —';
+960747	    if (s !== hudLast) { hudLast = s; P.hud('status:goto', '<span class="p-goto-os" title="OS grid reference, ' + P.esc(HELMERT) + '">' + P.esc(s) + '</span>'); }
+960748	  // ---------------------------------------------------------------- deep links
+960749	  function params() { var o = {}; (location.search.slice(1) + '&' + location.hash.slice(1)).split('&').forEach(function (kv) { var p = kv.split('='); if (p[0]) { try { o[p[0]] = decodeURIComponent((p[1] || '').replace(/\+/g, ' ')); } catch (e) {} } }); return o; }
+960750	  function deepLink() {
+960751	    var o = params(), t = o.ll || o.gr || o.pc || o.goto || o.q;
+960752	    search(t).then(function (res) {
+960753	      var r = res.results && res.results[0];
+960754	      if (r) go(r); else if (res.msg) P.note('Go to "' + t + '": ' + res.msg, 6000);
+960755	  // ---------------------------------------------------------------- wire up
+960756	  P.ready(function () {
+960757	    var hb = P.hud('top:goto', '<button type="button" class="pbtn p-goto-open" aria-label="Go to a place, postcode, coordinate or grid reference (G)">Go to</button><button type="button" class="pbtn p-goto-map" aria-label="Overview map picker (M)">Map</button>');
+960758	    if (hb) {
+960759	      var o1 = hb.querySelector('.p-goto-open'), o2 = hb.querySelector('.p-goto-map');
+960760	      if (o1) o1.addEventListener('click', openSearch);
+960761	      if (o2) o2.addEventListener('click', openOverview);
+960763	    P.on('tap', onTap);
+960764	    P.onFrame(hudTick);
+960765	    P.credit('goto', 'Go to search: postcodes.io · Nominatim / OpenStreetMap (as GridAtlas) · overview map © OpenStreetMap contributors');
+960766	    D.addEventListener('keydown', function (e) {
+960768	      var t = e.target, typing = t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable);
+960769	      if (typing) return;
+960770	      if (ov && !ov.root.hidden) return;
+960771	      var k = (e.key || '').toLowerCase();
+960772	      if (k === 'g') { e.preventDefault(); e.stopPropagation(); openSearch(); }
+960773	      else if (k === 'm') { e.preventDefault(); e.stopPropagation(); openOverview(); }
+960775	    deepLink();
+960776	/* Pilot module W05 "grid" (CONDUCTOR-466): 400, 275, 132 and 66 kV lines and the 5,800 substations at 33 kV and
+960777	   above, drawn as layers, tappable, with a find / jump list and a nearest list.
+960778	   Data is real and streamed, never copied into cosmic (photon rule). Source: the GridAtlas atlas-v9 release,
+960779	   OpenStreetMap (ODbL) as GridAtlas publishes it, under PILOT.data.GA + REL:
+960780	     grid_400kv.geojson  4,106 lines   grid_275kv.geojson 2,935 lines   grid_132kv.geojson 6,227 lines
+960781	     grid_66kv.geojson   1,171 lines   grid_substations.geojson 5,800 points (name, operator, voltage)
+960782	   Each file is fetched only when its layer is switched on, after the page has painted.
+960783	   Lines are drawn on the ground along their mapped vertices; nothing here invents a location.
+960784	   Built against /tmp/vk/pilot200/CONTRACT.md v1 (window.PILOT). No globals besides window.PILOT. */
+960785	  P.module('grid', { version: '1', owner: 'W05' });
+960786	  var REL = 'atlas/releases/202608300453-atlas-v9/data/';
+960787	  var CREDIT = 'Grid lines and substations: Data © OpenStreetMap contributors (ODbL), via GridAtlas atlas-v9';
+960788	  var OSM_LINK = '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>';
+960789	  // colours: 400/275/132 as pilot.js KV (from the owner's pylons-real.js); 66 kV and substations added here
+960790	  var K = {
+960791	    '400': { file: 'grid_400kv.geojson', col: '#4080ff', n: 4106, mb: 1.47, title: '400 kV lines', line: true },
+960792	    '275': { file: 'grid_275kv.geojson', col: '#ff4d4d', n: 2935, mb: 1.02, title: '275 kV lines', line: true },
+960793	    '132': { file: 'grid_132kv.geojson', col: '#33e666', n: 6227, mb: 2.84, title: '132 kV lines', line: true },
+960794	    '66': { file: 'grid_66kv.geojson', col: '#ffab2e', n: 1171, mb: 0.60, title: '66 kV lines', line: true },
+960795	    subs: { file: 'grid_substations.geojson', col: '#f2f2f2', n: 5800, mb: 1.19, title: 'Substations 33 kV+', line: false }
+960796	  var ORDER = ['400', '275', '132', '66', 'subs'];
+960797	  var CLS = [400, 275, 132, 66, 33];
+960798	  var CLS_COL = { 400: '#4080ff', 275: '#ff4d4d', 132: '#33e666', 66: '#ffab2e', 33: '#d9d9d9' };
+960799	  var CELL = 10;            // index cells of 0.1 degree
+960800	  var COARSE_M = 450;       // vertex spacing kept at high LOD
+960801	  var SEG_CAP = [14000, 10000, 7000, 5000];   // segments per frame by v.lod
+960802	  var esc = P.esc || function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); };
+960804	  // ---- S02 sources: GridAtlas release, ?ga= override only for same origin or localhost (offline tests)
+960805	  function base() {
+960806	    var m = /[?&]ga=([^&#]+)/.exec(location.search);
+960809	        var u = new URL(decodeURIComponent(m[1]), location.href);
+960810	        if (/^https?:$/.test(u.protocol) && (u.origin === location.origin || /^(localhost|127\.0\.0\.1)$/.test(u.hostname)))
+960811	          return u.href.replace(/\/?$/, '/');
+960812	      } catch (e) { /* ignore a bad override */ }
+960813	    return ((P.data && P.data.GA) || 'https://ventusltd.github.io/gridatlas/') + REL;
+960814	  function src(kind) { return K[kind] ? base() + K[kind].file : null; }
+960816	  var st = {}; ORDER.forEach(function (k) { st[k] = { state: 'off', count: 0, p: null, err: '' }; });
+960817	  var on = { '400': true, '275': true, '132': false, '66': false, subs: true };
+960818	  try { var sv = JSON.parse(localStorage.getItem('p-grid-on') || 'null'); if (sv) ORDER.forEach(function (k) { if (k in sv) on[k] = !!sv[k]; }); } catch (e) { /* private mode */ }
+960819	  function save() { try { localStorage.setItem('p-grid-on', JSON.stringify(on)); } catch (e) { /* ignore */ } }
+960820	  // packed data
+960821	  var LN = {};     // kind -> { lines: [{name, op, v, s, n}], ll: Float32Array [lat,lon,...], fine: index, coarse: {ll, seg, idx} }
+960822	  var SB = null;   // { n, lat, lon, cls, name, op, volt, named, idx }
+960823	  function ckey(la, lo) { return Math.floor(la * CELL) * 100000 + Math.floor(lo * CELL) + 50000; }
+960824	  function addCell(idx, key, i) { var a = idx.get(key); if (a) a.push(i); else idx.set(key, [i]); }
+960825	  function cellsOf(b, fn) {
+960826	    var s = Math.floor(b.s * CELL), n = Math.floor(b.n * CELL), w = Math.floor(b.w * CELL), e = Math.floor(b.e * CELL);
+960827	    for (var a = s; a <= n; a++) for (var o = w; o <= e; o++) fn(a * 100000 + o + 50000);
+960828	  function voltages(v) {
+960830	    String(v == null ? '' : v).split(/[;,:]/).forEach(function (t) { var x = parseFloat(t); if (x > 0) out.push(x); });
+960832	  function clsOf(mx) { return mx >= 350000 ? 400 : mx >= 200000 ? 275 : mx >= 100000 ? 132 : mx >= 50000 ? 66 : 33; }
+960834	    var vs = voltages(v).sort(function (a, b) { return b - a; }), seen = {};
+960835	    var t = vs.map(function (x) { var k = x >= 1000 ? +(x / 1000).toFixed(1) : x / 1000; return k; })
+960836	      .filter(function (k) { if (seen[k]) return false; seen[k] = 1; return true; });
+960837	    return t.length ? t.join(' / ') + ' kV' : 'voltage not mapped';
+960838	  function approxM(la1, lo1, la2, lo2) { var x = (lo2 - lo1) * Math.cos((la1 + la2) * 0.5 * rad) * 111320, y = (la2 - la1) * 111320; return Math.sqrt(x * x + y * y); }
+960839	  // ---- S04 pack lines (fine index on every segment, coarse copy with ~450 m vertex spacing)
+960840	  function packLines(kind, gj) {
+960841	    var fs = (gj && gj.features) || [], lines = [], tot = 0;
+960842	    fs.forEach(function (f) { var g = f.geometry; if (!g) return; if (g.type === 'LineString') tot += g.coordinates.length; else if (g.type === 'MultiLineString') g.coordinates.forEach(function (c) { tot += c.length; }); });
+960843	    var ll = new Float32Array(tot * 2), at = 0;
+960844	    var cll = [], cseg = [];
+960845	    var fine = new Map(), coarse = new Map();
+960846	    fs.forEach(function (f) {
+960847	      var g = f.geometry, pr = f.properties || {}; if (!g) return;
+960848	      var parts = g.type === 'LineString' ? [g.coordinates] : g.type === 'MultiLineString' ? g.coordinates : [];
+960849	      parts.forEach(function (c) {
+960851	        var L = { name: pr.name || '', op: pr.operator || '', v: pr.voltage || '', kind: kind, s: at, n: c.length, cs: cll.length / 2, cn: 0 };
+960852	        var li = lines.length; lines.push(L);
+960853	        for (var i = 0; i < c.length; i++) {
+960854	          ll[at * 2] = c[i][1]; ll[at * 2 + 1] = c[i][0];
+960855	          if (i) { var a = at - 1, k1 = ckey(ll[a * 2], ll[a * 2 + 1]), k2 = ckey(ll[at * 2], ll[at * 2 + 1]); addCell(fine, k1, a); if (k2 !== k1) addCell(fine, k2, a); }
+960856	          at++;
+960857	        // coarse: first, every vertex >= COARSE_M from the last kept one, last
+960858	        var lastLa = c[0][1], lastLo = c[0][0]; cll.push(lastLa, lastLo); L.cn = 1;
+960859	        for (i = 1; i < c.length; i++) {
+960860	          var la = c[i][1], lo = c[i][0];
+960861	          if (i === c.length - 1 || approxM(lastLa, lastLo, la, lo) >= COARSE_M) {
+960862	            var ci = cll.length / 2; cll.push(la, lo); L.cn++;
+960863	            var k3 = ckey(lastLa, lastLo), k4 = ckey(la, lo); addCell(coarse, k3, ci - 1); if (k4 !== k3) addCell(coarse, k4, ci - 1);
+960864	            cseg[ci - 1] = 1; lastLa = la; lastLo = lo;
+960865	        cseg[cll.length / 2 - 1] = 0;   // a line's last vertex does not start a segment
+960866	    // segment start index -> is it a real segment (not the join between two lines)?
+960867	    var segOK = new Uint8Array(at); lines.forEach(function (L) { for (var i = L.s; i < L.s + L.n - 1; i++) segOK[i] = 1; });
+960868	    var cOK = new Uint8Array(cll.length / 2); cseg.forEach(function (x, i) { if (x) cOK[i] = 1; });
+960869	    var owner = new Int32Array(at); lines.forEach(function (L, li) { for (var i = L.s; i < L.s + L.n; i++) owner[i] = li; });
+960870	    LN[kind] = { lines: lines, ll: ll, ok: segOK, owner: owner, fine: fine,
+960871	                 cll: new Float32Array(cll), cok: cOK, coarse: coarse, stamp: new Uint32Array(at), cstamp: new Uint32Array(cll.length / 2) };
+960872	    return lines.length;
+960873	  // ---- S05 pack substations
+960874	  function packSubs(gj) {
+960875	    var fs = ((gj && gj.features) || []).filter(function (f) { return f.geometry && f.geometry.type === 'Point'; }), n = fs.length;
+960876	    var S = { n: n, lat: new Float64Array(n), lon: new Float64Array(n), cls: new Uint16Array(n), name: [], op: [], volt: [], named: new Uint8Array(n), idx: new Map() };
+960877	    fs.forEach(function (f, i) {
+960878	      var c = f.geometry.coordinates, pr = f.properties || {}, vs = voltages(pr.voltage);
+960879	      S.lat[i] = c[1]; S.lon[i] = c[0];
+960880	      S.cls[i] = vs.length ? clsOf(Math.max.apply(null, vs)) : 33;
+960881	      S.named[i] = pr.name ? 1 : 0;
+960882	      S.name.push(pr.name || 'Substation (unnamed in OSM)'); S.op.push(pr.operator || ''); S.volt.push(pr.voltage || '');
+960883	      addCell(S.idx, ckey(c[1], c[0]), i);
+960884	    S.lname = S.name.map(function (s, i) { return S.named[i] ? s.toLowerCase() : ''; });
+960885	    S.lop = S.op.map(function (s) { return s.toLowerCase(); });
+960886	    SB = S; return n;
+960887	  // ---- S03 lazy loader
+960888	  function load(kind, retry) {
+960889	    var s = st[kind];
+960890	    if (s.p && !retry) return s.p;
+960891	    if (P.offline) { s.state = 'offline'; renderToggles(); return Promise.reject(new Error('offline')); }
+960892	    s.state = 'loading'; s.err = ''; renderToggles();
+960893	    var url = src(kind) + (retry ? (src(kind).indexOf('?') < 0 ? '?' : '&') + 'r=' + Date.now() : '');
+960894	    s.p = P.data.fetchJSON(url, { cache: !retry, timeout: 30000 }).then(function (gj) {
+960895	      s.count = kind === 'subs' ? packSubs(gj) : packLines(kind, gj);
+960896	      s.state = 'ready'; s.ms = Math.round(performance.now() - t0);
+960897	      renderToggles(); refreshFind(); P.emit('grid:ready', { kind: kind, count: s.count });
+960898	      if (TEST) console.log('[grid] ' + kind + ' ' + s.count + ' features in ' + s.ms + ' ms');
+960899	      return s.count;
+960901	      s.state = 'failed'; s.err = (e && e.message) || 'failed'; s.p = null; renderToggles();
+960902	      P.note('Could not load ' + K[kind].title + ' (offline?). Try again from the Grid panel.', 5000);
+960904	    return s.p;
+960905	  var TEST = /[?&]gridtest=1/.test(location.search);
+960906	  // ---- S06 / S08 line layer
+960907	  var frame = 0;
+960908	  function lodKinds(lod) {   // which line voltages draw at each v.lod (0 near/low ... 3 high/fast)
+960909	    return lod >= 3 ? ['400', '275'] : lod === 2 ? ['400', '275', '132'] : ['400', '275', '132', '66'];
+960910	  function subMinCls(lod) { return lod >= 3 ? 275 : lod === 2 ? 132 : lod === 1 ? 66 : 33; }
+960911	  function clampBox(v) {
+960912	    var b = v.bbox, c = v.cam; if (!b || !c) return null;
+960913	    var R = 0.9, dla = R, dlo = R / Math.max(0.2, Math.cos(c.lat * rad));   // never more than ~100 km round the camera
+960914	    return { s: Math.max(b.s, c.lat - dla), n: Math.min(b.n, c.lat + dla), w: Math.max(b.w, c.lon - dlo), e: Math.min(b.e, c.lon + dlo) };
+960915	  var lineLayer = {
+960916	    id: 'grid', title: 'Grid lines 400/275/132/66 kV (OSM via GridAtlas)', order: 30, visible: true, credit: CREDIT,
+960917	    src: src, _segs: new Float32Array(SEG_CAP[0] * 4), _segLine: [], _nseg: 0, _drawnSegs: 0,
+960918	    draw: function (g, v) {
+960919	      frame++; this._nseg = 0; this._segLine.length = 0; this._drawnSegs = 0;
+960920	      var b = clampBox(v); if (!b) return;
+960921	      var lod = v.lod || 0, cap = SEG_CAP[Math.min(3, lod)], useCoarse = lod >= 2, self = this, total = 0;
+960922	      var kinds = lodKinds(lod).filter(function (k) { return on[k] && LN[k]; });
+960923	      g.save(); g.lineCap = 'round'; g.lineJoin = 'round';
+960924	      kinds.forEach(function (k) {
+960925	        if (total >= cap) return;
+960926	        var Lk = LN[k], idx = useCoarse ? Lk.coarse : Lk.fine, ll = useCoarse ? Lk.cll : Lk.ll, ok = useCoarse ? Lk.cok : Lk.ok, stp = useCoarse ? Lk.cstamp : Lk.stamp;
+960927	        var segs = [];
+960928	        cellsOf(b, function (key) { var a = idx.get(key); if (!a) return; for (var i = 0; i < a.length; i++) { var s = a[i]; if (stp[s] !== frame && ok[s]) { stp[s] = frame; segs.push(s); } } });
+960929	        if (total + segs.length > cap) segs.length = Math.max(0, cap - total);
+960930	        total += segs.length;
+960931	        // dark casing for contrast on imagery, then the voltage colour
+960932	        var pts = [];
+960933	        g.beginPath();
+960934	        for (var i = 0; i < segs.length; i++) {
+960935	          var s = segs[i], a = v.project(ll[s * 2], ll[s * 2 + 1], null), c = v.project(ll[s * 2 + 2], ll[s * 2 + 3], null);
+960936	          if (a && c) {
+960937	            if ((a.x < -50 && c.x < -50) || (a.y < -50 && c.y < -50) || (a.x > v.w + 50 && c.x > v.w + 50) || (a.y > v.h + 50 && c.y > v.h + 50)) continue;
+960938	            g.moveTo(a.x, a.y); g.lineTo(c.x, c.y); pts.push(a.x, a.y, c.x, c.y, s);
+960939	          } else if (v.line) v.line([ll[s * 2], ll[s * 2 + 1], null], [ll[s * 2 + 2], ll[s * 2 + 3], null]);
+960940	        var wd = k === '400' ? 2.6 : k === '275' ? 2.3 : k === '132' ? 1.8 : 1.5;
+960941	        g.strokeStyle = 'rgba(0,0,0,0.55)'; g.lineWidth = wd + 2.2; g.stroke();
+960942	        g.strokeStyle = K[k].col; g.lineWidth = wd; g.stroke();
+960943	        self._drawnSegs += pts.length / 5;
+960944	        for (var j = 0; j < pts.length; j += 5) {
+960945	          if (self._nseg >= self._segs.length / 4) break;
+960946	          var n = self._nseg++; self._segs[n * 4] = pts[j]; self._segs[n * 4 + 1] = pts[j + 1]; self._segs[n * 4 + 2] = pts[j + 2]; self._segs[n * 4 + 3] = pts[j + 3];
+960947	          self._segLine[n] = useCoarse ? coarseOwner(k, pts[j + 4]) : Lk.owner[pts[j + 4]];
+960948	          self._segKind = self._segKind || []; self._segKind[n] = k;
+960951	    pick: function (sx, sy) {
+960952	      var best = -1, bd = 22 * 22;
+960953	      for (var n = 0; n < this._nseg; n++) {
+960954	        var x1 = this._segs[n * 4], y1 = this._segs[n * 4 + 1], x2 = this._segs[n * 4 + 2], y2 = this._segs[n * 4 + 3];
+960955	        var dx = x2 - x1, dy = y2 - y1, l2 = dx * dx + dy * dy, t = l2 ? Math.max(0, Math.min(1, ((sx - x1) * dx + (sy - y1) * dy) / l2)) : 0;
+960956	        var ex = x1 + t * dx - sx, ey = y1 + t * dy - sy, d = ex * ex + ey * ey;
+960957	        if (d < bd) { bd = d; best = n; }
+960958	      if (best < 0) return null;
+960959	      return lineCard(this._segKind[best], this._segLine[best]);
+960960	  function coarseOwner(k, ci) {   // coarse vertex -> line index (lines keep cs/cn ranges in order)
+960961	    var L = LN[k].lines, lo = 0, hi = L.length - 1;
+960962	    while (lo < hi) { var m = (lo + hi + 1) >> 1; if (L[m].cs <= ci) lo = m; else hi = m - 1; }
+960964	  // ---- S07 substation layer
+960965	  var subLayer = {
+960966	    id: 'grid-subs', title: 'Substations 33 kV and above (OSM via GridAtlas)', order: 50, visible: true, credit: CREDIT,
+960967	    _drawn: [],
+960968	      this._drawn = [];
+960969	      if (!on.subs || !SB) return;
+960970	      var lod = v.lod || 0, minC = subMinCls(lod), dr = this._drawn, S = SB, occ = [];
+960971	      g.save();
+960972	      cellsOf(b, function (key) {
+960973	        var a = S.idx.get(key); if (!a) return;
+960974	        for (var i = 0; i < a.length; i++) {
+960975	          var s = a[i]; if (S.cls[s] < minC) continue;
+960976	          var p = v.project(S.lat[s], S.lon[s], null); if (!p || p.x < -20 || p.y < -20 || p.x > v.w + 20 || p.y > v.h + 20) continue;
+960977	          dr.push({ i: s, x: p.x, y: p.y, d: p.d });
+960978	      if (dr.length > 3000) { dr.sort(function (a, c) { return S.cls[c.i] - S.cls[a.i] || a.d - c.d; }); dr.length = 3000; }
+960979	      dr.forEach(function (o) {
+960980	        var c = S.cls[o.i], r = c >= 400 ? 6 : c >= 275 ? 5.5 : c >= 132 ? 4.5 : c >= 66 ? 3.8 : 3;
+960981	        if (o.d > 20000) r *= 0.7;
+960982	        g.beginPath(); g.rect(o.x - r, o.y - r, r * 2, r * 2);
+960983	        g.fillStyle = CLS_COL[c]; g.fill(); g.lineWidth = 1.5; g.strokeStyle = 'rgba(0,0,0,0.8)'; g.stroke();
+960984	      // labels: named, near, no overlap (nearest first)
+960985	      var near = dr.filter(function (o) { return S.named[o.i] && o.d < (S.cls[o.i] >= 275 ? 6000 : 3000); }).sort(function (a, c) { return a.d - c.d; });
+960986	      g.font = '600 12px system-ui, sans-serif'; g.textBaseline = 'middle';
+960987	      var labelled = 0;
+960988	      for (var j = 0; j < near.length && labelled < 24; j++) {
+960989	        var o = near[j], t = S.name[o.i], w = g.measureText(t).width + 8, x = o.x + 9, y = o.y - 8, hit = false;
+960990	        for (var q = 0; q < occ.length; q++) { var R = occ[q]; if (x < R[2] && x + w > R[0] && y - 9 < R[3] && y + 9 > R[1]) { hit = true; break; } }
+960991	        if (hit) continue;
+960992	        occ.push([x, y - 9, x + w, y + 9]); o.label = t; labelled++;
+960993	        g.fillStyle = 'rgba(0,0,0,0.62)'; g.fillRect(x, y - 9, w, 18);
+960994	        g.fillStyle = '#fff'; g.fillText(t, x + 4, y);
+960995	      var best = null, bd = 22 * 22;
+960996	      this._drawn.forEach(function (o) { var dx = o.x - sx, dy = o.y - sy, d = dx * dx + dy * dy; if (d < bd) { bd = d; best = o; } });
+960997	      return best ? subCard(best.i) : null;
+960998	  // ---- S10 / S11 / S16 cards and fly-to
+960999	  function hoverFor(c) { return c >= 275 ? { alt: 320, dist: 900 } : c >= 132 ? { alt: 240, dist: 700 } : { alt: 160, dist: 450 }; }
+961000	  function flyBtn(lat, lon, label, c, extra) {
+961001	    return '<button type="button" class="p-grid-btn" data-p-grid-fly="' + lat.toFixed(6) + ',' + lon.toFixed(6) + ',' + c + (extra || '') + '" data-p-grid-label="' + esc(label) + '">' + 'Fly here' + '</button>';
+961002	  function srcLine(kind) { return '<p class="p-grid-src">Source: GridAtlas atlas-v9 ' + esc(K[kind].file) + ' · Data © ' + OSM_LINK + ' (ODbL)</p>'; }
+961003	  function subCard(i) {
+961004	    var S = SB, c = S.cls[i];
+961005	    P.emit('grid:select', { name: S.name[i], kv: c, lat: S.lat[i], lon: S.lon[i] });
+961006	      title: S.name[i], lat: S.lat[i], lon: S.lon[i], id: 'grid-sub-' + i, cap: 'SUBSTATION ' + c + ' kV CLASS',
+961007	      html: '<div class="p-grid-card"><p><b>' + esc(kvText(S.volt[i])) + '</b>' + (S.op[i] ? ' · ' + esc(S.op[i]) : ' · operator not mapped') + '</p>' +
+961008	        '<p class="p-grid-dim">' + S.lat[i].toFixed(5) + ', ' + S.lon[i].toFixed(5) + '</p>' +
+961009	        flyBtn(S.lat[i], S.lon[i], S.name[i], c) + srcLine('subs') + '</div>'
+961010	  function endSub(la, lo) {
+961011	    if (!SB) return null; var best = -1, bd = 1000;
+961012	    for (var a = -1; a <= 1; a++) for (var o = -1; o <= 1; o++) {
+961013	      var ar = SB.idx.get(ckey(la + a / CELL, lo + o / CELL)); if (!ar) continue;
+961014	      ar.forEach(function (s) { var d = P.dist(la, lo, SB.lat[s], SB.lon[s]); if (d < bd) { bd = d; best = s; } });
+961015	    return best < 0 ? null : { i: best, d: bd };
+961016	  function lineMid(L, ll) { var m = L.s + (L.n >> 1), m2 = Math.min(L.s + L.n - 1, m + 1), m1 = m2 === m ? m - 1 : m; return { lat: ll[m * 2], lon: ll[m * 2 + 1], a: m1, b: m2 }; }
+961017	  function lineCard(kind, li) {
+961018	    var Lk = LN[kind]; if (!Lk) return null; var L = Lk.lines[li], ll = Lk.ll, kvc = +kind;
+961019	    var mid = lineMid(L, ll), hdg = bearing(ll[mid.a * 2], ll[mid.a * 2 + 1], ll[mid.b * 2], ll[mid.b * 2 + 1]);
+961020	    var ends = [[ll[L.s * 2], ll[L.s * 2 + 1]], [ll[(L.s + L.n - 1) * 2], ll[(L.s + L.n - 1) * 2 + 1]]];
+961021	    var endsHtml = ends.map(function (e, k) {
+961022	      var r = endSub(e[0], e[1]), tag = k ? 'End B' : 'End A';
+961023	      if (!r) return '<li>' + tag + ': no mapped substation within 1 km of this end' + (SB ? '' : ' (substations layer not loaded)') + '</li>';
+961024	      return '<li>' + tag + ': ' + esc(SB.name[r.i]) + ' (' + fmtD(r.d) + ') ' + flyBtn(SB.lat[r.i], SB.lon[r.i], SB.name[r.i], SB.cls[r.i]) + '</li>';
+961025	    var len = 0; for (var i = L.s; i < L.s + L.n - 1; i++) len += P.dist(ll[i * 2], ll[i * 2 + 1], ll[i * 2 + 2], ll[i * 2 + 3]);
+961026	    P.emit('grid:select', { name: L.name, kv: kvc, lat: mid.lat, lon: mid.lon });
+961027	      title: L.name || (kind + ' kV line (unnamed in OSM)'), lat: mid.lat, lon: mid.lon, id: 'grid-' + kind + '-' + li, cap: kind + ' kV LINE',
+961028	      html: '<div class="p-grid-card"><p><b>' + esc(kvText(L.v)) + '</b>' + (L.op ? ' · ' + esc(L.op) : ' · operator not mapped') + '</p>' +
+961029	        '<p class="p-grid-dim">This mapped section: ' + fmtD(len) + ', ' + L.n + ' vertices</p>' +
+961030	        flyBtn(mid.lat, mid.lon, L.name || kind + ' kV line', kvc, ',' + Math.round(hdg)) +
+961031	        '<ul class="p-grid-ends">' + endsHtml + '</ul>' + srcLine(kind) + '</div>'
+961032	  function bearing(la1, lo1, la2, lo2) {
+961033	    if (P.bearing) return P.bearing(la1, lo1, la2, lo2);
+961034	    var y = Math.sin((lo2 - lo1) * rad) * Math.cos(la2 * rad), x = Math.cos(la1 * rad) * Math.sin(la2 * rad) - Math.sin(la1 * rad) * Math.cos(la2 * rad) * Math.cos((lo2 - lo1) * rad);
+961035	    return (Math.atan2(y, x) / rad + 360) % 360;
+961036	  function fmtD(m) { return m < 1000 ? Math.round(m) + ' m' : (m / 1000).toFixed(m < 10000 ? 1 : 0) + ' km'; }
+961037	  function fly(lat, lon, c, label, hdg) {
+961038	    var h = hoverFor(c), o = { alt: h.alt, dist: h.dist, label: label, source: 'grid' };
+961039	    if (hdg != null && !isNaN(hdg)) { o.hdg = hdg; o.dist = 600; }
+961040	    var p = P.flyTo(lat, lon, o); if (p && p.catch) p.catch(function () { /* cancelled by the pilot */ });
+961041	  D.addEventListener('click', function (e) {
+961042	    var b = e.target && e.target.closest && e.target.closest('[data-p-grid-fly]'); if (!b) return;
+961043	    var a = b.getAttribute('data-p-grid-fly').split(',').map(Number);
+961044	    e.preventDefault(); fly(a[0], a[1], a[2], b.getAttribute('data-p-grid-label') || '', a.length > 3 ? a[3] : null);
+961045	  // ---- S09 panel: layers / find / nearest
+961046	  var body = null, tab = 'layers';
+961047	  function panelHtml() {
+961048	    return '<div class="p-grid">' +
+961049	      '<div class="p-grid-tabs" role="tablist">' +
+961050	      ['layers:Layers', 'find:Find', 'near:Nearest'].map(function (t) { var p = t.split(':'); return '<button type="button" role="tab" class="p-grid-tab" data-p-grid-tab="' + p[0] + '" aria-selected="' + (p[0] === tab) + '">' + p[1] + '</button>'; }).join('') +
+961051	      '</div>' +
+961052	      '<div class="p-grid-pane" data-p-grid-pane="layers"><ul class="p-grid-tog"></ul>' +
+961053	      '<p class="p-grid-src">Lines and substations: GridAtlas atlas-v9 release, Data © ' + OSM_LINK + ' (ODbL). Each layer loads only when switched on. Lines are drawn along mapped vertices; far away only the higher voltages draw.</p></div>' +
+961054	      '<div class="p-grid-pane" data-p-grid-pane="find" hidden>' +
+961055	      '<div class="p-grid-kind" role="radiogroup" aria-label="Find what"><button type="button" class="p-grid-chip" data-p-grid-what="subs" aria-pressed="true">Substations</button><button type="button" class="p-grid-chip" data-p-grid-what="lines" aria-pressed="false">Lines</button></div>' +
+961056	      '<label class="p-grid-lbl" for="p-grid-q">Name or operator</label><input id="p-grid-q" class="p-grid-q" type="search" autocomplete="off" placeholder="e.g. Enderby, Drax, UK Power Networks">' +
+961057	      '<div class="p-grid-chips" aria-label="Voltage class">' + CLS.map(function (c) { return '<button type="button" class="p-grid-chip" data-p-grid-cls="' + c + '" aria-pressed="false"><i style="background:' + CLS_COL[c] + '"></i>' + c + '</button>'; }).join('') + '</div>' +
+961058	      '<p class="p-grid-dim p-grid-fstat" role="status"></p><ol class="p-grid-list p-grid-fres"></ol></div>' +
+961059	      '<div class="p-grid-pane" data-p-grid-pane="near" hidden><p class="p-grid-dim p-grid-nstat" role="status"></p><ol class="p-grid-list p-grid-nres"></ol></div>' +
+961061	  function q(sel) { return body ? body.querySelector(sel) : null; }
+961062	  function renderToggles() {
+961063	    var ul = q('.p-grid-tog'); if (!ul) return;
+961064	    ul.innerHTML = ORDER.map(function (k) {
+961065	      var s = st[k], m = K[k], txt = s.state === 'ready' ? s.count.toLocaleString() + (k === 'subs' ? ' sites' : ' sections') :
+961066	        s.state === 'loading' ? 'loading ' + m.mb.toFixed(1) + ' MB…' : s.state === 'failed' ? 'could not load' : s.state === 'offline' ? 'offline: not loaded' :
+961067	        m.n.toLocaleString() + ' · ' + m.mb.toFixed(1) + ' MB';
+961068	      return '<li><button type="button" class="p-grid-row" role="switch" aria-checked="' + !!on[k] + '" data-p-grid-on="' + k + '">' +
+961069	        '<i class="p-grid-sw' + (k === 'subs' ? ' p-grid-sq' : '') + '" style="background:' + m.col + '"></i><span>' + esc(m.title) + '</span><small>' + esc(txt) + '</small></button>' +
+961070	        (s.state === 'failed' ? '<button type="button" class="p-grid-btn p-grid-retry" data-p-grid-retry="' + k + '">Retry</button>' : '') + '</li>';
+961071	  function setOn(k, val) {
+961072	    on[k] = val; save();
+961073	    if (val) load(k).catch(function () { /* note shown */ });
+961074	    var anyLine = ['400', '275', '132', '66'].some(function (x) { return on[x]; });
+961075	    if (P.setLayerVisible) { P.setLayerVisible('grid', anyLine); P.setLayerVisible('grid-subs', !!on.subs); }
+961076	    renderToggles(); legend();
+961077	  var what = 'subs', clsOn = {};
+961078	  function bindPanel() {
+961079	    body.addEventListener('click', function (e) {
+961080	      var t = e.target.closest ? e.target.closest('button') : null; if (!t) return;
+961081	      if (t.hasAttribute('data-p-grid-tab')) {
+961082	        tab = t.getAttribute('data-p-grid-tab');
+961083	        Array.prototype.forEach.call(body.querySelectorAll('[data-p-grid-tab]'), function (b) { b.setAttribute('aria-selected', String(b === t)); });
+961084	        Array.prototype.forEach.call(body.querySelectorAll('[data-p-grid-pane]'), function (p) { p.hidden = p.getAttribute('data-p-grid-pane') !== tab; });
+961085	        if (tab !== 'layers') load('subs').catch(function () {});
+961086	        if (tab === 'find') refreshFind(); if (tab === 'near') nearList(true);
+961087	      } else if (t.hasAttribute('data-p-grid-on')) { var k = t.getAttribute('data-p-grid-on'); setOn(k, !on[k]); }
+961088	      else if (t.hasAttribute('data-p-grid-retry')) { var r = t.getAttribute('data-p-grid-retry'); load(r, true).catch(function () {}); }
+961089	      else if (t.hasAttribute('data-p-grid-cls')) { var c = t.getAttribute('data-p-grid-cls'); clsOn[c] = !clsOn[c]; t.setAttribute('aria-pressed', String(!!clsOn[c])); if (what === 'lines' && clsOn[c] && K[c]) load(c).catch(function () {}); refreshFind(); }
+961090	      else if (t.hasAttribute('data-p-grid-what')) {
+961091	        what = t.getAttribute('data-p-grid-what');
+961092	        Array.prototype.forEach.call(body.querySelectorAll('[data-p-grid-what]'), function (b) { b.setAttribute('aria-pressed', String(b === t)); });
+961093	        refreshFind();
+961094	      } else if (t.hasAttribute('data-p-grid-jump')) {
+961095	        var a = t.getAttribute('data-p-grid-jump').split(':');
+961096	        if (a[0] === 's') { var i = +a[1]; fly(SB.lat[i], SB.lon[i], SB.cls[i], SB.name[i]); P.emit('grid:select', { name: SB.name[i], kv: SB.cls[i], lat: SB.lat[i], lon: SB.lon[i] }); }
+961097	        else jumpLine(a[1], +a[2]);
+961098	    var inp = q('#p-grid-q'), tm = 0;
+961099	    inp.addEventListener('focus', function () { load('subs').catch(function () {}); });
+961100	    inp.addEventListener('input', function () { clearTimeout(tm); tm = setTimeout(refreshFind, 120); });
+961101	  // ---- S12 / S13 / S14 find
+961102	  function rank(name, op, ql) {
+961103	    if (!ql) return 5;
+961104	    if (name.indexOf(ql) === 0) return 0;
+961105	    var i = name.indexOf(ql); if (i > 0) return /[\s\-(/]/.test(name.charAt(i - 1)) ? 1 : 2;
+961106	    return op.indexOf(ql) >= 0 ? 3 : -1;
+961107	  function findSubs(ql, cls, max) {
+961108	    if (!SB) return []; var out = [], S = SB, anyC = cls.length > 0;
+961109	    for (var i = 0; i < S.n; i++) {
+961110	      if (anyC && cls.indexOf(S.cls[i]) < 0) continue;
+961111	      if (!S.named[i] && ql) continue;
+961112	      var r = rank(S.lname[i], S.lop[i], ql); if (r < 0) continue;
+961113	      out.push({ i: i, r: r });
+961114	    out.sort(function (a, b) { return a.r - b.r || S.cls[b.i] - S.cls[a.i] || S.named[b.i] - S.named[a.i] || (S.name[a.i] < S.name[b.i] ? -1 : 1); });
+961115	    return { total: out.length, rows: out.slice(0, max || 30) };
+961116	  var circuits = {};   // kind -> [{name, lname, lop, li (longest section), n}]
+961117	  function circuitsOf(k) {
+961118	    if (circuits[k] || !LN[k]) return circuits[k] || [];
+961119	    var m = {}, Lk = LN[k];
+961120	    Lk.lines.forEach(function (L, li) {
+961121	      if (!L.name) return; var key = L.name.toLowerCase();
+961122	      var c = m[key]; if (!c) c = m[key] = { name: L.name, lname: key, lop: (L.op || '').toLowerCase(), li: li, n: 0, kind: k };
+961123	      c.n++; if (L.n > Lk.lines[c.li].n) c.li = li;
+961124	    return (circuits[k] = Object.keys(m).map(function (x) { return m[x]; }));
+961125	  function findLines(ql, cls, max) {
+961126	    var kinds = ['400', '275', '132', '66'].filter(function (k) { return !cls.length || cls.indexOf(+k) >= 0; }), out = [];
+961127	    kinds.forEach(function (k) { circuitsOf(k).forEach(function (c) { var r = rank(c.lname, c.lop, ql); if (r >= 0) out.push({ c: c, r: r }); }); });
+961128	    out.sort(function (a, b) { return a.r - b.r || +b.c.kind - +a.c.kind || (a.c.name < b.c.name ? -1 : 1); });
+961129	    return { total: out.length, rows: out.slice(0, max || 30), kinds: kinds };
+961130	  function jumpLine(k, li) {
+961131	    var Lk = LN[k]; if (!Lk) return; var L = Lk.lines[li], ll = Lk.ll, mid = lineMid(L, ll);
+961132	    var hdg = bearing(ll[mid.a * 2], ll[mid.a * 2 + 1], ll[mid.b * 2], ll[mid.b * 2 + 1]);
+961133	    P.emit('grid:select', { name: L.name, kv: +k, lat: mid.lat, lon: mid.lon });
+961134	    return fly(mid.lat, mid.lon, +k, L.name, hdg);
+961135	  function refreshFind() {
+961136	    var ol = q('.p-grid-fres'), stt = q('.p-grid-fstat'); if (!ol || tab !== 'find') return;
+961137	    var ql = (q('#p-grid-q').value || '').trim().toLowerCase(), cls = CLS.filter(function (c) { return clsOn[c]; });
+961138	    var html = '', msg = '';
+961139	    if (what === 'subs') {
+961140	      if (!SB) { msg = st.subs.state === 'failed' ? 'Substations could not load.' : P.offline ? 'Offline: substations not loaded.' : 'Loading 5,800 substations…'; }
+961142	        var r = findSubs(ql, cls, 30);
+961143	        msg = r.total.toLocaleString() + ' match' + (r.total === 1 ? '' : 'es') + (r.total > 30 ? ', showing 30' : '');
+961144	        html = r.rows.map(function (o) { var i = o.i; return '<li><button type="button" class="p-grid-jump" data-p-grid-jump="s:' + i + '"><i class="p-grid-sw p-grid-sq" style="background:' + CLS_COL[SB.cls[i]] + '"></i><span>' + esc(SB.name[i]) + '</span><small>' + esc(kvText(SB.volt[i])) + (SB.op[i] ? ' · ' + esc(SB.op[i]) : '') + '</small></button></li>'; }).join('');
+961145	      var f = findLines(ql, cls, 30), missing = f.kinds.filter(function (k) { return !LN[k]; });
+961146	      msg = f.total.toLocaleString() + ' named circuit' + (f.total === 1 ? '' : 's') + (f.total > 30 ? ', showing 30' : '') +
+961147	        (missing.length ? '. Not loaded yet: ' + missing.map(function (k) { return k + ' kV'; }).join(', ') + ' (tap its chip or switch it on in Layers).' : '');
+961148	      html = f.rows.map(function (o) { var c = o.c; return '<li><button type="button" class="p-grid-jump" data-p-grid-jump="l:' + c.kind + ':' + c.li + '"><i class="p-grid-sw" style="background:' + K[c.kind].col + '"></i><span>' + esc(c.name) + '</span><small>' + c.kind + ' kV · ' + c.n + ' mapped section' + (c.n === 1 ? '' : 's') + '</small></button></li>'; }).join('');
+961149	    stt.textContent = msg; ol.innerHTML = html;
+961150	  // ---- S15 nearest
+961151	  function nearest(lat, lon, n, minKv) {
+961152	    if (!SB) return []; var S = SB, cand = [], kx = Math.cos(lat * rad);
+961153	    for (var i = 0; i < S.n; i++) { if (minKv && S.cls[i] < minKv) continue; var dx = (S.lon[i] - lon) * kx, dy = S.lat[i] - lat; cand.push([dx * dx + dy * dy, i]); }
+961154	    cand.sort(function (a, b) { return a[0] - b[0]; });
+961155	    return cand.slice(0, n || 10).map(function (c) {
+961156	      var i = c[1], d = P.dist(lat, lon, S.lat[i], S.lon[i]);
+961157	      return { i: i, name: S.name[i], operator: S.op[i], kv: S.cls[i], voltage: S.volt[i], lat: S.lat[i], lon: S.lon[i], d: d, brg: bearing(lat, lon, S.lat[i], S.lon[i]) };
+961158	    }).sort(function (a, b) { return a.d - b.d; });
+961159	  var lastNear = 0;
+961160	  function nearList(force) {
+961161	    var ol = q('.p-grid-nres'), stt = q('.p-grid-nstat'); if (!ol || tab !== 'near' || !P.camLL) return;
+961162	    var now = performance.now(); if (!force && now - lastNear < 500) return; lastNear = now;
+961163	    if (!SB) { stt.textContent = P.offline ? 'Offline: substations not loaded.' : 'Loading 5,800 substations…'; return; }
+961164	    var c = P.camLL(), r = nearest(c.lat, c.lon, 10);
+961165	    stt.textContent = 'Nearest 33 kV+ substations to you (' + c.lat.toFixed(4) + ', ' + c.lon.toFixed(4) + ')';
+961166	    var dirs = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'];
+961167	    ol.innerHTML = r.map(function (o) { return '<li><button type="button" class="p-grid-jump" data-p-grid-jump="s:' + o.i + '"><i class="p-grid-sw p-grid-sq" style="background:' + CLS_COL[o.kv] + '"></i><span>' + esc(o.name) + '</span><small>' + fmtD(o.d) + ' ' + dirs[Math.round(o.brg / 45) % 8] + ' · ' + esc(kvText(o.voltage)) + '</small></button></li>'; }).join('');
+961168	  // ---- S17 HUD: nearest grid asset + legend
+961169	  var lastHud = 0;
+961171	    return ORDER.filter(function (k) { return on[k]; }).map(function (k) { return '<i class="p-grid-sw' + (k === 'subs' ? ' p-grid-sq' : '') + '" style="background:' + K[k].col + '" title="' + esc(K[k].title) + '"></i>' + (k === 'subs' ? 'sub' : k); }).join(' ');
+961172	  function hudTick() {
+961173	    var now = performance.now(); if (now - lastHud < 500 || !P.camLL) return; lastHud = now;
+961174	    var lg = legend(), txt = '';
+961175	    if (SB && on.subs) { var c = P.camLL(), r = nearest(c.lat, c.lon, 1)[0]; if (r) txt = esc(r.name) + ' · ' + r.kv + ' kV class · ' + fmtD(r.d); }
+961176	    P.hud('status:grid', lg || txt ? '<span class="p-grid-hud">' + (lg ? '<span class="p-grid-leg">' + lg + '</span>' : '') + (txt ? ' <span>Grid: ' + txt + '</span>' : '') + '</span>' : '');
+961177	  // ---- events for other modules (W07 vicinity, W09 nav): no extra globals
+961178	  P.on('grid:query', function (d) {
+961179	    if (!d || typeof d.reply !== 'function') return;
+961180	    // query contract v2: optional radius in metres (d.radiusM / d.maxM); failures reply with meta.state 'error'
+961181	    var n = d.n || 10, rM = +d.radiusM || +d.maxM || 0;
+961182	    load('subs').then(function () {
+961183	      var got = nearest(d.lat, d.lon, n, d.minKv || 0);
+961184	      var list = got.filter(function (o) { return !rM || o.d <= rM; });
+961185	      d.reply(list.map(function (o) { return { name: o.name, operator: o.operator, kv: o.kv, voltage: o.voltage, lat: o.lat, lon: o.lon, d: o.d }; }), { loaded: true, state: 'ok', capped: got.length >= n && list.length === got.length, radiusM: rM });
+961186	    }, function (e) { d.reply([], { loaded: false, state: 'error', error: String(e && e.message || e) }); });
+961187	  // ---- wire up
+961188	  P.addLayer(lineLayer); P.addLayer(subLayer);
+961189	  body = P.panel('grid', panelHtml(), { title: 'Grid', icon: 'kV' });
+961190	  if (body) { bindPanel(); renderToggles(); }
+961191	  P.onFrame(function () { hudTick(); nearList(false); });
+961193	    if (P.setLayerVisible) { P.setLayerVisible('grid', ['400', '275', '132', '66'].some(function (x) { return on[x]; })); P.setLayerVisible('grid-subs', !!on.subs); }
+961194	    if (P.offline) { ORDER.forEach(function (k) { if (on[k]) st[k].state = 'offline'; }); renderToggles(); return; }
+961195	    var go = function () { ORDER.forEach(function (k) { if (on[k]) load(k).catch(function () {}); }); };
+961196	    if (W.requestIdleCallback) W.requestIdleCallback(go, { timeout: 2500 }); else setTimeout(go, 1200);
+961197	  if (P.ready) P.ready(start); else start();
+961198	  // test hooks (on the layer objects, not globals)
+961199	  lineLayer._api = { src: src, load: load, nearest: nearest, findSubs: findSubs, findLines: findLines, jumpLine: jumpLine, setOn: setOn, state: st, on: on,
+961200	                     subs: function () { return SB; }, lines: function (k) { return LN[k]; }, endSub: endSub, lineCard: lineCard, subCard: subCard, kvText: kvText };
+961201	/* pilot-lightning.js - W08 (FLASHOVER-31).
+961202	   Lightning proximity: distance to nearest substations (risk screening, not a surge study).
+961203	   A port of GridAtlas's lightning layer and its Ventus Grid Engine readout into Pilot:
+961204	   - 12-month (and 6M/3M/30D) optical-flash density from the same published monthly files
+961205	     (Ventusltd/lightning data/history), the same day checks, the same REPD-30 km cell mask,
+961206	     colours and circle sizes as GridAtlas atlas/modules/202610291043-uk-lightning-overlay.js;
+961207	   - tap a cell or flash: straight-line distance and bearing to the 5 nearest mapped substations
+961208	     (>= 33 kV, 40 km), computed with the engine's own functions, copied verbatim by repo@commit
+961209	     in the generated block below (see /tmp/vk/pilot200/w08/gen/gen_engine_block.py).
+961210	   Optical flashes are not confirmed ground strikes. These are engine-computed straight-line
+961211	   distances, not recorded fault data, and never a current path or surge-protection study. */
+961212	  P.module('lightning', { version: '2', owner: 'W08' });
+961213	  /* ==== BEGIN GENERATED ENGINE BLOCK (gen_engine_block.py; do not edit by hand) ==== */
+961214	/* from ventus-grid-engine@ad566356a44e engine/v9-geodesy.js (file sha256 af9b5a8796b51a1e): EARTH_RADIUS_KM, distanceKm, representativePoint, voltagesKv, initialBearingDeg; comments stripped, `export` dropped */
+961216	/* from ventus-grid-engine@ad566356a44e deeplink/contract.js (file sha256 ed436968f622c865): IDENTITY_PARAM, PARAMS, CANONICAL_RECEIVER, RETIRED_RECEIVERS, isRetiredReceiver, buildDeepLink, parseDeepLink minus layer lookup */
+961217	/* from gridatlas@f944f8dcbc09 atlas/modules/202611222130-sld-without-layout.js (file sha256 6870cfb365c18b90): MIN_KV, LINK_COUNT, MAX_LINK_KM, the loadSubstations qualifying loop and nearestSubstations; transform: globalThis.VentusGridCompute.distanceKm -> distanceKm (that bundle is the engine distanceKm above) */
+961218	const MIN_KV = 33;
+961219	const LINK_COUNT = 5;
+961220	const MAX_LINK_KM = 40;
+961221	function gaQualifySubstations(features) {
+961250	/* from gridatlas@f944f8dcbc09 atlas/modules/202610291043-uk-lightning-overlay.js (file sha256 15ff1e37890770ef): mm (calendar-month window) and LM (cells within 30 km of a REPD site); transform: MN -> Math.min */
+961251	const mm=(t,k)=>{let d=new Date(t),day=d.getUTCDate();d.setUTCDate(1);d.setUTCMonth(d.getUTCMonth()-k);d.setUTCDate(Math.min(day,new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth()+1,0)).getUTCDate()));return d.getTime()};
+961252	const LM=()=>{if(!LM.a){let a=LM.a=new Uint8Array(16800);let p=0,v=1;for(const c of'M3bCjeCie83C7rC6sC6r4583Bmr1a28BmAg26BaAqB7AsB6AsB5AtB3AuB4AtB4AsB5AsAw81AqAvB0AvAzAxB0AwB1AvB3AuB3AuB8ArB6AtB4AvB0AwAzAuAyAwAzAxAyAyAxB0AvB0AuB1AmBaAmBbAkBe82A7Bh47A5BrA4Av4e5aA3Am71b7a6A3Alo4b4A4Ajr3c2A5Agv3c1A5Agw3AfAhz3AbAkA0161A3AnB9AoB5AsB1AxAyAzAwB1l2A8B2AtB9AnBbAkBdAiBdAjBcAjBdAiBfAgBiAdBnA6Bh44A5Bh81A6BgAgBgAhBgAhBiAgBjAdBib1A3B872AgB692AfB6ArB5AsB6ArBcAkBdAjB973AcB9b1A9BaA793BeA6BrA7BoAaBmf1vBnd5rBp9dlBs2hmCcmCghChfCghCfhCgfCidCl9Cr2L07ChhCdkCckCdjCehCkdCkdCkcClbClaCp4Tj'.match(/[A-Z]?./g))a.fill(v^=1,p,p+=c[1]?(c.charCodeAt(0)-64)*36+parseInt(c[1],36):parseInt(c,36))}return LM.a};
+961253	/* from ventus-grid-engine@69b4e88c8464 engine/lightning-click-context.js (file sha256 a4375943d9fa1cc4): finite, validPoint, positive, capacityOf, solarProject, rowLocation (pinned draft SHA used by GridAtlas labs/lightning-grid) */
+961254	/* from pipelinenews@ce0a1a16f0e1 releases/202611132345-pipelinenews/assets/202609040044-atlas-pointer-deep-link.mjs (file sha256 7ab16bbc704324d1): RECEIVER, technologies, QUERY_PARAMETER_ORDER, numberInRange, projectFields, buildAtlasV9DeepLink verbatim; `export` dropped */
+961259	const CANONICAL_PROJECT_TECHNOLOGIES = Object.freeze([
+961283	function buildAtlasV9DeepLink(project) {
+961299	/* from gridatlas@f944f8dcbc09 atlas/labs/lightning-grid/feed-contract.mjs (file sha256 78a1cf0b8628a329): parseOpticalFeed, describeOpticalFeedEvidence verbatim (lines 7-101), wrapped in a scope; `export` dropped */
+961300	const FEED_CONTRACT = (() => {
+961308	function parseOpticalFeed(data,{nowMs=Date.now(),staleAfterHours=6}={}){
+961374	function describeOpticalFeedEvidence(e){
+961387	return { parseOpticalFeed, describeOpticalFeedEvidence };
+961388	/* from grid-distance-maths@8e91b07d8312 src/geodesy.mjs (file sha256 69234c6996c54755): STRAIGHT_LINE_CAVEAT verbatim */
+961389	/* ==== END GENERATED ENGINE BLOCK ==== */
+961390	  /* ---------- provenance: every engine function used, tied to the estate's tools ---------- */
+961391	  var EC = 'https://ventusltd.github.io/cosmic/explore-code/s/';
+961392	  var VGE = 'Ventusltd/ventus-grid-engine@ad566356a44e', GAc = 'Ventusltd/gridatlas@f944f8dcbc09';
+961393	  var PROV = [
+961394	    { fn: 'distanceKm', what: 'straight-line distance (haversine, R 6378.137 km)', src: VGE + ' engine/v9-geodesy.js L29-47', sec: '0718', vedic: 'MEASURE', gg: 'GG2050-VEDIC-000001', spider: '36ba3e77237b67ee' },
+961395	    { fn: 'initialBearingDeg', what: 'bearing from the point to each substation', src: VGE + ' engine/v9-geodesy.js L133-139', sec: '0718', vedic: 'BEARING', gg: 'GG2050-VEDIC-000005', spider: 'd25f9e5dd6ac7cc7' },
+961396	    { fn: 'representativePoint', what: 'substation outline to one point', src: VGE + ' engine/v9-geodesy.js L63-81', sec: '0718', vedic: 'REPRESENT', gg: 'GG2050-VEDIC-000002', spider: '47a2cb69d8e9cde3' },
+961397	    { fn: 'voltagesKv', what: 'OSM voltage tag to kV', src: VGE + ' engine/v9-geodesy.js L89-107', sec: '0718', vedic: 'VOLTAGE', gg: 'GG2050-VEDIC-000003', spider: '24d9457f7ef90d24' },
+961398	    { fn: 'createLightningContextEngine / selectFlash', what: 'Ventus Grid Engine lightning context, as the GridAtlas lab: 6 nearest substations at the chosen minimum voltage, no distance cut-off; solar within 20 km (30)', src: 'Ventusltd/ventus-grid-engine@69b4e88c8464f0310bd67e47ec83ee8afa9e1921 engine/lightning-click-context.js L76-132 (verbatim in pilot-estate.js, file sha256 a4375943d9fa1cc4)', sec: null, vedic: null, gg: null, spider: null },
+961399	    { fn: 'loadSubstations (qualifying loop)', what: 'GridAtlas: which substations count', src: GAc + ' atlas/modules/202611222130-sld-without-layout.js L3762-3796', sec: '0395', vedic: null, gg: null, spider: '628bf3331f10f342' },
+961400	    { fn: 'mm, LM, gd', what: 'GridAtlas: month window, REPD-30 km mask, cell sums', src: GAc + ' atlas/modules/202610291043-uk-lightning-overlay.js', sec: '0525', vedic: null, gg: null, spider: null },
+961401	    { fn: 'buildAtlasV9DeepLink', what: 'Open in GridAtlas: the Pipeline News MAP link (repd_ref, project, technology, capacity_mw, latitude, longitude, zoom=12; no bearing)', src: 'Ventusltd/pipelinenews@ce0a1a16f0e1 releases/202611132345-pipelinenews/assets/202609040044-atlas-pointer-deep-link.mjs L76-95', sec: '0707', vedic: null, gg: null, spider: null },
+961402	    { fn: 'parseOpticalFeed', what: 'GridAtlas lab feed contract, 6 h staleness', src: GAc + ' atlas/labs/lightning-grid/feed-contract.mjs L15-86', sec: '0514', vedic: null, gg: null, spider: null },
+961403	    { fn: 'cellOf', what: 'point to 0.1° cell, rounded before flooring', src: 'Ventusltd/lightning@2882145e28a0 grid.py cell_of', sec: '1885', vedic: null, gg: null, spider: null },
+961404	    { fn: 'buildDeepLink', what: 'engine deep-link contract (same receiver; ported for reference)', src: VGE + ' deeplink/contract.js L198-220', sec: '1898', vedic: 'BUILD PROJECT MAP LINK', gg: 'GG2050-VEDIC-000086', spider: 'da5d11dfdf322423' },
+961405	    { fn: 'STRAIGHT_LINE_CAVEAT', what: 'canonical caveat text (grid-distance-maths, R_ATLAS 6378.137, same haversine as the engine)', src: 'Ventusltd/grid-distance-maths@8e91b07 src/geodesy.mjs L400-410', sec: '0509', vedic: null, gg: null, spider: null },
+961406	    { fn: 'solarProject', what: 'engine lab: REPD solar rows near the point', src: 'Ventusltd/ventus-grid-engine@69b4e88c8464 engine/lightning-click-context.js (draft SHA pinned by GridAtlas labs/lightning-grid)', sec: '0514', vedic: null, gg: null, spider: null }
+961407	  /* ---------- sources (photon rule: streamed, never copied) ---------- */
+961408	  var RAW = 'https://raw.githubusercontent.com/Ventusltd/lightning/main/data/';
+961409	  var GA_REL = 'atlas/releases/202608300453-atlas-v9/data/';
+961410	  var PN_RAW = 'https://raw.githubusercontent.com/Ventusltd/pipelinenews/main/data/atlas/202608261927-atlas-solar-partition-v9-1-';
+961411	  var PN_SITE = 'https://globalgrid2050.com/uk_renewables_pipeline/202611221850/';
+961412	  var TITLE = 'Lightning proximity: distance to nearest substations (risk screening, not a surge study)';
+961413	  var SCOPE = 'Engine-computed straight-line distances and bearings from a chosen point, as GridAtlas shows them. Not recorded fault data, not a lightning current path and not a surge-protection study (specialist firms do those). Use it to open a discussion of surge-protection coordination.';
+961414	  var OBS = 'Optical flashes seen from orbit by the MTG Lightning Imager; not confirmed ground strikes.';
+961415	  var CREDIT = 'Lightning: EUMETSAT MTG Lightning Imager L2-LFL (EO:EUM:DAT:0691), via Ventusltd/lightning - optical flashes, not confirmed ground strikes';
+961416	  var SUB_CREDIT = 'Substations and lines: Data © OpenStreetMap contributors (via GridAtlas atlas-v9) · distances: Ventus Grid Engine';
+961417	  var BOX = { w: -11.0, s: 49.5, e: 3.0, n: 61.5 };
+961418	  var DAY = 864e5;
+961419	  function q(name) { try { return new URLSearchParams(location.search).get(name); } catch (e) { return null; } }
+961420	  function safeBase(v) {
+961421	    if (!v) return null;
+961423	      var u = new URL(v, location.href), local = u.hostname === 'localhost' || u.hostname === '127.0.0.1';
+961424	      if (!(local || u.origin === location.origin)) return null;
+961425	      return u.href.replace(/\/?$/, '/');
+961427	  var LGB = safeBase(q('lgbase')) || RAW;
+961428	  var GAB = safeBase(q('lgga')) || ((P.data && P.data.GA) || 'https://ventusltd.github.io/gridatlas/') + GA_REL;
+961429	  var PNB = safeBase(q('lgpn')) ? safeBase(q('lgpn')) + '202608261927-atlas-solar-partition-v9-1-' : PN_RAW;
+961430	  var src = {
+961431	    feed: function () { return LGB + 'uk_lightning.geojson'; },
+961432	    index: function () { return LGB + 'history/index.json'; },
+961433	    grid: function (ym) { return LGB + 'history/grid/' + ym + '.json'; },
+961434	    day: function (path) { return LGB + 'history/' + path; },
+961435	    subs: function () { return GAB + 'grid_substations.geojson'; },
+961436	    line: function (kv) { return GAB + 'grid_' + kv + 'kv.geojson'; },
+961437	    solar: function (i) { return PNB + String(i).padStart(3, '0') + '.geojson'; },
+961438	    base: LGB, ga: GAB
+961439	  /* ---------- helpers ---------- */
+961440	  var esc = P.esc || function (s) {
+961441	    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; });
+961442	  function pad(n) { return (n < 10 ? '0' : '') + n; }
+961443	  function ymd(t) { return new Date(t).toISOString().slice(0, 10); }
+961444	  function ds(d) { return Date.parse(d + 'T00:00:00Z'); }
+961445	  function T(ms) { var d = new Date(ms); return ymd(ms) + ' ' + pad(d.getUTCHours()) + ':' + pad(d.getUTCMinutes()) + ' UTC'; }
+961446	  function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+961447	  function fetchJSON(url) {
+961448	    if (P.data && P.data.fetchJSON) return P.data.fetchJSON(url);
+961449	    return fetch(url).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status + ' ' + url); return r.json(); });
+961450	  // Pipeline News grid-proximity scope compass (pipelinenews 202608311610-grid-proximity.mjs), plus words
+961451	  var COMPASS = ['N', 'NNE', 'NE', 'ENE', 'E', 'ESE', 'SE', 'SSE', 'S', 'SSW', 'SW', 'WSW', 'W', 'WNW', 'NW', 'NNW'];
+961452	  var WORDS = { N: 'north', S: 'south', E: 'east', W: 'west' };
+961453	  function compass(deg) { return COMPASS[Math.round(deg / 22.5) % 16]; }
+961454	  function words(c) {
+961455	    if (c.length === 1) return WORDS[c];
+961456	    if (c.length === 2) return WORDS[c[0]] + '-' + WORDS[c[1]];
+961457	    return WORDS[c[0]] + '-' + WORDS[c[1]] + '-' + WORDS[c[2]];
+961458	  function bearingText(deg) { var c = compass(deg); return String(Math.round(deg) % 360).padStart(3, '0') + '° ' + c; }
+961459	  /* ---------- GridAtlas colour and size ramps (dd(), ported) ---------- */
+961460	  var RB = [0, 0.48, 1, 1.48, 2, 2.48];
+961461	  var RAMP = ['#5a5590', '#6f68a8', '#8d7fd0', '#a066ff', '#c23cff', '#e01cff'].map(function (h) {
+961462	    return [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
+961463	  function interp(x, stops, vals) {
+961464	    if (x <= stops[0]) return vals[0];
+961465	    for (var i = 1; i < stops.length; i++) if (x <= stops[i]) {
+961466	      var t = (x - stops[i - 1]) / (stops[i] - stops[i - 1]);
+961467	      return vals[i - 1] + t * (vals[i] - vals[i - 1]);
+961468	    return vals[vals.length - 1];
+961469	  function rampRGB(L) {
+961470	    return [0, 1, 2].map(function (c) { return Math.round(interp(L, RB, RAMP.map(function (r) { return r[c]; }))); });
+961471	  function zoomI(z, a, c, d) { return interp(z, [5, 7, 10], [a, c, d]); }
+961472	  function coreRadius(L, z) {
+961473	    return zoomI(z, interp(L, RB, [0.8, 1, 1.2, 1.7, 3.2, 6]), interp(L, RB, [1, 1.2, 1.6, 2.4, 5, 9]), interp(L, RB, [2, 2.5, 3.5, 6, 12, 20]));
+961474	  function coreOpacity(L) { return interp(L, RB, [0.22, 0.3, 0.42, 0.6, 0.85, 0.95]); }
+961475	  function glowRadius(L, z) {
+961476	    return zoomI(z, interp(L, [1.48, 2.48], [5, 13]), interp(L, [1.48, 2.48], [8, 20]), interp(L, [1.48, 2.48], [16, 36]));
+961477	  function glowOpacity(L) { return interp(L, [1.48, 2.48], [0.15, 0.4]); }
+961478	  function strokeW(L) { return interp(L, [1.48, 2], [0, 0.6]); }
+961479	  /* ---------- periods and window (GridAtlas wf(), long periods) ---------- */
+961480	  var PERIODS = [['30d', '30 days', 30 * DAY], ['3m', '3 months', -3], ['6m', '6 months', -6], ['12m', '12 months', -12]];
+961481	  function windowFor(period, end) {
+961482	    var p = PERIODS.filter(function (x) { return x[0] === period; })[0] || PERIODS[3];
+961483	    var e = end, s = p[2] < 0 ? mm(e, -p[2]) : e - p[2];
+961484	    return { s: s, e: e, period: p[0], label: p[1], span: e - s };
+961485	  function windowRows(index, w) {
+961486	    var cutoff = ds(index.cutoff_date_utc);
+961487	    if (w.s < cutoff) { w.s = cutoff; w.span = w.e - w.s; w.clamped = true; }
+961488	    return index.days.filter(function (y) { var f = ds(y.date); return f < w.e && f + DAY > w.s; });
+961489	  function monthsNeeded(rows) {
+961491	    rows.forEach(function (y) { if (y.count > 0) { var m = y.date.slice(0, 7); if (!seen[m]) { seen[m] = 1; out.push(m); } } });
+961492	    return out.sort().reverse();
+961493	  // GridAtlas gd(): day checks against the index, sums over checked days, REPD-30 km mask, glow threshold
+961494	  function cellsFrom(rows, gs) {
+961495	    var n = 0, st = 0, k = 0, pending = 0, ok = new Set(), c = new Map(), f = [], v = [];
+961496	    rows.forEach(function (y) {
+961497	      if (!(y.count > 0)) return;
+961498	      var g = gs.get(y.date.slice(0, 7));
+961499	      if (!g) { pending++; return; }
+961500	      var d = g.days.filter(function (d) { return d.date === y.date; })[0];
+961501	      if (d && d.count === y.count && d.coverage === y.coverage && d.sha256 + '' == (y.path ? [y.sha256] : y.parts.map(function (p) { return p.sha256; })) + '') { ok.add(y.date); n += y.count; } else st++;
+961502	    gs.forEach(function (g, m) {
+961503	      g.cells.forEach(function (r) {
+961504	        for (var i = 1; i < r.length; i += 2) if (ok.has(m + '-' + (r[i] + '').padStart(2, 0))) c.set(r[0], (c.get(r[0]) || 0) + r[i + 1]);
+961505	    c.forEach(function (x, cq) {
+961506	      if (!LM()[cq]) return;
+961507	      var lon = -11 + (cq % 140 + 0.5) / 10, lat = 49.5 + ((cq / 140 | 0) + 0.5) / 10;
+961508	      k += x; v.push(x); f.push({ q: cq, n: x, lon: lon, lat: lat, L: Math.log10(x) });
+961509	    v.sort(function (a, b) { return a - b; });
+961510	    return { cells: f, n: n, k: k, st: st, pending: pending, T: Math.max(30, v[v.length * 0.95 | 0] || 0) };
+961511	  // lightning grid.py cell_of(): round((x - origin) / 0.1, 6) before floor, so 0.1-steps never fall into the cell below
+961512	  function round6(x) { var r = Math.round(Math.abs(x) * 1e6) / 1e6; return x < 0 ? -r : r; }
+961513	  function cellOf(lon, lat) {
+961514	    var col = Math.floor(round6((lon - BOX.w) / 0.1)), row = Math.floor(round6((lat - BOX.s) / 0.1));
+961515	    col = Math.min(Math.max(col, 0), 139); row = Math.min(Math.max(row, 0), 119);
+961516	    return row * 140 + col;
+961517	  /* ---------- flashes (optional context: live feed) ---------- */
+961518	  function packFlashes(fc) {
+961519	    var out = { lat: [], lon: [], t: [], id: [], n: 0, dropped: 0, meta: (fc && fc.metadata) || {} };
+961520	    if (!fc || fc.type !== 'FeatureCollection' || !Array.isArray(fc.features)) throw new Error('not a FeatureCollection');
+961521	    fc.features.forEach(function (f) {
+961522	      var p = f && f.properties, g = f && f.geometry;
+961523	      if (!p || p.observation_kind !== 'optical_lightning_flash' || !g || g.type !== 'Point') { out.dropped++; return; }
+961524	      var lon = +g.coordinates[0], lat = +g.coordinates[1], t = Date.parse(p.time_utc);
+961525	      if (!isFinite(lat) || !isFinite(lon) || !isFinite(t) || lat < BOX.s || lat > BOX.n || lon < BOX.w || lon > BOX.e) { out.dropped++; return; }
+961526	      out.lat.push(lat); out.lon.push(lon); out.t.push(t); out.id.push(String(f.id || ''));
+961527	    out.n = out.lat.length;
+961528	  function freshness(meta, n, now) {
+961529	    now = now == null ? Date.now() : now;
+961530	    var pub = Date.parse(meta && meta.published_at_utc), last = Date.parse(meta && meta.last_detection_utc);
+961531	    var r = { stale: true, days: null, text: '' }; // display text only; the stale verdict is the lab contract's 6 h rule
+961532	    if (isFinite(pub)) {
+961533	      var age = now - pub; r.days = Math.floor(age / DAY); r.stale = age > 6 * 3600e3;
+961534	      r.text = (r.stale ? 'STALE: feed last published ' : 'Feed published ') + T(pub) + ' (' + (r.days >= 1 ? r.days + ' day' + (r.days === 1 ? '' : 's') : Math.round(age / 3600e3) + ' h') + ' ago)';
+961535	    } else r.text = 'STALE: feed publication time unknown';
+961536	    r.text += n > 0 ? (isFinite(last) ? ' · newest flash ' + T(last) : '') : ' · no flashes recorded in the searched window (unsearched time is unknown)';
+961537	  /* ---------- the readout: engine distances and bearings from a point ---------- */
+961538	  // Substations: the Ventus Grid Engine lightning context engine GridAtlas's lab imports (ventus-grid-engine@69b4e88
+961539	  // engine/lightning-click-context.js, vendored verbatim in pilot-estate.js as PILOT.estate.lightning). As in the lab
+961540	  // (atlas/labs/lightning-grid/app.mjs:196-204): SIX nearest substations at the selected minimum voltage, NO radius
+961541	  // on the substation query (radiusKm limits the solar projects only), Point/Polygon/MultiPolygon locations, voltages
+961542	  // normalised by the engine's voltagesKv. A flash goes through selectFlash itself; a chosen point or cell centre (no
+961543	  // flash id, so selectFlash cannot be used honestly) uses the same index the engine builds, with the same mapping.
+961544	  var SUB_LIMIT = 6, SOLAR_RADIUS_KM = 20, SOLAR_LIMIT = 30;
+961545	  function engineRows(lon, lat, list) {
+961546	    return list.map(function (x) {
+961547	      var loc = x.location, b = initialBearingDeg(lon, lat, loc.lon, loc.lat);
+961548	      return { name: x.name || '', kv: (x.voltages_kv || []).slice(), km: x.km, at: [loc.lon, loc.lat], operator: x.operator || '',
+961549	               id: x.source_site_id || x.code || null, bearing: b, compass: compass(b) };
+961550	  function readout(lon, lat, eng, kind, info) {
+961551	    var rows, ctx = null;
+961552	    if (kind === 'flash' && info && info.id != null && isFinite(info.t)) {
+961553	      ctx = eng.engine.selectFlash({ type: 'Feature', id: String(info.id), geometry: { type: 'Point', coordinates: [lon, lat] },
+961554	        properties: { observation_kind: 'optical_lightning_flash', time_utc: new Date(info.t).toISOString() } },
+961555	        { radiusKm: SOLAR_RADIUS_KM, minimumKv: S.minKv, substationLimit: SUB_LIMIT, solarLimit: SOLAR_LIMIT });
+961556	      rows = engineRows(lon, lat, ctx.substations);
+961557	      var hit = eng.index.nearest(lon, lat, { minimumKv: S.minKv, limit: SUB_LIMIT });
+961558	      rows = engineRows(lon, lat, (Array.isArray(hit) ? hit : hit ? [hit] : []).map(function (x) {
+961559	        return { name: x.point.name || null, source_site_id: x.point.code || x.point.site_code || null, voltages_kv: x.point.voltages_kv, km: x.km, location: x.point.location, operator: x.point.operator };
+961560	    return { lon: lon, lat: lat, rows: rows, ctx: ctx, minKv: S.minKv, located: eng.located, total: eng.total };
+961561	  function gaLine(a) { return (+a.km).toFixed(2) + ' km · ' + (a.kv && a.kv.length ? a.kv.join('/') + ' kV' : 'voltage not stated') + ' · ' + (a.name || 'unnamed substation'); }
+961562	  function nearbySolar(lon, lat, solar) {
+961563	    // engine lab selectFlash(): radiusKm 20, solarLimit 30 (GridAtlas lab), sorted by km then repd_ref, Pipeline News MAP link per row
+961564	    return solar.map(function (p) { return Object.assign({}, p, { km: distanceKm(lon, lat, p.location.lon, p.location.lat) }); })
+961565	      .filter(function (p) { return p.km <= SOLAR_RADIUS_KM; })
+961566	      .sort(function (a, b) { return a.km - b.km || a.repd_ref.localeCompare(b.repd_ref); })
+961567	      .slice(0, SOLAR_LIMIT)
+961568	      .map(function (p) {
+961569	        // the Pipeline News MAP link format GridAtlas receives (buildAtlasV9DeepLink; '' when fail-closed)
+961570	        var ga = buildAtlasV9DeepLink({ repd_ref: p.repd_ref, name: p.name, technology: p.technology, capacity_mw: p.capacity_mw, latitude: p.location.lat, longitude: p.location.lon });
+961571	        var pn = new URL(PN_SITE); pn.searchParams.set('technology', 'solar'); pn.searchParams.set('q', p.name);
+961572	        return Object.assign({}, p, { gridatlas_project_url: ga, pipelinenews_url: pn.href });
+961573	  // A GridAtlas-format deep link (engine contract PARAMS: latitude, longitude) to a point
+961574	  function pointFromLink(href) {
+961575	      var u = new URL(href), lat = Number(u.searchParams.get('latitude')), lon = Number(u.searchParams.get('longitude'));
+961576	      if (u.searchParams.get('latitude') === null || !isFinite(lat) || !isFinite(lon)) return null;
+961577	      return { lat: lat, lon: lon, repd_ref: u.searchParams.get(IDENTITY_PARAM), name: u.searchParams.get('project') };
+961578	  /* ---------- nearest mapped line (Pilot helper, not an engine function) ---------- */
+961579	  var CELL = 0.1, RM = EARTH_RADIUS_KM * 1000, RAD = Math.PI / 180; // R_ATLAS 6378.137 km (estate radius; never turf's 6371.0088)
+961580	  // Lines: the shared grid-distance-maths SpatialIndex (every cell a segment's box covers) and distanceToSegmentKm,
+961581	  // via PILOT.geo, so the ring search stops only when the hit is provably nearest (the df4da10 fix class).
+961582	  function indexLines(fc, kv, L) {
+961583	    var G = P.geo;
+961584	    L = L || { segs: [], idx: new G.SpatialIndex(CELL), names: [], n: 0 };
+961585	    (fc.features || []).forEach(function (f) {
+961586	      var g = f.geometry; if (!g) return;
+961587	      var ni = L.names.push({ name: (f.properties && f.properties.name) || 'Unnamed line (OSM)', kv: kv }) - 1;
+961588	      parts.forEach(function (cs) {
+961589	        for (var i = 0; i + 1 < cs.length; i++) {
+961590	          var a = cs[i], b = cs[i + 1], si = L.segs.length;
+961591	          L.segs.push([a[1], a[0], b[1], b[0], ni]);
+961592	          L.idx.addSegment(si, a[0], a[1], b[0], b[1]);
+961593	    L.n = L.segs.length;
+961594	  function nearestLine(L, lat, lon) {
+961595	    if (!L || !L.n) return null;
+961596	    var G = P.geo, foot = {};
+961597	    var best = L.idx.nearest(lon, lat, function (si) { var s = L.segs[si], h = G.distanceToSegmentKm(lon, lat, s[1], s[0], s[3], s[2]); foot[si] = h.foot; return h.km; });
+961599	    var nm = L.names[L.segs[best.id][4]];
+961600	    return { name: nm.name, kv: nm.kv, d: best.km * 1000, lat: foot[best.id][1], lon: foot[best.id][0] };
+961601	  /* ---------- state ---------- */
+961602	  var S = {
+961603	    on: false, period: '12m', end: null, ctx: 'none', index: null, gs: new Map(), G: null, rows: null, w: null,
+961604	    progress: null, F: null, Fsrc: null, fresh: null, subs: null, lines: null, solar: null,
+961605	    sel: null, err: null, busy: false, serial: 0, minKv: 132, engine: null, located: null
+961606	  var stats = { fetches: [] };
+961607	  function track(url) { stats.fetches.push(url); return fetchJSON(url); }
+961608	  function render() { if (body) draw(); }
+961609	  function guard() {
+961610	    if (P.offline) { S.err = 'Lightning data not loaded: offline mode (?offline=1).'; render(); return false; }
+961611	  /* ---------- layers ---------- */
+961613	    id: 'lightning', title: TITLE, order: 60, visible: false, credit: CREDIT, _drawn: [], _labels: [],
+961614	    draw: function (g, v) { drawFlashes(g, v); drawSel(g, v); },
+961615	    pick: function (sx, sy) { return pickFlash(sx, sy); }
+961616	  var cellsLayer = {
+961617	    id: 'lightning-cells', title: 'Lightning flash density (GridAtlas style, optical)', order: 20, visible: false, _drawn: [],
+961618	    draw: function (g, v) { drawCells(g, v); },
+961619	    pick: function (sx, sy) { return pickCell(sx, sy); }
+961620	  P.addLayer(cellsLayer);
+961621	  P.addLayer(layer);
+961622	  function setVis() {
+961623	    var vis = function (id, b) { if (P.setLayerVisible) P.setLayerVisible(id, b); else P.layer(id).visible = b; };
+961624	    vis('lightning', S.on);
+961625	    vis('lightning-cells', S.on && !!S.G);
+961626	    if (P.credit) P.credit('lightning-subs', S.on && S.sel ? SUB_CREDIT : null);
+961627	  function zoomAt(v, lat, lon, p) {
+961628	    var p2 = v.project(lat, lon + 0.01, null); if (!p2) return 7;
+961629	    var px = Math.hypot(p2.x - p.x, p2.y - p.y); if (!(px > 0)) return 3;
+961630	    var mpp = 0.01 * 111320 * Math.cos(lat * RAD) / px;
+961631	    return Math.log(156543.03392 * Math.cos(lat * RAD) / mpp) / Math.LN2;
+961632	  function drawCells(g, v) {
+961633	    var G = S.G; cellsLayer._drawn = [];
+961634	    if (!G) return;
+961635	    var b = v.bbox, cells = G.cells, zRef = null;
+961636	    for (var pass = 0; pass < 2; pass++) for (var i = 0; i < cells.length; i++) {
+961637	      var c = cells[i];
+961638	      if (b && (c.lat < b.s - 0.1 || c.lat > b.n + 0.1 || c.lon < b.w - 0.1 || c.lon > b.e + 0.1)) continue;
+961639	      var p = v.project(c.lat, c.lon, null); if (!p || p.x < -40 || p.y < -40 || p.x > v.w + 40 || p.y > v.h + 40) continue;
+961640	      var z = zoomAt(v, c.lat, c.lon, p);
+961641	      if (zRef === null) zRef = z;
+961642	      var rgb = rampRGB(c.L);
+961643	      if (pass === 0) {
+961644	        if (c.n < G.T) continue;
+961645	        var gr = glowRadius(c.L, z), grd = g.createRadialGradient(p.x, p.y, 0, p.x, p.y, gr);
+961646	        grd.addColorStop(0, 'rgba(' + rgb + ',' + glowOpacity(c.L).toFixed(3) + ')'); grd.addColorStop(1, 'rgba(' + rgb + ',0)');
+961647	        g.fillStyle = grd; g.beginPath(); g.arc(p.x, p.y, gr, 0, 6.2832); g.fill();
+961649	        var r = coreRadius(c.L, z);
+961650	        g.fillStyle = 'rgba(' + rgb + ',' + coreOpacity(c.L).toFixed(3) + ')';
+961651	        g.beginPath(); g.arc(p.x, p.y, r, 0, 6.2832); g.fill();
+961652	        var sw = strokeW(c.L); if (sw > 0) { g.lineWidth = sw; g.strokeStyle = '#140a2a'; g.stroke(); }
+961653	        cellsLayer._drawn.push({ i: i, x: p.x, y: p.y });
+961654	    cellsLayer._zoom = zRef;
+961655	  function drawFlashes(g, v) {
+961656	    var F = S.F; layer._drawn = [];
+961657	    if (!F || !F.n || S.ctx === 'none') return;
+961658	    for (var i = 0; i < F.n && layer._drawn.length < 2000; i++) {
+961659	      if (v.bbox && (F.lat[i] < v.bbox.s || F.lat[i] > v.bbox.n || F.lon[i] < v.bbox.w || F.lon[i] > v.bbox.e)) continue;
+961660	      var p = v.project(F.lat[i], F.lon[i], null); if (!p || p.x < -20 || p.y < -20 || p.x > v.w + 20 || p.y > v.h + 20) continue;
+961661	      layer._drawn.push({ i: i, x: p.x, y: p.y });
+961662	      // GridAtlas raw flash dot: #fff3a0, stroke #1a1a1a 1.5
+961663	      g.beginPath(); g.arc(p.x, p.y, 4, 0, 6.2832); g.fillStyle = 'rgba(255,243,160,0.95)'; g.fill();
+961664	      g.lineWidth = 1.5; g.strokeStyle = '#1a1a1a'; g.stroke();
+961665	  function drawSel(g, v) {
+961666	    var R = S.sel; layer._labels = [];
+961667	    if (!R) return;
+961668	    var o = v.project(R.lat, R.lon, null); if (!o) return;
+961669	    g.font = '600 11px system-ui, sans-serif'; g.lineCap = 'round';
+961670	    var lab = null;
+961671	    R.rows.forEach(function (a, i) {
+961672	      var p = v.project(a.at[1], a.at[0], null); if (!p) return;
+961673	      // straight-line distance ruler (GridAtlas neon link colours #d8c96a / #bfe9ee); never a current path
+961674	      g.setLineDash([2, 6]); g.lineWidth = 3; g.strokeStyle = 'rgba(0,0,0,0.55)';
+961675	      g.beginPath(); g.moveTo(o.x, o.y); g.lineTo(p.x, p.y); g.stroke();
+961676	      g.lineWidth = 1.6; g.strokeStyle = i === 0 ? '#d8c96a' : '#bfe9ee'; g.stroke(); g.setLineDash([]);
+961677	      g.beginPath(); g.arc(p.x, p.y, 5, 0, 6.2832); g.fillStyle = '#5fbdc2'; g.fill();
+961678	      var t = (+a.km).toFixed(2) + ' km · ' + bearingText(a.bearing);
+961679	      if (i === 0) lab = { t: t, x: p.x, y: p.y };
+961680	      layer._labels.push(t);
+961681	    g.beginPath(); g.arc(o.x, o.y, 7, 0, 6.2832); g.strokeStyle = '#ffe14d'; g.lineWidth = 2.5; g.stroke();
+961682	    if (lab) { // label last, beside the point and clear of the pin, kept inside the view
+961683	      var tw = g.measureText(lab.t).width, lx = Math.max(4, Math.min(v.w - tw - 6, Math.max(lab.x, o.x) + 14)), ly = Math.max(14, Math.min(v.h - 4, Math.min(lab.y, o.y) - 10));
+961684	      g.fillStyle = 'rgba(0,0,0,0.75)'; g.fillRect(lx - 3, ly - 12, tw + 6, 16); g.fillStyle = '#f4f0c8'; g.fillText(lab.t, lx, ly);
+961685	  /* ---------- picking: cells (GridAtlas hit radius 22 px) and flashes ---------- */
+961686	  function nearestDrawn(list, sx, sy) {
+961687	    var best = null, bd = 22 * 22;
+961688	    list.forEach(function (o) { var d = (o.x - sx) * (o.x - sx) + (o.y - sy) * (o.y - sy); if (d <= bd) { bd = d; best = o; } });
+961689	  function pickCell(sx, sy) {
+961690	    var o = nearestDrawn(cellsLayer._drawn, sx, sy); if (!o) return null;
+961691	    var c = S.G.cells[o.i];
+961692	    return choose(c.lon, c.lat, 'cell', { n: c.n, q: c.q });
+961693	  function pickFlash(sx, sy) {
+961694	    var o = nearestDrawn(layer._drawn, sx, sy); if (!o) return null;
+961695	    var F = S.F;
+961696	    return choose(F.lon[o.i], F.lat[o.i], 'flash', { t: F.t[o.i], id: F.id[o.i] });
+961697	  /* ---------- choosing a point: run the engine readout ---------- */
+961698	  var pendingTok = 0;
+961699	  function loadSubs() {
+961700	    if (S.subs) return Promise.resolve(S.subs);
+961701	    if (!guard()) return Promise.reject(new Error('offline'));
+961702	    return track(src.subs()).then(function (fc) {
+961703	      var feats = fc.features || [], L = P.estate.lightning, eng = L.createLightningContextEngine({ substations: feats, solarProjects: [] });
+961704	      // the same located-substation mapping createLightningContextEngine applies, for points that are not flashes
+961705	      var located = feats.map(function (p) {
+961706	        var location = rowLocation(p); if (!location) return null;
+961707	        var meta = p.type === 'Feature' ? p.properties || {} : p;
+961708	        var kv = Array.isArray(meta.voltages_kv) ? meta.voltages_kv : voltagesKv(meta);
+961709	        return Object.assign({}, meta, { name: meta.name || p.name || null, code: meta.code || p.id || null, location: location, voltages_kv: kv });
+961710	      }).filter(Boolean);
+961711	      S.subs = { engine: eng, index: P.estate.nearest.index(located), located: eng.dataset_summary.located_substations, total: feats.length };
+961712	      return S.subs;
+961713	  function choose(lon, lat, kind, info) {
+961714	    var tok = ++pendingTok, head = headFor(lon, lat, kind, info);
+961715	    var card = { title: head.title, cap: head.cap, lat: lat, lon: lon, id: 'lightning:' + kind + ':' + lat.toFixed(5) + ',' + lon.toFixed(5), html: head.html + '<div id="p-lightning-ro-' + tok + '" class="p-lightning-ro">Measuring with Ventus Grid Engine…</div>' };
+961716	    loadSubs().then(function (subs) {
+961717	      if (tok !== pendingTok) return;
+961718	      S.sel = readout(lon, lat, subs, kind, info); S.sel.kind = kind; S.sel.info = info;
+961719	      if (P.hash) P.hash('lgp', lat.toFixed(5) + ',' + lon.toFixed(5));
+961720	      setVis();
+961721	      var el = document.getElementById('p-lightning-ro-' + tok);
+961722	      if (el) el.innerHTML = readoutHtml(S.sel);
+961724	      if (P.emit) P.emit('lightning:select', { kind: kind, lat: lat, lon: lon, nearest: S.sel.rows.map(function (a) { return { name: a.name, kv: a.kv[0], km: a.km, bearing: a.bearing }; }) });
+961726	      if (el) el.textContent = 'Substation data could not be loaded, so nearest substations are UNKNOWN (not none). Try again online.';
+961727	    return card;
+961728	  function headFor(lon, lat, kind, info) {
+961729	    var w = S.w;
+961730	    if (kind === 'cell') {
+961731	      var x = 11.156 * Math.cos(lat * RAD);
+961733	        cap: 'LIGHTNING CELL (OPTICAL)', title: fmt(info.n) + ' optical flash' + (info.n === 1 ? '' : 'es') + ' in this 0.1° cell',
+961734	        html: '<p class="p-lightning-dim">' + (w ? ymd(w.s) + ' to ' + ymd(Math.max(w.s, w.e - 1)) + ' UTC · ' : '') + 'centre lat ' + lat.toFixed(3) + ', lon ' + lon.toFixed(3) +
+961735	          ' · ≈' + x.toFixed(1) + ' km E–W × 11.1 km N–S; the centre is not a flash location</p>'
+961736	    if (kind === 'flash') return { cap: 'OPTICAL LIGHTNING FLASH', title: 'Flash ' + T(info.t), html: '<p class="p-lightning-dim">lat ' + lat.toFixed(3) + ', lon ' + lon.toFixed(3) + ' · ' + esc(OBS) + '</p>' };
+961737	    var cq = cellOf(lon, lat), cc = S.G && S.G.cells.filter(function (c) { return c.q === cq; })[0];
+961738	    return { cap: 'CHOSEN POINT', title: 'Point ' + lat.toFixed(5) + ', ' + lon.toFixed(5), html: '<p class="p-lightning-dim">' + esc(info && info.from || 'chosen point') + ' · 0.1° cell ' + cq + ': ' +
+961739	      (cc ? fmt(cc.n) + ' optical flashes in the ' + esc(S.w.label) + ' window' : S.G ? 'no mapped flashes (map limited to ≤30 km of REPD sites; unsearched time is unknown, not zero)' : 'density still loading') + '</p>' };
+961740	  function km2(k) { return k < 1 ? Math.round(k * 1000) + ' m' : k.toFixed(2) + ' km'; }
+961741	  function readoutHtml(R) {
+961742	    var h = '<p class="p-lightning-obs">Screening · nearest substations to this ' + (R.kind === 'cell' ? 'cell centre' : R.kind === 'flash' ? 'optical flash' : 'point') +
+961743	      ', straight line. Proximity, not exposure or a current path; not evidence any asset was struck.</p>';
+961744	    h += '<p class="p-lightning-dim">' + SUB_LIMIT + ' nearest substations at ' + (R.minKv ? '≥' + R.minKv + ' kV' : 'any declared voltage') + ' (Ventus Grid Engine lightning context, as the GridAtlas lab; no distance cut-off) from ' + fmt(R.located) + ' located of ' + fmt(R.total) + ' mapped. Voltage: ' +
+961745	      [0, 132, 275, 400].map(function (k) { return '<button type="button" class="p-lightning-btn" data-p-lightning-kv="' + k + '" aria-pressed="' + (R.minKv === k) + '">' + (k ? '≥' + k : 'All') + '</button>'; }).join(' ') + '</p>';
+961746	    if (!R.rows.length) h += '<p>No mapped substation at ' + (R.minKv ? '≥' + R.minKv + ' kV' : 'a declared voltage') + ' in the loaded dataset.</p>';
+961747	    h += '<ol class="p-lightning-subs">' + R.rows.map(function (a) {
+961748	      return '<li><span class="p-lightning-ga">' + esc(gaLine(a)) + '</span><br><span class="p-lightning-brg">bearing ' + esc(bearingText(a.bearing)) + ': ' + esc(km2(a.km)) + ' ' + words(a.compass) + ' of the point</span>' +
+961749	        ' <button type="button" class="p-lightning-btn" data-p-lightning-fly="' + a.at[1].toFixed(7) + ',' + a.at[0].toFixed(7) + '" data-p-lightning-label="' + esc(a.name || 'substation') + '">Fly there</button></li>';
+961750	    }).join('') + '</ol>';
+961751	    if (S.lines) {
+961752	      var n = nearestLine(S.lines, R.lat, R.lon);
+961753	      h += n ? '<p class="p-lightning-dim">Nearest mapped 400/275 kV line: ' + esc(n.name) + ', ' + esc(km2(n.d / 1000)) + ' (Pilot helper, not an engine function).</p>' : '<p class="p-lightning-dim">No mapped 400/275 kV line within about 10 km.</p>';
+961754	    } else h += '<button type="button" class="p-lightning-btn" data-p-lightning="lines">Add nearest 400/275 kV line</button>';
+961755	    if (S.solar) h += solarHtml(R);
+961756	    else h += ' <button type="button" class="p-lightning-btn" data-p-lightning="solar">Nearby REPD solar + GridAtlas / Pipeline News links (8 files, 1.3 MB)</button>';
+961757	    h += '<p class="p-lightning-dim">' + esc(STRAIGHT_LINE_CAVEAT.distance) + ' ' + esc(STRAIGHT_LINE_CAVEAT.headroom) + '</p>';
+961758	    h += '<p class="p-lightning-dim">Open in GridAtlas: <a href="https://ventusltd.github.io/gridatlas/atlas/" target="_blank" rel="noopener">GridAtlas</a> (switch on Lightning Flashes (Optical), 12M, tap the same cell). GridAtlas and Pipeline News deep links carry a REPD project (repd_ref, technology, latitude, longitude, zoom); neither format has a bearing parameter or a point-only form.</p>';
+961759	    h += provHtml();
+961760	  function solarHtml(R) {
+961761	    var rows = nearbySolar(R.lon, R.lat, S.solar);
+961762	    if (!rows.length) return '<p class="p-lightning-dim">No REPD solar project within ' + SOLAR_RADIUS_KM + ' km in the loaded Pipeline News solar partitions (engine lab radius).</p>';
+961763	    return '<h4 class="p-lightning-h">REPD solar within ' + SOLAR_RADIUS_KM + ' km, nearest ' + SOLAR_LIMIT + ' (engine lab)</h4><ol class="p-lightning-subs">' + rows.map(function (p) {
+961764	      var b = initialBearingDeg(R.lon, R.lat, p.location.lon, p.location.lat);
+961765	      return '<li>' + esc(p.km.toFixed(2)) + ' km · ' + esc(bearingText(b)) + ' · ' + esc(p.name) + (p.capacity_mw !== null ? ' · ' + esc(p.capacity_mw) + ' MW' : '') +
+961766	        '<br>' + (p.gridatlas_project_url ? '<a class="p-lightning-link" href="' + esc(p.gridatlas_project_url) + '" target="_blank" rel="noopener">Open in GridAtlas</a>' : 'no GridAtlas link (fails the MAP contract)') + ' · <a class="p-lightning-link" href="' + esc(p.pipelinenews_url) + '" target="_blank" rel="noopener">Open in Pipeline News</a></li>';
+961767	    }).join('') + '</ol><p class="p-lightning-dim">Registered project points; distance does not establish a strike or fault.</p>';
+961768	  function provHtml() {
+961769	    return '<details class="p-lightning-prov"><summary>Engine functions used</summary><ul>' + PROV.map(function (p) {
+961770	      return '<li>' + (p.sec ? '<a href="' + EC + p.sec + '.html" target="_blank" rel="noopener"><code>' + esc(p.fn) + '</code></a>' : '<code>' + esc(p.fn) + '</code>') + ' – ' + esc(p.what) +
+961771	        (p.vedic ? ' · Vedic word <b>' + esc(p.vedic) + '</b> (' + esc(p.gg) + ')' : '') + (p.spider ? ' · genome ' + esc(p.spider) : '') +
+961772	        '<br><span class="p-lightning-dim">' + esc(p.src) + '</span></li>';
+961773	    }).join('') + '</ul></details>';
+961774	  /* ---------- loading: index, then months progressively ---------- */
+961776	    if (S.index) return Promise.resolve(S.index);
+961777	    return track(src.index()).then(function (ix) {
+961778	      if (!ix || ix.schema !== 'uk-lightning-history-index.v2' || !Array.isArray(ix.days)) throw new Error('index schema');
+961779	      S.index = ix; return ix;
+961780	  function loadPeriod() {
+961781	    if (!guard()) return Promise.resolve();
+961782	    var sn = ++S.serial;
+961783	    S.busy = true; S.err = null; S.G = null; S.progress = 'Loading archive index…'; render();
+961784	    return loadIndex().then(function (ix) {
+961785	      if (sn !== S.serial) return;
+961786	      var w = windowFor(S.period, S.end == null ? Date.now() : S.end), rows = windowRows(ix, w), months = monthsNeeded(rows), done = 0, failed = 0;
+961787	      S.w = w; S.rows = rows;
+961788	      var step = function () {
+961789	        if (sn !== S.serial) return Promise.resolve();
+961790	        S.G = cellsFrom(rows, S.gs); S.G.months = months.length; S.G.loaded = done; S.G.failed = failed;
+961791	        S.progress = done < months.length ? 'Loading month ' + (done + 1) + ' of ' + months.length + ' (' + fmt(S.G.n) + ' flashes so far)…' : null;
+961792	        setVis(); render();
+961793	        if (done >= months.length) return Promise.resolve();
+961794	        var m = months[done];
+961795	        var p = S.gs.has(m) ? Promise.resolve() : track(src.grid(m)).then(function (g) {
+961796	          if (!g || g.schema !== 'uk-lightning-history-grid.v1') throw new Error('grid schema');
+961797	          S.gs.set(m, g);
+961798	        }).catch(function () { failed++; S.gs.set(m, { days: [], cells: [] }); });
+961799	        return p.then(function () { done++; return new Promise(function (r) { setTimeout(r, 0); }); }).then(step);
+961800	      return step();
+961801	    }).catch(function () { S.err = 'Lightning archive not loaded (offline?).'; })
+961802	      .then(function () { if (sn === S.serial) { S.busy = false; if (q('lgtest') && S.G) console.log('[lightning]', S.period, S.G.n, 'flashes,', S.G.k, 'drawn in', S.G.cells.length, 'cells, T', S.G.T); render(); } });
+961803	  function loadFeed() {
+961804	    return track(src.feed()).then(function (fc) {
+961805	      // GridAtlas lab feed contract: dedupe, reject ambiguous, STALE_QUERY after 6 h
+961806	      var r = FEED_CONTRACT.parseOpticalFeed(fc, { staleAfterHours: 6 });
+961807	      S.F = packFlashes({ type: 'FeatureCollection', metadata: fc.metadata, features: r.observations }); S.Fsrc = 'feed';
+961808	      S.fresh = freshness(S.F.meta, S.F.n); S.fresh.stale = r.evidence.query_freshness !== 'RECENT_QUERY';
+961809	      S.fresh.text = (S.fresh.stale ? 'STALE (no collector query in the last 6 h, as the GridAtlas lab rule): ' : '') + S.fresh.text + ' · ' + FEED_CONTRACT.describeOpticalFeedEvidence(r.evidence);
+961810	    }).catch(function () { S.err = 'Live lightning feed not loaded (offline?).'; }).then(render);
+961812	    if (S.lines || !guard()) return Promise.resolve();
+961813	    var L = null;
+961814	    return Promise.all(['400', '275'].map(function (kv) { return track(src.line(kv)).then(function (fc) { return [fc, kv]; }); }))
+961815	      .then(function (a) { a.forEach(function (x) { L = indexLines(x[0], x[1], L); }); S.lines = L; })
+961816	      .catch(function () { S.err = 'Mapped lines not loaded (offline?).'; }).then(refreshCard);
+961817	  function loadSolar() {
+961818	    if (S.solar || !guard()) return Promise.resolve();
+961819	    var parts = []; for (var i = 1; i <= 8; i++) parts.push(src.solar(i));
+961820	    return Promise.all(parts.map(track)).then(function (fcs) {
+961821	      S.solar = [].concat.apply([], fcs.map(function (fc) { return fc.features || []; })).map(solarProject).filter(Boolean);
+961822	    }).catch(function () { S.err = 'REPD solar partitions not loaded (offline?).'; }).then(refreshCard);
+961823	  function refreshCard() {
+961825	    var el = document.querySelector('.p-lightning-ro');
+961826	    if (el && S.sel) el.innerHTML = readoutHtml(S.sel);
+961827	  /* ---------- actions ---------- */
+961828	  function setOn(on) {
+961829	    S.on = on; setVis();
+961830	    if (on && !S.G && !S.busy) loadPeriod();
+961831	    if (P.hash) P.hash('lg', on ? S.period : null);
+961832	    if (!on) { S.sel = null; if (P.hash) P.hash('lgp', null); setVis(); }
+961833	  function setPeriod(p) { S.period = p; S.end = null; S.on = true; if (P.hash) P.hash('lg', p); loadPeriod(); }
+961834	  function nav(dir) {
+961835	    if (!S.w) return;
+961836	    if (dir === 'latest') S.end = null;
+961837	    else if (dir === 'prev') S.end = S.w.s;
+961838	    else { var e = (S.end == null ? now : S.end) + S.w.span; S.end = e >= now ? null : e; }
+961839	    loadPeriod();
+961840	  function fly(lat, lon, opts) { if (!P.flyTo) return; var p = P.flyTo(lat, lon, opts); if (p && p.catch) p.catch(function () {}); }
+961841	  function measureAt(lat, lon, from) {
+961842	    S.on = true; setVis();
+961843	    if (!S.G && !S.busy) loadPeriod();
+961844	    var c = choose(lon, lat, 'point', { from: from });
+961845	    if (P.card) P.card(c);
+961846	    fly(lat, lon, { alt: 1500, dist: 0, pitch: -1.3, label: 'Chosen point', source: 'lightning' });
+961848	  /* ---------- panel ---------- */
+961849	  var body = null;
+961850	    var h = '<h3 class="p-lightning-title">' + esc(TITLE) + '</h3>';
+961851	    h += '<button type="button" class="p-lightning-toggle" data-p-lightning="toggle" aria-pressed="' + S.on + '">' + (S.on ? 'Lightning ON' : 'Lightning OFF') + '</button>';
+961852	    h += '<p class="p-lightning-nofault">' + esc(SCOPE) + '</p>';
+961853	    if (S.err) h += '<p class="p-lightning-err" role="status">' + esc(S.err) + ' <button type="button" class="p-lightning-btn" data-p-lightning="retry">Retry</button></p>';
+961854	    h += '<div class="p-lightning-chips" role="group" aria-label="Period (GridAtlas long periods)">' + PERIODS.map(function (p) {
+961855	      return '<button type="button" class="p-lightning-chip" data-p-lightning-period="' + p[0] + '" aria-pressed="' + (S.period === p[0]) + '">' + p[0].toUpperCase() + '</button>';
+961856	    }).join('') + '</div>';
+961857	    h += '<div class="p-lightning-chips"><button type="button" class="p-lightning-chip" data-p-lightning="prev">◀ PREV</button><button type="button" class="p-lightning-chip" data-p-lightning="latest"' + (S.end == null ? ' disabled' : '') + '>LATEST</button><button type="button" class="p-lightning-chip" data-p-lightning="next"' + (S.end == null ? ' disabled' : '') + '>NEXT ▶</button></div>';
+961858	    if (S.progress) h += '<p class="p-lightning-progress" role="status">' + esc(S.progress) + '</p>';
+961859	    if (S.index) {
+961860	      var gen = Date.parse(S.index.generated_utc), ageD = Math.floor((Date.now() - gen) / DAY);
+961861	      h += '<p class="p-lightning-fresh' + (ageD >= 1 ? ' p-lightning-stale' : '') + '">' + (ageD >= 1 ? 'STALE: archive last generated ' : 'Archive generated ') + esc(T(gen)) + ' (' + ageD + ' days ago); later days are not yet searched (unknown, not zero).</p>';
+961862	    if (S.G && S.w) {
+961863	      h += '<p class="p-lightning-dim">Window ' + ymd(S.w.s) + ' to ' + ymd(Math.max(S.w.s, S.w.e - 1)) + ' UTC · ' + fmt(S.G.n) + ' optical flashes on checked days; map limited to ≤30 km of REPD sites, not a national density map: ' +
+961864	        fmt(S.G.k) + ' in ' + fmt(S.G.cells.length) + ' 0.1° cells' + (S.G.st ? ' · ' + S.G.st + ' day(s) not yet mapped (unknown)' : '') + ' · tap a cell for nearest substations</p>' +
+961865	        '<div class="p-lightning-legend" aria-hidden="true"></div>';
+961866	    h += '<div class="p-lightning-chips"><button type="button" class="p-lightning-chip" data-p-lightning="feed" aria-pressed="' + (S.ctx === 'feed') + '">7-day live feed (context)</button>' +
+961867	      '<button type="button" class="p-lightning-chip" data-p-lightning="here">Measure at view centre</button></div>';
+961868	    if (S.ctx === 'feed' && S.fresh) h += '<p class="p-lightning-fresh' + (S.fresh.stale ? ' p-lightning-stale' : '') + '">' + esc(S.fresh.text) + '</p>';
+961869	    h += '<form class="p-lightning-form" data-p-lightning-form><label for="p-lightning-link">GridAtlas link or lat,lon</label><input id="p-lightning-link" class="p-lightning-input" placeholder="51.35, 0.95 or a GridAtlas project link" autocomplete="off"><button type="submit" class="p-lightning-btn">Measure</button></form>';
+961870	    if (S.sel) h += '<h4 class="p-lightning-h">Last readout (' + S.sel.lat.toFixed(4) + ', ' + S.sel.lon.toFixed(4) + ')</h4><ol class="p-lightning-subs">' +
+961871	      S.sel.rows.map(function (a) { return '<li>' + esc(gaLine(a)) + ' · ' + esc(bearingText(a.bearing)) + '</li>'; }).join('') + '</ol>';
+961872	    h += '<p class="p-lightning-src">' + esc(CREDIT) + '. ' + esc(SUB_CREDIT) + '.</p>' + provHtml();
+961873	    body.innerHTML = h;
+961874	    hud();
+961876	    if (!P.hud) return;
+961877	    if (!S.on) { P.hud('status:lightning', null); return; }
+961878	    var t = 'Lightning ' + S.period.toUpperCase() + ': ' + (S.progress ? S.progress : S.G ? fmt(S.G.n) + ' optical flashes' : 'loading');
+961879	    if (S.sel && S.sel.rows.length) t += ' · nearest ' + (S.sel.rows[0].name || 'substation') + ' ' + (+S.sel.rows[0].km).toFixed(2) + ' km ' + S.sel.rows[0].compass;
+961880	    P.hud('status:lightning', esc(t));
+961881	  function onClick(e) {
+961882	    var t = e.target && e.target.closest ? e.target.closest('[data-p-lightning],[data-p-lightning-period],[data-p-lightning-fly],[data-p-lightning-kv]') : null;
+961883	    if (t.hasAttribute('data-p-lightning-kv')) {   // re-run the readout at another minimum voltage
+961884	      S.minKv = +t.getAttribute('data-p-lightning-kv') || 0;
+961885	      if (S.sel) { var c = choose(S.sel.lon, S.sel.lat, S.sel.kind, S.sel.info); if (P.card) P.card(c); }
+961886	    var a = t.getAttribute('data-p-lightning');
+961887	    if (a === 'toggle') setOn(!S.on);
+961888	    else if (a === 'retry') { S.err = null; loadPeriod(); }
+961889	    else if (a === 'prev' || a === 'next' || a === 'latest') nav(a);
+961890	    else if (a === 'feed') { S.ctx = S.ctx === 'feed' ? 'none' : 'feed'; if (S.ctx === 'feed' && !S.F) loadFeed(); render(); }
+961891	    else if (a === 'here') { var c = P.camLL ? P.camLL() : null; if (c) measureAt(c.lat, c.lon, 'view centre'); }
+961892	    else if (a === 'lines') loadLines();
+961893	    else if (a === 'solar') loadSolar();
+961894	    else if (t.hasAttribute('data-p-lightning-period')) setPeriod(t.getAttribute('data-p-lightning-period'));
+961895	    else if (t.hasAttribute('data-p-lightning-fly')) {
+961896	      var ll = t.getAttribute('data-p-lightning-fly').split(',');
+961897	      fly(+ll[0], +ll[1], { alt: 400, dist: 300, label: t.getAttribute('data-p-lightning-label') || '', source: 'lightning' });
+961898	  function onSubmit(e) {
+961899	    var f = e.target && e.target.closest ? e.target.closest('[data-p-lightning-form]') : null;
+961901	    var v = (f.querySelector('input') || {}).value || '', m = /^\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*$/.exec(v), pt = m ? { lat: +m[1], lon: +m[2] } : pointFromLink(v.trim());
+961902	    if (!pt || !isFinite(pt.lat) || !isFinite(pt.lon)) { if (P.note) P.note('Give lat,lon or a GridAtlas link with latitude and longitude (Pipeline News links carry no coordinates).', 5000); return; }
+961903	    measureAt(pt.lat, pt.lon, pt.name ? 'GridAtlas link: ' + pt.name : 'entered point');
+961904	  document.addEventListener('click', onClick);
+961905	  document.addEventListener('submit', onSubmit);
+961906	    if (P.panel) body = P.panel('lightning', '', { title: 'Lightning', icon: 'LI', open: false });
+961907	    var lg = P.hash ? P.hash('lg') : null, lgp = P.hash ? P.hash('lgp') : null;
+961908	    if (lg && /^(30d|3m|6m|12m)$/.test(lg)) { S.period = lg; setOn(true); }
+961909	    if (lgp && /^-?\d+(\.\d+)?,-?\d+(\.\d+)?$/.test(lgp)) { var a = lgp.split(','); S.on = true; setVis(); if (!S.G && !S.busy) loadPeriod(); var c = choose(+a[1], +a[0], 'point', { from: 'link' }); if (P.card) P.card(c); }
+961910	  layer._api = {
+961911	    S: S, src: src, stats: stats, PROV: PROV, windowFor: windowFor, windowRows: windowRows, monthsNeeded: monthsNeeded, cellsFrom: cellsFrom,
+961912	    readout: readout, cellOf: cellOf, gaLine: gaLine, bearingText: bearingText, compass: compass, words: words, nearbySolar: nearbySolar, pointFromLink: pointFromLink,
+961913	    packFlashes: packFlashes, FEED_CONTRACT: FEED_CONTRACT, loadFeed: loadFeed, freshness: freshness, indexLines: indexLines, nearestLine: nearestLine, rampRGB: rampRGB, coreRadius: coreRadius, glowRadius: glowRadius,
+961914	    setOn: setOn, setPeriod: setPeriod, loadPeriod: loadPeriod, loadSubs: loadSubs, loadSolar: loadSolar, loadLines: loadLines, measureAt: measureAt, choose: choose, safeBase: safeBase,
+961915	    engine: { distanceKm: distanceKm, initialBearingDeg: initialBearingDeg, representativePoint: representativePoint, voltagesKv: voltagesKv, nearestSubstations: nearestSubstations, gaQualifySubstations: gaQualifySubstations, buildDeepLink: buildDeepLink, buildAtlasV9DeepLink: buildAtlasV9DeepLink, STRAIGHT_LINE_CAVEAT: STRAIGHT_LINE_CAVEAT, solarProject: solarProject, mm: mm, LM: LM },
+961916	    TEXT: { TITLE: TITLE, SCOPE: SCOPE, OBS: OBS, CREDIT: CREDIT }
+961917	/* Pilot MAP / SATELLITE / STREET ground modes, terrain relief and attribution (Pilot-200 W03, BASEMAP-46).
+961918	   Plain script, no libraries, no CDN. Builds only on the window.PILOT contract v1 (registerMode, setMode, hud,
+961919	   panel, credit, hash, ground, on/emit). Nothing is stored on disk; the tile cache is memory-bounded.
+961920	   Ground sources (exactly as the estate's GridAtlas gives them; no other hosts):
+961921	   - MAP: CARTO dark_all raster, credit "© OpenStreetMap contributors · © CARTO"
+961922	     (Ventusltd/gridatlas atlas/labs/lightning-grid/map-view.mjs, source 'carto-dark').
+961923	   - STREET: OpenStreetMap standard tiles, credit "© OpenStreetMap contributors"
+961924	     (Ventusltd/gridatlas ui/site/atlas-v9.mjs and release-manifest id 'openstreetmap-standard-tiles').
+961925	     Polite use per the OSM tile policy: at most 2 requests in flight, zoom <= 16, browser cache only.
+961926	   - SAT: the core's built-in 'sat' ground (Esri World Imagery + AWS Terrain Tiles) with the core's credits.
+961927	   Terrain: the map mesh sits on PILOT.ground() (core's AWS Terrain Tiles); relief shading is computed from it. */
+961928	  var PILOT = window.PILOT, D = document;
+961929	  // ---- S01: sources
+961931	    map: { title: 'Map', label: 'MAP', url: 'https://basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png',
+961932	           credit: '© OpenStreetMap contributors · © CARTO', maxIn: 4, zmax: 18, bg: '#0e0e10',
+961933	           ref: 'gridatlas atlas/labs/lightning-grid/map-view.mjs (carto-dark)',
+961934	           links: [['OpenStreetMap copyright', 'https://www.openstreetmap.org/copyright'], ['CARTO attributions', 'https://carto.com/attributions']] },
+961935	    street: { title: 'Street', label: 'STREET', url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+961936	           credit: '© OpenStreetMap contributors', maxIn: 2, zmax: 16, bg: '#f2efe9',
+961937	           ref: 'gridatlas ui/site/atlas-v9.mjs (openstreetmap-standard-tiles)',
+961938	           links: [['OpenStreetMap copyright', 'https://www.openstreetmap.org/copyright']] }
+961939	  var SAT_INFO = { label: 'SAT', title: 'Satellite', credit: 'Imagery: Esri, Maxar, Earthstar Geographics',
+961940	                   ref: 'core pilot.js built-in (globalgrid2050 energy-transition-simulator overlay.html)',
+961941	                   links: [['Esri World Imagery', 'https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9']] };
+961942	  var TERRAIN = { credit: 'Terrain: AWS Terrain Tiles (open)', link: ['AWS Terrain Tiles (Registry of Open Data)', 'https://registry.opendata.aws/terrain-tiles/'] };
+961943	  var ORDER = ['map', 'sat', 'street'];
+961944	  var DEFAULT = 'sat';
+961945	  // ---- S02: slippy tile maths
+961946	  function tileXY(lat, lon, z) {
+961947	    var n = Math.pow(2, z), r = lat * Math.PI / 180;
+961948	    return [(lon + 180) / 360 * n, (1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2 * n];
+961949	  function tileLL(x, y, z) {
+961950	    var n = Math.pow(2, z), lon = x / n * 360 - 180, r = Math.atan(Math.sinh(Math.PI * (1 - 2 * y / n)));
+961951	    return [r * 180 / Math.PI, lon];
+961952	  // ---- S03: memory-bounded tile cache (per source), few requests in flight
+961953	  var CAP = 160, cache = {}, size = 0, tick = 0, held = false;
+961954	  var stats = { requested: 0, loaded: 0, failed: 0, evicted: 0 };
+961955	  function st(s) { return s.st || (s.st = { inflight: 0, ok: 0, fails: 0, dead: false, noted: false }); }
+961957	    while (size > CAP) {
+961958	      var oldK = null, oldU = Infinity;
+961959	      for (var k in cache) { var t = cache[k]; if (!t.loading && t.used < oldU) { oldU = t.used; oldK = k; } }
+961960	      if (oldK === null) return;
+961961	      var o = cache[oldK]; if (o.im) { o.im.onload = o.im.onerror = null; o.im.src = ''; }
+961962	      delete cache[oldK]; size--; stats.evicted++;
+961963	  // Returns the cached tile ({ok, im}) or starts a request when allowed; null when nothing is available yet.
+961964	  function getTile(name, z, x, y, mayLoad) {
+961965	    var n = Math.pow(2, z); if (y < 0 || y >= n) return null;
+961966	    x = ((x % n) + n) % n;
+961967	    var s = SRC[name], k = name + '/' + z + '/' + x + '/' + y, t = cache[k];
+961968	    if (t) { t.used = ++tick; return t; }
+961969	    var S = st(s);
+961970	    if (!mayLoad || PILOT.offline || S.dead || held || S.inflight >= s.maxIn) return null;
+961971	    t = cache[k] = { ok: false, loading: true, used: ++tick, im: new Image() };
+961972	    size++; S.inflight++; stats.requested++;
+961974	    t.im.onload = function () { t.loading = false; t.ok = true; S.inflight--; S.ok++; stats.loaded++; changed(); };
+961975	    t.im.onerror = function () {
+961976	      t.loading = false; t.err = true; S.inflight--; S.fails++; stats.failed++;
+961977	      if (!S.ok && S.fails >= 8) { S.dead = true; changed(); }   // S09
+961978	      setTimeout(function () { if (cache[k] === t) { delete cache[k]; size--; } }, 15000);   // retry later
+961979	    t.im.src = s.url.replace('{z}', z).replace('{x}', x).replace('{y}', y);
+961982	  // ---- S07: zoom from height above ground and pitch; S18: one level coarser when fast/high
+961983	  var fastLevel = 0, flying = false;
+961984	  function zoomFor(agl, pitch, zmax) {
+961985	    var down = Math.max(0.35, Math.sin(-(pitch == null ? -1.45 : pitch)));
+961986	    var eff = Math.max(100, (agl || 0) / down);
+961987	    var z = Math.round(16 - Math.log(eff / 100) / Math.LN2);
+961988	    if (fastLevel >= 2 || (flying && agl > 3000)) z -= 1;
+961989	    return Math.max(9, Math.min(zmax || 18, z));
+961990	  // ---- S04: draw an image region onto a projected ground mesh (affine triangles)
+961991	  function affine(g, im, s0, s1, s2, u0, u1, u2) {
+961993	    var a = (s0.x * (u1[1] - u2[1]) + s1.x * (u2[1] - u0[1]) + s2.x * (u0[1] - u1[1])) / den,
+961994	        b = (s0.y * (u1[1] - u2[1]) + s1.y * (u2[1] - u0[1]) + s2.y * (u0[1] - u1[1])) / den,
+961995	        c = (s0.x * (u2[0] - u1[0]) + s1.x * (u0[0] - u2[0]) + s2.x * (u1[0] - u0[0])) / den,
+961996	        d = (s0.y * (u2[0] - u1[0]) + s1.y * (u0[0] - u2[0]) + s2.y * (u1[0] - u0[0])) / den,
+961997	        e = (s0.x * (u1[0] * u2[1] - u2[0] * u1[1]) + s1.x * (u2[0] * u0[1] - u0[0] * u2[1]) + s2.x * (u0[0] * u1[1] - u1[0] * u0[1])) / den,
+961998	        f = (s0.y * (u1[0] * u2[1] - u2[0] * u1[1]) + s1.y * (u2[0] * u0[1] - u0[0] * u2[1]) + s2.y * (u0[0] * u1[1] - u1[0] * u0[1])) / den;
+961999	    var mx = (s0.x + s1.x + s2.x) / 3, my = (s0.y + s1.y + s2.y) / 3, gr = function (p) {   // grow the clip ~0.6 px: no hairline seams
+962000	      var dx = p.x - mx, dy = p.y - my, l = Math.hypot(dx, dy) || 1; return [p.x + dx / l * 0.6, p.y + dy / l * 0.6]; };
+962001	    var q0 = gr(s0), q1 = gr(s1), q2 = gr(s2);
+962002	    g.save(); g.beginPath(); g.moveTo(q0[0], q0[1]); g.lineTo(q1[0], q1[1]); g.lineTo(q2[0], q2[1]); g.closePath(); g.clip();
+962003	    g.transform(a, b, c, d, e, f); g.drawImage(im, 0, 0); g.restore();
+962004	  var drawn = 0, shadeOn = true, demSeen = false;
+962005	  // Mesh for tile (z,x,y): N x N cells; image region [ux, uy, us] in image px (parent fallback uses a sub-square).
+962006	  function drawTile(g, v, z, x, y, im, ux, uy, us, N, shade) {
+962007	    var P = [], i, j, ok = 0;
+962008	    for (j = 0; j <= N; j++) for (i = 0; i <= N; i++) {
+962009	      var ll = tileLL(x + i / N, y + j / N, z), p = v.project(ll[0], ll[1], null);
+962010	      P.push(p); if (p) ok++;
+962011	    if (!ok) return 0;
+962012	    var cells = 0, sh = shade ? shadeFor(z, x, y, N) : null;
+962013	    for (j = 0; j < N; j++) for (i = 0; i < N; i++) {
+962014	      var a = P[j * (N + 1) + i], b = P[j * (N + 1) + i + 1], c = P[(j + 1) * (N + 1) + i + 1], d = P[(j + 1) * (N + 1) + i];
+962015	      if (!a || !b || !c || !d || a.d < 8 || b.d < 8 || c.d < 8 || d.d < 8) continue;   // too near the lens: skip, as core does
+962016	      var x0 = ux + us * i / N, x1 = ux + us * (i + 1) / N, y0 = uy + us * j / N, y1 = uy + us * (j + 1) / N;
+962017	      if (im) { affine(g, im, a, b, c, [x0, y0], [x1, y0], [x1, y1]); affine(g, im, a, c, d, [x0, y0], [x1, y1], [x0, y1]); }
+962018	      if (sh) { var al = sh[j * N + i]; if (al) {   // S16 relief: negative = shadow, positive = lit
+962019	        g.fillStyle = al < 0 ? 'rgba(0,0,0,' + (-al).toFixed(3) + ')' : 'rgba(255,255,255,' + al.toFixed(3) + ')';
+962020	        g.beginPath(); g.moveTo(a.x, a.y); g.lineTo(b.x, b.y); g.lineTo(c.x, c.y); g.lineTo(d.x, d.y); g.closePath(); g.fill(); } }
+962023	  // ---- S16: hillshade from PILOT.ground (sun from the north-west, 45 degrees up), cached per tile
+962024	  var shades = {}, shadeN = 0;
+962025	  function hillshade(dzdx, dzdy) {   // dz per metre east / north; returns -0.35..0.18 overlay alpha
+962026	    var slope = Math.atan(Math.hypot(dzdx, dzdy)); if (slope < 0.01) return 0;
+962027	    var aspect = Math.atan2(dzdx, dzdy) + Math.PI;   // downhill direction, radians from north clockwise
+962028	    var zen = Math.PI / 4, az = 315 * Math.PI / 180;
+962029	    var hs = Math.cos(zen) * Math.cos(slope) + Math.sin(zen) * Math.sin(slope) * Math.cos(az - aspect);
+962030	    var flat = Math.cos(zen), dlt = hs - flat;
+962031	    return dlt < 0 ? Math.max(-0.35, dlt * 0.9) : Math.min(0.18, dlt * 0.5);
+962032	  function shadeFor(z, x, y, N) {
+962033	    var k = z + '/' + x + '/' + y + '/' + N, s = shades[k], now = Date.now();
+962034	    if (s && (s.real || now - s.t < 2000)) return s.a;
+962035	    var H = [], i, j, any = false;
+962036	    for (j = 0; j <= N; j++) for (i = 0; i <= N; i++) { var ll = tileLL(x + i / N, y + j / N, z), h = +PILOT.ground(ll[0], ll[1]) || 0; if (h) any = true; H.push(h); }
+962037	    var A = new Array(N * N), l0 = tileLL(x, y, z), l1 = tileLL(x + 1, y + 1, z);
+962038	    var cw = (l1[1] - l0[1]) / N * 111320 * Math.cos(l0[0] * Math.PI / 180), ch = (l0[0] - l1[0]) / N * 111320;
+962039	      var h00 = H[j * (N + 1) + i], h10 = H[j * (N + 1) + i + 1], h01 = H[(j + 1) * (N + 1) + i], h11 = H[(j + 1) * (N + 1) + i + 1];
+962040	      var dzdx = ((h10 + h11) - (h00 + h01)) / 2 / cw, dzdy = ((h00 + h10) - (h01 + h11)) / 2 / ch;   // row j grows southwards
+962041	      A[j * N + i] = any ? hillshade(dzdx, dzdy) : 0;
+962042	    if (any && !demSeen) { demSeen = true; changed(); }
+962043	    if (!s) { shadeN++; if (shadeN > 400) { shades = {}; shadeN = 1; } }
+962044	    shades[k] = { a: A, real: any, t: now };
+962045	    return A;
+962046	  // ---- S09/S10: stylised ground grid when tiles are unavailable or the page is offline
+962047	  function drawGrid(g, v, light) {
+962048	    var c = v.cam, m = 200, R = 3000, k;
+962049	    var dLat = m / 111320, dLon = m / (111320 * Math.cos(c.lat * Math.PI / 180));
+962050	    var lat0 = Math.round(c.lat / dLat) * dLat, lon0 = Math.round(c.lon / dLon) * dLon, n = R / m;
+962051	    g.save(); g.lineWidth = 1; g.strokeStyle = light ? 'rgba(60,60,60,.25)' : 'rgba(0,255,255,.14)'; g.beginPath();
+962052	    for (k = -n; k <= n; k++) {
+962053	      v.line([lat0 + k * dLat, lon0 - n * dLon, 0], [lat0 + k * dLat, lon0 + n * dLon, 0]);
+962054	      v.line([lat0 - n * dLat, lon0 + k * dLon, 0], [lat0 + n * dLat, lon0 + k * dLon, 0]);
+962055	    g.stroke(); g.restore();
+962056	  // ---- ground renderer for one raster source (S04, S07, S08)
+962057	  function makeGround(name) {
+962058	    var s = SRC[name];
+962059	    return function (g, v) {
+962060	      g.fillStyle = s.bg; g.fillRect(0, 0, v.w, v.h);
+962061	      var S = st(s);
+962062	      if (PILOT.offline || S.dead) { drawGrid(g, v, name === 'street'); g.restore(); drawn = 0; return; }
+962063	      var c = v.cam, phone = v.w < 600, z = zoomFor(c.agl, c.pitch, s.zmax), N = phone ? 4 : 6, R = phone ? 1 : 2;
+962064	      // look point: where the view axis meets the ground (bounded), so the sharp block sits where the eye is
+962065	      var down = Math.max(0.12, Math.sin(-c.pitch)), reach = Math.min(4000, Math.max(0, c.agl) / down * 0.8);
+962066	      var hr = c.hdg * Math.PI / 180, lat = c.lat + Math.cos(hr) * reach / 111320, lon = c.lon + Math.sin(hr) * reach / (111320 * Math.cos(c.lat * Math.PI / 180));
+962067	      var cnt = 0;
+962068	      var t = tileXY(lat, lon, z), tx = Math.floor(t[0]), ty = Math.floor(t[1]);
+962069	      var list = [];
+962070	      for (var y = ty - R; y <= ty + R; y++) for (var x = tx - R; x <= tx + R; x++) list.push([x, y, Math.hypot(x + 0.5 - t[0], y + 0.5 - t[1])]);
+962071	      list.sort(function (p, q) { return p[2] - q[2]; });   // nearest first, so requests start where the eye is
+962072	      list.forEach(function (q) { getTile(name, z, q[0], q[1], true); });   // request the sharp block before the backdrop
+962073	      // backdrop: a coarse 3x3 block three levels up so the far field and the horizon are never empty
+962074	      var zb = Math.max(6, z - 3), tb = tileXY(lat, lon, zb), bx = Math.floor(tb[0]), by = Math.floor(tb[1]);
+962075	      for (var yy = by - 1; yy <= by + 1; yy++) for (var xx = bx - 1; xx <= bx + 1; xx++) {
+962076	        var tb2 = getTile(name, zb, xx, yy, true); if (tb2 && tb2.ok) drawTile(g, v, zb, xx, yy, tb2.im, 0, 0, 256, 2, false);
+962077	      list.forEach(function (q) {
+962078	        var x = q[0], y = q[1], tl = getTile(name, z, x, y, false);
+962079	        if (tl && tl.ok) { drawTile(g, v, z, x, y, tl.im, 0, 0, 256, N, shadeOn); cnt++; return; }
+962080	        for (var up = 1; up <= 2; up++) {   // S08: a loaded parent's quarter while this tile loads
+962081	          var f = Math.pow(2, up), px = Math.floor(x / f), py = Math.floor(y / f), pt = getTile(name, z - up, px, py, false);
+962082	          if (pt && pt.ok) { var us = 256 / f; drawTile(g, v, z, x, y, pt.im, (x - px * f) * us, (y - py * f) * us, us, N, shadeOn); cnt++; return; }
+962083	        if (shadeOn && demSeen) drawTile(g, v, z, x, y, null, 0, 0, 256, N, true);
+962084	      drawn = cnt; lastZ = z;
+962085	  var lastZ = 0;
+962086	  // ---- S05/S06: register the modes (credits are written by this module's own footer line, S14)
+962087	  Object.keys(SRC).forEach(function (name) {
+962088	    s.mode = { title: s.title, credit: s.credit, ground: makeGround(name),
+962089	      enter: function () { changed(); }, exit: function () {} };
+962090	    PILOT.registerMode(name, s.mode);
+962091	  // ---- S14: footer credit follows the mode; SAT keeps the core's own credits. The text lives on the registered
+962092	  // mode object (core lists the active mode's credit first in the footer); offline/failed states rewrite it.
+962093	  var cur = null;
+962094	  function creditText(m) {
+962095	    m = m || (PILOT.mode ? PILOT.mode() : cur);
+962096	    if (!SRC[m]) return null;
+962097	    var s = SRC[m], S = st(s), parts = [];
+962098	    if (PILOT.offline) parts.push('Offline: stylised grid (no map tiles fetched)');
+962099	    else if (S.dead) parts.push('Map tiles unavailable: stylised grid');
+962100	    else parts.push(s.credit);
+962102	  var lastCredit, lastTerrain;
+962103	  function changed() {
+962104	    var t = creditText(), dirty = false;
+962105	    Object.keys(SRC).forEach(function (n) { var c = creditText(n); if (SRC[n].mode.credit !== c) { SRC[n].mode.credit = c; dirty = true; } });
+962106	    if (dirty || t !== lastCredit) { lastCredit = t; PILOT.credit('modes', null); }   // null: no extra line, just refresh the footer
+962107	    // terrain line kept separate and worded exactly as the core's, so the footer shows it once (core de-duplicates)
+962108	    var tt = demSeen && t ? TERRAIN.credit : null;
+962109	    if (tt !== lastTerrain) { lastTerrain = tt; PILOT.credit('modes-terrain', tt); }
+962110	    var m = PILOT.mode ? PILOT.mode() : cur, s = SRC[m];
+962111	    if (s && st(s).dead && !st(s).noted) { st(s).noted = true; PILOT.note(s.title + ' tiles could not load here, so the ground is a stylised grid. SAT may still work.', 7000); }
+962112	    syncUI(); panelBody(); emitStatus();
+962113	  // ---- S11: MAP · SAT · STREET switch + S17 RELIEF toggle, in the top HUD row
+962114	  var ui = null;
+962115	  function buildUI() {
+962116	    var html = '<div class="p-modes-bar" role="group" aria-label="Ground view">' + ORDER.map(function (n) {
+962117	      var lab = n === 'sat' ? SAT_INFO.label : SRC[n].label, tit = n === 'sat' ? SAT_INFO.title : SRC[n].title;
+962118	      return '<button type="button" class="p-modes-btn" data-p-mode="' + n + '" aria-pressed="false" title="' + PILOT.esc(tit) + ' view (M)">' + lab + '</button>';
+962119	    }).join('') + '<button type="button" class="p-modes-btn p-modes-relief" data-p-relief="1" aria-pressed="true" title="Terrain relief shading on the map">RELIEF</button>' +
+962120	      '<button type="button" class="p-modes-btn p-modes-cr" data-p-credits="1" aria-label="Map and imagery credits" title="Credits">©</button></div>';
+962121	    ui = PILOT.hud('top:modes', html);
+962123	    ui.addEventListener('click', function (e) {
+962124	      var b = e.target.closest ? e.target.closest('button') : null; if (!b) return;
+962125	      if (b.hasAttribute('data-p-mode')) choose(b.getAttribute('data-p-mode'));
+962126	      else if (b.hasAttribute('data-p-relief')) setRelief(!shadeOn);
+962127	      else if (b.hasAttribute('data-p-credits')) { panelBody(true); if (PILOT.openPanel) PILOT.openPanel('credits'); }
+962128	    syncUI();
+962129	  function syncUI() {
+962130	    var m = PILOT.mode ? PILOT.mode() : cur;
+962131	    Array.prototype.forEach.call(ui.querySelectorAll('[data-p-mode]'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-p-mode') === m)); });
+962132	    var r = ui.querySelector('[data-p-relief]');
+962133	    if (r) { r.setAttribute('aria-pressed', String(shadeOn)); r.hidden = !SRC[m]; }
+962134	  function choose(name, quiet) {
+962135	    if (ORDER.indexOf(name) < 0) return;
+962136	    if ((PILOT.mode && PILOT.mode()) !== name) PILOT.setMode(name);
+962137	    cur = name;
+962138	    if (!quiet) PILOT.note((name === 'sat' ? SAT_INFO.title : SRC[name].title) + ' view', 1200);
+962139	    changed();
+962140	  function setRelief(on) {
+962141	    shadeOn = !!on;
+962142	    if (PILOT.hash) PILOT.hash('relief', shadeOn ? null : '0');
+962143	    try { localStorage.setItem('pilot.relief', shadeOn ? '1' : '0'); } catch (e) {}
+962144	  // ---- S12: M cycles the views
+962146	    if (e.target && /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.target.isContentEditable) return;
+962148	    if (e.key === 'm' || e.key === 'M') {
+962149	      var m = PILOT.mode ? PILOT.mode() : cur, i = ORDER.indexOf(m);
+962150	      choose(ORDER[(i + 1) % ORDER.length]); e.preventDefault();
+962151	  // ---- S15: credits panel, every source with its link and where in the estate it came from
+962152	  var panelEl = null;
+962153	  function panelBody(force) {
+962154	    if (!panelEl && !force) return;
+962155	    var rows = [];
+962156	    var info = m === 'sat' ? SAT_INFO : SRC[m];
+962157	    if (info) rows.push({ h: 'Ground: ' + info.title, t: info.credit, links: info.links, ref: info.ref });
+962158	    rows.push({ h: 'Terrain', t: TERRAIN.credit + (m === 'sat' || demSeen ? ' (in use)' : ' (not loaded)'), links: [TERRAIN.link], ref: 'core pilot.js DEM (Terrarium z12)' });
+962159	    var foot = D.getElementById('credit');
+962160	    var html = '<div class="p-modes-credits">' + rows.map(function (r) {
+962161	      return '<section><h3>' + PILOT.esc(r.h) + '</h3><p>' + PILOT.esc(r.t) + '</p><p class="p-modes-ref">Source in the estate: ' + PILOT.esc(r.ref) + '</p><ul>' +
+962162	        r.links.map(function (l) { return '<li><a href="' + PILOT.esc(l[1]) + '" target="_blank" rel="noopener noreferrer">' + PILOT.esc(l[0]) + '</a></li>'; }).join('') + '</ul></section>';
+962163	    }).join('') + (foot && foot.textContent ? '<section><h3>All credits on screen now</h3><p>' + PILOT.esc(foot.textContent) + '</p></section>' : '') + '</div>';
+962164	    panelEl = PILOT.panel('credits', html, { title: 'Credits', icon: '©', open: false }) || panelEl;
+962165	  // ---- S19: short crossfade between views (none under reduced motion) + status line
+962166	  var fade = null;
+962167	  PILOT.addLayer({ id: 'modes-fade', title: 'View change fade', order: 1, visible: true,
+962168	    draw: function (g, v, now) {
+962169	      if (!fade) return;
+962170	      var a = 1 - (now - fade.t) / 250; if (a <= 0) { fade = null; return; }
+962171	      g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = a; g.drawImage(fade.c, 0, 0); g.restore();
+962172	  var prevMode = null;
+962173	  PILOT.on('mode', function (d) {
+962174	    var name = d && d.name;
+962175	    if (prevMode && name !== prevMode && !PILOT.reduced) {
+962176	      var src = D.getElementById('pv');
+962177	      if (src && src.width) { try { var c = D.createElement('canvas'); c.width = src.width; c.height = src.height; c.getContext('2d').drawImage(src, 0, 0); fade = { c: c, t: performance.now() }; } catch (e) { fade = null; } }
+962178	    prevMode = name; cur = name;
+962179	    if (ORDER.indexOf(name) >= 0) {   // remember the view whoever switched it (button, M key or another module)
+962180	      try { localStorage.setItem('pilot.mode', name); } catch (e) {}
+962181	      if (PILOT.hash) PILOT.hash('mode', name === DEFAULT ? null : name);
+962182	  var lastStatus = '', statusT = 0;
+962183	  function statusText() {
+962184	    var m = PILOT.mode ? PILOT.mode() : cur, s = SRC[m]; if (!s) return '';
+962185	    if (PILOT.offline) return s.label + ' offline';
+962186	    if (S.dead) return s.label + ' unavailable';
+962187	    return s.label + ' z' + lastZ + (S.inflight ? ' · ' + S.inflight + ' loading' : '') + (held ? ' · paused' : '')
+962188	      + (m === 'street' ? ' · map tiles, not street-level photography' : '');   // screening limit beside the view (review finding 3)
+962189	  PILOT.onFrame(function (dt, now) {
+962190	    if (now - statusT < 250) return; statusT = now;
+962191	    var t = statusText();
+962192	    if (t !== lastStatus) { lastStatus = t; PILOT.hud('status:modes', t ? PILOT.esc(t) : null); }
+962193	    // S18: hold new requests while a fast arc is in the air or the camera is very high
+962194	    var c = PILOT.camLL ? PILOT.camLL() : null;
+962195	    held = flying && (fastLevel >= 2 || (c && c.agl > 3000));
+962196	  PILOT.on('fast', function (d) { fastLevel = (d && d.level) || 0; });
+962197	  PILOT.on('depart', function () { flying = true; });
+962198	  PILOT.on('arrive', function () { flying = false; held = false; });
+962199	  // ---- S20: status/debug for QA (W10) and other modules
+962200	  function status() {
+962201	    var o = { mode: PILOT.mode ? PILOT.mode() : cur, z: lastZ, drawn: drawn, cache: size, cap: CAP, relief: shadeOn, dem: demSeen, held: held,
+962202	              requested: stats.requested, loaded: stats.loaded, failed: stats.failed, evicted: stats.evicted, sources: {} };
+962203	    Object.keys(SRC).forEach(function (n) { var S = st(SRC[n]); o.sources[n] = { inflight: S.inflight, ok: S.ok, fails: S.fails, dead: S.dead }; });
+962205	  var emitT = 0;
+962206	  function emitStatus() { var n = Date.now(); if (n - emitT < 200) return; emitT = n; PILOT.emit('modes:status', status()); }
+962207	  PILOT.on('modes:query', function (fn) { if (typeof fn === 'function') fn(status(), TEST); });
+962208	  var TEST = { tileXY: tileXY, tileLL: tileLL, zoomFor: zoomFor, hillshade: hillshade, getTile: getTile, cache: function () { return size; },
+962209	               setFast: function (l, fl) { fastLevel = l; flying = !!fl; }, stats: stats, SRC: SRC, creditText: creditText };
+962210	  PILOT.module('modes', { version: '1', owner: 'W03', status: status, _test: TEST });
+962211	  // ---- S13: restore the chosen view (hash wins over the last choice; default SAT)
+962213	    var h = PILOT.hash ? PILOT.hash('mode') : null, ls = null, rl = PILOT.hash ? PILOT.hash('relief') : null;
+962214	    try { ls = localStorage.getItem('pilot.mode'); if (rl == null && localStorage.getItem('pilot.relief') === '0') rl = '0'; } catch (e) {}
+962215	    if (rl === '0') shadeOn = false;
+962216	    var want = ORDER.indexOf(h) >= 0 ? h : ORDER.indexOf(ls) >= 0 ? ls : DEFAULT;
+962217	    buildUI();
+962218	    choose(want, true);
+962219	  if (PILOT.ready) PILOT.ready(restore); else restore();
+962220	/* Pilot SatNav (W09 / WAYMARK-09): route to a chosen asset or point, follow-route flight, turn cues and ETA.
+962221	   Plain script, no libraries, no CDN. Builds only on the PILOT module contract v1 (window.PILOT).
+962222	   What the route is: an AIR route of straight great-circle legs from where the drone is, through any via points, to the
+962223	   destination. It is NOT a route by road or footpath. The estate's SatNav road routing is switched off until a controlled
+962224	   service exists (Ventusltd/gridatlas tools/satnav/regional/regional-config.mjs: endpoint null), so nothing here pretends
+962225	   to know roads, access or consent. Access to every destination is unverified, as SatNav itself says.
+962226	   Reused from the owner's own SatNav code (Apache-2.0, Ventus Ltd):
+962227	   - distanceKm, initialBearingDeg, destinationPoint, localScaleKm, distanceToSegmentKm: Ventusltd/satnav@ea69138
+962228	     preview/9698781539e549deaa6ecaa4a2b34610c1f9fd29/vendor/grid-distance-maths/src/geodesy.mjs (R_ATLAS = 6378.137 km).
+962229	   - parseDestination / buildDestination URL contract: same preview, nav/place.mjs (keys latitude, longitude, name,
+962230	     mode, source, id; GeoJSON order [lon, lat] inside).
+962231	   - createRouteFollower (progress, remaining, signed cross-track, off-route on segments of 1 km or less):
+962232	     Ventusltd/gridatlas@f944f8dcbc09cd09c0895f0126682ec241cd576f tools/satnav/line/route-follower.mjs (Apache-2.0), adapted to the drone position instead of a GPS fix. */
+962233	  if (typeof window !== 'undefined' && !window.PILOT) return;   // CONTRACT §1 (node tests load the pure core without a window)
+962234	  /* ================= pure core (no DOM; node-testable) ================= */
+962235	  var R_ATLAS = 6378.137, DEG = Math.PI / 180, WGS_A = 6378.137, WGS_F = 1 / 298.257223563, WGS_E2 = WGS_F * (2 - WGS_F);
+962236	  function distanceKm(lon1, lat1, lon2, lat2, radius) {
+962237	    radius = radius || R_ATLAS;
+962238	    var dLat = (lat2 - lat1) * DEG, dLon = (lon2 - lon1) * DEG;
+962239	    var x = Math.pow(Math.sin(dLat / 2), 2) + Math.cos(lat1 * DEG) * Math.cos(lat2 * DEG) * Math.pow(Math.sin(dLon / 2), 2);
+962240	    return radius * 2 * Math.atan2(Math.sqrt(x), Math.sqrt(1 - x));
+962242	    var p1 = lat1 * DEG, p2 = lat2 * DEG, dl = (lon2 - lon1) * DEG;
+962243	    var y = Math.sin(dl) * Math.cos(p2), x = Math.cos(p1) * Math.sin(p2) - Math.sin(p1) * Math.cos(p2) * Math.cos(dl);
+962245	  function destinationPoint(lon, lat, km, bearingDeg, radius) {
+962246	    var ad = km / radius, brg = bearingDeg * DEG, p1 = lat * DEG;
+962247	    var p2 = Math.asin(Math.sin(p1) * Math.cos(ad) + Math.cos(p1) * Math.sin(ad) * Math.cos(brg));
+962248	    var l2 = lon * DEG + Math.atan2(Math.sin(brg) * Math.sin(ad) * Math.cos(p1), Math.cos(ad) - Math.sin(p1) * Math.sin(p2));
+962251	    var s = Math.sin(latDeg * DEG), t = 1 - WGS_E2 * s * s;
+962252	    var meridional = (WGS_A * (1 - WGS_E2)) / Math.pow(t, 1.5), primeVertical = WGS_A / Math.sqrt(t);
+962253	    return { kx: primeVertical * Math.cos(latDeg * DEG) * DEG, ky: meridional * DEG };
+962255	    var k = localScaleKm(lat), ax = (aLon - lon) * k.kx, ay = (aLat - lat) * k.ky, bx = (bLon - lon) * k.kx, by = (bLat - lat) * k.ky;
+962256	    var dx = bx - ax, dy = by - ay, len2 = dx * dx + dy * dy, t = 0;
+962257	    if (len2 > 0) { t = -(ax * dx + ay * dy) / len2; t = t < 0 ? 0 : t > 1 ? 1 : t; }
+962258	    var foot = [aLon + (bLon - aLon) * t, aLat + (bLat - aLat) * t];
+962259	    return { km: distanceKm(lon, lat, foot[0], foot[1]), foot: foot, t: t };
+962260	  function metres(a, b) { return distanceKm(a[0], a[1], b[0], b[1]) * 1000; }   // a, b = [lon, lat]
+962261	  var okLL = function (lat, lon) { return isFinite(lat) && isFinite(lon) && Math.abs(lat) <= 90 && Math.abs(lon) <= 180 && lat !== null && lon !== null; };
+962262	  // Great-circle legs cut into pieces of at most maxM metres (route-follower refuses longer segments).
+962263	  function densify(pts, maxM) {
+962264	    maxM = maxM || 1000;
+962265	    var out = [pts[0].slice()];
+962266	    for (var i = 1; i < pts.length; i++) {
+962267	      var a = pts[i - 1], b = pts[i], d = metres(a, b), n = Math.max(1, Math.ceil(d / (maxM * 0.999))), brg = initialBearingDeg(a[0], a[1], b[0], b[1]);
+962268	      for (var k = 1; k < n; k++) out.push(destinationPoint(a[0], a[1], d / 1000 * k / n, brg));
+962269	      out.push(b.slice());
+962270	  // stops: [{lat, lon, name, source, id}], first = origin, last = destination.
+962271	  function makeRoute(stops) {
+962272	    if (!Array.isArray(stops) || stops.length < 2) throw new Error('ROUTE_NEEDS_TWO_STOPS');
+962273	    stops.forEach(function (s) { if (!s || !okLL(s.lat, s.lon)) throw new Error('INVALID_STOP'); });
+962274	    var legs = [], coords = [], total = 0;
+962275	    for (var i = 1; i < stops.length; i++) {
+962276	      var a = [stops[i - 1].lon, stops[i - 1].lat], b = [stops[i].lon, stops[i].lat], m = metres(a, b);
+962277	      var piece = densify([a, b]);
+962278	      legs.push({ from: i - 1, to: i, m: m, startM: total, bearing: initialBearingDeg(a[0], a[1], b[0], b[1]), coordStart: coords.length ? coords.length - 1 : 0 });
+962279	      coords = coords.length ? coords.concat(piece.slice(1)) : piece;
+962280	      total += m;
+962281	    return { stops: stops.map(function (s) { return { lat: +s.lat, lon: +s.lon, name: String(s.name || ''), source: s.source || null, id: s.id == null ? null : String(s.id) }; }),
+962282	             legs: legs, geometry: { type: 'LineString', coordinates: coords }, totalM: total, kind: 'air_straight_legs', accessStatus: 'unverified' };
+962283	  // From route-follower.mjs: nearest segment, progress along the route, remaining, signed cross-track (+ right, - left).
+962284	  function follow(route, tolM) {
+962285	    tolM = tolM == null ? 50 : tolM;
+962286	    var c = route.geometry.coordinates, segs = [], total = 0;
+962287	    for (var i = 0; i < c.length - 1; i++) { var len = metres(c[i], c[i + 1]); if (len > 0) { segs.push({ a: c[i], b: c[i + 1], length: len, start: total, index: i }); total += len; } }
+962288	    return function locate(lat, lon) {
+962289	      if (!okLL(lat, lon) || !segs.length) return { status: 'invalid' };
+962290	      var best = null, hits = [];
+962291	      for (var j = 0; j < segs.length; j++) {
+962292	        var s = segs[j], h = distanceToSegmentKm(lon, lat, s.a[0], s.a[1], s.b[0], s.b[1]), d = h.km * 1000;
+962293	        hits.push({ s: s, h: h, d: d, p: s.start + h.t * s.length });
+962294	        if (!best || d < best.d) best = { s: s, h: h, d: d };
+962295	      // route-follower.mjs AMBIGUOUS_ROUTE_POSITION guard, with the drone's exact position (accuracy 0 m): if another
+962296	      // part of the route is as near (within 5 m) but more than 30 m further along, the position on the route is
+962297	      // ambiguous (the route doubles back) and no progress is claimed.
+962298	      var bp = best.s.start + best.h.t * best.s.length;
+962299	      if (hits.some(function (x) { return x.d <= best.d + 5 && Math.abs(x.p - bp) > 30; })) return { status: 'uncertain', reason: 'AMBIGUOUS_ROUTE_POSITION' };
+962300	      var xt = null;
+962301	      if (best.h.t > 0 && best.h.t < 1) {
+962302	        var dir = initialBearingDeg(best.s.a[0], best.s.a[1], best.s.b[0], best.s.b[1]), off = initialBearingDeg(best.h.foot[0], best.h.foot[1], lon, lat);
+962303	        xt = best.d < 1e-6 ? 0 : Math.sign(Math.sin((off - dir) * DEG)) * best.d;
+962304	      var progress = best.s.start + best.h.t * best.s.length;
+962305	      return { status: 'ok', segmentIndex: best.s.index, nearest: best.h.foot, offsetM: best.d, signedCrossTrackM: xt,
+962306	               progressM: progress, remainingM: Math.max(0, total - progress), totalM: total, offRoute: best.d > tolM, trackingOnly: true };
+962307	  function turnWord(delta) {   // delta: signed bearing change, degrees in (-180, 180]
+962308	    var a = Math.abs(delta), side = delta > 0 ? 'right' : 'left';
+962309	    if (a < 20) return { kind: 'continue', text: 'Continue straight', glyph: '↑' };
+962310	    if (a < 45) return { kind: 'bear-' + side, text: 'Bear ' + side, glyph: side === 'right' ? '↗' : '↖' };
+962311	    if (a <= 135) return { kind: 'turn-' + side, text: 'Turn ' + side, glyph: side === 'right' ? '↱' : '↰' };
+962312	    return { kind: 'sharp-' + side, text: 'Sharp ' + side, glyph: side === 'right' ? '↷' : '↶' };
+962313	  function turnCues(route) {
+962314	    var cues = [], L = route.legs, S = route.stops;
+962315	    for (var i = 1; i < L.length; i++) {
+962316	      var d = ((L[i].bearing - L[i - 1].bearing) % 360 + 540) % 360 - 180, w = turnWord(d), at = S[L[i].from];
+962317	      cues.push({ atM: L[i].startM, kind: w.kind, glyph: w.glyph, delta: d, stop: L[i].from,
+962318	                  text: w.text + ' at ' + (at.name || 'via point') + ', then head ' + compass(L[i].bearing) });
+962319	    var end = S[S.length - 1];
+962320	    cues.push({ atM: route.totalM, kind: 'arrive', glyph: '◎', delta: 0, stop: S.length - 1, text: 'Arrive at ' + (end.name || 'destination') });
+962321	    return cues;
+962322	  var PTS = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'];
+962323	  function compass(b) { return PTS[Math.round(((b % 360) + 360) % 360 / 45) % 8]; }
+962324	  function nextCue(cues, progressM) {
+962325	    for (var i = 0; i < cues.length; i++) if (cues[i].atM > progressM + 1) return { cue: cues[i], inM: cues[i].atM - progressM, index: i };
+962326	    var last = cues[cues.length - 1]; return { cue: last, inM: Math.max(0, last.atM - progressM), index: cues.length - 1 };
+962327	  function fmtDist(m) {
+962328	    if (!isFinite(m)) return '—';
+962329	    if (m < 1000) return Math.round(m) + ' m';
+962330	    if (m < 10000) return (m / 1000).toFixed(1) + ' km';
+962331	    return Math.round(m / 1000) + ' km';
+962332	  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+962333	  // ETA from remaining metres and a speed (m/s), or from a seconds estimate. Returns {min, clock, text}.
+962334	  function eta(remainingM, speedMs, nowMs, secs) {
+962335	    var s = secs != null ? secs : (speedMs >= 1 ? remainingM / speedMs : null);
+962336	    if (s == null || !isFinite(s)) return { min: null, clock: null, text: '—' };
+962337	    var t = new Date((nowMs || Date.now()) + s * 1000), min = Math.max(0, Math.round(s / 60));
+962338	    var lab = s < 60 ? Math.max(1, Math.round(s)) + ' s' : min < 90 ? min + ' min' : Math.floor(min / 60) + ' h ' + pad2(min % 60);
+962339	    return { min: min, secs: s, clock: pad2(t.getHours()) + ':' + pad2(t.getMinutes()), text: lab + ' (' + pad2(t.getHours()) + ':' + pad2(t.getMinutes()) + ')' };
+962340	  // Seconds core flyTo takes for a leg (CONTRACT §4: > 5 km -> 3 s + 2.2 x log2(km); otherwise the 3.2 s arrival).
+962341	  function flightSecs(m) { var km = m / 1000; return km > 5 ? 3 + 2.2 * Math.log(km) / Math.LN2 : 3.2; }
+962342	  // Continuous-follow speed (used only if core offers PILOT.steer): fast on long open stretches, slow near turns/arrival.
+962343	  function speedFor(remainingM, toTurnM) {
+962344	    var near = Math.min(remainingM, toTurnM == null ? Infinity : toTurnM + 1500);
+962345	    var v = Math.max(20, Math.min(2500, near / 12));
+962346	    if (remainingM < 60) v = 0; else if (remainingM < 1500) v = Math.min(v, Math.max(8, remainingM / 20));
+962348	  // ---- satnav nav/place.mjs URL contract (ported; same keys and errors)
+962349	  var MODES = { compass: 1, road_to_field: 1, foot_survey: 1, cable_trench: 1 };
+962350	  function coordinate(value, max) {
+962351	    if (typeof value !== 'string' || !value.trim() || !/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i.test(value.trim())) throw new Error('invalid coordinate');
+962352	    var n = Number(value); if (!isFinite(n) || Math.abs(n) > max) throw new Error('coordinate out of range'); return n;
+962353	  function parseDestination(search) {
+962354	    var p = new URLSearchParams(search);
+962355	    ['latitude', 'longitude', 'to', 'name', 'mode', 'source', 'id'].forEach(function (k) { if (p.getAll(k).length > 1) throw new Error('duplicate ' + k); });
+962356	    var mode = p.get('mode') || 'compass'; if (!MODES[mode]) throw new Error('invalid mode');
+962357	    var lat = p.get('latitude'), lon = p.get('longitude'), legacy = p.get('to'), pair;
+962358	    if (legacy !== null && (lat !== null || lon !== null)) throw new Error('conflicting coordinates');
+962359	    if (legacy !== null) { var a = legacy.split(','); if (a.length !== 2) throw new Error('invalid legacy coordinates'); pair = [coordinate(a[1], 180), coordinate(a[0], 90)]; }
+962360	    else if (lat !== null || lon !== null) pair = [coordinate(lon, 180), coordinate(lat, 90)];
+962361	    else return null;
+962362	    var source = p.get('source'), id = p.get('id');
+962363	    if ((source === null) !== (id === null) || source === '' || id === '') throw new Error('incomplete asset identity');
+962364	    return { coordinates: pair, mode: mode, name: p.get('name') || '', asset: source === null ? null : { source: source, id: id }, accessStatus: 'unverified' };
+962365	  function buildDestination(d) {
+962366	    var c = d && d.coordinates;
+962367	    if (!Array.isArray(c) || c.length !== 2 || !c.every(isFinite)) throw new Error('invalid coordinates');
+962368	    var mode = d.mode || 'compass';
+962369	    if (Math.abs(c[0]) > 180 || Math.abs(c[1]) > 90 || !MODES[mode]) throw new Error('invalid destination');
+962370	    var p = new URLSearchParams({ latitude: String(c[1]), longitude: String(c[0]), mode: mode, name: d.name || '' });
+962371	    if (d.asset) { if (typeof d.asset.source !== 'string' || typeof d.asset.id !== 'string' || !d.asset.source || !d.asset.id) throw new Error('invalid asset'); p.set('source', d.asset.source); p.set('id', d.asset.id); }
+962372	    return '?' + p.toString();
+962373	  var CORE = { R_ATLAS: R_ATLAS, distanceKm: distanceKm, initialBearingDeg: initialBearingDeg, destinationPoint: destinationPoint,
+962374	    distanceToSegmentKm: distanceToSegmentKm, densify: densify, makeRoute: makeRoute, follow: follow, turnCues: turnCues,
+962375	    nextCue: nextCue, fmtDist: fmtDist, eta: eta, flightSecs: flightSecs, speedFor: speedFor, compass: compass,
+962376	    parseDestination: parseDestination, buildDestination: buildDestination };
+962377	  if (typeof module === 'object' && module.exports) { module.exports = CORE; return; }
+962378	  /* ================= browser wiring (CONTRACT v1) ================= */
+962379	  var PILOT = window.PILOT;
+962380	  if (!PILOT) return;
+962381	  if (PILOT.module) PILOT.module('nav', { version: '1', owner: 'W09' });
+962382	  var D = document, esc = PILOT.esc || function (s) { return String(s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); };
+962383	  var CREDIT = 'SatNav: straight air legs (not a route by road; access unverified), geodesy from Ventus grid-distance-maths, Apache-2.0';
+962384	  var st = { route: null, locate: null, cues: null, fix: null, following: false, paused: false, arrived: false, leg: 0,
+962385	             legT0: 0, sel: null, tap: null, vias: [], dest: null, lastCue: -1, off: false, steering: false, tick: 0 };
+962386	  function camStop() {
+962387	    return c && okLL(c.lat, c.lon) ? { lat: c.lat, lon: c.lon, name: 'Start (drone position)', source: 'pilot' } : null;
+962388	  function asStop(a) {
+962390	    var lat = +a.lat, lon = +a.lon;
+962391	    if (!okLL(lat, lon)) return null;
+962392	    return { lat: lat, lon: lon, name: String(a.name || a.title || a.label || '').slice(0, 80) || (lat.toFixed(5) + ', ' + lon.toFixed(5)),
+962393	             source: a.source ? String(a.source) : null, id: a.id != null ? String(a.id) : (a.ref != null ? String(a.ref) : null) };
+962394	  function build(origin) {
+962395	    var o = origin || camStop();
+962396	    if (!o || !st.dest) return null;
+962397	    stopFollow(true);
+962398	    var stops = [o].concat(st.vias, [st.dest]);
+962399	    st.route = makeRoute(stops); st.locate = follow(st.route); st.cues = turnCues(st.route);
+962400	    st.arrived = false; st.leg = 0; st.lastCue = -1; st.off = false; st.fix = st.locate(o.lat, o.lon);
+962401	    if (PILOT.credit) PILOT.credit('nav', CREDIT);
+962402	    if (PILOT.hash) try { PILOT.hash('nav', st.dest.lat.toFixed(5) + ',' + st.dest.lon.toFixed(5)); } catch (e) {}
+962403	    if (PILOT.emit) PILOT.emit('nav:route-built', { totalM: st.route.totalM, stops: st.route.stops.length, dest: st.dest });
+962404	    renderPanel(); renderHud(true);
+962405	    return st.route;
+962406	  function to(a, opts) {
+962407	    var s = asStop(a); if (!s) { note('SatNav: that destination has no valid coordinates'); return null; }
+962408	    st.dest = s; if (!(opts && opts.keepVias)) st.vias = [];
+962409	    var r = build();
+962410	    if (!r) { renderPanel(); return null; }
+962411	    if (PILOT.openPanel && !(opts && opts.quiet)) PILOT.openPanel('nav');
+962412	    note('Route to ' + s.name + ': ' + fmtDist(r.totalM) + ' (air legs)');
+962413	    if (opts && opts.start) start();
+962414	  function addVia(a) {
+962415	    var s = asStop(a); if (!s) return null;
+962416	    if (st.vias.length >= 8) { note('SatNav: up to 8 via points'); return null; }
+962417	    st.vias.push(s);
+962418	    return st.dest ? build() : (renderPanel(), null);
+962420	    st.route = st.locate = st.cues = st.fix = st.dest = null; st.vias = []; st.arrived = false;
+962421	    if (PILOT.credit) PILOT.credit('nav', null);
+962422	    if (PILOT.hash) try { PILOT.hash('nav', null); } catch (e) {}
+962423	  function note(t) { if (PILOT.note) PILOT.note(t, 3500); }
+962424	  // ---- follow-route flight
+962425	  // Preferred: core PILOT.steer (continuous pure-pursuit). Fallback (contract v1): chain PILOT.flyTo along each leg.
+962426	    if (!st.route) return;
+962427	    if (st.arrived || (st.fix && st.fix.remainingM < 60)) { build(); }
+962428	    // Re-route from where the drone is now, so the first leg starts under the camera.
+962429	    var here = camStop(); if (here && st.fix && st.fix.offsetM > 200) build(here);
+962430	    st.following = true; st.paused = false; st.arrived = false;
+962431	    var o = camStop(), p = o ? st.locate(o.lat, o.lon) : null;
+962432	    st.leg = legAt(p ? p.progressM : 0);
+962433	    if (PILOT.steer && !PILOT.reduced) { st.steering = true; PILOT.steer(steerFn); }
+962434	    else flyLeg();
+962435	  function legAt(m) { var L = st.route.legs; for (var i = 0; i < L.length; i++) if (m < L[i].startM + L[i].m - 60) return i; return L.length - 1; }
+962436	  function flyLeg() {
+962437	    if (!st.following || !st.route) return;
+962438	    var L = st.route.legs, S = st.route.stops, i = st.leg, leg = L[i], tgt = S[leg.to], last = i === L.length - 1;
+962439	    var opts = last ? { label: tgt.name, source: 'nav', id: tgt.id || undefined }
+962440	                    : { dist: 0, alt: 250, pitch: -0.35, hdg: L[i + 1].bearing, label: tgt.name, source: 'nav', fast: 'auto' };
+962441	    st.legT0 = Date.now();
+962442	    var gen = ++st.tick, pr;
+962443	    try { pr = PILOT.flyTo(tgt.lat, tgt.lon, opts); } catch (e) { pr = null; }
+962444	    if (!pr || !pr.then) { stopFollow(); return; }
+962445	    pr.then(function () {
+962446	      if (gen !== st.tick || !st.following) return;
+962447	      if (last) { arrive(); return; }
+962448	      st.leg = i + 1;
+962449	      if (PILOT.reduced) { st.paused = true; renderPanel(); renderHud(true); return; }   // reduced motion: leg by leg on request
+962450	      flyLeg();
+962451	    }, function () {
+962452	      st.paused = true; renderPanel(); renderHud(true);                                // user took the controls
+962453	  function steerFn() {   // only used when core provides PILOT.steer
+962454	    var c = PILOT.camLL(), p = st.locate(c.lat, c.lon);
+962455	    if (p.status !== 'ok') return null;
+962456	    if (p.remainingM < 60) { stopFollow(); arrive(); return null; }
+962457	    var n = nextCue(st.cues, p.progressM), v = speedFor(p.remainingM, n.cue.kind === 'arrive' ? null : n.inM);
+962458	    var look = Math.max(150, Math.min(20000, Math.max(c.speed, v) * 4)), aim = pointAt(p.progressM + look);
+962459	    return { hdg: initialBearingDeg(c.lon, c.lat, aim[0], aim[1]), speed: v, agl: Math.max(120, Math.min(3000, v * 2.5)) };
+962460	  function pointAt(m) {
+962461	    var r = st.route, L = r.legs; m = Math.max(0, Math.min(r.totalM, m));
+962462	    for (var i = 0; i < L.length; i++) if (m <= L[i].startM + L[i].m || i === L.length - 1) {
+962463	      var a = r.stops[L[i].from]; return destinationPoint(a.lon, a.lat, (m - L[i].startM) / 1000, L[i].bearing);
+962464	  function stopFollow(silent) {
+962465	    st.tick++;
+962466	    var was = st.following;
+962467	    st.following = false; st.paused = false;
+962468	    if (st.steering && PILOT.steer) { st.steering = false; PILOT.steer(null); }
+962469	    if (was && !silent && PILOT.stop) PILOT.stop();
+962470	    if (!silent) { renderPanel(); renderHud(true); }
+962471	  function nextLeg() {   // reduced motion / paused: fly (or jump) the next leg only
+962472	    st.following = true; st.paused = false;
+962473	    if (st.arrived) return;
+962474	    flyLeg(); renderPanel();
+962475	  function arrive() {
+962476	    st.following = false; st.paused = false; st.arrived = true;
+962477	    var d = st.route.stops[st.route.stops.length - 1];
+962478	    if (PILOT.emit) PILOT.emit('nav:arrive', { lat: d.lat, lon: d.lon, name: d.name, source: d.source, id: d.id });
+962479	    note('Arrived: ' + d.name);
+962480	  function rejoin() { if (st.dest) { var f = st.following; build(); if (f) start(); } }
+962481	  // ---- per-frame tracking (cheap: 5 Hz)
+962482	  var acc = 0;
+962483	  function frame(dt) {
+962484	    acc += dt || 0; if (acc < 0.2) return; acc = 0;
+962485	    var c = PILOT.camLL(); if (!c) return;
+962486	    var nf = st.locate(c.lat, c.lon);
+962487	    // an ambiguous position keeps the last good fix (progress is never reset to zero by a doubled-back route)
+962488	    st.fix = nf.status === 'uncertain' && st.fix && st.fix.status === 'ok' ? Object.assign({}, st.fix, { uncertain: nf.reason }) : nf;
+962489	    var off = st.fix.status === 'ok' && st.fix.offsetM > 500 && !(st.following && !st.paused);
+962490	    if (off !== st.off) { st.off = off; renderPanel(); }
+962491	    renderHud(false);
+962492	  function etaNow() {
+962493	    var f = st.fix, c = PILOT.camLL ? PILOT.camLL() : null;
+962494	    if (!f || f.status !== 'ok') return eta(0, 0);
+962495	    if (st.following && !st.paused && !st.steering) {   // chained flyTo: sum the core's leg flight times
+962496	      var L = st.route.legs, s = Math.max(0.5, flightSecs(L[st.leg].m) - (Date.now() - st.legT0) / 1000);
+962497	      for (var i = st.leg + 1; i < L.length; i++) s += flightSecs(L[i].m);
+962498	      return eta(f.remainingM, 0, Date.now(), s);
+962499	    return eta(f.remainingM, c ? c.speed : 0, Date.now());
+962500	  // ---- HUD (top slot, keyed)
+962501	  var hudEl = null;
+962502	  function renderHud(force) {
+962503	    if (!PILOT.hud) return;
+962504	    if (!st.route) { PILOT.hud('top:nav', null); hudEl = null; return; }
+962505	    var f = st.fix, prog = f && f.status === 'ok' ? f.progressM : 0, n = nextCue(st.cues, prog), e = etaNow();
+962506	    var cue = st.arrived ? { glyph: '◎', text: 'Arrived at ' + st.route.stops[st.route.stops.length - 1].name } : n.cue;
+962507	    var dist = st.arrived ? '' : 'in ' + fmtDist(n.inM);
+962508	    var sub = st.arrived ? 'Air route complete' : fmtDist(f ? f.remainingM : st.route.totalM) + ' to go · ETA ' + e.text + (st.off ? ' · OFF ROUTE' : '');
+962509	    sub += ' · straight air legs, not a route by road; access unverified';   // screening limit beside the result (review finding 3)
+962510	    var changed = n.index !== st.lastCue || force;
+962511	    if (!hudEl || changed) {
+962512	      st.lastCue = n.index;
+962513	      hudEl = PILOT.hud('top:nav', '<div class="p-nav-hud" role="group" aria-label="SatNav next instruction">' +
+962514	        '<b class="p-nav-glyph" aria-hidden="true">' + cue.glyph + '</b>' +
+962515	        '<span class="p-nav-cue" aria-live="polite">' + esc(cue.text) + '</span>' +
+962516	        '<em class="p-nav-in">' + esc(dist) + '</em>' +
+962517	        '<small class="p-nav-sub">' + esc(sub) + '</small></div>');
+962518	    } else if (hudEl && hudEl.querySelector) {
+962519	      var a = hudEl.querySelector('.p-nav-in'), b = hudEl.querySelector('.p-nav-sub');
+962520	      if (a) a.textContent = dist; if (b) b.textContent = sub;
+962521	  // ---- panel
+962522	  function btn(act, label, extra) { return '<button type="button" class="p-nav-btn" data-nav="' + act + '"' + (extra || '') + '>' + esc(label) + '</button>'; }
+962523	    if (!PILOT.panel) return;
+962524	    var h = '<div class="p-nav">';
+962525	    var cand = st.sel || st.tap;
+962526	    if (cand) {
+962527	      h += '<p class="p-nav-cap">' + (st.sel ? 'SELECTED' : 'TAPPED POINT') + '</p><p class="p-nav-sel">' + esc(cand.name) +
+962528	        (cand.source ? ' <span class="p-nav-dim">(' + esc(cand.source) + ')</span>' : '') + '</p><div class="p-nav-row">' +
+962529	        btn('route-sel', 'Route here') + (st.dest ? btn('via-sel', 'Add as via') : '') + '</div>';
+962530	    } else if (!st.route) {
+962531	      h += '<p class="p-nav-dim">Pick an asset (tap a substation, line, REPD site or vicinity row) or tap the ground, then choose Route here.</p>';
+962532	    if (st.route) {
+962533	      var r = st.route, end = r.stops[r.stops.length - 1];
+962534	      h += '<p class="p-nav-cap">ROUTE</p><p class="p-nav-dest">' + esc(end.name) + (end.source ? ' <span class="p-nav-dim">(' + esc(end.source) + (end.id ? ' ' + esc(end.id) : '') + ')</span>' : '') +
+962535	        '</p><p>' + fmtDist(r.totalM) + ' in ' + r.legs.length + ' leg' + (r.legs.length === 1 ? '' : 's') + '</p><ol class="p-nav-legs">';
+962536	      r.legs.forEach(function (L, i) {
+962537	        h += '<li' + (st.following && i === st.leg ? ' class="p-nav-on"' : '') + '>' + esc(r.stops[L.to].name) + ' · ' + fmtDist(L.m) + ' ' + compass(L.bearing) + ' ' + Math.round(L.bearing) + '°</li>';
+962538	      h += '</ol><div class="p-nav-row">';
+962539	      if (st.following && !st.paused) h += btn('stop', 'Stop');
+962540	      else if (st.paused) h += btn(PILOT.reduced ? 'next' : 'resume', PILOT.reduced ? 'Next leg' : 'Resume') + btn('stop', 'Stop');
+962541	      else h += btn('start', st.arrived ? 'Fly again' : 'Fly route');
+962542	      if (st.off) h += btn('rejoin', 'Rejoin');
+962543	      h += btn('copy', 'Copy link') + btn('clear', 'Clear') + '</div>';
+962544	      if (st.off) h += '<p class="p-nav-warn" role="status">Off route by ' + fmtDist(st.fix.offsetM) + '. Rejoin re-routes from here.</p>';
+962545	    h += '<p class="p-nav-dim p-nav-scope">Air route of straight legs for the drone, not a route by road: SatNav road routing is off until a controlled service exists. Access unverified.</p></div>';
+962546	    var body = PILOT.panel('nav', h, { title: 'SatNav', icon: 'NAV' });
+962547	    if (body && !body.__navWired) { body.__navWired = true; body.addEventListener('click', onPanelClick); }
+962548	  function onPanelClick(e) {
+962549	    var b = e.target && e.target.closest ? e.target.closest('[data-nav]') : null; if (!b) return;
+962550	    var a = b.getAttribute('data-nav'), cand = st.sel || st.tap;
+962551	    if (a === 'route-sel' && cand) to(cand, { quiet: true });
+962552	    else if (a === 'via-sel' && cand) addVia(cand);
+962553	    else if (a === 'start') start();
+962554	    else if (a === 'resume') start();
+962555	    else if (a === 'next') nextLeg();
+962556	    else if (a === 'stop') stopFollow();
+962557	    else if (a === 'rejoin') rejoin();
+962558	    else if (a === 'clear') clear();
+962559	    else if (a === 'copy') copyLink();
+962560	  function shareURL() {
+962561	    var d = st.dest, q = buildDestination({ coordinates: [+d.lon.toFixed(6), +d.lat.toFixed(6)], name: d.name, asset: d.source && d.id ? { source: d.source, id: d.id } : null });
+962562	    return location.origin + location.pathname + q;
+962563	    if (!st.dest) return;
+962564	    var u = shareURL();
+962565	    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(u).then(function () { note('Route link copied'); }, function () { note(u); });
+962566	    else note(u);
+962567	  // A 44 px "Route here" button other modules may put in their cards (W07 plan uses PILOT.nav.button).
+962568	  function button(asset, label) {
+962569	    var b = D.createElement('button'); b.type = 'button'; b.className = 'p-nav-btn p-nav-route'; b.textContent = label || 'Route here';
+962570	    b.addEventListener('click', function (e) { e.stopPropagation(); to(asset); });
+962571	  // ---- route layer: draped on the ground, done part dim, stop beacons
+962572	    id: 'nav', title: 'SatNav route', order: 40, visible: true,
+962573	      if (!st.route) return;
+962574	      var c = st.route.geometry.coordinates, bb = v.bbox, done = st.fix && st.fix.status === 'ok' ? st.fix.progressM : 0;
+962575	      var step = v.lod >= 3 ? 8 : v.lod === 2 ? 4 : v.lod === 1 ? 2 : 1, pad = bb ? Math.max(0.05, (bb.n - bb.s) * 0.5) : 0;
+962576	      var inb = function (p) { return !bb || (p[1] >= bb.s - pad && p[1] <= bb.n + pad && p[0] >= bb.w - pad && p[0] <= bb.e + pad); };
+962577	      var pass = function (dim) {
+962578	        g.beginPath(); var m = 0, prev = c[0], j = 0;
+962579	        while (j < c.length - 1) {
+962580	          j = Math.min(j + step, c.length - 1);
+962581	          var p = c[j], segM = metres(prev, p), isDone = m + segM <= done;
+962582	          if (isDone === dim && (inb(prev) || inb(p))) v.line([prev[1], prev[0], null], [p[1], p[0], null]);
+962583	          m += segM; prev = p;
+962584	        g.strokeStyle = dim ? 'rgba(120,160,170,.55)' : '#ff3df0'; g.lineWidth = dim ? 3 : 5; g.stroke();
+962585	      pass(true); pass(false);
+962586	      var S = st.route.stops;
+962587	      for (var k = 1; k < S.length; k++) {
+962588	        var a = v.project(S[k].lat, S[k].lon, null), b = v.project(S[k].lat, S[k].lon, (PILOT.ground ? PILOT.ground(S[k].lat, S[k].lon) : 0) + 120);
+962589	        if (!a || !b) continue;
+962590	        var last = k === S.length - 1;
+962591	        g.strokeStyle = last ? '#ff3df0' : '#ffd23d'; g.lineWidth = 3; g.beginPath(); g.moveTo(a.x, a.y); g.lineTo(b.x, b.y); g.stroke();
+962592	        g.fillStyle = g.strokeStyle; g.font = 'bold 12px ui-monospace,monospace'; g.fillText((last ? '◎ ' : k + ' ') + S[k].name.slice(0, 32), b.x + 6, b.y);
+962593	    pick: function () { return null; }
+962594	  // ---- inputs from other modules (events only, CONTRACT §1/§8)
+962595	  function remember(kind) { return function (d) { var s = asStop(Object.assign({ source: kind }, d || {})); if (s) { st.sel = s; renderPanel(); } }; }
+962596	  if (PILOT.on) {
+962597	    PILOT.on('nav:route', function (d) { to(d); });
+962598	    PILOT.on('nav:via', function (d) { addVia(d); });
+962599	    PILOT.on('ukpn:select', remember('ukpn'));
+962600	    PILOT.on('grid:select', remember('grid'));
+962601	    PILOT.on('repd:select', remember('repd'));
+962602	    PILOT.on('pick', function (d) { var o = d && (d.pick || d); if (o && okLL(+o.lat, +o.lon)) { st.sel = asStop(o); renderPanel(); } });
+962603	    PILOT.on('tap', function (d) { var s = asStop(Object.assign({ name: 'Tapped point ' + (+d.lat).toFixed(5) + ', ' + (+d.lon).toFixed(5) }, d)); if (s) { st.tap = s; st.sel = null; renderPanel(); } });
+962604	    PILOT.on('steer:cancel', function () { if (st.following) { st.steering = false; st.paused = true; renderPanel(); renderHud(true); } });
+962605	  if (PILOT.onFrame) PILOT.onFrame(frame);
+962606	  if (PILOT.addLayer) PILOT.addLayer(layer);
+962607	  PILOT.nav = { version: '1', core: CORE, to: to, addVia: addVia, clear: clear, start: start, stop: function () { stopFollow(); }, resume: start,
+962608	    nextLeg: nextLeg, rejoin: rejoin, button: button, link: function () { return st.dest ? shareURL() : null; },
+962609	    route: function () { return st.route; },
+962610	    state: function () { return { following: st.following, paused: st.paused, arrived: st.arrived, leg: st.leg, off: st.off, fix: st.fix,
+962611	      cue: st.route && st.fix && st.fix.status === 'ok' ? nextCue(st.cues, st.fix.progressM).cue : null, steering: st.steering }; } };
+962614	    var d = null;
+962615	    try { var p = parseDestination(location.search); if (p) d = { lat: p.coordinates[1], lon: p.coordinates[0], name: p.name, source: p.asset && p.asset.source, id: p.asset && p.asset.id }; }
+962616	    catch (e) { note('SatNav link not used: ' + e.message); }
+962617	    if (!d && PILOT.hash) { var h = PILOT.hash('nav'); if (h) { var a = String(h).split(','); if (a.length >= 2) d = { lat: +a[0], lon: +a[1], name: a.slice(2).join(',') || '' }; } }
+962618	    if (d) to(d);   // a SatNav link opens the panel with its route
+962619	  if (PILOT.ready) PILOT.ready(boot); else boot();
+962620	/* Pilot module W06 (TURBINE-46): REPD sites layer, search and jump-to. Contract: /tmp/vk/pilot200/CONTRACT.md v1.
+962621	   Data: the GridAtlas browser registry of the Renewable Energy Planning Database (DESNZ), streamed from GridAtlas's published
+962622	   URL (PILOT.data.GA + data/repd_browser_registry_<generation>.json) only when the layer is switched on, the REPD search is
+962623	   used, or #repd=<ref> is in the address. Nothing is copied into cosmic; nothing loads before first paint.
+962624	   Search scoring is ported to plain script from GridAtlas (Ventusltd/gridatlas, Apache-2.0)
+962625	   ui/cartridges/202608290716-repd-address-flyto.mjs @ f944f8dcbc09cd09c0895f0126682ec241cd576f
+962626	   (normalizeSearchText, parseAtlasQuery, scoreRecord, rankRepdProjects). Every site shown is a REPD record at its published
+962627	   coordinates; nothing here invents a location. */
+962628	  var W = window, P = W.PILOT;
+962629	  if (!P) return;
+962630	  var D = W.document;
+962631	  P.module('repd', { version: '1', owner: 'W06' });
+962632	  // ---- S02 source
+962633	  var GEN = '202611132345', SCHEMA = 'gridatlas.browser-registry.v1', EXPECT = 11329;
+962634	  var GA = (P.data && P.data.GA) || 'https://ventusltd.github.io/gridatlas/';
+962635	  function safeSrc(search, href) {
+962636	    var m = /[?&]repdsrc=([^&#]+)/.exec(search || '');
+962638	      var u = new URL(decodeURIComponent(m[1]), href);
+962639	      var here = new URL(href);
+962640	      if (u.origin === here.origin || /^(localhost|127\.0\.0\.1)$/.test(u.hostname)) return u.href;
+962641	    } catch (e) { /* ignored */ }
+962642	  var SRC = safeSrc(W.location && W.location.search, W.location && W.location.href) ||
+962643	            GA + 'data/repd_browser_registry_' + GEN + '.json';
+962644	  var LABEL_OP = 'REPD operator or applicant (as published)';
+962645	  var TRUTH = '“Operator or applicant” is the REPD role label, not proof of current ownership. A location or nearby project never establishes involvement.';
+962646	  var CREDIT0 = 'REPD sites: Renewable Energy Planning Database (DESNZ), via GridAtlas. Contains public sector information licensed under the Open Government Licence v3.0';
+962647	  // ---- S05 palette (registry `technology` and `status` values)
+962648	  var TECH = {
+962649	    solar: ['Solar (ground)', '#ffc21a', 'solar'], solar_roof: ['Solar (roof)', '#ffe27a', 'solar'],
+962650	    bess: ['Battery storage', '#b06cff', 'bess'], wind_onshore: ['Wind onshore', '#33d0ff', 'wind'],
+962651	    wind_offshore: ['Wind offshore', '#2f7dff', 'wind'], biomass: ['Biomass / EfW', '#7ac943', 'other'],
+962652	    hydro: ['Hydro', '#2ec4b6', 'other'], hydrogen: ['Hydrogen', '#ff7ad9', 'other'], act: ['Advanced conversion', '#c08a4f', 'other'],
+962653	    tidal: ['Tidal', '#00b3b3', 'other'], geothermal: ['Geothermal', '#ff6b3d', 'other'], caes: ['Compressed air storage', '#9aa5b1', 'other'],
+962654	    other: ['Other', '#d0d0d0', 'other']
+962655	  var TKEYS = Object.keys(TECH);
+962656	  var STATUS = {
+962657	    'operational': ['Operational', 'operational'], 'under construction': ['Under construction', 'building'],
+962658	    'awaiting construction': ['Awaiting construction (consented)', 'consented'], 'application submitted': ['Application submitted', 'planning']
+962659	  var SKEYS = Object.keys(STATUS);
+962660	  var TECH_CHIPS = [['all', 'All'], ['solar', 'Solar'], ['wind', 'Wind'], ['bess', 'BESS'], ['other', 'Other']];
+962661	  var STATUS_CHIPS = [['all', 'All'], ['operational', 'Operational'], ['building', 'Building'], ['consented', 'Consented'], ['planning', 'Planning']];
+962662	  function techOf(code) { return TECH[TKEYS[code]] || TECH.other; }
+962663	  var state = 'idle', err = '', REG = null, recs = [], N = 0, skipped = 0;
+962664	  var LAT, LON, MW, TC, SC, byRef = {}, cells = {}, CELL = 0.25;
+962665	  var filt = { tech: 'all', status: 'all' };
+962666	  try { var sv = JSON.parse(W.localStorage.getItem('p-repd-filter') || 'null'); if (sv && sv.tech && sv.status) filt = sv; } catch (e) { /* none */ }
+962667	  var loadP = null, selRef = null, tour = [], drawn = [];
+962668	  // ---- S03 loader (fails closed like GridAtlas: schema + generation + records array)
+962669	  function setState(s, msg) { state = s; err = msg || ''; ui.state(); }
+962671	    if (loadP) return loadP;
+962672	    if (P.offline) { setState('failed', 'REPD sites need the network (offline mode).'); return Promise.reject(new Error('offline')); }
+962673	    setState('loading');
+962674	    var t0 = Date.now();
+962675	    loadP = P.data.fetchJSON(SRC, { cache: true, timeout: 90000 }).then(function (reg) {
+962676	      if (!reg || reg.schema !== SCHEMA || !Array.isArray(reg.records) || (!safeSrc(W.location && W.location.search, W.location && W.location.href) && reg.generation !== GEN))
+962677	        throw new Error('REPD registry contract mismatch; no site has been drawn');
+962678	      pack(reg);
+962679	      layer.credit = creditFrom(reg);
+962680	      setState('ready');
+962681	      P.emit('repd:ready', { count: N, skipped: skipped, ms: Date.now() - t0 });
+962682	      if (TEST) console.log('[repd] ready', N, 'sites,', skipped, 'skipped,', Date.now() - t0, 'ms');
+962683	      return N;
+962685	      loadP = null; REG = null; N = 0;
+962686	      setState('failed', 'Could not load the REPD register (' + (e && e.message || e) + ').');
+962687	    return loadP;
+962688	  function creditFrom(reg) {
+962689	    var s = reg.source || {};
+962690	    return 'REPD sites: ' + [s.dataset, s.publisher].filter(Boolean).join(' · ') +
+962691	      ', via GridAtlas. Contains public sector information licensed under the Open Government Licence v3.0';
+962692	  // ---- S04 pack into typed arrays + cell index
+962693	  function okUK(la, lo) { return isFinite(la) && isFinite(lo) && la > 49.0 && la < 61.5 && lo > -9.0 && lo < 2.5; }
+962694	  function pack(reg) {
+962695	    REG = reg; var R = reg.records; recs = []; byRef = {}; cells = {}; skipped = 0;
+962696	    var n = R.length; LAT = new Float64Array(n); LON = new Float64Array(n); MW = new Float32Array(n); TC = new Uint8Array(n); SC = new Uint8Array(n);
+962698	      var r = R[k], la = +r.latitude, lo = +r.longitude;
+962699	      if (r.latitude == null || r.longitude == null || !okUK(la, lo)) { skipped++; continue; }
+962700	      var i = recs.length; recs.push(r);
+962701	      LAT[i] = la; LON[i] = lo;
+962702	      MW[i] = (r.capacity_mw == null || r.capacity_mw === '' || !isFinite(+r.capacity_mw)) ? NaN : +r.capacity_mw;
+962703	      var t = TKEYS.indexOf(r.technology); TC[i] = t < 0 ? TKEYS.indexOf('other') : t;
+962704	      var s = SKEYS.indexOf(r.status); SC[i] = s < 0 ? 255 : s;
+962705	      byRef[String(r.repd_ref)] = i;
+962706	      var key = Math.floor(la / CELL) + ':' + Math.floor(lo / CELL);
+962707	      (cells[key] || (cells[key] = [])).push(i);
+962708	    N = recs.length;
+962709	  function inBox(s, w, n, e) {
+962710	    for (var a = Math.floor(s / CELL); a <= Math.floor(n / CELL); a++)
+962711	      for (var b = Math.floor(w / CELL); b <= Math.floor(e / CELL); b++) {
+962712	        var c = cells[a + ':' + b]; if (!c) continue;
+962713	        for (var j = 0; j < c.length; j++) { var i = c[j]; if (LAT[i] >= s && LAT[i] <= n && LON[i] >= w && LON[i] <= e) out.push(i); }
+962714	  // ---- S14 filters
+962715	  function passes(i) {
+962716	    if (filt.tech !== 'all' && techOf(TC[i])[2] !== filt.tech) return false;
+962717	    if (filt.status !== 'all' && (SC[i] === 255 || STATUS[SKEYS[SC[i]]][1] !== filt.status)) return false;
+962718	  function setFilter(kind, val) {
+962719	    filt[kind] = val;
+962720	    try { W.localStorage.setItem('p-repd-filter', JSON.stringify(filt)); } catch (e) { /* none */ }
+962721	    ui.chips(); ui.results(); ui.nearest(true);
+962722	  // ---- S07 LOD
+962723	  function lodMinMW(lod) { return lod >= 3 ? 20 : lod >= 2 ? 5 : 0; }
+962724	  var CAP = 1500;
+962725	  // ---- S06 draw
+962726	  function radius(i) { var m = MW[i]; return Math.max(3.5, Math.min(13, 3 + (m === m ? Math.sqrt(m) * 0.9 : 0))); }
+962727	  function draw(g, v) {
+962728	    drawn = [];
+962729	    if (state !== 'ready' || !v.bbox) return;
+962730	    var b = v.bbox, cand = inBox(b.s, b.w, b.n, b.e), minMW = lodMinMW(v.lod || 0), list = [];
+962731	    for (var k = 0; k < cand.length; k++) { var i = cand[k]; if (!passes(i)) continue; if (minMW && !(MW[i] >= minMW)) continue; list.push(i); }
+962732	    if (list.length > CAP) { list.sort(function (a, c) { return (MW[c] || 0) - (MW[a] || 0); }); list.length = CAP; }
+962733	    g.lineWidth = 1.5;
+962734	    for (k = 0; k < list.length; k++) {
+962735	      i = list[k];
+962736	      var p = v.project(LAT[i], LON[i], null); if (!p || p.x < -20 || p.y < -20 || p.x > v.w + 20 || p.y > v.h + 20) continue;
+962737	      var r = radius(i), col = techOf(TC[i])[1], st = SC[i] === 255 ? 'planning' : STATUS[SKEYS[SC[i]]][1];
+962738	      g.beginPath(); g.arc(p.x, p.y, r, 0, 6.2832);
+962739	      if (st === 'operational') { g.fillStyle = col; g.fill(); g.strokeStyle = 'rgba(0,0,0,.75)'; g.setLineDash([]); g.stroke(); }
+962740	        g.fillStyle = 'rgba(0,0,0,.35)'; g.fill();
+962741	        g.strokeStyle = col; g.lineWidth = st === 'planning' ? 1.5 : 2.5;
+962742	        g.setLineDash(st === 'building' ? [3, 2] : []); g.stroke(); g.lineWidth = 1.5;
+962743	      if (recs[i].repd_ref == selRef) { g.setLineDash([]); g.strokeStyle = '#00ffff'; g.lineWidth = 2.5; g.beginPath(); g.arc(p.x, p.y, r + 5, 0, 6.2832); g.stroke(); g.lineWidth = 1.5; }
+962744	      drawn.push({ i: i, x: p.x, y: p.y, r: r, d: p.d });
+962746	    if ((v.lod || 0) === 0) labels(g, v);
+962747	    layer._drawn = drawn.length;
+962748	  function labels(g, v) {
+962749	    var near = drawn.filter(function (o) { return o.d < 4000; }).sort(function (a, b) { return a.d - b.d; }).slice(0, 12), boxes = [];
+962750	    g.font = '12px system-ui, sans-serif'; g.textBaseline = 'middle';
+962751	    near.forEach(function (o) {
+962752	      var r = recs[o.i], txt = String(r.name || 'REPD ' + r.repd_ref).slice(0, 40) + (MW[o.i] === MW[o.i] ? ' · ' + fmtMW(MW[o.i]) : '');
+962753	      var w = g.measureText(txt).width + 8, bx = [o.x + o.r + 4, o.y - 9, w, 18];
+962754	      if (bx[0] + w > v.w) return;
+962755	      for (var k = 0; k < boxes.length; k++) { var q = boxes[k]; if (bx[0] < q[0] + q[2] && q[0] < bx[0] + bx[2] && bx[1] < q[1] + q[3] && q[1] < bx[1] + bx[3]) return; }
+962756	      boxes.push(bx);
+962757	      g.fillStyle = 'rgba(0,0,0,.6)'; g.fillRect(bx[0], bx[1], bx[2], bx[3]);
+962758	      g.fillStyle = '#fff'; g.fillText(txt, bx[0] + 4, o.y);
+962759	  // ---- S08 pick
+962762	    for (var k = 0; k < drawn.length; k++) {
+962763	      var o = drawn[k], d = Math.hypot(o.x - sx, o.y - sy);
+962764	      if (d <= Math.max(22, o.r + 6) && d < bd) { bd = d; best = o; }
+962765	    var c = cardOf(best.i);
+962766	    select(best.i, false);
+962767	  // ---- S09 card
+962768	  function fmtMW(m) { return m >= 100 ? Math.round(m) + ' MW' : m >= 10 ? m.toFixed(1).replace(/\.0$/, '') + ' MW' : (+m.toFixed(2)) + ' MW'; }
+962769	  function cardOf(i) {
+962770	    var r = recs[i], E = P.esc, t = techOf(TC[i]), st = SC[i] === 255 ? (r.status || 'status not stated') : STATUS[SKEYS[SC[i]]][0];
+962772	      ['Technology', r.repd_technology || t[0]], ['Status', st],
+962773	      ['Capacity', MW[i] === MW[i] ? fmtMW(MW[i]) : 'not stated'],
+962774	      ['Place', [r.county, r.region, r.country].filter(Boolean).join(', ')],
+962775	      ['Address', [r.repd_address_display, r.repd_postcode || r.repd_postcode_raw].filter(Boolean).join(', ')],
+962776	      ['Planning', [r.planning_authority, r.planning_application_reference].filter(Boolean).join(' · ')],
+962777	      [LABEL_OP, r.repd_operator_or_applicant], ['REPD ref', r.repd_ref], ['Record updated', r.source_record_updated],
+962778	      ['Lat, lon', LAT[i].toFixed(5) + ', ' + LON[i].toFixed(5)]
+962780	    var ref = E(String(r.repd_ref));
+962781	    var html = '<dl class="p-repd-dl">' + rows.filter(function (x) { return x[1] != null && x[1] !== ''; }).map(function (x) {
+962782	      return '<div><dt>' + E(x[0]) + '</dt><dd>' + E(String(x[1])) + '</dd></div>'; }).join('') + '</dl>' +
+962783	      '<div class="p-repd-acts">' +
+962784	      '<button type="button" class="p-repd-btn" data-p-repd-act="fly" data-p-repd-ref="' + ref + '">Fly here</button>' +
+962785	      '<button type="button" class="p-repd-btn" data-p-repd-act="prev" data-p-repd-ref="' + ref + '" aria-label="Previous REPD site">‹ Prev</button>' +
+962786	      '<button type="button" class="p-repd-btn" data-p-repd-act="next" data-p-repd-ref="' + ref + '" aria-label="Next nearest REPD site">Next ›</button>' +
+962787	      '<a class="p-repd-btn" target="_blank" rel="noopener" href="' + E(GA + 'atlas/?repd_ref=' + encodeURIComponent(r.repd_ref)) + '">GridAtlas ↗</a></div>' +
+962788	      '<p class="p-repd-small">' + E(TRUTH) + '</p><p class="p-repd-small">' + E(layer.credit || CREDIT0) + '</p>';
+962789	    return { title: String(r.name || 'REPD site ' + r.repd_ref), html: html, lat: LAT[i], lon: LON[i], id: 'repd:' + r.repd_ref, cap: 'REPD SITE · ' + t[0].toUpperCase() };
+962790	  // ---- S10 / S16 / S17 select, fly, tour
+962791	  function select(i, fly, instant) {
+962792	    var r = recs[i]; selRef = r.repd_ref;
+962793	    try { P.hash('repd', String(r.repd_ref)); } catch (e) { /* hash optional */ }
+962794	    P.emit('repd:select', { ref: String(r.repd_ref), name: r.name, tech: r.technology, mw: MW[i] === MW[i] ? MW[i] : null, lat: LAT[i], lon: LON[i] });
+962795	    if (fly) flyTo(i, instant);
+962796	  function show(i, instant) {
+962797	    if (!layer.visible) setVisible(true);
+962798	    var c = cardOf(i); select(i, true, instant);
+962799	    P.card({ title: c.title, html: c.html, lat: c.lat, lon: c.lon, cap: c.cap });
+962801	    var r = recs[i];
+962802	    var pr = P.flyTo(LAT[i], LON[i], { alt: 300, dist: 700, label: String(r.name || 'REPD ' + r.repd_ref).slice(0, 48), source: 'repd', id: String(r.repd_ref), instant: !!instant });
+962803	    if (pr && pr.catch) pr.catch(function () { /* cancelled by the pilot */ });
+962804	    return pr;
+962805	  function nextFrom(i) {
+962806	    var seen = {}; tour.forEach(function (k) { seen[k] = 1; }); seen[i] = 1;
+962807	    var best = -1, bd = 1e18;
+962808	    for (var k = 0; k < N; k++) { if (seen[k] || !passes(k)) continue; var d = P.dist(LAT[i], LON[i], LAT[k], LON[k]); if (d < bd && d > 1) { bd = d; best = k; } }
+962809	  function act(kind, ref) {
+962810	    var i = byRef[ref]; if (i == null) return;
+962811	    if (kind === 'fly') { select(i, true); return; }
+962812	    if (kind === 'next') { var j = nextFrom(i); if (j < 0) { P.note('No further REPD site within the filters.', 2500); return; } tour.push(i); show(j); return; }
+962813	    if (kind === 'prev') { if (!tour.length) { P.note('This is the first site of the tour.', 2000); return; } show(tour.pop()); }
+962814	  function nearest(lat, lon, n, radiusM, all) {
+962815	    for (var k = 0; k < N; k++) {
+962816	      if (!all && !passes(k)) continue;
+962817	      var d = P.dist(lat, lon, LAT[k], LON[k]); if (radiusM && d > radiusM) continue;
+962818	      if (out.length < n || d < out[out.length - 1].d) {
+962819	        out.push({ i: k, d: d }); out.sort(function (a, b) { return a.d - b.d; }); if (out.length > n) out.pop();
+962820	  function brief(o) {
+962821	    var r = recs[o.i];
+962822	    return { ref: String(r.repd_ref), name: r.name, tech: r.technology, status: r.status, mw: MW[o.i] === MW[o.i] ? MW[o.i] : null, lat: LAT[o.i], lon: LON[o.i], d: o.d };
+962823	  // ---- S12 search (ported from GridAtlas repd-address-flyto.mjs, plain script)
+962824	  var STOP = {}; ['a', 'an', 'and', 'anybody', 'anyone', 'are', 'at', 'being', 'built', 'by', 'can', 'farm', 'for', 'in', 'involved', 'is', 'of', 'on', 'project', 'site', 'someone', 'the', 'there', 'who'].forEach(function (w) { STOP[w] = 1; });
+962825	  function norm(value) {
+962826	    return String(value || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9/]+/g, ' ').trim();
+962827	  function parseQ(raw) {
+962828	    var n = norm(raw);
+962829	      normalized: n, compact: n.replace(/\s/g, ''), constructionIntent: /\b(?:build|building|built|construction|constructing)\b/.test(n),
+962830	      groups: n.split(/\s+/).filter(Boolean).filter(function (t) { return !STOP[t]; }).map(function (t) { return t.split('/').filter(Boolean); }).filter(function (g) { return g.length; })
+962831	  var HAY = null;
+962832	  function hay(i) {
+962833	    if (!HAY) HAY = new Array(N);
+962834	    if (HAY[i] == null) {
+962835	      var r = recs[i];
+962836	      var h = norm([r.name, r.repd_address_display, r.repd_postcode_raw, r.repd_postcode, r.county, r.region, r.planning_authority, r.planning_application_reference, r.repd_ref, r.technology, r.repd_technology].filter(Boolean).join(' '));
+962837	      HAY[i] = [h, h.replace(/\s/g, ''), norm(r.name), norm(r.repd_address_display), norm(r.repd_postcode).replace(/\s/g, ''), norm(r.county), norm(r.planning_authority), norm(r.technology + ' ' + r.repd_technology)];
+962838	    return HAY[i];
+962839	  function score(i, q) {
+962840	    var H = hay(i), h = H[0], ch = H[1];
+962841	    var has = function (t) { return ch.indexOf(t.replace(/\s/g, '')) >= 0 || h.indexOf(t) >= 0; };
+962842	    if (!q.groups.length || !q.groups.every(function (g) { return g.some(has); })) return null;
+962843	    var r = recs[i], s = 0, why = {};
+962844	    q.groups.forEach(function (g) {
+962845	      var term = g.filter(has)[0] || g[0], compact = term.replace(/\s/g, '');
+962846	      if (String(r.repd_ref) === term) { s += 1000; why['REPD ID'] = 1; }
+962847	      if (H[4] && H[4] === compact) { s += 800; why.postcode = 1; }
+962848	      if (H[2] === term) { s += 700; why['project name'] = 1; }
+962849	      else if (H[2].indexOf(term) >= 0) { s += 260; why['project name'] = 1; }
+962850	      if (H[3].indexOf(term) >= 0) { s += 180; why['official address'] = 1; }
+962851	      if (H[5].indexOf(term) >= 0) { s += 130; why.county = 1; }
+962852	      if (H[6].indexOf(term) >= 0) { s += 90; why['planning authority'] = 1; }
+962853	      if (H[7].indexOf(term) >= 0) { s += 70; why.technology = 1; }
+962854	    // Pilot addition: a whole-query postcode ("MK43 0ZY" is two tokens to the original scorer).
+962855	    if (H[4] && q.compact.length >= 5 && H[4] === q.compact && !why.postcode) { s += 800; why.postcode = 1; }
+962856	    if (q.constructionIntent && (r.status === 'under construction' || r.status === 'awaiting construction' || r.status === 'application submitted')) {
+962857	      s += r.status === 'under construction' ? 160 : r.status === 'awaiting construction' ? 120 : 40; why[r.status] = 1;
+962858	    return { i: i, score: s, reasons: Object.keys(why) };
+962859	  function search(raw, limit, all) {
+962860	    var q = parseQ(raw), out = [];
+962861	    if (!q.groups.length) return out;
+962862	    for (var i = 0; i < N; i++) { if (!all && !passes(i)) continue; var m = score(i, q); if (m) out.push(m); }
+962863	    // order exactly as GridAtlas rankRepdProjects (gridatlas@f944f8dcbc09cd09c0895f0126682ec241cd576f
+962864	    // ui/cartridges/202608290716-repd-address-flyto.mjs:59-62, family 70345): score, then name, then repd_ref; limit 20
+962865	    out.sort(function (a, b) { return b.score - a.score || String(recs[a.i].name).localeCompare(String(recs[b.i].name)) || Number(recs[a.i].repd_ref) - Number(recs[b.i].repd_ref); });
+962866	    return out.slice(0, limit || 20);
+962867	  // ---- S11 / S13 panel UI (DOM built with textContent; no record text through innerHTML)
+962868	  var ui = { state: function () {}, chips: function () {}, results: function () {}, nearest: function () {} };
+962869	  var body = null, els = {}, tab = 'results', qTimer = 0, lastNear = 0;
+962870	  function el(tag, cls, text, attrs) {
+962871	    var e = D.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text;
+962872	    if (attrs) Object.keys(attrs).forEach(function (k) { e.setAttribute(k, attrs[k]); }); return e;
+962873	  function chipRow(kind, list, label) {
+962874	    var row = el('div', 'p-repd-chips', null, { role: 'group', 'aria-label': label });
+962875	    list.forEach(function (c) { var b = el('button', 'p-repd-chip', c[1], { type: 'button', 'data-p-repd-chip': kind + ':' + c[0] }); row.appendChild(b); });
+962877	    if (!D || !P.panel) return;
+962878	    body = P.panel('repd', '', { title: 'REPD sites', icon: 'RE' });
+962879	    var w = el('div', 'p-repd-wrap');
+962880	    var tog = el('label', 'p-repd-tog'); els.on = el('input', null, null, { type: 'checkbox' }); tog.appendChild(els.on); tog.appendChild(D.createTextNode(' Show REPD sites on the map'));
+962881	    els.state = el('p', 'p-repd-state', null, { role: 'status', 'aria-live': 'polite' });
+962882	    els.retry = el('button', 'p-repd-btn', 'Retry', { type: 'button' }); els.retry.hidden = true;
+962883	    els.q = el('input', 'p-repd-q', null, { type: 'search', placeholder: 'Name, postcode, county or REPD ref', 'aria-label': 'Search REPD sites', autocomplete: 'off', enterkeyhint: 'go' });
+962884	    els.tchips = chipRow('tech', TECH_CHIPS, 'Technology filter'); els.schips = chipRow('status', STATUS_CHIPS, 'Status filter');
+962885	    var tabs = el('div', 'p-repd-tabs', null, { role: 'group', 'aria-label': 'List' });
+962886	    els.tRes = el('button', 'p-repd-chip', 'Search results', { type: 'button' }); els.tNear = el('button', 'p-repd-chip', 'Nearest to me', { type: 'button' });
+962887	    tabs.appendChild(els.tRes); tabs.appendChild(els.tNear);
+962888	    els.list = el('ol', 'p-repd-list', null, { 'aria-label': 'REPD sites' });
+962889	    var legend = el('p', 'p-repd-small', 'Filled dot: operational. Dashed ring: under construction. Ring: consented. Thin ring: application submitted. Colour: technology; size: capacity.');
+962890	    els.credit = el('p', 'p-repd-small');
+962891	    [tog, els.state, els.retry, els.q, els.tchips, els.schips, tabs, els.list, legend, el('p', 'p-repd-small', TRUTH), els.credit].forEach(function (x) { w.appendChild(x); });
+962892	    body.appendChild(w);
+962893	    els.on.addEventListener('change', function () { setVisible(els.on.checked); });
+962894	    els.retry.addEventListener('click', function () { load().then(function () { ui.results(); ui.nearest(true); }, function () {}); });
+962895	    els.q.addEventListener('input', function () { tab = 'results'; clearTimeout(qTimer); qTimer = setTimeout(runSearch, 200); });
+962896	    els.q.addEventListener('keydown', function (e) {
+962897	      if (e.key !== 'Enter') return; e.preventDefault();
+962898	      runSearch(true);
+962899	    w.addEventListener('click', function (e) {
+962900	      var c = e.target.closest && e.target.closest('[data-p-repd-chip]'); if (!c) return;
+962901	      var kv = c.getAttribute('data-p-repd-chip').split(':'); setFilter(kv[0], kv[1]);
+962902	    els.tRes.addEventListener('click', function () { tab = 'results'; ui.results(); });
+962903	    els.tNear.addEventListener('click', function () { tab = 'nearest'; ensure().then(function () { ui.nearest(true); }, function () {}); ui.tabs(); });
+962904	    ui.state = function () {
+962905	      var t = state === 'idle' ? 'Not loaded yet. The register (about 1.7 MB) loads when you switch the layer on or search.'
+962906	        : state === 'loading' ? 'Loading the REPD register from GridAtlas…'
+962907	        : state === 'ready' ? N.toLocaleString() + ' REPD sites ready' + (skipped ? ' (' + skipped + ' without usable coordinates left out)' : '') + '.'
+962908	        : err;
+962909	      els.state.textContent = t; els.retry.hidden = state !== 'failed' || !!P.offline;
+962910	      els.credit.textContent = layer.credit || CREDIT0;
+962911	    ui.chips = function () {
+962912	      [].forEach.call(w.querySelectorAll('[data-p-repd-chip]'), function (b) {
+962913	        var kv = b.getAttribute('data-p-repd-chip').split(':'); b.setAttribute('aria-pressed', String(filt[kv[0]] === kv[1]));
+962914	    ui.tabs = function () { els.tRes.setAttribute('aria-pressed', String(tab === 'results')); els.tNear.setAttribute('aria-pressed', String(tab === 'nearest')); };
+962915	    ui.results = function () {
+962916	      if (tab !== 'results') return; ui.tabs();
+962917	      var q = els.q.value.trim(); els.list.textContent = '';
+962918	      if (!q) { els.list.appendChild(el('li', 'p-repd-small', 'Type a project name, postcode, county, planning reference or REPD ref.')); return; }
+962919	      if (state !== 'ready') return;
+962920	      var res = search(q, 20);
+962921	      if (!res.length) { els.list.appendChild(el('li', 'p-repd-small', 'No REPD site matches “' + q + '” within the filters.')); return; }
+962922	      res.forEach(function (m) { els.list.appendChild(row(m.i, m.reasons.join(', '))); });
+962923	    ui.nearest = function (force) {
+962924	      if (tab !== 'nearest' || state !== 'ready') return; ui.tabs();
+962925	      var now = Date.now(); if (!force && now - lastNear < 500) return; lastNear = now;
+962926	      var c = P.camLL ? P.camLL() : null; if (!c) return;
+962927	      els.list.textContent = '';
+962928	      nearest(c.lat, c.lon, 10).forEach(function (o) {
+962929	        els.list.appendChild(row(o.i, fmtD(o.d) + ' ' + compass(P.bearing(c.lat, c.lon, LAT[o.i], LON[o.i]))));
+962930	    ui.state(); ui.chips(); ui.tabs(); ui.results();
+962931	  function row(i, extra) {
+962932	    var r = recs[i], li = el('li');
+962933	    var b = el('button', 'p-repd-row', null, { type: 'button' });
+962934	    var dot = el('span', 'p-repd-dot', null, { 'aria-hidden': 'true' }); dot.style.background = techOf(TC[i])[1];
+962935	    b.appendChild(dot);
+962936	    b.appendChild(el('span', 'p-repd-name', r.name || 'REPD ' + r.repd_ref));
+962937	    b.appendChild(el('span', 'p-repd-meta', [techOf(TC[i])[0], MW[i] === MW[i] ? fmtMW(MW[i]) : 'MW not stated', r.status, r.county, extra].filter(Boolean).join(' · ')));
+962938	    b.addEventListener('click', function () { tour = []; show(i); });
+962939	    li.appendChild(b); return li;
+962940	  function compass(deg) { return ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'][Math.round(((deg % 360) + 360) % 360 / 45) % 8]; }
+962941	  function ensure() { return state === 'ready' ? Promise.resolve(N) : load(); }
+962942	  function runSearch(go) {
+962943	    ensure().then(function () {
+962944	      ui.results();
+962945	      if (go) { var res = search(els.q.value.trim(), 1); if (res.length) { tour = []; show(res[0].i); } }
+962946	    }, function () {});
+962947	  function setVisible(on) {
+962948	    layer.visible = !!on;
+962949	    if (P.setLayerVisible) P.setLayerVisible('repd', !!on);
+962950	    if (els.on) els.on.checked = !!on;
+962951	    if (on) ensure().catch(function () {});
+962952	  // ---- S01 layer
+962953	  var layer = { id: 'repd', title: 'REPD sites', order: 50, visible: false, credit: CREDIT0, draw: draw, pick: pick };
+962954	  layer = P.addLayer(layer) || layer;
+962955	  layer._api = { src: function () { return SRC; }, safeSrc: safeSrc, load: load, pack: pack, inBox: inBox, search: search, nearest: nearest, brief: brief,
+962956	    cardOf: cardOf, byRef: function (r) { return byRef[String(r)]; }, rec: function (i) { return recs[i]; }, count: function () { return N; }, skipped: function () { return skipped; },
+962957	    state: function () { return state; }, setFilter: setFilter, passes: passes, lodMinMW: lodMinMW, TECH: TECH, STATUS: STATUS, show: show, nextFrom: nextFrom };
+962958	  // ---- S10 card actions (delegated: the card html is inserted by core)
+962959	  if (D && D.addEventListener) D.addEventListener('click', function (e) {
+962960	    var b = e.target && e.target.closest && e.target.closest('[data-p-repd-act]'); if (!b) return;
+962961	    e.preventDefault(); act(b.getAttribute('data-p-repd-act'), b.getAttribute('data-p-repd-ref'));
+962962	  // ---- S18 events for other modules (never forces the register to load)
+962963	  P.on('repd:query', function (q) {
+962964	    if (!q || typeof q.reply !== 'function') return;
+962965	    // query contract v2: radius in metres as q.radiusM (q.maxM accepted); never a bare 'radius' of unknown unit
+962966	    if (state === 'failed') { q.reply([], { loaded: false, state: 'error', error: err || 'REPD register failed to load' }); return; }
+962967	    if (state !== 'ready') { q.reply([], { loaded: false, state: 'notloaded' }); return; }
+962968	    var rM = +q.radiusM || +q.maxM || 0, n = Math.min(+q.n || 10, 100);
+962969	    var got = nearest(+q.lat, +q.lon, n, rM, !!q.all);
+962970	    q.reply(got.map(brief), { loaded: true, state: 'ok', count: N, capped: got.length >= n, radiusM: rM, credit: layer.credit });
+962971	  P.on('repd:show', function (q) {
+962972	    var ref = q && String(q.ref); if (!ref) return;
+962973	    ensure().then(function () { var i = byRef[ref]; if (i == null) P.note('REPD ref ' + ref + ' is not in the register.', 3500); else show(i, !!q.instant); }, function () {});
+962974	  P.onFrame(function () { if (tab === 'nearest' && body && state === 'ready') ui.nearest(false); });
+962975	  // ---- S17 deep link #repd=<ref>
+962976	  var TEST = /[?&]repdtest=1/.test((W.location && W.location.search) || '');
+962977	    var ref = null; try { ref = P.hash('repd'); } catch (e) { /* none */ }
+962978	    if (ref) ensure().then(function () {
+962979	      var i = byRef[String(ref)];
+962980	      if (i == null) P.note('REPD ref ' + ref + ' is not in the register.', 4000); else show(i, true);
+962981	    if (TEST) console.log('[repd] module ready; src', SRC);
+962982	/* Pilot module W04 (TAPCHANGER-58): UK Power Networks secondary substations + instant jump list.
+962983	 * Real data only. Source is the pinned, sha-checked UKPN archive that GridAtlas keeps as its independent oracle
+962984	 * (data-grid-gb@2502549f ukpn-secondary-site-transformers.zip, as gridatlas tools/secondary/import_ukpn.py). GridAtlas's
+962985	 * live load() now reads pinned Parquet derivatives through its shared DuckDB-WASM runtime; Pilot keeps the ZIP because
+962986	 * that runtime is several MB. normalize() and unpack() are ported from Ventusltd/gridatlas@f944f8dcbc09cd09c0895f0126682ec241cd576f
+962987	 * atlas/modules/202612010912-ukpn-secondary-substations.js (Apache-2.0; Modular Star families 179801 / 179802).
+962988	 * This file: Apache-2.0.
+962989	 *   UK Power Networks Secondary Site Transformers, 27 November 2025, CC BY 4.0
+962990	 *   https://ukpowernetworks.opendatasoft.com/explore/assets/ukpn-secondary-site-transformers/
+962991	 * 74,719 transformer rows -> 56,309 sites -> 54,558 sites with a published point (1,751 have none
+962992	 * and cannot be flown to). The GridAtlas closure counts are asserted exactly; nothing is inferred.
+962993	 * Photon rule: nothing is bundled. The 2 MB ZIP streams on first use only and is unpacked off the
+962994	 * main thread. Installed ratings are not available capacity.
+962995	 * Contract: /tmp/vk/pilot200/CONTRACT.md v1 (window.PILOT only).
+962996	  var W = typeof window !== 'undefined' ? window : null;
+962997	  if (!W || !W.PILOT) return;
+962998	  var P = W.PILOT, D = W.document;
+962999	  var ARCHIVE = 'https://raw.githubusercontent.com/Ventusltd/data-grid-gb/2502549fed826106c70865047a540a170dd68919/ukpn-secondary/ukpn-secondary-site-transformers.zip';
+963000	  var BYTES = 2068796, SHA = 'c75933d86f4872a5f54712c0a945c283bb9038323a2ae9567df51ba3ce1b75c5';
+963001	  var SOURCE_URL = 'https://ukpowernetworks.opendatasoft.com/explore/assets/ukpn-secondary-site-transformers/';
+963002	  var CREDIT = 'UK Power Networks · 27 Nov 2025 · CC BY 4.0';   // exactly as GridAtlas's UKPN card gives it
+963003	  var COLOR = '#35e6bb';                                        // GridAtlas layer colour
+963004	  var DNO = ['EPN', 'LPN', 'SPN'];
+963005	  var DNO_NAME = { EPN: 'Eastern Power Networks', LPN: 'London Power Networks', SPN: 'South Eastern Power Networks' };
+963006	  // Bounding box of the 54,558 published points (computed from the archive), padded ~5 km; used only to decide when to load.
+963007	  var COVER = { s: 50.70, w: -1.15, n: 53.01, e: 1.83 };
+963008	  var CELL = 0.02;   // spatial index cell, degrees
+963009	  if (P.module) P.module('ukpn', { version: '1', owner: 'W04' });
+963010	  /* ---------- kernel: pure, runs in the Worker, on the main thread (fallback) and in node tests ---------- */
+963011	  function kernel(G) {
+963012	    function hex(buf) { var a = new Uint8Array(buf), s = ''; for (var i = 0; i < a.length; i++) s += (a[i] < 16 ? '0' : '') + a[i].toString(16); return s; }
+963013	    function scalar(v) { return (typeof v === 'number' && isFinite(v)) || (typeof v === 'string' && v.trim()) ? v : null; }
+963014	    // Port of GridAtlas normalize(): identity checks, conflicting points, exact closure counts.
+963015	    function normalize(raw) {
+963016	      if (!raw || raw.type !== 'FeatureCollection' || !raw.features || raw.features.length !== 74719) throw Error('UKPN source row count mismatch');
+963017	      var sites = new Map(), transformers = new Set(), points = 0;
+963018	      for (var k = 0; k < raw.features.length; k++) {
+963019	        var f = raw.features[k], p = f.properties || {}, site = p.secondarysitefunctionallocation;
+963020	        if (typeof site !== 'string' || !site || typeof p.transformerfunctionallocation !== 'string' || ['EPN', 'SPN', 'LPN'].indexOf(p.dno) < 0) throw Error('UKPN identity invalid');
+963021	        transformers.add(p.transformerfunctionallocation);
+963022	        var s = sites.get(site);
+963023	        if (!s) { s = { site: site, dno: p.dno, coords: null, ids: new Set(), volts: new Set(), details: new Map() }; sites.set(site, s); }
+963024	        if (s.dno !== p.dno) throw Error('UKPN conflicting network');
+963025	        s.ids.add(p.transformerfunctionallocation);
+963026	        var det = [p.transformerfunctionallocation, scalar(p.primarywinding), scalar(p.secondarywinding), scalar(p.onanrating), scalar(p.opvolts)];
+963027	        s.details.set(JSON.stringify(det), det);
+963028	        if (typeof p.primarywinding === 'number' && p.primarywinding > 0) s.volts.add(p.primarywinding);
+963029	        if (f.geometry === null) continue;
+963030	        var c = f.geometry && f.geometry.coordinates;
+963031	        if (!f.geometry || f.geometry.type !== 'Point' || !Array.isArray(c) || c.length !== 2 || !isFinite(c[0]) || !isFinite(c[1]) ||
+963032	            c[0] < -11 || c[0] > 3 || c[1] < 49.5 || c[1] > 61.5) throw Error('UKPN invalid point');
+963033	        points++;
+963034	        if (s.coords && (s.coords[0] !== c[0] || s.coords[1] !== c[1])) throw Error('UKPN conflicting site points');
+963035	        s.coords = c;
+963036	      var all = Array.from(sites.values());
+963037	      var placed = all.filter(function (x) { return x.coords; }).sort(function (a, b) { return a.site < b.site ? -1 : a.site > b.site ? 1 : 0; });
+963038	      if (sites.size !== 56309 || placed.length !== 54558 || points !== 56685 || transformers.size !== 74712) throw Error('UKPN source closure mismatch');
+963039	      var n = placed.length, lat = new Float64Array(n), lon = new Float64Array(n), dno = new Uint8Array(n), tc = new Uint16Array(n), kvi = new Uint16Array(n);
+963040	      var ids = new Array(n), kvTab = [], kvMap = new Map(), details = new Map();
+963041	      for (var i = 0; i < n; i++) {
+963042	        var q = placed[i];
+963043	        ids[i] = q.site; lon[i] = q.coords[0]; lat[i] = q.coords[1]; dno[i] = ['EPN', 'LPN', 'SPN'].indexOf(q.dno); tc[i] = q.ids.size;
+963044	        var kv = Array.from(q.volts).sort(function (a, b) { return a - b; }).map(function (v) { return v + ' kV primary'; }).join(', ');
+963045	        if (!kvMap.has(kv)) { kvMap.set(kv, kvTab.length); kvTab.push(kv); }
+963046	        kvi[i] = kvMap.get(kv);
+963047	      all.forEach(function (x) { details.set(x.site, Array.from(x.details.values())); });
+963048	      return { n: n, ids: ids, lat: lat, lon: lon, dno: dno, tc: tc, kvi: kvi, kvTab: kvTab, details: details,
+963049	        sites: sites.size, unplaced: sites.size - n, transformers: transformers.size };
+963050	    // Port of GridAtlas unpack(): structure checks, then raw-deflate inflate of the single member.
+963051	    function unpack(bytes) {
+963052	      var v = new DataView(bytes);
+963053	      if (bytes.byteLength !== 2068796 || v.getUint32(0, true) !== 0x04034b50 || v.getUint16(6, true) !== 0 || v.getUint16(8, true) !== 8 ||
+963054	          v.getUint32(18, true) !== 2068618 || v.getUint32(22, true) !== 33070781) return Promise.reject(Error('UKPN archive structure mismatch'));
+963055	      if (typeof G.DecompressionStream !== 'function') return Promise.reject(Error('This browser cannot unpack the UKPN archive (no DecompressionStream)'));
+963056	      var start = 30 + v.getUint16(26, true) + v.getUint16(28, true);
+963057	      var stream = new G.Blob([bytes.slice(start, start + 2068618)]).stream().pipeThrough(new G.DecompressionStream('deflate-raw'));
+963058	      return new G.Response(stream).arrayBuffer().then(function (raw) {
+963059	        if (raw.byteLength !== 33070781) throw Error('UKPN unpacked size mismatch');
+963060	        return normalize(JSON.parse(new G.TextDecoder().decode(raw)));
+963061	    function verify(bytes, sha) {
+963062	      if (bytes.byteLength !== 2068796) return Promise.reject(Error('UKPN archive integrity mismatch (size)'));
+963063	      return G.crypto.subtle.digest('SHA-256', bytes).then(function (d) {
+963064	        if (hex(d) !== sha) throw Error('UKPN archive integrity mismatch (sha256)');
+963065	        return bytes;
+963066	    function acquire(url, sha) {
+963067	      return G.fetch(url, { cache: 'force-cache', credentials: 'omit', redirect: 'error' }).then(function (r) {
+963068	        if (!r.ok) throw Error('UKPN archive HTTP ' + r.status + ' (raw.githubusercontent.com)');
+963069	        return r.arrayBuffer();
+963070	      }).then(function (b) { return verify(b, sha); }).then(unpack);
+963071	    // CSR grid index over the placed sites (cell degrees), built here so the main thread only adopts arrays.
+963072	    function index(lat, lon, n, cell) {
+963073	      var s = Infinity, w = Infinity, no = -Infinity, e = -Infinity, i;
+963074	      for (i = 0; i < n; i++) { if (lat[i] < s) s = lat[i]; if (lat[i] > no) no = lat[i]; if (lon[i] < w) w = lon[i]; if (lon[i] > e) e = lon[i]; }
+963075	      // Near-square cells in metres: cy degrees of latitude, cx = cy / cos(mid latitude) degrees of longitude.
+963076	      var rad = Math.PI / 180, cy = cell, cx = cell / Math.cos((s + no) / 2 * rad);
+963077	      var cols = Math.floor((e - w) / cx) + 1, rows = Math.floor((no - s) / cy) + 1, cnt = new Int32Array(cols * rows + 1), cellOf = new Int32Array(n);
+963078	      for (i = 0; i < n; i++) { var c = Math.floor((lat[i] - s) / cy) * cols + Math.floor((lon[i] - w) / cx); cellOf[i] = c; cnt[c + 1]++; }
+963079	      for (i = 0; i < cols * rows; i++) cnt[i + 1] += cnt[i];
+963080	      var fill = cnt.slice(0, cols * rows), order = new Int32Array(n);
+963081	      for (i = 0; i < n; i++) order[fill[cellOf[i]]++] = i;
+963082	      return { s: s, w: w, n: no, e: e, cy: cy, cx: cx, cols: cols, rows: rows, start: cnt, order: order,
+963083	        dmin: Math.min(cy * 111320, cx * 111320 * Math.cos(Math.min(89, Math.max(Math.abs(s), Math.abs(no))) * rad)) };
+963084	    // Transferable bundle for the main thread: ids and search keys as joined strings, typed arrays moved not copied.
+963085	    function pack(r, cell) {
+963086	      var ix = index(r.lat, r.lon, r.n, cell);
+963087	      var o = { n: r.n, ids: r.ids.join('\n'), upper: r.ids.map(function (x) { return x.toUpperCase().replace(/[\s-]/g, ''); }).join('\n'),
+963088	        lat: r.lat, lon: r.lon, dno: r.dno, tc: r.tc, kvi: r.kvi, kvTab: r.kvTab, ix: ix, sites: r.sites, unplaced: r.unplaced, transformers: r.transformers };
+963089	      return { o: o, transfer: [o.lat.buffer, o.lon.buffer, o.dno.buffer, o.tc.buffer, o.kvi.buffer, ix.start.buffer, ix.order.buffer] };
+963090	    return { normalize: normalize, unpack: unpack, verify: verify, acquire: acquire, hex: hex, index: index, pack: pack };
+963091	  /* ---------- worker host ---------- */
+963092	  var DATA = null, loading = null, worker = null, mainDetails = null, reqSeq = 0, reqs = {};
+963093	  function workerSource() {
+963094	    return 'var K=(' + kernel.toString() + ')(self),DET=null;' +
+963095	      'self.onmessage=function(e){var m=e.data;' +
+963096	      'if(m.op==="load"){K.acquire(m.url,m.sha).then(function(r){DET=r.details;var p=K.pack(r,m.cell);' +
+963097	      'self.postMessage({op:"loaded",data:p.o},p.transfer);' +
+963098	      '},function(err){self.postMessage({op:"error",msg:String(err&&err.message||err)});});}' +
+963099	      'else if(m.op==="details"){self.postMessage({op:"details",seq:m.seq,rows:DET&&DET.get(m.id)||null});}};';
+963100	  function adopt(o) {
+963101	    DATA = { n: o.n, ids: o.ids.split('\n'), upper: o.upper.split('\n'), lat: o.lat, lon: o.lon, dno: o.dno, tc: o.tc, kvi: o.kvi, kvTab: o.kvTab,
+963102	      ix: o.ix, sites: o.sites, unplaced: o.unplaced, transformers: o.transformers, byIdMap: null };
+963103	    return DATA;
+963104	  function byId(id) {
+963105	    if (!DATA) return -1;
+963106	    if (!DATA.byIdMap) { DATA.byIdMap = new Map(); for (var i = 0; i < DATA.n; i++) DATA.byIdMap.set(DATA.ids[i], i); }
+963107	    var i2 = DATA.byIdMap.get(String(id).trim().toUpperCase());
+963108	    return i2 == null ? -1 : i2;
+963109	  function loadMain() {
+963110	    var K = kernel(W);
+963111	    return K.acquire(ARCHIVE, SHA).then(function (r) { mainDetails = r.details; return adopt(K.pack(r, CELL).o); });
+963112	    if (DATA) return Promise.resolve(DATA);
+963114	    if (P.offline) return Promise.reject(Error('Offline mode: UKPN secondary substations are not loaded'));
+963115	    status('Loading UKPN secondary substations (2 MB, once)…');
+963116	    loading = new Promise(function (resolve, reject) {
+963118	        url = URL.createObjectURL(new Blob([workerSource()], { type: 'text/javascript' }));
+963119	        worker = new Worker(url);
+963120	      } catch (e) { worker = null; }
+963121	      if (url) setTimeout(function () { URL.revokeObjectURL(url); }, 5000);
+963122	      if (!worker) { loadMain().then(resolve, reject); return; }
+963123	      worker.onmessage = function (e) {
+963124	        var m = e.data;
+963125	        if (m.op === 'loaded') resolve(adopt(m.data));
+963126	        else if (m.op === 'error') reject(Error(m.msg));
+963127	        else if (m.op === 'details' && reqs[m.seq]) { reqs[m.seq](m.rows); delete reqs[m.seq]; }
+963128	      worker.onerror = function () { worker = null; loadMain().then(resolve, reject); };
+963129	      worker.postMessage({ op: 'load', url: ARCHIVE, sha: SHA, cell: CELL });
+963130	    }).then(function (d) {
+963131	      status(fmtN(d.n) + ' UKPN secondary substations loaded (' + fmtN(d.unplaced) + ' have no published location)');
+963132	      P.emit && P.emit('ukpn:loaded', { count: d.n, sites: d.sites, unplaced: d.unplaced });
+963133	      refreshNear(true); renderList();
+963135	    }, function (err) {
+963136	      loading = null;
+963137	      status('UKPN secondaries unavailable: ' + (err && err.message || err));
+963138	      throw err;
+963140	  function details(id) {
+963141	    if (mainDetails) return Promise.resolve(mainDetails.get(id) || null);
+963142	    if (!worker) return Promise.resolve(null);
+963143	    return new Promise(function (res) { var s = ++reqSeq; reqs[s] = res; worker.postMessage({ op: 'details', id: id, seq: s }); });
+963144	  /* ---------- spatial queries over the CSR grid built in kernel.index ---------- */
+963145	  // one geodesy for every module: PILOT.dist / PILOT.bearing (pilot-estate.js, R 6378.137 km)
+963146	  function hav(a1, o1, a2, o2) { return P.dist(a1, o1, a2, o2); }
+963147	  function brg(a1, o1, a2, o2) {
+963148	    return P.bearing(a1, o1, a2, o2);
+963149	  // n nearest placed sites to (lat, lon) within maxM metres, optional filter(i). Returns [{i, m}] sorted.
+963150	  function near(lat, lon, n, maxM, filter) {
+963151	    var d = DATA; if (!d || !n) return [];
+963152	    var ix = d.ix, cr = Math.floor((lat - ix.s) / ix.cy), cc = Math.floor((lon - ix.w) / ix.cx), out = [], within = 0;
+963153	    var maxR = Math.ceil((maxM || 2e6) / ix.dmin) + 1;
+963154	    // Rings that cannot touch the grid are empty: start at the first ring that can, stop after the last.
+963155	    var r0 = Math.max(0, -cr, cr - (ix.rows - 1), -cc, cc - (ix.cols - 1));
+963156	    var lim = Math.max(cr, ix.rows - 1 - cr, cc, ix.cols - 1 - cc);
+963157	    for (var r = r0; r <= Math.min(maxR, lim); r++) {
+963158	      for (var y = Math.max(0, cr - r); y <= Math.min(ix.rows - 1, cr + r); y++) {
+963159	        var edge = y === cr - r || y === cr + r;
+963160	        for (var x = cc - r; x <= cc + r; x += edge ? 1 : 2 * r || 1) {
+963161	          if (x < 0 || x >= ix.cols) continue;
+963162	          var c = y * ix.cols + x;
+963163	          for (var k = ix.start[c]; k < ix.start[c + 1]; k++) {
+963164	            var i = ix.order[k]; if (filter && !filter(i)) continue;
+963165	            var m = hav(lat, lon, d.lat[i], d.lon[i]); if (maxM && m > maxM) continue;
+963166	            out.push({ i: i, m: m });
+963167	      // Everything outside ring r is at least r * dmin away: stop once n candidates are inside that radius.
+963168	      if (out.length >= n) { var bound = r * ix.dmin; within = 0; for (var q = 0; q < out.length; q++) if (out[q].m <= bound) within++; if (within >= n) break; }
+963169	    out.sort(function (a, b) { return a.m - b.m; });
+963170	    return out.slice(0, n);
+963171	  // Count of sites per cell block inside a bbox; stride s merges s x s cells. Returns [{lat, lon, c}].
+963172	  function cells(b, maxCells) {
+963173	    var d = DATA; if (!d) return [];
+963174	    var ix = d.ix, r0 = Math.max(0, Math.floor((b.s - ix.s) / ix.cy)), r1 = Math.min(ix.rows - 1, Math.floor((b.n - ix.s) / ix.cy)),
+963175	      c0 = Math.max(0, Math.floor((b.w - ix.w) / ix.cx)), c1 = Math.min(ix.cols - 1, Math.floor((b.e - ix.w) / ix.cx));
+963176	    if (r1 < r0 || c1 < c0) return [];
+963177	    var st = Math.max(1, Math.ceil(Math.sqrt((r1 - r0 + 1) * (c1 - c0 + 1) / (maxCells || 400)))), out = [];
+963178	    for (var y = r0; y <= r1; y += st) for (var x = c0; x <= c1; x += st) {
+963179	      var c = 0, la = 0, lo = 0;
+963180	      for (var yy = y; yy < Math.min(y + st, r1 + 1); yy++) for (var xx = x; xx < Math.min(x + st, c1 + 1); xx++) {
+963181	        var q = yy * ix.cols + xx;
+963182	        for (var k = ix.start[q]; k < ix.start[q + 1]; k++) { var i = ix.order[k]; la += d.lat[i]; lo += d.lon[i]; c++; }
+963183	      if (c) out.push({ lat: la / c, lon: lo / c, c: c, st: st });
+963184	  function search(q, dnoFilter, limit) {
+963185	    var s = String(q || '').toUpperCase().replace(/[\s-]/g, ''); limit = limit || 40;
+963187	    var pre = [], sub = [];
+963188	    for (var i = 0; i < d.n; i++) {
+963189	      if (dnoFilter != null && d.dno[i] !== dnoFilter) continue;
+963190	      var at = d.upper[i].indexOf(s);
+963191	      if (at < 0) continue;
+963192	      // Prefix of the whole id, or of the part after the network code, ranks first.
+963193	      if (at === 0 || at === 3) { pre.push(i); if (pre.length >= limit) break; } else if (sub.length < limit) sub.push(i);
+963194	    return pre.concat(sub).slice(0, limit);
+963195	  /* ---------- formatting / card ---------- */
+963196	  var esc = P.esc || function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+963197	  function fmtN(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+963198	  function fmtD(m) { return m < 1000 ? Math.round(m) + ' m' : (m < 10000 ? (m / 1000).toFixed(1) : Math.round(m / 1000)) + ' km'; }
+963199	  function compass(b) { return ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'][Math.round(b / 45) % 8]; }
+963200	  function site(i) {
+963201	    var d = DATA; if (!d || i == null || i < 0 || i >= d.n) return null;
+963202	    var net = DNO[d.dno[i]];
+963203	    return { i: i, id: d.ids[i], lat: d.lat[i], lon: d.lon[i], dno: net, network: DNO_NAME[net], transformers: d.tc[i], voltage: d.kvTab[d.kvi[i]] };
+963204	  function creditHTML() { return '<a class="p-ukpn-credit" href="' + SOURCE_URL + '" target="_blank" rel="noopener noreferrer">' + esc(CREDIT) + '</a>'; }
+963205	  function cardHTML(i) {
+963206	    var s = site(i); if (!s) return '';
+963207	    var row = function (k, v) { return '<div><dt>' + esc(k) + '</dt><dd>' + esc(v == null || v === '' ? 'Not supplied' : v) + '</dd></div>'; };
+963208	    return '<dl class="p-ukpn-dl">' +
+963209	      row('Network', 'UK Power Networks (' + s.dno + ') · ' + s.network) +
+963210	      row('Transformer count', s.transformers) +
+963211	      row('Voltage', s.voltage) +
+963212	      row('Location', s.lat.toFixed(6) + ', ' + s.lon.toFixed(6) + ' (latitude, longitude)') +
+963213	      '</dl>' +
+963214	      '<button type="button" class="p-ukpn-btn p-ukpn-txbtn" data-p-ukpn-site="' + esc(s.id) + '">Transformer records</button>' +
+963215	      '<div class="p-ukpn-tx" data-p-ukpn-for="' + esc(s.id) + '" aria-live="polite"></div>' +
+963216	      '<p class="p-ukpn-dim">Installed ratings are not available capacity.</p>' + creditHTML();
+963217	  function detailsHTML(rows) {
+963218	    if (!rows || !rows.length) return '<p class="p-ukpn-dim">Transformer details unavailable.</p>';
+963219	    var groups = new Map(), h = '';
+963220	    rows.forEach(function (r) { if (!groups.has(r[0])) groups.set(r[0], []); groups.get(r[0]).push(r); });
+963221	    var nv = function (v) { return esc(v == null ? 'Not supplied' : v); };
+963222	    groups.forEach(function (rs, id) {
+963223	      h += '<div class="p-ukpn-txrow"><b>' + esc(id) + '</b>';
+963224	      if (rs.length > 1) h += '<div>Source records: conflicting published values retained</div>';
+963225	      rs.forEach(function (r) {
+963226	        h += '<div>Primary winding (source value): ' + nv(r[1]) + '</div><div>Secondary winding (source value): ' + nv(r[2]) +
+963227	          '</div><div>ONAN rating (source value): ' + nv(r[3]) + '</div><div>Operating voltage (source value): ' + nv(r[4]) + '</div>';
+963228	      h += '</div>';
+963229	  function showCard(i) {
+963230	    var s = site(i); if (!s || !P.card) return;
+963231	    P.card({ title: s.id, html: cardHTML(i), lat: s.lat, lon: s.lon, cap: 'UKPN SECONDARY SUBSTATION' });
+963232	    var b = e.target && e.target.closest && e.target.closest('.p-ukpn-txbtn'); if (!b) return;
+963233	    var id = b.getAttribute('data-p-ukpn-site'), box = null;
+963234	    Array.prototype.forEach.call(D.querySelectorAll('.p-ukpn-tx'), function (el) { if (el.getAttribute('data-p-ukpn-for') === id) box = el; });
+963236	    box.textContent = 'Loading transformer records…';
+963237	    details(id).then(function (rows) { if (box.isConnected) box.innerHTML = detailsHTML(rows); });
+963238	  /* ---------- flight ---------- */
+963239	  var selected = -1;
+963240	  function jump(i) {
+963241	    var s = site(i); if (!s) return Promise.resolve(null);
+963242	    selected = i;
+963243	    if (P.emit) P.emit('ukpn:select', { id: s.id, lat: s.lat, lon: s.lon });
+963244	    if (P.hash) P.hash('ukpn', s.id);
+963245	    if (!P.flyTo) { showCard(i); return Promise.resolve(s); }
+963246	    var pr = P.flyTo(s.lat, s.lon, { alt: 140, dist: 260, label: s.id, source: 'ukpn', id: s.id });
+963247	    return Promise.resolve(pr).then(function () { if (selected === i) showCard(i); return s; }, function () { return null; });
+963248	  function camLL() { var c = P.camLL ? P.camLL() : null; return c && isFinite(c.lat) ? c : null; }
+963249	  function nextNearest() {
+963251	      var c = camLL(); if (!c) return null;
+963252	      var cur = selected >= 0 ? DATA.ids[selected] : null;
+963253	      var list = near(c.lat, c.lon, 2, 0, function (i) { return DATA.ids[i] !== cur; });
+963254	      return list.length ? jump(list[0].i) : null;
+963255	    }, function (e) { note(e.message); });
+963256	  function randomSite() { return load().then(function () { return jump(Math.floor(Math.random() * DATA.n)); }, function (e) { note(e.message); }); }
+963257	  /* ---------- drawing layer ---------- */
+963258	  var drawn = [], cache = { at: 0, lat: 0, lon: 0, r: 0, list: [] };
+963259	  function refreshNear(force, v) {
+963260	    var c = v ? v.cam : camLL(); if (!c || !DATA) return;
+963261	    var r = v ? Math.max(500, Math.min(v.radius || 4000, 25000)) : 4000, now = Date.now();
+963262	    if (!force && now - cache.at < 250 && hav(c.lat, c.lon, cache.lat, cache.lon) < 0.05 * r && Math.abs(r - cache.r) < 0.2 * r) return;
+963263	    cache = { at: now, lat: c.lat, lon: c.lon, r: r, list: near(c.lat, c.lon, 1500, r) };
+963264	  function overlaps(b, boxes) { for (var k = 0; k < boxes.length; k++) { var o = boxes[k]; if (b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]) return true; } return false; }
+963265	    id: 'ukpn', title: 'UKPN secondary substations', order: 50, visible: true,
+963266	    credit: 'UKPN secondary substations: ' + CREDIT,
+963267	      drawn = [];
+963268	      if (!DATA || !v || !v.cam) return;
+963269	      var agl = v.cam.agl != null ? v.cam.agl : v.cam.alt;
+963270	      if ((v.lod || 0) >= 2 || agl > 6000) {
+963271	        if ((v.lod || 0) >= 3 && (v.radius || 0) > 60000) { g.restore(); return; }
+963272	        var b = v.bbox || { s: v.cam.lat - 0.5, n: v.cam.lat + 0.5, w: v.cam.lon - 0.8, e: v.cam.lon + 0.8 };
+963273	        var cs = cells(b, 400), maxc = 1;
+963274	        cs.forEach(function (c) { if (c.c > maxc) maxc = c.c; });
+963275	        g.fillStyle = COLOR;
+963276	        cs.forEach(function (c) {
+963277	          var p = v.project(c.lat, c.lon, null); if (!p || p.x < -20 || p.y < -20 || p.x > v.w + 20 || p.y > v.h + 20) return;
+963278	          var sz = Math.max(3, Math.min(18, 0.5 * DATA.ix.dmin * c.st * (v.f || v.h) / p.d));   // ~half the cell's projected size
+963279	          g.globalAlpha = 0.35 + 0.6 * Math.sqrt(c.c / maxc);
+963280	          g.fillRect(p.x - sz / 2, p.y - sz / 2, sz, sz);
+963281	        g.restore(); return;
+963282	      refreshNear(false, v);
+963283	      var list = cache.list, boxes = [], labels = 0;
+963284	      g.lineWidth = 1.5;
+963285	      for (var k = 0; k < list.length; k++) {
+963286	        var i = list[k].i, p = v.project(DATA.lat[i], DATA.lon[i], null);
+963287	        if (!p || p.x < -10 || p.y < -10 || p.x > v.w + 10 || p.y > v.h + 10) continue;
+963288	        var r = Math.max(1.6, Math.min(8, 1400 / p.d));
+963289	        g.globalAlpha = p.d < 8000 ? 1 : 0.6;
+963290	        g.fillStyle = i === selected ? '#ffffff' : COLOR;
+963291	        if (r > 4) { g.strokeStyle = '#04271f'; g.stroke(); }
+963292	        drawn.push([p.x, p.y, i]);
+963293	      // FLOC labels on the 6 nearest within 700 m, de-overlapped.
+963294	      g.globalAlpha = 1; g.font = '600 11px ui-monospace, Menlo, monospace'; g.textBaseline = 'bottom';
+963295	      for (k = 0; k < list.length && labels < 6 && list[k].m <= 700; k++) {
+963296	        var j = list[k].i, q = v.project(DATA.lat[j], DATA.lon[j], null); if (!q || q.x < 0 || q.y < 16 || q.x > v.w || q.y > v.h) continue;
+963297	        var t = DATA.ids[j], tw = g.measureText(t).width, bx = [q.x - tw / 2 - 3, q.y - 22, q.x + tw / 2 + 3, q.y - 7];
+963298	        if (overlaps(bx, boxes)) continue;
+963299	        boxes.push(bx); labels++;
+963300	        g.fillStyle = 'rgba(0,20,16,.72)'; g.fillRect(bx[0], bx[1], bx[2] - bx[0], bx[3] - bx[1]);
+963301	        g.fillStyle = COLOR; g.textAlign = 'center'; g.fillText(t, q.x, q.y - 8);
+963302	      var best = null, bd = 22;
+963303	      for (var k = 0; k < drawn.length; k++) { var d = Math.hypot(drawn[k][0] - sx, drawn[k][1] - sy); if (d <= bd) { bd = d; best = drawn[k][2]; } }
+963304	      if (best == null) return null;
+963305	      var s = site(best); selected = best;
+963306	      if (P.emit) P.emit('ukpn:select', { id: s.id, lat: s.lat, lon: s.lon });
+963307	      return { title: s.id, html: cardHTML(best), lat: s.lat, lon: s.lon, id: s.id, cap: 'UKPN SECONDARY SUBSTATION' };
+963308	    onOrigin: function () { cache.at = 0; }
+963309	  /* ---------- panel: instant jump list ---------- */
+963310	  var ui = null, dnoSel = null;
+963311	  function el(tag, cls, text) { var e = D.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+963312	  function status(t) {
+963313	    if (ui) ui.status.textContent = t;
+963314	    if (P.hud && /unavailable|Offline|cannot/.test(t)) P.hud('status:ukpn', esc(t));
+963315	  function note(t) { if (P.note) P.note(t, 4000); status(t); }
+963316	    if (ui || !P.panel || !D) return ui;
+963317	    var body = P.panel('ukpn', '', { title: 'UKPN secondaries', icon: 'SS', open: false });
+963318	    if (!body) return null;
+963319	    var root = el('div', 'p-ukpn-panel');
+963320	    var st = el('p', 'p-ukpn-status', DATA ? fmtN(DATA.n) + ' sites' : 'Not loaded yet. 2 MB from UK Power Networks open data on first use.');
+963321	    st.setAttribute('role', 'status');
+963322	    var form = el('form', 'p-ukpn-form'); form.setAttribute('role', 'search');
+963323	    var lab = el('label', 'p-ukpn-sr', 'Search UKPN secondary site ID'); lab.htmlFor = 'p-ukpn-q';
+963324	    var inp = el('input', 'p-ukpn-q'); inp.id = 'p-ukpn-q'; inp.type = 'search'; inp.autocomplete = 'off'; inp.spellcheck = false;
+963325	    inp.placeholder = 'Site ID, e.g. LPN-S0000000'; inp.setAttribute('enterkeyhint', 'search');
+963326	    form.appendChild(lab); form.appendChild(inp);
+963327	    var chips = el('div', 'p-ukpn-chips'); chips.setAttribute('role', 'group'); chips.setAttribute('aria-label', 'Network filter');
+963328	    [['All', null], ['EPN', 0], ['LPN', 1], ['SPN', 2]].forEach(function (c) {
+963329	      var b = el('button', 'p-ukpn-btn p-ukpn-chip', c[0]); b.type = 'button'; b.setAttribute('aria-pressed', c[1] === dnoSel ? 'true' : 'false');
+963330	      if (c[1] != null) b.title = DNO_NAME[DNO[c[1]]];
+963332	        dnoSel = c[1];
+963333	        Array.prototype.forEach.call(chips.children, function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+963334	        load().then(renderList, function () {});
+963335	      chips.appendChild(b);
+963336	    var acts = el('div', 'p-ukpn-acts');
+963337	    var bNext = el('button', 'p-ukpn-btn', 'Next nearest'); bNext.type = 'button'; bNext.addEventListener('click', nextNearest);
+963338	    var bRand = el('button', 'p-ukpn-btn', 'Random site'); bRand.type = 'button'; bRand.addEventListener('click', randomSite);
+963339	    var bShow = el('button', 'p-ukpn-btn', 'On map'); bShow.type = 'button'; bShow.setAttribute('aria-pressed', 'true');
+963340	    bShow.addEventListener('click', function () {
+963341	      var on = bShow.getAttribute('aria-pressed') !== 'true';
+963342	      bShow.setAttribute('aria-pressed', on ? 'true' : 'false');
+963343	      if (P.setLayerVisible) P.setLayerVisible('ukpn', on); else layer.visible = on;
+963344	      if (on) load().catch(function () {});
+963345	    acts.appendChild(bNext); acts.appendChild(bRand); acts.appendChild(bShow);
+963346	    var head = el('p', 'p-ukpn-head', 'Nearest to you');
+963347	    var count = el('p', 'p-ukpn-sr'); count.setAttribute('aria-live', 'polite');
+963348	    var list = el('ol', 'p-ukpn-list');
+963349	    var foot = el('p', 'p-ukpn-dim');
+963350	    foot.innerHTML = 'Secondary site transformer register; 1,751 sites have no published location and cannot be flown to. Installed ratings are not available capacity. ' + creditHTML();
+963351	    [st, form, chips, acts, head, count, list, foot].forEach(function (x) { root.appendChild(x); });
+963352	    body.appendChild(root);
+963353	    var t = null;
+963354	    inp.addEventListener('input', function () { clearTimeout(t); t = setTimeout(function () { load().then(renderList, function () {}); }, 60); });
+963355	    form.addEventListener('submit', function (e) { e.preventDefault(); load().then(function () { var r = search(inp.value, dnoSel, 1); if (r.length) jump(r[0]); else renderList(); }, function () {}); });
+963356	    inp.addEventListener('keydown', function (e) { e.stopPropagation(); });
+963357	    ui = { body: body, status: st, input: inp, list: list, head: head, count: count };
+963358	    return ui;
+963360	    if (!ui || !DATA) return;
+963361	    var q = ui.input.value.trim(), c = camLL(), items;
+963363	      items = search(q, dnoSel, 40).map(function (i) { return { i: i, m: c ? hav(c.lat, c.lon, DATA.lat[i], DATA.lon[i]) : null }; });
+963364	      ui.head.textContent = items.length ? 'Matching site IDs' : 'No site ID matches "' + q + '"';
+963365	      items = c ? near(c.lat, c.lon, 20, 0, dnoSel == null ? null : function (i) { return DATA.dno[i] === dnoSel; }) : [];
+963366	      ui.head.textContent = c ? 'Nearest to you' : 'Search by site ID';
+963367	    ui.count.textContent = items.length + ' results';
+963368	    ui.list.textContent = '';
+963369	    items.forEach(function (it) {
+963370	      var s = site(it.i), li = el('li'), b = el('button', 'p-ukpn-item'); b.type = 'button';
+963371	      b.appendChild(el('span', 'p-ukpn-id', s.id));
+963372	      var sub = s.dno + ' · ' + s.transformers + ' transformer' + (s.transformers === 1 ? '' : 's');
+963373	      if (it.m != null && c) sub += ' · ' + fmtD(it.m) + ' ' + compass(brg(c.lat, c.lon, s.lat, s.lon));
+963374	      b.appendChild(el('span', 'p-ukpn-sub', sub));
+963375	      b.setAttribute('aria-label', 'Fly to ' + s.id + ', ' + sub);
+963376	      b.addEventListener('click', function () { jump(it.i); if (P.closePanel && W.innerWidth < 900) P.closePanel(); });
+963377	      li.appendChild(b); ui.list.appendChild(li);
+963378	  function openPanel() { buildPanel(); if (P.openPanel) P.openPanel('ukpn'); load().then(renderList, function () {}); }
+963379	  /* ---------- HUD, keys, triggers, events ---------- */
+963380	  var hudAt = 0, triggerAt = 0;
+963382	    if (!DATA) {
+963383	      if (now - triggerAt < 1000 || loading || P.offline) return;
+963384	      triggerAt = now;
+963385	      var c0 = camLL();
+963386	      if (c0 && layer.visible !== false && (c0.agl == null || c0.agl < 5000) && c0.lat > COVER.s && c0.lat < COVER.n && c0.lon > COVER.w && c0.lon < COVER.e) load().catch(function () {});
+963387	    if (now - hudAt < 500) return; hudAt = now;
+963388	    var c = camLL(); if (!c || !P.hud) return;
+963389	    var nn = near(c.lat, c.lon, 1, 50000);
+963390	    P.hud('status:ukpn', nn.length ? 'Nearest UKPN secondary <b>' + esc(DATA.ids[nn[0].i]) + '</b> ' + fmtD(nn[0].m) : '');
+963391	  if (D && D.addEventListener) D.addEventListener('keydown', function (e) {
+963393	    if (e.ctrlKey || e.metaKey || e.altKey || tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
+963394	    var k = (e.key || '').toLowerCase();
+963395	    if (k === 'u') { openPanel(); e.preventDefault(); } else if (k === 'j') { nextNearest(); e.preventDefault(); }
+963396	  if (P.on) {
+963397	    // Other modules (vicinity, nav) ask for nearest secondaries without touching our internals.
+963398	    P.on('ukpn:query', function (q) {
+963399	      if (!q || typeof q.reply !== 'function') return;
+963400	      // query contract v2: radius in metres as q.radiusM (q.maxM accepted); failures reply with meta.state 'error'
+963401	      if (P.offline) { q.reply([], { loaded: false, state: 'error', error: 'offline' }); return; }
+963402	      var n = Math.min(200, q.n || 10), rM = +q.radiusM || +q.maxM || 0;
+963403	      load().then(function () {
+963404	        var got = near(+q.lat, +q.lon, n, rM);
+963405	        q.reply(got.map(function (r) { var s = site(r.i); s.m = r.m; delete s.i; return s; }), { loaded: true, state: 'ok', capped: got.length >= n, radiusM: rM });
+963406	      }, function (err) { q.reply([], { loaded: false, state: 'error', error: String(err && err.message || err) }); });
+963407	    P.on('arrive', function () { refreshNear(true); if (ui && ui.input && !ui.input.value) renderList(); });
+963408	    P.on('panel', function (p) { if (p && p.name === 'ukpn' && p.open) load().then(renderList, function () {}); });
+963409	    P.on('origin', function () { cache.at = 0; });
+963410	    if (P.addLayer) P.addLayer(layer);
+963411	    if (P.hud) {
+963412	      var hb = P.hud('right:ukpn', '<button type="button" class="pbtn p-ukpn-hudbtn" aria-label="UKPN secondary substations jump list (U)">SS</button>');
+963413	      var btn = hb && hb.querySelector && hb.querySelector('button');
+963414	      if (btn) btn.addEventListener('click', openPanel);
+963415	    if (P.onFrame) P.onFrame(tick);
+963416	    var want = P.hash ? P.hash('ukpn') : null;
+963417	    if (want) {
+963418	      if (P.offline) { note('Offline mode: UKPN secondary substations are not loaded'); return; }
+963419	        var i = byId(want);
+963420	        if (i < 0) note('No UKPN secondary site with a published location has the ID ' + want); else jump(i);
+963421	      }, function (e) { note(e.message); });
+963422	  P.ukpn = { version: '1', load: load, loaded: function () { return !!DATA; }, count: function () { return DATA ? DATA.n : 0; },
+963423	    near: near, cells: cells, search: search, site: site, find: byId,
+963424	    jump: jump, details: details, cardHTML: cardHTML, detailsHTML: detailsHTML, open: openPanel, layer: layer,
+963425	    kernel: kernel, _adopt: adopt, source: { archive: ARCHIVE, sha256: SHA, url: SOURCE_URL, credit: CREDIT } };
+963426	/* Pilot vicinity (W07, RADIAL-38): deploy the Ventus Grid Engine at any point and list the nearest real assets
+963427	   with straight-line distances and bearings, drawn in the flight view as a radius ring and links.
+963428	   Screening only, in GridAtlas's words: "Vicinity only. Not connection, route or capacity assessment."
+963429	   Reused from Ventusltd/ventus-grid-engine@ad566356a44e006682e956483d569f31ddbb9630 (Apache-2.0); bodies transliterated
+963430	   to ES5 (const -> var, ** -> Math.pow), otherwise unchanged, except nearest() which is ADAPTED (below):
+963431	   - engine/v9-geodesy.js     distanceKm (R_ATLAS 6378.137 km, atan2 form), destinationPoint, initialBearingDeg
+963432	   - engine/geo-shapes.js     destinationCirclePoints, circleVertexCount
+963433	   - engine/v9-nearest-search.js  index().nearest, ADAPTED: input {lat, lon, kv[]}, maxKm and bearing added, and
+963434	     points with no declared voltage are KEPT when minimumKv is 0 (the engine always skips them), so unlabelled
+963435	     substations still appear. OSM voltage tags are read with the engine's voltagesKv (PILOT.estate).
+963436	   From Ventusltd/gridatlas@f944f8dcbc09cd09c0895f0126682ec241cd576f (Apache-2.0): atlas/modules/202611180026-grid-vicinity.js radius rule (whole km 1-50, default 10)
+963437	   and voltage-band colours; atlas/modules/202612012118-secondary-vicinity-engine.js screening wording, 30 nearest,
+963438	   REPD sites within 40 km.
+963439	   Assets come from the layer modules through events (grid:query W05, ukpn:query W04, repd:query W06). If the grid
+963440	   module does not answer, 33 kV+ substations are streamed once, on first deploy, from GridAtlas's published atlas-v9
+963441	   release (OpenStreetMap, ODbL). Nothing is copied into cosmic and no location is invented. */
+963442	  // ---- distance maths: the ONE shared geodesy, PILOT.estate.geo (pilot-estate.js, grid-distance-maths@8e91b07 vendored
+963443	  // verbatim; same atan2 haversine and R_ATLAS 6378.137 km as engine/v9-geodesy.js). Lon-first, as the estate.
+963444	  var ESTATE = (W && W.PILOT && W.PILOT.estate) || (typeof require === 'function' ? require('./pilot-estate.js') : null);
+963445	  var EARTH_RADIUS_KM = ESTATE.geo.R_ATLAS;
+963446	  var DEG = Math.PI / 180;
+963447	  var distanceKm = ESTATE.geo.distanceKm, destinationPoint = ESTATE.geo.destinationPoint, initialBearingDeg = ESTATE.geo.initialBearingDeg;
+963448	  // ---- ventus-grid-engine engine/geo-shapes.js (verbatim bodies)
+963449	  function destinationCirclePoints(lon, lat, radiusKm, n, earthRadiusKm) {
+963450	    var R = earthRadiusKm === undefined ? EARTH_RADIUS_KM : earthRadiusKm, D = Math.PI / 180;
+963451	    var ad = radiusKm / R;
+963452	    var lat1 = lat * D;
+963453	    return Array.from({ length: n }, function (_, i) {
+963454	      var b = (i / n) * 2 * Math.PI;
+963455	      var lat2 = Math.asin(Math.sin(lat1) * Math.cos(ad) + Math.cos(lat1) * Math.sin(ad) * Math.cos(b));
+963456	      var lon2 = lon * D + Math.atan2(Math.sin(b) * Math.sin(ad) * Math.cos(lat1), Math.cos(ad) - Math.sin(lat1) * Math.sin(lat2));
+963457	      return [lon2 / D, lat2 / D];
+963458	  function circleVertexCount(radiusKm) { return radiusKm > 5000 ? 128 : radiusKm > 500 ? 96 : 64; }
+963459	  // ---- ventus-grid-engine engine/v9-nearest-search.js nearest(), on {lat, lon, kv[]} points; maxKm added
+963460	  function nearest(points, lat, lon, options) {
+963461	    var minimumKv = (options && options.minimumKv) || 0;
+963462	    var limit = (options && options.limit) || 1;
+963463	    var maxKm = options && options.maxKm > 0 ? options.maxKm : Infinity;
+963464	    var found = [];
+963465	    for (var i = 0; i < (points || []).length; i++) {
+963466	      var p = points[i];
+963467	      if (minimumKv) { var v = p.kv || []; if (!v.length || Math.max.apply(null, v) < minimumKv) continue; }
+963468	      var km = distanceKm(lon, lat, p.lon, p.lat);
+963469	      if (km <= maxKm) found.push({ point: p, km: km, i: i });
+963470	    found.sort(function (a, b) { return a.km - b.km || a.i - b.i; });
+963471	    found.forEach(function (f) { f.brg = initialBearingDeg(lon, lat, f.point.lon, f.point.lat); delete f.i; });
+963473	  // ---- gridatlas 202611180026-grid-vicinity.js radiusKm() (same rule and messages)
+963474	  function radiusKm(value) {
+963475	    if (typeof value !== 'number' && typeof value !== 'string') throw new Error('Choose a whole-kilometre radius from 1 to 50 km.');
+963476	    if (typeof value === 'string' && !value.trim()) throw new Error('Choose a radius from 1 to 50 km.');
+963477	    var n = Number(value);
+963478	    if (!Number.isInteger(n) || n < 1 || n > 50) throw new Error('Choose a whole-kilometre radius from 1 to 50 km.');
+963480	  // voltage bands exactly as Ventusltd/gridatlas@f944f8dcbc09cd09c0895f0126682ec241cd576f tools/vicinity/src/model.mjs VOLTAGE_BANDS
+963481	  // (Apache-2.0): a band only on an exact voltage match; any other stated voltage (220 kV, 25 kV...) is grey 'other'.
+963482	  var BANDS = [[400, '#ff5555'], [275, '#ff8a3d'], [132, '#ffd84d'], [66, '#8be28b'], [33, '#48d8df'], [11, '#b8b8ed']];
+963483	  function bandColour(kv) { if (!kv) return '#8b9ca0'; for (var i = 0; i < BANDS.length; i++) if (kv === BANDS[i][0]) return BANDS[i][1]; return '#e6e6e6'; }
+963484	  var KIND_COLOUR = { ukpn: '#b8b8ed', repd: '#39d98a' };
+963485	  var COMPASS = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'];
+963486	  function compass(deg) { return COMPASS[Math.round(((deg % 360) + 360) % 360 / 45) % 8]; }
+963487	  function fmtKm(km) { return km < 1 ? Math.round(km * 1000) + ' m' : km < 10 ? km.toFixed(2) + ' km' : km.toFixed(1) + ' km'; }
+963488	  function fmtDistBrg(km, deg) { return km < 0.005 ? 'here' : fmtKm(km) + ' ' + compass(deg); }
+963489	  function fmtBearing(deg) { return Math.round(((deg % 360) + 360) % 360) + '° ' + compass(deg); }
+963490	  function validPoint(lat, lon) {
+963491	    return typeof lat === 'number' && typeof lon === 'number' && isFinite(lat) && isFinite(lon)
+963492	      && Math.abs(lat) <= 90 && Math.abs(lon) <= 180 && !(Math.abs(lat) < 1e-9 && Math.abs(lon) < 1e-9);
+963493	  function parseLatLon(text) {
+963494	    var m = String(text || '').trim().match(/^([+-]?\d+(?:\.\d+)?)\s*[,\s]\s*([+-]?\d+(?:\.\d+)?)$/);
+963495	    var lat = +m[1], lon = +m[2];
+963496	    return validPoint(lat, lon) ? [lat, lon] : null;
+963497	  // The engine's own voltagesKv (via PILOT.estate, pilot-estate.js).
+963498	  var voltagesKv = ESTATE.voltagesKv;
+963499	  var UNNAMED = 'Substation (unnamed in OSM)';
+963500	  function parseSubs(gj) {
+963501	    ((gj && gj.features) || []).forEach(function (f, i) {
+963502	      var g = f && f.geometry, c = g && g.type === 'Point' && g.coordinates, p = (f && f.properties) || {};
+963503	      if (!c || !validPoint(+c[1], +c[0])) return;
+963504	      out.push({ name: p.name ? String(p.name) : UNNAMED, kv: voltagesKv({ voltage: p.voltage }), lat: +c[1], lon: +c[0], id: f.id || 'grid_substations:' + i, operator: p.operator || '' });
+963505	  // normalise a reply item from any module into {kind, name, kv[], lat, lon, id, sub, credit}
+963506	  var KIND_NAME = { grid: 'Substation', ukpn: 'UKPN secondary', repd: 'REPD site' };
+963507	  function normItem(kind, it) {
+963508	    if (!it || typeof it !== 'object') return null;
+963509	    var lat = +(it.lat != null ? it.lat : it.latitude), lon = +(it.lon != null ? it.lon : it.lng != null ? it.lng : it.longitude);
+963510	    if (!validPoint(lat, lon)) return null;
+963511	    var name = it.name || it.title || it.floc || it.ref || it.id || KIND_NAME[kind];
+963512	    // module replies: kv / voltages_kv are kilovolts; a bare OSM voltage tag is volts (engine voltagesKv)
+963513	    var kvx = it.kv != null ? it.kv : it.voltages_kv;
+963514	    var kv = kvx != null ? voltagesKv({ kv: kvx }) : voltagesKv({ voltage: it.voltage });
+963515	    var sub = [];
+963516	    if (it.tech) sub.push(String(it.tech));
+963517	    if (+it.mw > 0) sub.push((+it.mw).toLocaleString('en-GB') + ' MW');
+963518	    if (it.status) sub.push(String(it.status));
+963519	    if (it.operator) sub.push(String(it.operator));
+963520	    return { kind: kind, name: String(name).slice(0, 160), kv: kv, lat: lat, lon: lon, id: it.id != null ? String(it.id) : it.ref != null ? String(it.ref) : '', sub: sub.join(' · ').slice(0, 200), credit: it.credit || '' };
+963521	  // merge items of one kind: drop duplicates within 10 m of each other with the same name
+963522	  function dedupe(items) {
+963523	    items.forEach(function (a) {
+963524	      for (var i = 0; i < out.length; i++) { var b = out[i]; if (b.name === a.name && distanceKm(a.lon, a.lat, b.lon, b.lat) < 0.01) return; }
+963525	      out.push(a);
+963526	  var LIMIT = 30, REPD_MAX_KM = 40, WAIT_MS = 1500;
+963527	  // the result model for one kind: up to 30 nearest within the radius (REPD capped at 40 km as GridAtlas)
+963528	  // capped: the source returned a full page (LIMIT) so more may exist; count is then "at least", never a total.
+963529	  function model(kind, items, lat, lon, rKm, capped) {
+963530	    var maxKm = kind === 'repd' ? Math.min(rKm, REPD_MAX_KM) : rKm;
+963531	    var all = nearest(dedupe(items), lat, lon, { limit: Infinity, maxKm: maxKm });
+963532	    return { kind: kind, count: Math.min(all.length, LIMIT), capped: !!capped || all.length > LIMIT, maxKm: maxKm, rows: all.slice(0, LIMIT) };
+963533	  // Query contract (v2, CONTRACT.md section 12): every <kind>:query carries radiusM in metres; reply(list, meta) where
+963534	  // meta.state is 'ok' | 'notloaded' | 'error' (meta.error text). A bare string meta is read as an error.
+963535	  function replyState(answered, list, meta) {
+963536	    if (!answered) return meta && meta.timeout ? 'timeout' : 'absent';
+963537	    if (typeof meta === 'string') return 'error';
+963538	    meta = meta || {};
+963539	    if (meta.state === 'error' || meta.error) return 'error';
+963540	    if (meta.loaded === false || meta.state === 'notloaded') return 'notloaded';
+963541	    return 'ok';
+963542	  var core = {
+963543	    EARTH_RADIUS_KM: EARTH_RADIUS_KM, distanceKm: distanceKm, destinationPoint: destinationPoint, initialBearingDeg: initialBearingDeg,
+963544	    destinationCirclePoints: destinationCirclePoints, circleVertexCount: circleVertexCount, nearest: nearest, radiusKm: radiusKm,
+963545	    compass: compass, fmtKm: fmtKm, fmtDistBrg: fmtDistBrg, fmtBearing: fmtBearing, validPoint: validPoint, parseLatLon: parseLatLon, voltagesKv: voltagesKv,
+963546	    parseSubs: parseSubs, normItem: normItem, dedupe: dedupe, model: model, replyState: replyState, bandColour: bandColour, LIMIT: LIMIT, WAIT_MS: WAIT_MS
+963547	  if (typeof module !== 'undefined' && module.exports) module.exports = core;
+963548	  P.module('vicinity', { version: '1', owner: 'W07' });
+963549	  var esc = P.esc || function (s) { return String(s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); };
+963550	  var TEST = /[?&]victest=1/.test(location.search);
+963551	  // ---- data source for the fallback (photon rule: streamed, lazy, once)
+963552	  var GA = P.data && P.data.GA || 'https://ventusltd.github.io/gridatlas/';
+963553	  (function () {   // ?ga= override for local tests: same origin or localhost only
+963554	    var m = location.search.match(/[?&]ga=([^&]+)/); if (!m) return;
+963555	    try { var u = new URL(decodeURIComponent(m[1]), location.href);
+963556	      if (u.origin === location.origin || /^(localhost|127\.0\.0\.1)$/.test(u.hostname)) GA = u.href.replace(/\/?$/, '/'); } catch (e) {}
+963557	  var SUBS_URL = GA + 'atlas/releases/202608300453-atlas-v9/data/grid_substations.geojson';
+963558	  var SUBS_CREDIT = 'Substations: Data © OpenStreetMap contributors (ODbL), via GridAtlas atlas-v9';
+963559	  // Screening limits shown beside every result (review finding 3): the canonical STRAIGHT_LINE_CAVEAT from
+963560	  // grid-distance-maths (via PILOT.geo) plus the earth-model note.
+963561	  var CAPTION = 'Vicinity only. Not connection, route or capacity assessment. '
+963562	    + (P.geo ? P.geo.caveatText(['distance', 'substation', 'coverage']) + ' ' + P.geo.EARTH_NOTE : 'Straight-line distances.');
+963563	  var subsP = null;
+963564	    if (P.offline) return Promise.reject(new Error('offline'));
+963565	    if (!subsP) subsP = P.data.fetchJSON(SUBS_URL).then(function (gj) { var s = parseSubs(gj); if (!s.length) throw new Error('no substations in file'); return s; })
+963566	      .catch(function (e) { subsP = null; throw e; });
+963567	    return subsP;
+963568	  // ---- query broker: ask each registered layer module, wait up to 1.5 s for the ones that exist
+963569	  var KINDS = ['grid', 'ukpn', 'repd'];
+963570	  function hasModule(name) { try { return (P.modules() || []).some(function (m) { return m.name === name; }); } catch (e) { return false; } }
+963571	  function ask(kind, lat, lon, rKm) {
+963573	      var done = false, timer = null;
+963574	      function finish(list, meta) {
+963575	        if (done) return; done = true; if (timer) clearTimeout(timer);
+963576	        var answered = !!list, st = replyState(answered, list, meta);
+963577	        resolve({ answered: answered, state: st, list: list || [], error: typeof meta === 'string' ? meta : (meta && meta.error) || '' });
+963578	      if (!hasModule(kind)) return finish(null);
+963579	      timer = setTimeout(function () { finish(null, { timeout: true }); }, WAIT_MS);
+963580	      var rM = rKm * 1000;
+963581	      try { P.emit(kind + ':query', { lat: lat, lon: lon, n: LIMIT, radiusM: rM, maxM: rM, minKv: 0, reply: function (list, meta) { finish(Array.isArray(list) ? list : [], meta); } }); }
+963582	      catch (e) { finish([], { state: 'error', error: String(e && e.message || e) }); }
+963583	  // Each kind is asked and finished on its own; onPartial(out) fires as each arrives, so the nearest substations show
+963584	  // as soon as they are known and never wait for optional UKPN / REPD enrichment (CVAA grid-first critical path).
+963585	  function gather(lat, lon, rKm, onPartial) {
+963587	    function done(k, v) { out[k] = v; if (onPartial) onPartial(out, k); }
+963588	    return Promise.all(KINDS.map(function (k) {
+963589	      return ask(k, lat, lon, rKm).then(function (a) {
+963590	        var answeredWithData = a.state === 'ok' && a.list.length;
+963591	        if (k === 'grid' && !answeredWithData) {   // fallback: stream the substations once
+963592	          return loadSubs().then(function (subs) {
+963593	            done('grid', { status: 'ok', via: 'fallback', model: model('grid', subs.map(function (s) { return { kind: 'grid', name: s.name, kv: s.kv, lat: s.lat, lon: s.lon, id: s.id, sub: s.operator, credit: SUBS_CREDIT }; }), lat, lon, rKm) });
+963594	            if (P.credit) P.credit('vicinity-subs', SUBS_CREDIT);
+963595	          }, function (e) { done('grid', { status: P.offline ? 'offline' : 'failed', error: String(e && e.message || e) }); });
+963596	        if (a.state !== 'ok') { done(k, { status: a.state, error: a.error }); return null; }
+963597	        var items = a.list.map(function (it) { return normItem(k, it); }).filter(Boolean);
+963598	        done(k, { status: 'ok', via: 'module', model: model(k, items, lat, lon, rKm, a.list.length >= LIMIT) });
+963600	    })).then(function () { return out; });
+963601	  var S = { origin: null, rKm: 10, result: null, lastTap: null, follow: false, busy: 0, deploys: 0, tab: 'grid', serial: 0, errors: [] };
+963602	  var ring = [], links = [], drawn = { ring: 0, links: 0, labels: 0 };
+963603	  function setRing() {
+963604	    ring = S.origin ? destinationCirclePoints(S.origin.lon, S.origin.lat, S.rKm, circleVertexCount(S.rKm)).map(function (p) { return [p[1], p[0]]; }) : [];
+963605	  function allRows() {
+963606	    var r = [];
+963607	    if (!S.result) return r;
+963608	    KINDS.forEach(function (k) { var x = S.result[k]; if (x && x.model) r = r.concat(x.model.rows); });
+963609	    return r.sort(function (a, b) { return a.km - b.km; });
+963610	  function deploy(lat, lon, opts) {
+963612	    if (!validPoint(lat, lon)) return Promise.reject(new Error('A valid located point is required; no coordinates were inferred.'));
+963613	    var r = radiusKm(opts.radiusKm != null ? opts.radiusKm : S.rKm);
+963614	    var my = ++S.serial;
+963615	    S.origin = { lat: lat, lon: lon, label: String(opts.label || ''), source: String(opts.source || 'point') };
+963616	    S.rKm = r; S.deploys++; S.busy++;
+963617	    setRing(); links = [];
+963618	    if (P.hash && !opts.noHash) P.hash('vic', lat.toFixed(5) + ',' + lon.toFixed(5) + ',' + r);
+963619	    P.emit('vicinity:deploy', { lat: lat, lon: lon, radiusKm: r, source: S.origin.source });
+963620	    renderStatus('Deploying the engine at ' + lat.toFixed(5) + ', ' + lon.toFixed(5) + ' (' + r + ' km)…');
+963621	    return gather(lat, lon, r, function (partial) {   // show each kind as it lands; a stale deploy's replies are dropped
+963622	      if (my !== S.serial) return;
+963623	      S.result = partial; links = allRows().slice(0, 10); renderResults(); renderHud();
+963624	    }).then(function (res) {
+963625	      S.busy--;
+963626	      if (my !== S.serial) return S.result;   // a newer deploy superseded this one
+963627	      S.result = res; S.ms = Date.now() - t0;
+963628	      links = allRows().slice(0, 10);
+963629	      renderResults(); renderHud();
+963630	      if (TEST && W.console) console.log('[victest]', JSON.stringify({ ms: S.ms, counts: KINDS.map(function (k) { var x = res[k]; return k + ':' + (x.model ? x.model.count : x.status); }) }));
+963631	      return res;
+963632	    }, function (e) { S.busy--; S.errors.push(String(e && e.message || e)); renderStatus('Engine failed: ' + (e && e.message || e)); throw e; });
+963633	  function undeploy() {
+963634	    S.origin = null; S.result = null; S.serial++; ring = []; links = [];
+963635	    if (P.hash) P.hash('vic', null);
+963636	    P.emit('vicinity:clear', {});
+963637	    renderResults(); renderHud();
+963638	  var TABS = [['grid', 'Substations'], ['ukpn', 'UKPN secondary'], ['repd', 'REPD']];
+963639	    return '<div class="p-vicinity">'
+963640	      + '<p class="p-vicinity-lede">Deploy the Ventus Grid Engine at any point to list the nearest real assets with straight-line distances.</p>'
+963641	      + '<div class="p-vicinity-actions">'
+963642	      + '<button type="button" class="p-vicinity-btn" data-vic="here">Deploy here</button>'
+963643	      + '<button type="button" class="p-vicinity-btn" data-vic="tap" disabled title="Tap the ground first">Deploy at tapped point</button>'
+963644	      + '<button type="button" class="p-vicinity-btn" data-vic="clear" disabled>Clear</button></div>'
+963645	      + '<form class="p-vicinity-form" data-vic="form"><label for="p-vicinity-ll">Lat, lon</label>'
+963646	      + '<input id="p-vicinity-ll" class="p-vicinity-input" inputmode="decimal" autocomplete="off" placeholder="52.0, -0.9" spellcheck="false">'
+963647	      + '<button type="submit" class="p-vicinity-btn">Deploy</button></form>'
+963648	      + '<label class="p-vicinity-range" for="p-vicinity-r">Radius <output id="p-vicinity-rv">' + S.rKm + ' km</output></label>'
+963649	      + '<input id="p-vicinity-r" class="p-vicinity-slider" type="range" min="1" max="50" step="1" value="' + S.rKm + '">'
+963650	      + '<label class="p-vicinity-check"><input type="checkbox" id="p-vicinity-follow"> Follow camera while flying</label>'
+963651	      + '<p class="p-vicinity-status" role="status" aria-live="polite"></p>'
+963652	      + '<div class="p-vicinity-tabs" role="tablist">' + TABS.map(function (t) { return '<button type="button" role="tab" class="p-vicinity-tab" data-tab="' + t[0] + '" aria-selected="' + (t[0] === S.tab) + '">' + t[1] + ' <span></span></button>'; }).join('') + '</div>'
+963653	      + '<p class="p-vicinity-count" aria-live="polite"></p><ol class="p-vicinity-list"></ol>'
+963654	      + '<p class="p-vicinity-cap">' + esc(CAPTION) + '</p></div>';
+963655	  function q(sel) { return body && body.querySelector(sel); }
+963656	  function renderStatus(text) { var e = q('.p-vicinity-status'); if (e) e.textContent = text || ''; }
+963657	  function emptyText(k, x) {
+963658	    if (!S.origin) return 'Deploy the engine to list assets.';
+963659	    if (!x) return 'Working…';
+963660	    if (x.status === 'absent') return k === 'grid' ? 'Substation data unavailable.' : 'No ' + (k === 'ukpn' ? 'UKPN' : 'REPD') + ' data module loaded.';
+963661	    if (x.status === 'notloaded') return 'Turn on the ' + (k === 'ukpn' ? 'UKPN secondary substations' : 'REPD') + ' layer to include these.';
+963662	    if (x.status === 'offline') return 'Vicinity needs the network for asset data.';
+963663	    if (x.status === 'timeout') return (KIND_NAME[k] || k) + ' did not answer within ' + (WAIT_MS / 1000) + ' s, so nothing is listed. This is not the same as none nearby. Deploy again to retry.';
+963664	    if (x.status === 'error') return 'Could not load ' + (KIND_NAME[k] || k) + ' data' + (x.error ? ' (' + x.error + ')' : '') + '. This is not the same as none nearby.';
+963665	    if (x.status === 'failed') return 'Could not load substation data (offline?).';
+963666	    return 'None within ' + x.model.maxKm + ' km (data loaded).';
+963667	  function rowHtml(r, idx) {
+963668	    var a = r.point, kv = a.kv && a.kv.length ? ' · ' + a.kv.join('/') + ' kV' : '';
+963669	    var navOk = !!(P.nav && typeof P.nav.button === 'function') || hasModule('nav');
+963670	    return '<li><button type="button" class="p-vicinity-row" data-row="' + idx + '"><span class="p-vicinity-dot" style="background:' + linkColour(a) + '"></span>'
+963671	      + '<b>' + esc(a.name) + '</b><span class="p-vicinity-meta">' + esc(KIND_NAME[a.kind] + kv + (a.sub ? ' · ' + a.sub : '')) + '</span>'
+963672	      + '<span class="p-vicinity-km">' + esc(fmtDistBrg(r.km, r.brg)) + '</span></button>'
+963673	      + (navOk ? '<button type="button" class="p-vicinity-btn p-vicinity-route" data-route="' + idx + '" aria-label="Route to ' + esc(a.name) + '">Route</button>' : '') + '</li>';
+963674	  function renderResults() {
+963675	    var res = S.result;
+963676	    TABS.forEach(function (t) {
+963677	      var b = q('[data-tab="' + t[0] + '"]'); if (!b) return;
+963678	      var x = res && res[t[0]];
+963679	      b.querySelector('span').textContent = x && x.model ? '(' + x.model.count + (x.model.capped ? '+' : '') + ')' : x && x.status !== 'ok' && S.origin ? '(!)' : '';
+963680	      b.setAttribute('aria-selected', String(t[0] === S.tab));
+963681	    var x = res && res[S.tab], ol = q('.p-vicinity-list');
+963682	    var rows = x && x.model ? x.model.rows : [];
+963683	    var cnt = q('.p-vicinity-count');
+963684	    if (cnt) cnt.textContent = x && x.model && rows.length ? 'Nearest ' + rows.length + ' within ' + x.model.maxKm + ' km' + (x.model.capped ? ' (capped at ' + LIMIT + '; more may exist, not a total)' : '') : '';
+963685	    ol.innerHTML = rows.length ? rows.map(rowHtml).join('') : '<li class="p-vicinity-empty">' + esc(emptyText(S.tab, x)) + '</li>';
+963686	    q('[data-vic="clear"]').disabled = !S.origin;
+963687	    if (!S.origin) renderStatus('');
+963688	    else if (res) {
+963689	      var g = res.grid, failed = g && g.status === 'failed';
+963690	      renderStatus((S.origin.label ? S.origin.label + ' · ' : '') + S.origin.lat.toFixed(5) + ', ' + S.origin.lon.toFixed(5) + ' · ' + S.rKm + ' km');
+963691	      if (failed) { var st = q('.p-vicinity-status'); st.insertAdjacentHTML('beforeend', ' <button type="button" class="p-vicinity-btn" data-vic="retry">Retry</button>'); }
+963692	  function currentRows() { var x = S.result && S.result[S.tab]; return x && x.model ? x.model.rows : []; }
+963693	  function flyRow(r) {
+963694	    var a = r.point;
+963695	    return P.flyTo(a.lat, a.lon, { label: a.name, source: 'vicinity', id: a.id }).catch(function () {});
+963696	  function routeRow(r) {
+963697	    var a = r.point, dest = { lat: a.lat, lon: a.lon, name: a.name, source: 'vicinity:' + a.kind, id: a.id };
+963698	    if (P.nav && typeof P.nav.button === 'function') { try { var b = P.nav.button(dest); if (b && b.click) { b.click(); return; } } catch (e) {} }
+963699	    P.emit('nav:route', dest);
+963700	  function wirePanel() {
+963701	    body.addEventListener('click', function (ev) {
+963702	      var t = ev.target.closest('button'); if (!t || !body.contains(t)) return;
+963703	      var act = t.getAttribute('data-vic');
+963704	      if (act === 'here') { var c = P.camLL(); deploy(c.lat, c.lon, { source: 'camera', label: 'Camera' }).catch(note); }
+963705	      else if (act === 'tap' && S.lastTap) deploy(S.lastTap.lat, S.lastTap.lon, { source: 'tap', label: 'Tapped point' }).catch(note);
+963706	      else if (act === 'clear') undeploy();
+963707	      else if (act === 'retry' && S.origin) deploy(S.origin.lat, S.origin.lon, { source: S.origin.source, label: S.origin.label }).catch(note);
+963708	      else if (t.hasAttribute('data-tab')) { S.tab = t.getAttribute('data-tab'); renderResults(); }
+963709	      else if (t.hasAttribute('data-row')) { var r = currentRows()[+t.getAttribute('data-row')]; if (r) flyRow(r); }
+963710	      else if (t.hasAttribute('data-route')) { var r2 = currentRows()[+t.getAttribute('data-route')]; if (r2) routeRow(r2); }
+963711	    body.querySelector('[data-vic="form"]').addEventListener('submit', function (ev) {
+963713	      var ll = parseLatLon(q('#p-vicinity-ll').value);
+963714	      if (!ll) { renderStatus('Type a latitude and longitude, e.g. 52.0, -0.9'); return; }
+963715	      deploy(ll[0], ll[1], { source: 'typed', label: 'Typed point' }).catch(note);
+963716	    var sl = q('#p-vicinity-r');
+963717	    sl.addEventListener('input', function () { q('#p-vicinity-rv').textContent = sl.value + ' km'; });
+963718	    sl.addEventListener('change', function () { S.rKm = radiusKm(sl.value); if (S.origin) deploy(S.origin.lat, S.origin.lon, { source: S.origin.source, label: S.origin.label }).catch(note); });
+963719	    q('#p-vicinity-follow').addEventListener('change', function (ev) { S.follow = !!ev.target.checked; followT = 0; });
+963720	  function note(e) { var m = String(e && e.message || e); S.errors.push(m); renderStatus(m); if (P.note) P.note(m, 3500); }
+963721	  // ---- HUD line
+963722	  function renderHud() {
+963723	    var r = allRows()[0];
+963724	    P.hud('status:vicinity', S.origin && r ? '<span class="p-vicinity-hud">VGE ' + esc(r.point.name) + ' ' + esc(fmtDistBrg(r.km, r.brg)) + '</span>' : null);
+963725	  // ---- flight-view layer: ring, pin, links
+963726	  function linkColour(a) { return a.kind === 'grid' ? bandColour(a.kv && a.kv[0]) : KIND_COLOUR[a.kind] || '#e6e6e6'; }
+963727	  function inBox(b, lat, lon, padDeg) { return !b || (lat >= b.s - padDeg && lat <= b.n + padDeg && lon >= b.w - padDeg && lon <= b.e + padDeg); }
+963728	    id: 'vicinity', title: 'Vicinity (Ventus Grid Engine)', order: 60, visible: true,
+963729	    credit: 'Vicinity maths: Ventus Grid Engine (Apache-2.0); straight-line screening only',
+963730	    _drawn: drawn,
+963731	      drawn.ring = drawn.links = drawn.labels = 0;
+963732	      if (!S.origin) return;
+963733	      var o = S.origin, pad = S.rKm / 111 + 0.05;
+963734	        if (inBox(v.bbox, o.lat, o.lon, pad)) {   // ring
+963735	          g.beginPath();
+963736	          for (var i = 0; i < ring.length; i++) { var a = ring[i], b = ring[(i + 1) % ring.length]; v.line([a[0], a[1], null], [b[0], b[1], null]); }
+963737	          g.strokeStyle = 'rgba(61,123,255,.25)'; g.lineWidth = 6; g.stroke();
+963738	          g.strokeStyle = '#8fb4ff'; g.lineWidth = 1.8; g.stroke();
+963739	          drawn.ring = ring.length;
+963740	        var po = v.project(o.lat, o.lon, null);
+963741	        // links
+963742	        var labels = [];
+963743	        for (var k = 0; k < links.length; k++) {
+963744	          var r = links[k], p = r.point;
+963745	          g.beginPath(); v.line([o.lat, o.lon, null], [p.lat, p.lon, null]);
+963746	          var col = linkColour(p);
+963747	          g.globalAlpha = 0.18; g.strokeStyle = col; g.lineWidth = 7; g.setLineDash([]); g.stroke();
+963748	          g.globalAlpha = Math.max(0.35, 0.95 - k * 0.06); g.lineWidth = 1.6;
+963749	          if (!v.reduced && !P.reduced) { g.setLineDash([6, 10]); g.lineDashOffset = -((now || 0) / 40) % 16; }
+963750	          g.stroke(); g.setLineDash([]); g.globalAlpha = 1;
+963751	          drawn.links++;
+963752	          var sp = v.project(p.lat, p.lon, null);
+963753	          if (sp) {
+963754	            g.fillStyle = col; g.beginPath(); g.arc(sp.x, sp.y, 4, 0, 6.2832); g.fill();
+963755	            if (k < 5 && sp.x > 0 && sp.y > 0 && sp.x < v.w && sp.y < v.h) labels.push([sp, fmtKm(r.km) + ' · ' + p.name.slice(0, 28)]);
+963756	        g.font = '11px ui-monospace, monospace'; g.textAlign = 'center'; g.textBaseline = 'bottom';
+963757	        var boxes = [];
+963758	        labels.forEach(function (l) {
+963759	          var w = g.measureText(l[1]).width + 8, x0 = Math.max(0, Math.min(v.w - w, l[0].x - w / 2)), y0 = l[0].y - 22;
+963760	          for (var j = 0; j < boxes.length; j++) { var bx = boxes[j]; if (x0 < bx[0] + bx[2] && x0 + w > bx[0] && y0 < bx[1] + 15 && y0 + 15 > bx[1]) return; }
+963761	          boxes.push([x0, y0, w]); l[0] = { x: x0 + w / 2, y: l[0].y };
+963762	          g.fillStyle = 'rgba(2,8,9,.78)'; g.fillRect(l[0].x - w / 2, l[0].y - 22, w, 15);
+963763	          g.fillStyle = '#d6e4ff'; g.fillText(l[1], l[0].x, l[0].y - 8); drawn.labels++;
+963764	        if (po) {   // origin pin, as the GridAtlas pin
+963765	          g.beginPath(); g.arc(po.x, po.y, 11, 0, 6.2832); g.strokeStyle = 'rgba(61,123,255,.35)'; g.lineWidth = 6; g.stroke();
+963766	          g.beginPath(); g.arc(po.x, po.y, 11, 0, 6.2832); g.strokeStyle = '#8fb4ff'; g.lineWidth = 1.8; g.stroke();
+963767	          g.beginPath(); g.arc(po.x, po.y, 3, 0, 6.2832); g.fillStyle = '#8fb4ff'; g.fill();
+963768	      } finally { g.restore(); }
+963769	    pick: function (sx, sy, v) {
+963770	      if (!S.origin) return null;
+963771	      links.forEach(function (r) {
+963772	        var sp = v.project(r.point.lat, r.point.lon, null); if (!sp) return;
+963773	        var d = (sp.x - sx) * (sp.x - sx) + (sp.y - sy) * (sp.y - sy); if (d < bd) { bd = d; best = r; }
+963774	      if (best) {
+963775	        var a = best.point;
+963776	        return { title: a.name, id: a.id, lat: a.lat, lon: a.lon, cap: 'VICINITY · ' + KIND_NAME[a.kind].toUpperCase(),
+963777	          html: '<p>' + esc(KIND_NAME[a.kind] + (a.kv.length ? ' · ' + a.kv.join('/') + ' kV' : '') + (a.sub ? ' · ' + a.sub : '')) + '</p>'
+963778	            + '<p>' + esc(fmtKm(best.km) + ' from the deployed point, bearing ' + fmtBearing(best.brg)) + '</p>'
+963779	            + '<p class="dim">' + esc((a.credit || '') + (a.credit ? ' · ' : '') + CAPTION) + '</p>' };
+963780	      var po = v.project(S.origin.lat, S.origin.lon, null);
+963781	      if (po && (po.x - sx) * (po.x - sx) + (po.y - sy) * (po.y - sy) < 22 * 22) {
+963782	        var n = allRows()[0];
+963783	        return { title: 'Ventus Grid Engine deployed', lat: S.origin.lat, lon: S.origin.lon, cap: 'VICINITY',
+963784	          html: '<p>' + esc(S.origin.lat.toFixed(5) + ', ' + S.origin.lon.toFixed(5) + ' · radius ' + S.rKm + ' km') + '</p>'
+963785	            + (n ? '<p>' + esc('Nearest: ' + n.point.name + ', ' + fmtKm(n.km) + ' ' + compass(n.brg)) + '</p>' : '')
+963786	            + '<p class="dim">' + esc(CAPTION) + '</p>' };
+963788	  // ---- follow camera (off by default): re-deploy every 2 s if moved > 250 m
+963789	  var followT = 0;
+963790	  P.onFrame(function (dt) {
+963791	    if (!S.follow) return;
+963792	    followT += dt || 0; if (followT < 2) return; followT = 0;
+963793	    var c = P.camLL(); if (!c || !validPoint(c.lat, c.lon)) return;
+963794	    if (S.origin && distanceKm(c.lon, c.lat, S.origin.lon, S.origin.lat) < 0.25) return;
+963795	    if (S.busy) return;
+963796	    deploy(c.lat, c.lon, { source: 'follow', label: 'Camera', noHash: true }).catch(function () {});
+963797	  // ---- events
+963798	  P.on('tap', function (e) {
+963799	    if (!e || !validPoint(e.lat, e.lon)) return;
+963800	    S.lastTap = { lat: e.lat, lon: e.lon };
+963801	    var b = q('[data-vic="tap"]'); if (b) { b.disabled = false; b.title = e.lat.toFixed(5) + ', ' + e.lon.toFixed(5); }
+963802	  P.on('vicinity:request', function (e) {
+963803	    if (!e || !validPoint(+e.lat, +e.lon)) return;
+963804	    deploy(+e.lat, +e.lon, { label: e.label, source: e.source || 'request', radiusKm: e.radiusKm }).catch(note);
+963805	    if (P.openPanel) P.openPanel('vicinity');
+963806	  body = P.panel('vicinity', panelHtml(), { title: 'Vicinity', icon: 'VGE', open: false });
+963807	  if (body) wirePanel();
+963808	  if (P.offline) renderStatus('Offline: vicinity needs the network for asset data.');
+963809	  // ---- deep link #vic=lat,lon,r
+963810	    var h = P.hash && P.hash('vic'); if (!h) return;
+963811	    var m = String(h).split(','), lat = +m[0], lon = +m[1], r = m[2];
+963812	    if (!validPoint(lat, lon)) return;
+963813	    var rk = 10; try { rk = radiusKm(r != null ? r : 10); } catch (e) {}
+963814	    var sl = q('#p-vicinity-r'); if (sl) { sl.value = rk; q('#p-vicinity-rv').textContent = rk + ' km'; }
+963815	    deploy(lat, lon, { radiusKm: rk, source: 'link', label: 'Linked point', noHash: true }).catch(note);
+963816	  P.vicinity = { core: core, deploy: deploy, undeploy: undeploy, state: function () { return S; }, rows: allRows, layer: layer, SUBS_URL: SUBS_URL };
+963818	<title>Drone View — fly over the places the code names — GlobalGrid2050 Explore Code</title>
+963820	<link rel="stylesheet" href="pilot.css"><!--pilot-module-css--><link rel="stylesheet" href="pilot-goto.css"><link rel="stylesheet" href="pilot-modes.css"><link rel="stylesheet" href="pilot-ukpn.css"><link rel="stylesheet" href="pilot-grid.css"><link rel="stylesheet" href="pilot-repd.css"><link rel="stylesheet" href="pilot-vicinity.css"><link rel="stylesheet" href="pilot-lightning.css"><link rel="stylesheet" href="pilot-nav.css"></head><body data-pl-nohud>
+963858	<!--pilot-module-js-->
+963859	<script src="pilot-estate.js"></script>
+963860	<script src="pilot-goto.js"></script>
+963861	<script src="pilot-modes.js"></script>
+963862	<script src="pilot-ukpn.js"></script>
+963863	<script src="pilot-grid.js"></script>
+963864	<script src="pilot-repd.js"></script>
+963865	<script src="pilot-vicinity.js"></script>
+963866	<script src="pilot-lightning.js"></script>
+963867	<script src="pilot-nav.js"></script>
+963868	/* Explore Code Pilot (HOTBAR-36; core flight, FAST MODE and window.PILOT contract v1: ALTIMETER-58 / Pilot-200 W01).
+963869	   Plain script, no libraries, no CDN. Canvas 2D renderer with a pinhole camera in local metres round a floating origin.
+963872	   published in the GridAtlas atlas-v9 release. Nothing here invents a location: flyTo(lat, lon) only goes where a
+963873	   caller (a code place, a module with real data, a URL #at=, or the person's own tap/entry) points it.
+963874	   Module contract: window.PILOT (see /tmp/vk/pilot200/CONTRACT.md, mirrored in SESSIONS/2026-12-05-EXPLORE-CODE-20/).
+963875	   Modules (theme/pilot-<name>.js) draw through PILOT.addLayer, steer through PILOT.flyTo and talk through PILOT.on/emit.
+963876	   Licence: Apache-2.0 for this file, with the grants noted per item (see theme/LICENSE-MANIFEST.md). Reused from the owner's own code (Ventus Ltd):
+963877	   - lattice(), attach(), KV and the vertex/infill tower rules. Originally CERN-OHL-S-2.0 (Ventusltd/globalgrid2050@9a12d0e24526a90dc1c75ac7d372c95e58d0c8ad energy-transition-simulator/202610290235/mod/pylons-real.js). Ventus Ltd additionally licenses this material under Apache-2.0 to the extent it holds the rights, effective 2026-12-05. Third-party material is excluded.
+963878	     The text came via Ventusltd/kuiper-belt@2b2d48dac5d132a2be9f127c430af5837c12e8c9 see-through/202610050356/model.js:150-167
+963879	     (Apache-2.0; the crossarm callback at lines 55-57 here equals model.js:163-165). Adapted to this renderer; tower
+963880	     shapes and sag are ESTIMATED by voltage class there and here; towers are ASSUMED at mapped line vertices.
+963881	   - ease() and turn() for the arrival flight. Originally CERN-OHL-S-2.0 (Ventusltd/globalgrid2050@9a12d0e24526a90dc1c75ac7d372c95e58d0c8ad solar-design-studio/202609271853-site-world/world/arrival.mjs). Ventus Ltd additionally licenses this material under Apache-2.0 to the extent it holds the rights, effective 2026-12-05. Third-party material is excluded.
+963884	   External hosts (page and modules) are allow-listed, each with its reason, in theme/test_pilot_static.py ALLOWED_HOSTS.
+963885	   Offline, the ground is a stylised grid. */
+963887	  var REDUCED = !!(W.matchMedia && W.matchMedia('(prefers-reduced-motion: reduce)').matches);
+963893	  var noop = function () {};
+963920	  // ======== window.PILOT: module contract v1 (W01-S01) ========
+963921	  var PILOT = W.PILOT = {}, bus = {}, mods = [], readyQ = [], isReady = false, warned = {};
+963922	  function warnOnce(k, e) { if (!warned[k]) { warned[k] = 1; try { console.warn('PILOT ' + k + ': ' + (e && e.message || e)); } catch (x) {} } }
+963924	  PILOT.version = '1';
+963925	  PILOT.reduced = REDUCED;
+963926	  PILOT.offline = NO_NET;
+963927	  PILOT.esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+963928	  PILOT.on = function (n, fn) { (bus[n] = bus[n] || []).push(fn); return function () { PILOT.off(n, fn); }; };
+963929	  PILOT.off = function (n, fn) { var a = bus[n], i = a ? a.indexOf(fn) : -1; if (i >= 0) a.splice(i, 1); };
+963930	  PILOT.emit = function (n, d) { (bus[n] || []).slice().forEach(function (fn) { try { fn(d); } catch (e) { warnOnce('listener ' + n, e); } }); };
+963931	  PILOT.onFrame = function (fn) { return PILOT.on('frame', function (d) { fn(d.dt, d.now); }); };
+963932	  PILOT.ready = function (fn) { if (isReady) { try { fn(PILOT); } catch (e) { warnOnce('ready', e); } } else readyQ.push(fn); };
+963933	  function fireReady() { if (isReady) return; isReady = true; readyQ.splice(0).forEach(function (fn) { try { fn(PILOT); } catch (e) { warnOnce('ready', e); } }); PILOT.emit('ready', {}); }
+963934	  PILOT.module = function (name, info) { info = info || {}; mods = mods.filter(function (m) { return m.name !== name; }); mods.push({ name: String(name), version: String(info.version || ''), owner: String(info.owner || '') }); return PILOT; };
+963935	  PILOT.modules = function () { return mods.map(function (m) { return { name: m.name, version: m.version, owner: m.owner }; }); };
+963938	  var DATA = null, P = null, idx = -1;
+963939	  var cam = { x: 0, y: -900, z: 260, yaw: 0, pitch: -0.32, speed: 0 };   // metres (local), radians, m/s
+963941	  var flight = null, last = performance.now(), built = 0, frameNo = 0, fps = 60;
+963943	  var tiles = {}, nTiles = 0, dems = {}, satOK = false, demOK = false, satTried = false;
+963944	  var towers = [], subs = [], target = null;            // target: { lat, lon, label } beacon of the last flyTo
+963945	  var lat0 = 0, lon0 = 0, kx = 111320, originVer = 0;
+963946	  var FASTV = [140, 400, 1000, 2500], fast = 0, cruise = 0, settle = false, timeScale = 1;
+963947	  var imgPause = false, demPause = false, fovK = 1, streaks = 0, view = null;
+963948	  var mode = 'sat', modes = {}, layers = [], creditReg = {}, cardMode = 'place';
+963949	  // ---- floating origin (W01-S02): local metres x east, y north round (lat0, lon0)
+963952	  function setOrigin(lat, lon) {
+963953	    var c = toLL(cam.x, cam.y), tw = towers.map(function (t) { return toLL(t.p[0], t.p[1]); });
+963954	    lat0 = lat; lon0 = lon; kx = 111320 * Math.cos(lat0 * Math.PI / 180); originVer++;
+963955	    var q = toLocal(c[0], c[1]); cam.x = q[0]; cam.y = q[1];
+963956	    towers.forEach(function (t, i) { t.p = toLocal(tw[i][0], tw[i][1]); });
+963957	    subs.forEach(function (s) { s.p = toLocal(s.lat, s.lon); });
+963958	    layers.forEach(function (l) { if (l.onOrigin) try { l.onOrigin(); } catch (e) { warnOnce('layer ' + l.id + ' onOrigin', e); } });
+963959	    PILOT.emit('origin', { lat0: lat0, lon0: lon0 });
+963960	  PILOT.toLatLon = function (x, y) { return toLL(x, y); };
+963961	  PILOT.fromLatLon = function (lat, lon) { return toLocal(lat, lon); };
+963962	  PILOT._setOrigin = setOrigin;
+963969	    var k = tx + '/' + ty; if (dems[k] || NO_NET || demPause || (demFails >= 3 && !demOK)) return;
+963979	  function demAt(lat, lon) { var t = tileXY(lat, lon, DZ); loadDem(Math.floor(t[0]), Math.floor(t[1])); }
+963980	  function groundLL(lat, lon) {
+963982	    var t = tileXY(lat, lon, DZ), tx = Math.floor(t[0]), ty = Math.floor(t[1]);
+963983	    var d = dems[tx + '/' + ty]; if (!d || !d.ok) { if (!d) loadDem(tx, ty); return 0; }
+963986	  function ground(x, y) { if (!demOK) return 0; var ll = toLL(x, y); return groundLL(ll[0], ll[1]); }
+963987	  // ---- helpers (W01-S03)
+963988	  var RAD = Math.PI / 180;
+963989	  PILOT.dist = function (la1, lo1, la2, lo2) {
+963990	    var a = Math.sin((la2 - la1) * RAD / 2), b = Math.sin((lo2 - lo1) * RAD / 2);
+963991	    var h = a * a + Math.cos(la1 * RAD) * Math.cos(la2 * RAD) * b * b; return 6378137 * 2 * Math.atan2(Math.sqrt(h), Math.sqrt(1 - h));   // engine atan2 form, R_ATLAS; replaced by PILOT.geo when pilot-estate.js loads
+963992	  PILOT.bearing = function (la1, lo1, la2, lo2) {
+963993	    var y = Math.sin((lo2 - lo1) * RAD) * Math.cos(la2 * RAD), x = Math.cos(la1 * RAD) * Math.sin(la2 * RAD) - Math.sin(la1 * RAD) * Math.cos(la2 * RAD) * Math.cos((lo2 - lo1) * RAD);
+963994	    return ((Math.atan2(y, x) / RAD) % 360 + 360) % 360;
+963995	  PILOT.ground = function (lat, lon) { try { return groundLL(+lat, +lon) || 0; } catch (e) { return 0; } };
+963996	  function camLL() { var ll = toLL(cam.x, cam.y), g = ground(cam.x, cam.y);
+963997	    return { lat: ll[0], lon: ll[1], alt: cam.z, agl: cam.z - g, hdg: ((cam.yaw / RAD) % 360 + 360) % 360, pitch: cam.pitch, speed: cam.speed }; }
+963998	  PILOT.camLL = camLL;
+963999	  PILOT.cam = cam;
+964000	  function dest(lat, lon, brg, m) {   // great-circle destination
+964001	    var b = brg * RAD, d = m / 6378137, p1 = lat * RAD, p2 = Math.asin(Math.sin(p1) * Math.cos(d) + Math.cos(p1) * Math.sin(d) * Math.cos(b));
+964002	    return [p2 / RAD, lon + Math.atan2(Math.sin(b) * Math.sin(d) * Math.cos(p1), Math.cos(d) - Math.sin(p1) * Math.sin(p2)) / RAD];
+964003	  // ---- imagery tiles (z10-15 by height round the camera; W01-S11 pauses loading in the FAST arc cruise)
+964004	  function tileImg(x, y, z) {
+964005	    var k = z + '/' + x + '/' + y; if (tiles[k]) return tiles[k];
+964006	    if (NO_NET || imgPause || (satFails >= 8 && !satOK)) return { ok: false };
+964007	    if ((!satOK && satFails < 8 && inflight >= 3) || inflight >= 12) return { ok: false };   // probe gently until one tile works
+964008	    var t = tiles[k] = { im: new Image(), ok: false, x: x, y: y, z: z, ov: -1, used: frameNo }; nTiles++;
+964009	    inflight++; satTried = true;
+964012	    t.im.src = SAT.replace('{z}', z).replace('{y}', y).replace('{x}', x);
+964013	  function tileGeo(t) { if (t.ov !== originVer) { var a = tileLL(t.x, t.y, t.z), b = tileLL(t.x + 1, t.y + 1, t.z); t.nw = toLocal(a[0], a[1]); t.se = toLocal(b[0], b[1]); t.ov = originVer; } return t; }
+964014	  function pruneTiles() {
+964015	    if (nTiles < 360) return;
+964016	    Object.keys(tiles).map(function (k) { return [k, tiles[k].used]; }).sort(function (a, b) { return a[1] - b[1]; }).slice(0, 120)
+964017	      .forEach(function (e) { delete tiles[e[0]]; nTiles--; });
+964019	  var Wd = 0, Ht = 0, F = 0, Fbase = 0, basis = null;
+964035	  // ---- view helper handed to layers each frame (W01-S13)
+964036	  function vProjectXYZ(x, y, z) { var c = cam3(x, y, z); if (c[2] < NEAR) return null; var s = scr(c); return { x: s[0], y: s[1], d: c[2] }; }
+964037	  function vProject(lat, lon, alt) { var p = toLocal(+lat, +lon); return vProjectXYZ(p[0], p[1], alt == null ? ground(p[0], p[1]) : +alt); }
+964038	  function vLine(a, b) {
+964039	    var p = toLocal(a[0], a[1]), q = toLocal(b[0], b[1]);
+964040	    line3([p[0], p[1], a[2] == null ? ground(p[0], p[1]) : a[2]], [q[0], q[1], b[2] == null ? ground(q[0], q[1]) : b[2]]);
+964041	  function lodOf(agl, spd) { return Math.max(agl < 800 ? 0 : agl < 2500 ? 1 : agl < 6000 ? 2 : 3, spd > 900 ? 2 : spd > 300 ? 1 : 0); }
+964042	  function makeView() {
+964043	    var c = camLL(), R = Math.min(80000, 2500 + Math.max(0, c.agl) * 6), ah = R * 0.4;
+964044	    var ctr = toLL(cam.x + Math.sin(cam.yaw) * ah, cam.y + Math.cos(cam.yaw) * ah), dLat = R / 111320, dLon = R / (111320 * Math.cos(ctr[0] * RAD));
+964045	    return { w: Wd, h: Ht, f: F, cam: c, bbox: { s: ctr[0] - dLat, n: ctr[0] + dLat, w: ctr[1] - dLon, e: ctr[1] + dLon }, radius: R,
+964046	             lod: lodOf(c.agl, cam.speed), reduced: REDUCED, mode: mode, project: vProject, projectXYZ: vProjectXYZ, line: vLine };
+964047	  // ---- build the place: towers along its real lines, substations (origin is already at the place)
+964050	    towers = []; subs = [];
+964071	    demAt(P.lat, P.lon);
+964072	  // ---- flights (W01-S04, S06): flyTo(lat, lon, opts) -> Promise; long hops use the FAST arc
+964073	  function cancelFlight(why) { if (!flight) return; var f = flight; flight = null; imgPause = false; f.reject(why || 'cancelled'); }
+964074	  function placeCam(lat, lon, z, yaw, pitch) { var q = toLocal(lat, lon); cam.x = q[0]; cam.y = q[1]; cam.z = z; cam.yaw = yaw; cam.pitch = pitch; }
+964075	  function arrive(info) {
+964076	    if (info.source === 'place') setHash({ place: idx, at: null });
+964077	    else setHash({ at: info.lat.toFixed(5) + ',' + info.lon.toFixed(5), place: null });
+964078	    PILOT.emit('arrive', info);
+964079	  function flyTo(lat, lon, o) {
+964080	    o = o || {}; lat = +lat; lon = +lon;
+964081	    if (!isFinite(lat) || !isFinite(lon) || Math.abs(lat) > 85 || Math.abs(lon) > 180) { var bad = Promise.reject(new Error('flyTo: bad coordinate')); bad.catch(noop); return bad; }
+964082	    cancelFlight('cancelled');
+964083	    var c = camLL(), dkm = PILOT.dist(c.lat, c.lon, lat, lon) / 1000;
+964084	    var sd = o.dist == null ? 800 : Math.max(0, +o.dist || 0), agl = clamp(o.alt == null ? 230 : +o.alt || 0, 15, 6000);
+964085	    var hdg = o.hdg != null ? +o.hdg : (dkm > 0.05 ? PILOT.bearing(c.lat, c.lon, lat, lon) : c.hdg);
+964086	    var e = sd > 0 ? dest(lat, lon, hdg + 180, sd) : [lat, lon];
+964087	    var pitch = clamp(o.pitch != null ? +o.pitch : (sd > 0 ? -Math.atan2(agl, sd) : -1.45), -1.45, 0.3);
+964088	    var end = { lat: e[0], lon: e[1], agl: agl, z: groundLL(lat, lon) + agl, yaw: hdg * RAD, pitch: pitch, tlat: lat, tlon: lon };
+964089	    var info = { lat: lat, lon: lon, source: o.source ? String(o.source) : '', id: o.id == null ? null : o.id };
+964090	    target = o.beacon === false ? null : { lat: lat, lon: lon, label: o.label ? String(o.label) : '' };
+964091	    demAt(lat, lon);
+964092	    if (info.source !== 'place' && cardMode === 'place') showCard({ cap: 'FLYING TO', title: o.label || (lat.toFixed(5) + ', ' + lon.toFixed(5)), lat: lat, lon: lon }, true);
+964093	    PILOT.emit('depart', info);
+964094	    var p = new Promise(function (res, rej) {
+964095	      if (o.instant || REDUCED) {
+964096	        placeCam(end.lat, end.lon, end.z, end.yaw, end.pitch); cam.speed = 0; cruise = 0;
+964097	        if (Math.hypot(cam.x, cam.y) > 20000) setOrigin(lat, lon);
+964098	        arrive(info); res(info); return;
+964099	      var arc = o.fast === true ? dkm > 0.5 : o.fast === false || o._swoop ? false : dkm > 5;
+964100	      flight = { from: { lat: c.lat, lon: c.lon, z: cam.z, yaw: cam.yaw, pitch: cam.pitch }, end: end, el: 0, arc: arc, info: info, resolve: res, reject: rej };
+964101	      if (o._swoop) {   // first arrival: the owner's arrival.mjs swoop, from behind and above
+964102	        var s0 = dest(end.lat, end.lon, hdg + 180 - 32, 3050); flight.from = { lat: s0[0], lon: s0[1], z: end.z + 1170, yaw: end.yaw - 0.5, pitch: -0.6 };
+964103	        placeCam(s0[0], s0[1], end.z + 1170, end.yaw - 0.5, -0.6);
+964104	      flight.dyaw = turn(flight.from.yaw, end.yaw);
+964105	      if (arc) { flight.s = 3 + 2.2 * Math.log(Math.max(1, dkm)) / Math.LN2; flight.peak = Math.min(12000, 400 + dkm * 60); flight.cy = PILOT.bearing(c.lat, c.lon, end.lat, end.lon) * RAD; }
+964106	      else flight.s = o._swoop ? 3.2 : clamp(2.2 + dkm * 0.6, 2.2, 5);
+964107	      cam.speed = 0; cruise = 0;
+964108	    p.catch(noop);
+964109	  function flyStep(rdt) {
+964110	    var f = flight, a = f.from, e = f.end, px = cam.x, py = cam.y;
+964111	    f.el += rdt; var u = Math.min(1, f.el / f.s), k = ease(u);
+964112	    if (!demPause) e.z = Math.max(e.z, groundLL(e.tlat, e.tlon) + e.agl);
+964113	    var la = a.lat + (e.lat - a.lat) * k, lo = a.lon + (e.lon - a.lon) * k, z = a.z + (e.z - a.z) * k, yaw, pitch;
+964114	    if (f.arc) {   // climb - cruise - dive; the view tips down at the country racing below
+964115	      var hp = Math.min(1, Math.sin(Math.PI * u) * 1.6);
+964116	      z = z * (1 - hp) + (Math.max(a.z, e.z) + f.peak) * hp;
+964117	      yaw = u < 0.15 ? a.yaw + turn(a.yaw, f.cy) * ease(u / 0.15) : u < 0.75 ? f.cy : f.cy + turn(f.cy, e.yaw) * ease((u - 0.75) / 0.25);
+964118	      pitch = u < 0.2 ? a.pitch + (-0.75 - a.pitch) * ease(u / 0.2) : u < 0.8 ? -0.75 : -0.75 + (e.pitch + 0.75) * ease((u - 0.8) / 0.2);
+964119	      imgPause = u > 0.15 && u < 0.85;
+964120	    } else { yaw = a.yaw + f.dyaw * k; pitch = a.pitch + (e.pitch - a.pitch) * k; }
+964121	    placeCam(la, lo, z, yaw, pitch);
+964122	    cam.speed = rdt > 0 ? Math.hypot(cam.x - px, cam.y - py) / rdt : 0;
+964123	    if (u >= 1) { flight = null; imgPause = false; cam.speed = 0; arrive(f.info); f.resolve(f.info); }
+964124	  function flyToPlace(i, instant, first) {
+964125	    if (!DATA || !DATA.places.length) { var r = Promise.reject(new Error('no places')); r.catch(noop); return r; }
+964126	    idx = ((i % DATA.places.length) + DATA.places.length) % DATA.places.length; P = DATA.places[idx];
+964127	    setOrigin(P.lat, P.lon); buildPlace();
+964131	    var dir = nn ? [cxm / nn, cym / nn] : [420, 680];
+964132	    cardMode = 'place'; renderCard(); credits();
+964133	    return flyTo(P.lat, P.lon, { hdg: Math.atan2(dir[0], dir[1]) / RAD, dist: 800, alt: 230, pitch: -0.26, label: P.name, source: 'place', id: idx, instant: instant, _swoop: first });
+964134	  PILOT.flyTo = flyTo;
+964135	  PILOT.flyToPlace = function (i, opts) { return flyToPlace(+i || 0, opts && opts.instant); };
+964136	  PILOT.places = function () { return DATA ? DATA.places : []; };
+964137	  PILOT.stop = function () { cancelFlight('cancelled'); if (steerFn) { steerFn = null; PILOT.emit('steer:cancel', { reason: 'stop' }); } cam.speed = 0; cruise = 0; };
+964138	  PILOT.setSpeed = function (mps) { cancelFlight('cancelled'); cruise = clamp(+mps || 0, 0, FASTV[fast]); };
+964139	  Object.defineProperty(PILOT, '_timeScale', { get: function () { return timeScale; }, set: function (v) { timeScale = clamp(+v || 1, 0.1, 50); } });
+964140	  // ---- FAST MODE (W01-S07..S10)
+964141	  var fb = D.createElement('button');
+964142	  fb.type = 'button'; fb.id = 'p-fast'; fb.className = 'pbtn'; fb.textContent = 'FAST'; fb.setAttribute('aria-pressed', 'false');
+964143	  fb.setAttribute('aria-label', 'Fast mode: tap to step up the speed level (off, 1, 2, 3)');
+964144	  D.body.appendChild(fb);
+964145	  function setFast(l) {
+964146	    l = clamp(Math.round(+l || 0), 0, 3); fast = l;
+964147	    if (l > 0) { cancelFlight('cancelled'); cruise = FASTV[l]; settle = false; }
+964148	    else { cruise = Math.min(cruise, 60); if (camLL().agl > 1500) settle = true; }
+964149	    fb.textContent = l ? 'FAST ' + l : 'FAST'; fb.setAttribute('aria-pressed', l ? 'true' : 'false'); fb.setAttribute('data-level', l);
+964150	    PILOT.emit('fast', { level: l });
+964151	  fb.addEventListener('click', function () { setFast((fast + 1) % 4); });
+964152	  PILOT.setFast = setFast;
+964153	  PILOT.fast = function () { return fast; };
+964160	    if (target) { var tp = toLocal(target.lat, target.lon), dp = Math.hypot(tp[0] - cam.x, tp[1] - cam.y); if (dp < bd) { bd = dp; best = { n: target.label || 'target', kind: 'target' }; } }
+964163	    var c = view.cam, deg = c.hdg, n = nearest();
+964164	    $('h-hdg').textContent = String(Math.round(deg) % 360).padStart(3, '0') + '° ' + HDG[Math.round(deg / 45) % 8];
+964165	    $('h-alt').textContent = Math.round(c.agl) + ' m AGL' + (demOK ? ' · ' + Math.round(cam.z) + ' m AMSL' : '');
+964166	    $('h-spd').textContent = (fast ? 'FAST ' + fast + ' · ' : '') + Math.round(cam.speed * 3.6) + ' km/h';
+964167	    $('h-pos').textContent = c.lat.toFixed(5) + ', ' + c.lon.toFixed(5);
+964174	    if (mode === 'sat') { if (satOK) c.push(CREDIT.sat); else if (satTried || NO_NET) c.push(CREDIT.off); }
+964175	    else if (modes[mode] && modes[mode].credit) c.push(modes[mode].credit);
+964177	    layers.forEach(function (l) { if (l.visible !== false && l.credit) c.push(String(l.credit)); });
+964178	    Object.keys(creditReg).forEach(function (k) { c.push(creditReg[k]); });
+964179	    c = c.filter(function (x, i) { return x && c.indexOf(x) === i; });
+964180	    var el = $('credit'); el.textContent = c.join(' · '); el.title = c.join('\n');
+964181	    var tag = mode === 'sat' ? (satOK ? 'SAT' : 'GRID') : String((modes[mode] && modes[mode].title) || mode).toUpperCase().slice(0, 5);
+964182	    $('h-sat').textContent = tag; $('h-sat').className = mode !== 'sat' || satOK ? 'ok' : 'off';
+964183	  PILOT.credit = function (id, text) { if (text == null || text === '') delete creditReg[id]; else creditReg[id] = String(text); credits(); };
+964184	    $('credit').addEventListener('click', function () { this.classList.toggle('open'); });
+964185	  function cardExtra() { var x = $('c-x'); if (!x) { x = D.createElement('div'); x.id = 'c-x'; $('card').insertBefore(x, $('c-ctx')); } return x; }
+964187	    var cap = $('card').querySelector('.cap'); if (cap) cap.textContent = 'PLACE NAMED IN CODE';
+964188	    cardExtra().textContent = '';
+964200	  function showCard(o, internal) {
+964201	    var el = $('card');
+964202	    if (!o) { cardMode = 'place'; renderCard(); return el; }
+964203	    cardMode = internal ? 'place' : 'ext';   // the core's own "flying to" card still yields to the code place card
+964205	    var cap = el.querySelector('.cap'); if (cap) cap.textContent = o.cap || 'SELECTED';
+964206	    $('c-name').textContent = o.title || '';
+964207	    var has = o.lat != null && o.lon != null && isFinite(o.lat) && isFinite(o.lon);
+964208	    $('c-ll').textContent = has ? (+o.lat).toFixed(5) + ', ' + (+o.lon).toFixed(5) : '';
+964209	    $('c-n').textContent = ''; $('c-files').textContent = ''; $('c-ctx').textContent = '';
+964210	    var x = cardExtra(); x.innerHTML = o.html || '';
+964211	    if (has && !internal) {
+964212	      var b = D.createElement('button'); b.type = 'button'; b.className = 'pbtn'; b.textContent = 'Fly here';
+964213	      b.addEventListener('click', function () { flyTo(+o.lat, +o.lon, { dist: 600, label: o.title, source: 'card', id: o.id }); });
+964214	      x.appendChild(b);
+964216	  PILOT.card = function (o) { return showCard(o || null, false); };
+964217	  var noteT = 0;
+964218	  PILOT.note = function (text, ms) { var n = $('note'); n.textContent = String(text); n.hidden = false; clearTimeout(noteT); noteT = setTimeout(function () { n.hidden = true; }, ms || 5000); };
+964219	  // ---- HUD slots (W01-S16)
+964220	  var slots = {};
+964221	  function slotEl(name) {
+964222	    if (slots[name]) return slots[name];
+964223	    var el = D.createElement('div'); el.id = 'p-hud-' + name; el.className = 'p-hud p-hud-' + name; D.body.appendChild(el); slots[name] = el; layoutSlots(); return el;
+964224	  function layoutSlots() {
+964225	    var hb = $('hud').getBoundingClientRect().bottom + 4, y = hb;
+964226	    if (slots.status) { slots.status.style.top = y + 'px'; y += slots.status.offsetHeight + (slots.status.offsetHeight ? 4 : 0); }
+964227	    if (slots.top) { slots.top.style.top = y + 'px'; y += slots.top.offsetHeight + (slots.top.offsetHeight ? 4 : 0); }
+964228	    if (slots.left) slots.left.style.top = y + 'px';
+964229	    if (slots.right) slots.right.style.top = y + 'px';
+964230	    if (slots.bottom) {
+964231	      var wide = W.innerWidth >= 900, card = $('card'), ref = wide ? $('pad') : (card.offsetHeight ? card : $('pad'));
+964232	      slots.bottom.style.bottom = (W.innerHeight - ref.getBoundingClientRect().top + 6) + 'px';
+964233	  PILOT.hud = function (slot, html) {
+964234	    var parts = String(slot || '').split(':'), base = parts[0], key = (parts[1] || '_').replace(/[^\w-]/g, '');
+964235	    if (!/^(top|left|right|bottom|status)$/.test(base)) { warnOnce('hud slot ' + base, 'unknown slot, using status'); base = 'status'; }
+964236	    var el = slotEl(base), sub = null;
+964237	    for (var i = 0; i < el.children.length; i++) if (el.children[i].getAttribute('data-key') === key) sub = el.children[i];
+964238	    if (!sub) { sub = D.createElement('div'); sub.className = 'p-hud-sub'; sub.setAttribute('data-key', key); el.appendChild(sub); }
+964239	    if (html == null || html === '') { sub.innerHTML = ''; sub.hidden = true; }
+964240	    else { if (typeof html === 'string') sub.innerHTML = html; else { sub.textContent = ''; sub.appendChild(html); } sub.hidden = false; }
+964241	    layoutSlots();
+964242	    return sub;
+964243	  // ---- panel dock (W01-S17): bottom sheet on phones, side sheet from 900 px
+964244	  var panels = {}, openName = null, tabsEl = null, sheet = null, sheetT = null, sheetB = null;
+964245	  function ensureDock() {
+964246	    if (sheet) return;
+964247	    tabsEl = D.createElement('div'); tabsEl.id = 'p-tabs'; tabsEl.setAttribute('role', 'toolbar'); tabsEl.setAttribute('aria-label', 'Panels'); D.body.appendChild(tabsEl);
+964248	    sheet = D.createElement('section'); sheet.id = 'p-sheet'; sheet.hidden = true; sheet.setAttribute('aria-labelledby', 'p-sheet-t');
+964249	    var hd = D.createElement('header'); sheetT = D.createElement('h2'); sheetT.id = 'p-sheet-t';
+964250	    var x = D.createElement('button'); x.type = 'button'; x.className = 'pbtn'; x.textContent = '✕'; x.setAttribute('aria-label', 'Close panel'); x.addEventListener('click', closePanel);
+964251	    hd.appendChild(sheetT); hd.appendChild(x); sheet.appendChild(hd);
+964252	    sheetB = D.createElement('div'); sheetB.className = 'p-sheet-b'; sheet.appendChild(sheetB);
+964253	    D.body.appendChild(sheet); D.body.classList.add('p-has-tabs');
+964254	  function openPanel(name) {
+964255	    var p = panels[name]; if (!p) return;
+964256	    if (openName && openName !== name) PILOT.emit('panel', { name: openName, open: false });
+964257	    Object.keys(panels).forEach(function (k) { panels[k].body.hidden = k !== name; panels[k].tab.setAttribute('aria-expanded', k === name ? 'true' : 'false'); });
+964258	    sheetT.textContent = p.title; sheet.hidden = false; openName = name; D.body.classList.add('p-panel-open');
+964259	    PILOT.emit('panel', { name: name, open: true });
+964261	    if (!openName) return; var n = openName; openName = null;
+964262	    if (panels[n]) panels[n].tab.setAttribute('aria-expanded', 'false');
+964263	    sheet.hidden = true; D.body.classList.remove('p-panel-open');
+964264	    PILOT.emit('panel', { name: n, open: false });
+964265	  PILOT.panel = function (name, html, o) {
+964266	    o = o || {}; ensureDock(); name = String(name); var p = panels[name];
+964267	    if (!p) {
+964268	      var tab = D.createElement('button'); tab.type = 'button'; tab.className = 'pbtn'; tab.id = 'p-tab-' + name.replace(/[^\w-]/g, '');
+964269	      tab.setAttribute('aria-controls', 'p-sheet'); tab.setAttribute('aria-expanded', 'false');
+964270	      tab.addEventListener('click', function () { if (openName === name) closePanel(); else openPanel(name); });
+964271	      var body = D.createElement('div'); body.className = 'p-pbody'; body.hidden = true; sheetB.appendChild(body);
+964272	      p = panels[name] = { tab: tab, body: body, title: name }; tabsEl.appendChild(tab);
+964273	    if (o.title) p.title = String(o.title);
+964274	    p.tab.textContent = p.title; p.tab.title = p.title;   // plain names, no code prefixes (UI review)
+964275	    if (html != null) { if (typeof html === 'string') p.body.innerHTML = html; else { p.body.textContent = ''; p.body.appendChild(html); } }
+964276	    if (openName === name) sheetT.textContent = p.title;
+964277	    if (o.open) openPanel(name); else if (o.open === false && openName === name) closePanel();
+964278	    return p.body;
+964279	  PILOT.openPanel = openPanel;
+964280	  PILOT.closePanel = closePanel;
+964281	  // ---- data (W01-S19): memoised, de-duplicated fetches; offline mode never leaves this origin
+964282	  var memo = {};
+964283	  function fetchAny(url, o, kind) {
+964284	    o = o || {}; var key = kind + ' ' + url, host, same;
+964285	    try { var u = new URL(url, location.href); host = u.host; same = u.origin === location.origin; } catch (e) { host = String(url); same = false; }
+964286	    if (o.cache !== false && memo[key]) return memo[key];
+964287	      if (NO_NET && !same) { rej(new Error('offline: not fetching ' + host)); return; }
+964288	      var ctl = W.AbortController ? new AbortController() : null;
+964289	      var tm = setTimeout(function () { if (ctl) ctl.abort(); rej(new Error('timeout ' + host)); }, o.timeout || 20000);
+964290	      fetch(url, ctl ? { signal: ctl.signal } : {}).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status + ' ' + host); return kind === 'json' ? r.json() : r.text(); })
+964291	        .then(function (d) { clearTimeout(tm); res(d); }, function (e) { clearTimeout(tm); var m = (e && e.message) || 'fetch failed'; rej(m.indexOf(host) >= 0 ? e : new Error(m + ' ' + host)); });
+964292	    if (o.cache !== false) { memo[key] = p; p.catch(function () { if (memo[key] === p) delete memo[key]; }); }
+964293	  PILOT.data = { GA: 'https://ventusltd.github.io/gridatlas/',
+964294	    fetchJSON: function (url, o) { return fetchAny(url, o, 'json'); },
+964295	    fetchText: function (url, o) { return fetchAny(url, o, 'text'); } };
+964296	  // ---- URL hash state (keeps every module's keys)
+964297	  function hashPairs() { return location.hash.replace(/^#/, '').split('&').filter(Boolean).map(function (kv) { var i = kv.indexOf('='); return i < 0 ? [kv, ''] : [kv.slice(0, i), kv.slice(i + 1)]; }); }
+964298	  function setHash(obj) {
+964299	    var ps = hashPairs();
+964300	    Object.keys(obj).forEach(function (k) {
+964301	      var v = obj[k], i = -1; ps.forEach(function (p, j) { if (p[0] === k) i = j; });
+964302	      if (v == null || v === '') { if (i >= 0) ps.splice(i, 1); }
+964303	      else { var enc = encodeURIComponent(String(v)).replace(/%2C/gi, ','); if (i >= 0) ps[i][1] = enc; else ps.push([k, enc]); }
+964304	    try { history.replaceState(null, '', location.pathname + location.search + (ps.length ? '#' + ps.map(function (p) { return p[0] + '=' + p[1]; }).join('&') : '')); } catch (e) {}
+964305	  PILOT.hash = function (key, val) {
+964306	    if (arguments.length < 2) { var ps = hashPairs(); for (var i = 0; i < ps.length; i++) if (ps[i][0] === key) { try { return decodeURIComponent(ps[i][1]); } catch (e) { return ps[i][1]; } } return null; }
+964307	    var o = {}; o[key] = val; setHash(o); return val;
+964308	  // ---- layers (W01-S12) and modes (W01-S15)
+964309	  PILOT.addLayer = function (l) {
+964310	    if (!l || !l.id) throw new Error('PILOT.addLayer needs an id');
+964311	    layers = layers.filter(function (x) { return x.id !== l.id; });
+964312	    if (l.order == null) l.order = 50; if (l.visible == null) l.visible = true; l._ms = 0;
+964313	    layers.push(l); layers.sort(function (a, b) { return a.order - b.order; });
+964314	    credits(); return l;
+964315	  PILOT.removeLayer = function (id) { var n = layers.length; layers = layers.filter(function (l) { return l.id !== id; }); if (n !== layers.length) credits(); };
+964316	  PILOT.layer = function (id) { for (var i = 0; i < layers.length; i++) if (layers[i].id === id) return layers[i]; return null; };
+964317	  PILOT.layers = function () { return layers.slice(); };
+964318	  PILOT.setLayerVisible = function (id, on) { var l = PILOT.layer(id); if (l) { l.visible = !!on; credits(); } return l; };
+964319	  PILOT.registerMode = function (name, m) { if (!name || !m) return; modes[name] = m; if (name === mode) credits(); };
+964320	  PILOT.setMode = function (name) {
+964321	    if (!modes[name]) { warnOnce('mode ' + name, 'unknown mode (no-op)'); return mode; }
+964322	    if (name === mode) return mode;
+964323	    var old = modes[mode]; if (old && old.exit) try { old.exit(); } catch (e) { warnOnce('mode exit ' + mode, e); }
+964324	    mode = name; var m = modes[name]; if (m.enter) try { m.enter(); } catch (e) { warnOnce('mode enter ' + name, e); }
+964325	    credits(); PILOT.emit('mode', { name: name }); return mode;
+964326	  PILOT.mode = function () { return mode; };
+964333	    Fbase = Math.max(Wd, Ht) * 0.62; F = Fbase * fovK;
+964334	    layoutSlots(); PILOT.emit('resize', { w: Wd, h: Ht });
+964344	  function drawSky() {
+964349	  function drawGrid(g, v) {   // offline / loading / high: stylised grid in the simulator's wire look, spacing grows with height
+964350	    var agl = Math.max(1, v.cam.agl), step = 100 * Math.pow(10, Math.max(0, Math.floor(Math.log(agl / 250) / Math.LN10))), big = step * 10, RR = step * 30;
+964351	    var gx = Math.round(cam.x / step) * step, gy = Math.round(cam.y / step) * step;
+964352	    cx.lineWidth = 1;
+964353	    for (var k = -RR; k <= RR; k += step) {
+964354	      cx.strokeStyle = (gx + k) % big === 0 ? 'rgba(0,255,255,.28)' : 'rgba(0,255,255,.09)';
+964355	      cx.beginPath(); line3([gx + k, gy - RR, 0], [gx + k, gy + RR, 0]); cx.stroke();
+964356	      cx.strokeStyle = (gy + k) % big === 0 ? 'rgba(0,255,255,.28)' : 'rgba(0,255,255,.09)';
+964357	      cx.beginPath(); line3([gx - RR, gy + k, 0], [gx + RR, gy + k, 0]); cx.stroke();
+964358	  var lastMissing = 1;
+964359	  function drawSat(g, v) {
+964360	    if (NO_NET || lastMissing || !satOK) drawGrid(g, v);
+964361	    if (NO_NET) return;
+964362	    var agl = Math.max(1, v.cam.agl), missing = 0;
+964363	    var z = clamp(15 - Math.round(Math.log(Math.max(1, agl / 450)) / Math.LN2), 10, 15);
+964364	    var ahead = clamp(agl / Math.tan(Math.max(0.12, -cam.pitch)), 300, 30000) * 0.6;
+964365	    var ll = toLL(cam.x + Math.sin(cam.yaw) * ahead, cam.y + Math.cos(cam.yaw) * ahead), t = tileXY(ll[0], ll[1], z), tx = Math.floor(t[0]), ty = Math.floor(t[1]);
+964366	    var flat = agl > 3000, R = Wd < 600 ? (z < 15 ? 2 : 1) : 2, N = flat ? 3 : Wd < 600 ? 4 : 6;
+964367	    var hz = function (X, Y) { return flat ? 0 : ground(X, Y); };
+964368	    for (var y = ty - R; y <= ty + R; y++) for (var x = tx - R; x <= tx + R; x++) {
+964369	      var tl = tileImg(x, y, z); if (!tl.ok) { missing++; continue; }
+964370	      tileGeo(tl); tl.used = frameNo;
+964371	      var w = tl.se[0] - tl.nw[0], h = tl.se[1] - tl.nw[1];
+964372	      for (var j = 0; j < N; j++) for (var i = 0; i < N; i++) {
+964373	        var c = [], u = [], ok = true;
+964374	        for (var m = 0; m < 4; m++) {
+964375	          var qx = i + (m === 1 || m === 2 ? 1 : 0), qy = j + (m >= 2 ? 1 : 0), X = tl.nw[0] + w * qx / N, Y = tl.nw[1] + h * qy / N, cc = cam3(X, Y, hz(X, Y));
+964376	          if (cc[2] < NEAR * 4) { ok = false; break; } c.push(scr(cc)); u.push([256 * qx / N, 256 * qy / N]);
+964377	        if (!ok) continue;
+964378	        drawTri(tl.im, c[0], c[1], c[2], u[0], u[1], u[2]); drawTri(tl.im, c[0], c[2], c[3], u[0], u[2], u[3]);
+964379	    lastMissing = missing; pruneTiles();
+964380	  modes.sat = { title: 'Satellite', ground: drawSat };
+964381	  modes.grid = { title: 'Grid', credit: CREDIT.off.replace('Imagery offline: ', 'Ground: '), ground: drawGrid };
+964382	  function drawPlaces(g, v, now) {
+964384	    var pulse = REDUCED ? 0 : (now / 1000) % 1, far = v.lod >= 3 ? 0 : 7000;
+964387	      var d = Math.hypot(t.p[0] - cam.x, t.p[1] - cam.y); if (d > far) return;
+964388	      var gk = KV[t.kv], u = t.u, vv = [-u[1], u[0]], o = t.p, gz = t.gz || 0;
+964389	      var X = function (a, l, z) { return [o[0] + u[0] * a + vv[0] * l, o[1] + u[1] * a + vv[1] * l, z * share + gz]; };
+964392	      if (d < 2200) gk.lat.forEach(function (s) { line3(X(s[0], s[1], s[2]), X(s[3], s[4], s[5])); });
+964393	      else { line3(X(0, 0, 0), X(0, 0, gk.H)); line3(X(0, -gk.arm[1], gk.armZ[1] * gk.H), X(0, gk.arm[1], gk.armZ[1] * gk.H)); }
+964396	        var nx = t.next, nv = [-nx.u[1], nx.u[0]], span = dist(o, nx.p), sag = span * span / (8 * gk.a);
+964397	        cx.strokeStyle = gk.col; cx.globalAlpha = .8; cx.beginPath();
+964398	        gk.att.forEach(function (at) {
+964403	          var s = pulse, at = gk.att[2], A = X(0, at[0], at[1]), B = [nx.p[0] + nv[0] * at[0], nx.p[1] + nv[1] * at[0], at[1] + (nx.gz || 0)];
+964405	          if (c3[2] > NEAR) { var q = scr(c3); cx.fillStyle = '#fff'; cx.shadowColor = gk.col; cx.shadowBlur = 8; cx.beginPath(); cx.arc(q[0], q[1], Math.max(1.5, 160 / c3[2]), 0, 7); cx.fill(); cx.shadowBlur = 0; }
+964413	  function pickPlaces(sx, sy, v) {
+964414	    var best = null, bd = 24;
+964415	    subs.forEach(function (s) { var p = v.projectXYZ(s.p[0], s.p[1], ground(s.p[0], s.p[1]) + 15); if (p) { var d = Math.hypot(p.x - sx, p.y - sy); if (d < bd) { bd = d; best = s; } } });
+964416	    return best ? { title: best.name, cap: 'SUBSTATION (OPENSTREETMAP)', lat: best.lat, lon: best.lon,
+964417	      html: '<p class="dim">Mapped in OpenStreetMap (ODbL), as published in the GridAtlas atlas-v9 release, within 6 km of a place named in code.</p>' } : null;
+964418	  function drawBeacon(g, v, now) {   // beacon at the target of the last flyTo (a code place or a module's real asset)
+964419	    if (!target) return;
+964420	    var tp = toLocal(target.lat, target.lon), bz = ground(tp[0], tp[1]), hgt = Math.max(160, v.cam.agl * 0.25), b0 = cam3(tp[0], tp[1], bz), b1 = cam3(tp[0], tp[1], bz + hgt);
+964421	    var sg = seg(b0, b1); if (!sg) return;
+964422	    var ph = REDUCED ? 1 : 0.6 + 0.4 * Math.sin(now / 300);
+964423	    cx.strokeStyle = 'rgba(0,255,255,' + ph + ')'; cx.lineWidth = 3; cx.beginPath(); cx.moveTo(sg[0][0], sg[0][1]); cx.lineTo(sg[1][0], sg[1][1]); cx.stroke();
+964424	    var rr = Math.max(40, v.cam.agl * 0.06);
+964425	    cx.beginPath(); for (var k = 0; k <= 32; k++) { var a = k / 32 * Math.PI * 2, r = rr + (REDUCED ? 0 : (now / 20) % 60 * rr / 40); line3([tp[0] + Math.cos(a) * r, tp[1] + Math.sin(a) * r, bz], [tp[0] + Math.cos(a + 0.2) * r, tp[1] + Math.sin(a + 0.2) * r, bz]); }
+964426	    cx.lineWidth = 1.5; cx.stroke();
+964427	    if (b1[2] > NEAR && target.label) { var q = scr(b1); cx.fillStyle = '#00ffff'; cx.font = 'bold 12px ui-monospace,monospace'; cx.fillText(target.label.slice(0, 40), q[0] + 6, q[1]); }
+964428	  PILOT.addLayer({ id: 'places', title: 'Grid round places named in code (OpenStreetMap)', order: 40, credit: CREDIT.osm, draw: drawPlaces, pick: pickPlaces });
+964429	  PILOT.addLayer({ id: 'beacon', title: 'Target beacon', order: 80, draw: drawBeacon });
+964430	  function drawStreaks() {   // FAST MODE speed streaks (W01-S09), never under reduced motion
+964431	    if (REDUCED || cam.speed < 300) return;
+964432	    var n = Math.min(70, Math.round((cam.speed - 300) / 30)), m = Math.max(Wd, Ht) * 0.5, sp = Math.min(1, cam.speed / 2500);
+964433	    cx.save(); cx.strokeStyle = 'rgba(156,219,255,' + (0.15 + 0.25 * sp) + ')'; cx.lineWidth = 1; cx.beginPath();
+964434	    for (var i = 0; i < n; i++) { var a = Math.random() * 6.2832, r0 = (0.3 + Math.random() * 0.6) * m, len = r0 * (0.08 + 0.3 * sp), ca = Math.cos(a), sa = Math.sin(a);
+964435	      cx.moveTo(Wd / 2 + ca * r0, Ht / 2 + sa * r0); cx.lineTo(Wd / 2 + ca * (r0 + len), Ht / 2 + sa * (r0 + len)); }
+964436	    cx.stroke(); cx.restore(); streaks += n;
+964437	  function drawLayers(now) {
+964438	    for (var i = 0; i < layers.length; i++) {
+964439	      var l = layers[i]; if (l.visible === false || !l.draw) continue;
+964440	      var t = performance.now(); cx.save();
+964441	      try { l.draw(cx, view, now); } catch (e) { warnOnce('layer ' + l.id, e); }
+964442	      cx.restore(); l._ms = l._ms * 0.9 + (performance.now() - t) * 0.1;
+964443	  // ---- frame loop
+964445	    var raw = Math.min(0.1, Math.max(0, (now - last) / 1000)); last = now; frameNo++;
+964446	    if (raw > 0) fps = fps * 0.95 + (1 / raw) * 0.05;
+964447	    var dt = Math.min(0.05, raw) * timeScale, agl0 = cam.z - ground(cam.x, cam.y);
+964448	    demPause = agl0 > 3000 || imgPause;
+964449	    if (flight) flyStep(raw * timeScale);
+964451	      if (steerFn) steerStep(dt);
+964452	      var vmax = steerFn ? FASTV[3] : FASTV[fast];
+964454	      cam.pitch = clamp(cam.pitch + input.pitch * dt * 0.7, -1.45, 0.3);
+964455	      if (input.thr) { cam.speed = clamp(cam.speed + input.thr * dt * Math.max(30, vmax * 0.25), 0, vmax); cruise = cam.speed; }
+964456	      else {   // eased speed change: capped acceleration, exponential settle, and a small linear term so it lands
+964457	        var df = cruise - cam.speed, dv = df * Math.min(1, dt * (fast || cam.speed > 150 ? 1.1 : 1.5)), amax = 600 * dt;
+964458	        if (Math.abs(dv) < 80 * dt) dv = clamp(df, -80 * dt, 80 * dt);
+964459	        cam.speed += clamp(dv, -amax * 1.5, amax); }
+964461	      cam.z += input.lift * dt * (80 + Math.max(0, agl0) * 0.4);
+964462	      if (input.lift) settle = false;
+964463	      var g = ground(cam.x, cam.y), agl = cam.z - g;
+964464	      if (cam.speed > 160 && !steerFn) { var floor = cam.speed * 2.5; if (agl < floor) cam.z += (g + floor - cam.z) * Math.min(1, dt * 0.8); settle = false; }   // FAST climbs so the ground stays readable
+964465	      else if (settle) { var tz = g + 400; if (cam.z > tz + 5) cam.z += (tz - cam.z) * Math.min(1, dt * 0.5); else settle = false; }
+964466	      cam.z = clamp(cam.z, g + 15, 14000);
+964467	    if (Math.hypot(cam.x, cam.y) > 20000) { var ll = toLL(cam.x, cam.y); setOrigin(ll[0], ll[1]); }   // floating origin follows the camera
+964468	    var fk = REDUCED ? 1 : 1 - 0.16 * Math.min(1, Math.sqrt(cam.speed / 2500)); fovK += (fk - fovK) * Math.min(1, raw * 2); F = Fbase * fovK;
+964469	    setBasis(); view = makeView();
+964470	    PILOT.emit('frame', { dt: dt, now: now });
+964472	    drawSky();
+964473	    var m = modes[mode] || modes.sat;
+964474	    cx.save(); try { m.ground(cx, view, now); } catch (e) { warnOnce('mode ' + mode, e); cx.restore(); cx.save(); drawGrid(cx, view); } cx.restore();
+964475	    drawLayers(now); drawStreaks(); hud();
+964476	    if (frameNo % 30 === 0) layoutSlots();
+964478	    try { frame(now); } catch (e) { warnOnce('frame', e); }
+964482	  // ---- steer hook (W09 request): a module flies continuously; any user input hands control back
+964483	  var steerFn = null;
+964484	  function userTook() { cancelFlight('cancelled'); if (steerFn) { steerFn = null; PILOT.emit('steer:cancel', {}); } }
+964485	  PILOT.steer = function (fn) { steerFn = typeof fn === 'function' ? fn : null; if (steerFn) cancelFlight('cancelled'); return !!steerFn; };
+964486	  function steerStep(dt) {
+964487	    var r; try { r = steerFn(dt); } catch (e) { warnOnce('steer', e); r = null; }
+964488	    if (!r) { steerFn = null; PILOT.emit('steer:cancel', { reason: 'ended' }); return; }
+964489	    if (r.hdg != null && isFinite(r.hdg)) { var dy = turn(cam.yaw, +r.hdg * RAD), cap = (0.5 + Math.min(1, cam.speed / 400)) * dt; cam.yaw += clamp(dy, -cap, cap); }
+964490	    if (r.speed != null && isFinite(r.speed)) cruise = clamp(+r.speed, 0, FASTV[3]);
+964491	    if (r.agl != null && isFinite(r.agl)) { var tz = ground(cam.x, cam.y) + clamp(+r.agl, 15, 12000); cam.z += (tz - cam.z) * Math.min(1, dt * 0.8); }
+964492	    if (r.pitch != null && isFinite(r.pitch)) cam.pitch += (clamp(+r.pitch, -1.45, 0.3) - cam.pitch) * Math.min(1, dt * 2);
+964493	  // ---- controls: keyboard + pointer
+964502	    if (k === 'n' || k === ']') { flyToPlace(idx + 1); e.preventDefault(); return; }
+964503	    if (k === 'p' || k === '[') { flyToPlace(idx - 1); e.preventDefault(); return; }
+964504	    if (k === 'f') { setFast(e.shiftKey ? 0 : (fast + 1) % 4); e.preventDefault(); return; }
+964506	    if (k === 'escape') { if (openName) { closePanel(); return; } if (cardMode === 'ext') { showCard(null); return; } location.href = backURL(); return; }
+964507	    if (['w', 'a', 's', 'd', 'q', 'e', ' ', 'shift', 'arrowup', 'arrowdown', 'arrowleft', 'arrowright'].indexOf(k) >= 0) { keys[k] = true; if (k !== 'shift') userTook(); applyKeys(); e.preventDefault(); }
+964510	  // tap (W01-S14): a short press without movement picks a layer item, else reports the ground point
+964511	  function groundHit(sx, sy) {
+964512	    if (!basis) return null;
+964513	    var b = basis, a = (sx - Wd / 2) / F, c = (Ht / 2 - sy) / F;
+964514	    var d = [b.r[0] * a + b.up[0] * c + b.fw[0], b.r[1] * a + b.up[1] * c + b.fw[1], b.up[2] * c + b.fw[2]];
+964515	    if (d[2] >= -1e-4) return null;
+964516	    var gz = ground(cam.x, cam.y), t = (gz - cam.z) / d[2]; if (t <= 0 || t > 400000) return null;
+964517	    gz = ground(cam.x + d[0] * t, cam.y + d[1] * t); t = Math.max(0, (gz - cam.z) / d[2]);
+964518	    return toLL(cam.x + d[0] * t, cam.y + d[1] * t);
+964520	    if (!view) return;
+964521	    for (var i = layers.length - 1; i >= 0; i--) {
+964522	      var l = layers[i], r = null; if (l.visible === false || !l.pick) continue;
+964523	      try { r = l.pick(sx, sy, view); } catch (e) { warnOnce('layer ' + l.id + ' pick', e); }
+964524	      if (r) { showCard({ title: r.title, html: r.html, lat: r.lat, lon: r.lon, cap: r.cap || String(l.title || l.id).toUpperCase(), id: r.id }); PILOT.emit('pick', { layer: l.id, item: r }); return; }
+964525	    var hit = groundHit(sx, sy); if (hit) PILOT.emit('tap', { lat: hit[0], lon: hit[1], sx: sx, sy: sy });
+964526	  PILOT._tap = tapAt;
+964528	  cv.addEventListener('pointerdown', function (e) { down = { x: e.clientX, y: e.clientY, lx: e.clientX, ly: e.clientY, t: performance.now(), id: e.pointerId, moved: false }; try { cv.setPointerCapture(e.pointerId); } catch (x) {} });
+964529	  cv.addEventListener('pointermove', function (e) {
+964530	    if (!down || e.pointerId !== down.id) return;
+964531	    if (!down.moved && Math.hypot(e.clientX - down.x, e.clientY - down.y) > 8) { down.moved = true; userTook(); }
+964532	    if (down.moved) { cam.yaw += (e.clientX - down.lx) * 0.004; cam.pitch = clamp(cam.pitch - (e.clientY - down.ly) * 0.003, -1.45, 0.3); }
+964533	    down.lx = e.clientX; down.ly = e.clientY;
+964534	  cv.addEventListener('pointerup', function (e) {
+964535	    if (down && e.pointerId === down.id && !down.moved && performance.now() - down.t < 600) { var r = cv.getBoundingClientRect(); tapAt(e.clientX - r.left, e.clientY - r.top); }
+964537	  cv.addEventListener('pointercancel', function () { down = null; });
+964538	  cv.addEventListener('wheel', function (e) { cam.speed = cruise = clamp(cam.speed - e.deltaY * 0.05 * Math.max(1, FASTV[fast] / 140), 0, FASTV[fast]); userTook(); e.preventDefault(); }, { passive: false });
+964546	  joy.addEventListener('pointerdown', function (e) { jid = e.pointerId; joy.setPointerCapture(jid); userTook(); joyMove(e); e.preventDefault(); });
+964550	    var p = b.getAttribute('data-hold').split(':'), on = function (e) {
+964551	      userTook();
+964552	      if (p[0] === 'thr') { cruise = clamp(cruise + (+p[1]) * Math.max(15, FASTV[fast] / 9), 0, FASTV[fast]); e.preventDefault(); return; }
+964553	      btnState[p[0]] = +p[1]; applyKeys(); e.preventDefault(); }, off = function () { btnState[p[0]] = 0; applyKeys(); };
+964555	  $('b-next').addEventListener('click', function () { flyToPlace(idx + 1); });
+964556	  $('b-prev').addEventListener('click', function () { flyToPlace(idx - 1); });
+964558	  if (W.innerWidth < 600) $('card').classList.add('min');   // phones: the card starts collapsed so the view is clear (UI review)
+964559	  if ($('keys')) $('keys').textContent += ' · F fast mode (Shift+F off) · tap or click the ground to inspect';
+964562	  // ---- debug / tests (W01-S20)
+964563	  PILOT.debug = function () {
+964564	    return { fps: Math.round(fps), layers: layers.map(function (l) { return { id: l.id, ms: Math.round((l._ms || 0) * 1000) / 1000, visible: l.visible !== false }; }),
+964565	             origin: [lat0, lon0], fast: fast, mode: mode, streaks: streaks, tiles: nTiles, imgPause: imgPause, demPause: demPause,
+964566	             flight: flight ? { arc: flight.arc, u: Math.min(1, flight.el / flight.s), s: flight.s } : null, ready: isReady };
+964567	  // ---- start: #at=lat,lon[,alt] or the place for ?file=ID, #sec=N&block=B, #place=I
+964568	  function params() { var o = {}; (location.search.slice(1) + '&' + location.hash.slice(1)).split('&').forEach(function (kv) { var p = kv.split('='); if (p[0]) { try { o[p[0]] = decodeURIComponent(p[1] || ''); } catch (e) { o[p[0]] = p[1] || ''; } } }); return o; }
+964569	  function atParam(o) {
+964570	    if (o.at == null) return null; var a = o.at.split(',').map(Number);
+964571	    return a.length >= 2 && isFinite(a[0]) && isFinite(a[1]) && Math.abs(a[0]) <= 85 && Math.abs(a[1]) <= 180 ? a : null;
+964574	    var at = atParam(o); if (at) return { at: at };
+964584	  function begin(s) {
+964585	    if (s.note) PILOT.note(s.note, 7000);
+964586	    if (s.at) { setOrigin(s.at[0], s.at[1]); flyTo(s.at[0], s.at[1], { alt: s.at[2], source: 'url', _swoop: true }); }
+964587	    else flyToPlace(s.i, false, true);
+964589	    W.__pilot = { cam: cam, flyTo: function (i, instant) { return flyToPlace(i, instant); }, idx: function () { return idx; }, place: function () { return P; }, sat: function () { return satOK; }, towers: function () { return towers.length; } };
+964590	    last = performance.now(); requestAnimationFrame(step);
+964591	    fireReady();
+964596	    DATA = d; begin(pick());
+964597	  }).catch(function (e) {
+964598	    var at = atParam(params());
+964599	    PILOT.note('Pilot could not load its places (' + e.message + ').' + (at ? '' : ''), 9000);
+964600	    if (at && !isReady) begin({ at: at });
+964615	- Clipping: a line is cut into runs of consecutive vertices inside RADIUS_KM (each run extended by one vertex at
+964616	  either end so it reaches the edge); separate runs stay separate polylines and are never joined across a gap.
+964617	Derived-cache exception (photon rule): pilot-places.json is a small DERIVED CACHE, not a copy of a dataset. It holds
+964618	rounded subsets (<= 24 line runs and <= 12 substations within RADIUS_KM of each code place) of the GridAtlas
+964619	atlas-v9 release named in GA_REL, pinned by commit and blob in context_sources, so the first view draws without a
+964620	network fetch. The live Pilot grid layers (pilot-grid.js) stream the current GridAtlas release instead; the two
+964621	releases can differ, and the file says which one it used (cache_exception).
+964730	                for pts in clip_runs(coords, c):
+964744	        'cache_exception': {'kind': 'derived cache (photon rule exception)', 'source_release': GA_REL,
+964745	                            'note': 'Rounded line/substation subsets within %g km of each code place; the live grid layers stream the current GridAtlas release.' % RADIUS_KM},
+964747	def clip_runs(coords, c, radius_km=RADIUS_KM):
+964748	    """Clip a polyline ([lon, lat] vertices) to the circle of radius_km round c = (lat, lon), segment by segment.
+964749	    Each segment is cut exactly where it crosses the circle (on a local tangent plane at c, R 6378.137 km), so no
+964750	    vertex inside is dropped and the line ends on the circle. Pieces chain into one run only where they connect (the
+964751	    segment ended inside and the next starts there); a line that leaves and re-enters gives separate runs, never a
+964752	    chord across the gap."""
+964753	    lat0, lon0 = c
+964754	    k = math.pi / 180 * 6378.137
+964755	    kx = k * math.cos(math.radians(lat0))
+964756	    P = [((q[0] - lon0) * kx, (q[1] - lat0) * k) for q in coords]
+964757	    back = lambda x, y: [lon0 + x / kx, lat0 + y / k]
+964758	    runs, cur = [], None
+964759	    for i in range(len(P) - 1):
+964760	        (ax, ay), (bx, by) = P[i], P[i + 1]
+964761	        dx, dy = bx - ax, by - ay
+964762	        A = dx * dx + dy * dy
+964763	        B = 2 * (ax * dx + ay * dy)
+964764	        C = ax * ax + ay * ay - radius_km * radius_km
+964765	        if A == 0:
+964766	            cur = None if C > 0 else cur
+964767	        disc = B * B - 4 * A * C
+964768	        if disc <= 0:
+964769	            cur = None
+964770	        r = math.sqrt(disc)
+964771	        t0, t1 = max(0.0, (-B - r) / (2 * A)), min(1.0, (-B + r) / (2 * A))
+964772	        if t0 >= t1:
+964773	        p0 = coords[i] if t0 == 0 else back(ax + dx * t0, ay + dy * t0)
+964774	        p1 = coords[i + 1] if t1 == 1 else back(ax + dx * t1, ay + dy * t1)
+964775	        if cur is not None and t0 == 0:
+964776	            cur.append(p1)
+964777	            cur = [p0, p1]
+964778	            runs.append(cur)
+964779	        if t1 < 1:
+964780	    return runs
+964786	"""Build theme/pilot-estate.js: estate originals vendored VERBATIM for the Pilot page (W10 CAPSTAN-41).
+964787	    python3 tools/explore/theme/pilot_estate.py            # writes theme/pilot-estate.js from the pinned clones
+964788	    python3 tools/explore/theme/pilot_estate.py --check    # exit 1 if the committed file differs
+964789	Each block is the source text at a pinned commit with only the leading `export ` keyword removed, so the code keeps
+964790	its estate identity (Modular Star families, Spiders genome hashes) and test_pilot_geo.py can prove it byte for byte.
+964791	It is a plain script (CONTRACT.md section 1), wrapped in one IIFE; each source sits in its own function scope.
+964792	import argparse, hashlib, re, subprocess, sys
+964793	OUT = HERE / 'pilot-estate.js'
+964794	# (name, repo, commit, path, first line, last line or None = whole file, exported names, licence)
+964795	BLOCKS = [
+964796	    ('geo', 'grid-distance-maths', '8e91b07d8312acca5bcaef43e839f06a3b1d642a', 'src/geodesy.mjs', 1, None,
+964797	     ['R_ATLAS', 'R_MEAN', 'R_UK', 'WGS84', 'curvatureKm', 'localScaleKm', 'distanceKm', 'distanceEllipsoidalKm', 'pathLengthKm',
+964798	      'initialBearingDeg', 'destinationPoint', 'distanceToSegmentKm', 'distanceToLineKm', 'geodesicCircle', 'circleApproximationError',
+964799	      'polygonAreaKm2', 'areaUnits', 'SpatialIndex', 'STRAIGHT_LINE_CAVEAT'], 'Apache-2.0'),
+964800	    ('engine', 'ventus-grid-engine', 'ad566356a44e006682e956483d569f31ddbb9630', 'engine/v9-geodesy.js', 1, None,
+964801	     ['EARTH_RADIUS_KM', 'distanceKm', 'representativePoint', 'voltagesKv', 'destinationPoint', 'initialBearingDeg', 'schema'], 'Apache-2.0'),
+964802	    # The lightning context engine GridAtlas's lab imports (atlas/labs/lightning-grid/app.mjs), at that exact revision.
+964803	    # Its dependencies are byte-identical at ad56635 and 69b4e88 (same blobs), so 'engine' above serves both.
+964804	    ('nearest', 'ventus-grid-engine', '69b4e88c8464f0310bd67e47ec83ee8afa9e1921', 'engine/v9-nearest-search.js', 1, None,
+964805	     ['normalise', 'index', 'schema'], 'Apache-2.0'),
+964806	    ('deeplink', 'ventus-grid-engine', '69b4e88c8464f0310bd67e47ec83ee8afa9e1921', 'deeplink/contract.js', 1, None,
+964807	     ['IDENTITY_PARAM', 'PARAMS', 'CANONICAL_RECEIVER', 'RETIRED_RECEIVERS', 'isRetiredReceiver', 'buildDeepLink', 'parseDeepLink'], 'Apache-2.0'),
+964808	    ('lightning', 'ventus-grid-engine', '69b4e88c8464f0310bd67e47ec83ee8afa9e1921', 'engine/lightning-click-context.js', 1, None,
+964809	     ['schema', 'caveat', 'solarMarkerRadiusPx', 'lightningMarker', 'createLightningContextEngine', 'postEventDiligence', 'lightningElectricalScenario'], 'Apache-2.0'),
+964810	# import specifier -> earlier block that provides it
+964811	IMPORTS = {'./v9-geodesy.js': 'engine', './v9-nearest-search.js': 'nearest', '../deeplink/contract.js': 'deeplink'}
+964812	IMPORT_RE = re.compile(r"^import \{([^}]*)\} from '([^']+)';$", re.M)
+964813	def rewrite_imports(text: str) -> str:
+964814	    """`import { a, b as c } from './x.js';` -> `const { a, b: c } = <block>;` (the only other change besides export)."""
+964816	        names = ', '.join(n.strip().replace(' as ', ': ') for n in m.group(1).split(',') if n.strip())
+964817	        return f'const {{ {names} }} = {IMPORTS[m.group(2)]};'
+964818	    return IMPORT_RE.sub(sub, text)
+964819	EXPORT_RE = re.compile(r'^export (?=(?:const|let|function|class|async function) )', re.M)
+964820	def source(repo: str, commit: str, path: str) -> bytes:
+964821	    return subprocess.run(['git', '-C', str(SRC / repo), 'show', f'{commit}:{path}'], capture_output=True, check=True).stdout
+964822	def vendored(text: str, a: int, b: int | None) -> str:
+964823	    return rewrite_imports(EXPORT_RE.sub('', '\n'.join(lines[a - 1:b] if b else lines)))
+964824	def build() -> str:
+964825	    head = ['/* Pilot module "estate" (W10 / CAPSTAN-41): estate originals vendored VERBATIM, as PILOT.estate. GENERATED by',
+964826	            '   theme/pilot_estate.py; do not edit by hand. Each block below is the pinned source with only the leading',
+964827	            '   `export ` keyword removed and each `import {..} from` turned into `const {..} = <earlier block>` (identity kept for',
+964828	            '   Modular Star / Spiders); test_pilot_geo.py checks it byte for byte.',
+964829	            '   PILOT.geo = PILOT.estate.geo: the ONE geodesy for Drone View. Earth model R_ATLAS = 6378.137 km, as GridAtlas, the',
+964830	            '   Ventus Grid Engine and Pipeline News, so the same two points give the same number everywhere; a screening',
+964831	            '   approximation (about 0.1 % from the ellipsoid in the UK). Every distance is straight-line, never a route.']
+964832	    body = []
+964833	    for name, repo, commit, path, a, b, names, lic in BLOCKS:
+964834	        raw = source(repo, commit, path)
+964835	        rng = f'#L{a}-L{b}' if b else ''
+964836	        head.append(f'   {name}: Ventusltd/{repo}@{commit} {path}{rng} (file sha256 {hashlib.sha256(raw).hexdigest()}, {lic}, Ventus Ltd)')
+964837	        body.append(f'  // ==== {name}: Ventusltd/{repo}@{commit} {path}{rng} (verbatim, export keywords removed)\n'
+964838	                    f'  var {name} = (function () {{\n// >>> {name} begin\n{vendored(raw.decode("utf-8"), a, b)}\n// <<< {name} end\n'
+964839	                    f'    return {{ {", ".join(f"{n}: {n}" for n in names)} }};\n  }})();')
+964840	    head.append('*/')
+964841	    glue = '''  // ==== glue (W10): PILOT-order helpers and wiring; no maths of its own
+964842	  P.bearing = geo.bearing;'''
+964843	    return '\n'.join(head) + '\n(function () {\n  \'use strict\';\n' + '\n'.join(body) + '\n' + glue + '\n})();\n'
+964845	    new = build()
+964847	        ok = OUT.read_text(encoding='utf-8') == new
+964848	        print('pilot-estate.js up to date' if ok else 'pilot-estate.js differs from the pinned sources')
+964850	    OUT.write_text(new, encoding='utf-8')
+964851	    print(f'wrote {OUT} ({len(new)} bytes)')
+964910	    # imagery + terrain, plus GridAtlas published data (PILOT.data.GA, Pilot-200 CONTRACT.md section 9)
+964911	    assert {'server.arcgisonline.com', 's3.amazonaws.com'} <= hosts <= {'server.arcgisonline.com', 's3.amazonaws.com', 'ventusltd.github.io'}
+964914	        for h in hosts & {'server.arcgisonline.com', 's3.amazonaws.com'}:   # newer hosts: test_pilot_static.ALLOWED_HOSTS
+965007	"""OS grid parity: pilot-goto.js's 11 BNG functions vs their source bng.mjs (W10 CAPSTAN-41; THEODOLITE-19 STAR-1 #1).
+965008	Source: Ventusltd/globalgrid2050@9a12d0e24526a90dc1c75ac7d372c95e58d0c8ad
+965009	solar-design-studio/202609271853-site-world/world/bng.mjs:45-212 (families 144670-144680). The block between the
+965010	"OS National Grid (pure maths)" and "query classifier" markers in pilot-goto.js is evaluated on its own and compared
+965011	with the original over a lattice across GB. Needs node and the globalgrid2050 clone (skips otherwise).
+965012	Run: python3 -m pytest -q tools/explore/theme/test_pilot_bng.py
+965013	import json, shutil, subprocess
+965014	GG = Path('/home/claude/src/globalgrid2050')
+965015	SHA = '9a12d0e24526a90dc1c75ac7d372c95e58d0c8ad'
+965016	PATH = 'solar-design-studio/202609271853-site-world/world/bng.mjs'
+965017	@pytest.mark.skipif(not shutil.which('node') or not (GG / '.git').exists(), reason='node or globalgrid2050 clone unavailable')
+965018	def test_goto_bng_matches_source(tmp_path):
+965019	    src = subprocess.run(['git', '-C', str(GG), 'show', f'{SHA}:{PATH}'], capture_output=True, text=True).stdout
+965020	    assert 'wgs84ToBng' in src
+965021	    (tmp_path / 'bng.mjs').write_text(src)
+965022	    goto = (HERE / 'pilot-goto.js').read_text()
+965023	    a = goto.index('OS National Grid (pure maths)'); a = goto.index('\n', a) + 1
+965024	    b = goto.index('// ----', a)
+965025	    (tmp_path / 'block.js').write_text(goto[a:b])
+965026	    (tmp_path / 't.mjs').write_text('''
+965028	const B = await import('./bng.mjs');
+965029	const G = new Function(fs.readFileSync(new URL('./block.js', import.meta.url), 'utf8') + '\\nreturn {bngToWgs84, wgs84ToBng, parseGridRef, gridRef};')();
+965030	const v = (p, k, i) => p[k] ?? p[i];
+965031	let maxEN = 0, maxLL = 0, diff = 0, n = 0;
+965032	for (let lat = 50; lat <= 58.5; lat += 0.37) for (let lon = -6; lon <= 1.7; lon += 0.29) {
+965034	  const a = B.wgs84ToBng(lat, lon), b = G.wgs84ToBng(lat, lon);
+965035	  const ae = v(a, 'e', 0), an = v(a, 'n', 1);
+965036	  maxEN = Math.max(maxEN, Math.hypot(ae - v(b, 'e', 0), an - v(b, 'n', 1)));
+965037	  const c = B.bngToWgs84(ae, an), d = G.bngToWgs84(ae, an);
+965038	  maxLL = Math.max(maxLL, Math.abs(v(c, 'lat', 0) - v(d, 'lat', 0)), Math.abs(v(c, 'lon', 1) - v(d, 'lon', 1)));
+965039	  if (String(B.gridRef(ae, an, 10)) !== String(G.gridRef(ae, an, 10))) diff++;
+965040	const pb = B.parseGridRef('TQ 30624 78388'), pg = G.parseGridRef('TQ 30624 78388');
+965041	console.log(JSON.stringify({n, maxEN, maxLL, diff, parse: [v(pb, 'e', 0), v(pb, 'n', 1), v(pg, 'e', 0), v(pg, 'n', 1)]}));
+965042	    r = subprocess.run(['node', 't.mjs'], capture_output=True, text=True, cwd=tmp_path, timeout=120)
+965043	    out = json.loads(r.stdout)
+965044	    assert out['n'] > 600
+965045	    assert out['maxEN'] < 1e-6, out          # metres
+965046	    assert out['maxLL'] < 1e-12, out         # degrees
+965047	    assert out['diff'] == 0, out             # 10-figure grid references identical
+965048	    assert out['parse'][:2] == out['parse'][2:] == [530624, 178388], out
+965049	"""Browser tests for the Pilot / Drone View page with every shipped module (Pilot-200, W10 CAPSTAN-41).
+965050	Builds pilot/ exactly as inject.py publishes it (copy_assets + sync_pilot) into a temp site, serves it locally and
+965051	drives it with Playwright at 390x844 (primary, touch) and 1366x768. Runs with ?offline=1 so no external host is
+965052	contacted; modules must degrade quietly offline (CONTRACT.md section 9). Skips without Playwright/Chromium.
+965053	Screenshots: $PILOT_SHOTS (default /tmp/vk/pilot200/shots).
+965054	Run: python3 -m pytest -q tools/explore/theme/test_pilot_browser.py
+965055	import functools, http.server, importlib.util, json, os, shutil, socketserver, tempfile, threading
+965056	SHOTS = Path(os.environ.get('PILOT_SHOTS', '/tmp/vk/pilot200/shots'))
+965057	MOD_NAMES = sorted(p.stem[6:] for p in HERE.glob('pilot-*.js'))
+965058	ORIGIN = (52.2053, 0.1218)
+965059	CONTRACT_MEMBERS = ('cam', 'camLL', 'flyTo', 'stop', 'onFrame', 'on', 'off', 'emit', 'ready', 'module', 'modules',
+965060	                    'addLayer', 'removeLayer', 'layer', 'layers', 'setLayerVisible', 'registerMode', 'setMode', 'mode',
+965061	                    'hud', 'panel', 'openPanel', 'closePanel', 'card', 'note', 'esc', 'credit', 'toLatLon', 'fromLatLon',
+965062	                    'dist', 'bearing', 'ground', 'setFast', 'fast', 'hash', 'debug', 'data')
+965063	pytestmark = pytest.mark.skipif(CH is None, reason='Playwright unavailable')
+965064	    spec = importlib.util.spec_from_file_location('inject', HERE / 'inject.py')
+965065	    inj = importlib.util.module_from_spec(spec); spec.loader.exec_module(inj)
+965066	    tmp = Path(tempfile.mkdtemp(prefix='pilot-test-'))
+965067	    (tmp / 'theme' / 'play-index.json').write_text('{}')
+965068	    # REPD fixture for the vicinity query-contract tests: one project ~1 km north of ORIGIN (not real data; test only)
+965069	    (tmp / 'pilot' / 'repd-fixture.json').write_text(json.dumps({'schema': 'gridatlas.browser-registry.v1', 'generation': 'test', 'source': {'dataset': 'test fixture'},
+965070	        'records': [{'repd_ref': 'T1', 'name': 'Fixture project', 'technology': 'solar', 'status': 'operational', 'capacity_mw': 5,
+965071	                     'latitude': ORIGIN[0] + 0.009, 'longitude': ORIGIN[1]},
+965072	                    # ranking tie-break fixtures, far from ORIGIN (Highlands), identical names and scores
+965073	                    {'repd_ref': '30', 'name': 'Alpha Glen', 'technology': 'wind_onshore', 'status': 'operational', 'capacity_mw': 50, 'latitude': 57.3, 'longitude': -4.9},
+965074	                    {'repd_ref': '10', 'name': 'Alpha Glen', 'technology': 'wind_onshore', 'status': 'operational', 'capacity_mw': 1, 'latitude': 57.31, 'longitude': -4.91}]}))
+965075	    yield f'http://127.0.0.1:{srv.server_address[1]}/pilot/index.html'
+965076	def browser():
+965077	        yield b
+965078	def _open(browser, url, w, h, reduced=False):
+965079	    ctx = browser.new_context(viewport={'width': w, 'height': h}, has_touch=w < 900, is_mobile=w < 900,
+965080	                              reduced_motion='reduce' if reduced else 'no-preference')
+965081	    pg = ctx.new_page(); errs, ext = [], []
+965082	    pg.on('console', lambda m: errs.append(m.text) if m.type == 'error' else None)
+965083	    pg.on('pageerror', lambda e: errs.append(str(e)))
+965084	    pg.on('request', lambda r: ext.append(r.url) if not r.url.startswith(('http://127.0.0.1', 'data:', 'blob:')) else None)
+965085	    pg.goto(url + '?offline=1', wait_until='load')
+965086	    pg.wait_for_timeout(1200)
+965087	    return ctx, pg, errs, ext
+965088	def _has_pilot(pg):
+965089	    return pg.evaluate('!!(window.PILOT && window.PILOT.version)')
+965090	@pytest.mark.parametrize('w,h', [(390, 844), (1366, 768)])
+965091	def test_loads_clean_no_sideways_scroll_and_taps(served, browser, w, h):
+965092	    ctx, pg, errs, ext = _open(browser, served, w, h)
+965093	    SHOTS.mkdir(parents=True, exist_ok=True)
+965094	    pg.screenshot(path=str(SHOTS / f'pilot-{w}x{h}.png'))
+965095	    assert not errs, errs
+965096	    assert not ext, f'offline=1 must not contact external hosts: {ext[:5]}'
+965097	    sw, iw = pg.evaluate('[document.documentElement.scrollWidth, innerWidth]')
+965098	    assert sw <= iw, f'sideways scroll at {w}: {sw} > {iw}'
+965099	    assert pg.evaluate('(() => { const c = document.getElementById("pv"); return c && c.width > 0 && c.height > 0; })()')
+965100	    if w < 900:
+965101	        small = pg.evaluate('''[...document.querySelectorAll('button, a.pbtn, [role=button], input[type=range], select')]
+965102	            .filter(e => { const s = getComputedStyle(e), r = e.getBoundingClientRect();
+965103	                           return s.visibility !== 'hidden' && s.display !== 'none' && r.width > 0 && r.height > 0 && r.bottom > 0 && r.top < innerHeight; })
+965104	            .filter(e => { const r = e.getBoundingClientRect(); return Math.min(r.width, r.height) < 43.5; })
+965105	            .map(e => (e.id || e.className || e.tagName) + ':' + Math.round(e.getBoundingClientRect().width) + 'x' + Math.round(e.getBoundingClientRect().height))''')
+965106	        assert not small, f'tap targets under 44 px at {w}: {small}'
+965108	def test_contract_surface_and_modules_registered(served, browser):
+965109	    ctx, pg, errs, _ = _open(browser, served, 390, 844)
+965110	    if not _has_pilot(pg):
+965111	        ctx.close(); pytest.skip('core pilot.js does not expose window.PILOT yet (W01)')
+965112	    assert pg.evaluate('window.PILOT.version') == '1'
+965113	    assert pg.evaluate('!!window.__pilot'), 'window.__pilot back-compat'
+965114	    missing = pg.evaluate(f'{list(CONTRACT_MEMBERS)!r}.filter(k => !(k in window.PILOT))')
+965115	    assert not missing, f'PILOT is missing contract members: {missing}'
+965116	    assert pg.evaluate('typeof PILOT.data.fetchJSON') == 'function'
+965117	    assert pg.evaluate('PILOT.offline') is True
+965118	    got = pg.evaluate('PILOT.modules().map(m => m.name)')
+965119	    assert sorted(got) == MOD_NAMES, f'registered {got}, shipped {MOD_NAMES}'
+965120	    d = pg.evaluate('PILOT.debug()')
+965121	    assert {'fps', 'layers', 'origin', 'fast', 'mode'} <= set(d)
+965122	def test_flyto_instant_and_reduced_motion(served, browser):
+965123	    ctx, pg, errs, _ = _open(browser, served, 390, 844, reduced=True)
+965124	    # Durham (54.7761, -1.5733) -> must arrive without a long animation under reduced motion
+965125	    t = pg.evaluate('''(async () => { const t0 = performance.now();
+965126	        await Promise.race([PILOT.flyTo(54.7761, -1.5733, {dist: 0, alt: 300}), new Promise((_, j) => setTimeout(() => j('timeout'), 4000))]);
+965127	        const c = PILOT.camLL(); return [performance.now() - t0, c.lat, c.lon]; })()''')
+965128	    assert t[0] < 2500, f'reduced motion flyTo took {t[0]:.0f} ms'
+965129	    assert pg.evaluate(f'PILOT.dist({t[1]}, {t[2]}, 54.7761, -1.5733)') < 1500
+965130	def test_long_flight_fast_arc_reaches_target(served, browser):
+965131	    ctx, pg, errs, _ = _open(browser, served, 1366, 768)
+965132	    pg.evaluate('PILOT.flyTo(51.5072, -0.1276, {instant: true, dist: 0})')
+965133	    r = pg.evaluate('''(async () => { if ('_timeScale' in PILOT) PILOT._timeScale = 8;
+965135	        await Promise.race([PILOT.flyTo(52.2053, 0.1218, {dist: 0}), new Promise((_, j) => setTimeout(() => j('timeout'), 30000))]);
+965136	        const c = PILOT.camLL(); return [performance.now() - t0, PILOT.dist(c.lat, c.lon, 52.2053, 0.1218)]; })()''')
+965137	    assert r[1] < 1500, f'arrived {r[1]:.0f} m from Cambridge'
+965138	@pytest.mark.parametrize('name', MOD_NAMES)
+965139	def test_module_smoke(served, browser, name):
+965140	    """Each shipped module registers, adds its UI/layers without errors, and survives a flight offline."""
+965141	    ctx, pg, errs, ext = _open(browser, served, 390, 844)
+965142	    assert name in pg.evaluate('PILOT.modules().map(m => m.name)')
+965143	    pg.evaluate('PILOT.flyTo(53.4808, -2.2426, {instant: true})')
+965144	    pg.wait_for_timeout(500)
+965145	    if name == 'goto':
+965146	        assert pg.evaluate('!!(PILOT.goto && typeof PILOT.goto === "object") || !!document.querySelector("[class*=p-goto-], [id^=p-goto-]")')
+965147	    if name == 'modes':
+965148	        for m in pg.evaluate('(PILOT.modes ? Object.keys(PILOT.modes) : [])') or []:
+965149	            pg.evaluate(f'PILOT.setMode({m!r})')
+965150	        pg.evaluate('PILOT.setMode("sat"); PILOT.setMode("map")')
+965151	    assert sw <= iw
+965152	    assert not ext, ext[:5]
+965153	def test_vicinity_query_contract_states(served, browser):
+965154	    """Review finding 1: radius in metres end to end; loaded / empty / error / timeout are distinct and shown."""
+965155	    ctx = browser.new_context(viewport={'width': 390, 'height': 844}, has_touch=True)
+965156	    pg = ctx.new_page()
+965157	    pg.route('**/*', lambda r: r.continue_() if r.request.url.startswith('http://127.0.0.1') else r.abort())
+965158	    pg.goto(served + '?repdsrc=repd-fixture.json', wait_until='load')
+965159	    pg.wait_for_timeout(800)
+965160	    if not pg.evaluate('!!(window.PILOT && PILOT.vicinity && PILOT.layer && PILOT.layer("repd"))'):
+965161	        ctx.close(); pytest.skip('vicinity or repd module not shipped')
+965162	    pg.evaluate('PILOT.layer("repd")._api.load()')
+965163	    lat, lon = ORIGIN
+965164	    # 1) a project 1 km away in a 10 km search is found
+965165	    r = pg.evaluate(f'PILOT.vicinity.deploy({lat}, {lon}, {{radiusKm: 10}}).then(x => ({{st: x.repd.status, n: x.repd.model && x.repd.model.count, km: x.repd.model && x.repd.model.rows[0] && x.repd.model.rows[0].km, ukpn: x.ukpn.status}}))')
+965166	    assert r['st'] == 'ok' and r['n'] == 1 and 0.9 < r['km'] < 1.1, r
+965167	    # 3) a failed fetch (UKPN archive unreachable) is an error, never "0 found"
+965168	    assert r['ukpn'] == 'error', r
+965169	    pg.evaluate('PILOT.openPanel && PILOT.openPanel("vicinity")')
+965170	    pg.evaluate('document.querySelector(".p-vicinity-tab[data-tab=ukpn]") && document.querySelector(".p-vicinity-tab[data-tab=ukpn]").click()')
+965171	    txt = pg.evaluate('(document.querySelector(".p-vicinity-list") || {}).textContent || ""')
+965172	    assert 'not the same as none nearby' in txt, txt
+965173	    # 2) an empty success says the data loaded
+965174	    r = pg.evaluate('PILOT.vicinity.deploy(57.5, -4.5, {radiusKm: 10}).then(x => ({st: x.repd.status, n: x.repd.model && x.repd.model.count}))')
+965175	    assert r == {'st': 'ok', 'n': 0}, r
+965176	    # 4) a delayed reply is a timeout, not an empty result
+965177	    pg.evaluate("""(() => { const o = PILOT.emit; PILOT.emit = function (n, d) { if (n === 'repd:query') { setTimeout(() => o.call(PILOT, n, d), 3000); return; } return o.apply(PILOT, arguments); }; })()""")
+965178	    r = pg.evaluate(f'PILOT.vicinity.deploy({lat}, {lon}, {{radiusKm: 10}}).then(x => x.repd.status)')
+965179	    assert r == 'timeout', r
+965180	def test_no_overlapping_controls_at_390(served, browser):
+965181	    """Fixed controls and HUD clusters do not sit on each other on a phone (canvas, reticle and toasts excluded)."""
+965182	    bad = pg.evaluate('''(() => { const out = [];
+965183	      for (const e of document.querySelectorAll('body *')) { const s = getComputedStyle(e);
+965184	        if (!(s.position === 'fixed' || s.position === 'absolute') || s.display === 'none' || s.visibility === 'hidden') continue;
+965185	        if (e.id === 'pv' || e.classList.contains('reticle') || /toast/.test(e.className) || e.id === 'note') continue;
+965186	        const r = e.getBoundingClientRect(); if (r.width < 30 || r.height < 20) continue;
+965187	        if (out.some(o => o.el.contains(e))) continue;
+965188	        out.push({el: e, id: e.id || String(e.className), r}); }
+965189	      const res = [];
+965190	      for (let i = 0; i < out.length; i++) for (let j = i + 1; j < out.length; j++) { const a = out[i].r, c = out[j].r;
+965191	        const w = Math.min(a.right, c.right) - Math.max(a.left, c.left), h = Math.min(a.bottom, c.bottom) - Math.max(a.top, c.top);
+965192	        if (w > 4 && h > 4 && !out[i].el.contains(out[j].el) && !out[j].el.contains(out[i].el)) res.push(out[i].id + ' x ' + out[j].id); }
+965193	      return res; })()''')
+965194	    assert not bad, f'overlapping controls at 390x844: {bad}'
+965195	def test_repd_ranking_matches_gridatlas_order(served, browser):
+965196	    """GridAtlas rankRepdProjects: score, then name, then repd_ref (numeric); MW plays no part; limit 20."""
+965197	    ctx = browser.new_context(viewport={'width': 390, 'height': 844}); pg = ctx.new_page()
+965198	    pg.goto(served + '?repdsrc=repd-fixture.json', wait_until='load'); pg.wait_for_timeout(600)
+965199	    if not pg.evaluate('!!(window.PILOT && PILOT.layer && PILOT.layer("repd"))'):
+965200	        ctx.close(); pytest.skip('repd module not shipped')
+965201	    refs = pg.evaluate('PILOT.layer("repd")._api.load().then(() => { const A = PILOT.layer("repd")._api; return A.search("Alpha Glen", 20, true).map(m => A.rec(m.i).repd_ref); })')
+965202	    assert refs == ['10', '30'], refs
+965203	def test_vicinity_substations_never_wait_for_optional_layers(served, browser):
+965204	    """CVAA grid-first critical path: substations show as soon as they are known, while REPD is still answering."""
+965205	    if not pg.evaluate('!!(window.PILOT && PILOT.vicinity)'):
+965206	        ctx.close(); pytest.skip('vicinity not shipped')
+965207	    pg.evaluate("""(() => { const o = PILOT.emit; PILOT.emit = function (n, d) { if (n === 'repd:query') { setTimeout(() => o.call(PILOT, n, d), 5000); return; } return o.apply(PILOT, arguments); }; })()""")
+965208	    pg.evaluate(f'void (window.__vd = PILOT.vicinity.deploy({lat}, {lon}, {{radiusKm: 10}}))')
+965209	    pg.wait_for_function('PILOT.vicinity.state().result && PILOT.vicinity.state().result.grid', timeout=1200)
+965210	    early = pg.evaluate('Object.keys(PILOT.vicinity.state().result)')
+965211	    assert 'grid' in early and 'repd' not in early, early
+965212	    assert pg.evaluate('window.__vd.then(x => x.repd.status)') == 'timeout'   # and the slow layer is reported, not zeroed
+965213	"""PILOT.estate / PILOT.geo (theme/pilot-estate.js): the shared geodesy and the engine's voltagesKv (W10 CAPSTAN-41).
+965214	Mirrors upstream tests exactly: grid-distance-maths@8e91b07 test/verify.mjs and test/verify_nearest.mjs are run,
+965215	unchanged, against pilot-estate.js through a two-line ES-module shim standing in for src/geodesy.mjs.
+965216	Needs node and the clone at /home/claude/src/grid-distance-maths (skips otherwise).
+965217	Run: python3 -m pytest -q tools/explore/theme/test_pilot_geo.py
+965218	import json, re, shutil, subprocess
+965219	ESTATE = HERE / 'pilot-estate.js'
+965220	GDM = Path('/home/claude/src/grid-distance-maths')
+965221	GDM_SHA = '8e91b07d8312acca5bcaef43e839f06a3b1d642a'
+965222	NODE = shutil.which('node')
+965223	needs_node = pytest.mark.skipif(not NODE, reason='node not installed')
+965224	def _node(js: str) -> str:
+965225	    r = subprocess.run([NODE, '-e', js], capture_output=True, text=True, cwd=HERE)
+965227	def test_header_pins_sources_with_sha256():
+965228	    head = ' '.join(ESTATE.read_text()[:4000].split())
+965229	    assert f'grid-distance-maths@{GDM_SHA} src/geodesy.mjs' in head
+965230	    assert 'ventus-grid-engine@ad566356a44e006682e956483d569f31ddbb9630 engine/v9-geodesy.js' in head
+965231	    assert len(re.findall(r'file sha256 [0-9a-f]{64}', head)) == 5
+965232	    assert '6378.137' in head and 'screening approximation' in head
+965233	@pytest.mark.skipif(not (GDM / '.git').exists() or not Path('/home/claude/src/ventus-grid-engine/.git').exists(), reason='clones unavailable')
+965234	def test_vendored_blocks_are_verbatim_and_file_is_current():
+965235	    """Identity kept (ASTROLABE-44 STAR-4): each block = pinned source with only 'export ' removed; sha256 pins match."""
+965236	    import hashlib, importlib.util
+965237	    spec = importlib.util.spec_from_file_location('pe', HERE / 'pilot_estate.py'); pe = importlib.util.module_from_spec(spec); spec.loader.exec_module(pe)
+965238	    js = ESTATE.read_text()
+965239	    assert js == pe.build(), 'pilot-estate.js is stale: run python3 tools/explore/theme/pilot_estate.py'
+965240	    for name, repo, commit, path, a, b, names, lic in pe.BLOCKS:
+965241	        raw = pe.source(repo, commit, path)
+965242	        assert f'file sha256 {hashlib.sha256(raw).hexdigest()}' in js
+965243	        block = js.split(f'// >>> {name} begin\n', 1)[1].split(f'\n// <<< {name} end', 1)[0]
+965244	        orig = raw.decode().split('\n'); orig = orig[a - 1:b] if b else orig
+965245	        got = block.split('\n')
+965246	        assert len(got) == len(orig), name
+965247	        changed = [(o, g) for o, g in zip(orig, got) if o != g]
+965248	        assert all(o.startswith(('export ', 'import ')) for o, g in changed), (name, changed[:3])
+965249	        assert all(g == o[len('export '):] or (o.startswith('import ') and g.startswith('const {')) for o, g in changed), name
+965250	@needs_node
+965251	@pytest.mark.skipif(not (GDM / '.git').exists(), reason='grid-distance-maths clone not available')
+965252	@pytest.mark.parametrize('suite', ['verify.mjs', 'verify_nearest.mjs'])
+965253	def test_upstream_suite_passes_against_our_copy(tmp_path, suite):
+965254	    (tmp_path / 'src').mkdir(); (tmp_path / 'test').mkdir()
+965255	    (tmp_path / 'package.json').write_text('{"type": "module"}')
+965256	    names = ['R_ATLAS', 'R_MEAN', 'R_UK', 'WGS84', 'curvatureKm', 'localScaleKm', 'distanceKm', 'distanceEllipsoidalKm', 'pathLengthKm',
+965257	             'initialBearingDeg', 'destinationPoint', 'distanceToSegmentKm', 'distanceToLineKm', 'geodesicCircle',
+965258	             'circleApproximationError', 'polygonAreaKm2', 'areaUnits', 'SpatialIndex', 'STRAIGHT_LINE_CAVEAT']
+965259	    (tmp_path / 'src' / 'geodesy.mjs').write_text(
+965260	        "import { createRequire } from 'module';\n"
+965261	        f"const g = createRequire(import.meta.url)({json.dumps(str(ESTATE))}).geo;\n"
+965262	        + ''.join(f'export const {n} = g.{n};\n' for n in names))
+965263	    src = subprocess.run(['git', '-C', str(GDM), 'show', f'{GDM_SHA}:test/{suite}'], capture_output=True, text=True).stdout
+965264	    assert src, suite
+965265	    (tmp_path / 'test' / suite).write_text(src)
+965266	    r = subprocess.run([NODE, f'test/{suite}'], capture_output=True, text=True, cwd=tmp_path, timeout=300)
+965267	    assert r.returncode == 0, (r.stdout[-3000:], r.stderr[-2000:])
+965268	def test_voltages_kv_engine_semantics():
+965269	    out = json.loads(_node("const e=require('./pilot-estate.js');console.log(JSON.stringify(["
+965270	                           "e.voltagesKv({voltage:'33000;750'}), e.voltagesKv({voltage:'132000;33000'}), e.voltagesKv({kv:'400'}),"
+965271	                           "e.voltagesKv({kv:33, voltage:'33000'}), e.voltagesKv(null)]))"))
+965272	    assert out == [[33, 0.75], [132, 33], [400], [33], []]
+965273	def test_vicinity_uses_engine_voltages_for_osm_tags():
+965274	    out = json.loads(_node("const v=require('./pilot-vicinity.js');"
+965275	                           "const gj={features:[{type:'Feature',properties:{name:'Depot',voltage:'33000;750'},geometry:{type:'Point',coordinates:[-1,52]}}]};"
+965276	                           "console.log(JSON.stringify(v.parseSubs(gj).map(s=>s.kv)))"))
+965277	    assert out == [[33, 0.75]], 'a 750 V traction supply must not read as 750 kV'
+965278	def test_one_earth_radius_everywhere():
+965279	    """Review finding 2: the 0.112 % split between modules is gone; nothing uses 6371 km."""
+965280	    for p in [HERE / 'pilot.js'] + sorted(HERE.glob('pilot-*.js')):
+965281	        s = re.sub(r'//[^\n]*', '', re.sub(r'/\*.*?\*/', '', p.read_text(), flags=re.S))   # code, not comments
+965282	        if p.name == 'pilot-estate.js':
+965283	        if p.name == 'pilot-lightning.js' and 'P.geo' not in s and '6378.137' not in s:
+965284	            continue   # pending: pre-rework copy still on 6371 km; W08 FLASHOVER-31's rework moves it to R_ATLAS
+965285	        assert not re.search(r'6371(?:\.0088|008\.8|\b)', s), f'{p.name} uses the mean radius'
+965286	    d = float(_node("const g=require('./pilot-estate.js').geo;console.log(g.distM(51.5072,-0.1276,52.2053,0.1218))"))
+965287	    assert abs(d - 79_581.349) < 0.01, d   # London to Cambridge, independent haversine on R 6378.137 km
+965288	"""Lightning parity acceptance (ChatGPT round 2 item 1; W10 CAPSTAN-41).
+965289	Pilot's lightning readout must equal the Ventus Grid Engine lightning context engine GridAtlas's lab imports
+965290	(ventus-grid-engine@69b4e88 engine/lightning-click-context.js, run here from the ORIGINAL ES modules in node) on a
+965291	pinned real flash and the pinned substation dataset: same ordered identities, unrounded distances within 1 mm. Bearings
+965292	are checked separately against an independent haversine-sphere calculation in Python. Extra cases: empty dataset,
+965293	polygon location, voltage filter, a tie, a failed load. Needs node, Playwright and the clones (skips otherwise).
+965294	Run: python3 -m pytest -q tools/explore/theme/test_pilot_lightning.py
+965295	import functools, hashlib, http.server, importlib.util, json, math, shutil, socketserver, subprocess, tempfile, threading
+965296	VGE, VGE_SHA = SRC / 'ventus-grid-engine', '69b4e88c8464f0310bd67e47ec83ee8afa9e1921'
+965297	GA, GA_SHA = SRC / 'gridatlas', 'f944f8dcbc09cd09c0895f0126682ec241cd576f'
+965298	SUBS_PATH = 'atlas/releases/202608300453-atlas-v9/data/grid_substations.geojson'
+965299	LG, LG_SHA = SRC / 'lightning', '2882145e28a0412de3a5bcfa40a12d7cd894ba90'
+965300	FEED_SHA256 = '933f117a61805ee149e75adac90c7aec2605d508fba06fe5ba71443972397b66'
+965301	FLASH_ID = 'W_XX-EUMETSAT-Darmstadt,IMG+SAT,MTI1+LI-2-LFL--FD--x-x--ARC-x_C_EUMT_20261027035022_L2PF_OPE_20261027034009_20261027035009_N__O_0023_0000:6916'
+965302	FLASH_T = '2026-10-27T03:49:11.939Z'
+965303	FLASH_LL = (-5.4567, 57.456001)   # lon, lat as published
+965304	from datetime import datetime as _dt
+965305	FLASH_MS = int(_dt.fromisoformat(FLASH_T.replace('Z', '+00:00')).timestamp() * 1000)
+965306	OPTS = {'radiusKm': 20, 'minimumKv': 132, 'substationLimit': 6, 'solarLimit': 30}
+965307	have = shutil.which('node') and all((p / '.git').exists() for p in (VGE, GA, LG))
+965308	pytestmark = pytest.mark.skipif(not have, reason='node or clones unavailable')
+965309	def git_show(repo: Path, sha: str, path: str) -> bytes:
+965310	    return subprocess.run(['git', '-C', str(repo), 'show', f'{sha}:{path}'], capture_output=True, check=True).stdout
+965311	def _flash_feature():
+965312	    feed = git_show(LG, LG_SHA, 'data/uk_lightning.geojson')
+965313	    assert hashlib.sha256(feed).hexdigest() == FEED_SHA256
+965314	    f = [x for x in json.loads(feed)['features'] if x['id'] == FLASH_ID]
+965315	    assert len(f) == 1 and f[0]['properties']['time_utc'] == FLASH_T and tuple(f[0]['geometry']['coordinates'][:2]) == FLASH_LL
+965316	    return f[0]
+965317	def reference(features, flash, opts):
+965318	    """The original engine, unmodified ES modules from the clone."""
+965319	    d = Path(tempfile.mkdtemp(prefix='vge-ref-'))
+965320	    for rel in ('engine/lightning-click-context.js', 'engine/v9-geodesy.js', 'engine/v9-nearest-search.js', 'deeplink/contract.js'):
+965321	        (d / rel).parent.mkdir(parents=True, exist_ok=True)
+965322	        (d / rel).write_bytes(git_show(VGE, VGE_SHA, rel))
+965323	    (d / 'package.json').write_text('{"type": "module"}')
+965324	    (d / 'in.json').write_text(json.dumps({'features': features, 'flash': flash, 'opts': opts}))
+965325	    (d / 'run.mjs').write_text("import fs from 'node:fs';import {createLightningContextEngine} from './engine/lightning-click-context.js';"
+965326	                               "const i=JSON.parse(fs.readFileSync('in.json','utf8'));const e=createLightningContextEngine({substations:i.features});"
+965327	                               "const c=e.selectFlash(i.flash,i.opts);console.log(JSON.stringify(c.substations.map(s=>({name:s.name,id:s.source_site_id,km:s.km,kv:s.voltages_kv,loc:s.location}))));")
+965328	    r = subprocess.run(['node', 'run.mjs'], capture_output=True, text=True, cwd=d)
+965329	    shutil.rmtree(d, ignore_errors=True)
+965330	    return json.loads(r.stdout)
+965331	def bearing(lon1, lat1, lon2, lat2):
+965332	    p1, p2, dl = math.radians(lat1), math.radians(lat2), math.radians(lon2 - lon1)
+965333	    return (math.degrees(math.atan2(math.sin(dl) * math.cos(p2), math.cos(p1) * math.sin(p2) - math.sin(p1) * math.cos(p2) * math.cos(dl))) + 360) % 360
+965334	def site():
+965335	    tmp = Path(tempfile.mkdtemp(prefix='pilot-lg-'))
+965336	    inj.sync_pilot(tmp, inj.copy_assets(tmp))
+965337	    (tmp / 'index.html').write_text('x'); (tmp / 'theme' / 'play-index.json').write_text('{}')
+965338	    subs = git_show(GA, GA_SHA, SUBS_PATH)
+965339	    fx = {
+965340	        'real': subs,
+965341	        'empty': b'{"type":"FeatureCollection","features":[]}',
+965342	        'poly': json.dumps({'type': 'FeatureCollection', 'features': [
+965343	            {'type': 'Feature', 'id': 'way/1', 'properties': {'name': 'Square yard', 'voltage': '132000'},
+965344	             'geometry': {'type': 'Polygon', 'coordinates': [[[-1.01, 52.0], [-0.99, 52.0], [-0.99, 52.02], [-1.01, 52.02], [-1.01, 52.0]]]}},
+965345	            {'type': 'Feature', 'id': 'way/2', 'properties': {'name': 'Multi yard', 'voltage': '400000'},
+965346	             'geometry': {'type': 'MultiPolygon', 'coordinates': [[[[-1.2, 52.1], [-1.18, 52.1], [-1.18, 52.12], [-1.2, 52.12], [-1.2, 52.1]]]]}}]}).encode(),
+965347	        'tie': json.dumps({'type': 'FeatureCollection', 'features': [
+965348	            {'type': 'Feature', 'id': 'node/' + n, 'properties': {'name': 'Tie ' + n, 'voltage': '132000'}, 'geometry': {'type': 'Point', 'coordinates': c}}
+965349	            for n, c in (('b', [-1.0, 52.01]), ('a', [-1.0, 51.99]), ('c', [-0.98, 52.0]))]}).encode(),
+965350	    for k, v in fx.items():
+965351	        (tmp / 'fx' / k).mkdir(parents=True); (tmp / 'fx' / k / 'grid_substations.geojson').write_bytes(v)
+965352	    h = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(tmp)); h.log_message = lambda *a, **k: None
+965353	    srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), h); srv.daemon_threads = True
+965354	    yield f'http://127.0.0.1:{srv.server_address[1]}', fx
+965355	    exe = next(iter(sorted(Path('/opt/pw-browsers').glob('chromium-*/chrome-linux64/chrome'))), None)
+965356	        b = p.chromium.launch(**({'executable_path': str(exe)} if exe else {}))
+965357	def pilot_readout(browser, base, fx, lon, lat, kind, info, min_kv=132):
+965358	    pg = browser.new_page(viewport={'width': 390, 'height': 844})
+965359	    pg.goto(f'{base}/pilot/index.html?lgga={base}/fx/{fx}/', wait_until='load')
+965360	    pg.wait_for_function('window.PILOT && PILOT.layer && PILOT.layer("lightning") && PILOT.layer("lightning")._api')
+965361	    out = pg.evaluate('''async ([lon, lat, kind, info, kv]) => { const A = PILOT.layer('lightning')._api; A.S.minKv = kv;
+965362	        PILOT.card(A.choose(lon, lat, kind, info));
+965363	        for (let i = 0; i < 200; i++) { await new Promise(r => setTimeout(r, 50));
+965364	          if (A.S.sel && A.S.sel.lat === lat && A.S.sel.lon === lon) return {rows: A.S.sel.rows.map(a => ({name: a.name, id: a.id, km: a.km, kv: a.kv, at: a.at, bearing: a.bearing}))};
+965365	          const el = document.querySelector('.p-lightning-ro'); if (el && /UNKNOWN/.test(el.textContent)) return {failed: el.textContent}; }
+965366	        return {timeout: true}; }''', [lon, lat, kind, info, min_kv])
+965367	    pg.close()
+965368	def test_parity_with_reference_engine_on_a_real_flash(site, browser):
+965369	    base, fx = site
+965370	    flash = _flash_feature()
+965371	    feats = json.loads(fx['real'])['features']
+965372	    ref = reference(feats, flash, OPTS)
+965373	    assert len(ref) == 6
+965374	    t = FLASH_MS
+965375	    got = pilot_readout(browser, base, 'real', FLASH_LL[0], FLASH_LL[1], 'flash', {'id': FLASH_ID, 't': t})
+965376	    rows = got['rows']
+965377	    assert [(r['name'], r['id']) for r in rows] == [(r['name'] or '', r['id']) for r in ref]
+965378	    for a, b in zip(rows, ref):
+965379	        assert abs(a['km'] - b['km']) <= 1e-6, (a, b)                    # 1 mm
+965380	        assert a['kv'] == b['kv'] and a['at'] == [b['loc']['lon'], b['loc']['lat']]
+965381	        assert abs(a['bearing'] - bearing(FLASH_LL[0], FLASH_LL[1], *a['at'])) < 1e-9
+965382	def test_flash_time_pin():
+965383	    from datetime import datetime
+965384	    assert int(datetime.fromisoformat(FLASH_T.replace('Z', '+00:00')).timestamp() * 1000) == FLASH_MS
+965385	def test_empty_dataset(site, browser):
+965386	    base, _ = site
+965387	    assert pilot_readout(browser, base, 'empty', -1.0, 52.0, 'point', {'from': 'test'}) == {'rows': []}
+965388	def test_polygon_and_multipolygon_locations(site, browser):
+965389	    rows = pilot_readout(browser, base, 'poly', -1.0, 52.0, 'point', {'from': 'test'}, 0)['rows']
+965390	    assert [r['name'] for r in rows] == ['Square yard', 'Multi yard']
+965391	    # the engine's representativePoint (ring vertex mean, closing vertex included) lies inside the yard
+965392	    assert -1.01 < rows[0]['at'][0] < -0.99 and 52.0 < rows[0]['at'][1] < 52.02
+965393	def test_voltage_filter(site, browser):
+965394	    rows = pilot_readout(browser, base, 'poly', -1.0, 52.0, 'point', {'from': 'test'}, 400)['rows']
+965395	    assert [r['name'] for r in rows] == ['Multi yard'] and rows[0]['kv'] == [400]
+965396	def test_tie_order_matches_reference(site, browser):
+965397	    feats = json.loads(fx['tie'])['features']
+965398	    flash = {'type': 'Feature', 'id': 'tie-test', 'geometry': {'type': 'Point', 'coordinates': [-1.0, 52.0]},
+965399	             'properties': {'observation_kind': 'optical_lightning_flash', 'time_utc': FLASH_T}}
+965400	    got = pilot_readout(browser, base, 'tie', -1.0, 52.0, 'flash', {'id': 'tie-test', 't': FLASH_MS})['rows']
+965401	    assert [r['id'] for r in got] == [r['id'] for r in ref]
+965402	    assert abs(got[0]['km'] - got[1]['km']) < 1e-9   # a real tie (1.11 km north and south)
+965403	def test_failed_load_is_unknown_not_none(site, browser):
+965404	    out = pilot_readout(browser, base, 'missing', -1.0, 52.0, 'point', {'from': 'test'})
+965405	    assert 'UNKNOWN' in out.get('failed', ''), out
+965406	"""Static tests for the Pilot / Drone View page and its modules (Pilot-200, W10 CAPSTAN-41).
+965407	Module contract: theme/pilot.js exposes window.PILOT; each workstream ships theme/pilot-<name>.js (+ optional .css),
+965408	tagged into pilot/index.html by inject.py (pilot_modules / pilot_module_html). These checks need no browser.
+965409	Run: python3 -m pytest -q tools/explore/theme/test_pilot_static.py
+965410	import importlib.util, re, shutil, subprocess, tempfile
+965411	PILOT_HTML, PILOT_JS = HERE / 'pilot.html', HERE / 'pilot.js'
+965412	MOD_RE = re.compile(r'^pilot-([a-z0-9]+)\.(js|css)$')
+965413	MODULES = sorted(p for p in HERE.iterdir() if MOD_RE.match(p.name))
+965414	MOD_JS = [p for p in MODULES if p.suffix == '.js']
+965415	MOD_CSS = [p for p in MODULES if p.suffix == '.css']
+965416	ALL_JS = [PILOT_JS] + MOD_JS
+965417	# Every external host the Pilot page may contact, with why. A new host must be reviewed and added here.
+965419	    'server.arcgisonline.com': 'Esri World Imagery (SAT mode)',
+965420	    's3.amazonaws.com': 'AWS Terrain Tiles (elevation)',
+965421	    'api.postcodes.io': 'postcode / place search (GridAtlas geocoder lane 1)',
+965422	    'nominatim.openstreetmap.org': 'address search (GridAtlas geocoder lane 2)',
+965423	    'tile.openstreetmap.org': 'OpenStreetMap standard tiles (overview / MAP)',
+965424	    'www.openstreetmap.org': 'OpenStreetMap copyright link (attribution)',
+965425	    'ventusltd.github.io': 'GridAtlas published data (photon rule: stream, never copy)',
+965426	    'raw.githubusercontent.com': 'estate published data files',
+965427	    'basemaps.cartocdn.com': 'CARTO basemap (MAP mode, as GridAtlas uses)',
+965428	    'router.project-osrm.org': 'OSRM public router (SatNav road routing, as the simulator uses)',
+965429	    'opendata.arcgis.com': 'ArcGIS open-data hosting (credit links)',
+965430	    'ukpowernetworks.opendatasoft.com': 'UKPN Open Data (credit link)',
+965431	    'www.gov.uk': 'REPD source (credit link)',
+965432	    'creativecommons.org': 'licence link (credit)',
+965433	    'www.esri.com': 'Esri credit link',
+965434	    'github.com': 'source links',
+965435	    'globalgrid2050.com': 'Pipeline News site link (estate homepage domain)',
+965436	    'carto.com': 'CARTO attributions link',
+965437	    'www.arcgis.com': 'Esri World Imagery item page (credit link)',
+965438	    'registry.opendata.aws': 'AWS Terrain Tiles registry page (credit link)',
+965439	RELIGIOUS = re.compile(r'\b(god|gods|goddess|holy|divine|sacred|temple|church|prayer|pray|blessed|heaven|hell|deity|worship|scripture)\b', re.I)
+965440	MAX_FILE_BYTES = 300_000  # photon rule: no bundled datasets in cosmic
+965441	def _inject():
+965442	    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+965444	def _strip_comments(js: str) -> str:
+965445	    return re.sub(r'/\*.*?\*/', '', js, flags=re.S)
+965446	# ---------------------------------------------------------------- page wiring
+965447	def test_page_has_module_markers_once_in_contract_order():
+965448	    assert html.count('<!--pilot-module-css-->') == 1 and html.count('<!--pilot-module-js-->') == 1
+965449	    i_css, i_mcss = html.index('href="pilot.css"'), html.index('<!--pilot-module-css-->')
+965450	    i_js, i_mjs = html.index('src="pilot.js"'), html.index('<!--pilot-module-js-->')
+965451	    assert i_css < i_mcss < html.index('</head>') < i_js < i_mjs < html.index('</body>')
+965452	    assert not re.search(r'<(script|link)[^>]+(src|href)="https?://', html), 'no external scripts or styles'
+965453	    assert not re.search(r'<script[^>]+\b(defer|async|type="module")', html), 'contract: plain script tags'
+965454	def test_source_page_tags_each_module_literally_once_in_order():
+965455	    """Literal tags give Explore Code's build the pilot.html -> module edges (SPLICE-73 M1)."""
+965456	    inj = _inject()
+965457	    for p in MODULES:
+965458	        pat = rf'<script src="{p.name}"></script>' if p.suffix == '.js' else rf'<link rel="stylesheet" href="{p.name}">'
+965459	        assert html.count(pat) == 1, f'{p.name} must be tagged exactly once in pilot.html'
+965460	    for ext in ('css', 'js'):
+965461	        names = re.findall(rf'(?:href|src)="pilot-([a-z0-9]+)\.{ext}"', html)
+965462	        rank = {k: i for i, k in enumerate(inj.PILOT_MODULE_ORDER)}
+965463	        assert names == sorted(names, key=lambda k: (rank.get(k, 99), k)), names
+965464	def test_inject_tags_every_shipped_module_in_order_and_is_idempotent():
+965465	    mods = inj.pilot_modules(HERE)
+965466	    names = [n for n, e in mods if e == 'js']
+965467	    rank = {n: i for i, n in enumerate(inj.PILOT_MODULE_ORDER)}
+965468	    assert names == sorted(names, key=lambda n: (rank.get(n, 99), n))
+965469	    assert {p.stem[6:] for p in MOD_JS} == set(names)
+965470	    page = inj.pilot_module_html(PILOT_HTML.read_text(), HERE)
+965472	        assert re.search(rf'<script src="pilot-{n}\.js\?v=[0-9a-f]{{10}}"></script>', page), n
+965473	    pos = [page.index(f'src="pilot-{n}.js') for n in names]
+965474	    assert pos == sorted(pos) and all(p > page.index('src="pilot.js') for p in pos)
+965475	    for p in MOD_CSS:
+965476	        assert f'href="{p.name}?v=' in page
+965477	    assert 'src="pilot.js?v=' in page and 'href="pilot.css?v=' in page
+965478	def test_inject_with_no_modules_and_absent_files(tmp_path):
+965479	    (tmp_path / 'pilot.html').write_text(PILOT_HTML.read_text())
+965480	    (tmp_path / 'pilot.js').write_text('//p')
+965481	    page = inj.pilot_module_html((tmp_path / 'pilot.html').read_text(), tmp_path)
+965482	    assert 'pilot-' not in re.sub(r'<!--pilot-module-(css|js)-->', '', page).replace('places.json', '')
+965483	    (tmp_path / 'pilot-zeta.js').write_text('//z'); (tmp_path / 'pilot-goto.js').write_text('//g'); (tmp_path / 'pilot-goto.css').write_text('')
+965484	    assert inj.pilot_modules(tmp_path) == [('goto', 'css'), ('goto', 'js'), ('zeta', 'js')]
+965485	def test_sync_pilot_copies_modules(tmp_path):
+965486	    site = tmp_path / 'site'; site.mkdir()
+965487	    vers = inj.copy_assets(site)
+965488	    inj.sync_pilot(site, vers)
+965489	        assert (site / 'pilot' / p.name).read_bytes() == p.read_bytes()
+965490	    first = (site / 'pilot' / 'index.html').read_text()
+965491	    assert (site / 'pilot' / 'index.html').read_text() == first
+965492	# ---------------------------------------------------------------- module contract
+965493	@pytest.mark.parametrize('path', ALL_JS, ids=lambda p: p.name)
+965494	def test_js_parses(path):
+965495	    if not shutil.which('node'):
+965496	        pytest.skip('node not installed')
+965497	    r = subprocess.run(['node', '--check', str(path)], capture_output=True, text=True)
+965498	@pytest.mark.parametrize('path', MOD_JS, ids=lambda p: p.name)
+965499	def test_module_shell_follows_contract(path):
+965500	    name = path.stem[len('pilot-'):]
+965501	    js = _strip_comments(path.read_text())
+965502	    head = js.lstrip()[:400]
+965503	    assert re.match(r"\(function\s*\(\)\s*\{", head) or head.startswith('(() =>'), 'module must be an IIFE'
+965504	    reg = re.search(rf"""\.module\(\s*['"]{name}['"]""", js)
+965505	    assert reg, f"registers PILOT.module('{name}', ...)"
+965506	    names = set(re.findall(r'(\w+)\s*=\s*(?:\w+\.)?PILOT\b', js)) | {'window.PILOT', r'\w+\.PILOT'}
+965507	    alt = '|'.join(n if '\\' in n else re.escape(n) for n in names)
+965508	    guard = re.search(rf'if\s*\((?:[^()]*\|\|)?\s*!\s*(?:{alt})\s*\)\s*return', js)
+965509	    assert guard and guard.start() < reg.start(), 'returns early when window.PILOT is missing, before registering'
+965510	    assert not re.search(r'^\s*(var|let|const|function)\s', js.split('\n', 1)[0]), 'no top-level globals'
+965511	    assert 'document.write' not in js and 'eval(' not in js
+965512	    assert not re.search(r'<script[^>]+src=|import\s*\(|\bimport\s+[\w{]', js), 'no libraries, CDN or ES modules'
+965513	@pytest.mark.parametrize('path', MOD_CSS, ids=lambda p: p.name)
+965514	def test_module_css_is_prefixed(path):
+965515	    css = re.sub(r'/\*.*?\*/', '', path.read_text(), flags=re.S)
+965516	    core = set(re.findall(r'\bid="([\w-]+)"', PILOT_HTML.read_text())) | set(re.findall(r'\bclass="([\w -]+)"', PILOT_HTML.read_text()))
+965517	    core = {c for v in core for c in v.split()}
+965518	        for tok in re.findall(r'[.#]([a-zA-Z][\w-]*)', re.sub(r'url\([^)]*\)|\d+\.\d+', '', sel)):
+965519	            assert tok.startswith(f'p-{name}-') or tok.startswith('p-') or tok in core, f'{path.name}: unprefixed {tok}'
+965520	# ---------------------------------------------------------------- rules: hosts, attribution, photon, words, motion
+965521	def test_external_hosts_are_allow_listed():
+965522	    for p in ALL_JS + [PILOT_HTML]:
+965523	        for h in re.findall(r'https://([a-z0-9.-]+\.[a-z]{2,})', p.read_text()):
+965524	            h = re.sub(r'^\{?[a-z]\}?\.', '', h) if h.startswith(('a.', 'b.', 'c.', 'd.')) else h
+965525	            seen.setdefault(h, set()).add(p.name)
+965526	    bad = {h: sorted(f) for h, f in seen.items() if h not in ALLOWED_HOSTS and not h.endswith('.basemaps.cartocdn.com')}
+965527	    assert not bad, f'review and allow-list these hosts: {bad}'
+965528	def test_imagery_and_data_hosts_carry_attribution():
+965529	    blob = '\n'.join(p.read_text() for p in ALL_JS)
+965530	    if 'server.arcgisonline.com' in blob:
+965531	        assert 'Esri' in blob
+965532	    if 'tile.openstreetmap.org' in blob or 'nominatim.openstreetmap.org' in blob:
+965533	        assert 'OpenStreetMap' in blob
+965534	    if 'basemaps.cartocdn.com' in blob:
+965535	        assert 'CARTO' in blob
+965536	    if 'api.postcodes.io' in blob:
+965537	        assert re.search(r'postcodes\.io|Ordnance Survey|ONS', blob.replace('https://api.postcodes.io', ''))
+965538	    for p in MOD_JS:
+965539	        js = p.read_text()
+965540	        if 'addLayer(' in js and re.search(r'data\.GA\b|ventusltd\.github\.io/gridatlas', js):
+965541	            assert re.search(r'credit\s*:', js), f'{p.name}: data layers must set credit (as GridAtlas gives it)'
+965542	def test_photon_rule_file_sizes():
+965543	    for p in HERE.iterdir():
+965544	        if p.name.startswith('pilot') and p.is_file():
+965545	            if p.name == 'pilot-places.json':   # code places index (pilot.py), pre-existing; capped separately
+965546	                assert p.stat().st_size <= 600_000; continue
+965547	            assert p.stat().st_size <= MAX_FILE_BYTES, f'{p.name} is {p.stat().st_size} bytes; stream big data from GridAtlas'
+965548	    total = sum(p.stat().st_size for p in HERE.iterdir() if p.name.startswith('pilot') and p.suffix in ('.js', '.css', '.html'))
+965549	    assert total <= 1_200_000, f'first-load code budget exceeded: {total}'
+965551	    for p in ALL_JS + MOD_CSS + [PILOT_HTML, HERE / 'pilot.css']:
+965552	        m = RELIGIOUS.search(p.read_text())
+965553	        assert not m, f'{p.name}: {m.group(0)!r}'
+965554	def test_modules_escape_fetched_text():
+965555	        if ('fetchJSON(' in js or 'fetchText(' in js or 'fetch(' in js) and ('innerHTML' in js or 'html:' in js or '.hud(' in js or '.panel(' in js):
+965556	            assert re.search(r'\besc\(|\.esc\b|textContent', js), f'{p.name}: fetched text shown as HTML must go through PILOT.esc'
+965557	def test_modules_respect_offline_flag():
+965558	        if re.search(r'fetchJSON\(|fetchText\(|\bfetch\(', js):
+965559	            assert 'offline' in js, f'{p.name}: must honour PILOT.offline (?offline=1)'
+965560	# ---------------------------------------------------------------- places cache clipping (review round 2, item 3)
+965561	def _pilot_py():
+965562	    spec = importlib.util.spec_from_file_location('pilot_places', HERE / 'pilot.py')
+965563	def test_clip_runs_cuts_each_segment_at_the_radius():
+965564	    m = _pilot_py(); c = (52.0, 0.0)
+965565	    km = lambda q: m.km(c, (q[1], q[0]))
+965566	    # a straight line through the circle with no vertex inside is kept, ending on the circle at both sides
+965567	    (run,) = m.clip_runs([[-0.5, 52.0], [0.5, 52.0]], c, 6.0)
+965568	    assert len(run) == 2 and all(abs(km(q) - 6.0) < 0.05 for q in run)
+965569	    # leaving and re-entering gives two runs, never a chord across the gap
+965570	    runs = m.clip_runs([[0, 52], [0.01, 52], [0.5, 52], [0.02, 52.001], [0.03, 52.001]], c, 6.0)
+965571	    assert len(runs) == 2 and runs[0][:2] == [[0, 52], [0.01, 52]] and runs[1][-2:] == [[0.02, 52.001], [0.03, 52.001]]
+965572	    # fully inside: unchanged; fully outside: nothing
+965573	    inside = [[0, 52], [0.01, 52.01], [0.02, 52]]
+965574	    assert m.clip_runs(inside, c, 6.0) == [inside]
+965575	    assert m.clip_runs([[1, 53], [1.1, 53]], c, 6.0) == []
+965576	def test_places_cache_declares_exception():
+965577	    import json as _j
+965578	    d = _j.loads((HERE / 'pilot-places.json').read_text())
+965579	    ce = d.get('cache_exception') or {}
+965580	    assert 'derived cache' in ce.get('kind', '') and ce.get('source_release', '').startswith('atlas/releases/')
+965651	<meta name="description" content="Explore Kuiper, GridAtlas, Pipeline News and Grid Explorer. Find permanent asset identities and follow the tools taking shape.">
+965654	<section id="highlights" class="highlights" aria-label="Featured apps"><div id="highlightCards" class="highlight-cards"><a class="highlight-card" data-entity-id="solar-design-studio" href="https://globalgrid2050.com/energy-transition-simulator/202609282123/overlay.html"><span class="highlight-label">Design</span><strong>Grid Explorer</strong><span class="highlight-description">Walk, fly and design on real terrain</span></a><a class="highlight-card" data-entity-id="gridatlas" href="https://ventusltd.github.io/gridatlas/atlas/v/202612021205/"><span class="highlight-label">Explore</span><strong>GridAtlas</strong><span class="highlight-description">Explore the electricity network</span></a><a class="highlight-card" data-entity-id="electricity-market-intelligence" href="https://globalgrid2050.com/uk_energy_tracking_v6/"><span class="highlight-label">Markets</span><strong>Electricity Market Intelligence</strong><span class="highlight-description">GB electricity markets and generation</span></a><a class="highlight-card" data-entity-id="cable-engineering" href="https://globalgrid2050.com/ac_cables_knowledge/"><span class="highlight-label">Learn</span><strong>Cable Engineering</strong><span class="highlight-description">AC and DC cable guides and tools</span></a></div></section>
+965655	<details id="solar-design-studio"><summary><span class="number">01</span><span class="title">Grid Explorer<small>Walk, fly and design on real terrain</small></span></summary><div class="inside"><p>Walk and fly over real ground from Environment Agency LiDAR, then design on it. The GIS, SLD &amp; Financial Sandbox remains available among the earlier releases.</p><a class="launch" href="https://globalgrid2050.com/energy-transition-simulator/202609282123/overlay.html">Open Grid Explorer &rarr;</a><details id="electrical-scene-explorer"><summary><span class="number">&#8611;</span><span class="title">Electrical Scene Explorer<small>Solar Design Studio drawing prototype</small></span></summary><div class="inside"><p>Explore an illustrative electrical scene in 3D, inspect array geometry and follow modelled cable routes. Prototype, not a surveyed site or approved engineering design.</p><a class="launch" href="https://globalgrid2050.com/solar-design-studio/202609262041-site-world/">Open drawing prototype &rarr;</a></div></details><details id="energy-transition-simulator"><summary><span class="number">&#8611;</span><span class="title">Energy Transition Simulator<small>Solar farming with power grids, on real UK ground (preview)</small></span></summary><div class="inside"><p>Walk and fly anywhere in the UK over Environment Agency LiDAR, streamed where you arrive. Tables, trenches, lines and stations are modelled on the satellite, with source data, documentation and estimates distinguished. A preview, not a surveyed site or an approved engineering design.</p><a class="launch" href="https://globalgrid2050.com/energy-transition-simulator/202609282123/overlay.html">Open the simulator preview &rarr;</a></div></details><details id="drone-view"><summary><span class="number">&#8611;</span><span class="title">Drone View<small>Fly anywhere over the grid</small></span></summary><div class="inside"><p>Fly over any UK address, postcode or grid reference on a map or satellite view, with transmission lines, 33 kV and larger substations, UKPN secondary substations and REPD sites as layers, and the nearest grid assets listed for any point. Illustrative: mapped and published data, not a connection study. Needs the internet.</p><a class="launch" href="https://ventusltd.github.io/cosmic/explore-code/drone/">Open Drone View &rarr;</a></div></details><details id="grid-explorer-see-through"><summary><span class="number">&#8611;</span><span class="title">See Through<small>From the stars to one substation in 3D</small></span></summary><div class="inside"><p>Type the name of a UK substation and press GO to see the real map and an illustrative 3D model of that substation, combining mapped features with estimates. The same See Through app is also listed under Kuiper. Needs the internet.</p><a class="launch" href="https://ventusltd.github.io/kuiper-belt/see-through/">Open See Through &rarr;</a></div></details></div></details>
+965656	<details id="explore-code"><summary><span class="number">13</span><span class="title">Explore Code<small>Start here: the estate&#x27;s code, sorted for people and AI agents</small></span></summary><div class="inside"><p>The open code behind GlobalGrid2050 in about 1,900 readable pages, grouped by topic: cables, solar and storage, grid networks, maps, markets and AI agents. Each file carries a plain-English statement of what it does, what it uses and what uses it, with full-code search and links to the exact lines on GitHub.</p><a class="launch" href="https://ventusltd.github.io/cosmic/explore-code/">Open Explore Code &rarr;</a><details id="kuiper-universes"><summary><span class="number">&#8611;</span><span class="title">Kuiper universes: every repository as its own universe<small>Featured: one Kuiper universe per repository</small></span></summary><div class="inside"><p>Each public repository drawn as its own Kuiper universe, with a page for every repository, so you can see the shape of one codebase at a time before opening its code.</p><a class="launch" href="https://ventusltd.github.io/cosmic/explore-code/kuiper/index.html">Open the Kuiper universes &rarr;</a></div></details></div></details>
+965657	<tr data-entity-id="solar-design-studio"><th scope="row"><a href="https://globalgrid2050.com/energy-transition-simulator/202609282123/overlay.html">Grid Explorer</a><small class="entity-key">solar-design-studio</small></th><td><details class="entity-type"><summary>application</summary><p>Intended purpose: Fly to grid assets and places (UKPN secondary substations, 400-66 kV lines, 33 kV and above substations, REPD sites, postcodes, coordinates) in map or satellite view, and see a substation in 3D; earlier solar design tools retained.</p><p>For: network researchers, project developers, solar designers</p></details></td><td>Walk, fly and design on real terrain</td><td><details class="table-versions"><summary>Energy Transition Simulator preview - 28 September 2026, 21:23</summary><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/solar-bess-topology-v7/gis-sld-financial-sandbox/index.html">V7</a><small class="entity-key">v7</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/solar-design-studio/202609262041-site-world/">Site world - 26 September 2026</a><small class="entity-key">world-202609262041</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/solar-design-studio/202609270056-site-world-v3/">Site world v3 - 27 September 2026</a><small class="entity-key">world-202609270056</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/solar-design-studio/202609270145-site-world-v3/">Site world v3.1 - 27 September 2026</a><small class="entity-key">world-202609270145</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/solar-design-studio/202609270220-site-world-v3/">Site world v4 - 27 September 2026</a><small class="entity-key">world-202609270220</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/solar-design-studio/202609270330-site-world-v3/">Site world v5 - 27 September 2026</a><small class="entity-key">world-202609270330</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/solar-design-studio/202609270402-site-world-v3/">Site world v6 - 27 September 2026</a><small class="entity-key">world-202609270402</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/solar-design-studio/202609270439-site-world/">Site world v7 - 27 September 2026</a><small class="entity-key">world-202609270439</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/solar-design-studio/202609270524-site-world/">Site world v8 - 27 September 2026</a><small class="entity-key">world-202609270524</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/solar-design-studio/202609271226-site-world/">Site world v8.1 - 27 September 2026</a><small class="entity-key">world-202609271226</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/solar-design-studio/202609271552-site-world/">Site world v9 - 27 September 2026</a><small class="entity-key">world-202609271552</small></div><div class="release"><span class="release-state">Archived</span><a href="https://globalgrid2050.com/energy-transition-simulator/202609281316/overlay.html">Energy Transition Simulator preview - 28 September 2026</a><small class="entity-key">ets-202609281316</small></div><div class="release"><span class="release-state">Operative</span><a href="https://globalgrid2050.com/energy-transition-simulator/202609282123/overlay.html">Energy Transition Simulator preview - 28 September 2026, 21:23</a><small class="entity-key">ets-202609282123</small></div></details></td></tr>
+965659	"""Section 01 is Grid Explorer: renamed from Solar Design Studio, links kept."""
+965662	ID = "solar-design-studio"
+965663	DRONE = "https://ventusltd.github.io/cosmic/explore-code/drone/"
+965664	SEE = "https://ventusltd.github.io/kuiper-belt/see-through/"
+965665	KEPT = [
+965666	    "https://globalgrid2050.com/energy-transition-simulator/202609282123/overlay.html",
+965667	    "https://globalgrid2050.com/solar-design-studio/202609262041-site-world/",
+965668	class GridExplorerEntryTests(unittest.TestCase):
+965669	    def test_grid_explorer_section(self):
+965673	        by = {e["id"]: e for e in d["entities"]}
+965674	        g = by[ID]
+965675	        self.assertEqual(g["title"], "Grid Explorer")
+965676	        self.assertEqual(g["operative_release_id"], "ets-202609282123")
+965677	        self.assertEqual(len(g["releases"]), 13)
+965678	        self.assertEqual(d["view"]["items"][0], {"entity_id": ID, "open": False})
+965679	        children = [e["id"] for e in d["entities"] if e.get("parent_id") == ID]
+965680	        self.assertEqual(children, ["electrical-scene-explorer", "energy-transition-simulator", "drone-view", "grid-explorer-see-through"])
+965681	        for cid, url in (("drone-view", DRONE), ("grid-explorer-see-through", SEE)):
+965682	            rel = {r["id"]: r for r in by[cid]["releases"]}[by[cid]["operative_release_id"]]
+965683	            self.assertEqual(rel["url"], url)
+965684	            self.assertEqual(rel["status"], "available")
+965685	            self.assertIn(cid, m["records"])
+965686	        self.assertEqual(by["see-through"]["parent_id"], "kuiper")
+965687	        self.assertNotIn("Solar Design Studio", [e["title"] for e in d["entities"]])
+965688	        nest = h[h.index('<details id="solar-design-studio">'):h.index('<details id="kuiper">')]
+965689	        self.assertIn('<span class="title">Grid Explorer<small>', nest)
+965690	        self.assertNotIn(">Solar Design Studio<", nest)
+965691	        for url in [DRONE, SEE] + KEPT:
+965692	            self.assertIn(f'href="{url}"', nest)
+965693	        self.assertIn('<strong>Grid Explorer</strong>', h)
+965694	        self.assertEqual(h.count('id="drone-view"'), 1)
+965695	        roots = [i["entity_id"] for i in d["view"]["items"]]
+965696	        self.assertEqual(len(roots), 13)
+965697	        self.assertFalse([r for r in roots if "solar" in by[r]["title"].lower()], "no separate solar section")
+965698	        self.assertIn("network researchers", m["records"][ID]["audience"])
+965700	"""Kuiper universes is a featured sub-entry of Explore Code (section 13)."""
+965701	ID = "kuiper-universes"
+965702	URL = "https://ventusltd.github.io/cosmic/explore-code/kuiper/index.html"
+965703	class KuiperUniversesEntryTests(unittest.TestCase):
+965704	    def test_kuiper_universes_under_explore_code(self):
+965705	        e = by[ID]
+965706	        self.assertEqual(e["parent_id"], "explore-code")
+965707	        self.assertTrue(e["title"].startswith("Kuiper universes"))
+965708	        self.assertEqual([x["id"] for x in d["entities"] if x.get("parent_id") == "explore-code"][0], ID)
+965709	        self.assertEqual(d["view"]["items"][12], {"entity_id": "explore-code", "open": False})
+965710	        rel = {r["id"]: r for r in e["releases"]}[e["operative_release_id"]]
+965711	        self.assertEqual(e["operative_release_id"], "20261205-kuiper-universes")
+965712	        self.assertEqual(rel["url"], URL)
+965714	        self.assertRegex(rel["source_ref"], r"^https://github\.com/Ventusltd/cosmic/commit/[0-9a-f]{40}$")
+965715	        explore = by["explore-code"]
+965716	        self.assertEqual(explore["operative_release_id"], "20261205-cosmic")
+965718	        self.assertEqual(h.count('<details id="kuiper-universes">'), 1)
+965719	        self.assertIn(f'href="{URL}">Open the Kuiper universes', h)
+965720	        self.assertLess(h.index('id="explore-code"'), h.index('id="kuiper-universes"'))
+965721	        self.assertLess(h.index('id="kuiper-universes"'), h.index('id="catalogueArchive"'))
+965722	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kuiper modular agent start</title><meta name="description" content="Canonical public engineering source keys for Gemini, Claude and ChatGPT"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/agents/"><style>body{background:#000;color:#fff;font:16px/1.6 monospace;max-width:960px;margin:32px auto;padding:0 20px}a{color:#66ccff}code{overflow-wrap:anywhere}section{border-top:1px solid #333}li{margin:12px 0}h2{font-size:18px}</style></head><body><header><p style="color:#66ccff">GLOBALGRID2050 / KUIPER</p><h1>Modular agent start</h1><p>One source directory for Gemini, Claude and ChatGPT. Default-branch observations, not production acceptance. Pages may lag; use raw text for the most recent committed index.</p><p><a href="../">Kuiper</a> · <a href="START.json">JSON</a> · <a href="START.md">Markdown</a> · <a href="https://raw.githubusercontent.com/Ventusltd/kuiper-belt/main/agents/START.md">Latest raw text</a></p><p>SHA-256: <code>546db6899e6ba1f024949a75df97253fbcd25a1c83caac6fdbd0f1c47df0760f</code></p></header><main><section><h2>Ventusltd/gemini</h2><p>Branch: main · Commit time: 2026-12-05T10:34:18Z</p><p>Commit <code>bf5d9f7de72c07ce57ec64864ac5181cc46c8381</code><br>Tree <code>57033045ea7a6f3f46b9c73d81f7116d7a088472</code></p><ul><li><a href="https://github.com/Ventusltd/gemini/blob/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">context/ACTIVE_TASKS.md</a><br>Blob <code>ad4a941ce40f1feae6e8ec5881040cdf9e82ebc7</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md</code></li></ul></section><section><h2>Ventusltd/globalgrid2050</h2><p>Branch: main · Commit time: 2026-12-05T01:13:06Z</p><p>Commit <code>2afc82fc345c5a8f595603cbb4d3e20a6ad5e40c</code><br>Tree <code>5a906fbd5be0fecf6783ed490a8a1b809583e4ff</code></p><ul><li><a href="https://github.com/Ventusltd/globalgrid2050/blob/2afc82fc345c5a8f595603cbb4d3e20a6ad5e40c/index.html">index.html</a><br>Blob <code>cf1910cfb53034687a6679cf8ffbcc16d5a76f68</code><br><a href="https://raw.githubusercontent.com/Ventusltd/globalgrid2050/2afc82fc345c5a8f595603cbb4d3e20a6ad5e40c/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/globalgrid2050/2afc82fc345c5a8f595603cbb4d3e20a6ad5e40c/index.html</code></li></ul></section><section><h2>Ventusltd/gridatlas</h2><p>Branch: main · Commit time: 2026-12-04T02:22:05Z</p><p>Commit <code>f944f8dcbc09cd09c0895f0126682ec241cd576f</code><br>Tree <code>ee0c68ded9eeb1cb96acf599b97dbc7449858a5e</code></p><ul><li><a href="https://github.com/Ventusltd/gridatlas/blob/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/track/recorder.mjs">tools/satnav/track/recorder.mjs</a><br>Blob <code>e276d7ee32243b731eb4db1cdaf2f720da4c9dbc</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/track/recorder.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/track/recorder.mjs</code></li><li><a href="https://github.com/Ventusltd/gridatlas/blob/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/walk/gate/handoff.mjs">tools/satnav/walk/gate/handoff.mjs</a><br>Blob <code>d10d92161c141e360eccf25e3d3221c476fb9503</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/walk/gate/handoff.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/walk/gate/handoff.mjs</code></li></ul></section><section><h2>Ventusltd/neural-link-between-agents</h2><p>Branch: main · Commit time: 2026-12-05T20:24:27Z</p><p>Commit <code>16542955c56dbd00ed29b66d280024cebb775565</code><br>Tree <code>295f3a532f8b211aa59f3d87381c4e460fa4e992</code></p><ul><li><a href="https://github.com/Ventusltd/neural-link-between-agents/blob/16542955c56dbd00ed29b66d280024cebb775565/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</a><br>Blob <code>be7343585fa34776159aa278af804edfa1284794</code><br><a href="https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/16542955c56dbd00ed29b66d280024cebb775565/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/16542955c56dbd00ed29b66d280024cebb775565/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</code></li></ul></section><section><h2>Ventusltd/registry_of_all_content_in_repos_and_dependencies</h2><p>Branch: main · Commit time: 2026-12-05T10:34:38Z</p><p>Commit <code>2205a7abf98723f320f00aa4a0f6b648cf7109df</code><br>Tree <code>38ac9020e4d8ac1e15ed2626410c972bb09ea0af</code></p><ul><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">registry/kernel.json</a><br>Blob <code>de03a566ecea0b3cba39c81b077ee20f3b240917</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json</code></li><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">registry/graph_latest.json</a><br>Blob <code>6e9f5754fe6a08aa5b6415c33e7dfc2c073a17f1</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json</code></li></ul></section><section><h2>Ventusltd/satnav</h2><p>Branch: main · Commit time: 2026-11-29T20:06:53Z</p><p>Commit <code>ea69138ca5d5a9632233220e5cbe1cd3f1c83432</code><br>Tree <code>399a9ad60329a9ad8ad9e7f52ff27e378e064356</code></p><ul><li><a href="https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">scope/index.html</a><br>Blob <code>2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff</code><br><a href="https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html</code></li></ul></section><section><h2>Ventusltd/spiders</h2><p>Branch: main · Commit time: 2026-12-05T20:22:38Z</p><p>Commit <code>e391092b836c2bdd1420b4470e06a107be622524</code><br>Tree <code>bf55acd4a94cdcb8acd040acf12d7ec13a018bab</code></p><ul><li><a href="https://github.com/Ventusltd/spiders/blob/e391092b836c2bdd1420b4470e06a107be622524/AI_NEW_REPO_MEMORY_LOADER.md">AI_NEW_REPO_MEMORY_LOADER.md</a><br>Blob <code>4c62805c441f6aab92015abb154a814f4b742735</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/e391092b836c2bdd1420b4470e06a107be622524/AI_NEW_REPO_MEMORY_LOADER.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/e391092b836c2bdd1420b4470e06a107be622524/AI_NEW_REPO_MEMORY_LOADER.md</code></li><li><a href="https://github.com/Ventusltd/spiders/blob/e391092b836c2bdd1420b4470e06a107be622524/species/genome-spider/receipts/LATEST.json">species/genome-spider/receipts/LATEST.json</a><br>Blob <code>a92448e75a6a0832291a0ec32450b776034ce439</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/e391092b836c2bdd1420b4470e06a107be622524/species/genome-spider/receipts/LATEST.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/e391092b836c2bdd1420b4470e06a107be622524/species/genome-spider/receipts/LATEST.json</code></li></ul></section><section><h2>Ventusltd/vedic-</h2><p>Branch: main · Commit time: 2026-12-05T17:25:23Z</p><p>Commit <code>1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0</code><br>Tree <code>6f0e28a8786a096833e930ba8b5fb0b125facf42</code></p><ul><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">data/satnav-source-contracts.json</a><br>Blob <code>14f9e6991c887b970849085eba2f006041f73217</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json</code></li><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">docs/PAGED-COMMAND-REUSE.md</a><br>Blob <code>7b100d3edcaae9c7895abb17ebbb7dec742b5eab</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md</code></li></ul></section><section><h2>Ventusltd/ventus-grid-engine</h2><p>Branch: main · Commit time: 2026-11-29T15:10:36Z</p><p>Commit <code>ad566356a44e006682e956483d569f31ddbb9630</code><br>Tree <code>518d1e81b8807f4103896468f6a8296d256a4756</code></p><ul><li><a href="https://github.com/Ventusltd/ventus-grid-engine/blob/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">deeplink/contract.js</a><br>Blob <code>c0c9103f9198d2e8c76221fdc5138ad1e1f1da73</code><br><a href="https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js</code></li></ul></section></main></body></html>
 ```
