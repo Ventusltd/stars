@@ -1,6 +1,6 @@
 # Every unique line of code — Ventusltd public repositories
 
-547,223 unique lines, numbered 1 to 965,722. Generated 2026-12-05T23:28:44.403Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
+551,299 unique lines, numbered 1 to 981,578. Generated 2026-12-06T04:17:45.903Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
 
 ```text
 1	function byId(id) { return document.getElementById(id); }
@@ -547226,4 +547226,4080 @@
 965720	        self.assertLess(h.index('id="explore-code"'), h.index('id="kuiper-universes"'))
 965721	        self.assertLess(h.index('id="kuiper-universes"'), h.index('id="catalogueArchive"'))
 965722	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kuiper modular agent start</title><meta name="description" content="Canonical public engineering source keys for Gemini, Claude and ChatGPT"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/agents/"><style>body{background:#000;color:#fff;font:16px/1.6 monospace;max-width:960px;margin:32px auto;padding:0 20px}a{color:#66ccff}code{overflow-wrap:anywhere}section{border-top:1px solid #333}li{margin:12px 0}h2{font-size:18px}</style></head><body><header><p style="color:#66ccff">GLOBALGRID2050 / KUIPER</p><h1>Modular agent start</h1><p>One source directory for Gemini, Claude and ChatGPT. Default-branch observations, not production acceptance. Pages may lag; use raw text for the most recent committed index.</p><p><a href="../">Kuiper</a> · <a href="START.json">JSON</a> · <a href="START.md">Markdown</a> · <a href="https://raw.githubusercontent.com/Ventusltd/kuiper-belt/main/agents/START.md">Latest raw text</a></p><p>SHA-256: <code>546db6899e6ba1f024949a75df97253fbcd25a1c83caac6fdbd0f1c47df0760f</code></p></header><main><section><h2>Ventusltd/gemini</h2><p>Branch: main · Commit time: 2026-12-05T10:34:18Z</p><p>Commit <code>bf5d9f7de72c07ce57ec64864ac5181cc46c8381</code><br>Tree <code>57033045ea7a6f3f46b9c73d81f7116d7a088472</code></p><ul><li><a href="https://github.com/Ventusltd/gemini/blob/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">context/ACTIVE_TASKS.md</a><br>Blob <code>ad4a941ce40f1feae6e8ec5881040cdf9e82ebc7</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md</code></li></ul></section><section><h2>Ventusltd/globalgrid2050</h2><p>Branch: main · Commit time: 2026-12-05T01:13:06Z</p><p>Commit <code>2afc82fc345c5a8f595603cbb4d3e20a6ad5e40c</code><br>Tree <code>5a906fbd5be0fecf6783ed490a8a1b809583e4ff</code></p><ul><li><a href="https://github.com/Ventusltd/globalgrid2050/blob/2afc82fc345c5a8f595603cbb4d3e20a6ad5e40c/index.html">index.html</a><br>Blob <code>cf1910cfb53034687a6679cf8ffbcc16d5a76f68</code><br><a href="https://raw.githubusercontent.com/Ventusltd/globalgrid2050/2afc82fc345c5a8f595603cbb4d3e20a6ad5e40c/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/globalgrid2050/2afc82fc345c5a8f595603cbb4d3e20a6ad5e40c/index.html</code></li></ul></section><section><h2>Ventusltd/gridatlas</h2><p>Branch: main · Commit time: 2026-12-04T02:22:05Z</p><p>Commit <code>f944f8dcbc09cd09c0895f0126682ec241cd576f</code><br>Tree <code>ee0c68ded9eeb1cb96acf599b97dbc7449858a5e</code></p><ul><li><a href="https://github.com/Ventusltd/gridatlas/blob/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/track/recorder.mjs">tools/satnav/track/recorder.mjs</a><br>Blob <code>e276d7ee32243b731eb4db1cdaf2f720da4c9dbc</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/track/recorder.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/track/recorder.mjs</code></li><li><a href="https://github.com/Ventusltd/gridatlas/blob/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/walk/gate/handoff.mjs">tools/satnav/walk/gate/handoff.mjs</a><br>Blob <code>d10d92161c141e360eccf25e3d3221c476fb9503</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/walk/gate/handoff.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/walk/gate/handoff.mjs</code></li></ul></section><section><h2>Ventusltd/neural-link-between-agents</h2><p>Branch: main · Commit time: 2026-12-05T20:24:27Z</p><p>Commit <code>16542955c56dbd00ed29b66d280024cebb775565</code><br>Tree <code>295f3a532f8b211aa59f3d87381c4e460fa4e992</code></p><ul><li><a href="https://github.com/Ventusltd/neural-link-between-agents/blob/16542955c56dbd00ed29b66d280024cebb775565/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</a><br>Blob <code>be7343585fa34776159aa278af804edfa1284794</code><br><a href="https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/16542955c56dbd00ed29b66d280024cebb775565/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/16542955c56dbd00ed29b66d280024cebb775565/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</code></li></ul></section><section><h2>Ventusltd/registry_of_all_content_in_repos_and_dependencies</h2><p>Branch: main · Commit time: 2026-12-05T10:34:38Z</p><p>Commit <code>2205a7abf98723f320f00aa4a0f6b648cf7109df</code><br>Tree <code>38ac9020e4d8ac1e15ed2626410c972bb09ea0af</code></p><ul><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">registry/kernel.json</a><br>Blob <code>de03a566ecea0b3cba39c81b077ee20f3b240917</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json</code></li><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">registry/graph_latest.json</a><br>Blob <code>6e9f5754fe6a08aa5b6415c33e7dfc2c073a17f1</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json</code></li></ul></section><section><h2>Ventusltd/satnav</h2><p>Branch: main · Commit time: 2026-11-29T20:06:53Z</p><p>Commit <code>ea69138ca5d5a9632233220e5cbe1cd3f1c83432</code><br>Tree <code>399a9ad60329a9ad8ad9e7f52ff27e378e064356</code></p><ul><li><a href="https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">scope/index.html</a><br>Blob <code>2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff</code><br><a href="https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html</code></li></ul></section><section><h2>Ventusltd/spiders</h2><p>Branch: main · Commit time: 2026-12-05T20:22:38Z</p><p>Commit <code>e391092b836c2bdd1420b4470e06a107be622524</code><br>Tree <code>bf55acd4a94cdcb8acd040acf12d7ec13a018bab</code></p><ul><li><a href="https://github.com/Ventusltd/spiders/blob/e391092b836c2bdd1420b4470e06a107be622524/AI_NEW_REPO_MEMORY_LOADER.md">AI_NEW_REPO_MEMORY_LOADER.md</a><br>Blob <code>4c62805c441f6aab92015abb154a814f4b742735</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/e391092b836c2bdd1420b4470e06a107be622524/AI_NEW_REPO_MEMORY_LOADER.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/e391092b836c2bdd1420b4470e06a107be622524/AI_NEW_REPO_MEMORY_LOADER.md</code></li><li><a href="https://github.com/Ventusltd/spiders/blob/e391092b836c2bdd1420b4470e06a107be622524/species/genome-spider/receipts/LATEST.json">species/genome-spider/receipts/LATEST.json</a><br>Blob <code>a92448e75a6a0832291a0ec32450b776034ce439</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/e391092b836c2bdd1420b4470e06a107be622524/species/genome-spider/receipts/LATEST.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/e391092b836c2bdd1420b4470e06a107be622524/species/genome-spider/receipts/LATEST.json</code></li></ul></section><section><h2>Ventusltd/vedic-</h2><p>Branch: main · Commit time: 2026-12-05T17:25:23Z</p><p>Commit <code>1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0</code><br>Tree <code>6f0e28a8786a096833e930ba8b5fb0b125facf42</code></p><ul><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">data/satnav-source-contracts.json</a><br>Blob <code>14f9e6991c887b970849085eba2f006041f73217</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json</code></li><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">docs/PAGED-COMMAND-REUSE.md</a><br>Blob <code>7b100d3edcaae9c7895abb17ebbb7dec742b5eab</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md</code></li></ul></section><section><h2>Ventusltd/ventus-grid-engine</h2><p>Branch: main · Commit time: 2026-11-29T15:10:36Z</p><p>Commit <code>ad566356a44e006682e956483d569f31ddbb9630</code><br>Tree <code>518d1e81b8807f4103896468f6a8296d256a4756</code></p><ul><li><a href="https://github.com/Ventusltd/ventus-grid-engine/blob/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">deeplink/contract.js</a><br>Blob <code>c0c9103f9198d2e8c76221fdc5138ad1e1f1da73</code><br><a href="https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js</code></li></ul></section></main></body></html>
+967033	        # cosmic is served on its own domain (Pages custom domain, set in repo settings; no CNAME file in the repo)
+967034	        self.hosts = {'globalgrid2050.com': 'globalgrid2050', 'www.globalgrid2050.com': 'globalgrid2050', 'code.globalgrid2050.com': 'cosmic'}
+968968	    ap.add_argument('--base', default='https://code.globalgrid2050.com/explore-code/')
+969223	     'when': 'pre', 'files': ['repokuiper/kuiper_overlays.py'], 'args': {'--graph': '{graph}', '--site': '{site}', '--out': '{site}/kuiper', '--src': '?{src}'}},
+969224	    # K5 agent API again, after the overlays above, so community, Clarity and VEDIC columns reach kuiper/api/; it also
+969225	    # adds the Kuiper block to llms.txt (idempotent).
+969226	    {'slug': 'kuiper-api', 'title': 'Kuiper agent API from the refreshed overlays (repokuiper/kuiper_api.py)',
+969227	     'when': 'pre', 'files': ['repokuiper/kuiper_api.py'], 'args': {'--graph': '{graph}', '--site': '{site}', '--out': '{site}/kuiper', '--base': '{base}'}},
+969723	"""bench_speed.py (K5, TACHYON-29): how fast does a person find a file in Kuiper, with "go" versus by hand?
+969724	Serves a built explore-code folder over 127.0.0.1 and, in Chromium at 390x844 (phone, touch), times
+969725	"find these 5 files", every trial starting on the estate page kuiper/index.html:
+969726	  go      tap "go", type the shortest path suffix that puts the file first, tap the result: the galaxy flies
+969727	          into the repository's star straight to the file (done when its card is up)
+969728	  manual  the best a person could do by hand, executed by machine: tap the repository's star (travelling into its
+969729	          group first if needed), tap "open its Kuiper", then tap into each folder on the way and tap the file
+969730	          (done when its card is up); every tap is a real touch at the point a person would touch
+969731	The five files are the middle file (by path) of each of the five largest repositories: no cherry-picking.
+969732	Reports, per file and in total: seconds (wall clock, machine-executed, animations included), taps, typed characters,
+969733	and a human estimate from the keystroke-level model (KLM: find-and-tap 1.1 s pointing + 0.2 s touch + 1.35 s
+969734	looking for the next target before each manual tap; 0.28 s per typed character; one 1.35 s think before typing).
+969735	    python3 bench_speed.py <explore-code folder> [--json out.json]
+969740	KLM_TAP, KLM_LOOK, KLM_CHAR = 1.3, 1.35, 0.28
+969741	PICK = r"""(target) => {
+969742	  // the next touch a person would make to reach body `target` on this page: [x, y, kind] or null when it is visible
+969743	  const K = KUIPER, A = K.arr, v = K.view(), safe = K.safeTop + 6;
+969744	  const onScreen = (x, y) => x > 8 && x < K.W - 8 && y > safe && y < v.cy + v.h / 2 - 6;
+969745	  const f = A.bfo[target];
+969746	  const chain = []; for (let g = f; g >= 0; g = A.fpar[g]) chain.unshift(g);
+969747	  const k = chain.indexOf(K.focus);
+969748	  const vis = K.visibleBodies();
+969749	  const bodyClear = (x, y, except) => vis.every((j) => {
+969750	    if (j === except) return true;
+969751	    const p = K.toScreen(A.bx[j], A.by[j]), r = Math.max(0.9, A.brw[j] * K.cam.s);
+969752	    return Math.hypot(p[0] - x, p[1] - y) > Math.max(r + 6, 16) + 2;
+969754	  if (f === K.focus || (k >= 0 && !K.collapsed(f))) {
+969755	    const p = K.toScreen(A.bx[target], A.by[target]);
+969756	    if (onScreen(p[0], p[1])) return [p[0], p[1], 'body'];
+969758	  if (k < 0) return [0, 0, 'back'];        // landed off the way (a sibling caught the tap): pull back one level
+969759	  const next = k + 1 < chain.length ? chain[k + 1] : f;
+969760	  const c = K.toScreen(A.fx[next], A.fy[next]), R = A.fr[next] * K.cam.s;
+969761	  // a point inside `next` where no body sits and no deeper folder off the chain would catch the tap
+969762	  const deeper = [];
+969763	  for (let g = 1; g < K.NF; g++) {
+969764	    if (A.fdepth[g] <= A.fdepth[next] || chain.includes(g)) continue;
+969765	    const Rg = A.fr[g] * K.cam.s; if (Rg < 14) continue;
+969766	    const q = K.toScreen(A.fx[g], A.fy[g]); deeper.push([q[0], q[1], Rg]);
+969767	  for (const rr of [0.0, 0.3, 0.5, 0.7, 0.9, 0.97]) for (let a = 0; a < 24; a++) {
+969768	    const th = a / 24 * Math.PI * 2, x = c[0] + Math.cos(th) * R * rr, y = c[1] + Math.sin(th) * R * rr;
+969769	    if (!onScreen(x, y) || !bodyClear(x, y, -1)) continue;
+969770	    if (deeper.some((d) => Math.hypot(d[0] - x, d[1] - y) <= d[2])) continue;
+969771	    return [x, y, 'folder'];
+969772	  return [c[0], c[1], 'folder-centre'];
+969777	    srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Q, directory=folder))
+969780	def targets(site):
+969781	    ix = json.load(open(os.path.join(site, 'kuiper', 'api', 'index.json')))
+969782	    lk = json.load(open(os.path.join(site, 'kuiper', 'api', 'lookup.json')))
+969783	    for r in sorted(ix['repos'], key=lambda r: -r['files'])[:5]:
+969784	        paths = sorted(lk['paths'][r['slug']])
+969785	        p = paths[len(paths) // 2]
+969786	        out.append({'repo': r['repo'], 'slug': r['slug'], 'path': p, 'i': lk['paths'][r['slug']][p]})
+969787	def settle(pg, ms=1600):
+969788	    """wait until the camera stops moving (or ms passes)"""
+969789	    t0, last = time.time(), None
+969790	    while time.time() - t0 < ms / 1000:
+969791	        cur = pg.evaluate('KUIPER.ready ? [KUIPER.cam.x, KUIPER.cam.y, KUIPER.cam.s, KUIPER.focus].map(v => +v.toFixed(3)).join() : ""')
+969792	        if cur and cur == last:
+969793	        last = cur
+969794	        pg.wait_for_timeout(60)
+969795	def fresh(ctx, url, need_gx=True):
+969799	    pg.on('console', lambda m: m.type == 'error' and errs.append(m.text))
+969800	    pg.goto(url)
+969801	    pg.wait_for_function('window.__rkSpeed && window.__rkSpeed.ready' + (' && window.__gx' if need_gx else ''), timeout=20000)
+969802	    pg.evaluate('__rkSpeed.load()')
+969803	    pg.wait_for_function('__rkSpeed.find("index").length > 0', timeout=20000)
+969804	    settle(pg)
+969805	    return pg, errs
+969806	def query_for(pg, t):
+969807	    """what a person types: characters of the file name (or of its most distinctive word), one at a time, until the
+969808	    file comes first in the list; the shortest such query wins. Falls back to longer path suffixes."""
+969809	    name = t['path'].rsplit('/', 1)[-1]
+969810	    words = [name] + [w for w in re.split(r'[-_. ]+', name) if len(w) >= 3]
+969811	    first = lambda q: (lambda top: bool(top) and top[0] == t['slug'] and top[2] == t['path'])(
+969812	        pg.evaluate('(q) => __rkSpeed.find(q)[0]', q))
+969814	    for w in words:
+969815	        for n in range(1, len(w) + 1):
+969816	            if best and n >= len(best):
+969817	            if first(w[:n].lower()):
+969818	                best = w[:n].lower()
+969819	    segs = t['path'].split('/')
+969820	    for n in range(2, len(segs) + 1):
+969821	        q = '/'.join(segs[-n:])
+969822	        if first(q.lower()):
+969823	            return q.lower()
+969824	    return (t['slug'] + '/' + t['path']).lower()
+969825	def run_go(ctx, base, t):
+969826	    pg, errs = fresh(ctx, base + 'index.html')
+969827	    q = query_for(pg, t)
+969828	    star = pg.evaluate('(s) => KUIPER.D.files.findIndex(f => String(f[0]).toLowerCase() === s)', t['slug'])
+969829	    pg.tap('#kb-sp-go')
+969830	    pg.keyboard.type(q)
+969831	    pg.wait_for_selector('#kp-speed .sp-list li')
+969832	    pg.tap('#kp-speed .sp-list li >> nth=0')
+969833	    pg.wait_for_function('([b, j]) => __gx.sel && __gx.sel.i === b && __gx.sel.j === j', arg=[star, t['i']], timeout=20000)
+969834	    secs = time.time() - t0
+969836	    return {'seconds': round(secs, 2), 'taps': 2, 'typed': len(q), 'query': q,
+969837	            'klm_seconds': round(KLM_LOOK + 2 * KLM_TAP + KLM_CHAR * len(q), 1), 'errors': errs}
+969838	def run_manual(ctx, base, t):
+969839	    taps, notes = 0, []
+969840	    def reach(target, done_js):
+969841	        nonlocal taps
+969842	        for _ in range(40):
+969843	            if pg.evaluate(done_js):
+969845	            pick = pg.evaluate(PICK, target)
+969846	            if pick is None:
+969847	                notes.append('no tap point')
+969849	            if pick[2] == 'back':
+969850	                pg.tap('#tools button[data-k="Backspace"]')
+969851	                notes.append('back')
+969852	                pg.touchscreen.tap(pick[0], pick[1])
+969853	            taps += 1
+969854	            settle(pg)
+969855	            if pick[2] == 'body' and not pg.evaluate(done_js):      # crowded: a person would zoom in once
+969856	                pg.evaluate('(t) => { const p = KUIPER.toScreen(KUIPER.arr.bx[t], KUIPER.arr.by[t]); KUIPER.zoomAt(p[0], p[1], 2.5); }', target)
+969857	                taps += 1
+969858	                notes.append('zoom')
+969859	                settle(pg)
+969861	    reach(star, f'__rk.sel === {star}')
+969862	    # "open its Kuiper" on the star's card
+969863	    pg.tap('#card .links a >> nth=0')
+969864	    taps += 1
+969865	    pg.wait_for_function('window.__rkSpeed && window.__rkSpeed.ready', timeout=20000)
+969866	    ok = reach(t['i'], f'__rk.sel === {t["i"]}')
+969867	    return {'seconds': round(secs, 2), 'taps': taps, 'typed': 0, 'ok': ok, 'notes': sorted(set(notes)),
+969868	            'klm_seconds': round(taps * (KLM_TAP + KLM_LOOK), 1), 'errors': errs}
+969869	def bench(site, width=390, height=844):
+969871	    srv = serve(site)
+969872	    base = 'http://127.0.0.1:%d/kuiper/' % srv.server_port
+969875	            br = p.chromium.launch()
+969876	            ctx = br.new_context(viewport={'width': width, 'height': height}, device_scale_factor=2,
+969877	                                 has_touch=True, is_mobile=True)
+969878	            ctx.add_init_script("try { localStorage.setItem('kuiper-nav-hint-v1', '1'); } catch (e) {}")
+969879	            for t in targets(site):
+969880	                rows.append({'file': t['slug'] + '/' + t['path'], 'go': run_go(ctx, base, t),
+969881	                             'manual': run_manual(ctx, base, t)})
+969882	            br.close()
+969885	    tot = {m: {k: round(sum(r[m][k] for r in rows), 2) for k in ('seconds', 'taps', 'typed', 'klm_seconds')}
+969886	           for m in ('go', 'manual')}
+969887	    return {'viewport': [width, height], 'files': rows, 'total': tot,
+969888	            'errors': sorted({e for r in rows for m in ('go', 'manual') for e in r[m]['errors']})}
+969890	    ap.add_argument('site', help='built explore-code folder (with kuiper/ and kuiper/api/)')
+969891	    ap.add_argument('--json', help='write the full result here')
+969892	    r = bench(a.site)
+969893	    for row in r['files']:
+969894	        g, m = row['go'], row['manual']
+969895	        print('%-70s go %5.2fs %d taps + %2d chars (KLM %4.1fs) | by hand %5.2fs %2d taps (KLM %4.1fs)%s'
+969896	              % (row['file'][:70], g['seconds'], g['taps'], g['typed'], g['klm_seconds'], m['seconds'], m['taps'],
+969897	                 m['klm_seconds'], '' if m.get('ok') else ' NOT REACHED'))
+969898	    t = r['total']
+969899	    print('TOTAL 5 files: go %.1fs, %d taps + %d chars (KLM %.1fs) | by hand %.1fs, %d taps (KLM %.1fs) | errors %d'
+969900	          % (t['go']['seconds'], t['go']['taps'], t['go']['typed'], t['go']['klm_seconds'], t['manual']['seconds'],
+969901	             t['manual']['taps'], t['manual']['klm_seconds'], len(r['errors'])))
+969903	        json.dump(r, open(a.json, 'w'), indent=1)
+969904	    return 0 if not r['errors'] and all(x['manual'].get('ok') for x in r['files']) else 1
+969942	MODULES = ("nav", "overlays", "galaxy", "speed")
+969943	# data hooks run in MODULES order, then these (api, K5, last: it reads what the overlays and galaxy hooks wrote)
+969944	LATE_HOOKS = ("api",)
+970163	    for m in tuple(MODULES) + LATE_HOOKS:
+970269	"""kuiper_api: a static, machine-readable Kuiper API so agents fly as fast as people (K5, TACHYON-29).
+970270	Build hook of the Kuiper plugin contract (build(ctx); it writes its own files and returns {}), also runnable alone
+970271	after the overlays refresh:  python3 kuiper_api.py --graph G --site S [--out S/kuiper]
+970272	Writes, beside the Kuiper pages (<out> = explore-code/kuiper):
+970273	    api/index.json        every repository: counts, entry points, community, cross-repository links, its API file
+970274	    api/lookup.json       path -> id per repository, VEDIC word -> ids: the one-fetch answer to "where is X"
+970275	    api/<slug>.json       every file of one repository (rows), or a manifest of api/<slug>.pN.json shards when large
+970276	    llms-kuiper.txt       the plain agent guide (where is X / what uses X / canonical copy of X in 1-2 fetches)
+970277	A file id is "<slug>:<i>", i = its body index in kuiper/<slug>.json (files sorted by path). Inside one repository
+970278	file, uses/used_by hold plain ints for the same repository and "<slug>:<i>" strings across repositories. A file's
+970279	human view is kuiper/<slug>.html#file=<path> (the deep link the canvas opens and selects).
+970280	Kuiper's first law: every row carries its key repo@commit path:1-lines (and blob when a clone was read). All data
+970281	comes from the same build cut: the graph, the per-repo Kuiper data, and the overlay/galaxy files the earlier hooks
+970282	wrote from that graph (community, Clarity, VEDIC words); a column whose source is missing or from another cut is
+970283	left out (null), never guessed. Photon rule: ids, keys, paths, short labels and numbers; no code text, no synopses.
+970284	Positions are never stored.
+970286	SCHEMA = 'repokuiper-api-v1'
+970287	SHARD = 250                 # rows per shard when a repository file would be larger than MAX_BYTES
+970288	MAX_BYTES = 250_000
+970289	ENTRY_LIST = 8
+970290	LINK_LIST = 12
+970291	MENTION_KINDS = ('comment-url',)   # comment links are mentions, not uses (as in the graph's reachability walk)
+970296	def _dump(path, obj):
+970297	    s = json.dumps(obj, separators=(',', ':'), ensure_ascii=False)
+970299	    return len(s.encode('utf-8'))
+970300	def _order(r):
+970301	    return (1, r) if isinstance(r, str) else (0, '%012d' % r)
+970302	def _enc(path):
+970303	    return '/'.join(quote(p, safe='') for p in path.split('/'))
+970304	class Ids:
+970305	    """graph file id <-> (repo, body index). Bodies are sorted by path, as build.py writes <slug>.json."""
+970306	    def __init__(self, g, per_repo, slug):
+970310	                by[f['repo']].append((f['path'], f['id']))
+970311	        self.of, self.gid, self.paths, self.slug = {}, {}, {}, slug
+970316	                print('kuiper_api: %s bodies do not line up with the graph; left out' % repo, file=sys.stderr)
+970317	            self.paths[repo] = [p for p, _ in lst]
+970319	                self.of[gid] = (repo, i)
+970320	                self.gid[(repo, i)] = gid
+970321	    def sid(self, gid):
+970322	        hit = self.of.get(gid)
+970323	        return '%s:%d' % (self.slug(hit[0]), hit[1]) if hit else None
+970324	    def ref(self, gid, repo):
+970325	        """int inside the same repository, '<slug>:<i>' across."""
+970327	        return hit[1] if hit[0] == repo else '%s:%d' % (self.slug(hit[0]), hit[1])
+970328	def _overlay(out, slug_, mode, cut):
+970329	    d = _load(os.path.join(out, '%s.ov-%s.json' % (slug_, mode)))
+970330	    if not d or (cut and (d.get('key') or {}).get('cut') not in (cut, None, '')):
+970332	def _columns(out, slug_, n, cut):
+970333	    """community / clarity labels and VEDIC words per body, from the overlay files of the same cut."""
+970334	    com, cla, words = [None] * n, [None] * n, [[] for _ in range(n)]
+970336	    d = _overlay(out, slug_, 'community', cut)
+970337	    if d and len(d.get('v') or []) == n:
+970338	        leg = d['legend']
+970339	        com = [leg[v][0] if 0 <= v < len(leg) else None for v in d['v']]
+970340	        keys['community'] = d.get('key')
+970341	    d = _overlay(out, slug_, 'clarity', cut)
+970342	        cla = [leg[v][0] if 0 <= v < len(leg) else None for v in d['v']]
+970343	        keys['clarity'] = d.get('key')
+970344	    d = _overlay(out, slug_, 'words', cut)
+970345	    if d and len(d.get('fw') or []) == n:
+970346	        dic = d.get('dict') or []
+970347	        words = [[dic[k] for k in row if 0 <= k < len(dic)] for row in d['fw']]
+970348	        keys['vedic'] = d.get('key')
+970349	        if d.get('ids_key'):
+970350	            keys['vedic_ids'] = d['ids_key']
+970351	    near = {}
+970352	    d = _overlay(out, slug_, 'identity', cut)
+970353	    if d and d.get('n') == n:
+970354	        for row in d.get('of') or []:  # [body, other repo ('' = same), other body]
+970355	            if len(row) == 3:
+970356	                near[row[0]] = (row[1], row[2], (d.get('sim') or [0] * n)[row[0]])
+970357	        keys['identity'] = d.get('key')
+970358	    return com, cla, words, near, keys
+970359	def repo_api(g, repo, d, gfiles, ids, out, slug, base, kbase, sec_url):
+970360	    s = slug(repo)
+970361	    n = len(d['files'])
+970362	    commit = d['commit']
+970363	    paths = ids.paths[repo]
+970364	    com, cla, words, near, keys = _columns(out, s, n, g.get('cut', ''))
+970365	    roles = [r[0] for r in d.get('roles') or []]
+970366	    for i, b in enumerate(d['files']):
+970367	        p = paths[i]
+970368	        gf = gfiles[ids.gid[(repo, i)]]
+970369	        reach = 'entry' if b[5] & 2 else ('reachable' if b[5] & 1 else 'unreached')
+970370	        uses = sorted({r for r in (ids.ref(x, repo) for x in gf.get('imports') or []) if r is not None}, key=_order)
+970371	        used = sorted({r for r in (ids.ref(x, repo) for x in gf.get('dependents') or []) if r is not None}, key=_order)
+970373	            'id': '%s:%d' % (s, i), 'path': p, 'title': b[7][:90],
+970374	            'key': '%s@%s %s:1-%d' % (repo, commit, p, b[3]),
+970375	            'k': b[2], 'lines': b[3], 'role': roles[b[4]] if b[4] < len(roles) else 'other',
+970376	            'reach': reach, 'from': b[10], 'uses': uses, 'used_by': used,
+970377	            'status': gf.get('canonical_status') or 'unknown',
+970378	            'view': '%s%s.html#file=%s' % (kbase, s, _enc(p)),
+970379	        if b[9]:
+970380	            row['blob'] = b[9]
+970381	        sec = gf.get('section')
+970382	        if sec in sec_url:
+970383	            row['page'] = base + sec_url[sec] + ('#f%d' % gf['block'] if gf.get('block') else '')
+970384	        dup = gf.get('duplicate_of')
+970385	        if isinstance(dup, int):
+970386	            cid = ids.sid(dup)
+970387	            if cid:
+970388	                row['canonical'] = cid
+970389	        if i in near:
+970390	            orepo, ob, sim = near[i]
+970391	            row['near'] = '%s:%d' % (slug(orepo) if orepo else s, ob)
+970392	            if sim:
+970393	                row['sim'] = sim
+970394	        if com[i]:
+970395	            row['community'] = com[i]
+970396	        if cla[i]:
+970397	            row['clarity'] = cla[i]
+970398	        if words[i]:
+970399	            row['vedic'] = [[w[0], w[1]] if len(w) > 1 and w[1] else [w[0]] for w in words[i]]
+970401	    head = {
+970402	        'schema': SCHEMA, 'repo': repo, 'slug': s, 'commit': commit, 'cut': g.get('cut', ''), 'gh': d.get('gh', ''),
+970403	        'base': base, 'view': '%s%s.html' % (kbase, s), 'n': n, 'counts': d.get('counts', {}),
+970404	        'law': 'Kuiper\'s first law: every row has its key repo@commit path:1-lines; verify at '
+970405	               'https://github.com/<owner>/<repo>/blob/<commit>/<path>#L1-L<lines>',
+970406	        'ids': 'id = <slug>:<i>, i = body index in kuiper/<slug>.json (files sorted by path); in uses/used_by an int '
+970407	               'is a body of this repository, a string is <slug>:<i> in another',
+970408	        'sources': dict({'graph': 'build_graph.json', 'kuiper': '%s.json' % s}, **keys),
+970409	    return head, rows
+970410	def entry_points(rows):
+970411	    """Entry points first by shallowest path, then index pages, then most files using them; up to ENTRY_LIST."""
+970412	    es = [r for r in rows if r['reach'] == 'entry']
+970413	    es.sort(key=lambda r: (r['path'].count('/'), 0 if r['path'].rsplit('/', 1)[-1] == 'index.html' else 1,
+970414	                           -len(r['uses']), r['path']))
+970415	    return [{'id': r['id'], 'path': r['path'], 'view': r['view']} for r in es[:ENTRY_LIST]], len(es)
+970416	def cross_links(g, ids, slug):
+970417	    pair = defaultdict(Counter)
+970419	        if e[2] in MENTION_KINDS:
+970420	        a, b = ids.of.get(e[0]), ids.of.get(e[1])
+970421	        if a and b and a[0] != b[0]:
+970422	            pair[(a[0], b[0])][e[2]] += 1
+970423	    for (a, b), c in sorted(pair.items()):
+970424	        out.append([slug(a), slug(b), sum(c.values()), c.most_common(1)[0][0]])
+970426	    g, per_repo, out = ctx['graph'], ctx['per_repo'], ctx.get('out') or 'kuiper'
+970428	    base = g.get('base') or ''
+970429	    kbase = base + 'kuiper/'
+970430	    api = os.path.join(out, 'api')
+970431	    os.makedirs(api, exist_ok=True)
+970432	    gfiles = {f['id']: f for f in g['files']}
+970433	    ids = Ids(g, per_repo, slug)
+970434	    sec_url = {sct['section']: sct['url'] for sct in g.get('sections') or []}
+970435	    gal = _load(os.path.join(out, 'index.galaxy.json'))
+970436	    if gal and gal.get('cut') != g.get('cut'):
+970437	        gal = None
+970438	    group = {}
+970439	    for c in (gal or {}).get('communities') or []:
+970440	        for m in c[2]:
+970441	            group[m] = c[0]
+970442	    links = cross_links(g, ids, slug)
+970443	    lout, lin = defaultdict(list), defaultdict(list)
+970444	    for a, b, nn, kind in links:
+970445	        lout[a].append([b, nn, kind])
+970446	        lin[b].append([a, nn, kind])
+970447	    lookup = {'schema': SCHEMA + '-lookup', 'cut': g.get('cut', ''), 'base': base, 'kuiper': kbase,
+970448	              'shard': SHARD, 'paths': {}, 'vedic': {}, 'vedic_ids': {}}
+970449	    words = defaultdict(list)
+970450	    repos, sizes = [], {}
+970451	        if repo not in ids.paths:
+970452	        s = slug(repo)
+970453	        head, rows = repo_api(g, repo, per_repo[repo], gfiles, ids, out, slug, base, kbase, sec_url)
+970454	        whole = dict(head, rows=rows)
+970455	        size = len(json.dumps(whole, separators=(',', ':'), ensure_ascii=False).encode('utf-8'))
+970456	        if size <= MAX_BYTES:
+970457	            sizes[s + '.json'] = _dump(os.path.join(api, s + '.json'), whole)
+970458	            shards = []
+970459	            for k in range(0, len(rows), SHARD):
+970460	                fn = '%s.p%d.json' % (s, k // SHARD)
+970461	                sizes[fn] = _dump(os.path.join(api, fn), dict(head, part=k // SHARD, rows=rows[k:k + SHARD]))
+970462	                shards.append({'file': fn, 'from': k, 'to': min(len(rows), k + SHARD) - 1})
+970463	            sizes[s + '.json'] = _dump(os.path.join(api, s + '.json'),
+970464	                                       dict(head, shard=SHARD, shards=shards,
+970465	                                            note='rows are in shards: body i is in shards[i // %d]' % SHARD))
+970466	        lookup['paths'][s] = {r['path']: i for i, r in enumerate(rows)}
+970468	            for w in r.get('vedic') or []:
+970469	                words[w[0]].append(r['id'])
+970470	                if len(w) > 1:
+970471	                    lookup['vedic_ids'][w[1]] = w[0]
+970472	        eps, ne = entry_points(rows)
+970473	        c = per_repo[repo].get('counts', {})
+970475	            'repo': repo, 'slug': s, 'commit': head['commit'], 'files': c.get('files', len(rows)),
+970476	            'lines': c.get('lines'), 'reachable': c.get('reachable'), 'entries': ne, 'folders': c.get('folders'),
+970477	            'functions': c.get('functions'), 'edges': {'inside': c.get('edges_inside'), 'out': c.get('edges_out'),
+970478	                                                       'in': c.get('edges_in')},
+970479	            'community': group.get(repo), 'entry_points': eps,
+970480	            'links_out': sorted(lout[s], key=lambda x: -x[1])[:LINK_LIST],
+970481	            'links_in': sorted(lin[s], key=lambda x: -x[1])[:LINK_LIST],
+970482	            'api': 'api/%s.json' % s, 'shards': len(shards), 'view': '%s%s.html' % (kbase, s),
+970483	            'repo_page': base + per_repo[repo].get('repo_page', ''), 'gh': per_repo[repo].get('gh', ''),
+970485	    lookup['vedic'] = {w: sorted(set(v)) for w, v in sorted(words.items())}
+970487	        'schema': SCHEMA + '-index', 'cut': g.get('cut', ''), 'base': base, 'kuiper': kbase,
+970488	        'guide': kbase + 'llms-kuiper.txt', 'lookup': kbase + 'api/lookup.json', 'shard': SHARD,
+970489	        'counts': {'repos': len(repos), 'files': sum(r['files'] for r in repos),
+970490	                   'lines': sum(r['lines'] or 0 for r in repos), 'links': len(links)},
+970491	        'fields': {'links': ['from slug', 'to slug', 'resolved uses from -> to', 'commonest kind'],
+970492	                   'links_out/links_in': ['other slug', 'uses', 'commonest kind']},
+970493	        'communities': [{'label': c[0], 'hub': c[1], 'members': c[2]} for c in (gal or {}).get('communities') or []],
+970494	        'communities_rules': (gal or {}).get('rules', ''),
+970495	        'repos': repos, 'links': links,
+970496	    sizes['index.json'] = _dump(os.path.join(api, 'index.json'), index)
+970497	    sizes['lookup.json'] = _dump(os.path.join(api, 'lookup.json'), lookup)
+970498	    with open(os.path.join(out, 'llms-kuiper.txt'), 'w', encoding='utf-8') as fh:
+970499	        fh.write(guide(index, lookup, out, slug))
+970500	    big = max((k for k in sizes if k not in ('index.json', 'lookup.json')), key=sizes.get, default=None)
+970501	    print('kuiper_api: wrote api/ for %d repositories (%d files); lookup %d bytes; largest %s %d bytes'
+970502	          % (len(repos), index['counts']['files'], sizes['lookup.json'], big, sizes.get(big, 0)))
+970504	def guide(index, lookup, out, slug):
+970505	    """llms-kuiper.txt, with worked examples taken from this very build (so every example is checkable)."""
+970506	    K = index['kuiper']
+970507	    big = max(index['repos'], key=lambda r: r['files'])
+970508	    s = big['slug']
+970509	    paths = lookup['paths'][s]
+970510	    # example 1: a well-used file; example 2: a duplicate with a canonical; example 3: a VEDIC word
+970511	    best, used_n, dup = None, -1, None
+970512	    d = _load(os.path.join(out, 'api', s + '.json')) or {}
+970513	    rows = d.get('rows')
+970514	    if rows is None:
+970515	        for sh in d.get('shards') or []:
+970516	            rows += (_load(os.path.join(out, 'api', sh['file'])) or {}).get('rows') or []
+970518	        if len(r['used_by']) > used_n and r['path'].count('/') >= 1:
+970519	            best, used_n = r, len(r['used_by'])
+970520	        if dup is None and r.get('canonical'):
+970521	            dup = r
+970522	    ex_file = best or (rows[0] if rows else None)
+970523	    word = next(iter(lookup['vedic']), None)
+970525	    w = L.append
+970526	    w('# Kuiper for agents: find any file of the GlobalGrid2050 estate in one or two fetches')
+970527	    w('')
+970528	    w('Cut %s. Ventus Ltd, public Ventusltd repositories: %d repositories, %d files. Generated by '
+970529	      'tools/explore/repokuiper/kuiper_api.py from the same build graph as the Kuiper pages; nothing here is '
+970530	      'hand-written data. Photon rule: the API holds ids, keys, paths and short labels, never code text; read code '
+970531	      'at the key (GitHub) or on the section page.' % (index['cut'], index['counts']['repos'], index['counts']['files']))
+970532	    w('## The four URLs')
+970533	    w('- %sapi/lookup.json  path -> id for every file (grouped by repository slug), VEDIC word -> file ids, '
+970534	      'GG2050-VEDIC id -> word. One fetch answers "where is X".' % K)
+970535	    w('- %sapi/index.json   every repository: counts, entry points, community, cross-repository links '
+970536	      '(links_out / links_in), and its API file.' % K)
+970537	    w('- %sapi/<slug>.json  every file of one repository: id, path, key, blob, k (ordinal), role, reach, '
+970538	      'uses, used_by, status, canonical, near, community, clarity, vedic, page, view. When large it is a '
+970539	      'manifest: the row of body i is in shards[i // %d].file (api/<slug>.p<i // %d>.json), at position '
+970540	      'i %% %d.' % (K, SHARD, SHARD, SHARD))
+970541	    w('- %s<slug>.html#file=<path>  the human view: opens that repository\'s universe and selects the file. '
+970542	      'Hand this to a person.' % K)
+970543	    w('## Ids and fields')
+970544	    w('- id = "<slug>:<i>": i is the body index in kuiper/<slug>.json (files sorted by path). Stable within one '
+970545	      'cut; across cuts key on repository + path.')
+970546	    w('- In a repository file, uses / used_by hold ints for files of the same repository and "<slug>:<i>" '
+970547	      'strings for other repositories. uses = what the file loads or imports (resolved references of every kind '
+970548	      'except comment links); used_by = the files that load or import it.')
+970549	    w('- key = "repo@commit path:1-lines" (Kuiper\'s first law: no claim without a key). Verify at '
+970550	      'https://github.com/Ventusltd/<repo>/blob/<commit>/<path>#L1-L<lines>. blob = git blob id when a clone '
+970551	      'was read.')
+970552	    w('- reach = entry | reachable | unreached; from = how many entry points reach it. status = '
+970553	      'canonical_status from the graph (production_core, supporting_data, duplicate_candidate, '
+970554	      'unreached_review, unknown).')
+970555	    w('- canonical = id of the file this one duplicates (graph duplicate_of); near = id of the file it is a near '
+970556	      'copy of (identity verdict), sim = similarity %. No canonical and no near: this file is its own canonical '
+970557	      'copy as far as the evidence goes.')
+970558	    w('- community = lab community label, clarity = Clarity group, vedic = [[WORD, GG2050-VEDIC id]] '
+970559	      '(CANDIDATE words for the file\'s function clusters). Missing = no evidence on this cut, not "none".')
+970560	    w('- page = the Explore Code section page (code as plain text, line by line).')
+970561	    w('## Recipes')
+970562	    w('Where is X (a file name or path)? Fetch api/lookup.json; search the keys of paths[<slug>] (or of every '
+970563	      'slug) for X; the value i gives id <slug>:<i> and the view %s<slug>.html#file=<path>. 1 fetch.' % K)
+970564	    w('What uses X? lookup.json -> id; fetch api/<slug>.json (or its shard) and read rows[i].used_by. 2 fetches. '
+970565	      'Ints are bodies of the same repository: their paths are rows[int].path in the same file.')
+970566	    w('What is the canonical copy of X? Same two fetches; rows[i].canonical (exact duplicate of) or rows[i].near '
+970567	      '(near copy of, with sim) names the canonical id; if neither is present the file is its own canonical copy. '
+970568	      'status "duplicate_candidate" marks files the graph found duplicated.')
+970569	    w('Which repositories link to Y? api/index.json -> repos[slug=Y].links_in (and links_out). 1 fetch.')
+970570	    w('Which files carry the VEDIC word W? api/lookup.json -> vedic[W] (ids). 1 fetch.')
+970571	    w('## Worked examples (from this build)')
+970572	    if ex_file:
+970573	        i = paths[ex_file['path']]
+970574	        w('1. Where is %s?' % ex_file['path'].rsplit('/', 1)[-1])
+970575	        w('   GET %sapi/lookup.json -> paths["%s"]["%s"] = %d -> id %s' % (K, s, ex_file['path'], i, ex_file['id']))
+970576	        w('   Human view: %s' % ex_file['view'])
+970577	        w('   Key: %s' % ex_file['key'])
+970578	        w('')
+970579	        loc = 'api/%s.json' % s if 'rows' in d else 'api/%s.p%d.json' % (s, i // SHARD)
+970580	        w('2. What uses %s?' % ex_file['path'])
+970581	        w('   GET %s%s -> rows[%d].used_by = %s (%d files)'
+970582	          % (K, loc, i % SHARD if 'rows' not in d else i, json.dumps(ex_file['used_by'][:6]) + ('...' if used_n > 6 else ''), used_n))
+970584	        i = paths[dup['path']]
+970585	        w('3. What is the canonical copy of %s?' % dup['path'])
+970586	        w('   GET %sapi/lookup.json -> id %s; GET %s%s -> rows[%d].canonical = "%s"'
+970587	          % (K, dup['id'], K, loc, i % SHARD if 'rows' not in d else i, dup['canonical']))
+970588	        cs, ci = dup['canonical'].split(':')
+970589	        cpath = next((p for p, j in lookup['paths'].get(cs, {}).items() if j == int(ci)), '')
+970590	        w('   Canonical: %s%s.html#file=%s' % (K, cs, _enc(cpath)))
+970592	        w('4. Which files carry the VEDIC word %s?' % word)
+970593	        w('   GET %sapi/lookup.json -> vedic["%s"] = %s' % (K, word, json.dumps(lookup['vedic'][word][:5])))
+970594	    w('5. Which repositories use %s?' % s)
+970595	    w('   GET %sapi/index.json -> repos[slug="%s"].links_in = %s' % (K, s, json.dumps(big['links_in'][:3])))
+970596	    w('## Hand a person the exact view')
+970597	    w('Give %s<slug>.html#file=<url-encoded path> (folders: #folder=<path>). People can also press Ctrl/Cmd+K '
+970598	      '(or the "go" button on a phone) on any Kuiper page and type part of a path; "copy agent link" on each card '
+970599	      'gives the view link, the key and the API row.' % K)
+970600	    w('## Repositories (slug: files, API file)')
+970601	    for r in index['repos']:
+970602	        w('- %s: %d files, %s%s%s' % (r['slug'], r['files'], K, r['api'],
+970603	                                      ' (%d shards)' % r['shards'] if r['shards'] else ''))
+970605	LLMS_HEAD = '## Kuiper (agent API)'
+970606	def llms_section(base):
+970607	    """The Kuiper block for llms.txt (text: /tmp/vk/kuiper5/llms-section.md, K5); base = the explore-code URL."""
+970608	    k = base.rstrip('/') + '/kuiper/'
+970610	        LLMS_HEAD, '',
+970611	        'Kuiper draws every repository as a universe; the same data is a static API for agents. Find any file in 1-2 fetches.',
+970612	        '- Guide: %sllms-kuiper.txt (worked examples from this build)' % k,
+970613	        '- %sapi/lookup.json: path -> id per repository, VEDIC word -> ids ("where is X", 1 fetch)' % k,
+970614	        '- %sapi/index.json: repositories, counts, entry points, communities, cross-repository links' % k,
+970615	        '- %sapi/<slug>.json: each file\'s id, key, blob, ordinal, role, reach, uses / used_by, canonical / near copy, '
+970616	        'community, Clarity group, VEDIC words, section page and view (large repositories: shards <slug>.pN.json, '
+970617	        'body i in shard i // 250)' % k,
+970618	        '- Hand a person the exact view: %s<slug>.html#file=<path>' % k, ''])
+970619	def add_to_llms(site, base):
+970620	    """Idempotent: put the Kuiper block in <site>/llms.txt (before '## Licences' when present) once api/ exists."""
+970621	    if not (os.path.isfile(ll) and os.path.isfile(os.path.join(site, 'kuiper', 'api', 'index.json'))):
+970622	    with open(ll, encoding='utf-8') as fh:
+970624	    if LLMS_HEAD in text:
+970625	    block = llms_section(base)
+970626	    if '\n## Licences' in text:
+970627	        text = text.replace('\n## Licences', '\n' + block + '\n## Licences', 1)
+970628	        text = text.rstrip('\n') + '\n\n' + block
+970629	    with open(ll, 'w', encoding='utf-8', newline='\n') as fh:
+970633	    ap.add_argument('--site', required=True, help='explore-code folder')
+970635	    ap.add_argument('--base', default=os.environ.get('EXPLORE_BASE', 'https://code.globalgrid2050.com/explore-code/'),
+970636	                    help='explore-code URL for the llms.txt Kuiper block')
+970639	        sys.exit('kuiper_api: cannot read %s' % a.graph)
+970644	    build({'graph': g, 'per_repo': per_repo, 'index': _load(os.path.join(out, 'index.json')), 'out': out,
+970645	           'slug': lambda r: r.lower()})
+970646	    if os.path.abspath(out) == os.path.abspath(os.path.join(a.site, 'kuiper')) and add_to_llms(a.site, a.base):
+970647	        print('kuiper_api: added the Kuiper block to llms.txt')
+970792	    # full identity writes graph.cut; lite identity (CI without the full genome inputs) writes graph_cut
+970793	    if not d or ((d.get('graph') or {}).get('cut') or d.get('graph_cut')) != g.get('cut'):
+971101	    pauseForInside(true);   // the onFrame check may have unpaused while the repo data loaded (K1 fix, race in enterRepo)
+971107	    flightUntil = performance.now() + 15000;   // hold the pause while the repo data loads; flyWorld sets the real end
+971674	      + '<p class="nav-sub">Keys: / search, r random, t trail, arrows pan, [ ] neighbours, y copy link, c colour modes, ? the law.</p>'
+971740	    'y': () => { copyLink(); return true; },   // y: copy link ('c' is the colour modes of the overlays module)
+971793	// repokuiper-speed.js (K5, TACHYON-29): light speed for people, on window.KUIPER (CONTRACT v1) and the static agent
+971794	// API kuiper/api/ (kuiper_api.py). The same lookup an agent fetches drives:
+971795	//  * a command palette (Ctrl/Cmd+K, k, or the "go" button on a phone) searching every file of every repository
+971796	//  * "where is X" jumps: on the estate page it flies across the galaxy into the repository's star, straight to the
+971797	//    file; on a repository page it flies to the file here, or opens the other repository's universe at that file
+971798	//  * "copy agent link" on each card: the exact human view (#file=), the key and the API row, for an agent or a person
+971799	//  * "what uses this": a one-tap trail through the files that load or use this one, across repositories
+971800	//  * a speed HUD: taps to reach this file with "go" versus by hand, and the taps you actually used
+971801	// Nothing is stored but the trail and the tap counter (sessionStorage). Vanilla, no dependencies, nothing fetched from elsewhere.
+971802	// score a lowercased name/path against a lowercased query: higher is better, -1 = no match
+971803	function score(name, path, q, noFuzzy, ws) {
+971804	  if (!q) return -1;
+971805	  let s;
+971806	  else if (name.includes(q)) s = 600 - Math.min(100, name.indexOf(q));
+971807	  else if (path.includes(q)) s = 400 - Math.min(100, path.indexOf(q));
+971809	    // every word of the query somewhere in the path ("cable visualiser"), else a compact subsequence
+971810	    if (ws === undefined) ws = q.split(/\s+/).filter(Boolean);
+971811	    if (ws.length > 1 && ws.every((w) => path.includes(w))) s = 300;
+971813	      if (noFuzzy) return -1;
+971814	      let j = 0, first = -1, last = -1;
+971815	      for (let i = 0; i < path.length && j < q.length; i++) if (path[i] === q[j]) { if (first < 0) first = i; last = i; j++; }
+971816	      if (j < q.length) return -1;
+971817	      s = Math.max(1, 200 - (last - first - q.length + 1) * 4);
+971818	// flatten api/lookup.json into a search index: [slug, i, path, lowerName, lowerPath]
+971819	function indexLookup(L) {
+971820	  const ix = [], paths = {};
+971821	  for (const slug of Object.keys(L.paths || {})) {
+971822	    const m = L.paths[slug], arr = paths[slug] = [];
+971823	    for (const p of Object.keys(m)) {
+971824	      const i = m[p]; arr[i] = p;
+971825	      const lp = (slug + '/' + p).toLowerCase();
+971826	      ix.push([slug, i, p, lp.slice(lp.lastIndexOf('/') + 1), lp]);
+971827	  return { ix, paths };
+971828	function search(S, q, here, limit) {
+971829	  q = String(q || '').trim().toLowerCase();
+971830	  if (!q || !S) return [];
+971831	  const res = [];
+971832	  const W = S.L && S.L.vedic && S.L.vedic[q.toUpperCase()];
+971833	  if (W) for (const id of W.slice(0, 12)) { const [s, i] = id.split(':'); const p = S.paths[s] && S.paths[s][+i]; if (p != null) res.push([2000, [s, +i, p, '', ''], 'VEDIC ' + q.toUpperCase()]); }
+971834	  for (const slug of Object.keys(S.paths)) if (slug.includes(q)) res.push([slug === q ? 1100 : slug.startsWith(q) ? 850 : 450, [slug, -1, '', slug, slug], 'repository']);
+971836	  const ws = q.split(/\s+/).filter(Boolean);
+971837	  for (const e of S.ix) {
+971838	    const s = score(e[3], e[4], q, true, ws);
+971839	    if (s >= 0) {
+971840	      res.push([s + (e[0] === here ? 40 : 0), e, '']); n++;
+971841	      if (res.length > 400) { res.sort((a, b) => b[0] - a[0]); res.length = limit || 40; }   // keep a running top list
+971842	  if (n === 0 && q.length > 1) {   // fuzzy (subsequence) only when the plain match finds nothing
+971843	    const seen = new Set(res.map((r) => r[1]));
+971844	    for (const e of S.ix) { if (seen.has(e)) continue; const s = score(e[3], e[4], q, false, ws); if (s >= 0) res.push([s + (e[0] === here ? 40 : 0), e, '']); }
+971845	  res.sort((a, b) => b[0] - a[0] || (a[1][4] < b[1][4] ? -1 : 1));
+971846	  return res.slice(0, limit || 40);
+971847	// taps by hand from the top of a universe: one tap into each folder on the way, one on the body
+971848	const handTaps = (depth) => depth + 1;
+971849	const api = { score, indexLookup, search, encPath, handTaps };
+971850	if (typeof window !== 'undefined') window.__rkSpeed = api;
+971851	window.KUIPER.use('speed', function speed(K) {
+971852	  const D = K.D, A = K.arr, IDX = !!K.isIndex, esc = K.esc, fmt = K.fmt;
+971853	  const here = IDX ? '' : String(D.repo || '').toLowerCase();
+971854	  const absURL = (u) => { try { return new URL(u, location.href).href; } catch (e) { return u; } };
+971855	  let S = null, loading = null;
+971857	    if (S) return Promise.resolve(S);
+971858	    return loading || (loading = fetch('api/lookup.json').then((r) => (r.ok ? r.json() : null)).catch(() => null).then((L) => {
+971859	      if (!L) return null;
+971860	      S = indexLookup(L); S.L = L; return S;
+971862	  const rowCache = {};
+971863	  function apiRow(slug, i) {
+971864	    const k = slug + ':' + i;
+971865	    if (rowCache[k]) return rowCache[k];
+971866	    const get = (u) => fetch('api/' + u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+971867	    return (rowCache[k] = get(slug + '.json').then((d) => {
+971869	      if (d.rows) return { row: d.rows[i], file: slug + '.json', at: i };
+971870	      const sh = d.shards && d.shards[Math.floor(i / d.shard)];
+971871	      return sh ? get(sh.file).then((p) => (p ? { row: p.rows[i - sh.from], file: sh.file, at: i - sh.from } : null)) : null;
+971872	  let indexApi = null;
+971873	  const getIndexApi = () => indexApi || (indexApi = fetch('api/index.json').then((r) => (r.ok ? r.json() : null)).catch(() => null));
+971874	  // ---------------------------------------------------------------- taps (the HUD's "you used")
+971875	  const TK = 'kuiper-speed-taps';
+971876	  let taps = +(sessionStorage.getItem(TK) || 0), lastUsed = null, inFlight = false;
+971877	  const saveTaps = () => { try { sessionStorage.setItem(TK, String(taps)); } catch (e) { /* private mode */ } };
+971878	  document.addEventListener('pointerdown', (e) => { if (e.isPrimary !== false) { taps++; saveTaps(); } }, true);
+971879	  // ---------------------------------------------------------------- toast
+971880	  function toast(msg) {
+971881	    const t = K.panel('speed-toast'); t.classList.add('sp-toast'); t.textContent = msg; t.hidden = false;
+971882	    clearTimeout(toastT); toastT = setTimeout(() => { t.hidden = true; }, 2600);
+971883	  // ---------------------------------------------------------------- jumps
+971884	  const navPresent = () => !!document.getElementById('kb-nav-search');
+971885	  const slugToBody = new Map();
+971886	  if (IDX) for (let i = 0; i < K.NB; i++) slugToBody.set(String(D.files[i][0]).toLowerCase(), i);
+971887	  function arrive() { lastUsed = taps; taps = 0; saveTaps(); }
+971888	  function goFile(slug, i, path) {
+971889	    if (i < 0) return goRepo(slug);
+971890	    trailPush(slug, i, path);
+971891	    if (!IDX && slug === here) {
+971892	      const hit = K.findPath(path);
+971893	      if (!hit) { toast('Not in this universe: ' + path); return; }
+971894	      if (navPresent()) location.hash = '#file=' + encPath(path);     // K2 flies (pull out, dive in) and keeps history
+971895	      else { K.centreOn(hit.i); K.select(hit.i, -1); }
+971896	    if (IDX && slugToBody.has(slug)) {
+971897	      const b = slugToBody.get(slug), gx = window.__gx;
+971898	      toast('flying to ' + D.files[b][0] + ' / ' + path);
+971899	      if (gx && gx.enterRepo && gx.goFile) {                           // K4: into the star, straight to the file
+971900	        inFlight = true;
+971901	        gx.enterRepo(b, 0).then((r) => { inFlight = false; if (r) { gx.goFile(b, i); arrive(); hud(); } else open(slug, path); });
+971903	      K.select(b, -1); K.centreOn(b);
+971904	      setTimeout(() => open(slug, path), reduced() ? 0 : 650);
+971905	    open(slug, path);
+971906	  function open(slug, path) { location.href = slug + '.html' + (path ? '#file=' + encPath(path) : ''); }
+971907	  function goRepo(slug) {
+971908	    if (IDX && slugToBody.has(slug)) { const b = slugToBody.get(slug); K.select(b, -1); K.centreOn(b); return; }
+971909	    if (slug !== here) open(slug, '');
+971910	  // ---------------------------------------------------------------- the palette
+971911	  const P = K.panel('speed'); P.classList.add('sp-pal'); P.setAttribute('role', 'dialog'); P.setAttribute('aria-label', 'go to any file');
+971912	  P.innerHTML = '<div class="sp-row"><input class="sp-q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="go" '
+971913	    + 'placeholder="go to any file, repo or VEDIC word" aria-label="go to any file"><button class="sp-btn" data-sp="close" aria-label="close">&#215;</button></div>'
+971914	    + '<div class="sp-sub sp-status">all repositories &middot; Ctrl/Cmd+K</div><ol class="sp-list" role="listbox"></ol>';
+971915	  const Q = P.querySelector('.sp-q'), LIST = P.querySelector('.sp-list'), STATUS = P.querySelector('.sp-status');
+971916	  let hits = [], at = 0, btn = null;
+971918	    if (!S) { STATUS.textContent = loading ? 'loading the estate lookup…' : 'the agent API (api/lookup.json) is not available here'; LIST.innerHTML = ''; return; }
+971919	    const q = Q.value;
+971920	    hits = q.trim() ? search(S, q, here, 40) : [];
+971922	    at = Math.min(at, Math.max(0, hits.length - 1));
+971923	    STATUS.textContent = q.trim() ? `${hits.length >= 40 ? '40+' : hits.length} matches across ${Object.keys(S.paths).length} repositories in ${ms.toFixed(1)} ms` + (hits.length ? ' · Enter or tap to fly' : '')
+971924	      : `${fmt(S.ix.length)} files in ${Object.keys(S.paths).length} repositories · type part of a name or path`;
+971925	    LIST.innerHTML = hits.map((h, k) => {
+971926	      const e = h[1], name = e[2] ? e[2].slice(e[2].lastIndexOf('/') + 1) : e[0];
+971927	      const dir = e[2] ? e[0] + ' / ' + e[2].slice(0, Math.max(0, e[2].lastIndexOf('/'))) : 'open its universe';
+971928	      return `<li role="option" class="${k === at ? 'on' : ''}" data-sp-go="${k}"><span class="sp-main">${esc(name)}${h[2] ? ` <em>${esc(h[2])}</em>` : ''}</span><span class="sp-sub">${esc(dir)}</span></li>`;
+971929	    const on = LIST.children[at]; if (on && on.scrollIntoView) on.scrollIntoView({ block: 'nearest' });
+971930	  function openPalette() {
+971931	    P.hidden = false; if (btn) K.setButtonOn('sp-go', true);
+971932	    Q.focus(); Q.select(); render();
+971933	    if (!S) load().then(render);
+971934	  function closePalette() { P.hidden = true; if (btn) K.setButtonOn('sp-go', false); if (document.activeElement === Q) Q.blur(); }
+971935	  function pick(k) {
+971936	    const h = hits[k]; if (!h) return;
+971937	    closePalette(); goFile(h[1][0], h[1][1], h[1][2]);
+971938	  Q.addEventListener('input', () => { at = 0; render(); });
+971939	  Q.addEventListener('keydown', (e) => {
+971940	    if (e.key === 'ArrowDown') { at = Math.min(hits.length - 1, at + 1); render(); e.preventDefault(); }
+971941	    else if (e.key === 'ArrowUp') { at = Math.max(0, at - 1); render(); e.preventDefault(); }
+971942	    else if (e.key === 'Enter') { pick(at); e.preventDefault(); }
+971943	    else if (e.key === 'Escape') { closePalette(); e.preventDefault(); e.stopPropagation(); }
+971944	  btn = K.addButton({ id: 'sp-go', label: 'go', title: 'go to any file in any repository (Ctrl/Cmd+K or k)', toggle: true,
+971945	    onClick: (on) => (on ? openPalette() : closePalette()) });
+971946	  K.addKey('k', () => { openPalette(); return true; });
+971947	  window.addEventListener('keydown', (e) => {
+971948	    if ((e.ctrlKey || e.metaKey) && !e.altKey && String(e.key).toLowerCase() === 'k') { e.preventDefault(); P.hidden ? openPalette() : closePalette(); }
+971949	  // warm the lookup once the page is idle, so the first search is instant
+971950	  (window.requestIdleCallback || ((f) => setTimeout(f, 1200)))(() => load());
+971951	  // ---------------------------------------------------------------- "what uses this": a one-tap trail
+971952	  const TR = 'kuiper-speed-trail';
+971953	  try { trail = JSON.parse(sessionStorage.getItem(TR) || '[]').filter((x) => Array.isArray(x)).slice(-12); } catch (e) { trail = []; }
+971954	  function trailPush(slug, i, path) {
+971955	    const last = trail[trail.length - 1];
+971956	    if (last && last[0] === slug && last[1] === i) return;
+971957	    trail.push([slug, i, path]); trail = trail.slice(-12);
+971958	    try { sessionStorage.setItem(TR, JSON.stringify(trail)); } catch (e) { /* private mode */ }
+971959	  const U = K.panel('speed-uses'); U.classList.add('sp-pal', 'sp-uses'); U.setAttribute('role', 'dialog'); U.setAttribute('aria-label', 'what uses this');
+971960	  let usesOf = null;
+971961	  function refName(ref, slug) {
+971962	    const s = typeof ref === 'string' ? ref.split(':')[0] : slug, i = typeof ref === 'string' ? +ref.split(':')[1] : ref;
+971963	    const p = S && S.paths[s] ? S.paths[s][i] : null;
+971964	    return [s, i, p == null ? (s === here && !IDX && i < K.NB ? K.bodyPath(i) : '') : p];
+971965	  function showUses(slug, i, path) {
+971966	    usesOf = [slug, i, path]; U.hidden = false;
+971967	    U.innerHTML = `<div class="sp-row"><b class="sp-title">what uses ${esc(path.slice(path.lastIndexOf('/') + 1) || slug)}</b><button class="sp-btn" data-sp="uclose" aria-label="close">&#215;</button></div><div class="sp-sub">loading…</div>`;
+971968	    const crumbs = trail.slice(-6).map((t, k, a) => `<a href="#" data-sp-trail="${trail.length - a.length + k}">${esc(t[2].slice(t[2].lastIndexOf('/') + 1) || t[0])}</a>`).join(' &larr; ');
+971969	    const fill = (list, note) => {
+971970	      if (!usesOf || usesOf[0] !== slug || usesOf[1] !== i) return;
+971971	      const rows = list.map((r) => refName(r, slug)).filter((r) => r[2]);
+971972	      U.innerHTML = `<div class="sp-row"><b class="sp-title">what uses ${esc(path.slice(path.lastIndexOf('/') + 1))}</b><button class="sp-btn" data-sp="uclose" aria-label="close">&#215;</button></div>`
+971973	        + (crumbs ? `<div class="sp-sub sp-trail">trail: ${crumbs}</div>` : '')
+971974	        + `<div class="sp-sub">${rows.length ? rows.length + ' file' + (rows.length === 1 ? '' : 's') + ' load or import it' : 'nothing in the estate loads or imports it'}${note || ''} &middot; one tap to fly</div>`
+971975	        + `<ol class="sp-list">${rows.map((r) => `<li data-sp-use="${esc(r[0])}:${r[1]}"><span class="sp-main">${esc(r[2].slice(r[2].lastIndexOf('/') + 1))}</span><span class="sp-sub">${esc(r[0] + ' / ' + r[2])}</span></li>`).join('')}</ol>`;
+971976	    if (slug === '' || i < 0) return;
+971977	    Promise.all([load(), apiRow(slug, i)]).then(([, r]) => {
+971978	      if (r && r.row) fill(r.row.used_by || []);
+971979	      else if (!IDX && slug === here) fill(Array.from(A.bin[i] || []), ' (inside this repository; the API is not available)');
+971980	      else fill([]);
+971981	  function showRepoUses(b) {
+971982	    const name = D.files[b][0], slug = String(name).toLowerCase();
+971983	    usesOf = [slug, -1, '']; U.hidden = false;
+971984	    U.innerHTML = `<div class="sp-row"><b class="sp-title">what uses ${esc(name)}</b><button class="sp-btn" data-sp="uclose" aria-label="close">&#215;</button></div><div class="sp-sub">loading…</div>`;
+971985	    getIndexApi().then((ix) => {
+971986	      const r = ix && ix.repos.find((x) => x.slug === slug), li = r ? r.links_in : [];
+971987	      U.innerHTML = `<div class="sp-row"><b class="sp-title">what uses ${esc(name)}</b><button class="sp-btn" data-sp="uclose" aria-label="close">&#215;</button></div>`
+971988	        + `<div class="sp-sub">${li.length ? li.length + ' repositories load or import its files' : 'no other repository loads or imports it'} &middot; one tap to fly</div>`
+971989	        + `<ol class="sp-list">${li.map((x) => `<li data-sp-repo="${esc(x[0])}"><span class="sp-main">${esc(x[0])}</span><span class="sp-sub">${fmt(x[1])} uses, mostly ${esc(x[2])}</span></li>`).join('')}</ol>`;
+971990	  // ---------------------------------------------------------------- copy agent link
+971991	  let lastCopied = '';
+971992	  function agentText(i) {
+971993	    if (IDX) {
+971994	      const name = D.files[i][0], slug = String(name).toLowerCase();
+971995	      return `${absURL(slug + '.html')}\nrepository ${name}@${D.files[i][15] || ''}\napi ${absURL('api/' + slug + '.json')} · estate ${absURL('api/index.json')} · guide ${absURL('llms-kuiper.txt')}`;
+971996	    const p = K.bodyPath(i), f = D.files[i];
+971997	    return `${absURL(here + '.html#file=' + encPath(p))}\nkey ${D.repo}@${D.commit} ${p}:1-${f[3]}${f[9] ? ' blob ' + f[9] : ''}\nid ${here}:${i} · api ${absURL('api/' + here + '.json')} · guide ${absURL('llms-kuiper.txt')}`;
+971998	  function copy(text) {
+971999	    lastCopied = text;
+972000	    const done = () => toast('agent link copied: view, key and API row');
+972001	    const fallback = () => {
+972002	      const ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', ''); ta.className = 'sp-clip';
+972003	      document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+972004	      ta.remove(); ok ? done() : toast('copy blocked by the browser; the link is ' + text.split('\n')[0]);
+972005	    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+972006	  // ---------------------------------------------------------------- the speed HUD
+972007	  const H = K.panel('speed-hud'); H.classList.add('sp-hud'); H.setAttribute('aria-live', 'polite');
+972008	  // by hand from the estate page: on a repository page add 2 (tap its star, tap "open its Kuiper")
+972009	  const depthOf = (i) => Math.max(0, A.fdepth[A.bfo[i]] - A.fdepth[K.homeFolder || 0]);
+972010	  const hand = (i) => handTaps(depthOf(i)) + (IDX ? 0 : 2);
+972011	  const tapsLine = (i) => ({ go: 2, hand: hand(i), used: lastUsed });
+972012	  let avgHand = 0;
+972013	  { let s = 0; for (let i = 0; i < K.NB; i++) s += hand(i); avgHand = K.NB ? s / K.NB : 0; }
+972015	    const narrowCard = K.W < 760 && K.sel >= 0;
+972016	      const t = tapsLine(K.sel);
+972017	      H.innerHTML = `<b>${t.go}</b> taps with go &middot; <b>${t.hand}</b> by hand${t.used != null ? ` &middot; you: <b>${t.used}</b>` : ''}`;
+972018	      H.innerHTML = `any file: <b>2</b> taps with <a href="#" data-sp="open">go</a> &middot; ${avgHand.toFixed(1)} by hand`;
+972019	    H.hidden = narrowCard;   // on a phone the card carries the same line
+972020	  K.on('select', () => { if (!inFlight) arrive(); hud(); if (!U.hidden && !IDX) { const p = K.bodyPath(K.sel); trailPush(here, K.sel, p); showUses(here, K.sel, p); } });
+972021	  K.on('deselect', hud);
+972022	  K.on('resize', hud);
+972023	  // ---------------------------------------------------------------- card section
+972024	  K.addCardSection('speed', (i) => {
+972025	    const t = tapsLine(i);
+972026	    const n = IDX ? '' : (A.bin[i] ? A.bin[i].length : 0);
+972027	    return `<div class="sp-card"><button class="sp-btn" data-sp="copy" data-i="${i}">copy agent link</button>`
+972028	      + `<button class="sp-btn" data-sp="uses" data-i="${i}">what uses this${n !== '' ? ` (${n}+)` : ''}</button></div>`
+972029	      + `<div class="sp-sub sp-cardhud">speed: <b>${t.go}</b> taps with go &middot; <b>${t.hand}</b> by hand${t.used != null ? ` &middot; you used <b>${t.used}</b>` : ''}</div>`;
+972030	  // ---------------------------------------------------------------- clicks (our own elements only)
+972031	    const el = e.target.closest('[data-sp],[data-sp-go],[data-sp-use],[data-sp-repo],[data-sp-trail]'); if (!el) return;
+972032	    const a = el.dataset;
+972033	    if (a.spGo != null) pick(+a.spGo);
+972034	    else if (a.spUse) { const [s, i] = a.spUse.split(':'); const r = refName(s + ':' + i, s); goFile(r[0], r[1], r[2]); if (r[0] !== here || IDX) U.hidden = true; }
+972035	    else if (a.spRepo) { U.hidden = true; goRepo(a.spRepo); }
+972036	    else if (a.spTrail != null) { const t = trail[+a.spTrail]; if (t) goFile(t[0], t[1], t[2]); }
+972037	    else if (a.sp === 'close') closePalette();
+972038	    else if (a.sp === 'uclose') { U.hidden = true; usesOf = null; }
+972039	    else if (a.sp === 'open') openPalette();
+972040	    else if (a.sp === 'copy') copy(agentText(+a.i));
+972041	    else if (a.sp === 'uses') {
+972042	      const i = +a.i;
+972043	      if (IDX) showRepoUses(i); else { const p = K.bodyPath(i); trailPush(here, i, p); showUses(here, i, p); }
+972044	    if (!P.hidden) { closePalette(); return true; }
+972045	    if (!U.hidden) { U.hidden = true; return true; }
+972046	  // without K2, honour #file= ourselves (a jump from another repository's palette lands here)
+972047	  if (!navPresent() && !IDX && /^#file=/.test(location.hash)) {
+972048	    try { const hit = K.findPath(decodeURIComponent(location.hash.slice(6).split('&')[0])); if (hit && hit.kind === 'file') { K.centreOn(hit.i); K.select(hit.i, -1); } } catch (e) { /* malformed */ }
+972049	  hud();
+972050	  // self-test surface (read by test_repokuiper_speed.py and bench_speed.py)
+972051	  const T = window.__rkSpeed;
+972052	  Object.assign(T, { ready: true, load, open: openPalette, close: closePalette, goFile, apiRow, agentText,
+972053	    find: (q) => search(S, q, here, 40).map((h) => [h[1][0], h[1][1], h[1][2]]), hand });
+972054	  Object.defineProperties(T, {
+972055	    lastCopied: { get: () => lastCopied, configurable: true }, taps: { get: () => taps, configurable: true },
+972056	    lastUsed: { get: () => lastUsed, configurable: true }, trail: { get: () => trail.slice(), configurable: true },
+972108	    def tree(root):
+972109	        return sorted(os.path.relpath(os.path.join(d, f), root) for d, _, fs in os.walk(root) for f in fs)
+972110	    names = tree(out1)
+972111	    assert names == tree(tmp_path)          # including module data folders such as api/
+972190	def test_llms_block_added_once(tmp_path):
+972191	    import kuiper_api
+972192	    (tmp_path / "kuiper" / "api").mkdir(parents=True)
+972193	    (tmp_path / "kuiper" / "api" / "index.json").write_text("{}")
+972194	    (tmp_path / "llms.txt").write_text("# x\n\n## Licences\n\n- a: MIT\n")
+972195	    assert kuiper_api.add_to_llms(str(tmp_path), "https://example.invalid/explore-code/")
+972196	    assert not kuiper_api.add_to_llms(str(tmp_path), "https://example.invalid/explore-code/")
+972197	    t = (tmp_path / "llms.txt").read_text()
+972198	    assert t.count("## Kuiper (agent API)") == 1 and t.index("## Kuiper") < t.index("## Licences")
+972199	    assert "https://example.invalid/explore-code/kuiper/api/lookup.json" in t
+972200	def test_lite_identity_cut_is_accepted(tmp_path):
+972201	    import kuiper_overlays as ko
+972202	    per = {"demo": build.repo_data(g, "demo", g["files"], {}, {1: "s/0001.html"}, {"render": 0, "other": 1}, {"import": 0}, {})}
+972203	    lite = {"_mode": "lite", "graph_cut": g["cut"], "counts": {}, "checks": {}, "files": {
+972204	        "0": {"id": 0, "repo": "demo", "keys": {}, "verdict": {"verdict": "unique", "of_file": None, "similarity": None}}}}
+972205	    p = tmp_path / "identity-files.json"
+972206	    p.write_text(json.dumps(lite))
+972207	    ident, words = ko.mode_identity(str(p), g, ko.Join(g, per))
+972208	    assert "demo" in ident and words == {}           # verdicts shown; no VEDIC candidates in lite mode, so no words
+972209	    lite["graph_cut"] = "another cut"
+972210	    assert ko.mode_identity(str(p), g, ko.Join(g, per)) == ({}, {})
+972211	def test_module_keys_do_not_clash():
+972214	    owners = {}
+972215	    for m in build.modules():
+972216	        src = open(os.path.join(here, f"repokuiper-{m}.js"), encoding="utf-8").read()
+972217	        keys = set(re.findall(r"addKey\('([^']+)'", src)) | set(re.findall(r"key: '([^']+)'", src))
+972218	        keys |= set(re.findall(r"^\s+'([^']{1,10})': \(", src, re.M))      # keymap objects
+972219	        for k in keys - {"Escape", "Backspace"}:                           # shared on purpose: close / step back
+972220	            assert k not in owners, f"key {k!r} used by {owners[k]} and {m}"
+972221	            owners[k] = m
+972222	"""Tests for kuiper_api.py (K5 agent API build hook). pytest, no network."""
+972225	import kuiper_api as ka  # noqa: E402
+972227	BASE = 'https://example.org/explore-code/'
+972228	    spec = (('alpha', ['a/x.js', 'a/y.js', 'b/z.py', 'main.html']), ('beta', ['m.js', 'n/o.js']))
+972229	    for repo, paths in spec:
+972231	            files.append({'id': len(files), 'repo': repo, 'path': p, 'lines': 10 + len(files), 'role': 'logic',
+972233	                          'section': 1 + len(files) % 2, 'block': 2, 'title': 'T ' + p, 'synopsis': 'SECRET CODE TEXT',
+972234	                          'canonical_status': 'production_core', 'duplicate_of': None, 'imports': [], 'dependents': []})
+972235	    # ids: alpha a/x.js 0, a/y.js 1, b/z.py 2, main.html 3; beta m.js 4, n/o.js 5
+972236	    edges = [[3, 0, 'script-src', ''], [0, 1, 'import', ''], [4, 5, 'import', ''], [5, 0, 'estate-url', ''],
+972237	             [2, 4, 'comment-url', '']]
+972238	    for a, b, k, _ in edges:
+972239	        if k != 'comment-url':
+972240	            files[a]['imports'].append(b)
+972241	            files[b]['dependents'].append(a)
+972242	    files[1]['duplicate_of'] = 0
+972243	    files[1]['canonical_status'] = 'duplicate_candidate'
+972244	    return {'cut': CUT, 'base': BASE, 'files': files, 'edges': edges,
+972247	            'sections': [{'section': 1, 'url': 's/0001.html'}, {'section': 2, 'url': 's/0002.html'}]}
+972248	def overlays(out, cut=CUT):
+972249	    """What K3's hook writes for alpha (bodies sorted by path: a/x.js a/y.js b/z.py main.html)."""
+972250	    k = {'source': 'x', 'cut': cut}
+972251	    w = lambda n, d: open(os.path.join(out, 'alpha.ov-%s.json' % n), 'w').write(json.dumps(dict(d, key=k, n=4)))
+972252	    w('community', {'legend': [['maps', '#00ffff', 3, 3], ['data', '#66ccff', 1, 2]], 'v': [0, 0, 1, -1]})
+972253	    w('clarity', {'legend': [['Unique and in use', '#0f8', 3], ['Copies of other code', '#fa0', 1]], 'v': [0, 1, 0, 0]})
+972254	    w('words', {'dict': [['CLAMP', 'GG2050-VEDIC-0007'], ['VALUE', '']], 'fw': [[0, 1], [0], [], []], 'v': [2, 1, 0, 0]})
+972255	    w('identity', {'v': [0, 2, 0, 0], 'sim': [0, 91, 0, 0], 'of': [[1, '', 0], [2, 'beta', 0]]})
+972256	    json.dump({'cut': cut, 'communities': [['grp', 'alpha', ['alpha', 'beta']]], 'rules': 'r'},
+972257	              open(os.path.join(out, 'index.galaxy.json'), 'w'))
+972258	def run(tmp, cut=CUT, with_overlays=True):
+972260	    out = tmp / 'kuiper'
+972262	    if with_overlays:
+972263	        overlays(str(out), cut)
+972264	    saved, kb.MODULES = kb.MODULES, ()  # only this hook: other modules' hooks must not overwrite the fixture files
+972265	        per = kb.build(graph=g, out=str(out), src='')
+972266	        kb.MODULES = saved
+972267	    ka.build({'graph': g, 'per_repo': per, 'index': json.load(open(out / 'index.json')), 'out': str(out),
+972268	              'slug': kb.slug})
+972269	    rd = lambda n: json.load(open(out / 'api' / n))
+972270	    return g, out, rd
+972271	def test_rows_ids_keys_links(tmp_path):
+972272	    g, out, rd = run(tmp_path)
+972273	    a = rd('alpha.json')
+972274	    assert a['schema'] == 'repokuiper-api-v1' and a['n'] == 4 and a['cut'] == CUT
+972275	    rows = a['rows']
+972276	    assert [r['path'] for r in rows] == ['a/x.js', 'a/y.js', 'b/z.py', 'main.html']
+972277	    assert [r['id'] for r in rows] == ['alpha:0', 'alpha:1', 'alpha:2', 'alpha:3']
+972278	    x = rows[0]
+972279	    assert x['key'] == 'alpha@%s a/x.js:1-10' % ('a' * 40)          # no claim without a key
+972280	    assert x['k'] == json.load(open(out / 'alpha.json'))['files'][0][2]  # same resolved ordinal as the canvas
+972281	    assert x['uses'] == [1] and x['used_by'] == [3, 'beta:1']          # ints same repo, strings across
+972282	    assert rows[2]['uses'] == []                                       # comment links are mentions, not uses
+972283	    assert x['view'] == BASE + 'kuiper/alpha.html#file=a/x.js'
+972284	    assert x['page'] == BASE + 's/0001.html#f2'
+972285	    assert rows[3]['reach'] == 'entry' and x['reach'] == 'reachable'
+972286	    assert x['role'] == 'logic' and x['status'] == 'production_core'
+972287	def test_canonical_community_clarity_vedic(tmp_path):
+972288	    _, _, rd = run(tmp_path)
+972289	    rows = rd('alpha.json')['rows']
+972290	    assert rows[1]['canonical'] == 'alpha:0' and rows[1]['status'] == 'duplicate_candidate'
+972291	    assert rows[1]['near'] == 'alpha:0' and rows[1]['sim'] == 91
+972292	    assert rows[2]['near'] == 'beta:0'
+972293	    assert [r.get('community') for r in rows] == ['maps', 'maps', 'data', None]
+972294	    assert rows[1]['clarity'] == 'Copies of other code'
+972295	    assert rows[0]['vedic'] == [['CLAMP', 'GG2050-VEDIC-0007'], ['VALUE']]
+972296	    lk = rd('lookup.json')
+972297	    assert lk['paths']['alpha']['b/z.py'] == 2 and lk['paths']['beta']['n/o.js'] == 1
+972298	    assert lk['vedic']['CLAMP'] == ['alpha:0', 'alpha:1'] and lk['vedic_ids']['GG2050-VEDIC-0007'] == 'CLAMP'
+972299	def test_index_and_guide(tmp_path):
+972300	    _, out, rd = run(tmp_path)
+972301	    ix = rd('index.json')
+972302	    assert ix['counts'] == {'repos': 2, 'files': 6, 'lines': sum(10 + i for i in range(6)), 'links': 1}
+972303	    al = next(r for r in ix['repos'] if r['repo'] == 'alpha')
+972304	    assert al['community'] == 'grp' and al['entry_points'][0]['path'] == 'main.html' and al['entries'] == 1
+972305	    assert al['links_in'] == [['beta', 1, 'estate-url']] and al['links_out'] == []
+972306	    assert ['alpha', 'beta', 0, ''] not in ix['links'] and ['beta', 'alpha', 1, 'estate-url'] in ix['links']
+972307	    txt = open(out / 'llms-kuiper.txt').read()
+972308	    for s in ('api/lookup.json', 'used_by', 'canonical', '#file=', 'Worked examples', 'GET '):
+972309	        assert s in txt
+972310	def test_photon_rule_and_size(tmp_path):
+972311	    _, out, _ = run(tmp_path)
+972312	    for n in os.listdir(out / 'api'):
+972313	        s = open(out / 'api' / n).read()
+972314	        assert 'SECRET CODE TEXT' not in s and 'clampValue' not in s   # no synopses, no code text
+972315	    assert 'SECRET CODE TEXT' not in open(out / 'llms-kuiper.txt').read()
+972316	def test_other_cut_or_missing_overlays_are_left_out(tmp_path):
+972317	    _, _, rd = run(tmp_path, cut='1999-01-01T00:00:00+00:00')
+972318	    assert not any('community' in r or 'clarity' in r or 'vedic' in r for r in rows)
+972319	    assert rd('index.json')['repos'][0]['community'] is None
+972320	def test_shards_when_large(tmp_path, monkeypatch):
+972321	    monkeypatch.setattr(ka, 'MAX_BYTES', 10)
+972322	    monkeypatch.setattr(ka, 'SHARD', 3)
+972323	    _, out, rd = run(tmp_path, with_overlays=False)
+972324	    man = rd('alpha.json')
+972325	    assert 'rows' not in man and [s['file'] for s in man['shards']] == ['alpha.p0.json', 'alpha.p1.json']
+972326	    assert rd('alpha.p1.json')['rows'][0]['id'] == 'alpha:3'          # body i is in shards[i // SHARD]
+972327	def test_standalone_main(tmp_path):
+972328	    (out / 'api' / 'lookup.json').unlink()
+972329	    gp = tmp_path / 'g.json'
+972330	    gp.write_text(json.dumps(g))
+972331	    ka.main(['--graph', str(gp), '--site', str(tmp_path), '--out', str(out)])
+972332	    assert rd('lookup.json')['paths']['alpha']['main.html'] == 3
+972333	@pytest.mark.skipif(not os.environ.get('KUIPER_SITE'), reason='set KUIPER_SITE=<explore-code> for the real-data budget')
+972334	def test_real_site_budget():
+972335	    api = os.path.join(os.environ['KUIPER_SITE'], 'kuiper', 'api')
+972336	    sizes = {n: os.path.getsize(os.path.join(api, n)) for n in os.listdir(api)}
+972337	    assert max(v for n, v in sizes.items() if n != 'lookup.json') <= 260_000
+972338	    assert sizes['lookup.json'] <= 400_000
+972339	"""Tests for repokuiper-speed.js/.css (K5 light speed plugin). pytest, no network.
+972340	Static rules (plugin registration, no CDN, palette, scoped CSS, 44px taps), the pure search helpers under node, and
+972341	(skipped without Playwright/Chromium) a synthetic build with kuiper_api.py served over 127.0.0.1 at 390x844 and
+972342	1366x768: palette opens with Ctrl/Cmd+K and the phone button, finds across repositories, a same-repo jump selects the
+972343	file, a cross-repo jump lands on the other universe at that file, copy agent link, what-uses-this, no errors, no
+972345	import test_repokuiper_api as ta  # noqa: E402
+972346	JS = os.path.join(HERE, 'repokuiper-speed.js')
+972347	CSS = os.path.join(HERE, 'repokuiper-speed.css')
+972351	    js = open(JS, encoding='utf-8').read()
+972352	    assert "KUIPER.use('speed'" in js
+972353	    assert not re.search(r'<script|^\s*import\s|cdn|unpkg|jsdelivr|https?://', js, re.I | re.M)
+972354	    assert "fetch('api/lookup.json')" in js                 # the same static API agents read
+972355	    assert 'onFrame' not in js and 'addOverlay' not in js     # nothing per frame
+972356	def test_css_palette_scoped_and_tap_targets():
+972357	    css = re.sub(r'/\*.*?\*/', '', open(CSS, encoding='utf-8').read(), flags=re.S)
+972358	    for c in {c.lower() for c in re.findall(r'#[0-9a-fA-F]{3,8}\b', css)}:
+972364	                assert p.startswith(('#kp-speed', '.sp-', '#card:not([hidden]) ~ #kp-speed')), p
+972365	    assert 'min-height:44px' in css and 'prefers-reduced-motion' in css
+972366	@pytest.mark.skipif(not NODE, reason='node not installed')
+972367	def test_search_ranking_under_node():
+972368	    code = ("const s=require(%r);const L={paths:{a:{'x/cable.js':0,'y/z.html':1},b:{'cable.js':0,'q/runner_template.sh':1}},"
+972369	            "vedic:{CLAMP:['a:0']}};const S=s.indexLookup(L);S.L=L;"
+972370	            "console.log(JSON.stringify([s.search(S,'cable','b').map(h=>h[1][0]+'/'+h[1][2]),"
+972371	            "s.search(S,'clamp','')[0][2],s.search(S,'rnr','')[0][1][2],s.search(S,'b','')[0][1][0],s.handTaps(3)]))" % JS)
+972372	    out = json.loads(subprocess.run([NODE, '-e', code], capture_output=True, text=True, check=True).stdout)
+972373	    assert out[0][:2] == ['b/cable.js', 'a/x/cable.js']       # this repository first on a tie
+972374	    assert out[1] == 'VEDIC CLAMP' and out[2] == 'q/runner_template.sh' and out[3] == 'b' and out[4] == 4
+972378	def site(tmp_path):
+972379	    g = ta.graph()
+972380	    out = tmp_path / 'explore-code' / 'kuiper'
+972381	    saved = kb.MODULES
+972382	    kb.MODULES = tuple(m for m in saved if m != 'api') + (() if 'speed' in saved else ('speed',))
+972383	    ka.build({'graph': g, 'per_repo': per, 'index': json.load(open(out / 'index.json')), 'out': str(out), 'slug': kb.slug})
+972384	    return tmp_path / 'explore-code'
+972386	def test_browser_speed(site, size):
+972388	    phone = size[0] < 760
+972394	            ctx = b.new_context(viewport={'width': size[0], 'height': size[1]}, has_touch=phone, is_mobile=phone)
+972395	            pg = ctx.new_page()
+972398	            pg.on('console', lambda m: m.type == 'error' and errs.append(m.text))
+972399	            base = f'http://127.0.0.1:{srv.server_port}/kuiper/'
+972400	            pg.goto(base + 'alpha.html')
+972401	            pg.wait_for_function('window.__rkSpeed && window.__rkSpeed.ready', timeout=15000)
+972402	            pg.evaluate('__rkSpeed.load()')
+972403	            if phone:
+972404	                pg.tap('#kb-sp-go')
+972405	                assert pg.evaluate("document.getElementById('kb-sp-go').getBoundingClientRect().height") >= 44
+972406	                pg.keyboard.press('Control+k')
+972407	            assert pg.evaluate("!document.getElementById('kp-speed').hidden")
+972408	            pg.keyboard.type('z.py')
+972409	            pg.wait_for_selector('#kp-speed .sp-list li')
+972410	            pg.keyboard.press('Enter')
+972411	            pg.wait_for_function("__rk.sel >= 0 && KUIPER.bodyPath(__rk.sel) === 'b/z.py'", timeout=5000)
+972412	            pg.click('#card [data-sp=copy]')
+972413	            txt = pg.evaluate('__rkSpeed.lastCopied')
+972414	            assert '/kuiper/alpha.html#file=b/z.py' in txt and 'key alpha@' in txt and 'id alpha:2' in txt
+972415	            pg.evaluate("__rkSpeed.goFile('alpha', 0, 'a/x.js')")
+972416	            pg.wait_for_function("__rk.sel === 0", timeout=5000)
+972417	            pg.click('#card [data-sp=uses]')
+972418	            pg.wait_for_function("document.querySelectorAll('#kp-speed-uses .sp-list li').length === 2", timeout=5000)
+972420	            pg.click('#kp-speed-uses li[data-sp-use="beta:1"]')                # across repositories
+972421	            pg.wait_for_function("location.pathname.endsWith('beta.html') && window.__rk && __rk.sel >= 0", timeout=10000)
+972422	            assert pg.evaluate('KUIPER.bodyPath(__rk.sel)') == 'n/o.js'
+972423	            assert len(pg.evaluate('__rkSpeed.trail')) >= 2
+972424	            pg.goto(base + 'index.html')
+972425	            assert pg.evaluate("__rkSpeed.find('o.js')[0]") == ['beta', 1, 'n/o.js']
+972810	    ap.add_argument('--base', default=os.environ.get('EXPLORE_BASE', 'https://code.globalgrid2050.com/explore-code/'))
+972855	PILOT_MODULE_ORDER = ('estate', 'goto', 'modes', 'ukpn', 'grid', 'repd', 'vicinity', 'lightning', 'nav', 'lidar', 'dark', 'darkfx', 'ticker', 'subfind')
+973048	/* Pilot module "dark" (DARK GRID 1 / UMBRA-63): DARK GRID view for Drone View. Optional; builds only on the PILOT
+973049	   contract v1 (addLayer, hud, hash, on/emit, data.fetchJSON, ground, geo). It is an OVERLAY over whichever ground
+973050	   mode is on (MAP / SAT / STREET from pilot-modes.js), not a mode of its own, so those buttons keep working.
+973051	   - Ground: 'dim' = the imagery or map is desaturated and multiplied down to near black, so relief still reads
+973052	     faintly as ground; 'wire' = an opaque near-black ground with a faint terrain wireframe draped on PILOT.ground.
+973053	   - Grid: the existing layers (pilot-grid lines + substations, pilot-ukpn, pilot-repd) still draw and still own
+973054	     taps and cards. DARK adds, under them, a band-coloured line with a soft glow (weight by voltage) and point
+973055	     halos, and over everything a focus vignette: assets fade out past the focus radius (1 / 2 / 5 / 10 km), which
+973056	     follows the camera and widens with speed and height (FAST mode) so the ground never becomes a pinhole.
+973057	   - HUD: one status line, the nearest grid asset (substation, line or UKPN secondary) with distance and bearing,
+973058	     straight-line only (PILOT.geo, R_ATLAS), never a route.
+973059	   - Entry: a DARK button styled as GridAtlas's phone dock pills (SATNAV / GRID / SUBS / LAYERS); one tap toggles;
+973060	     state in the URL hash (#dark=<km>, &darkg=wire). Key K toggles too.
+973061	   - No animation of any kind here (prefers-reduced-motion is respected by construction); effects live in
+973062	     pilot-darkfx.js (DARK GRID 2 / NOCTILUCENT-27), which talks to this module only through events:
+973063	     'dark:state', 'dark:focus', 'dark:query' (see /tmp/vk/neural/outbox/UMBRA-63.md).
+973064	   Provenance (pinned, verbatim where marked):
+973065	   BANDS: Ventusltd/gridatlas@f944f8dcbc09cd09c0895f0126682ec241cd576f atlas/releases/202608300453-atlas-v9/index.html
+973066	     GRID_CONFIG lines 146-151 (file sha256 87a3aaf463843ce33ed5c151096395715cbc80f2575bcb7208f271e94d2ec467):
+973067	     colour and width per voltage band, values copied exactly. Below 66 kV GridAtlas has no line band; the UKPN
+973068	     layer colour #35e6bb (pilot-ukpn.js, "GridAtlas layer colour") is used for 33 / 11 kV secondaries.
+973069	   BUTTON: Ventusltd/gridatlas@f944f8dc atlas/modules/g204-compact-dock.js (#g203-native-dock pills: 44 px, font 600
+973070	     11px/1 system-ui, #081820ed / #e4f7f7 / 1px #367078 / radius 6px, "SATNAV •" active dot) and
+973071	     atlas/parts/202609012045-sld-sandbox-body.js mobile tray chips (aria-pressed colours).
+973072	   WIREFRAME: Ventusltd/graphics-engines-open-source@79e0bd8ee33844835e553fc84d552b6aa1521152
+973073	     web/versions/202609262227-site-world/world/layers/ground-grid.mjs (file sha256
+973074	     eff6bebb995cd463b493bef05e458ab70b34ae511c4b398b21e89fde51201b22): DETAIL (line 20), grid() (lines 58-94) and
+973075	     finite (line 144) VERBATIM, only the leading `export ` keyword removed; test_pilot_dark.py checks the bytes.
+973076	   MIT notice for the WIREFRAME block (graphics-engines-open-source LICENSE, reproduced as required):
+973077	   Copyright (c) 2026 VENTUS LTD
+973078	   Permission is hereby granted, free of charge, to any person obtaining a copy
+973079	   of this software and associated documentation files (the "Software"), to deal
+973080	   in the Software without restriction, including without limitation the rights
+973081	   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+973082	   copies of the Software, and to permit persons to whom the Software is
+973083	   furnished to do so, subject to the following conditions:
+973084	   The above copyright notice and this permission notice shall be included in
+973085	   all copies or substantial portions of the Software.
+973086	   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+973087	   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+973088	   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+973089	   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+973090	   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+973091	   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+973092	   THE SOFTWARE.
+973098	  P.module('dark', { version: '1', owner: 'DARK GRID 1 / UMBRA-63' });
+973099	  // ---- S01 GridAtlas voltage bands (pinned above). w = GridAtlas line-width px.
+973100	  var BANDS = {
+973101	    '400': { col: '#0054ff', w: 2.5 }, '275': { col: '#ff0000', w: 2.0 }, '220': { col: '#ff9900', w: 1.8 },
+973102	    '132': { col: '#00cc00', w: 1.5 }, '66': { col: '#b200ff', w: 1.2 }, subs: { col: '#ffffff' }
+973103	  var LOW_COL = '#35e6bb';   // < 66 kV (UKPN secondaries), see provenance
+973104	  var REPD_COL = '#ffd27a';  // generation sites: a neutral warm halo (REPD is not a voltage band)
+973105	  function bandOf(kv) {
+973106	    kv = +kv || 0;
+973107	    return kv >= 400 ? '400' : kv >= 275 ? '275' : kv >= 220 ? '220' : kv >= 132 ? '132' : kv >= 66 ? '66' : null;
+973108	  function colOf(kv) { var b = bandOf(kv); return b ? BANDS[b].col : LOW_COL; }
+973109	  function wOf(kv) { var b = bandOf(kv); return b ? BANDS[b].w : 1; }
+973110	  var RADII = [1, 2, 5, 10];   // km, chosen in the UI
+973111	  // ---- S02 vendored wireframe (verbatim; see provenance)
+973112	  // >>> site-world ground-grid begin
+973113	const DETAIL = { radius: 100, step: 2 }; // near the viewer, no segment is longer than 2 m
+973114	function grid(cx, cy, { spacing, radius }, heightAt, { origin = [0, 0, 0], near = null, sample = null } = {}) {
+973142	  // <<< site-world ground-grid end
+973143	  // ---- S03 state
+973145	    on: false, km: 2, ground: 'dim', fx: null,
+973146	    c: { lat: 0, lon: 0 }, R: 2000, lastState: null, near: null, nearT: 0, haloT: 0, focusT: 0,
+973147	    halos: { subs: [], ukpn: [], repd: [] }, gridOn: null, gridOnT: 0, msGround: 0, msGrid: 0, msMask: 0
+973148	  var RAD = Math.PI / 180, M_LAT = 111320;
+973149	  function reduced() { return !!(P.reduced || (W.matchMedia && W.matchMedia('(prefers-reduced-motion: reduce)').matches)); }
+973150	  // Effective radius: the chosen focus, widened with speed (about 8 s of flight) and height so FAST stays readable.
+973151	  function effR(c) {
+973152	    var base = S.km * 1000, spd = (P.cam && P.cam.speed) || 0, agl = (c && c.agl) || 0;
+973153	    return Math.min(40000, Math.max(base, spd * 8, agl * 1.6));
+973154	  // Focus centre follows the camera: the ground point it looks at, at most 0.6 R ahead (so the camera stays inside).
+973155	  function focusCentre(c, R) {
+973156	    var pitch = c.pitch || 0, ahead = pitch < -0.03 ? Math.max(0, c.agl) / Math.tan(-pitch) : R;
+973157	    ahead = Math.min(ahead, R * 0.6);
+973158	    var h = (c.hdg || 0) * RAD, lat = c.lat + Math.cos(h) * ahead / M_LAT, lon = c.lon + Math.sin(h) * ahead / (M_LAT * Math.cos(c.lat * RAD));
+973159	    return { lat: lat, lon: lon };
+973160	  // Cheap local metres around the focus centre (screening visuals only; readouts use PILOT.geo).
+973161	  function dxy(lat, lon) { return [(lon - S.c.lon) * M_LAT * Math.cos(S.c.lat * RAD), (lat - S.c.lat) * M_LAT]; }
+973162	  function fade(d, R) { return d <= R ? 1 : d >= R * 1.35 ? 0 : 1 - (d - R) / (R * 0.35); }
+973163	  // ---- S04 grid line data: the grid layer's own memoised GeoJSON (no second download), only kinds it loaded
+973164	  var LINE_KINDS = ['400', '275', '220', '132', '66'];
+973165	  var ready = {}, LN = {}, CELL = 20;   // 0.05 degree cells
+973166	  P.on('grid:ready', function (d) { if (d && LINE_KINDS.indexOf(String(d.kind)) >= 0) { ready[d.kind] = 1; if (S.on) ingest(String(d.kind)); } });
+973167	  function ingest(k) {
+973168	    if (LN[k] || P.offline || !P.data || !P.data.fetchJSON) return;
+973169	    var gl = P.layer && P.layer('grid'), url = gl && typeof gl.src === 'function' ? gl.src(k) : null;
+973171	    LN[k] = { pending: true };
+973172	    P.data.fetchJSON(url).then(function (gj) { LN[k] = pack(gj); }, function () { delete LN[k]; });
+973173	  function pack(gj) {
+973174	    var ll = [], idx = new Map(), n = 0;
+973176	      if (!a || !b || !isFinite(a[0]) || !isFinite(b[0])) return;
+973177	      ll.push(a[1], a[0], b[1], b[0]);
+973178	      var key = Math.floor((a[1] + b[1]) / 2 * CELL) + ':' + Math.floor((a[0] + b[0]) / 2 * CELL), l = idx.get(key);
+973179	      if (!l) idx.set(key, l = []); l.push(n++);
+973180	    (gj && gj.features || []).forEach(function (f) {
+973181	      var g = f && f.geometry; if (!g) return;
+973183	      parts.forEach(function (c) { for (var i = 1; i < (c || []).length; i++) add(c[i - 1], c[i]); });
+973184	    return { ll: new Float64Array(ll), idx: idx, n: n };
+973185	  function eachSeg(k, R, fn) {   // segments of kind k whose midpoint cell lies within R (+ one cell) of the focus
+973186	    var L = LN[k]; if (!L || !L.idx) return;
+973187	    var dLat = R * 1.4 / M_LAT, dLon = R * 1.4 / (M_LAT * Math.cos(S.c.lat * RAD));
+973188	    var r0 = Math.floor((S.c.lat - dLat) * CELL), r1 = Math.floor((S.c.lat + dLat) * CELL);
+973189	    var c0 = Math.floor((S.c.lon - dLon) * CELL), c1 = Math.floor((S.c.lon + dLon) * CELL);
+973190	    if ((r1 - r0 + 1) * (c1 - c0 + 1) > 4000) return;   // far too wide (never at 40 km cap)
+973191	    for (var r = r0; r <= r1; r++) for (var c = c0; c <= c1; c++) {
+973192	      var a = L.idx.get(r + ':' + c); if (!a) continue;
+973193	      for (var i = 0; i < a.length; i++) fn(L.ll, a[i] * 4);
+973194	  // Respect the user's pilot-grid voltage toggles (it stores them in localStorage 'p-grid-on').
+973195	  function gridOn(k) {
+973197	    if (now - S.gridOnT > 1000) { S.gridOnT = now; try { S.gridOn = JSON.parse(localStorage.getItem('p-grid-on') || 'null'); } catch (e) { S.gridOn = null; } }
+973198	    if (!S.gridOn) return k === '400' || k === '275';
+973199	    return !!S.gridOn[k];
+973200	  // ---- S05 layer: ground (order 1)
+973201	  var wire = { key: '', pos: null, ox: 0, oy: 0 };
+973202	  function heightAt(x, y) { var ll = P.toLatLon(x, y); return P.ground(ll[0], ll[1]); }
+973203	  function wireGrid(v, R) {
+973204	    var lod = v.lod || 0, n = lod >= 2 ? 10 : 14;                  // lines each side of the centre: phone budget
+973205	    var spacing = Math.max(25, Math.round(R * 1.3 / n / 25) * 25);
+973206	    var radius = spacing * n, cxy = P.fromLatLon(S.c.lat, S.c.lon);
+973207	    var cx = Math.round(cxy[0] / spacing) * spacing, cy = Math.round(cxy[1] / spacing) * spacing;
+973208	    var key = cx + ',' + cy + ',' + spacing + ',' + n;
+973209	    if (key !== wire.key) {
+973210	      wire.key = key; wire.ox = cx; wire.oy = cy;
+973211	      wire.pos = grid(cx, cy, { spacing: spacing, radius: radius }, heightAt, { origin: [cx, cy, 0] });
+973212	    return wire;
+973213	  var groundLayer = {
+973214	    id: 'dark-ground', title: 'DARK GRID ground', order: 1, visible: false,
+973217	      if (S.ground === 'wire') {
+973218	        g.fillStyle = '#020507'; g.fillRect(0, 0, v.w, v.h);
+973219	        var wr = wireGrid(v, S.R), p = wr.pos, ox = wr.ox, oy = wr.oy;
+973221	        for (var i = 0; i < p.length; i += 6) {
+973222	          var a = v.projectXYZ(p[i] + ox, p[i + 1] + oy, p[i + 2]), b = v.projectXYZ(p[i + 3] + ox, p[i + 4] + oy, p[i + 5]);
+973223	          if (!a || !b) continue;
+973224	          if ((a.x < 0 && b.x < 0) || (a.x > v.w && b.x > v.w) || (a.y > v.h && b.y > v.h) || (a.y < 0 && b.y < 0)) continue;
+973225	          g.moveTo(a.x, a.y); g.lineTo(b.x, b.y);
+973226	        g.strokeStyle = 'rgba(156,219,255,0.20)'; g.lineWidth = 1; g.stroke();   // site-world MAJOR colour #9cdbff, quieter
+973228	        if ((v.lod || 0) < 2) { g.globalCompositeOperation = 'saturation'; g.fillStyle = '#808080'; g.fillRect(0, 0, v.w, v.h); }
+973229	        g.globalCompositeOperation = 'multiply'; g.fillStyle = 'rgb(46,56,64)'; g.fillRect(0, 0, v.w, v.h);
+973230	        g.globalCompositeOperation = 'source-over'; g.fillStyle = 'rgba(2,6,10,0.35)'; g.fillRect(0, 0, v.w, v.h);
+973231	      S.msGround = S.msGround * 0.9 + (performance.now() - t0) * 0.1;
+973232	  // ---- S06 layer: band-coloured glow lines (order 31), under pilot-grid's substations, above its own lines
+973233	  var SEG_CAP = [5000, 3500, 2200, 1400];
+973234	  var gridLayer = {
+973235	    id: 'dark-grid', title: 'DARK GRID voltage glow', order: 31, visible: false,
+973236	      var t0 = performance.now(), gl = P.layer && P.layer('grid');
+973237	      if (gl && gl.visible === false) return;
+973238	      var R = S.R, cap = SEG_CAP[Math.min(3, v.lod || 0)], used = 0;
+973240	      for (var ki = 0; ki < LINE_KINDS.length; ki++) {
+973241	        var k = LINE_KINDS[ki]; if (!LN[k] || !LN[k].idx || !gridOn(k)) continue;
+973242	        var B = [[], [], []];   // fade buckets: inside, edge, outer edge
+973243	        eachSeg(k, R, function (ll, o) {
+973244	          if (used >= cap) return;
+973245	          var m = dxy((ll[o] + ll[o + 2]) / 2, (ll[o + 1] + ll[o + 3]) / 2), d = Math.sqrt(m[0] * m[0] + m[1] * m[1]), f = fade(d, R);
+973246	          if (f <= 0) return;
+973247	          var a = v.project(ll[o], ll[o + 1], null), b = v.project(ll[o + 2], ll[o + 3], null);
+973248	          if (!a || !b) return;
+973249	          if ((a.x < -40 && b.x < -40) || (a.x > v.w + 40 && b.x > v.w + 40) || (a.y < -40 && b.y < -40) || (a.y > v.h + 40 && b.y > v.h + 40)) return;
+973250	          used++; B[f >= 0.999 ? 0 : f > 0.5 ? 1 : 2].push(a.x, a.y, b.x, b.y);
+973251	        var w = BANDS[k].w * 1.2, col = BANDS[k].col, AL = [1, 0.6, 0.25];
+973252	        for (var bi = 0; bi < 3; bi++) {
+973253	          var s = B[bi]; if (!s.length) continue;
+973254	          g.beginPath(); for (var j = 0; j < s.length; j += 4) { g.moveTo(s[j], s[j + 1]); g.lineTo(s[j + 2], s[j + 3]); }
+973255	          g.strokeStyle = col;
+973256	          g.globalAlpha = 0.10 * AL[bi]; g.lineWidth = w * 6; g.stroke();     // soft glow: two wide, faint strokes
+973257	          g.globalAlpha = 0.22 * AL[bi]; g.lineWidth = w * 3; g.stroke();     // (no shadowBlur: phone budget)
+973258	          g.globalAlpha = AL[bi]; g.lineWidth = w; g.stroke();
+973259	        g.globalAlpha = 1;
+973260	      S.msGrid = S.msGrid * 0.9 + (performance.now() - t0) * 0.1;
+973261	  // ---- S07 layer: point halos for substations, UKPN secondaries and REPD sites (order 49)
+973262	  var sprites = {};
+973263	  function sprite(col) {
+973264	    if (sprites[col]) return sprites[col];
+973265	    var c = D.createElement('canvas'); c.width = c.height = 48;
+973266	    var x = c.getContext('2d'), gr = x.createRadialGradient(24, 24, 0, 24, 24, 24);
+973267	    gr.addColorStop(0, col); gr.addColorStop(0.18, col); gr.addColorStop(0.4, hexA(col, 0.35)); gr.addColorStop(1, hexA(col, 0));
+973268	    x.fillStyle = gr; x.fillRect(0, 0, 48, 48);
+973269	    return (sprites[col] = c);
+973270	  function hexA(h, a) { var n = parseInt(h.slice(1), 16); return 'rgba(' + (n >> 16) + ',' + ((n >> 8) & 255) + ',' + (n & 255) + ',' + a + ')'; }
+973271	  var haloLayer = {
+973272	    id: 'dark-halo', title: 'DARK GRID asset halos', order: 49, visible: false,
+973273	      var R = S.R, lists = [['subs', 'grid-subs'], ['ukpn', 'ukpn'], ['repd', 'repd']], drawn = 0, max = (v.lod || 0) >= 2 ? 120 : 260;
+973274	      for (var li = 0; li < lists.length; li++) {
+973275	        var L = P.layer && P.layer(lists[li][1]); if (!L || L.visible === false) continue;
+973276	        var arr = S.halos[lists[li][0]];
+973277	        for (var i = 0; i < arr.length && drawn < max; i++) {
+973278	          var o = arr[i], m = dxy(o.lat, o.lon), f = fade(Math.sqrt(m[0] * m[0] + m[1] * m[1]), R); if (f <= 0) continue;
+973279	          var p = v.project(o.lat, o.lon, null); if (!p || p.x < -30 || p.y < -30 || p.x > v.w + 30 || p.y > v.h + 30) continue;
+973280	          var r = Math.max(6, Math.min(22, (o.big ? 9000 : 5000) / Math.max(200, p.d) * 3));
+973281	          g.globalAlpha = f; g.drawImage(sprite(o.col), p.x - r, p.y - r, r * 2, r * 2); drawn++;
+973283	  // ---- S08 layer: focus vignette (order 85): everything past the radius fades to the dark
+973284	  var RINGS = [[1.0, 0.28], [1.12, 0.28], [1.25, 0.3], [1.4, 0.45]];
+973285	  function ringPath(g, v, r, zg) {
+973286	    var cxy = P.fromLatLon(S.c.lat, S.c.lon), cam = P.cam || { yaw: 0 }, N = 40;
+973287	    for (var i = 0; i <= N; i++) {
+973288	      var t = i / N * 2 * Math.PI, x = cxy[0] + Math.sin(t) * r, y = cxy[1] + Math.cos(t) * r, p = v.projectXYZ(x, y, zg), sx, sy;
+973289	      if (p) { sx = p.x; sy = p.y; }
+973290	      else {   // behind the camera: that part of the circle encloses the ground under and behind the viewer
+973291	        var side = Math.sin(t - cam.yaw); sx = side > 0.2 ? v.w * 4 : side < -0.2 ? -v.w * 3 : v.w / 2; sy = v.h * 4;
+973292	      if (i) g.lineTo(sx, sy); else g.moveTo(sx, sy);
+973293	    g.closePath();
+973294	  var maskLayer = {
+973295	    id: 'dark-mask', title: 'DARK GRID focus', order: 85, visible: false,
+973296	      var t0 = performance.now(), zg = P.ground(S.c.lat, S.c.lon);
+973297	      for (var i = 0; i < RINGS.length; i++) {
+973298	        g.beginPath(); g.rect(-10, -10, v.w + 20, v.h + 20); ringPath(g, v, S.R * RINGS[i][0], zg);
+973299	        g.fillStyle = 'rgba(1,3,6,' + RINGS[i][1] + ')'; g.fill('evenodd');
+973300	      // the focus edge itself: one faint hairline so the radius reads without a label
+973301	      g.beginPath(); ringPath(g, v, S.R, zg); g.strokeStyle = 'rgba(120,200,220,0.22)'; g.lineWidth = 1; g.stroke();
+973302	      S.msMask = S.msMask * 0.9 + (performance.now() - t0) * 0.1;
+973303	  var LAYERS = [groundLayer, gridLayer, haloLayer, maskLayer];
+973304	  LAYERS.forEach(function (l) { P.addLayer(l); });
+973305	  // ---- S09 per frame: focus, halos (1/s), nearest readout (2/s), events for pilot-darkfx.js
+973306	  function ask(kind, lat, lon, n, rM, cb) {
+973308	    try { P.emit(kind + ':query', { lat: lat, lon: lon, n: n, radiusM: rM, maxM: rM, reply: function (list, meta) { if (done) return; done = true; cb(Array.isArray(list) ? list : [], meta || {}); } }); }
+973309	    catch (e) { /* a module failed: leave the list as it was */ }
+973310	  function visible(id) { var l = P.layer && P.layer(id); return !!(l && l.visible !== false); }
+973311	  function refreshHalos() {
+973312	    var c = S.c, rM = S.R * 1.35;
+973313	    if (visible('grid-subs')) ask('grid', c.lat, c.lon, 150, rM, function (l) { S.halos.subs = l.map(function (o) { return { lat: o.lat, lon: o.lon, col: colOf(o.kv), big: (+o.kv || 0) >= 132, name: o.name, kv: o.kv }; }); });
+973314	    else S.halos.subs = [];
+973315	    if (visible('ukpn')) ask('ukpn', c.lat, c.lon, 200, rM, function (l) { S.halos.ukpn = l.map(function (o) { return { lat: o.lat, lon: o.lon, col: colOf(o.voltage), id: o.id, kv: o.voltage }; }); });
+973316	    else S.halos.ukpn = [];
+973317	    if (visible('repd')) ask('repd', c.lat, c.lon, 100, rM, function (l) { S.halos.repd = l.map(function (o) { return { lat: o.lat, lon: o.lon, col: REPD_COL, name: o.name }; }); });
+973318	    else S.halos.repd = [];
+973319	  var geo = function () { return P.geo || (P.estate && P.estate.geo) || null; };
+973320	  function nearestLine(lat, lon, R) {
+973321	    var G = geo(), best = null;
+973322	    LINE_KINDS.forEach(function (k) {
+973323	      if (!LN[k] || !LN[k].idx || !gridOn(k)) return;
+973324	      eachSeg(k, R, function (ll, o) {
+973325	        var km;
+973326	        if (G && G.distanceToSegmentKm) km = G.distanceToSegmentKm(lon, lat, ll[o + 1], ll[o], ll[o + 3], ll[o + 2]).km;
+973327	        else return;
+973328	        if (!best || km < best.km) best = { km: km, kv: +k, lat: (ll[o] + ll[o + 2]) / 2, lon: (ll[o + 1] + ll[o + 3]) / 2 };
+973332	  function fmtD(m) { if (m == null || !isFinite(m)) return 'unknown'; return m < 1000 ? Math.round(m) + ' m' : (m / 1000).toFixed(m < 10000 ? 1 : 0) + ' km'; }   // unknown, never zero
+973333	  function refreshNear() {
+973334	    var c = P.camLL ? P.camLL() : null; if (!c) return;
+973335	    var cands = [], pending = 0, G = geo();
+973336	    function dist(lat, lon) { return P.dist ? P.dist(c.lat, c.lon, lat, lon) : null; }   // no geodesy: unknown, not 0 m
+973337	    function finish() {
+973338	      if (pending > 0) return;
+973339	      var ln = nearestLine(c.lat, c.lon, S.R);
+973340	      if (ln) cands.push({ name: ln.kv + ' kV line', kind: 'line', kv: ln.kv, d: ln.km * 1000, lat: ln.lat, lon: ln.lon });
+973341	      cands = cands.filter(function (x) { return x.d != null && isFinite(x.d); });
+973342	      cands.sort(function (a, b) { return a.d - b.d; });
+973343	      S.near = cands[0] || null; renderStatus();
+973344	    pending++; ask('grid', c.lat, c.lon, 1, 0, function (l) { var o = l[0]; if (o) cands.push({ name: o.name, kind: 'substation', kv: o.kv, d: o.d != null ? o.d : dist(o.lat, o.lon), lat: o.lat, lon: o.lon }); pending--; finish(); });
+973345	    if (visible('ukpn')) { pending++; ask('ukpn', c.lat, c.lon, 1, 0, function (l) { var o = l[0]; if (o) cands.push({ name: 'UKPN secondary ' + (o.id || ''), kind: 'ukpn', kv: o.voltage, d: o.m != null ? o.m : dist(o.lat, o.lon), lat: o.lat, lon: o.lon }); pending--; finish(); }); }
+973346	    if (!pending) finish();
+973347	    void G;
+973348	  function focusObject() {
+973349	    var lines = [], R = S.R;
+973350	      var ll = [];
+973351	      eachSeg(k, R, function (a, o) { var m = dxy((a[o] + a[o + 2]) / 2, (a[o + 1] + a[o + 3]) / 2); if (m[0] * m[0] + m[1] * m[1] <= R * R) ll.push(a[o], a[o + 1], a[o + 2], a[o + 3]); });
+973352	      if (ll.length) lines.push({ id: 'grid-' + k, kv: +k, ll: ll, col: BANDS[k].col });
+973353	    var subs = S.halos.subs.filter(function (o) { var m = dxy(o.lat, o.lon); return m[0] * m[0] + m[1] * m[1] <= R * R; })
+973354	      .map(function (o, i) { return { id: 'grid-sub-' + i + '-' + o.lat.toFixed(5) + ',' + o.lon.toFixed(5), name: o.name, kv: o.kv, lat: o.lat, lon: o.lon }; });
+973355	    return { lat: S.c.lat, lon: S.c.lon, radiusM: Math.round(R), lines: lines, subs: subs };
+973357	  function stateObject() {
+973358	    var b = {}; Object.keys(BANDS).forEach(function (k) { b[k] = { col: BANDS[k].col, w: BANDS[k].w }; });
+973359	    return { on: S.on, lat: S.c.lat, lon: S.c.lon, radiusM: Math.round(S.R), baseM: S.km * 1000, ground: S.ground, bands: b, low: LOW_COL, glowByDark: true, reduced: reduced() };
+973360	  function emitState(force) {
+973361	    var o = stateObject(), L = S.lastState;
+973362	    if (!force && L && L.on === o.on && Math.abs(L.radiusM - o.radiusM) < o.radiusM * 0.05 && P.dist(L.lat, L.lon, o.lat, o.lon) < o.radiusM * 0.1) return;
+973363	    S.lastState = o; P.emit('dark:state', o);
+973364	  P.on('dark:query', function (q) { if (q && typeof q.reply === 'function') q.reply(S.on ? (lastFocus || focusObject()) : null, stateObject()); });
+973365	  P.on('darkfx:status', function (s) { var had = S.fx != null; S.fx = s || {}; if (!had) render(); });
+973366	  var stateT = 0;
+973367	  P.onFrame(function () {
+973368	    if (!S.on || !P.camLL) return;
+973369	    var c = P.camLL(), R = effR(c), f = focusCentre(c, R);
+973370	    S.R = R; S.c = f;
+973371	    var now = performance.now();
+973372	    if (now - stateT > 250) { stateT = now; emitState(false); }
+973373	    if (now - S.haloT > 1000) { S.haloT = now; refreshHalos(); }
+973374	    if (now - S.nearT > 500) { S.nearT = now; refreshNear(); }
+973375	    if (now - S.focusT > 500) { S.focusT = now; lastFocus = focusObject(); P.emit('dark:focus', lastFocus); }
+973376	  P.on('origin', function () { wire.key = ''; });
+973377	  // ---- S10 UI: the DARK pill (GridAtlas dock style) + focus radius chips + ground choice (+ Effects if present)
+973379	    var h = '<div class="p-dark-row" role="group" aria-label="DARK GRID">' +
+973380	      '<button type="button" class="p-dark-btn" data-p-dark="toggle" aria-pressed="' + S.on + '" aria-label="DARK GRID: dark ground, only grid assets glow, focus on the immediate area (K)">' +
+973381	      '<span class="p-dark-lab">DARK</span>' + (S.on ? '<span class="p-dark-dot" aria-hidden="true">&nbsp;•</span>' : '') + '</button>';
+973382	    if (S.on) {
+973383	      h += RADII.map(function (k) {
+973384	        return '<button type="button" class="p-dark-chip" data-p-dark-km="' + k + '" aria-pressed="' + (S.km === k) + '" aria-label="Focus radius ' + k + ' km">' + k + ' km</button>';
+973385	      }).join('') +
+973386	        '<button type="button" class="p-dark-chip" data-p-dark="wire" aria-pressed="' + (S.ground === 'wire') + '" aria-label="Wireframe ground instead of darkened imagery">WIRE</button>';
+973387	      if (S.fx) h += '<button type="button" class="p-dark-chip" data-p-dark="fx" aria-pressed="' + (S.fx.on !== false) + '" aria-label="Effects">FX</button>';
+973388	    h += '</div>';
+973389	    var el = P.hud('top:dark', h);
+973390	    if (el && !el.__pDark) { el.__pDark = 1; el.addEventListener('click', onClick); }
+973391	    renderStatus();
+973392	  function renderStatus() {
+973393	    if (!S.on) { P.hud('status:dark', null); return; }
+973394	    var n = S.near, auto = S.R > S.km * 1000 + 1;
+973395	    var focus = 'Focus ' + S.km + ' km' + (auto ? ' (auto ' + fmtD(S.R) + ')' : '');
+973396	    var near = '—';
+973398	      var c = P.camLL(), br = P.bearing ? P.bearing(c.lat, c.lon, n.lat, n.lon) : 0;
+973399	      near = esc(n.name) + (n.kv && n.kind !== 'line' ? ' · ' + esc(n.kv) + ' kV' : '') + ' · ' + fmtD(n.d) + ' ' + HDG[Math.round(((br % 360) + 360) % 360 / 45) % 8];
+973400	    P.hud('status:dark', '<span class="p-dark-status"><b>DARK GRID</b> ' + esc(focus) + ' · <span class="p-dark-near">Nearest grid: ' + near + '</span> <span class="p-dark-cav">straight line</span></span>');
+973402	    var b = e.target && e.target.closest ? e.target.closest('button') : null; if (!b) return;
+973403	    var a = b.getAttribute('data-p-dark'), km = b.getAttribute('data-p-dark-km');
+973404	    if (a === 'toggle') set(!S.on);
+973405	    else if (km) setRadius(+km);
+973406	    else if (a === 'wire') setGround(S.ground === 'wire' ? 'dim' : 'wire');
+973407	    else if (a === 'fx') P.emit('darkfx:set', { on: !(S.fx && S.fx.on !== false) });
+973408	  // ---- S11 public behaviour (through events + hash; no globals)
+973410	    if (!P.hash) return;
+973411	    P.hash('dark', S.on ? String(S.km) : null);
+973412	    P.hash('darkg', S.on && S.ground === 'wire' ? 'wire' : null);
+973413	  function set(on) {
+973414	    on = !!on; if (on === S.on) return;
+973415	    S.on = on;
+973416	    if (on) { LINE_KINDS.forEach(function (k) { if (ready[k]) ingest(k); }); if (P.camLL) { var c = P.camLL(); S.R = effR(c); S.c = focusCentre(c, S.R); } S.haloT = S.nearT = S.focusT = 0; }
+973417	    LAYERS.forEach(function (l) { l.visible = on; });
+973418	    if (P.setLayerVisible) P.setLayerVisible('dark-ground', on);   // core refreshes credits
+973419	    D.documentElement.classList.toggle('p-dark-on', on);
+973420	    if (!on) { S.near = null; lastFocus = null; }
+973421	    writeHash(); render(); emitState(true);
+973422	  function setRadius(km) { if (RADII.indexOf(km) < 0) return; S.km = km; writeHash(); render(); emitState(true); }
+973423	  function setGround(gm) { S.ground = gm === 'wire' ? 'wire' : 'dim'; wire.key = ''; writeHash(); render(); emitState(true); }
+973424	  P.on('dark:set', function (d) {
+973425	    if (!d) return;
+973426	    if (d.km != null) setRadius(+d.km);
+973427	    if (d.ground) setGround(d.ground);
+973428	    if (d.on != null) set(!!d.on);
+973430	    if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey) return;
+973431	    var t = e.target; if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+973432	    if (e.key === 'k' || e.key === 'K') { set(!S.on); }
+973433	  // test hook (QA): numbers only, no internals to mutate
+973434	  P.on('dark:debug', function (q) {
+973435	    if (q && typeof q.reply === 'function') q.reply({ on: S.on, km: S.km, R: S.R, ground: S.ground, c: S.c, near: S.near,
+973436	      lines: Object.keys(LN).filter(function (k) { return LN[k] && LN[k].n; }).map(function (k) { return [k, LN[k].n]; }),
+973437	      halos: { subs: S.halos.subs.length, ukpn: S.halos.ukpn.length, repd: S.halos.repd.length },
+973438	      ms: { ground: +S.msGround.toFixed(2), grid: +S.msGrid.toFixed(2), mask: +S.msMask.toFixed(2) } });
+973439	  // ---- S12 start: hash wins (#dark=<km>, &darkg=wire)
+973441	    var h = P.hash ? P.hash('dark') : null, gm = P.hash ? P.hash('darkg') : null;
+973442	    if (gm === 'wire') S.ground = 'wire';
+973443	    if (h != null && h !== '') { var km = +h; if (RADII.indexOf(km) >= 0) S.km = km; set(true); }
+973444	    else render();
+973445	/* Pilot module "darkfx" (DARK GRID 2, NOCTILUCENT-27): the effects layer of the dark Pilot mode.
+973446	   pilot-dark.js (DARK GRID 1) owns the 'dark' mode, the darkened base and the radius focus; this file only
+973447	   decorates what that module puts in focus:
+973448	     - glowing lines (additive blending, soft bloom from a quarter-resolution offscreen canvas, Canvas 2D only)
+973449	     - substations as light nodes sized by voltage class (pre-rendered glow sprites)
+973450	     - a gentle "energy flow" animation: short glowing dashes (pre-rendered dot sprites, far cheaper than
+973451	       setLineDash on a phone) drifting along lines. DECORATIVE ONLY, not measured power flow; their direction is
+973452	       the mapped drawing order of the line, not a direction of power; speed and spacing are constants
+973453	     - a pulse when a substation is tapped: lines whose mapped ends meet, lit hop by hop. This is a picture of
+973454	       NETWORK ADJACENCY ONLY (mapped geometry), never a power flow, rating or fault path
+973455	     - lightning (pilot-lightning, when on): brief white strokes that stop well above the ground, captioned
+973456	       "optical flash, not a ground strike" and "risk screening"
+973457	     - a night-sky gradient and horizon glow
+973458	   API agreed with UMBRA-63 (DARK GRID 1) 21:43Z: dark is an overlay over any ground mode, not a mode.
+973459	   Honesty: no implied power flows, ratings or fault paths. Under prefers-reduced-motion nothing animates.
+973460	   Budget: every draw is timed; quality steps down if the effects cost more than ~3 ms a frame (target < 4 ms
+973461	   on 390x844). Built against /tmp/vk/pilot200/CONTRACT.md v1; talks to other modules only through events:
+973462	     in : 'dark:state' {on, lat, lon, radiusM, glowByDark}; 'dark:focus' {lat, lon, radiusM, lines:[{id, kv, ll}], subs:[{id, name, kv, lat, lon}]}
+973463	          core 'pick' (item.id 'grid-sub-*') and 'ukpn:select' {id, lat, lon} start the pulse;
+973464	          'lightning:flashes' {on, lat:[], lon:[], t:[], id:[]}; 'darkfx:set' {on}
+973465	     out: 'darkfx:status' {on, active, reduced, ms, budgetMs, quality}; 'dark:query' {reply} once at start
+973466	   No globals besides window.PILOT (PILOT.darkfx is this module's namespaced handle). */
+973467	  var TEXT = {
+973468	    FLOW: 'Moving dashes are decorative, not measured power flow',
+973469	    FLOW_DIR: 'their direction is the mapped drawing order, not a power direction',
+973470	    PULSE: 'Pulse = network adjacency only (mapped line ends that meet near this substation); not a power flow, rating or fault path',
+973471	    FLASH: 'optical flash, not a ground strike',
+973472	    SCREEN: 'risk screening',
+973473	    FLASH_LONG: 'White strokes: optical flashes seen from orbit, drawn stopped above the ground (optical flash, not a ground strike). Lightning here is risk screening only.',
+973474	    OFF_REDUCED: 'Reduced motion: effects are still, nothing animates'
+973475	  var BUDGET_MS = 4, STEP_DOWN_MS = 3.0, STEP_UP_MS = 1.4;
+973476	  var COL = { 400: [64, 128, 255], 275: [255, 77, 77], 132: [51, 230, 102], 66: [255, 171, 46], 33: [217, 217, 217] };
+973477	  var CLASSES = [400, 275, 132, 66, 33];
+973478	  var ADJ_M = 600, MAX_HOPS = 4, MAX_PULSE_LINES = 48, HOP_S = 0.7, HOLD_S = 1.4, FADE_S = 0.8;
+973479	  var VERT_CAP = [1500, 3000, 6000];          // vertices projected per frame by quality
+973480	  var SKY_BAND = 170, GLOW_K = 2.2, FLOW_SPACING_M = 160, FLOW_SPEED_M = 40, FLOW_MAX_DOTS = 180;   // decorative constants, nothing measured
+973481	  var FLASH_PERIOD = 7000, FLASH_MS = 240, FLASH_MAX = 24, BOLT_TOP = 2600, BOLT_STOP = 380;   // metres above ground
+973484	  var REDUCED = !!P.reduced;
+973486	    dark: false, glowByDark: false, userOn: true, quality: 1, fps: 60, fpsN: 0, ms: 0, frameMs: 0, lastFrame: -1, slow: 0, fast: 0,
+973487	    focus: null, pulse: null, flashes: null, flashSrc: 'none', cand: [], candT: 0, drawnBolts: 0, minBoltAgl: null,
+973488	    samples: [], bolts: 0, parts: {}, bloomKey: '', focusSerial: 0, stars: null, band: null, bloom: null, sprites: {}, proj: null, caption: ''
+973489	  try { if (localStorage.getItem('p-darkfx-on') === '0') st.userOn = false; } catch (e) { /* private mode */ }
+973490	  try { if (P.hash && P.hash('fx') === '0') st.userOn = false; } catch (e) { /* ignore */ }
+973491	  function active() { return st.dark && st.userOn; }
+973492	  function kvCls(kv) { kv = +kv || 0; return kv >= 350 ? 400 : kv >= 200 ? 275 : kv >= 100 ? 132 : kv >= 50 ? 66 : 33; }
+973493	  function rgba(c, a) { return 'rgba(' + c[0] + ',' + c[1] + ',' + c[2] + ',' + a + ')'; }
+973494	  function mApprox(la1, lo1, la2, lo2) { var x = (lo2 - lo1) * Math.cos((la1 + la2) * 0.5 * rad) * 111320, y = (la2 - la1) * 111320; return Math.sqrt(x * x + y * y); }
+973495	  function hash(s) { s = String(s); var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+973496	  function canvas(w, h) { var c = D.createElement('canvas'); c.width = Math.max(1, w | 0); c.height = Math.max(1, h | 0); return c; }
+973497	  // ---- focus ingest (from pilot-dark.js): pack once, project per frame
+973498	  function setFocus(f) {
+973499	    if (!f || !Array.isArray(f.lines)) { st.focus = null; st.focusSig = ''; return; }
+973500	    // pilot-dark.js re-sends the focus about twice a second: repack (and drop a running pulse) only when it changed
+973501	    var sig = f.lines.length + '|' + (Array.isArray(f.subs) ? f.subs.length : 0) + '|' + f.lines.map(function (L) { return L && (L.id + ':' + (L.ll ? L.ll.length : 0)); }).join(',');
+973502	    if (sig === st.focusSig && st.focus) return;
+973503	    st.focusSig = sig;
+973504	    var lines = [], nv = 0;
+973505	    f.lines.forEach(function (L, i) {
+973506	      var ll = L && L.ll; if (!ll || ll.length < 4) return;
+973507	      var n = ll.length >> 1, cum = new Float32Array(n), a = new Float64Array(n * 2);
+973508	      for (var k = 0; k < n; k++) { a[k * 2] = +ll[k * 2]; a[k * 2 + 1] = +ll[k * 2 + 1]; if (k) cum[k] = cum[k - 1] + mApprox(a[k * 2 - 2], a[k * 2 - 1], a[k * 2], a[k * 2 + 1]); }
+973509	      lines.push({ id: L.id != null ? String(L.id) : 'l' + i, cls: kvCls(L.kv), ll: a, n: n, cum: cum, len: cum[n - 1], v0: nv });
+973510	      nv += n;
+973511	    var subs = (Array.isArray(f.subs) ? f.subs : []).filter(function (s) { return s && isFinite(+s.lat) && isFinite(+s.lon); })
+973512	      .map(function (s, i) { return { id: s.id != null ? String(s.id) : 's' + i, name: s.name || '', cls: kvCls(s.kv), lat: +s.lat, lon: +s.lon }; });
+973513	    st.focus = { lat: +f.lat, lon: +f.lon, radiusM: +f.radiusM || 0, lines: lines, subs: subs, nv: nv };
+973514	    st.focusSerial++;
+973515	    st.proj = { x: new Float32Array(nv), y: new Float32Array(nv), ok: new Uint8Array(nv) };
+973516	    if (st.pulse) st.pulse = null;   // geometry changed: an old pulse would point at the wrong lines
+973517	  // ---- sprites, sky and bloom buffers (pre-rendered; rebuilt only on resize)
+973518	  function sprite(cls, far) {   // pre-sized per class (no scaling at draw time)
+973519	    var key = cls + (far ? 'f' : 'n'); if (st.sprites[key]) return st.sprites[key];
+973520	    var r = nodeR(cls) * (far ? 0.6 : 1), S = Math.ceil(r * 2 * GLOW_K) + 2, c = canvas(S, S), g = c.getContext('2d'), col = COL[cls];
+973521	    var gr = g.createRadialGradient(S / 2, S / 2, 0, S / 2, S / 2, S / 2);
+973522	    gr.addColorStop(0, 'rgba(255,255,255,0.95)'); gr.addColorStop(0.16, rgba(col, 0.9)); gr.addColorStop(0.42, rgba(col, 0.3)); gr.addColorStop(1, rgba(col, 0));
+973523	    g.fillStyle = gr; g.fillRect(0, 0, S, S);
+973524	    return (st.sprites[key] = c);
+973525	  function flashSprite() {
+973526	    if (st.sprites.flash) return st.sprites.flash;
+973527	    var S = 28, c = canvas(S, S), g = c.getContext('2d'), gr = g.createRadialGradient(S / 2, S / 2, 0, S / 2, S / 2, S / 2);
+973528	    gr.addColorStop(0, 'rgba(255,255,255,0.9)'); gr.addColorStop(0.3, 'rgba(200,215,255,0.35)'); gr.addColorStop(1, 'rgba(160,180,255,0)');
+973529	    return (st.sprites.flash = c);
+973530	  function dotSprite() {
+973531	    if (st.sprites.dot) return st.sprites.dot;
+973532	    var S = 9, c = canvas(S, S), g = c.getContext('2d'), gr = g.createRadialGradient(S / 2, S / 2, 0, S / 2, S / 2, S / 2);
+973533	    gr.addColorStop(0, 'rgba(255,255,255,0.85)'); gr.addColorStop(0.45, 'rgba(220,240,255,0.35)'); gr.addColorStop(1, 'rgba(200,230,255,0)');
+973534	    return (st.sprites.dot = c);
+973535	  function stars(w, h) {   // fixed star field (positions in a 0..1 box), drawn as tiny rects: no image upload
+973536	    var k = w + 'x' + h; if (st.stars && st.stars.k === k) return st.stars;
+973537	    var rnd = 1234567; function r() { rnd = (Math.imul(rnd, 1103515245) + 12345) >>> 0; return rnd / 4294967296; }
+973538	    var n = Math.min(140, Math.round(w * h / 2600)), a = [];
+973539	    for (var i = 0; i < n; i++) a.push([r(), r(), r() < 0.1 ? 1.6 : 1, (0.3 + r() * 0.6).toFixed(2)]);
+973540	    return (st.stars = { k: k, a: a });
+973541	  function bandCanvas(w) {   // the glow just below the horizon (thin, additive)
+973542	    if (st.band && st.band.w === w) return st.band;
+973543	    var H = 26, c = canvas(w, H), g = c.getContext('2d'), gr = g.createLinearGradient(0, 0, 0, H);
+973544	    gr.addColorStop(0, 'rgba(90,160,235,0.30)'); gr.addColorStop(1, 'rgba(40,80,160,0)');
+973545	    g.fillStyle = gr; g.fillRect(0, 0, w, H);
+973546	    return (st.band = { w: w, c: c, H: H });
+973547	  function bloomBuf(w, h) {
+973548	    var b = st.bloom, bw = Math.max(1, Math.ceil(w / 4)), bh = Math.max(1, Math.ceil(h / 4));
+973549	    if (!b || b.c.width !== bw || b.c.height !== bh) { var c = canvas(bw, bh); b = st.bloom = { c: c, g: c.getContext('2d') }; }
+973551	  // ---- per-frame projection of the focus vertices (shared by glow, core, flow and the pulse)
+973552	  function project(v) {
+973553	    var F = st.focus, pr = st.proj; if (!F) return 0;
+973554	    var cap = VERT_CAP[st.quality], used = 0, x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+973555	    for (var i = 0; i < F.lines.length; i++) {
+973556	      var L = F.lines[i];
+973557	      for (var k = 0; k < L.n; k++) {
+973558	        var j = L.v0 + k;
+973559	        if (used >= cap) { pr.ok[j] = 0; continue; }
+973560	        var p = v.project(L.ll[k * 2], L.ll[k * 2 + 1], null); used++;
+973561	        if (p) { pr.x[j] = p.x; pr.y[j] = p.y; pr.ok[j] = 1; if (p.x < x0) x0 = p.x; if (p.x > x1) x1 = p.x; if (p.y < y0) y0 = p.y; if (p.y > y1) y1 = p.y; } else pr.ok[j] = 0;
+973562	    pr.box = [Math.max(0, x0 - 24), Math.max(0, y0 - 24), Math.min(v.w, x1 + 24), Math.min(v.h, y1 + 24)];
+973563	    return used;
+973564	  function segVisible(x1, y1, x2, y2, w, h) {
+973565	    return !((x1 < -40 && x2 < -40) || (y1 < -40 && y2 < -40) || (x1 > w + 40 && x2 > w + 40) || (y1 > h + 40 && y2 > h + 40));
+973566	  // screen-space decimation: vertices closer than minPx to the last kept one add nothing visible
+973567	  function addLinePath(path, L, w, h, minPx) {
+973568	    var pr = st.proj, pen = false, segs = 0, lx = 0, ly = 0, m2 = minPx * minPx, last = L.v0 + L.n - 1;
+973569	    for (var k = 0; k < L.n; k++) {
+973570	      var j = L.v0 + k;
+973571	      if (!pr.ok[j]) { pen = false; continue; }
+973572	      var x = pr.x[j], y = pr.y[j];
+973573	      if (pen) {
+973574	        var dx = x - lx, dy = y - ly;
+973575	        if (dx * dx + dy * dy < m2 && j !== last) continue;
+973576	        if (segVisible(lx, ly, x, y, w, h)) { path.lineTo(x, y); segs++; } else path.moveTo(x, y);
+973577	      } else path.moveTo(x, y);
+973578	      pen = true; lx = x; ly = y;
+973579	    return segs;
+973580	  // a point at distance d (metres) along a line, on screen, or null when that stretch is not projected
+973581	  function along(L, d) {
+973582	    var c = L.cum, lo = 0, hi = L.n - 1;
+973583	    while (hi - lo > 1) { var m = (lo + hi) >> 1; if (c[m] <= d) lo = m; else hi = m; }
+973584	    var pr = st.proj, a = L.v0 + lo, b = L.v0 + hi; if (!pr.ok[a] || !pr.ok[b]) return null;
+973585	    var u = (d - c[lo]) / Math.max(1e-6, c[hi] - c[lo]);
+973586	    return [pr.x[a] + (pr.x[b] - pr.x[a]) * u, pr.y[a] + (pr.y[b] - pr.y[a]) * u];
+973587	  // ---- timing: every fx draw adds into this frame's cost
+973588	  function part(k, ms) { st.parts[k] = (st.parts[k] || 0) * 0.9 + ms * 0.1; }
+973589	  function poseKey(v) {   // the bloom buffer is valid while the camera and the focus set have not changed
+973590	    var c = P.cam || {};
+973591	    return [Math.round(c.x * 2), Math.round(c.y * 2), Math.round(c.z * 2), Math.round(c.yaw * 2000), Math.round(c.pitch * 2000), v.w, v.h, st.focusSerial].join(',');
+973592	  // measured mode (tests): flush queued drawing before and after each fx layer so the time includes rasterising
+973593	  function flush(g) { if (st.measure) try { g.getImageData(0, 0, 1, 1); } catch (e) { /* tainted or lost */ } }
+973594	  function t0(g) { flush(g); return performance.now(); }
+973595	  function spent(t, now, g) {
+973596	    if (g) flush(g);
+973597	    if (now !== st.lastFrame) { finishFrame(); st.lastFrame = now; st.frameMs = 0; }
+973598	    st.frameMs += performance.now() - t;
+973599	  // adaptive quality: step down when the effects cost > 3 ms (script) or the page drops under 45 fps for ~1 s
+973600	  // while effects are on; step up after ~4 s of headroom. Quality 0 = no glow, no flow (core lines and nodes only).
+973601	  function finishFrame() {
+973602	    if (st.lastFrame < 0) return;
+973603	    st.ms = st.ms * 0.9 + st.frameMs * 0.1;
+973604	    st.samples.push(st.frameMs); if (st.samples.length > 600) st.samples.shift();
+973605	    if (st.lockQ) return;
+973606	    if (++st.fpsN >= 15) { st.fpsN = 0; try { st.fps = P.debug ? +P.debug().fps || 60 : 60; } catch (e) { st.fps = 60; } }
+973607	    var slow = st.ms > STEP_DOWN_MS || st.fps < 45, roomy = st.ms < STEP_UP_MS && st.fps > 56;
+973608	    if (slow) { st.fast = 0; if (++st.slow > 60 && st.quality > 0) { st.quality--; st.slow = 0; st.bloomKey = ''; } }
+973609	    else if (roomy) { st.slow = 0; if (++st.fast > 240 && st.quality < 2) { st.quality++; st.fast = 0; st.bloomKey = ''; } }
+973610	    else { st.slow = 0; st.fast = 0; }
+973611	  // the horizon: a far point straight ahead on the ground (falls back to the pitch formula when it cannot project)
+973612	  function horizonY(v) {
+973613	    var c = P.cam, D = 2e5;
+973614	    if (c && v.projectXYZ) { var p = v.projectXYZ(c.x + Math.sin(c.yaw) * D, c.y + Math.cos(c.yaw) * D, 0); if (p) return p.y; }
+973615	    return v.h / 2 - Math.tan(v.cam.pitch || 0) * v.f;
+973616	  // ---- layer: night sky + horizon glow (above the horizon; a thin additive glow just below it)
+973617	  var skyLayer = { id: 'darkfx-sky', title: 'Dark Pilot: night sky (decorative)', order: 2, visible: false,
+973619	      if (!active()) return; var t = t0(g);
+973620	      var hy = Math.round(horizonY(v));
+973621	      if (hy > 0) {   // core already paints a near-black sky: add stars, then a blue night gradient over its lowest band
+973622	        var S = stars(v.w, v.h).a, lim = hy - 24;
+973623	        for (var i = 0; i < S.length; i++) { var y = S[i][1] * v.h; if (y > lim) continue; g.fillStyle = 'rgba(220,230,255,' + S[i][3] + ')'; g.fillRect(S[i][0] * v.w, y, S[i][2], S[i][2]); }
+973624	        var top = Math.max(0, hy - SKY_BAND), gr = g.createLinearGradient(0, hy - SKY_BAND, 0, hy);
+973625	        gr.addColorStop(0, 'rgba(4,14,44,0)'); gr.addColorStop(0.6, 'rgba(10,32,78,0.75)'); gr.addColorStop(1, 'rgba(42,90,140,0.95)');
+973626	        g.fillStyle = gr; g.fillRect(0, top, v.w, hy - top);
+973627	      if (hy > -30 && hy < v.h) { var B = bandCanvas(v.w); g.globalCompositeOperation = 'lighter'; g.drawImage(B.c, 0, hy); }
+973628	      spent(t, now, g);
+973630	  // ---- layer: glowing lines (additive), decorative flow dots, adjacency pulse
+973631	  var lineLayer = { id: 'darkfx', title: 'Dark Pilot: line glow and decorative moving dots (not measured power flow)', order: 34, visible: false,
+973632	    _segs: 0, _verts: 0, _dots: 0,
+973633	      this._segs = 0; this._verts = 0; this._dots = 0;
+973634	      if (!active() || !st.focus) return; var t = t0(g);
+973635	      var F = st.focus, w = v.w, h = v.h, q = st.quality;
+973636	      var tP = performance.now(); this._verts = project(v);
+973637	      var paths = {}, glow = {}, self = this, doBloom = !st.glowByDark && q === 2, doGlow = !st.glowByDark && q >= 1;
+973638	      var key = doBloom ? poseKey(v) : '', reuse = doBloom && key === st.bloomKey;
+973639	      CLASSES.forEach(function (c) { paths[c] = new Path2D(); glow[c] = new Path2D(); });
+973640	      F.lines.forEach(function (L) {
+973641	        var n = addLinePath(paths[L.cls], L, w, h, 1.5); if (!n) return;
+973642	        self._segs += n;
+973643	        if (doGlow && !reuse) addLinePath(glow[L.cls], L, w, h, 5);
+973644	      var tA = performance.now(); part('proj', tA - tP);
+973645	      if (!this._segs && !st.pulse) { spent(t, now, g); return; }
+973646	      // 1) glow, additive. Quality 2: soft bloom = decimated thick strokes in a quarter-res buffer (re-rasterised only
+973647	      //    when the view or focus changes), scaled up over the lines' screen box only. Quality 1: one wide stroke.
+973648	      g.save(); g.globalCompositeOperation = 'lighter'; g.lineCap = 'butt'; g.lineJoin = 'bevel';
+973649	      if (doBloom) {
+973650	        var b1 = bloomBuf(w, h), bx = st.proj.box;
+973651	        if (!reuse) {
+973652	          var bg = b1.g; bg.setTransform(1, 0, 0, 1, 0, 0); bg.clearRect(0, 0, b1.c.width, b1.c.height);
+973653	          bg.setTransform(0.25, 0, 0, 0.25, 0, 0); bg.lineCap = 'butt'; bg.lineJoin = 'bevel'; bg.lineWidth = 14;
+973654	          CLASSES.forEach(function (c) { bg.strokeStyle = rgba(COL[c], 0.8); bg.stroke(glow[c]); });
+973655	          st.bloomKey = key;
+973656	        var sx = Math.floor(bx[0] / 4), sy = Math.floor(bx[1] / 4), sw = Math.min(b1.c.width - sx, Math.ceil((bx[2] - bx[0]) / 4) + 1), sh = Math.min(b1.c.height - sy, Math.ceil((bx[3] - bx[1]) / 4) + 1);
+973657	        if (sw > 0 && sh > 0) { g.imageSmoothingEnabled = true; g.globalAlpha = 0.95; g.drawImage(b1.c, sx, sy, sw, sh, sx * 4, sy * 4, sw * 4, sh * 4); g.globalAlpha = 1; }
+973658	      } else if (doGlow) {
+973659	        g.lineWidth = 7; CLASSES.forEach(function (c) { g.strokeStyle = rgba(COL[c], 0.24); g.stroke(glow[c]); });
+973660	      var tB = performance.now(); part('glow', tB - tA);
+973661	      // 2) core: additive voltage-class colour
+973662	      CLASSES.forEach(function (c) { g.strokeStyle = rgba(COL[c], 0.95); g.lineWidth = c >= 275 ? 2.2 : 1.7; g.stroke(paths[c]); });
+973663	      // 3) decorative flow: small dots drifting along each line in its mapped drawing order (never under reduced
+973664	      //    motion). Speed and spacing are constants: they show nothing measured.
+973665	      if (!REDUCED && q >= 1) {
+973666	        var tot = 0; F.lines.forEach(function (L) { tot += L.len; });
+973667	        var sp = Math.max(FLOW_SPACING_M, tot / FLOW_MAX_DOTS), off = (now / 1000) * FLOW_SPEED_M % sp, dot = dotSprite(), n = 0;
+973668	        for (var i = 0; i < F.lines.length && n < FLOW_MAX_DOTS; i++) {
+973669	          var L = F.lines[i];
+973670	          for (var d = off; d < L.len && n < FLOW_MAX_DOTS; d += sp) {
+973671	            var p = along(L, d); if (!p || p[0] < -8 || p[1] < -8 || p[0] > w + 8 || p[1] > h + 8) continue;
+973672	            g.drawImage(dot, p[0] - 4.5, p[1] - 4.5); n++;
+973674	        this._dots = n;
+973675	      g.restore(); part('core', performance.now() - tB);
+973676	      // 4) adjacency pulse
+973677	      if (st.pulse) drawPulse(g, v, now);
+973678	  // ---- layer: substations as light nodes sized by voltage class
+973679	  function nodeR(cls) { return 5 + 11 * Math.pow(cls / 400, 0.6); }
+973680	  var nodeLayer = { id: 'darkfx-nodes', title: 'Dark Pilot: substation light nodes (size = voltage class)', order: 54, visible: false, _n: 0,
+973681	      this._n = 0;
+973682	      var subs = st.focus.subs, n = 0;
+973683	      g.globalCompositeOperation = 'lighter';
+973684	      for (var i = 0; i < subs.length && n < 600; i++) {
+973685	        var s = subs[i], p = v.project(s.lat, s.lon, null);
+973686	        if (!p || p.x < -30 || p.y < -30 || p.x > v.w + 30 || p.y > v.h + 30) continue;
+973687	        var spr = sprite(s.cls, p.d > 15000);
+973688	        g.drawImage(spr, Math.round(p.x - spr.width / 2), Math.round(p.y - spr.height / 2)); n++;
+973689	      this._n = n;
+973690	  // ---- the pulse: hop-by-hop adjacency of mapped line ends (geometry only)
+973691	  function endOf(L, which) { var k = which ? L.n - 1 : 0; return [L.ll[k * 2], L.ll[k * 2 + 1]]; }
+973692	  function adjacency(lat, lon) {
+973693	    var F = st.focus; if (!F) return [];
+973694	    var used = {}, seq = [], front = [[lat, lon]];
+973695	    for (var hop = 0; hop < MAX_HOPS && front.length && seq.length < MAX_PULSE_LINES; hop++) {
+973696	      var next = [];
+973697	      F.lines.forEach(function (L, li) {
+973698	        if (used[li] || seq.length >= MAX_PULSE_LINES) return;
+973699	        for (var q = 0; q < front.length; q++) {
+973700	          var a = endOf(L, 0), b = endOf(L, 1), da = mApprox(front[q][0], front[q][1], a[0], a[1]), db = mApprox(front[q][0], front[q][1], b[0], b[1]);
+973701	          if (Math.min(da, db) <= ADJ_M) { used[li] = 1; var rev = db < da; seq.push({ li: li, hop: hop, rev: rev }); next.push(rev ? a : b); return; }
+973702	      front = next;
+973703	    return seq;
+973704	  function startPulse(sel) {
+973705	    if (!active() || !sel || !isFinite(+sel.lat) || !isFinite(+sel.lon)) return null;
+973706	    var seq = adjacency(+sel.lat, +sel.lon), hops = seq.reduce(function (m, s) { return Math.max(m, s.hop + 1); }, 0);
+973707	    st.pulse = { lat: +sel.lat, lon: +sel.lon, name: sel.name || '', seq: seq, hops: hops, t0: performance.now(), dur: (hops * HOP_S + HOLD_S + FADE_S) * 1000 };
+973708	    caption();
+973709	    P.note && P.note(seq.length ? 'Pulse: ' + seq.length + ' mapped line section' + (seq.length === 1 ? '' : 's') + ' adjacent in ' + hops + ' hop' + (hops === 1 ? '' : 's') + '. Network adjacency only, not a power flow, rating or fault path.'
+973710	      : 'Pulse: no mapped line ends within ' + ADJ_M + ' m of this substation in the focus area (adjacency only).', 4500);
+973711	    return st.pulse;
+973712	  function drawPulse(g, v, now) {
+973713	    var Pu = st.pulse, F = st.focus, el = (performance.now() - Pu.t0) / 1000;
+973714	    if (el * 1000 > Pu.dur) { st.pulse = null; caption(); return; }
+973715	    var fade = Math.max(0, Math.min(1, (Pu.dur / 1000 - el) / FADE_S)), pr = st.proj;
+973716	    g.save(); g.globalCompositeOperation = 'lighter'; g.lineCap = 'round'; g.lineJoin = 'round';
+973717	    var heads = [];
+973718	    Pu.seq.forEach(function (s) {
+973719	      var L = F.lines[s.li]; if (!L) return;
+973720	      var f = REDUCED ? 1 : Math.max(0, Math.min(1, (el - s.hop * HOP_S) / HOP_S)); if (f <= 0) return;
+973721	      var target = f * L.len, path = new Path2D(), pen = false, hx = null, hy = null;
+973722	      for (var q = 0; q < L.n; q++) {
+973723	        var k = s.rev ? L.n - 1 - q : q, j = L.v0 + k, d = s.rev ? L.len - L.cum[k] : L.cum[k];
+973724	        if (!pr.ok[j]) { pen = false; continue; }
+973725	        if (d > target && q) {   // interpolate the head inside this segment
+973726	          var kp = s.rev ? k + 1 : k - 1, jp = L.v0 + kp, dp = s.rev ? L.len - L.cum[kp] : L.cum[kp];
+973727	          if (pen && pr.ok[jp]) { var u = (target - dp) / Math.max(1e-6, d - dp); hx = pr.x[jp] + (pr.x[j] - pr.x[jp]) * u; hy = pr.y[jp] + (pr.y[j] - pr.y[jp]) * u; path.lineTo(hx, hy); }
+973729	        if (pen) path.lineTo(pr.x[j], pr.y[j]); else path.moveTo(pr.x[j], pr.y[j]);
+973730	        pen = true; hx = pr.x[j]; hy = pr.y[j];
+973731	      g.strokeStyle = 'rgba(160,240,255,' + (0.25 * fade).toFixed(3) + ')'; g.lineWidth = 9; g.stroke(path);
+973732	      g.strokeStyle = 'rgba(235,255,255,' + (0.95 * fade).toFixed(3) + ')'; g.lineWidth = 2.6; g.stroke(path);
+973733	      if (f < 1 && hx != null) heads.push([hx, hy]);
+973734	    var sp = flashSprite();
+973735	    heads.forEach(function (hd) { g.drawImage(sp, hd[0] - 14, hd[1] - 14, 28, 28); });
+973736	    var o = v.project(Pu.lat, Pu.lon, null);
+973737	    if (o) { var rr = REDUCED ? 18 : 10 + 30 * ((el % 1.2) / 1.2); g.strokeStyle = 'rgba(200,250,255,' + (0.7 * fade).toFixed(3) + ')'; g.lineWidth = 2; g.beginPath(); g.arc(o.x, o.y, rr, 0, 6.2832); g.stroke(); }
+973739	  // ---- lightning: brief white strokes that stop above the ground (never touching it)
+973740	  function flashesNow() {
+973741	    if (st.flashSrc === 'event') return st.flashes;
+973742	    try {   // guarded read-only fallback until pilot-lightning emits 'lightning:flashes' (requested from FLASHOVER-31)
+973743	      var L = P.layer && P.layer('lightning');
+973744	      if (L && L.visible !== false && L._api && L._api.S && L._api.S.F && L._api.S.ctx !== 'none') { st.flashSrc = 'fallback'; return L._api.S.F; }
+973745	    } catch (e) { /* ignore */ }
+973747	  function bolt(lat, lon, id) {
+973748	    var h = hash(id + ':' + lat.toFixed(5) + lon.toFixed(5)), pts = [], N = 8, kx = 1 / (111320 * Math.cos(lat * rad)), ky = 1 / 111320;
+973749	    var g0 = P.ground ? +P.ground(lat, lon) || 0 : 0, dx = 0, dy = 0;
+973750	      var f = i / N, alt = g0 + BOLT_TOP - (BOLT_TOP - BOLT_STOP) * f;
+973751	      if (i && i < N) { h = (Math.imul(h, 1103515245) + 12345) >>> 0; dx += ((h & 1023) / 1023 - 0.5) * 260; dy += (((h >> 10) & 1023) / 1023 - 0.5) * 260; }
+973752	      pts.push([lat + dy * ky, lon + dx * kx, alt]);
+973753	    return { pts: pts, ground: g0, off: hash(id || lat + ',' + lon) % FLASH_PERIOD, agl: BOLT_STOP };
+973754	  function pickCandidates(v) {
+973755	    var F = flashesNow(); st.cand = [];
+973756	    if (!F || !F.n || !v.bbox) return;
+973757	    var c = v.cam, list = [];
+973758	    for (var i = 0; i < F.n; i++) {
+973759	      var la = F.lat[i], lo = F.lon[i];
+973760	      if (la < v.bbox.s || la > v.bbox.n || lo < v.bbox.w || lo > v.bbox.e) continue;
+973761	      list.push([mApprox(c.lat, c.lon, la, lo), i]);
+973762	    list.sort(function (a, b) { return a[0] - b[0]; });
+973763	    st.cand = list.slice(0, FLASH_MAX).map(function (x) { var i = x[1]; return bolt(F.lat[i], F.lon[i], F.id ? F.id[i] : String(i)); });
+973764	  var flashLayer = { id: 'darkfx-flash', title: 'Dark Pilot: optical lightning flashes (optical flash, not a ground strike; risk screening)', order: 76, visible: false,
+973765	      st.drawnBolts = 0;
+973766	      var pn = performance.now();
+973767	      if (pn - st.candT > 1000) { st.candT = pn; var had = st.cand.length; pickCandidates(v); if (!!had !== !!st.cand.length) caption(); }
+973768	      if (REDUCED || !st.cand.length) { spent(t, now, g); return; }
+973769	      g.save(); g.globalCompositeOperation = 'lighter'; g.lineCap = 'round'; g.lineJoin = 'round';
+973770	      var sp = flashSprite(), minA = null;
+973771	      for (var i = 0; i < st.cand.length; i++) {
+973772	        var B = st.cand[i], ph = (now + B.off) % FLASH_PERIOD; if (ph > FLASH_MS) continue;
+973773	        var I = ph < 60 ? 1 : ph < 110 ? 0.35 : ph < 150 ? 0.9 : 1 - (ph - 150) / (FLASH_MS - 150);
+973774	        var path = new Path2D(), pen = false, last = null;
+973775	        for (var k = 0; k < B.pts.length; k++) { var q = B.pts[k], p = v.project(q[0], q[1], q[2]); if (!p) { pen = false; continue; } if (pen) path.lineTo(p.x, p.y); else path.moveTo(p.x, p.y); pen = true; last = p; }
+973776	        if (!last) continue;
+973777	        g.strokeStyle = 'rgba(190,205,255,' + (0.28 * I).toFixed(3) + ')'; g.lineWidth = 7; g.stroke(path);
+973778	        g.strokeStyle = 'rgba(255,255,255,' + I.toFixed(3) + ')'; g.lineWidth = 1.6; g.stroke(path);
+973779	        g.globalAlpha = I; g.drawImage(sp, last.x - 10, last.y - 10, 20, 20); g.globalAlpha = 1;   // the stroke's end: in the air
+973780	        var a = B.pts[B.pts.length - 1][2] - B.ground; minA = minA == null ? a : Math.min(minA, a);
+973781	        st.drawnBolts++; st.bolts++;
+973782	      if (minA != null) st.minBoltAgl = minA;
+973784	  // ---- captions (honesty lines) in the shared status slot, only while dark is on
+973785	  function caption() {
+973786	    var html = '';
+973787	    if (st.dark) {
+973788	      var bits = [];
+973789	      if (!st.userOn) bits.push('Effects off');
+973791	        bits.push(REDUCED ? TEXT.OFF_REDUCED + '. ' + 'Glow is decorative.' : TEXT.FLOW + ' (' + TEXT.FLOW_DIR + ').');
+973792	        if (st.pulse) bits.push('<b>' + TEXT.PULSE + '</b>.');
+973793	        if (st.cand.length && !REDUCED) bits.push('Lightning: ' + TEXT.FLASH + ' · ' + TEXT.SCREEN + '.');
+973794	      html = '<span class="p-darkfx-cap" data-p-darkfx-cap="1">' + bits.join(' ') + '</span>';
+973795	    if (html === st.caption) return;
+973796	    st.caption = html;
+973797	    if (P.hud) P.hud('status:darkfx', html);
+973798	  // ---- on / off
+973799	  var LAYERS = [skyLayer, lineLayer, nodeLayer, flashLayer];
+973801	    var on = active();
+973802	    LAYERS.forEach(function (l) { if (P.setLayerVisible) P.setLayerVisible(l.id, on); else l.visible = on; });
+973803	    if (!on) { st.pulse = null; st.cand = []; }
+973804	    caption(); status(true);
+973805	  function setDark(on) { on = !!on; if (on === st.dark) return; st.dark = on; if (on && !st.focus) query(); apply(); }
+973806	  function setUser(on) { st.userOn = !!on; try { localStorage.setItem('p-darkfx-on', on ? '1' : '0'); } catch (e) { /* ignore */ } apply(); }
+973807	  function query() { try { P.emit('dark:query', { reply: function (f, s) { if (f) setFocus(f); if (s && 'glowByDark' in s) st.glowByDark = !!s.glowByDark; if (s && s.on && !st.dark) setDark(true); } }); } catch (e) { /* no dark module */ } }
+973808	  var lastStatus = 0;
+973809	  function status(force) {
+973810	    var s = { on: st.userOn, active: active(), reduced: REDUCED, ms: Math.round(st.ms * 1000) / 1000, budgetMs: BUDGET_MS, quality: st.quality,
+973811	              lines: st.focus ? st.focus.lines.length : 0, subs: st.focus ? st.focus.subs.length : 0, pulse: !!st.pulse,
+973812	              bolts: st.cand.length, flashSource: st.flashSrc, animating: active() && !REDUCED };
+973813	    var n = Date.now(); if (force || n - lastStatus > 1000) { lastStatus = n; try { P.emit('darkfx:status', s); } catch (e) { /* ignore */ } }
+973816	  P.on('dark:state', function (d) { if (!d) return; if ('glowByDark' in d) st.glowByDark = !!d.glowByDark; if ('on' in d) setDark(!!d.on); });
+973817	  P.on('dark:focus', function (d) { setFocus(d); });
+973818	  P.on('ukpn:select', function (d) { if (d) startPulse({ lat: d.lat, lon: d.lon, name: d.id }); });
+973819	  P.on('pick', function (d) { var it = d && d.item; if (it && /^(grid-sub-|dark-sub)/.test(String(it.id || ''))) startPulse({ lat: it.lat, lon: it.lon, name: it.title }); });
+973820	  P.on('lightning:flashes', function (d) {
+973821	    st.flashSrc = 'event';
+973822	    st.flashes = d.on === false || !Array.isArray(d.lat) ? null : { lat: d.lat, lon: d.lon, t: d.t || [], id: d.id || [], n: Math.min(d.lat.length, (d.lon || []).length) };
+973823	    st.candT = 0;
+973824	  P.on('darkfx:set', function (d) { if (d && 'on' in d) setUser(!!d.on); });
+973825	  P.onFrame(function () { if (active()) status(false); });
+973826	  P.module('darkfx', { version: '1', owner: 'DARK GRID 2 (NOCTILUCENT-27)' });
+973827	  P.darkfx = {
+973828	    TEXT: TEXT, status: status, set: setUser,
+973829	    _test: { focus: setFocus, dark: setDark, pulse: startPulse, adjacency: adjacency, bolt: bolt, state: st, nodeR: nodeR,
+973830	             layers: function () { return LAYERS.map(function (l) { return { id: l.id, segs: l._segs, verts: l._verts, n: l._n }; }); } }
+973831	  function start() { var on = false; try { on = !!(P.dark && P.dark.on && P.dark.on()); } catch (e) { /* no dark module */ } if (on) setDark(true); else query(); apply(); }
+973833	/* Pilot LiDAR reader (optional module; TRIGPOINT-62, LiDAR proof of concept for OS square TR06).
+973834	   Streams Environment Agency 1 m DTM heights, built by .github/workflows/lidar-tr06.yml as Terrarium tiles on the
+973835	   same Web-Mercator z/x/y grid as the satellite imagery, and blends them into Pilot's ground height.
+973836	   - Reads lidar/index.json (squares, zooms, every tile's measured bytes). Asks only for tiles the index lists.
+973837	   - Keeps a 3x3 ring of blocks round the camera, plus the next 2 blocks along the heading, fetched first.
+973838	   - Picks z16 (~1.5 m), z15, z14 or none (core AWS z12) by height above ground, speed and bandwidth
+973839	     (navigator.connection: 2g/slow-2g = none, saveData = z14 max, downlink caps the speed; else measured download
+973840	     speed, else 0.5 Mbps assumed).
+973841	   - Bilinear sampling across tile edges, finest loaded zoom first; feathers into AWS over the square's edge band
+973842	     and wherever LiDAR has no data (alpha 0). LRU cache of 120 decoded blocks (~31 MB) + Cache Storage if allowed.
+973843	   - Credits: "Contains Environment Agency information (c) Environment Agency and/or database right, OGL v3".
+973844	   Activation: needs the core hook PILOT.groundSource(fn) so the drape uses the heights (requested from W01 through
+973845	   CAPSTAN-41). Without the hook it stays idle and fetches nothing unless ?lidar=1. ?lidar=0 turns it off;
+973846	   ?lidar=<url of index.json> points it elsewhere. ?offline=1: never fetches. Plain script, no libraries. */
+973847	  var P = window.PILOT, W = window, D = document;
+973848	  P.module('lidar', { version: '1', owner: 'TRIGPOINT-62' });
+973849	  var CREDIT = 'Contains Environment Agency information © Environment Agency and/or database right, OGL v3';
+973850	  var MAX_TILES = 120, CONCURRENCY = 2, DEFAULT_BPS = 62500, DEFAULT_TILE_BYTES = 100000, MAX_AGL = 3000;
+973851	  var ZOOMS = [16, 15, 14], EARTH_C = 40075016.686, CACHE_NAME = 'pilot-lidar-v1';
+973852	  var q = location.search, mFlag = /[?&]lidar=([^&#]*)/.exec(q), flag = mFlag ? decodeURIComponent(mFlag[1]) : '';
+973853	  var OFF = flag === '0' || P.offline, FORCE = flag === '1' || /^(https?:|\.|\/)/.test(flag);
+973854	  var INDEX_URL = /^(https?:|\.|\/)/.test(flag) ? flag : new URL('../../lidar/index.json', location.href).href;
+973855	  // ---------- pure helpers (exported on PILOT.lidar for tests) ----------
+973859	  function tileMetres(lat, z) { return EARTH_C * Math.cos(lat * Math.PI / 180) / Math.pow(2, z); }
+973861	  // Terrarium RGBA (Uint8ClampedArray, 256x256x4) -> Float32Array heights, NaN where alpha is 0.
+973862	  function decode(px) {
+973863	    var n = px.length >> 2, h = new Float32Array(n);
+973865	      var j = i << 2;
+973866	      h[i] = px[j + 3] === 0 ? NaN : px[j] * 256 + px[j + 1] + px[j + 2] / 256 - 32768;
+973867	  // Which zoom to stream: 16, 15, 14, or 0 (none: core AWS terrain only).
+973868	  // o = {agl, speed, lat, bps, queue, zooms:[..], avgBytes:{z: bytes}, conn:{effectiveType, saveData}}
+973869	  // Keep-up rule (VERDICT section 3): each block crossed needs one new row of 3 blocks, so bytes per metre of travel
+973870	  // = 3 x mean block bytes / block width; half the link is kept for latency, so need = 2 x speed x bytes per metre.
+973871	  function pickZoom(o) {
+973872	    if (!o || !(o.agl < MAX_AGL)) return 0;
+973873	    var c = o.conn || {}, et = c.effectiveType;
+973874	    if (et === 'slow-2g' || et === '2g') return 0;
+973875	    var top = o.agl < 300 ? 16 : o.agl < 800 ? 15 : o.agl < 2000 ? 14 : 0;
+973876	    if (c.saveData) top = Math.min(top, 14);
+973877	    if (o.queue > 6 && o.speed > 5 && top > 14) top--;   // moving and falling behind: step down (hovering may wait)
+973878	    var bps = o.bps > 0 ? o.bps : DEFAULT_BPS, zs = o.zooms || ZOOMS;
+973879	    for (var z = top; z >= 14; z--) {
+973880	      if (zs.indexOf(z) < 0) continue;
+973881	      var bytes = (o.avgBytes && o.avgBytes[z]) || DEFAULT_TILE_BYTES;
+973882	      var need = 2 * Math.max(0, o.speed || 0) * 3 * bytes / tileMetres(o.lat || 52, z);
+973883	      if (need <= bps) return z;
+973885	  // Keys "z/x/y" to hold at zoom z: centre, then the 2 blocks ahead along hdg, then the rest of the 3x3 ring
+973886	  // (front first). has(key) filters to tiles the index lists.
+973887	  function ringFor(lat, lon, hdg, z, has) {
+973888	    var t = tileXY(lat, lon, z), cx = Math.floor(t[0]), cy = Math.floor(t[1]);
+973889	    var a = hdg * Math.PI / 180, dx = Math.sin(a), dy = -Math.cos(a), out = [], seen = {};
+973890	    function add(x, y) { var k = z + '/' + x + '/' + y; if (!seen[k] && (!has || has(k))) { seen[k] = 1; out.push(k); } }
+973891	    add(cx, cy);
+973892	    for (var s = 1; s <= 2; s++) add(Math.floor(t[0] + dx * s), Math.floor(t[1] + dy * s));
+973893	    var ring = [];
+973894	    for (var j = -1; j <= 1; j++) for (var i = -1; i <= 1; i++) if (i || j) ring.push([i, j, -(i * dx + j * dy)]);
+973895	    ring.sort(function (p, r) { return p[2] - r[2]; });
+973896	    ring.forEach(function (p) { add(cx + p[0], cy + p[1]); });
+973899	  var index = null, squares = [], cache = new Map(), queue = [], active = 0, started = false, enabled = false;
+973900	  var bwSamples = 0, bwEwma = 0, lastZ = 0, want = [], usedZ = 0, stats = { fetched: 0, bytes: 0, errors: 0, cacheHits: 0 };
+973901	  var cv = null, cg = null, swCache = null, putCount = 0;
+973902	  function sqFor(lat, lon) {
+973903	    for (var i = 0; i < squares.length; i++) {
+973904	      var b = squares[i].bbox; if (lon >= b[0] && lon <= b[2] && lat >= b[1] && lat <= b[3]) return squares[i];
+973905	  function sqHas(k) { for (var i = 0; i < squares.length; i++) if (squares[i].tiles[k] != null) return squares[i]; return null; }
+973906	  function urlFor(sq, k) {
+973907	    var p = k.split('/');
+973908	    return new URL(sq.tiles_url.replace('{z}', p[0]).replace('{x}', p[1]).replace('{y}', p[2]), INDEX_URL).href;
+973909	  function bps() {
+973910	    var c = navigator.connection, link = c && c.downlink > 0 ? c.downlink * 125000 : 0;
+973911	    if (bwSamples >= 2) return link ? Math.min(link, bwEwma) : bwEwma;
+973912	    return link || DEFAULT_BPS;
+973913	  // global pixel (gx, gy) at zoom z: number, NaN (no data) or undefined (tile not loaded)
+973914	  function px(z, gx, gy) {
+973915	    var c = cache.get(z + '/' + Math.floor(gx / 256) + '/' + Math.floor(gy / 256));
+973916	    if (!c || !c.h) return undefined;
+973917	    return c.h[(((gy % 256) + 256) % 256) * 256 + (((gx % 256) + 256) % 256)];
+973918	  function sampleZ(lat, lon, z) {
+973919	    var t = tileXY(lat, lon, z), fx = t[0] * 256 - 0.5, fy = t[1] * 256 - 0.5, x0 = Math.floor(fx), y0 = Math.floor(fy);
+973920	    var c = cache.get(z + '/' + Math.floor(t[0]) + '/' + Math.floor(t[1]));
+973921	    if (!c || !c.h) return undefined;                 // containing block not loaded: try a coarser zoom
+973922	    c.t = Date.now();
+973923	    var ax = fx - x0, ay = fy - y0, s = 0, w = 0;
+973924	    var vs = [px(z, x0, y0), px(z, x0 + 1, y0), px(z, x0, y0 + 1), px(z, x0 + 1, y0 + 1)];
+973925	    var ws = [(1 - ax) * (1 - ay), ax * (1 - ay), (1 - ax) * ay, ax * ay];
+973926	    for (var i = 0; i < 4; i++) if (vs[i] === vs[i] && vs[i] !== undefined) { s += vs[i] * ws[i]; w += ws[i]; }
+973927	    return w > 1e-6 ? { h: s / w, cover: w } : NaN;
+973928	  // {h, w, z}: LiDAR height, blend weight (0..1) toward LiDAR, zoom used; or null where there is no LiDAR here.
+973929	  function height(lat, lon) {
+973930	    var sq = sqFor(lat, lon); if (!sq) return null;
+973931	    for (var i = 0; i < ZOOMS.length; i++) {
+973932	      var r = sampleZ(lat, lon, ZOOMS[i]);
+973933	      if (r === undefined) continue;
+973934	      if (r !== r) return null;                       // no data at the finest loaded zoom (sea, void)
+973935	      var b = sq.bbox, f = sq.featherDeg;
+973936	      var edge = Math.min((lon - b[0]) / f[0], (b[2] - lon) / f[0], (lat - b[1]) / f[1], (b[3] - lat) / f[1]);
+973937	      return { h: r.h, w: clamp(edge, 0, 1) * clamp(r.cover, 0, 1), z: ZOOMS[i] };
+973938	  function blend(lat, lon, base) {
+973939	    var r = height(lat, lon); if (!r) return null;
+973940	    base = +base || 0; return base + r.w * (r.h - base);
+973941	  // ---------- loading ----------
+973942	  function decodeBlob(blob) {
+973943	    if (!cv) { cv = D.createElement('canvas'); cv.width = cv.height = 256; cg = cv.getContext('2d', { willReadFrequently: true }); }
+973944	    function fromImg(img) {
+973945	      cg.clearRect(0, 0, 256, 256); cg.drawImage(img, 0, 0, 256, 256);
+973946	      if (img.close) img.close();
+973947	      return decode(cg.getImageData(0, 0, 256, 256).data);
+973948	    if (W.createImageBitmap) {
+973949	      return createImageBitmap(blob, { premultiplyAlpha: 'none', colorSpaceConversion: 'none' }).then(fromImg);
+973951	      var u = URL.createObjectURL(blob), im = new Image();
+973952	      im.onload = function () { URL.revokeObjectURL(u); try { res(fromImg(im)); } catch (e) { rej(e); } };
+973953	      im.onerror = function () { URL.revokeObjectURL(u); rej(new Error('decode')); };
+973954	      im.src = u;
+973955	  function getBlob(url) {
+973957	    function net() {
+973958	      return fetch(url, { mode: 'cors', credentials: 'omit' }).then(function (r) {
+973960	        var copy = swCache ? r.clone() : null;
+973961	        return r.blob().then(function (b) {
+973962	          var dt = (performance.now() - t0) / 1000;
+973963	          if (dt > 0.02 && b.size > 4000) { var s = b.size / dt; bwEwma = bwSamples ? bwEwma * 0.7 + s * 0.3 : s; bwSamples++; }
+973964	          stats.fetched++; stats.bytes += b.size;
+973965	          if (copy) swCache.put(url, copy).then(trimCache).catch(function () {});
+973967	    if (!swCache) return net();
+973968	    return swCache.match(url).then(function (hit) {
+973969	      if (hit) { stats.cacheHits++; return hit.blob(); }
+973970	      return net();
+973971	    }, net);
+973972	  function trimCache() {
+973973	    if (++putCount % 50 || !swCache) return;
+973974	    swCache.keys().then(function (ks) { for (var i = 0; i < ks.length - 600; i++) swCache.delete(ks[i]); }).catch(function () {});
+973976	    while (active < CONCURRENCY && queue.length) {
+973977	      var k = queue.shift(), sq = sqHas(k);
+973978	      if (!sq || cache.has(k)) continue;
+973979	      var ent = { h: null, t: Date.now(), loading: true }; cache.set(k, ent); active++;
+973980	      (function (k, ent) {
+973981	        getBlob(urlFor(sq, k)).then(decodeBlob).then(function (h) {
+973982	          ent.h = h; ent.loading = false; ent.t = Date.now(); P.emit('lidar:tile', { key: k });
+973983	        }).catch(function () { cache.delete(k); stats.errors++; })
+973984	          .then(function () { active--; prune(); pump(); });
+973985	      })(k, ent);
+973986	  function prune() {
+973987	    var keep = {}; want.forEach(function (k) { keep[k] = 1; });
+973988	    var ok = []; cache.forEach(function (v, k) { if (v.h && !keep[k]) ok.push([k, v.t]); });
+973989	    var n = 0; cache.forEach(function (v) { if (v.h) n++; });
+973990	    if (n <= MAX_TILES) return;
+973991	    ok.sort(function (a, b) { return a[1] - b[1]; });
+973992	    for (var i = 0; i < ok.length && n > MAX_TILES; i++, n--) cache.delete(ok[i][0]);
+973994	    if (!enabled || !index) return;
+973995	    var c = P.camLL(); if (!c || !isFinite(c.lat)) return;
+973996	    var sq = null;
+973997	    for (var i = 0; i < squares.length && !sq; i++) {
+973998	      var b = squares[i].bbox, m = 0.03;          // ~2-3 km margin: start loading before entering the square
+973999	      if (c.lon >= b[0] - m && c.lon <= b[2] + m && c.lat >= b[1] - m && c.lat <= b[3] + m) sq = squares[i];
+974000	    if (!sq) { want = []; queue = []; usedZ = 0; setCredit(false); return; }
+974001	    var z = pickZoom({ agl: c.agl, speed: c.speed, lat: c.lat, bps: bps(), queue: queue.length + active,
+974002	                       zooms: sq.zooms, avgBytes: sq.avgBytes, conn: navigator.connection });
+974003	    lastZ = z;
+974004	    want = z ? ringFor(c.lat, c.lon, c.hdg || 0, z, function (k) { return sq.tiles[k] != null; }) : [];
+974005	    // z15/z14 parent of the centre too, so a coarser height is ready while z16 arrives
+974006	    if (z === 16) want = want.concat(ringFor(c.lat, c.lon, c.hdg || 0, 15, function (k) { return sq.tiles[k] != null; }).slice(0, 1));
+974007	    queue = want.filter(function (k) { return !cache.has(k); });
+974009	    var r = height(c.lat, c.lon); usedZ = r ? r.z : 0;
+974010	    setCredit(!!r || cache.size > 0);
+974011	  var creditOn = false;
+974012	  function setCredit(on) { if (on !== creditOn) { creditOn = on; P.credit('lidar', on ? CREDIT : null); } }
+974014	    return fetch(INDEX_URL, { mode: 'cors', credentials: 'omit' }).then(function (r) {
+974015	      if (!r.ok) throw new Error('HTTP ' + r.status); return r.json();
+974017	      index = j;
+974018	      squares = (j.squares || []).filter(function (s) { return s && s.bbox && s.tiles && s.tiles_url; }).map(function (s) {
+974019	        var avg = {}; Object.keys(s.stats || {}).forEach(function (z) { if (s.stats[z].bytes_mean) avg[z] = s.stats[z].bytes_mean; });
+974020	        var latc = (s.bbox[1] + s.bbox[3]) / 2, fm = 1.5 * tileMetres(latc, 16);   // feather band: 1.5 z16 blocks
+974021	        return { id: s.id, bbox: s.bbox, zooms: s.zooms || ZOOMS, tiles: s.tiles, tiles_url: s.tiles_url, avgBytes: avg,
+974022	                 attribution: s.attribution || CREDIT,
+974023	                 featherDeg: [fm / (111320 * Math.cos(latc * Math.PI / 180)), fm / 110574] };
+974024	      P.emit('lidar:index', { squares: squares.map(function (s) { return s.id; }) });
+974026	    if (started || OFF) return started;
+974027	    started = true; enabled = true;
+974028	    try { if (W.caches && W.isSecureContext) W.caches.open(CACHE_NAME).then(function (c) { swCache = c; }, function () {}); } catch (e) {}
+974029	    loadIndex().then(function () {
+974030	      if (typeof P.groundSource === 'function') P.groundSource(function (lat, lon, base) { return blend(lat, lon, base); });
+974031	      P.onFrame(function () { var t = Date.now(); if (t - (start.t || 0) > 250) { start.t = t; update(); } });
+974032	      update();
+974033	    }).catch(function () { enabled = false; index = null; });   // no index (not built yet): stay quiet, AWS as before
+974034	  P.lidar = {
+974035	    CREDIT: CREDIT, tileXY: tileXY, tileMetres: tileMetres, decode: decode, pickZoom: pickZoom, ringFor: ringFor,
+974036	    height: height, blend: blend, start: start,
+974037	    ground: function (lat, lon) {   // with the core hook PILOT.ground already includes LiDAR
+974038	      var b = P.ground(lat, lon); if (typeof P.groundSource === 'function') return b;
+974039	      var v = blend(lat, lon, b); return v == null ? b : v;
+974041	    status: function () {
+974042	      var loaded = 0; cache.forEach(function (v) { if (v.h) loaded++; });
+974043	      return { enabled: enabled, hooked: typeof P.groundSource === 'function', index: INDEX_URL,
+974044	               squares: squares.map(function (s) { return s.id; }), zoom: lastZ, used: usedZ, want: want.slice(),
+974045	               loaded: loaded, queued: queue.length, active: active, bps: Math.round(bps()), bwSamples: bwSamples,
+974046	               fetched: stats.fetched, bytes: stats.bytes, errors: stats.errors, cacheHits: stats.cacheHits, credit: creditOn };
+974047	    _cache: cache
+974048	  if (!OFF && (FORCE || typeof P.groundSource === 'function')) P.ready(start);
+974049	/* pilot-lightning.js - W08 (FLASHOVER-31); integrated and maintained by W10 (CAPSTAN-41).
+974050	   Lightning context: optical flashes and the nearest substations, geographical context only (not a risk assessment,
+974051	   not a surge study). Released as an ARCHIVE (owner, 2026-12-06): the collector last ran 2026-11-01; not live.
+974055	   - tap a flash: the Ventus Grid Engine lightning context GridAtlas's lab uses (ventus-grid-engine@69b4e88
+974056	     createLightningContextEngine, vendored verbatim in pilot-estate.js): six nearest substations at the chosen minimum
+974057	     voltage, no distance cut-off; REPD solar within 20 km. Engine geodesy and deep links come from PILOT.estate.
+974058	   Optical flashes are not confirmed ground strikes. Distances are straight-line, not recorded fault data, and never a
+974059	   current path or surge-protection study. */
+974063	/* Engine geodesy, voltages and the MAP deep-link contract come from PILOT.estate (pilot-estate.js: ventus-grid-engine
+974064	   engine/v9-geodesy.js and deeplink/contract.js vendored verbatim, sha256-pinned, the same code as before), so nothing
+974065	   here duplicates the estate. The earlier 5-within-40-km substation rule (gridatlas sld-without-layout) is retired:
+974066	   substations now come from the engine's lightning context, as the GridAtlas lab. */
+974067	const { EARTH_RADIUS_KM, distanceKm, representativePoint, voltagesKv, initialBearingDeg } = P.estate.engine;
+974068	const { IDENTITY_PARAM, PARAMS, CANONICAL_RECEIVER, RETIRED_RECEIVERS, isRetiredReceiver, buildDeepLink } = P.estate.deeplink;
+974237	const STRAIGHT_LINE_CAVEAT = P.geo.STRAIGHT_LINE_CAVEAT;   // grid-distance-maths, via PILOT.estate
+974240	  var EC = 'https://code.globalgrid2050.com/explore-code/s/';
+974384	      r.text = (r.stale ? 'Archive data — last collector run ' + ymd(pub) + '; not live. Feed published ' : 'Feed published ') + T(pub) + ' (' + (r.days >= 1 ? r.days + ' day' + (r.days === 1 ? '' : 's') : Math.round(age / 3600e3) + ' h') + ' ago)';
+974385	    } else r.text = 'Archive data — feed publication time unknown; not live';
+974660	      S.fresh.text = S.fresh.text + ' · ' + FEED_CONTRACT.describeOpticalFeedEvidence(r.evidence);
+974713	      // Owner decision 2026-12-06 01:34: lightning is released as an ARCHIVE, not live; age is a label, not an error.
+974714	      h += '<p class="p-lightning-fresh p-lightning-archive">' + (ageD >= 1 ? 'Archive data — last collector run ' + esc(ymd(gen)) + '; not live.' : 'Archive generated ' + esc(T(gen)) + '.') + ' Later days are not searched (unknown, not zero).</p>';
+974721	    if (S.ctx === 'feed' && S.fresh) h += '<p class="p-lightning-fresh p-lightning-archive">' + esc(S.fresh.text) + '</p>';
+974767	    engine: { distanceKm: distanceKm, initialBearingDeg: initialBearingDeg, representativePoint: representativePoint, voltagesKv: voltagesKv, buildDeepLink: buildDeepLink, buildAtlasV9DeepLink: buildAtlasV9DeepLink, STRAIGHT_LINE_CAVEAT: STRAIGHT_LINE_CAVEAT, solarProject: solarProject, mm: mm, LM: LM },
+974769	/* Pilot module "subfind" (AZIMUTH-47, SUBFINDER): find substations by postcode, town, place or substation name.
+974770	   Licence: Apache-2.0 (Ventus Ltd). Built only against window.PILOT (/tmp/vk/pilot200/CONTRACT.md v1).
+974771	   Nothing here is a new engine. It joins what Pilot already has:
+974772	   - Place search: PILOT.goto.classify / PILOT.goto.search (pilot-goto.js: postcodes.io, then Nominatim / OpenStreetMap,
+974773	     typed lat/lon and OS grid references). Not duplicated here.
+974774	   - Substations 33 kV and above: GridAtlas atlas-v9 grid_substations.geojson (OpenStreetMap ODbL), the file pilot-grid.js
+974775	     loads, read through the same memoised PILOT.data.fetchJSON URL (no second download) in file order, so ties keep the
+974776	     engine's order. Nothing is bundled (photon rule).
+974777	   - UKPN secondary substations: the 'ukpn:query' event (pilot-ukpn.js). Routes: the 'nav:route' event (pilot-nav.js,
+974778	     straight air legs). Flight: PILOT.flyTo (core FAST arc for long hops; instant under reduced motion).
+974779	   - All maths from PILOT.estate (pilot-estate.js, vendored verbatim): geo.distM / geo.bearing (R_ATLAS 6378.137 km),
+974780	     voltagesKv (Ventus Grid Engine), nearest.normalise (the GridAtlas substation-name key), STRAIGHT_LINE_CAVEAT.
+974781	   - "Open in GridAtlas": the Pipeline News MAP link format, buildAtlasV9DeepLink
+974782	     (pipelinenews@ce0a1a16f0e1 .../202609040044-atlas-pointer-deep-link.mjs: receiver https://ventusltd.github.io/gridatlas/atlas/,
+974783	     parameter order repd_ref, project, technology, capacity_mw, latitude, longitude, zoom=12). A substation has no
+974784	     repd_ref, technology or capacity, so those are left out (never invented); GridAtlas measures a link with usable
+974785	     coordinates first (gridatlas atlas/modules/202611222130-sld-without-layout.js deepLinkPlan: MEASURE_LINK_FIRST).
+974786	   Unknown is shown as unknown, never as zero. Every result carries the straight-line screening caveat. */
+974788	  P.module('subfind', { version: '1', owner: 'AZIMUTH-47' });
+974789	  var KV = [400, 275, 132, 66, 33];
+974790	  var KV_COL = { 400: '#4080ff', 275: '#ff4d4d', 132: '#33e666', 66: '#ffab2e', 33: '#d9d9d9', u: '#8a93a3', ukpn: '#35e6bb' };
+974791	  var RADII = [5, 10, 25];
+974792	  var LIMIT = 20, NAMED_MAX = 8, UKPN_N = 200, UKPN_DEFAULT_KM = 10, RKEY = 'p-subfind-recent';
+974793	  var RECEIVER = 'https://ventusltd.github.io/gridatlas/atlas/';
+974794	  var REL = 'atlas/releases/202608300453-atlas-v9/data/', SUBS_FILE = 'grid_substations.geojson';
+974796	  var LEAD = 'Screening only: straight-line distance, not a road or cable route, not a connection offer, not capacity.';
+974797	  // ---------------------------------------------------------------- maths (PILOT.estate; core fallbacks only if it is absent)
+974798	  function geo() { return P.estate && P.estate.geo; }
+974799	  function distM(a, b, c, d) { var g = geo(); return g ? g.distM(a, b, c, d) : P.dist(a, b, c, d); }
+974800	  function bearing(a, b, c, d) { var g = geo(); return g ? g.bearing(a, b, c, d) : P.bearing(a, b, c, d); }
+974801	  function kvList(raw) {
+974802	    if (P.estate && P.estate.voltagesKv) return P.estate.voltagesKv({ voltage: raw });
+974803	    return [];   // without the engine's parser the voltage is unknown, not guessed
+974804	  function norm(s) {
+974805	    if (P.estate && P.estate.nearest) return P.estate.nearest.normalise(s);
+974806	    return String(s || '').toUpperCase().replace(/[^A-Z0-9 ]/g, ' ').split(/\s+/).filter(Boolean).join(' ');
+974807	  function caveat() {
+974808	    var g = geo();
+974809	    return LEAD + ' ' + (g ? g.caveatText(['distance', 'substation', 'coverage']) + ' ' + (g.EARTH_NOTE || '') : 'Absence from a mapped layer is not absence on the ground.');
+974810	  // voltage level a value belongs to, for the chips (the grid layer's own class breaks, applied to each voltage in kV)
+974811	  function level(kv) { return kv >= 350 ? 400 : kv >= 200 ? 275 : kv >= 100 ? 132 : kv >= 50 ? 66 : kv >= 20 ? 33 : 0; }
+974812	  function topLevel(kvs) { return kvs.length ? level(kvs[0]) || 'u' : 'u'; }
+974813	  function kvText(kvs) {
+974814	    if (!kvs || !kvs.length) return 'voltage unknown';
+974815	    return kvs.map(function (k) { return k >= 1 ? String(+k.toFixed(1)) : String(+k.toFixed(3)); }).join(' / ') + ' kV';
+974816	  var PTS = ['N', 'NNE', 'NE', 'ENE', 'E', 'ESE', 'SE', 'SSE', 'S', 'SSW', 'SW', 'WSW', 'W', 'WNW', 'NW', 'NNW'];
+974817	  function compass(b) { return PTS[Math.round(((b % 360) + 360) % 360 / 22.5) % 16]; }
+974818	  function fmtD(m) { return m < 1000 ? Math.round(m) + ' m' : m < 10000 ? (m / 1000).toFixed(2) + ' km' : (m / 1000).toFixed(1) + ' km'; }
+974819	  function okLL(la, lo) { return isFinite(la) && isFinite(lo) && Math.abs(la) <= 90 && Math.abs(lo) <= 180 && !(Math.abs(la) < 1e-9 && Math.abs(lo) < 1e-9); }
+974820	  function byDist(a, b) { return a.m - b.m || a.ix - b.ix; }   // ties: engine order (file order), never by name
+974821	  // ---------------------------------------------------------------- GridAtlas link (Pipeline News MAP format, see header)
+974822	  function atlasLink(r) {
+974823	    if (!okLL(r.lat, r.lon)) return '';
+974824	    var u = new URL(RECEIVER);
+974825	    var name = String(r.name || '').replace(/\s+/g, ' ').trim();
+974826	    if (name && !/[\u0000-\u001f\u007f]/.test(name)) u.searchParams.set('project', name);
+974827	    u.searchParams.set('latitude', String(r.lat));
+974828	    u.searchParams.set('longitude', String(r.lon));
+974829	    u.searchParams.set('zoom', '12');
+974830	    return u.href;
+974833	  function gaBase() {   // ?ga= override for local tests: same origin or localhost only (as pilot-grid.js)
+974835	    if (m) { try { var u = new URL(decodeURIComponent(m[1]), location.href);
+974836	      if (/^https?:$/.test(u.protocol) && (u.origin === location.origin || /^(localhost|127\.0\.0\.1)$/.test(u.hostname))) return u.href.replace(/\/?$/, '/'); } catch (e) {} }
+974838	  // Scope as the GridAtlas engine (and PILOTNAV M2 substation-finder.mjs MIN_KV): 33 kV and above. A site whose recorded
+974839	  // voltages are all below 32.5 kV is outside that scope and left out; a site with NO recorded voltage stays, as unknown.
+974840	  var MIN_KV = 33;
+974841	  function sub(name, operator, raw, lat, lon) {
+974842	    var all = kvList(raw), kvs = all.filter(function (v) { return v >= MIN_KV - 0.5; }), nm = String(name || '').trim();
+974843	    if (all.length && !kvs.length) return null;
+974844	    return { kind: 'grid', name: nm || 'Substation (unnamed in OpenStreetMap)', named: !!nm && !/unnamed/i.test(nm), key: norm(nm), operator: String(operator || '').trim(),
+974845	      raw: raw || '', kvs: kvs, lv: topLevel(kvs), lat: +lat, lon: +lon, id: 'osm-sub:' + (+lat).toFixed(5) + ',' + (+lon).toFixed(5) };
+974846	  // Read the published file in FILE ORDER, so equal distances keep the order the GridAtlas engine gives them (its nearest
+974847	  // search scans the located list in file order and sorts stably by km; PILOTNAV M2 keeps that order too). The URL and
+974848	  // PILOT.data.fetchJSON memo are the ones pilot-grid.js uses, so with the grid layer loaded this is no second download.
+974849	  var gridP = null;
+974850	  function gridAll() {
+974851	    if (gridP) return gridP;
+974853	    gridP = P.data.fetchJSON(gaBase() + SUBS_FILE, { cache: true, timeout: 30000 }).then(function (gj) {
+974854	      if (P.credit && !hasModule('grid')) P.credit('subfind', SUBS_CREDIT);   // the grid layer already credits this file
+974855	      var out = [];
+974856	      ((gj && gj.features) || []).forEach(function (f, i) {
+974857	        if (!f || !f.geometry || f.geometry.type !== 'Point') return;
+974858	        var pr = f.properties || {}, c = f.geometry.coordinates, s = sub(pr.name, pr.operator, pr.voltage, c[1], c[0]);
+974859	        if (s && okLL(s.lat, s.lon)) { s.ix = i; out.push(s); }
+974860	      if (!out.length) throw new Error('no substations in the published file');
+974862	    gridP.catch(function () { gridP = null; });   // a failure can be retried
+974863	    return gridP;
+974864	  function ukpnNear(lat, lon, rKm) {
+974866	      if (!hasModule('ukpn')) return resolve({ state: 'missing', list: [] });
+974867	      var done = false, t = setTimeout(function () { fin({ state: 'error', list: [], error: 'no answer' }); }, 40000);
+974868	      function fin(v) { if (!done) { done = true; clearTimeout(t); resolve(v); } }
+974870	        P.emit('ukpn:query', { lat: lat, lon: lon, n: UKPN_N, radiusM: rKm * 1000, maxM: rKm * 1000, reply: function (list, meta) {
+974871	          if (!Array.isArray(list) || (meta && meta.state === 'error')) return fin({ state: 'error', list: [], error: (meta && meta.error) || 'failed' });
+974872	          fin({ state: 'ok', capped: !!(meta && meta.capped), list: list.filter(function (s) { return s && okLL(+s.lat, +s.lon); }).map(function (s, k) {
+974873	            var kv = s.voltage ? String(s.voltage) : '';
+974874	            return { kind: 'ukpn', name: 'UKPN secondary ' + s.id, named: true, operator: 'UK Power Networks' + (s.dno ? ' (' + s.dno + ')' : ''),
+974875	              raw: kv, kvs: [], kvLabel: kv || 'voltage unknown', lv: 'ukpn', lat: +s.lat, lon: +s.lon, id: 'ukpn:' + s.id, ix: 1e9 + k };
+974876	          }) });
+974878	      } catch (e) { fin({ state: 'error', list: [], error: String(e && e.message || e) }); }
+974879	  // ---------------------------------------------------------------- state
+974880	  var S = { q: '', serial: 0, busy: false, origin: null, alts: [], named: null, namedErr: '', grid: null, gridErr: '', ukpn: null,
+974881	            kv: {}, ukpnOn: false, rKm: 0, msg: '', msgKind: '', rows: [], hidden: 0 };
+974882	  function recent() { try { var a = JSON.parse(localStorage.getItem(RKEY) || '[]'); return Array.isArray(a) ? a.filter(function (r) { return r && typeof r.q === 'string'; }).slice(0, 8) : []; } catch (e) { return []; } }
+974884	    try { var a = recent().filter(function (x) { return x.q.toLowerCase() !== r.q.toLowerCase(); }); a.unshift(r); localStorage.setItem(RKEY, JSON.stringify(a.slice(0, 8))); } catch (e) { /* private mode */ }
+974885	  function measure(list, o) { return list.map(function (s) { var r = Object.assign({}, s); r.m = distM(o.lat, o.lon, s.lat, s.lon); r.brg = bearing(o.lat, o.lon, s.lat, s.lon); return r; }); }
+974886	  function kvOn() { return KV.filter(function (k) { return S.kv[k]; }); }
+974887	  // the ranked list shown for the current origin and filters
+974888	  function compute() {
+974889	    var rows = [], ks = kvOn(), rM = S.rKm * 1000, hidden = 0;
+974890	    var wantGrid = ks.length > 0 || !S.ukpnOn;   // UKPN chip alone = secondaries only; with kV chips = both
+974891	    if (S.grid && wantGrid) S.grid.forEach(function (r) {
+974892	      if (rM && r.m > rM) return;
+974893	      if (ks.length && !r.kvs.some(function (k) { return ks.indexOf(level(k)) >= 0; })) { if (!r.kvs.length) hidden++; return; }
+974894	      rows.push(r);
+974895	    if (S.ukpnOn && S.ukpn && S.ukpn.state === 'ok') S.ukpn.list.forEach(function (r) { if (!rM || r.m <= rM) rows.push(r); });
+974896	    rows.sort(byDist);
+974897	    S.total = rows.length; S.hidden = hidden; S.rows = rows.slice(0, LIMIT);
+974898	    markTies(S.rows);
+974899	  // equal straight-line distances are flagged, never hidden; order within a tie is the engine's (file order)
+974900	  function markTies(rows) { rows.forEach(function (r, i) { r.tie = (i > 0 && rows[i - 1].m === r.m) || (i + 1 < rows.length && rows[i + 1].m === r.m); }); return rows; }
+974901	  function setMsg(t, kind) { S.msg = t || ''; S.msgKind = kind || ''; }
+974902	  function loadGridFor(o, my) {
+974903	    return gridAll().then(function (list) { if (my !== S.serial) return; S.grid = measure(list, o).sort(byDist); S.gridErr = ''; },
+974904	      function (e) { if (my !== S.serial) return; S.grid = null; S.gridErr = String(e && e.message || e); });
+974905	  function loadUkpnFor(o, my) {
+974906	    if (!S.ukpnOn) { S.ukpn = null; return Promise.resolve(); }
+974907	    return ukpnNear(o.lat, o.lon, S.rKm || UKPN_DEFAULT_KM).then(function (u) { if (my !== S.serial) return; u.list = measure(u.list, o); u.rKm = S.rKm || UKPN_DEFAULT_KM; S.ukpn = u; });
+974908	  function setOrigin(o, opts) {
+974909	    var my = opts && opts.serial || ++S.serial;
+974910	    S.origin = { lat: +o.lat, lon: +o.lon, label: o.label || (o.lat.toFixed(5) + ', ' + o.lon.toFixed(5)), sub: o.sublabel || '', provider: o.provider || '' };
+974911	    S.busy = true; render();
+974912	    if (P.setLayerVisible) P.setLayerVisible('subfind', true);
+974913	    return Promise.all([loadGridFor(S.origin, my), loadUkpnFor(S.origin, my)]).then(function () {
+974915	      if (S.named) S.named = markTies(measure(S.named, S.origin).sort(function (a, b) { return a.rank - b.rank || byDist(a, b); }));
+974916	      S.busy = false; compute(); render(); publish();
+974917	  function matchNames(list, text) {
+974918	    var q = norm(text); if (!q) return [];
+974920	    list.forEach(function (s) {
+974921	      if (!s.named || !s.key) return;
+974922	      var r = s.key === q ? 0 : s.key.indexOf(q + ' ') === 0 ? 1 : s.key.indexOf(q) === 0 ? 2 : (' ' + s.key + ' ').indexOf(' ' + q + ' ') >= 0 ? 3 : s.key.indexOf(q) >= 0 ? 4 : -1;
+974923	      if (r >= 0) { var c = Object.assign({}, s); c.rank = r; out.push(c); }
+974924	  function failText(t) { return /could not be reached|unavailable|failed|timed? ?out|error|offline/i.test(t || ''); }
+974926	    text = String(text == null ? '' : text).trim().replace(/\s+/g, ' ');
+974928	    if (P.setLayerVisible) P.setLayerVisible('subfind', false);
+974929	    S.q = text; S.named = null; S.namedErr = ''; S.alts = []; S.origin = null; S.grid = null; S.gridErr = ''; S.ukpn = null; S.rows = []; S.total = 0;
+974930	    if (text.length < 2) { S.busy = false; setMsg('Type a postcode, town, place or substation name.', 'info'); render(); return Promise.resolve(); }
+974931	    S.busy = true; setMsg('Searching for “' + text + '”…', 'busy'); render();
+974932	    if (P.hash) try { P.hash('subfind', text); } catch (e) {}
+974933	    var k = P.goto && P.goto.classify ? P.goto.classify(text) : { kind: 'place', q: text };
+974934	    var namesP = k.kind === 'place' && norm(text)
+974935	      ? gridAll().then(function (list) { return { list: matchNames(list, text) }; }, function (e) { return { err: String(e && e.message || e) }; })
+974936	      : Promise.resolve(null);
+974937	    var placeP = P.goto && P.goto.search
+974938	      ? P.goto.search(text).then(function (o) { return o || { results: [] }; }, function (e) { return { results: [], msg: 'Place search failed (' + (e && e.message || e) + ').', failed: true }; })
+974939	      : Promise.resolve({ results: [], msg: 'Place search is not available here (the Go to module is not loaded); substation names still work.', failed: true });
+974940	    return Promise.all([namesP, placeP]).then(function (a) {
+974941	      var nm = a[0], pl = a[1] || { results: [] }, places = (pl.results || []).filter(function (r) { return r && okLL(+r.lat, +r.lon); });
+974942	      if (nm && nm.err) S.namedErr = nm.err;
+974943	      if (P.offline && !places.length) {
+974944	        S.busy = false;
+974945	        setMsg('Offline: place search (postcodes.io / OpenStreetMap) and substation data are not loaded here. Nearest substations: unknown, not zero.', 'error');
+974946	        render(); publish(); return;
+974947	      var named = nm && nm.list ? nm.list : null;
+974948	      if (named) { var c = P.camLL ? P.camLL() : null; var ref = places[0] || c;
+974949	        S.named = ref ? measure(named, ref).sort(function (x, y) { return x.rank - y.rank || byDist(x, y); }) : named; }
+974950	      S.alts = places.slice(0, 5);
+974951	      var placeFail = pl.failed || (!places.length && failText(pl.msg));
+974952	      if (places.length) {
+974953	        setMsg(pl.msg && failText(pl.msg) ? pl.msg : '', pl.msg && failText(pl.msg) ? 'warn' : '');
+974954	        remember({ q: text, label: places[0].label, lat: +places[0].lat, lon: +places[0].lon, sub: places[0].sublabel || '' });
+974955	        return setOrigin(places[0], { serial: my });
+974956	      S.busy = false;
+974957	      if (S.named && S.named.length) {
+974958	        setMsg(placeFail ? (pl.msg || 'Place search failed.') + ' Showing substation name matches only.' : '', placeFail ? 'warn' : '');
+974959	        remember({ q: text, label: text });
+974960	      } else if (placeFail || S.namedErr) {
+974961	        setMsg((placeFail ? (pl.msg || 'Place search failed.') : 'No place matched “' + text + '”.') +
+974962	          (S.namedErr ? ' Substation data could not load (' + S.namedErr + ').' : '') + ' Nearest substations: unknown, not zero.', 'error');
+974963	        setMsg('No postcode, town, place or substation named “' + text + '” was found' + (pl.msg && !/^No /.test(pl.msg) ? ' (' + pl.msg + ')' : '') +
+974964	          '. Check the spelling, or try a postcode such as “SW1A 1AA”.', 'none');
+974965	      render(); publish();
+974967	    P.emit('subfind:results', { q: S.q, origin: S.origin, state: S.msgKind || (S.gridErr ? 'error' : 'ok'), total: S.total || 0,
+974968	      rows: S.rows.map(function (r) { return { kind: r.kind, name: r.name, kv: r.kvs, operator: r.operator, lat: r.lat, lon: r.lon, m: r.m, brg: r.brg, id: r.id }; }) });
+974969	  // ---------------------------------------------------------------- actions
+974970	  function rowById(id) {
+974971	    var all = S.rows.concat(S.named || []);
+974972	    for (var i = 0; i < all.length; i++) if (all[i].id === id) return all[i];
+974973	  function phone() { return W.innerWidth < 900; }
+974974	  function fly(r) {
+974975	    if (phone() && P.closePanel) P.closePanel();
+974976	    P.card({ title: r.name, cap: r.kind === 'ukpn' ? 'UKPN SECONDARY SUBSTATION' : 'SUBSTATION (OSM VIA GRIDATLAS)', lat: r.lat, lon: r.lon, html: cardHtml(r) });
+974977	    return P.flyTo(r.lat, r.lon, { label: r.name, source: 'subfind', id: r.id, fast: 'auto', dist: 600, alt: 220 }).catch(function () {});
+974978	  function route(r) {
+974979	    if (!hasModule('nav')) { P.note('Route there needs the SatNav module, which is not loaded here. Fly there still works.', 6000); return; }
+974980	    P.emit('nav:route', { lat: r.lat, lon: r.lon, name: r.name, source: 'subfind:' + r.kind, id: r.id });
+974981	    P.note('Route: straight air legs to ' + r.name + ' (not a road route; access unverified).', 6000);
+974982	    if (P.openPanel) P.openPanel('nav');
+974983	  function flyOrigin() {
+974984	    var o = S.origin; if (!o) return;
+974985	    return P.flyTo(o.lat, o.lon, { label: o.label, source: 'subfind', fast: 'auto', dist: 1500, alt: 700 }).catch(function () {});
+974986	  function cardHtml(r) {
+974987	    var o = S.origin, rel = o && r.m != null ? fmtD(r.m) + ' ' + compass(r.brg) + ' (' + Math.round(r.brg) + '°) from ' + esc(o.label) : '';
+974988	    var link = atlasLink(r);
+974989	    return '<p class="p-subfind-cmeta">' + esc(r.kind === 'ukpn' ? r.kvLabel : kvText(r.kvs)) + (r.operator ? ' · ' + esc(r.operator) : ' · operator not mapped') + '</p>' +
+974990	      (rel ? '<p class="p-subfind-cmeta">' + rel + ' (straight line)</p>' : '') +
+974991	      (link ? '<p><a class="p-subfind-link" href="' + esc(link) + '" target="_blank" rel="noopener">Open in GridAtlas</a></p>' : '') +
+974992	      '<p class="p-subfind-cav">' + esc(LEAD) + '</p>';
+974993	  // ---------------------------------------------------------------- UI
+974994	  var body = null, ui = {};
+974996	    return '<form class="p-subfind-form" role="search" autocomplete="off">' +
+974997	      '<label class="p-subfind-sr" for="p-subfind-q">Find substations by postcode, town, place or substation name</label>' +
+974998	      '<div class="p-subfind-bar"><input id="p-subfind-q" class="p-subfind-q" type="search" enterkeyhint="search" spellcheck="false" autocapitalize="characters" ' +
+974999	      'placeholder="Postcode, town or substation" aria-describedby="p-subfind-hint">' +
+975000	      '<button type="submit" class="pbtn p-subfind-go">Find</button></div>' +
+975001	      '<p id="p-subfind-hint" class="p-subfind-dim">e.g. SW1A 1AA · Peterborough · Walpole · TL 2 9</p></form>' +
+975002	      '<div class="p-subfind-chips" role="group" aria-label="Filter by voltage or network">' +
+975003	      KV.map(function (k, i) { return '<button type="button" class="p-subfind-chip" data-p-subfind-kv="' + k + '" aria-pressed="false" aria-label="' + k + ' kV"><i style="background:' + KV_COL[k] + '"></i>' + k + (i === KV.length - 1 ? ' kV' : '') + '</button>'; }).join('') +
+975004	      '<button type="button" class="p-subfind-chip" data-p-subfind-ukpn aria-pressed="false" aria-label="UKPN secondary substations"><i style="background:' + KV_COL.ukpn + '"></i>UKPN<span class="p-subfind-wide"> secondaries</span></button></div>' +
+975005	      '<div class="p-subfind-chips" role="group" aria-label="Filter by straight-line distance">' +
+975006	      RADII.map(function (r) { return '<button type="button" class="p-subfind-chip" data-p-subfind-r="' + r + '" aria-pressed="false" aria-label="within ' + r + ' km"><span class="p-subfind-wide">within </span>' + r + ' km</button>'; }).join('') + '</div>' +
+975007	      '<p class="p-subfind-status" role="status" aria-live="polite"></p>' +
+975008	      '<div class="p-subfind-out"></div>' +
+975009	      '<div class="p-subfind-recent"></div>' +
+975010	      '<p class="p-subfind-cav p-subfind-foot"></p>';
+975011	  function rowHtml(r, i) {
+975012	    var col = KV_COL[r.lv] || KV_COL.u, link = atlasLink(r);
+975013	    var kv = r.kind === 'ukpn' ? r.kvLabel : kvText(r.kvs);
+975014	    var where = r.m != null ? (r.tie ? '<span class="p-subfind-tie" title="Same straight-line distance as the next or previous row">tie</span> ' : '') + '<b class="p-subfind-d">' + fmtD(r.m) + '</b> <span class="p-subfind-brg" title="Compass bearing from the search point">' + compass(r.brg) + ' ' + Math.round(r.brg) + '°</span>' : '';
+975015	    return '<li class="p-subfind-row" data-p-subfind-id="' + esc(r.id) + '">' +
+975016	      '<div class="p-subfind-head"><span class="p-subfind-rank" style="border-color:' + col + '">' + (i + 1) + '</span><span class="p-subfind-name">' + esc(r.name) + '</span>' + where + '</div>' +
+975017	      '<div class="p-subfind-meta"><span class="p-subfind-kv' + (r.kvs.length || r.kind === 'ukpn' && r.raw ? '' : ' p-subfind-unk') + '">' + esc(kv) + '</span>' +
+975018	      (r.operator ? ' · <span class="p-subfind-op">' + esc(r.operator) + '</span>' : '') + '</div>' +
+975019	      '<div class="p-subfind-acts"><button type="button" class="pbtn p-subfind-fly" data-p-subfind-act="fly" aria-label="Fly there: ' + esc(r.name) + '">Fly there</button>' +
+975020	      '<button type="button" class="pbtn" data-p-subfind-act="route" aria-label="Route there by straight air legs: ' + esc(r.name) + '">Route there</button>' +
+975021	      (link ? '<a class="pbtn p-subfind-ga" href="' + esc(link) + '" target="_blank" rel="noopener" aria-label="Open ' + esc(r.name) + ' in GridAtlas (new tab)">Open in GridAtlas</a>' : '') +
+975022	      '</div></li>';
+975024	    var st = ui.st, out = ui.out;
+975025	    st.textContent = S.msg; st.className = 'p-subfind-status' + (S.msgKind ? ' p-subfind-' + S.msgKind : '');
+975027	    if (S.named && S.named.length) {
+975028	      h += '<h3 class="p-subfind-h">Substations named “' + esc(S.q) + '” <small>' + S.named.length + (S.named.length > NAMED_MAX ? ', showing ' + NAMED_MAX : '') + '</small></h3>' +
+975029	        '<ol class="p-subfind-list p-subfind-named">' + S.named.slice(0, NAMED_MAX).map(rowHtml).join('') + '</ol>';
+975030	    if (S.origin) {
+975031	      var o = S.origin;
+975032	      h += '<div class="p-subfind-origin"><div><span class="p-subfind-pin" aria-hidden="true"></span><b>' + esc(o.label) + '</b>' +
+975033	        (o.sub ? '<small> · ' + esc(o.sub) + '</small>' : '') + '<br><small class="p-subfind-dim">' + o.lat.toFixed(5) + ', ' + o.lon.toFixed(5) +
+975034	        (o.provider ? ' · ' + esc(o.provider) + ' (location only)' : '') + '</small></div>' +
+975035	        '<button type="button" class="pbtn" data-p-subfind-act="origin">Fly to place</button></div>';
+975036	      if (S.alts.length > 1) h += '<div class="p-subfind-alts" role="group" aria-label="Other places that match"><small class="p-subfind-dim">Not this place?</small>' +
+975037	        S.alts.slice(1).map(function (a, i) { return '<button type="button" class="p-subfind-chip" data-p-subfind-alt="' + (i + 1) + '">' + esc(a.label) + (a.sublabel ? ' <small>' + esc(String(a.sublabel).split(/[,·]/)[0]) + '</small>' : '') + '</button>'; }).join('') + '</div>';
+975038	      h += '<h3 class="p-subfind-h">Nearest substations ' + summary() + '</h3>';
+975039	      if (S.busy) h += '<p class="p-subfind-dim">Measuring straight-line distances…</p>';
+975040	        var notes = [];
+975041	        var wantGrid = kvOn().length > 0 || !S.ukpnOn;
+975042	        if (wantGrid && S.gridErr) notes.push('<p class="p-subfind-error">Substations 33 kV+ could not load (' + esc(S.gridErr) + '): nearest substations unknown, not zero. <button type="button" class="pbtn" data-p-subfind-act="retry">Retry</button></p>');
+975043	        if (S.ukpnOn && S.ukpn) {
+975044	          if (S.ukpn.state === 'missing') notes.push('<p class="p-subfind-warn">UKPN secondaries are not available here (module not loaded): unknown, not zero.</p>');
+975045	          else if (S.ukpn.state === 'error') notes.push('<p class="p-subfind-error">UKPN secondaries could not load (' + esc(S.ukpn.error || 'failed') + '): unknown, not zero. <button type="button" class="pbtn" data-p-subfind-act="retry">Retry</button></p>');
+975046	          else if (!S.ukpn.list.length) notes.push('<p class="p-subfind-dim">No UKPN secondary with a published point within ' + S.ukpn.rKm + ' km. UKPN publishes only its own area (London, East and South East England).</p>');
+975047	          else if (!S.rKm) notes.push('<p class="p-subfind-dim">UKPN secondaries searched within ' + S.ukpn.rKm + ' km' + (S.ukpn.capped ? ' (nearest ' + UKPN_N + ')' : '') + '.</p>');
+975048	        if (S.hidden) notes.push('<p class="p-subfind-dim">' + S.hidden + ' substation' + (S.hidden === 1 ? '' : 's') + ' with unknown voltage hidden by the kV filter.</p>');
+975049	        h += notes.join('');
+975050	        if (S.rows.length) h += '<ol class="p-subfind-list p-subfind-near">' + S.rows.map(rowHtml).join('') + '</ol>';
+975051	        else if (!S.gridErr || !wantGrid) {
+975052	          var anyData = (wantGrid && S.grid) || (S.ukpnOn && S.ukpn && S.ukpn.state === 'ok');
+975053	          if (anyData) h += '<p class="p-subfind-none">No mapped substation matches these filters' + (S.rKm ? ' within ' + S.rKm + ' km' : '') + '. Absence from a mapped layer is not absence on the ground.</p>';
+975054	    out.innerHTML = h;
+975055	    renderChips(); renderRecent();
+975056	    ui.foot.textContent = caveat();
+975057	    P.hud('status:subfind', S.origin && S.rows.length && !S.busy ? 'Nearest to ' + esc(S.origin.label) + ': <b>' + esc(S.rows[0].name) + '</b> ' + fmtD(S.rows[0].m) + ' ' + compass(S.rows[0].brg) + ' (straight line)' : '');
+975058	  function summary() {
+975059	    var parts = [], ks = kvOn();
+975060	    if (ks.length) parts.push(ks.join('/') + ' kV');
+975061	    if (S.ukpnOn) parts.push('UKPN');
+975062	    if (S.rKm) parts.push('≤ ' + S.rKm + ' km');
+975063	    var n = S.busy ? '' : (S.total > S.rows.length ? S.rows.length + ' of ' + S.total : String(S.rows.length));
+975064	    return '<small>' + esc([n].concat(parts).filter(Boolean).join(' · ')) + '</small>';
+975065	  function renderChips() {
+975066	    body.querySelectorAll('[data-p-subfind-kv]').forEach(function (b) { b.setAttribute('aria-pressed', S.kv[b.getAttribute('data-p-subfind-kv')] ? 'true' : 'false'); });
+975067	    body.querySelectorAll('[data-p-subfind-r]').forEach(function (b) { b.setAttribute('aria-pressed', String(+b.getAttribute('data-p-subfind-r') === S.rKm)); });
+975068	    var u = body.querySelector('[data-p-subfind-ukpn]'); if (u) u.setAttribute('aria-pressed', String(S.ukpnOn));
+975070	    var a = recent();
+975071	    ui.recent.innerHTML = a.length ? '<div class="p-subfind-rhead"><span class="p-subfind-lab">RECENT</span><button type="button" class="pbtn" data-p-subfind-act="clear">Clear</button></div>' +
+975072	      '<div class="p-subfind-chips">' + a.map(function (r, i) { return '<button type="button" class="p-subfind-chip" data-p-subfind-recent="' + i + '">' + esc(r.q) + '</button>'; }).join('') + '</div>' : '';
+975073	  function refilter(requery) {
+975074	    if (!S.origin) { renderChips(); return; }
+975075	    if (requery && S.ukpnOn) { var my = ++S.serial; S.busy = true; render(); return loadUkpnFor(S.origin, my).then(function () { if (my !== S.serial) return; S.busy = false; compute(); render(); publish(); }); }
+975076	    compute(); render(); publish();
+975078	    ui.form = body.querySelector('form'); ui.q = body.querySelector('#p-subfind-q'); ui.st = body.querySelector('.p-subfind-status');
+975079	    ui.out = body.querySelector('.p-subfind-out'); ui.recent = body.querySelector('.p-subfind-recent'); ui.foot = body.querySelector('.p-subfind-foot');
+975080	    ui.form.addEventListener('submit', function (e) { e.preventDefault(); if (ui.q.blur && phone()) ui.q.blur(); run(ui.q.value); });
+975082	      var b = e.target.closest && e.target.closest('button'); if (!b || !body.contains(b)) return;
+975083	      var v;
+975084	      if ((v = b.getAttribute('data-p-subfind-kv'))) { S.kv[v] = !S.kv[v]; refilter(false); return; }
+975085	      if (b.hasAttribute('data-p-subfind-ukpn')) { S.ukpnOn = !S.ukpnOn; refilter(true); return; }
+975086	      if ((v = b.getAttribute('data-p-subfind-r'))) { S.rKm = S.rKm === +v ? 0 : +v; refilter(true); return; }
+975087	      if ((v = b.getAttribute('data-p-subfind-recent')) != null) {
+975088	        var r = recent()[+v]; if (!r) return; ui.q.value = r.q;
+975089	        if (okLL(+r.lat, +r.lon)) { S.q = r.q; S.named = null; S.alts = []; setMsg('', ''); if (P.hash) try { P.hash('subfind', r.q); } catch (x) {} setOrigin({ lat: +r.lat, lon: +r.lon, label: r.label, sublabel: r.sub, provider: 'recent search' }); }
+975090	        else run(r.q);
+975091	      if ((v = b.getAttribute('data-p-subfind-alt'))) { var a = S.alts[+v]; if (a) { S.alts = [a].concat(S.alts.filter(function (x) { return x !== a; })); setOrigin(a); } return; }
+975092	      var act = b.getAttribute('data-p-subfind-act');
+975093	      if (act === 'clear') { try { localStorage.removeItem(RKEY); } catch (x) {} renderRecent(); return; }
+975094	      if (act === 'retry') { if (S.origin) setOrigin(S.origin); else run(S.q); return; }
+975095	      if (act === 'origin') { flyOrigin(); return; }
+975096	      var li = b.closest('.p-subfind-row'), row = li && rowById(li.getAttribute('data-p-subfind-id'));
+975097	      if (!row) return;
+975098	      if (act === 'fly') fly(row); else if (act === 'route') route(row);
+975099	  function openFind() {
+975100	    P.openPanel('subfind');
+975101	    setTimeout(function () { if (ui.q) { ui.q.focus(); if (ui.q.select) ui.q.select(); } }, 40);
+975102	  // ---------------------------------------------------------------- map layer: search point, ranked markers, straight-line spokes
+975103	  var marks = [];
+975104	  // visible only while a search result is on the map, so its credit line shows only then
+975105	  var layer = { id: 'subfind', title: 'Find substations (search point and nearest results)', order: 85, visible: false, credit: SUBS_CREDIT,
+975106	      marks = [];
+975107	      var o = S.origin; if (!o) return;
+975108	      var po = v.project(o.lat, o.lon, null), rows = S.rows.slice(0, 10);
+975110	      g.lineWidth = 1.5; g.setLineDash([6, 5]); g.strokeStyle = 'rgba(0,255,255,.55)';
+975112	      rows.slice(0, 5).forEach(function (r) { v.line([o.lat, o.lon, null], [r.lat, r.lon, null]); });
+975113	      g.stroke(); g.setLineDash([]);
+975114	      g.font = '600 11px ui-monospace, Menlo, monospace'; g.textAlign = 'center'; g.textBaseline = 'middle';
+975115	      rows.forEach(function (r, i) {
+975116	        var p = v.project(r.lat, r.lon, null); if (!p || p.x < -20 || p.y < -20 || p.x > v.w + 20 || p.y > v.h + 20) return;
+975117	        g.fillStyle = 'rgba(0,0,0,.75)'; g.strokeStyle = KV_COL[r.lv] || KV_COL.u; g.lineWidth = 2;
+975118	        g.beginPath(); g.arc(p.x, p.y, 10, 0, 6.2832); g.fill(); g.stroke();
+975119	        g.fillStyle = '#fff'; g.fillText(String(i + 1), p.x, p.y + 0.5);
+975120	        marks.push({ x: p.x, y: p.y, r: r });
+975121	      if (po) {
+975122	        g.fillStyle = '#00ffff'; g.strokeStyle = '#000'; g.lineWidth = 2;
+975123	        g.beginPath(); g.moveTo(po.x, po.y); g.lineTo(po.x - 7, po.y - 14); g.lineTo(po.x + 7, po.y - 14); g.closePath(); g.fill(); g.stroke();
+975124	        g.textAlign = 'left'; g.fillStyle = '#fff'; g.strokeStyle = 'rgba(0,0,0,.8)'; g.lineWidth = 3;
+975125	        var t = String(o.label).slice(0, 28); g.strokeText(t, po.x + 10, po.y - 10); g.fillText(t, po.x + 10, po.y - 10);
+975127	      for (var i = 0; i < marks.length; i++) { var m = marks[i]; if (Math.hypot(sx - m.x, sy - m.y) <= 22) return { title: m.r.name, html: cardHtml(m.r), lat: m.r.lat, lon: m.r.lon, id: m.r.id }; }
+975130	    body = P.panel('subfind', panelHtml(), { title: 'Find substations', icon: 'SUB' });
+975131	    if (body) { bind(); render(); }
+975132	    var hb = P.hud('top:subfind', '<button type="button" class="pbtn p-subfind-hudbtn" aria-label="Find substations by postcode, town or name"><span aria-hidden="true">⌖</span> Find substations</button>');
+975133	    var btn = hb && hb.querySelector && hb.querySelector('button');
+975134	    if (btn) btn.addEventListener('click', openFind);
+975136	    var want = P.hash ? P.hash('subfind') : null;
+975137	    if (want && ui.q) { ui.q.value = want; run(want); }
+975138	  P.on('subfind:search', function (d) { if (d && d.q) { if (ui.q) ui.q.value = d.q; openFind(); run(d.q); } });
+975139	  P.on('subfind:open', openFind);
+975143	    if ((e.key || '').toLowerCase() === 'b') { openFind(); e.preventDefault(); }
+975144	  // test hooks and a small API (through PILOT only)
+975145	  P.subfind = { version: '1', run: run, open: openFind, state: function () { return S; }, atlasLink: atlasLink, compass: compass, level: level, layer: layer };
+975146	/* Pilot module: Pipeline News ticker (MARQUEE-53, optional). Contract: /tmp/vk/pilot200/CONTRACT.md v1.
+975147	   A thin headline strip in the top HUD slot, streamed at run time from the same published feeds Pipeline News reads.
+975148	   Nothing is copied into cosmic (photon rule).
+975149	   Sources (pinned to Pipeline News V9.78, edition 202611280922, Ventusltd/globalgrid2050):
+975150	   - Live headlines: globalgrid2050 branch pipeline-news-data, dist/pipeline_headlines.json. Written by the workflow
+975151	     .github/workflows/pipeline-headlines.yml at 04:41, 10:41 and 16:41 UTC. Schema globalgrid2050.news.pipeline-headlines.v1.
+975152	     Fetched by uk_renewables_pipeline/202611280922/scripts/plugins/live-news.js (LIVE).
+975153	   - Saved snapshot, used only when the live file fails: that edition's news/pipeline_headlines.snapshot.json at
+975154	     globalgrid2050@27fe29a7b4e07352ec7fff2a648ffa1a7ae9600b (71 items, collected 2026-11-16T18:08:01Z).
+975155	   - Market item: the Elexon system sell price, daily historical, from data-gb-electricity
+975156	     derived/price-daily-browser @ cf48c8d6fdd9ab686c4af7261149d81a0129f7fc. This is the source the edition's
+975157	     automation/price_daily_ui/78d5360.../model.mjs pins. It is not a live quote.
+975158	   Licence: Apache-2.0 for this file. The ported rules are originally CERN-OHL-S-2.0 (Ventusltd/globalgrid2050@27fe29a7b4e07352ec7fff2a648ffa1a7ae9600b
+975159	   uk_renewables_pipeline/202611280922/scripts/...). Ventus Ltd additionally licenses this material under Apache-2.0 to the
+975160	   extent it holds the rights, effective 2026-12-05. Third-party material is excluded. See theme/LICENSE-MANIFEST.md.
+975161	   Rules ported from that edition:
+975162	   - Strict publication dates: scripts/layers/model.mjs publicationStamp().
+975163	   - Publisher date first, then "First collected" (first_seen), and per-item filtering: latestHeadlines().
+975164	   - Public HTTPS links only: scripts/layers/url-policy.mjs publicHttpsUrl().
+975165	   - Feed freshness labels and the 36 h overdue rule: scripts/plugins/live-news.js label() and STALE_MS.
+975166	   One deliberate difference, from satnav issue #7: a headline whose dates are malformed is not dropped, and it
+975167	   never interrupts rendering. It is kept at the end of the list and labelled "Date unavailable".
+975168	   Local relevance: a headline moves to the front only when its own feed entry names the place. That means the
+975169	   collector's possible_match REPD ref, or the distinctive part of a nearby REPD site name in the title, or the
+975170	   feed's own technology label matching nearby REPD sites. Nearby sites come from 'repd:query' (W06). The query
+975171	   never forces the register to load. Nothing is inferred from location alone. */
+975175	  P.module('ticker', { version: '1', owner: 'MARQUEE-53' });
+975176	  // ---- sources
+975177	  var PN_EDITION = '202611280922', PN_VERSION = 'V9.78';
+975178	  var PN_URL = 'https://globalgrid2050.com/uk_renewables_pipeline/' + PN_EDITION + '/';
+975179	  var PN_NEWS = PN_URL + '#headlinesHeading';
+975181	  var SNAPSHOT = 'https://raw.githubusercontent.com/Ventusltd/globalgrid2050/27fe29a7b4e07352ec7fff2a648ffa1a7ae9600b/uk_renewables_pipeline/' + PN_EDITION + '/news/pipeline_headlines.snapshot.json';
+975182	  var PRICE = 'https://raw.githubusercontent.com/Ventusltd/data-gb-electricity/cf48c8d6fdd9ab686c4af7261149d81a0129f7fc/derived/price-daily-browser/';
+975183	  var SCHEMA = 'globalgrid2050.news.pipeline-headlines.v1', PRICE_SCHEMA = 'data-gb-electricity.system-sell-daily.v1';
+975184	  var STALE_MS = 36 * 3600 * 1000, FUTURE_MS = 300000, REFRESH_MS = 30 * 60 * 1000, LIMIT = 60;
+975185	  var CREDIT_NEWS = 'Headlines: Pipeline News ' + PN_VERSION + ' collector (globalgrid2050), public RSS/Atom titles and links only, © the original publishers';
+975186	  var CREDIT_PRICE = 'GB system sell price: Elexon via data-gb-electricity (daily, historical)';
+975190	  // REPD registry technology code (W06 TECH keys) -> the headline feed's technology label
+975191	  var REPD_TO_FEED = { solar: 'solar', solar_roof: 'solar', wind_onshore: 'wind', wind_offshore: 'offshore_wind', bess: 'battery', hydro: 'hydro', tidal: 'tidal' };
+975192	  // ---- pure rules (ported; see header)
+975193	  function publicationStamp(value) {
+975194	    if (typeof value !== 'string') return NaN;
+975195	    var m = /^(\d{4})-(\d{2})-(\d{2})(?:T(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d{1,9})?(?:Z|[+-](?:[01]\d|2[0-3]):[0-5]\d))?$/.exec(value);
+975196	    if (!m) return NaN;
+975197	    var y = +m[1], mo = +m[2], d = +m[3], leap = y % 4 === 0 && (y % 100 !== 0 || y % 400 === 0);
+975198	    var days = [31, leap ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+975199	    if (y < 1900 || mo < 1 || mo > 12 || d < 1 || d > days[mo - 1]) return NaN;
+975200	    return Date.parse(value);
+975201	  function publicHttpsUrl(value) {
+975202	    if (typeof value !== 'string') return null;
+975203	      var u = new URL(value), h = u.hostname.toLowerCase();
+975204	      if (u.protocol !== 'https:' || u.username || u.password || h.indexOf('.') < 0 || h.indexOf(':') >= 0 || /\.$/.test(h) ||
+975205	          /^[\d.]+$/.test(h) || /(^|\.)(localhost|local|internal)$/.test(h) || (u.port && u.port !== '443')) return null;
+975206	      return u.href;
+975207	  var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+975208	  function fmtDay(ms) { var d = new Date(ms); return d.getUTCDate() + ' ' + MON[d.getUTCMonth()] + ' ' + d.getUTCFullYear(); }
+975209	  function fmtStamp(ms, withTime) {
+975210	    var d = new Date(ms);
+975211	    return fmtDay(ms) + (withTime ? ' ' + ('0' + d.getUTCHours()).slice(-2) + ':' + ('0' + d.getUTCMinutes()).slice(-2) + ' UTC' : '');
+975212	  function age(ms, now) {
+975213	    var a = now - ms;
+975214	    if (a < 0) return 'just now';
+975215	    if (a < 3600000) return Math.max(1, Math.round(a / 60000)) + ' min ago';
+975216	    if (a < 48 * 3600000) return Math.round(a / 3600000) + ' h ago';
+975217	    return Math.floor(a / 86400000) + ' days ago';
+975218	  function shortAge(ms, now) { var a = Math.max(0, now - ms); return a < 3600000 ? Math.round(a / 60000) + 'm' : a < 48 * 3600000 ? Math.round(a / 3600000) + 'h' : Math.round(a / 86400000) + 'd'; }
+975219	  /* Date of one headline: Publisher date, else First collected, else unknown. Never throws on any input type. */
+975220	  function dateOf(item, now) {
+975221	    var hasTime = function (s) { return typeof s === 'string' && s.indexOf('T') > 0; };
+975222	    var p = publicationStamp(item.date);
+975223	    if (isFinite(p) && p - now <= FUTURE_MS) return { ms: p, kind: 'Publisher date', time: hasTime(item.date) };
+975224	    var f = publicationStamp(item.first_seen);
+975225	    if (isFinite(f) && f - now <= FUTURE_MS) return { ms: f, kind: 'First collected', time: hasTime(item.first_seen) };
+975226	    var ahead = (isFinite(p) && p - now > FUTURE_MS) || (isFinite(f) && f - now > FUTURE_MS);
+975227	    return { ms: NaN, kind: null, time: false, note: ahead ? 'Date unavailable (ahead of this clock)' : 'Date unavailable' };
+975228	  function dateText(dt, now) { return dt.kind ? fmtStamp(dt.ms, false) + ' · ' + age(dt.ms, now) : dt.note; }
+975229	  /* Feed status, after live-news.js label(): a pure function of the file's date, its status, the clock and the source. */
+975230	  function feedLabel(doc, source, now) {
+975231	    if (source === 'offline') return { state: 'offline', chip: 'OFFLINE', text: 'Offline mode: the ticker does not fetch. Headlines unknown, not zero.' };
+975232	    if (source === 'loading') return { state: 'loading', chip: '…', text: 'Loading the Pipeline News headline feed…' };
+975233	    var when = doc ? publicationStamp(doc.generated_at) : NaN;
+975234	    if (source === 'none' || !isFinite(when)) return { state: 'unavailable', chip: 'NO FEED', text: 'Headline feed failed to load (live and saved snapshot). Headlines unknown, not zero.' };
+975235	    var at = fmtStamp(when, true);
+975236	    if (source === 'snapshot') return { state: 'snapshot', chip: 'SAVED ' + shortAge(when, now), text: 'Live source unavailable. Showing a saved snapshot collected ' + at + '; its articles may be older.' };
+975237	    if (doc.status === 'failed') return { state: 'failed', chip: 'FAILED', text: 'Source collection failed at ' + at + '. Any displayed headlines were retained from earlier collections.' };
+975238	    if (when - now > FUTURE_MS) return { state: 'future', chip: 'CLOCK?', text: 'Feed timestamp is ahead of this clock. Collection time needs review: ' + at + '.' };
+975239	    var overdue = now - when > STALE_MS;
+975240	    if (doc.status === 'partial') {
+975241	      var c = doc.counts || {}, ok = Number.isInteger(c.feeds_ok) ? c.feeds_ok : null, bad = Number.isInteger(c.feeds_failed) ? c.feeds_failed : null;
+975242	      var cov = ok !== null && bad !== null ? ' (' + ok + ' sources succeeded, ' + bad + ' failed)' : '';
+975243	      return { state: overdue ? 'overdue-partial' : 'partial', chip: (overdue ? 'STALE ' : 'PARTIAL ') + shortAge(when, now),
+975244	        text: 'Partial source collection' + cov + '. Feed checked ' + at + (overdue ? '; refresh is overdue.' : '. Displaying available headlines.') };
+975245	    if (doc.status !== 'ok') return { state: 'unknown', chip: '? ' + shortAge(when, now), text: 'Feed checked ' + at + '; collection status unknown.' };
+975246	    if (overdue) return { state: 'overdue', chip: 'STALE ' + shortAge(when, now), text: 'Feed last checked ' + at + '; refresh is overdue. Article dates may be older.' };
+975247	    return { state: 'live', chip: 'LIVE ' + shortAge(when, now), text: 'Feed checked ' + at + '. Article dates are shown separately.' };
+975248	  /* Whole-document checks fail closed; single bad items are skipped and never stop the rest. */
+975249	  function rowsOf(doc, now) {
+975250	    if (!doc || doc.schema !== SCHEMA || !Array.isArray(doc.items) || doc.items.length > 10000 || !isFinite(publicationStamp(doc.generated_at))) return null;
+975251	    var seen = {}, rows = [];
+975252	    for (var i = 0; i < doc.items.length; i++) {
+975253	      var it = doc.items[i];
+975254	      if (!it || typeof it !== 'object' || typeof it.title !== 'string' || !it.title.trim() || it.title.length > 1000) continue;
+975255	      var link = publicHttpsUrl(it.link); if (!link) continue;
+975256	      var dt = dateOf(it, now);
+975257	      var pm = it.possible_match && typeof it.possible_match === 'object' && /^\d+$/.test(String(it.possible_match.repd_ref || '')) && typeof it.possible_match.site_name === 'string'
+975258	        ? { ref: String(it.possible_match.repd_ref), name: it.possible_match.site_name } : null;
+975259	      var row = { title: it.title.trim(), link: link, source: typeof it.source === 'string' && it.source.trim() ? it.source.trim() : 'Publisher not supplied',
+975260	        dt: dt, category: CATEGORY[it.category] || '', tech: typeof it.technology === 'string' && TECHNOLOGY[it.technology] ? it.technology : null, match: pm };
+975261	      var old = seen[link];
+975262	      if (old) {   // same link twice: keep the newer dated copy
+975263	        if (isFinite(dt.ms) && !(old.dt.ms >= dt.ms)) { rows[rows.indexOf(old)] = row; seen[link] = row; }
+975264	      seen[link] = row; rows.push(row);
+975265	    rows.sort(function (a, b) {
+975266	      var ad = isFinite(a.dt.ms), bd = isFinite(b.dt.ms);
+975267	      if (ad !== bd) return ad ? -1 : 1;
+975268	      return (ad ? b.dt.ms - a.dt.ms : 0) || (a.link < b.link ? -1 : a.link > b.link ? 1 : 0);
+975269	    return rows.slice(0, LIMIT);
+975270	  // ---- local relevance (only what the feed entry itself names)
+975271	  var GENERIC = {}; ('solar farm park wind windfarm battery batteries storage energy project bess the and of limited ltd extension phase site power station ' +
+975272	    'offshore onshore hybrid scheme plant pv array generating centre center facility grid hub east west north south land at near').split(' ').forEach(function (w) { GENERIC[w] = 1; });
+975273	  function norm(v) { return ' ' + String(v || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ').trim() + ' '; }
+975274	  function distinctive(name) {
+975275	    var first = String(name || '').split(/\s+-\s+|,/)[0];
+975276	    var all = norm(first).trim().split(' ').filter(Boolean);
+975277	    var keep = all.filter(function (t) { return !GENERIC[t]; });
+975278	    if (!keep.length) return null;
+975279	    // keep the name as written, e.g. "botley west", minus trailing generic words only
+975280	    var end = all.length; while (end > 0 && GENERIC[all[end - 1]]) end--;
+975281	    var s = all.slice(0, end).join(' ');
+975282	    return s.replace(/\s/g, '').length >= 5 ? ' ' + s + ' ' : null;
+975283	  var ctx = { state: 'none', at: null, sites: [], techs: {}, selected: null, asked: 0 };
+975284	  function relevance(row) {
+975285	    var why = [], score = 0, t = norm(row.title), i, s;
+975286	    if (ctx.selected && row.match && row.match.ref === ctx.selected.ref) { score += 100; why.push('its feed entry names REPD ' + row.match.ref + ' (' + row.match.name + '), the site you selected'); }
+975287	    for (i = 0; i < ctx.sites.length; i++) {
+975288	      s = ctx.sites[i];
+975289	      if (row.match && row.match.ref === s.ref && !(ctx.selected && ctx.selected.ref === s.ref)) { score += 60; why.push('its feed entry names REPD ' + s.ref + ' (' + row.match.name + '), ' + km(s.d) + ' from you'); break; }
+975290	      if (s.key && t.indexOf(s.key) >= 0) { score += 40; why.push('the headline names "' + s.key.trim() + '", REPD ' + s.ref + ' ' + km(s.d) + ' from you'); break; }
+975291	    if (row.tech && ctx.techs[row.tech]) { score += 10; why.push('the feed labels it ' + TECHNOLOGY[row.tech] + ', and ' + ctx.techs[row.tech] + ' nearby REPD site' + (ctx.techs[row.tech] === 1 ? ' is' : 's are') + ' ' + TECHNOLOGY[row.tech]); }
+975292	    return { score: score, why: why };
+975293	  function km(m) { return m < 1000 ? Math.round(m) + ' m' : (m / 1000).toFixed(m < 10000 ? 1 : 0) + ' km'; }
+975294	  var CTX_RADIUS = 25000, CTX_MOVE = 1500, CTX_EVERY = 60000;
+975295	  function askContext(force) {
+975296	    var c = P.camLL ? P.camLL() : null; if (!c || !isFinite(c.lat) || !isFinite(c.lon)) return;
+975297	    if (!force && ctx.at && P.dist(ctx.at[0], ctx.at[1], c.lat, c.lon) < CTX_MOVE && now - ctx.asked < CTX_EVERY) return;
+975298	    ctx.asked = now; ctx.at = [c.lat, c.lon];
+975299	    var answered = false;
+975300	      P.emit('repd:query', { lat: c.lat, lon: c.lon, n: 25, radiusM: CTX_RADIUS, all: true, reply: function (list, meta) {
+975301	        answered = true;
+975302	        var before = ctxKey();
+975303	        if (!meta || !meta.loaded || !Array.isArray(list)) { ctx.state = meta && meta.state === 'error' ? 'error' : 'notloaded'; ctx.sites = []; ctx.techs = {}; }
+975305	          ctx.state = 'ok';
+975306	          ctx.sites = list.filter(function (r) { return r && r.ref != null && isFinite(r.d); }).map(function (r) { return { ref: String(r.ref), name: String(r.name || ''), tech: r.tech, d: +r.d, key: distinctive(r.name) }; });
+975307	          ctx.techs = {};
+975308	          ctx.sites.forEach(function (s) { var f = REPD_TO_FEED[s.tech]; if (f && s.d <= 10000) ctx.techs[f] = (ctx.techs[f] || 0) + 1; });
+975309	        if (ctxKey() !== before) render();
+975311	    } catch (e) { /* another module's handler failed; keep the plain order */ }
+975312	    if (!answered && ctx.state === 'none') ctx.state = 'nomodule';
+975313	  function ctxKey() { return ctx.state + '|' + (ctx.selected ? ctx.selected.ref : '') + '|' + ctx.sites.map(function (s) { return s.ref; }).join(','); }
+975314	  var S = { doc: null, source: P.offline ? 'offline' : 'loading', rows: [], price: null, priceErr: '', shown: [], key: '', paused: false, hidden: false, fetchedAt: 0 };
+975315	  try { S.hidden = W.localStorage.getItem('p-ticker-hidden') === '1'; } catch (e) { /* none */ }
+975316	  var reducedMQ = W.matchMedia ? W.matchMedia('(prefers-reduced-motion: reduce)') : null;
+975317	  function reduced() { return !!(P.reduced || (reducedMQ && reducedMQ.matches)); }
+975318	  // ---- loading
+975319	    if (P.offline) { S.source = 'offline'; render(); return Promise.resolve(); }
+975320	    return P.data.fetchJSON(LIVE, { cache: false, timeout: 12000 }).then(function (doc) {
+975321	      var rows = rowsOf(doc, Date.now()); if (!rows) throw new Error('invalid headline feed');
+975322	      S.doc = doc; S.rows = rows; S.source = 'live';
+975323	      if (S.source === 'live' && S.doc) return;     // keep the last good live copy; its label still ages honestly
+975324	      return P.data.fetchJSON(SNAPSHOT, { cache: true, timeout: 12000 }).then(function (doc) {
+975325	        var rows = rowsOf(doc, Date.now()); if (!rows) throw new Error('invalid snapshot');
+975326	        S.doc = doc; S.rows = rows; S.source = 'snapshot';
+975327	      }).catch(function () { S.doc = null; S.rows = []; S.source = 'none'; });
+975328	    }).then(function () { S.fetchedAt = now; render(); P.emit('ticker:status', status()); });
+975329	  function loadPrice() {
+975330	    if (P.offline) return;
+975331	    P.data.fetchJSON(PRICE + 'index.json', { timeout: 15000 }).then(function (idx) {
+975332	      if (!idx || idx.schema !== PRICE_SCHEMA + '.index' || idx.unit !== 'GBP/MWh' || !/^\d{4}-\d{2}-\d{2}$/.test(idx.last_date || '') || !Array.isArray(idx.parts)) throw new Error('price index contract');
+975333	      var y = +idx.last_date.slice(0, 4), part = idx.parts.filter(function (p) { return p && p.year === y && p.path === y + '.json'; })[0];
+975334	      if (!part) throw new Error('price year part missing');
+975335	      return P.data.fetchJSON(PRICE + part.path, { timeout: 15000 }).then(function (data) {
+975336	        if (!data || data.schema !== PRICE_SCHEMA || data.unit !== 'GBP/MWh' || !Array.isArray(data.rows)) throw new Error('price year contract');
+975337	        for (var i = data.rows.length - 1; i >= 0; i--) {
+975338	          var r = data.rows[i];
+975339	          if (r && r.priced_periods > 0 && isFinite(r.mean_available_gbp_per_mwh) && isFinite(publicationStamp(r.date))) {
+975340	            S.price = { date: r.date, ms: publicationStamp(r.date), mean: +r.mean_available_gbp_per_mwh, min: r.minimum_observed_gbp_per_mwh, max: r.maximum_observed_gbp_per_mwh,
+975341	              coverage: r.coverage_status, priced: r.priced_periods, expected: r.expected_periods, last: idx.last_date };
+975342	            break;
+975343	        if (!S.price) throw new Error('no priced day');
+975345	    }).catch(function (e) { S.priceErr = (e && e.message) || 'price unavailable'; S.price = null; render(); });
+975346	  // ---- view
+975347	  var host = null, panelBody = null;
+975349	    var lab = feedLabel(S.doc, S.source, Date.now());
+975350	    return { state: lab.state, chip: lab.chip, text: lab.text, source: S.source, items: S.rows.length, generated_at: S.doc ? S.doc.generated_at : null,
+975351	      context: ctx.state, near: S.shown.filter(function (x) { return x.rel && x.rel.score > 0; }).length, hidden: S.hidden, paused: S.paused, reduced: reduced(),
+975352	      price: S.price ? { date: S.price.date, mean: S.price.mean } : null, order: S.shown.map(function (x) { return x.kind === 'price' ? 'price' : x.row.link; }) };
+975353	  function entries() {
+975354	    var now = Date.now(), list = S.rows.map(function (row, i) { return { kind: 'news', row: row, rel: relevance(row), i: i }; });
+975355	    list.sort(function (a, b) { return b.rel.score - a.rel.score || a.i - b.i; });
+975356	    if (S.price) {
+975357	      var at = 0; while (at < list.length && list[at].rel.score > 0) at++;
+975358	      list.splice(at, 0, { kind: 'price', p: S.price, rel: { score: 0, why: [] } });
+975359	    return list;
+975360	  function itemHTML(e, k, now) {
+975361	    if (e.kind === 'price') {
+975362	      return '<span class="p-ticker-tag">MARKET</span><span class="p-ticker-t">GB system sell price £' + e.p.mean.toFixed(2) + '/MWh daily mean — Elexon</span>' +
+975363	        '<span class="p-ticker-d">' + esc(fmtDay(e.p.ms) + ' · ' + age(e.p.ms, now) + ' · historical') + '</span>';
+975364	    var r = e.row;
+975365	    return (e.rel.score > 0 ? '<span class="p-ticker-tag p-ticker-near">NEAR</span>' : (r.category ? '<span class="p-ticker-tag">' + esc(r.category) + '</span>' : '')) +
+975366	      '<span class="p-ticker-t">' + esc(r.title + ' — ' + r.source) + '</span><span class="p-ticker-d' + (r.dt.kind ? '' : ' p-ticker-unk') + '">' + esc(dateText(r.dt, now)) + '</span>';
+975367	    if (S.hidden) { P.hud('top:ticker', null); host = null; P.credit('ticker', null); P.credit('ticker-price', null); renderPanel(); return; }
+975368	    var now = Date.now(), lab = feedLabel(S.doc, S.source, now), list = entries();
+975369	    S.shown = list;
+975370	    var key = JSON.stringify([lab.chip, lab.state, list.map(function (e) { return e.kind === 'price' ? 'p' + e.p.date : e.row.link + (e.rel.score > 0 ? '*' : '') + dateText(e.row.dt, now); })]);
+975371	    if (host && key === S.key && host.parentNode) { sync(); renderPanel(); return; }
+975373	    var items = list.map(function (e, k) { return '<li><button type="button" class="p-ticker-item" data-p-ticker-i="' + k + '">' + itemHTML(e, k, now) + '</button></li>'; }).join('');
+975374	    var copy = list.map(function (e, k) { return '<span class="p-ticker-item">' + itemHTML(e, k, now) + '</span>'; }).join('');
+975375	    var empty = '<li class="p-ticker-msg">' + esc(lab.state === 'loading' ? 'Loading headlines…' : lab.state === 'offline' ? 'Offline: headlines unknown, not zero.' :
+975376	      'Headlines unavailable: ' + lab.text) + '</li>';
+975377	    var html = '<div class="p-ticker" data-state="' + esc(lab.state) + '" role="group" aria-label="Pipeline News ticker">' +
+975378	      '<button type="button" class="p-ticker-chip" data-p-ticker-chip="1" aria-label="Feed status: ' + esc(lab.text) + '" title="' + esc(lab.text) + '">' + esc(lab.chip) + '</button>' +
+975379	      '<div class="p-ticker-vp" tabindex="0" role="region" aria-label="Headlines from Pipeline News; focus or tap to pause">' +
+975380	      '<div class="p-ticker-track"><ul class="p-ticker-list" aria-label="Headlines with publisher and date">' + (list.length ? items : empty) + '</ul>' +
+975381	      (list.length > 1 ? '<div class="p-ticker-list p-ticker-copy" aria-hidden="true" inert>' + copy + '</div>' : '') + '</div></div>' +
+975382	      '<button type="button" class="p-ticker-btn" data-p-ticker-pause="1" aria-pressed="false" aria-label="Pause ticker">❚❚</button>' +
+975383	      '<button type="button" class="p-ticker-btn" data-p-ticker-hide="1" aria-label="Hide ticker (show again from the NEWS tab)">✕</button></div>';
+975384	    host = P.hud('top:ticker', html);
+975385	    if (host) { host.classList.add('p-ticker-host'); firstRow(host); if (!host.hasAttribute('data-p-ticker-wired')) { host.setAttribute('data-p-ticker-wired', '1'); wire(host); } }
+975386	    P.credit('ticker', S.source === 'live' || S.source === 'snapshot' ? CREDIT_NEWS : null);
+975387	    P.credit('ticker-price', S.price ? CREDIT_PRICE : null);
+975388	    sync(); measure(); renderPanel();
+975389	  var focused = false, cardOpen = false;
+975392	    var box = host.querySelector('.p-ticker'); if (!box) return;
+975393	    var still = reduced() || S.paused || focused || cardOpen || S.shown.length < 2;
+975394	    box.setAttribute('data-motion', still ? 'static' : 'flowing');
+975395	    box.setAttribute('data-reduced', reduced() ? 'true' : 'false');
+975396	    var b = host.querySelector('[data-p-ticker-pause]');
+975397	    if (b) { b.setAttribute('aria-pressed', S.paused ? 'true' : 'false'); b.textContent = S.paused ? '▶' : '❚❚'; b.setAttribute('aria-label', S.paused ? 'Resume ticker' : 'Pause ticker'); b.hidden = reduced() || S.shown.length < 2; }
+975399	    var box = host.querySelector('.p-ticker'), list = host.querySelector('ul.p-ticker-list'); if (!box || !list) return;
+975400	    var w = list.getBoundingClientRect().width;
+975401	    box.style.setProperty('--p-ticker-w', w + 'px');
+975402	    box.style.setProperty('--p-ticker-dur', Math.max(20, w / 45) + 's');
+975403	  function wire(el) {
+975404	    el.addEventListener('click', function (e) {
+975405	      var t = e.target && e.target.closest ? e.target : null; if (!t) return;
+975406	      var it = t.closest('[data-p-ticker-i]');
+975407	      if (it) { openItem(+it.getAttribute('data-p-ticker-i')); return; }
+975408	      if (t.closest('[data-p-ticker-pause]')) { S.paused = !S.paused; sync(); return; }
+975409	      if (t.closest('[data-p-ticker-hide]')) { setHidden(true); return; }
+975410	      if (t.closest('[data-p-ticker-chip]')) { openStatus(); }
+975411	    // keyboard focus on a headline holds the strip still (as in Pipeline News); focus on the chip or buttons does not
+975412	    el.addEventListener('focusin', function (e) { focused = !!(e.target.closest && e.target.closest('.p-ticker-vp')); sync(); });
+975413	    el.addEventListener('focusout', function (e) { var vp = el.querySelector('.p-ticker-vp'); if (!vp || !vp.contains(e.relatedTarget)) { focused = false; sync(); } });
+975414	  /* Keep the strip as the first row of the top slot, straight under the core HUD. Lower rows reach the phone's stick
+975415	     and FAST button at 390x844, and a full-width strip there would cover them. Moving our own sub-slot does not
+975416	     change any slot heights. */
+975417	  function firstRow(el) { var par = el.parentNode; if (par && par.firstChild !== el) par.insertBefore(el, par.firstChild); }
+975418	  function setHidden(on) {
+975419	    S.hidden = !!on; try { W.localStorage.setItem('p-ticker-hidden', on ? '1' : '0'); } catch (e) { /* none */ }
+975420	    focused = false; S.key = ''; render();
+975421	    if (on && P.note) P.note('Ticker hidden. Show it again from the NEWS tab.', 3500);
+975422	  function linkBtn(href, text, rel) { return '<a class="pbtn p-ticker-link" href="' + esc(href) + '" target="_blank" rel="' + (rel || 'noopener') + '">' + esc(text) + '</a>'; }
+975423	  function openItem(k) {
+975424	    var e = S.shown[k]; if (!e) return;
+975425	    var now = Date.now(), lab = feedLabel(S.doc, S.source, now), h = '';
+975426	      var p = e.p;
+975427	      h = '<p>£' + esc(p.mean.toFixed(2)) + '/MWh daily mean of available half-hours (observed range £' + esc(String(p.min)) + ' to £' + esc(String(p.max)) + ').</p>' +
+975428	        '<p class="p-ticker-cmeta">Settlement date ' + esc(fmtDay(p.ms)) + ' · ' + esc(age(p.ms, now)) + ' · ' + esc(String(p.priced)) + ' of ' + esc(String(p.expected)) + ' periods priced · ' + esc(String(p.coverage || 'coverage unknown')) + '</p>' +
+975429	        '<p class="p-ticker-cnote">Historical Elexon system sell price from the pinned data-gb-electricity edition that Pipeline News reads (last date ' + esc(p.last) + '). It is not a live quote or forecast.</p>' +
+975430	        '<p class="p-ticker-acts">' + linkBtn(PN_URL, 'Open Pipeline News') + linkBtn(PRICE + 'index.json', 'Source index') + '</p>';
+975431	      P.card({ title: 'GB system sell price', cap: 'MARKET · PIPELINE NEWS SOURCE', html: h });
+975432	      var r = e.row;
+975433	      h = '<p class="p-ticker-cmeta">' + esc(r.source) + ' · ' + (r.dt.kind ? esc(r.dt.kind + ' ' + fmtStamp(r.dt.ms, r.dt.time) + ' · ' + age(r.dt.ms, now)) : '<span class="p-ticker-unk">' + esc(r.dt.note) + '</span>') + '</p>' +
+975434	        ((r.category || r.tech) ? '<p class="p-ticker-cmeta">' + esc([r.category, r.tech ? TECHNOLOGY[r.tech] : ''].filter(Boolean).join(' · ')) + ' (labels read from the headline)</p>' : '') +
+975435	        (r.match ? '<p>Possible match: ' + esc(r.match.name) + ' (REPD ' + esc(r.match.ref) + '). The collector found a name coincidence for review. It is not a confirmed link.</p>' : '') +
+975436	        (e.rel.score > 0 ? '<p class="p-ticker-cnear">Shown first because ' + esc(e.rel.why.join('; ')) + '.</p>' : '') +
+975437	        '<p class="p-ticker-cnote">Feed: ' + esc(lab.text) + '</p>' +
+975438	        '<p class="p-ticker-acts">' + linkBtn(PN_NEWS, 'Open in Pipeline News') + linkBtn(r.link, 'Original · ' + r.source, 'noopener noreferrer') +
+975439	        (r.match ? '<button type="button" class="pbtn" data-p-ticker-repd="' + esc(r.match.ref) + '">REPD ' + esc(r.match.ref) + '</button>' : '') + '</p>';
+975440	      P.card({ title: r.title, cap: 'PIPELINE NEWS HEADLINE', html: h });
+975441	    cardOpen = true; sync();
+975442	  function openStatus() {
+975443	    P.card({ title: 'Ticker feed status', cap: 'PIPELINE NEWS TICKER', html: '<p>' + esc(lab.text) + '</p>' +
+975444	      '<p class="p-ticker-cnote">' + esc(S.rows.length + ' headlines shown, newest first. Refresh is overdue after 36 h. The collector runs at 04:41, 10:41 and 16:41 UTC. ' +
+975445	      (S.price ? 'Market item: settlement date ' + S.price.date + '.' : S.priceErr ? 'Market item unavailable (' + S.priceErr + ').' : '') + ' Local ranking: ' + ctxText()) + '</p>' +
+975446	      '<p class="p-ticker-acts">' + linkBtn(PN_NEWS, 'Open Pipeline News') + '</p>' });
+975447	  function ctxText() {
+975448	    return ctx.state === 'ok' ? ctx.sites.length + ' REPD sites within 25 km; headlines go first only when their own feed entry names one of them.' :
+975449	      ctx.state === 'notloaded' ? 'off until the REPD layer has loaded.' : ctx.state === 'error' ? 'off (REPD register failed to load).' : 'off (no REPD module).';
+975451	    var b = e.target && e.target.closest && e.target.closest('[data-p-ticker-repd]'); if (!b) return;
+975452	    e.preventDefault(); P.emit('repd:show', { ref: b.getAttribute('data-p-ticker-repd') });
+975454	    if (!P.panel) return;
+975455	    var now = Date.now(), lab = feedLabel(S.doc, S.source, now);
+975456	    var rows = (S.shown.length ? S.shown : entries()).map(function (e, k) {
+975457	      if (e.kind === 'price') return '<li><b>MARKET</b> GB system sell price £' + e.p.mean.toFixed(2) + '/MWh · ' + esc(fmtDay(e.p.ms)) + ' (historical)</li>';
+975458	      return '<li>' + (e.rel.score > 0 ? '<b class="p-ticker-near">NEAR</b> ' : '') + '<a href="' + esc(r.link) + '" target="_blank" rel="noopener noreferrer">' + esc(r.title) + '</a> — ' + esc(r.source) +
+975459	        ' · <span class="' + (r.dt.kind ? '' : 'p-ticker-unk') + '">' + esc(r.dt.kind ? r.dt.kind + ' ' + dateText(r.dt, now) : r.dt.note) + '</span></li>';
+975460	    var html = '<div class="p-ticker-panel"><p class="p-ticker-pstat" data-state="' + esc(lab.state) + '">' + esc(lab.text) + '</p>' +
+975461	      '<p><button type="button" class="pbtn" data-p-ticker-toggle="1" aria-pressed="' + (S.hidden ? 'false' : 'true') + '">' + (S.hidden ? 'Show ticker strip' : 'Hide ticker strip') + '</button> ' +
+975462	      linkBtn(PN_NEWS, 'Open Pipeline News') + '</p>' +
+975463	      (rows ? '<ol class="p-ticker-plist">' + rows + '</ol>' : '<p>No headlines to show. Headlines unknown, not zero.</p>') +
+975464	      '<p class="p-ticker-cnote">Pipeline News ' + PN_VERSION + ' (edition ' + PN_EDITION + ') feeds, streamed at run time. Headlines and links only, from public RSS/Atom feeds. Local ranking: ' + esc(ctxText()) + '</p></div>';
+975465	    if (!panelBody) {
+975466	      panelBody = P.panel('ticker', html, { title: 'Pipeline News', icon: 'NEWS', open: false });
+975467	      if (panelBody) panelBody.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('[data-p-ticker-toggle]')) setHidden(!S.hidden); });
+975468	    } else panelBody.innerHTML = html;
+975469	  // ---- wiring
+975470	  if (!S.hidden && P.hud) { host = P.hud('top:ticker', '<div class="p-ticker" data-state="loading"><span class="p-ticker-msg">Loading headlines…</span></div>'); if (host) host.classList.add('p-ticker-host'); }
+975471	  P.on('repd:select', function (d) { if (d && d.ref != null) { ctx.selected = { ref: String(d.ref), at: Date.now() }; render(); } });
+975472	  P.on('repd:ready', function () { askContext(true); });
+975473	  P.on('arrive', function () { askContext(true); });
+975474	  P.on('resize', measure);
+975475	  P.on('ticker:query', function (q) { if (q && typeof q.reply === 'function') q.reply(status()); });
+975476	  P.on('ticker:show', function (q) { setHidden(q && q.hidden === true); });
+975477	  if (reducedMQ && reducedMQ.addEventListener) reducedMQ.addEventListener('change', function () { sync(); });
+975478	  // The shared card has no close event; a tap on the canvas or another card ends "reading".
+975479	  D.addEventListener('pointerdown', function (e) { if (cardOpen && !(e.target.closest && (e.target.closest('#card') || e.target.closest('.p-ticker')))) { cardOpen = false; sync(); } }, true);
+975480	    loadFeed().then(loadPrice);
+975481	    askContext(true);
+975482	    setInterval(function () { askContext(false); }, 15000);
+975483	    setInterval(function () { if (!P.offline) loadFeed(); else render(); }, REFRESH_MS);
+975484	    setInterval(function () { if (!S.hidden) render(); }, 60000);   // ages and the overdue label move with the clock
+975488	<link rel="stylesheet" href="pilot.css"><!--pilot-module-css--><link rel="stylesheet" href="pilot-goto.css"><link rel="stylesheet" href="pilot-modes.css"><link rel="stylesheet" href="pilot-ukpn.css"><link rel="stylesheet" href="pilot-grid.css"><link rel="stylesheet" href="pilot-repd.css"><link rel="stylesheet" href="pilot-vicinity.css"><link rel="stylesheet" href="pilot-lightning.css"><link rel="stylesheet" href="pilot-nav.css"><link rel="stylesheet" href="pilot-dark.css"><link rel="stylesheet" href="pilot-darkfx.css"><link rel="stylesheet" href="pilot-ticker.css"><link rel="stylesheet" href="pilot-subfind.css"></head><body data-pl-nohud>
+975536	<script src="pilot-lidar.js"></script>
+975537	<script src="pilot-dark.js"></script>
+975538	<script src="pilot-darkfx.js"></script>
+975539	<script src="pilot-ticker.js"></script>
+975540	<script src="pilot-subfind.js"></script>
+975652	  function awsLL(lat, lon) {
+975658	  // optional finer ground (pilot-lidar.js): fn(lat, lon, awsHeight) -> metres AMSL, or null to keep AWS
+975659	  var gsrc = null;
+975660	  PILOT.groundSource = function (fn) { gsrc = typeof fn === 'function' ? fn : null; return !!gsrc; };
+975662	    var b = awsLL(lat, lon);
+975663	    if (gsrc) { try { var r = gsrc(lat, lon, b); if (r != null && isFinite(r)) return Math.max(-10, r); } catch (e) { warnOnce('groundSource', e); gsrc = null; } }
+975664	  function ground(x, y) { if (!demOK && !gsrc) return 0; var ll = toLL(x, y); return groundLL(ll[0], ll[1]); }
+976281	"""Tests for the DARK GRID Pilot module (theme/pilot-dark.js + pilot-dark.css; DARK GRID 1 / UMBRA-63).
+976282	Static: contract shell, CSS prefix, GridAtlas band colours and dock-pill style pinned, the vendored site-world
+976283	wireframe grid() byte-identical to its source when that checkout is present, no animation in the module.
+976284	Node: the vendored grid() runs and drapes on a height function.
+976285	Browser (Playwright, skipped without Chromium): builds pilot/ as inject.py publishes it into a temp site, serves
+976286	GridAtlas grid GeoJSON from a local checkout through the grid module's ?ga= override (localhost only; every other
+976287	host is blocked), toggles DARK by button, hash and key, checks the readout, radius, wire ground, frame budget,
+976288	reduced motion, no sideways scroll at 390 px and 44 px tap targets. Screenshots: $DARK_SHOTS (default /tmp/vk/dark).
+976289	Run: python3 -m pytest -q tools/explore/theme/test_pilot_dark.py
+976290	import functools, hashlib, http.server, importlib.util, json, os, re, shutil, socketserver, subprocess, tempfile, threading
+976291	JS = HERE / 'pilot-dark.js'
+976292	CSS = HERE / 'pilot-dark.css'
+976293	SHOTS = Path(os.environ.get('DARK_SHOTS', '/tmp/vk/dark'))
+976294	GA = Path(os.environ.get('GRIDATLAS_DIR', '/home/claude/gridatlas'))
+976295	GA_REL = GA / 'atlas/releases/202608300453-atlas-v9'
+976296	SITE_WORLD = Path(os.environ.get('GEOS_DIR', '/home/claude/src/graphics-engines-open-source')) / \
+976297	    'web/versions/202609262227-site-world/world/layers/ground-grid.mjs'
+976298	ORIGIN = (51.5072, -0.1276)   # central London: dense 400/275/132 kV and many substations
+976299	def js():
+976300	    return JS.read_text()
+976301	# ---------------------------------------------------------------- static
+976302	def test_module_shell():
+976303	    s = re.sub(r'/\*.*?\*/', '', js(), flags=re.S).lstrip()
+976304	    assert s.startswith('(function () {')
+976305	    assert s.index('if (!window.PILOT) return;') < s.index("P.module('dark'")
+976306	    assert 'document.write' not in s and 'eval(' not in s and not re.search(r'\bimport\s+[\w{]', s)
+976307	    assert not re.search(r'window\.\w+\s*=', s), 'no globals'
+976308	def test_no_animation_in_module():
+976309	    s = js()
+976310	    assert 'requestAnimationFrame' not in s and 'setInterval' not in s
+976311	    assert not re.search(r'Math\.sin\([^)]*now', s), 'nothing driven by time'
+976312	def test_css_prefixed_and_touch_targets():
+976313	    css = re.sub(r'/\*.*?\*/', '', CSS.read_text(), flags=re.S)
+976315	        for tok in re.findall(r'[.#]([a-zA-Z][\w-]*)', sel):
+976316	            assert tok.startswith('p-dark-'), tok
+976317	    assert 'min-height: 44px' in css and 'min-width: 44px' in css
+976318	def test_dock_pill_style_matches_gridatlas():
+976319	    css = CSS.read_text()
+976320	    for frag in ('font: 600 11px/1 system-ui', 'background: #081820ed', 'color: #e4f7f7', 'border: 1px solid #367078',
+976321	                 'border-radius: 6px', 'height: 44px'):
+976322	        assert frag in css, frag
+976323	    assert '&nbsp;•' in js(), 'active dot as GridAtlas "SATNAV •"'
+976324	    dock = GA / 'atlas/modules/g204-compact-dock.js'
+976325	    if dock.is_file():
+976326	        d = dock.read_text()
+976327	        for frag in ('background:#081820ed', 'color:#e4f7f7', 'border:1px solid #367078', 'border-radius:6px',
+976328	                     'font:600 11px/1 system-ui,sans-serif', "SATNAV •"):
+976329	            assert frag in d, frag
+976330	def test_band_colours_pinned_to_gridatlas():
+976331	    want = {'400': ('#0054ff', '2.5'), '275': ('#ff0000', '2.0'), '220': ('#ff9900', '1.8'), '132': ('#00cc00', '1.5'), '66': ('#b200ff', '1.2')}
+976332	    for k, (c, w) in want.items():
+976333	        assert re.search(rf"'{k}': \{{ col: '{c}', w: {w} \}}", s), k
+976334	    idx = GA_REL / 'index.html'
+976335	    if idx.is_file():
+976336	        h = idx.read_text()
+976337	        for k, (c, w) in want.items():
+976338	            assert re.search(rf'id: "{k}",\s+label: "{k}kV",\s+color: "{c}", type: "line", width: {w}', h), k
+976339	def test_vendored_wireframe_is_verbatim():
+976340	    block = s.split('// >>> site-world ground-grid begin\n', 1)[1].split('  // <<< site-world ground-grid end', 1)[0]
+976341	    if not SITE_WORLD.is_file():
+976342	        pytest.skip('graphics-engines-open-source checkout not present')
+976343	    assert hashlib.sha256(SITE_WORLD.read_bytes()).hexdigest() == 'eff6bebb995cd463b493bef05e458ab70b34ae511c4b398b21e89fde51201b22'
+976344	    src = SITE_WORLD.read_text().split('\n')
+976345	    want = '\n'.join([src[19][len('export '):]] + [src[57][len('export '):]] + src[58:94] + [src[143]]) + '\n'
+976346	    assert block == want
+976347	def test_vendored_grid_runs_in_node():
+976350	    prog = block + r'''
+976351	const p = grid(0, 0, { spacing: 100, radius: 500 }, (x, y) => x * 0.01 + 5, { origin: [0, 0, 0] });
+976352	const n = 5, segs = (2 * n + 1) * (2 * n) * 2;
+976353	if (p.length !== segs * 6) throw Error('count ' + p.length);
+976354	for (let i = 0; i < p.length; i += 3) if (Math.abs(p[i + 2] - (p[i] * 0.01 + 5)) > 1e-4) throw Error('drape');
+976355	console.log('ok', segs);
+976357	    r = subprocess.run(['node', '-e', prog], capture_output=True, text=True)
+976358	    assert r.returncode == 0 and r.stdout.startswith('ok'), r.stderr
+976359	def test_js_parses():
+976360	    r = subprocess.run(['node', '--check', str(JS)], capture_output=True, text=True)
+976368	browser_only = pytest.mark.skipif(CH is None, reason='Playwright unavailable')
+976373	    tmp = Path(tempfile.mkdtemp(prefix='pilot-dark-'))
+976379	    ga = tmp / 'ga'
+976380	    have_ga = (GA_REL / 'data' / 'grid_400kv.geojson').is_file()
+976381	    if have_ga:   # real GridAtlas files served locally, never copied into cosmic
+976382	        ga.mkdir()
+976383	        for f in ('grid_400kv.geojson', 'grid_275kv.geojson', 'grid_132kv.geojson', 'grid_66kv.geojson', 'grid_substations.geojson'):
+976384	            if (GA_REL / 'data' / f).is_file():
+976385	                shutil.copyfile(GA_REL / 'data' / f, ga / f)
+976387	        def log_message(self, *a, **k):
+976388	    handler = functools.partial(Quiet, directory=str(tmp))
+976391	    base = f'http://127.0.0.1:{srv.server_address[1]}'
+976392	    yield {'url': base + '/pilot/index.html', 'ga': base + '/ga/' if have_ga else None}
+976399	def _open(browser, served, w, h, hash_='', reduced=False, grid_on=True):
+976402	    ctx.route(re.compile(r'^https?://(?!127\.0\.0\.1).*'), lambda r: r.abort())
+976403	    if grid_on:
+976404	        ctx.add_init_script("try{localStorage.setItem('p-grid-on',JSON.stringify({'400':true,'275':true,'132':true,'66':true,subs:true}))}catch(e){}")
+976405	    pg = ctx.new_page(); errs = []
+976406	    pg.on('console', lambda m: errs.append(m.text) if m.type == 'error' and 'net::ERR' not in m.text and 'Failed to load resource' not in m.text else None)
+976407	    q = ('?ga=' + served['ga']) if served['ga'] else '?offline=1'
+976408	    pg.goto(served['url'] + q + f'#at={ORIGIN[0]},{ORIGIN[1]},600' + hash_, wait_until='load')
+976409	    pg.wait_for_function('window.PILOT && PILOT.modules().some(m => m.name === "dark")', timeout=10000)
+976410	    pg.wait_for_timeout(1500)
+976411	    return ctx, pg, errs
+976412	def _dbg(pg):
+976413	    return pg.evaluate("new Promise(r => PILOT.emit('dark:debug', {reply: r}))")
+976414	def _wait_lines(pg, ms=20000):
+976415	    if not pg.evaluate("location.search.indexOf('ga=') >= 0"):
+976416	    pg.wait_for_function("new Promise(r => PILOT.emit('dark:debug', {reply: d => r(d.lines.length >= 2)}))", timeout=ms)
+976417	def _overflow_and_small(pg):
+976418	    return pg.evaluate('''() => {
+976419	      const small = [...document.querySelectorAll('.p-dark-row button')].filter(b => { const r = b.getBoundingClientRect(); return r.width && (r.width < 44 || r.height < 44); }).map(b => b.textContent);
+976420	      return { sx: document.documentElement.scrollWidth > innerWidth, small };
+976422	@browser_only
+976424	def test_toggle_by_button_hash_readout_and_shots(served, browser, w, h):
+976426	    ctx, pg, errs = _open(browser, served, w, h)
+976427	    pg.screenshot(path=str(SHOTS / f'dark-off-{w}x{h}.png'))
+976428	    btn = pg.locator('.p-dark-btn')
+976429	    assert btn.count() == 1 and btn.inner_text().strip() == 'DARK'
+976430	    btn.click()
+976431	    assert btn.get_attribute('aria-pressed') == 'true' and '•' in btn.inner_text()
+976432	    assert 'dark=2' in pg.evaluate('location.hash')
+976433	    assert pg.evaluate("document.documentElement.classList.contains('p-dark-on')")
+976434	    _wait_lines(pg)
+976435	    pg.wait_for_timeout(1800)
+976436	    d = _dbg(pg)
+976437	    assert d['on'] and d['km'] == 2 and d['R'] >= 2000
+976438	    st = pg.locator('.p-dark-status').inner_text()
+976439	    assert 'DARK GRID' in st and 'Focus 2 km' in st and 'Nearest grid:' in st
+976440	    if served['ga']:
+976441	        assert d['near'] and d['near']['d'] < 5000, d['near']   # central London has grid assets within 5 km
+976442	        assert d['halos']['subs'] > 0
+976443	    o = _overflow_and_small(pg)
+976444	    assert not o['sx'] and not o['small'], o
+976445	    pg.screenshot(path=str(SHOTS / f'dark-on-{w}x{h}.png'))
+976446	    # overhead: the focus vignette reads best looking down
+976447	    pg.evaluate(f"PILOT.flyTo({ORIGIN[0]}, {ORIGIN[1]}, {{alt: 3200, dist: 0, pitch: -1.2, instant: true, beacon: false}}).catch(() => 0)")
+976448	    pg.screenshot(path=str(SHOTS / f'dark-overhead-{w}x{h}.png'))
+976449	    pg.locator('.p-dark-chip[data-p-dark-km="5"]').click()
+976450	    assert 'dark=5' in pg.evaluate('location.hash') and _dbg(pg)['km'] == 5
+976451	    pg.locator('.p-dark-chip[data-p-dark="wire"]').click()
+976452	    pg.wait_for_timeout(900)
+976453	    assert 'darkg=wire' in pg.evaluate('location.hash') and _dbg(pg)['ground'] == 'wire'
+976454	    pg.screenshot(path=str(SHOTS / f'dark-wire-5km-{w}x{h}.png'))
+976455	    assert btn.get_attribute('aria-pressed') == 'false' and 'dark=' not in pg.evaluate('location.hash')
+976456	    assert pg.locator('.p-dark-status').count() == 0 or not pg.locator('.p-dark-status').is_visible()
+976459	def test_hash_starts_dark_and_key_toggles(served, browser):
+976460	    ctx, pg, errs = _open(browser, served, 390, 844, hash_='&dark=10&darkg=wire')
+976461	    assert d['on'] and d['km'] == 10 and d['ground'] == 'wire'
+976462	    pg.keyboard.press('k')
+976463	    assert not _dbg(pg)['on']
+976464	    pg.keyboard.press('K')
+976465	    assert _dbg(pg)['on']
+976466	def test_fast_mode_widens_focus_and_events(served, browser):
+976467	    ctx, pg, errs = _open(browser, served, 390, 844, hash_='&dark=1')
+976468	    pg.evaluate("() => { window.__ds = []; PILOT.on('dark:state', s => __ds.push(s)); window.__df = 0; PILOT.on('dark:focus', f => { window.__df++; window.__lf = f; }); }")
+976469	    pg.evaluate('PILOT.setFast(3); PILOT.setSpeed(2500)')
+976470	    pg.wait_for_timeout(2500)
+976471	    assert d['R'] > 5000, d['R']     # 1 km chosen, widened with speed/height
+976472	    assert 'auto' in pg.locator('.p-dark-status').inner_text()
+976473	    ev = pg.evaluate('({n: __ds.length, last: __ds[__ds.length-1], df: __df, lf: window.__lf && Object.keys(window.__lf)})')
+976474	    assert ev['n'] >= 1 and ev['last']['on'] and ev['last']['bands']['400']['col'] == '#0054ff' and ev['last']['glowByDark']
+976475	    assert ev['df'] >= 1 and set(ev['lf']) >= {'lat', 'lon', 'radiusM', 'lines', 'subs'}
+976476	    q = pg.evaluate("new Promise(r => PILOT.emit('dark:query', {reply: (f, s) => r([!!f, s.on])}))")
+976477	    assert q == [True, True]
+976478	    pg.evaluate('PILOT.setFast(0)')
+976479	def test_reduced_motion_and_frame_budget(served, browser):
+976480	    ctx, pg, errs = _open(browser, served, 390, 844, hash_='&dark=2', reduced=True)
+976481	    ms = d['ms']
+976482	    # headless software rendering is slower than a phone GPU; generous ceiling per DARK layer
+976483	    assert ms['grid'] < 12 and ms['mask'] < 6 and ms['ground'] < 8, ms
+976484	    st = pg.evaluate("new Promise(r => PILOT.emit('dark:query', {reply: (f, s) => r(s)}))")
+976485	    assert st['reduced'] is True
+976486	    a = pg.screenshot(); pg.wait_for_timeout(400); b = pg.screenshot()
+976487	    pg.screenshot(path=str(SHOTS / 'dark-reduced-390x844.png'))
+976488	"""Tests for the dark Pilot effects layer, theme/pilot-darkfx.js + pilot-darkfx.css (DARK GRID 2, NOCTILUCENT-27).
+976489	Static checks (contract shell, honesty captions, reduced-motion guards, no data words that imply measured flow,
+976490	ratings or fault paths) and Playwright checks at 390x844 and 1366x768, offline (?offline=1, no external hosts).
+976491	The browser tests drive the module through the agreed event API exactly as pilot-dark.js (UMBRA-63) does:
+976492	'dark:state' {on,...} and 'dark:focus' {lines, subs}. The focus set is a SYNTHETIC TEST FIXTURE (a made-up radial
+976493	network round Cambridge), not real grid data. Frame cost is measured by the module itself (performance.now()
+976494	round every fx draw) and must stay under 4 ms per frame at 390x844.
+976495	Screenshots: $DARK_SHOTS (default /tmp/vk/dark).
+976496	Run: python3 -m pytest -q tools/explore/theme/test_pilot_darkfx.py
+976497	import functools, http.server, importlib.util, json, math, os, re, shutil, socketserver, statistics, tempfile, threading
+976498	JS = HERE / 'pilot-darkfx.js'
+976499	CSS = HERE / 'pilot-darkfx.css'
+976501	BUDGET_MS = 4.0
+976502	def _src():
+976503	    return JS.read_text(encoding='utf-8')
+976504	def _code():
+976505	    return re.sub(r'/\*.*?\*/', '', _src(), flags=re.S)
+976506	def test_module_shell_and_registration():
+976507	    js = _code().lstrip()
+976508	    assert js.startswith('(function () {')
+976509	    i_guard, i_reg = js.index('if (!window.PILOT) return;'), js.index("P.module('darkfx'")
+976510	    assert i_guard < i_reg
+976511	    assert 'eval(' not in js and 'document.write' not in js and not re.search(r'\bimport\s*\(|<script', js)
+976512	    assert not re.search(r'\bfetch\(|fetchJSON|fetchText|XMLHttpRequest', js), 'fx draws only what pilot-dark.js / pilot-lightning give it'
+976513	    assert not re.search(r'shadowBlur|setLineDash|filter\s*=', js), 'no shadowBlur / dashing / filters (slow on phones): pre-rendered sprites and a quarter-res bloom'
+976514	def test_layer_ids_orders_and_css_prefix():
+976515	    js = _code()
+976516	    for lid, order in (('darkfx-sky', 2), ('darkfx', 34), ('darkfx-nodes', 54), ('darkfx-flash', 76)):
+976517	        assert re.search(rf"id: '{lid}'[^}}]*?order: {order}\b", js, re.S), lid
+976518	    assert not re.search(r'\bpick\s*:', js), 'fx layers never take taps'
+976519	            assert tok.startswith('p-darkfx-'), tok
+976520	def test_honesty_captions_present():
+976521	    s = _src()
+976522	    for t in ('decorative, not measured power flow', 'not a power direction', 'network adjacency only',
+976523	              'not a power flow, rating or fault path', 'optical flash, not a ground strike', 'risk screening'):
+976524	        assert t in s, t
+976525	    # every mention of power flow / fault path / rating in UI text is a negation
+976526	    for m in re.finditer(r'power flow|fault path|rating', s):
+976527	        before = s[max(0, m.start() - 60):m.start()].lower()
+976528	        assert re.search(r'\bnot\b|\bnever\b|\bno\b', before), s[max(0, m.start() - 60):m.end()]
+976529	    assert not re.search(r'\bMW\b|\bamps?\b|\bloading\b|\bcapacity\b', _code(), re.I), 'no measured-quantity words'
+976530	def test_animation_is_guarded_by_reduced_motion():
+976531	    assert 'var REDUCED = !!P.reduced' in js
+976532	    assert 'if (!REDUCED && q >= 1) {' in js, 'flow dashes only without reduced motion'
+976533	    assert 'if (REDUCED || !st.cand.length)' in js, 'no lightning flicker under reduced motion'
+976534	    assert 'var f = REDUCED ? 1 :' in js, 'pulse is static under reduced motion'
+976535	def test_bolts_stop_above_ground():
+976536	    m = re.search(r'BOLT_TOP = (\d+), BOLT_STOP = (\d+)', _code())
+976537	    assert m and int(m.group(2)) >= 200 and int(m.group(1)) > int(m.group(2))
+976538	def _fixture():
+976539	    """SYNTHETIC radial network round ORIGIN (test only, not real data): 1 hub, 12 spokes of 3 sections, a ring."""
+976540	    la0, lo0 = ORIGIN
+976541	    kx = 1 / (111320 * math.cos(math.radians(la0))); ky = 1 / 111320
+976542	    lines, subs = [], [{'id': 'hub', 'name': 'Fixture hub', 'kv': 400, 'lat': la0, 'lon': lo0}]
+976543	    kvs = [400, 275, 132, 132, 66, 33]
+976544	    for s in range(12):
+976545	        a = s / 12 * 2 * math.pi; kv = kvs[s % len(kvs)]
+976546	        for sec in range(3):
+976547	            r0, r1 = 150 + sec * 900, 150 + (sec + 1) * 900
+976548	            ll = []
+976549	            for k in range(41):
+976550	                r = r0 + (r1 - r0) * k / 40; w = 40 * math.sin(k / 6 + s)
+976551	                x, y = math.sin(a) * r + math.cos(a) * w, math.cos(a) * r - math.sin(a) * w
+976552	                ll += [la0 + y * ky, lo0 + x * kx]
+976553	            lines.append({'id': f's{s}-{sec}', 'kv': kv, 'll': ll})
+976554	            subs.append({'id': f'n{s}-{sec}', 'name': f'Fixture {s}-{sec}', 'kv': kv, 'lat': ll[-2], 'lon': ll[-1]})
+976555	    ring = []
+976556	    for k in range(241):
+976557	        a = k / 240 * 2 * math.pi; r = 1950
+976558	        ring += [la0 + math.cos(a) * r * ky, lo0 + math.sin(a) * r * kx]
+976559	    lines.append({'id': 'ring', 'kv': 132, 'll': ring})
+976560	    return {'lat': la0, 'lon': lo0, 'radiusM': 3000, 'lines': lines, 'subs': subs}
+976561	FIX = _fixture()
+976562	    tmp = Path(tempfile.mkdtemp(prefix='pilot-darkfx-'))
+976569	    pg.wait_for_timeout(1000)
+976570	    assert pg.evaluate("PILOT.modules().some(m => m.name === 'darkfx')"), 'darkfx not loaded'
+976572	def _go_dark(pg):
+976573	    la, lo = ORIGIN
+976574	    pg.evaluate(f'PILOT.flyTo({la}, {lo}, {{instant: true, alt: 900, dist: 2600, hdg: 20}})')
+976575	    pg.wait_for_timeout(300)
+976576	    pg.evaluate(f"""(() => {{ PILOT.emit('dark:state', {{on: true, lat: {la}, lon: {lo}, radiusM: 3000, glowByDark: false}});
+976577	                             PILOT.emit('dark:focus', {json.dumps(FIX)}); }})()""")
+976578	    pg.wait_for_timeout(600)
+976579	def _frame_costs(pg, ms=2000):
+976580	    pg.evaluate('PILOT.darkfx._test.state.samples.length = 0')
+976581	    pg.wait_for_timeout(ms)
+976582	    return pg.evaluate('PILOT.darkfx._test.state.samples.slice()')
+976583	SWAY = """PILOT.steer(() => { const t = performance.now() / 1000;
+976584	    return {speed: 0, hdg: (380 + 25 * Math.sin(t)) % 360, pitch: -0.32 + 0.08 * Math.sin(t * 1.3)}; })"""
+976585	def _measure(pg, raster, runs=3):
+976586	    """Frame cost of all fx layers while the camera sways (bloom/paths rebuilt every frame).
+976587	    raster=False: script time, as PILOT.debug() layer ms. raster=True: each fx layer flushes the canvas before and
+976588	    after drawing (getImageData 1 px), so rasterising is included (an upper bound: it adds the readback itself).
+976589	    Best of `runs` (the CI box is shared; the best run is the least disturbed one)."""
+976590	    pg.evaluate(f'PILOT.darkfx._test.state.measure = {str(raster).lower()}')
+976591	    for _ in range(runs):
+976592	        c = _frame_costs(pg)
+976593	        r = {'frames': len(c), 'p50_ms': round(statistics.median(c), 3), 'p95_ms': round(_p95(c), 3), 'max_ms': round(max(c), 3)}
+976594	        if best is None or r['p95_ms'] < best['p95_ms']:
+976595	            best = r
+976596	    pg.evaluate('PILOT.darkfx._test.state.measure = false')
+976598	def _p95(xs):
+976599	    xs = sorted(xs); return xs[min(len(xs) - 1, int(len(xs) * 0.95))]
+976600	def test_darkfx_draws_within_budget(served, browser, w, h):
+976602	    st0 = pg.evaluate('PILOT.darkfx.status()')
+976603	    assert st0['active'] is False, 'inactive until pilot-dark.js says dark is on'
+976604	    _go_dark(pg)
+976605	    s = pg.evaluate('PILOT.darkfx.status()')
+976606	    assert s['active'] and s['animating'] and s['lines'] == len(FIX['lines']) and s['subs'] == len(FIX['subs']), s
+976607	    lay = {d['id']: d for d in pg.evaluate('PILOT.darkfx._test.layers()')}
+976608	    assert lay['darkfx']['segs'] > 100 and lay['darkfx-nodes']['n'] > 5, lay
+976609	    cap = pg.evaluate("(document.querySelector('[data-p-darkfx-cap]') || {}).textContent || ''")
+976610	    assert 'decorative, not measured power flow' in cap, cap
+976611	    pg.screenshot(path=str(SHOTS / f'fx-{w}x{h}.png'))
+976612	    pg.evaluate(SWAY)
+976614	    rec = {'viewport': f'{w}x{h}', 'camera': 'swaying (paths and bloom rebuilt every frame)', 'segments': lay['darkfx']['segs'],
+976615	           'vertices': lay['darkfx']['verts'], 'nodes': lay['darkfx-nodes']['n'], 'load_avg': os.getloadavg()[0], 'cpus': os.cpu_count(), 'quality': {}}
+976616	    for q in (2, 1, 0):   # quality locked so each level is measured on its own (adaptive stepping off)
+976617	        pg.evaluate(f'(() => {{ const s = PILOT.darkfx._test.state; s.lockQ = true; s.quality = {q}; s.bloomKey = ""; }})()')
+976618	        pg.wait_for_timeout(300)
+976619	        rec['quality'][q] = {'script': _measure(pg, raster=False, runs=2), 'raster_inclusive': _measure(pg, raster=True, runs=1)}
+976620	    pg.evaluate('PILOT.darkfx._test.state.lockQ = false')
+976621	    (SHOTS / f'fx-budget-{w}x{h}.json').write_text(json.dumps(rec, indent=1))
+976622	    if w == 390 and os.getloadavg()[0] / (os.cpu_count() or 1) > 3:
+976623	        pytest.skip(f'box overloaded (load {os.getloadavg()[0]:.1f} on {os.cpu_count()} CPUs): timings recorded in fx-budget-{w}x{h}.json, not gated')
+976624	    if w == 390:
+976625	        # gate: quality 1 (start level) and 0. Quality 2 (bloom) is only entered by the adaptive step-up after ~4 s at
+976626	        # > 56 fps and < 1.4 ms, i.e. on devices with headroom; its numbers are recorded, not gated.
+976627	        for q in (1, 0):
+976628	            r = rec['quality'][q]['script']
+976629	            assert r['frames'] > 30 and r['p95_ms'] < BUDGET_MS, f'quality {q}: fx script time p95 {r["p95_ms"]} ms >= {BUDGET_MS} ms at 390x844: {rec}'
+976630	    pg.evaluate('PILOT.steer(null)')
+976633	    # off again: layers hidden, caption gone
+976634	    pg.evaluate("PILOT.emit('dark:state', {on: false})")
+976635	    pg.wait_for_timeout(200)
+976636	    assert pg.evaluate('PILOT.darkfx.status().active') is False
+976637	    assert pg.evaluate("!document.querySelector('[data-p-darkfx-cap]')")
+976639	def test_budget_phone_cpu_throttled(served, browser):
+976640	    """Phone proxy: 4x CPU throttle at 390x844, camera swaying, adaptive quality on. Recorded in fx-budget-390x844-cpu4x.json."""
+976642	    cdp = ctx.new_cdp_session(pg); cdp.send('Emulation.setCPUThrottlingRate', {'rate': 4})
+976643	    pg.wait_for_timeout(3000)   # let the adaptive quality settle
+976644	    script = _measure(pg, raster=False)
+976645	    rec = {'viewport': '390x844', 'cpu_throttle': 4, 'script': script, 'quality': pg.evaluate('PILOT.darkfx.status().quality'),
+976646	           'load_avg': os.getloadavg()[0], 'cpus': os.cpu_count()}
+976647	    (SHOTS / 'fx-budget-390x844-cpu4x.json').write_text(json.dumps(rec, indent=1))
+976648	    pg.screenshot(path=str(SHOTS / 'fx-390x844-cpu4x.png'))
+976649	    assert script['frames'] >= 5, rec   # recorded as a phone proxy; quality adapts, the hard gate is the 390x844 test above
+976650	def test_substation_tap_pulse_is_adjacency_only(served, browser):
+976651	    pg.evaluate(f"PILOT.emit('pick', {{layer: 'grid-subs', item: {{id: 'grid-sub-1', title: 'Fixture hub', lat: {la}, lon: {lo}}}}})")
+976652	    assert s['pulse'], s
+976653	    seq = pg.evaluate('PILOT.darkfx._test.state.pulse.seq.map(x => [x.hop, x.li])')
+976654	    hops = [h for h, _ in seq]
+976655	    assert hops == sorted(hops) and hops[0] == 0 and max(hops) >= 2, seq
+976656	    first = {li for h, li in seq if h == 0}
+976657	    assert first == {i for i, L in enumerate(FIX['lines']) if L['id'].endswith('-0')}, 'hop 0 = the 12 spokes whose mapped end meets the hub'
+976658	    assert 'network adjacency only' in cap and 'not a power flow, rating or fault path' in cap, cap
+976659	    pg.screenshot(path=str(SHOTS / 'fx-pulse-390x844.png'))
+976660	    pg.wait_for_timeout(4500)
+976661	    assert pg.evaluate('PILOT.darkfx.status().pulse') is False, 'pulse ends by itself'
+976662	def test_lightning_flashes_stop_above_ground_with_captions(served, browser):
+976664	    # SYNTHETIC flashes (test only) in the packFlashes shape pilot-lightning uses
+976665	    fl = {'on': True, 'lat': [la + 0.004 * k for k in range(-3, 4)], 'lon': [lo + 0.006 * ((k * 5) % 7 - 3) for k in range(7)],
+976666	          't': [0] * 7, 'id': [f'fx-test-{k}' for k in range(7)]}
+976667	    pg.evaluate(f"PILOT.emit('lightning:flashes', {json.dumps(fl)})")
+976668	    assert s['bolts'] == 7 and s['flashSource'] == 'event', s
+976669	    assert 'optical flash, not a ground strike' in cap and 'risk screening' in cap, cap
+976670	    agl = pg.evaluate('PILOT.darkfx._test.state.cand.map(b => b.pts[b.pts.length - 1][2] - b.ground)')
+976671	    assert min(agl) >= 300, f'strokes must stop above the ground: {agl}'
+976672	    shot = False
+976673	    for _ in range(160):   # wait for a flash to be on screen, then capture it
+976674	        if pg.evaluate('PILOT.darkfx._test.state.drawnBolts') > 0:
+976675	            pg.screenshot(path=str(SHOTS / 'fx-flash-1366x768.png')); shot = True; break
+976676	        pg.wait_for_timeout(50)
+976677	    assert shot or pg.evaluate('PILOT.darkfx._test.state.bolts') > 0, 'no flash drawn in 8 s'
+976678	    assert pg.evaluate('PILOT.darkfx._test.state.minBoltAgl') >= 300
+976679	    pg.evaluate("PILOT.emit('lightning:flashes', {on: false})")
+976680	    pg.wait_for_timeout(1300)
+976681	    assert pg.evaluate('PILOT.darkfx.status().bolts') == 0
+976682	def test_reduced_motion_nothing_animates(served, browser):
+976684	    pg.evaluate(f"PILOT.emit('lightning:flashes', {{on: true, lat: [{la}], lon: [{lo + 0.004}], t: [0], id: ['fx-test-r']}})")
+976685	    assert s['reduced'] and s['active'] and not s['animating'], s
+976686	    pg.wait_for_timeout(8000)
+976687	    assert pg.evaluate('PILOT.darkfx._test.state.bolts') == 0, 'no lightning flicker under reduced motion'
+976688	    assert 'nothing animates' in cap, cap
+976689	    pg.screenshot(path=str(SHOTS / 'fx-reduced-390x844.png'))
+976690	def test_effects_toggle_and_glow_handover(served, browser):
+976691	    pg.evaluate("PILOT.emit('darkfx:set', {on: false})")
+976692	    assert s['on'] is False and s['active'] is False
+976693	    assert 'Effects off' in pg.evaluate("(document.querySelector('[data-p-darkfx-cap]') || {}).textContent || ''")
+976694	    pg.evaluate("PILOT.emit('darkfx:set', {on: true}); PILOT.emit('dark:state', {on: true, glowByDark: true})")
+976695	    assert pg.evaluate('PILOT.darkfx.status().active') and pg.evaluate('PILOT.darkfx._test.state.glowByDark')
+976696	"""Tests for the LiDAR proof of concept (TRIGPOINT-62): tools/lidar (fetch + tile builder), the workflow
+976697	.github/workflows/lidar-tr06.yml, and the Pilot reader theme/pilot-lidar.js.
+976698	Browser tests drive the published Pilot page (inject.py copy_assets + sync_pilot, as test_pilot_browser.py does) at
+976699	390x844 with a small FIXTURE tile set made here at test time: synthetic Terrarium tiles whose heights are a known
+976700	plane plus 2 cm noise (not real data). All non-local requests are aborted, so no external host is contacted.
+976701	Skips: GDAL tests without osgeo; browser tests without Playwright/Chromium.
+976702	Run: python3 -m pytest -q tools/explore/theme/test_pilot_lidar.py   (PILOT_LIDAR_REPORT=path writes measurements)
+976703	import functools, http.server, importlib.util, io, json, math, os, re, shutil, socketserver, sys, tempfile, threading, time
+976704	REPO = HERE.parents[2]
+976705	LIDAR = REPO / 'tools' / 'lidar'
+976706	WF = REPO / '.github' / 'workflows' / 'lidar-tr06.yml'
+976707	JS = HERE / 'pilot-lidar.js'
+976708	CREDIT = 'Contains Environment Agency information © Environment Agency and/or database right, OGL v3'
+976709	SITE = (51.3330, 0.9130)          # Cleve Hill, Faversham (fixture centre)
+976710	REPORT = os.environ.get('PILOT_LIDAR_REPORT')
+976711	def _load(name, path):
+976713	    m = importlib.util.module_from_spec(spec); sys.modules[name] = m; spec.loader.exec_module(m); return m
+976714	def _report(key, val):
+976715	    if REPORT:
+976716	        p = Path(REPORT); d = json.loads(p.read_text()) if p.is_file() else {}
+976717	        d[key] = val; p.write_text(json.dumps(d, indent=1))
+976718	# ---------------------------------------------------------------- tools/lidar: pure parts
+976719	fetch = _load('lidar_fetch_dtm', LIDAR / 'fetch_dtm.py')
+976720	@pytest.mark.parametrize('ref,en', [('TR06', (600000, 160000)), ('TQ38', (530000, 180000)), ('NT60', (360000, 600000)),
+976721	                                    ('SU12', (410000, 120000)), ('SV00', (0, 0)), ('tr06', (600000, 160000))])
+976722	def test_os_square_to_easting_northing(ref, en):
+976723	    assert fetch.os_ref_to_en(ref) == en
+976724	def test_os_square_rejects_bad_refs():
+976725	    for bad in ('TR0', 'TR0612', '1R06', ''):
+976727	            fetch.os_ref_to_en(bad)
+976728	def test_sourcecoop_fallback_names_cover_the_four_5km_tiles(monkeypatch):
+976729	    monkeypatch.setattr(fetch, '_get', lambda *a, **k: (_ for _ in ()).throw(OSError('offline')))
+976730	    hrefs = fetch.sourcecoop_hrefs('TR06')
+976731	    assert sorted(h.rsplit('/', 1)[1] for h in hrefs) == sorted(f'TR06{q}_DTM_1m.tif' for q in ('ne', 'nw', 'se', 'sw'))
+976732	    assert all(h.startswith('https://data.source.coop/rebalance-earth/ea-dem/DTM/DEFLATE/') for h in hrefs)
+976733	np = pytest.importorskip('numpy')
+976735	    build = _load('lidar_build_tiles', LIDAR / 'build_tiles.py')
+976736	except Exception as e:                     # Pillow missing
+976737	    build = None
+976738	def test_terrarium_round_trip_and_nodata():
+976739	    if build is None:
+976740	        pytest.skip('build_tiles needs Pillow')
+976741	    h = np.array([[0.0, 1.03125, -4.5, np.nan], [123.456, 7.9, 300.0, 15.0]], np.float32)
+976742	    for vstep in (0, 0.0625, 0.25):
+976743	        rgba = build.terrarium_encode(h, vstep)
+976744	        back = build.terrarium_decode(rgba)
+976746	        assert np.all(np.isnan(back[~ok])) and np.all(rgba[~ok][:, 3] == 0)
+976747	        assert np.max(np.abs(back[ok] - h[ok])) <= max(vstep / 2, 0) + 1 / 256 + 1e-6
+976748	    rgba = build.terrarium_encode(np.full((256, 256), 10.0, np.float32), 0.0625)
+976749	    from PIL import Image
+976750	    im = Image.open(io.BytesIO(build.encode_image(rgba, 'png')))
+976751	    assert im.mode == 'RGB' and im.size == (256, 256), 'full tiles are written without alpha'
+976752	def test_tile_grid_matches_web_mercator():
+976753	    assert abs(build.tile_res(16) - 2.388657133911758) < 1e-9
+976754	    x, y = build.lonlat_to_tile(SITE[1], SITE[0], 16)
+976755	    w, s, e, n = build.tile_bounds_3857(int(x), int(y), 16)
+976756	    assert abs((e - w) - 256 * build.tile_res(16)) < 1e-6 and abs((n - s) - (e - w)) < 1e-6
+976757	    rng = build.tile_range((0.89, 51.32, 0.93, 51.35), 16)
+976758	    assert rng[0] <= int(x) <= rng[2] and rng[1] <= int(y) <= rng[3]
+976759	    tile_m = (e - w) * math.cos(math.radians(SITE[0]))
+976760	    assert 380 < tile_m < 384, 'z16 block is ~382 m at Faversham (VERDICT section 3)'
+976761	def _gdal():
+976762	        from osgeo import gdal, osr
+976763	        gdal.UseExceptions(); return gdal, osr
+976765	def test_builder_end_to_end_on_synthetic_bng_dtm(tmp_path):
+976766	    """A synthetic 1 m DTM in EPSG:27700 (a plane in E/N plus a no-data strip) -> tiles; decoded heights must match
+976767	    the plane at the same ground point, transformed with the same PROJ operation."""
+976768	    gdal, osr = _gdal()
+976769	    if gdal is None or build is None:
+976770	        pytest.skip('needs GDAL Python bindings (apt python3-gdal) and Pillow')
+976771	    e0, n0, size = 602500, 163500, 1500
+976772	    yy, xx = np.mgrid[0:size, 0:size].astype(np.float64)
+976773	    E, N = e0 + xx + 0.5, n0 + size - yy - 0.5
+976774	    h = (5 + 0.01 * (E - e0) + 0.004 * (N - n0)).astype(np.float32)
+976775	    h[:200, :] = -9999
+976776	    src = tmp_path / 'syn.tif'
+976777	    d = gdal.GetDriverByName('GTiff').Create(str(src), size, size, 1, gdal.GDT_Float32)
+976778	    d.SetGeoTransform((e0, 1, 0, n0 + size, 0, -1)); sr = osr.SpatialReference(); sr.ImportFromEPSG(27700)
+976779	    d.SetProjection(sr.ExportToWkt()); b = d.GetRasterBand(1); b.SetNoDataValue(-9999); b.WriteArray(h); d = None
+976780	    out = tmp_path / 'site' / 'lidar'
+976781	    rc = build.main(['--src', str(src), '--square', 'TR06', '--bng', '602600', '163600', '603900', '164900',
+976782	                     '--out', str(out), '--zooms', '15', '16', '--vstep', '0'])
+976784	    idx = json.loads((out / 'index.json').read_text())
+976785	    sq = idx['squares'][0]
+976786	    assert sq['attribution'] == CREDIT and sq['licence'] == 'OGL-3.0' and sq['encoding'] == 'terrarium'
+976787	    assert sq['tiles_url'] == 'tr06/{z}/{x}/{y}.png'
+976788	    for k, n in sq['tiles'].items():
+976789	        assert (out / 'tr06' / f'{k}.png').stat().st_size == n, k
+976790	    assert sq['total_bytes'] == sum(sq['tiles'].values())
+976791	    assert set(sq['stats']) == {'15', '16'} and sq['stats']['16']['count'] == sum(1 for k in sq['tiles'] if k.startswith('16/'))
+976792	    assert (tmp_path / 'site' / 'lidar-tr06.pmtiles').stat().st_size > 1000 or importlib.util.find_spec('pmtiles') is None
+976793	    # a ground point well inside the data: BNG -> lon/lat with the same PROJ choice, then sample the z16 tile
+976794	    sr.SetAxisMappingStrategy(osr.OAMS_TRADITIONAL_GIS_ORDER)
+976795	    wgs = osr.SpatialReference(); wgs.ImportFromEPSG(4326); wgs.SetAxisMappingStrategy(osr.OAMS_TRADITIONAL_GIS_ORDER)
+976796	    tr = osr.CoordinateTransformation(sr, wgs)
+976798	    for Ept, Npt in ((603000, 164000), (603400, 164300), (602800, 163800)):
+976799	        lon, lat = tr.TransformPoint(Ept, Npt)[:2]
+976800	        x, y = build.lonlat_to_tile(lon, lat, 16)
+976801	        p = out / 'tr06' / '16' / str(int(x)) / f'{int(y)}.png'
+976802	        a = np.asarray(Image.open(p).convert('RGBA'))
+976803	        px, py = int((x - int(x)) * 256), int((y - int(y)) * 256)
+976804	        got = build.terrarium_decode(a)[py, px]
+976805	        want = 5 + 0.01 * (Ept - e0) + 0.004 * (Npt - n0)
+976806	        worst = max(worst, abs(got - want))
+976807	    # one z16 pixel is ~1.5 m on the ground; the plane rises <= 0.0108 m/m, so nearest-pixel error < 0.03 m
+976808	    assert worst < 0.05, f'height misplaced by {worst:.3f} m'
+976809	    # the no-data strip (north) is transparent
+976810	    alpha0 = 0
+976811	    for k in sq['tiles']:
+976812	        if k.startswith('16/'):
+976813	            im = Image.open(out / 'tr06' / f'{k}.png')
+976814	            if im.mode == 'RGBA' and (np.asarray(im)[..., 3] == 0).any():
+976815	                alpha0 += 1
+976816	    assert alpha0 > 0, 'no-data pixels must be alpha 0'
+976817	# ---------------------------------------------------------------- workflow (static)
+976818	def _wf():
+976820	    return yaml.safe_load(WF.read_text()), WF.read_text()
+976821	def test_workflow_dispatch_only_commits_nothing():
+976822	    wf, text = _wf()
+976823	    on = wf.get('on', wf.get(True))
+976824	    assert list(on) == ['workflow_dispatch'], f'triggers {list(on)}'
+976825	    assert set(on['workflow_dispatch']['inputs']) >= {'square', 'source', 'format', 'vstep', 'release'}
+976826	    assert wf['permissions'] == {'contents': 'write'}
+976827	    assert not re.search(r'git\s+(push|commit|add)\b', text), 'the workflow must not commit or push'
+976828	    steps = wf['jobs']['build']['steps']
+976829	    uses = [s.get('uses', '') for s in steps]
+976830	    assert any(u.startswith('actions/upload-artifact@') for u in uses)
+976831	    run = '\n'.join(s.get('run', '') for s in steps)
+976832	    for need in ('apt-get install', 'gdal-bin', 'python3-gdal', 'projsync', 'OSTN15', 'fetch_dtm.py', 'build_tiles.py',
+976833	                 'gh release upload', 'GITHUB_STEP_SUMMARY', '--max-total-mb'):
+976834	        assert need in run, need
+976835	def test_workflow_sources_are_free_and_named():
+976836	    src = (LIDAR / 'fetch_dtm.py').read_text()
+976837	    assert 'https://data.source.coop/rebalance-earth/ea-dem/' in src
+976838	    assert 'environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs' in src
+976839	    assert 'time.sleep(pause)' in src and 'pause: float = 40.0' in src, 'EA WCS polite pace (>= 40 s)'
+976840	# ---------------------------------------------------------------- pilot-lidar.js (static)
+976841	def test_module_shape_and_credit():
+976842	    s = JS.read_text()
+976843	    assert re.search(r"\(function \(\) \{\s*'use strict';\s*if \(!window\.PILOT\) return;", s)
+976844	    assert "P.module('lidar'" in s
+976845	    assert CREDIT in s
+976846	    assert not re.search(r'https?://(?!www\.nationalarchives)', s.split('*/', 1)[1]), 'no hard-coded external host'
+976847	    assert 'P.offline' in s and "flag === '0'" in s
+976848	    assert 'navigator.connection' in s and 'createImageBitmap' in s and 'MAX_TILES = 120' in s
+976849	# ---------------------------------------------------------------- browser: fixture tiles + Playwright at 390x844
+976850	def _txy(lat, lon, z):
+976851	    n = 2 ** z; r = math.radians(lat)
+976852	    return (lon + 180) / 360 * n, (1 - math.log(math.tan(r) + 1 / math.cos(r)) / math.pi) / 2 * n
+976853	def _plane(u, v, U0, V0):
+976854	    """Fixture height (metres) at z16 global pixel coordinates (u, v)."""
+976855	    return 5 + 0.02 * (u - U0) + 0.01 * (v - V0)
+976856	def make_fixture(root: Path) -> dict:
+976857	    """lidar/index.json + lidar/fx/{z}/{x}/{y}.png: 5x5 z16, 3x3 z15, 2x2 z14 around SITE. Plane + 2 cm noise;
+976858	    the north-west z16 tile has its top half as no data (alpha 0). FIXTURE ONLY, not real heights."""
+976859	    rng = np.random.default_rng(7)
+976860	    cx, cy = (int(c) for c in _txy(SITE[0], SITE[1], 16))
+976861	    U0, V0 = (cx - 2) * 256, (cy - 2) * 256
+976862	    tiles = {}
+976863	    for z, half in ((16, 2), (15, 1), (14, 1)):
+976864	        k = 2 ** (16 - z)
+976865	        zx, zy = cx // k, cy // k
+976866	        xs = range(zx - half, zx + half + 1) if z != 14 else range(zx, zx + 2)
+976867	        ys = range(zy - half, zy + half + 1) if z != 14 else range(zy, zy + 2)
+976868	        for ty in ys:
+976869	            for tx in xs:
+976870	                j, i = np.mgrid[0:256, 0:256].astype(np.float64)
+976871	                u, v = (tx * 256 + i + 0.5) * k, (ty * 256 + j + 0.5) * k
+976872	                h = _plane(u, v, U0, V0) + rng.uniform(-0.02, 0.02, (256, 256))
+976873	                val = h + 32768; fl = np.floor(val)
+976874	                a = np.stack([fl // 256, fl % 256, np.floor((val - fl) * 256), np.full_like(fl, 255)], -1).astype(np.uint8)
+976875	                if z == 16 and tx == cx - 2 and ty == cy - 2:
+976876	                    a[:128, :, :] = 0
+976877	                b = io.BytesIO(); Image.fromarray(a, 'RGBA').save(b, 'PNG', optimize=True)
+976878	                p = root / 'lidar' / 'fx' / str(z) / str(tx) / f'{ty}.png'
+976879	                p.parent.mkdir(parents=True, exist_ok=True); p.write_bytes(b.getvalue())
+976880	                tiles[f'{z}/{tx}/{ty}'] = len(b.getvalue())
+976881	    def ll(x, y, z):
+976882	        n = 2 ** z; return math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * y / n)))), x / n * 360 - 180
+976883	    n_, w_ = ll(cx - 2, cy - 2, 16); s_, e_ = ll(cx + 3, cy + 3, 16)
+976884	    st = {}
+976885	    for z in ('14', '15', '16'):
+976886	        s = [v for k, v in tiles.items() if k.startswith(z + '/')]
+976887	        st[z] = {'count': len(s), 'bytes_total': sum(s), 'bytes_mean': round(sum(s) / len(s))}
+976888	    idx = {'schema': 'cosmic.lidar-index.v1', 'generated_utc': 'fixture', 'squares': [{
+976889	        'id': 'FX', 'bbox': [w_, s_, e_, n_], 'zooms': [14, 15, 16], 'encoding': 'terrarium', 'format': 'png',
+976890	        'tiles_url': 'fx/{z}/{x}/{y}.png', 'tiles': tiles, 'stats': st, 'total_bytes': sum(tiles.values()),
+976891	        'licence': 'OGL-3.0', 'attribution': CREDIT, 'source': {'source': 'FIXTURE (synthetic plane, not real data)'}}]}
+976892	    (root / 'lidar' / 'index.json').write_text(json.dumps(idx))
+976893	    return {'U0': U0, 'V0': V0, 'cx': cx, 'cy': cy, 'tiles': tiles, 'bbox': [w_, s_, e_, n_]}
+976894	def served(tmp_path_factory):
+976895	    if CH is None:
+976896	        pytest.skip('Playwright unavailable')
+976897	    inj = _load('pilot_inject_lidar', HERE / 'inject.py')
+976898	    tmp = tmp_path_factory.mktemp('lidar-site')
+976899	    vers = inj.copy_assets(tmp); inj.sync_pilot(tmp, vers)
+976900	    (tmp / 'index.html').write_text('<!doctype html><title>hub</title>')
+976901	    fx = make_fixture(tmp)   # default index ../../lidar/index.json from /pilot/index.html = /lidar/index.json
+976904	    srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), handler); srv.daemon_threads = True
+976905	    yield {'url': f'http://127.0.0.1:{srv.server_address[1]}/pilot/index.html', 'fx': fx, 'root': tmp}
+976907	def _open(browser, url, throttle=None):
+976908	    ctx = browser.new_context(viewport={'width': 390, 'height': 844}, has_touch=True, is_mobile=True)
+976909	    ctx.route('**/*', lambda r: r.continue_() if r.request.url.startswith('http://127.0.0.1') else r.abort())
+976910	    pg = ctx.new_page(); errs, lid = [], []
+976911	    pg.on('console', lambda m: errs.append(m.text) if m.type == 'error' and 'net::ERR_FAILED' not in m.text else None)
+976912	    pg.on('request', lambda r: lid.append(r.url) if '/lidar/' in r.url else None)
+976913	    if throttle:
+976914	        cdp = ctx.new_cdp_session(pg)
+976915	        cdp.send('Network.enable')
+976916	        cdp.send('Network.emulateNetworkConditions', {'offline': False, 'latency': throttle[1],
+976917	                 'downloadThroughput': throttle[0], 'uploadThroughput': throttle[0]})
+976918	    pg.goto(url, wait_until='load')
+976919	    if 'lidar=1' in url:     # hover exactly over the fixture centre at 150 m, still
+976920	        pg.wait_for_function("!!(window.PILOT && typeof PILOT.flyTo === 'function')", timeout=10000)
+976921	        pg.evaluate('new Promise(r => PILOT.ready(() => setTimeout(r, 300)))')
+976922	        pg.evaluate(f'PILOT.stop(); PILOT.flyTo({SITE[0]}, {SITE[1]}, {{instant: true, dist: 0, alt: 150}})')
+976923	    return ctx, pg, errs, lid
+976924	def _wait_ring(pg, timeout=60.0, zoom=16):
+976925	    while time.time() - t0 < timeout:
+976926	        st = pg.evaluate('PILOT.lidar && PILOT.lidar.status()')
+976927	        if st and st['want'] and st['zoom'] == zoom and st['loaded'] >= len(st['want']) and st['queued'] == 0 and st['active'] == 0:
+976928	            return st, time.time() - t0
+976929	        pg.wait_for_timeout(200)
+976930	    return pg.evaluate('PILOT.lidar.status()'), None
+976931	def _at(lat=SITE[0], lon=SITE[1], agl=150):
+976932	    return '?lidar=1'      # _open then hovers at SITE, 150 m AGL
+976933	def test_idle_by_default_and_offline(served, browser):
+976934	    """Without the core hook and without ?lidar=1 nothing is fetched (site unchanged); ?offline=1 never fetches."""
+976935	    hooked = None
+976936	    for q in ('', '?offline=1&lidar=1'):
+976937	        ctx, pg, errs, lid = _open(browser, served['url'] + q)
+976938	        pg.wait_for_timeout(1500)
+976939	        assert pg.evaluate("PILOT.modules().some(m => m.name === 'lidar')")
+976940	        hooked = pg.evaluate("typeof PILOT.groundSource === 'function'")
+976941	        if q or not hooked:
+976942	            assert not lid, f'{q or "default"}: must not fetch LiDAR, got {lid[:3]}'
+976943	        assert not errs, errs
+976945	def test_pick_zoom_and_ring_rules(served, browser):
+976946	    ctx, pg, errs, _ = _open(browser, served['url'] + '?offline=1')
+976947	    r = pg.evaluate('''(() => { const L = PILOT.lidar, a = {14: 80000, 15: 80000, 16: 80000}, lat = 51.33;
+976948	      const pz = o => L.pickZoom(Object.assign({lat, avgBytes: a, bps: 62500, queue: 0, speed: 0, zooms: [14, 15, 16]}, o));
+976949	      return { hover150: pz({agl: 150}), agl500: pz({agl: 500}), agl1500: pz({agl: 1500}), agl2500: pz({agl: 2500}),
+976950	        agl3500: pz({agl: 3500}), walk: pz({agl: 150, speed: 1.4}), car30: pz({agl: 150, speed: 30}),
+976951	        drone100: pz({agl: 150, speed: 100}), jet400: pz({agl: 150, speed: 400}), fast1Mbps100: pz({agl: 150, speed: 100, bps: 125000}),
+976952	        g2: pz({agl: 150, conn: {effectiveType: '2g'}}), g3: pz({agl: 150, conn: {effectiveType: '3g'}}),
+976953	        save: pz({agl: 150, conn: {saveData: true}}), behind: pz({agl: 150, queue: 8, speed: 10}), hoverQueued: pz({agl: 150, queue: 8}),
+976954	        ringE: L.ringFor(51.333, 0.913, 90, 16), ringN: L.ringFor(51.333, 0.913, 0, 16),
+976955	        t16: L.tileMetres(51.333, 16) }; })()''')
+976956	    assert (r['hover150'], r['agl500'], r['agl1500'], r['agl2500'], r['agl3500']) == (16, 15, 14, 0, 0)
+976957	    # keep-up: need = 2 x speed x 3 x 80,000 B / block metres; 0.5 Mbps = 62,500 B/s
+976958	    assert r['walk'] == 16 and r['car30'] == 16
+976959	    assert r['drone100'] == 14, '100 m/s: z16 needs 125.6 kB/s, z15 62.8 kB/s (> 62.5), z14 31.4 kB/s'
+976960	    assert r['fast1Mbps100'] == 15 and r['jet400'] == 0
+976961	    assert (r['g2'], r['g3'], r['save'], r['behind'], r['hoverQueued']) == (0, 16, 14, 15, 16)
+976962	    cx, cy = (int(c) for c in _txy(51.333, 0.913, 16))
+976963	    e = r['ringE']
+976964	    assert e[0] == f'16/{cx}/{cy}' and e[1] == f'16/{cx + 1}/{cy}' and e[2] == f'16/{cx + 2}/{cy}', e[:3]
+976965	    assert len(e) == 10 and len(set(e)) == 10, '3x3 ring + 1 extra block 2 ahead'
+976966	    assert r['ringN'][1] == f'16/{cx}/{cy - 1}' and r['ringN'][2] == f'16/{cx}/{cy - 2}'
+976967	    assert 380 < r['t16'] < 384
+976968	def test_streams_ring_samples_bilinear_and_credits(served, browser):
+976969	    fx = served['fx']
+976970	    ctx, pg, errs, lid = _open(browser, served['url'] + _at())
+976971	    st, secs = _wait_ring(pg, 30)
+976972	    assert secs is not None, f'ring did not load: {st}'
+976973	    assert st['enabled'] and st['squares'] == ['FX'] and st['zoom'] == 16
+976974	    cam = pg.evaluate('PILOT.camLL()')
+976975	    cx, cy = (int(c) for c in _txy(cam['lat'], cam['lon'], 16))
+976976	    assert st['want'][0] == f'16/{cx}/{cy}'
+976977	    want_bytes = sum(fx['tiles'][k] for k in st['want'] if k in fx['tiles'])
+976978	    assert st['bytes'] >= want_bytes, (st['bytes'], want_bytes)   # plus z14/z15 fetched while descending
+976979	    assert all('/lidar/fx/' in u or u.endswith('/lidar/index.json') for u in lid)
+976980	    # bilinear heights on the fixture plane (2 cm noise) at several points inside the inner 3x3
+976981	    pts = []
+976982	    for dx, dy in ((0.1, 0.2), (0.5, 0.5), (0.93, 0.07), (0.999, 0.5), (0.0, 0.0)):
+976983	        x, y = cx + dx, cy + dy
+976984	        n = 2 ** 16; lat = math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * y / n)))); lon = x / n * 360 - 180
+976985	        got = pg.evaluate(f'PILOT.lidar.height({lat}, {lon})')
+976986	        want = _plane(x * 256, y * 256, fx['U0'], fx['V0'])
+976987	        pts.append((round(got['h'], 3), round(want, 3), got['z'], round(got['w'], 2)))
+976988	        assert got['z'] == 16 and abs(got['h'] - want) < 0.05, pts[-1]
+976989	        assert got['w'] == 1, 'inner blocks are past the feather band'
+976990	    # credit shown, no sideways scroll at 390
+976991	    assert CREDIT in pg.evaluate("document.getElementById('credit').textContent")
+976992	    hooked = pg.evaluate("typeof PILOT.groundSource === 'function'")
+976993	    if hooked:
+976994	        g = pg.evaluate(f'PILOT.ground({SITE[0]}, {SITE[1]})')
+976995	        h = pg.evaluate(f'PILOT.lidar.height({SITE[0]}, {SITE[1]}).h')
+976996	        assert abs(g - h) < 1e-6, 'with the core hook, PILOT.ground returns the LiDAR height'
+976997	    _report('fixture_ring', {'blocks': len(st['want']), 'ring_bytes': want_bytes, 'session_bytes': st['bytes'], 'seconds_unthrottled': round(secs, 2),
+976998	                             'samples': pts, 'core_hook': hooked})
+976999	    pg.screenshot(path=str(Path(tempfile.gettempdir()) / 'pilot-lidar-390x844.png'))
+977000	def test_feather_edges_and_nodata_fall_back(served, browser):
+977001	    ctx, pg, errs, _ = _open(browser, served['url'] + _at())
+977002	    _wait_ring(pg, 30)
+977003	    w_, s_, e_, n_ = fx['bbox']
+977004	    pg.evaluate(f"PILOT.lidar.start()")
+977005	    # fetch the whole fixture into the cache by hovering over the north-west corner block too
+977006	    pg.evaluate(f"PILOT.flyTo({n_ - 0.0005}, {w_ + 0.0008}, {{instant: true, dist: 0, alt: 150}})")
+977007	    edge = pg.evaluate(f'PILOT.lidar.height({(s_ + n_) / 2}, {w_ + 1e-7})')
+977008	    mid = pg.evaluate(f'PILOT.lidar.height({(s_ + n_) / 2}, {(w_ + e_) / 2})')
+977009	    out = pg.evaluate(f'PILOT.lidar.height({n_ + 0.01}, {w_})')
+977010	    assert out is None, 'outside the square: AWS only'
+977011	    if edge is not None:
+977012	        assert edge['w'] < 0.01, f'at the square edge LiDAR weight must fade to 0, got {edge}'
+977013	    assert mid is None or mid['w'] == 1
+977014	    # north-west block: top half is no data -> null (AWS), bottom half has data
+977015	    n = 2 ** 16; X = fx['cx'] - 2 + 0.6
+977016	    lat_top = math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * (fx['cy'] - 2 + 0.2) / n))))
+977017	    lat_bot = math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * (fx['cy'] - 2 + 0.8) / n))))
+977018	    lon = X / n * 360 - 180
+977019	    loaded = pg.evaluate(f"PILOT.lidar._cache.has('16/{fx['cx'] - 2}/{fx['cy'] - 2}')")
+977020	    if loaded:
+977021	        assert pg.evaluate(f'PILOT.lidar.height({lat_top}, {lon})') is None
+977022	        assert pg.evaluate(f'PILOT.lidar.height({lat_bot}, {lon})') is not None
+977023	    b = pg.evaluate(f'PILOT.lidar.blend({(s_ + n_) / 2}, {w_ + 1e-7}, 42)')
+977024	    assert b is None or abs(b - 42) < 0.5, 'blend at the edge returns the AWS height'
+977025	def test_missing_index_is_quiet(served, browser, tmp_path):
+977026	    ctx, pg, errs, lid = _open(browser, served['url'] + '?lidar=../nowhere/index.json#at=51.333,0.913,150')
+977027	    pg.wait_for_timeout(2000)
+977028	    st = pg.evaluate('PILOT.lidar.status()')
+977029	    assert st['enabled'] is False and st['loaded'] == 0 and not st['credit']
+977030	    assert not [e for e in errs if 'nowhere' not in e and '404' not in e], errs
+977031	def test_slow_4g_ring_time_and_bandwidth_estimate(served, browser):
+977032	    """0.5 Mbps (62,500 B/s), 300 ms latency: the ring arrives and the measured bandwidth is near the link."""
+977033	    ctx, pg, errs, _ = _open(browser, served['url'] + _at(), throttle=(62500, 300))
+977034	    st, secs = _wait_ring(pg, 90)
+977035	    assert secs is not None, f'ring did not load on 0.5 Mbps: {st}'
+977036	    assert st['bwSamples'] >= 2 and 15000 < st['bps'] < 90000, st
+977037	    _report('fixture_ring_0.5Mbps', {'blocks': len(st['want']), 'bytes': st['bytes'], 'seconds': round(secs, 1),
+977038	                                     'measured_bps': st['bps']})
+977069	    'code.globalgrid2050.com': 'Explore Code itself (section links), cosmic custom domain',
+977214	def test_licence_manifest_rows_and_notices():
+977215	    md = (HERE / 'LICENSE-MANIFEST.md').read_text()
+977216	    rows = [r.split('|')[1:-1] for r in md.splitlines() if r.startswith('| Ventusltd/')]
+977217	    assert len(rows) >= 25
+977218	    for repo, commit, path, blob, dst, grant in [[c.strip() for c in r] for r in rows]:
+977219	        assert re.fullmatch(r'[0-9a-f]{40}', commit) and re.fullmatch(r'[0-9a-f]{40}', blob), (repo, path)
+977220	        f = dst.split(' ')[0].rstrip(';')
+977221	        assert (HERE / f).exists(), f
+977222	        if grant.startswith('MIT'):
+977223	            assert 'Permission is hereby granted' in (HERE / f).read_text(), f'{f}: MIT notice missing'
+977224	        if 'CERN' in grant:
+977225	            assert 'Ventus Ltd additionally licenses this material under Apache-2.0' in (HERE / f).read_text(), f
+977226	"""Browser tests for the optional Pilot "Find substations" module (theme/pilot-subfind.js, AZIMUTH-47).
+977227	Builds pilot/ the way inject.py publishes it into a temp site and serves it on 127.0.0.1. The substations come from a
+977228	SYNTHETIC fixture (not real data) served through the grid layer's ?ga= localhost override; postcodes.io and Nominatim
+977229	are answered by Playwright routes with mocked responses; every other external host is aborted, so nothing leaves the
+977230	machine. Covers: a postcode with a space, a town, an unknown place, a geocoder failure, a data failure, a voltage
+977231	filter, a radius filter, ties, a substation name match, recent searches, Fly there / Route there / Open in GridAtlas,
+977232	reduced motion, offline, UKPN failure, 44 px targets and no overlap with the HUD, ticker or DARK row at 390x844 and
+977233	1366x768. Skips without Playwright/Chromium. Screenshots: $PILOT_SHOTS (default /tmp/vk/pilot200/shots).
+977234	Run: python3 -m pytest -q tools/explore/theme/test_pilot_subfind.py
+977236	from urllib.parse import urlparse, parse_qs
+977238	RECEIVER = 'https://ventusltd.github.io/gridatlas/atlas/'
+977239	# Search point for the mocked postcode: exactly representable, so the two tie fixtures are exactly equidistant.
+977240	PC_LAT, PC_LON = 51.5, -0.125
+977241	pytestmark = pytest.mark.skipif(CH is None or not (HERE / 'pilot-subfind.js').is_file(), reason='Playwright or pilot-subfind.js unavailable')
+977242	def feat(name, voltage, lat, lon, operator=''):
+977243	    return {'type': 'Feature', 'geometry': {'type': 'Point', 'coordinates': [lon, lat]},
+977244	            'properties': {k: v for k, v in (('name', name), ('voltage', voltage), ('operator', operator)) if v is not None}}
+977245	# Synthetic fixture (test only): names are invented.
+977246	SUBS = {'type': 'FeatureCollection', 'features': [
+977247	    feat('Mystery Substation', '', PC_LAT + 0.01, PC_LON),                          # ~1.1 km N, voltage unknown
+977248	    feat('Beta Substation', '132000', PC_LAT, PC_LON - 0.0625, 'Fixture Networks'), # tie (west)
+977249	    feat('Alpha Grid Substation', '132000;33000', PC_LAT, PC_LON + 0.0625, 'Fixture Networks'),  # tie (east)
+977250	    feat('Epsilon', '33000', PC_LAT + 0.05, PC_LON + 0.05),
+977251	    feat('Gamma 275', '275000', PC_LAT - 0.06, PC_LON),
+977252	    feat('Delta', '66000', PC_LAT + 0.08, PC_LON - 0.12),
+977253	    feat('Walpole 400kV Substation', '400000;132000', 52.73, 0.20, 'National Grid'),
+977254	    feat('Peterborough Central', '132000;33000', 52.58, -0.25, 'Fixture Networks'),
+977255	    feat(None, '33000', 55.0, -3.0),
+977256	    feat('Railway Traction Feeder', '750', PC_LAT + 0.001, PC_LON),               # 0.75 kV only: outside the 33 kV+ scope
+977258	PC = {'/postcodes/SW1A1AA': {'status': 200, 'result': {'postcode': 'SW1A 1AA', 'latitude': PC_LAT, 'longitude': PC_LON,
+977259	                                                       'admin_district': 'Westminster', 'region': 'London'}}}
+977260	PLACES = {'peterborough': [{'name_1': 'Peterborough', 'latitude': 52.5735, 'longitude': -0.2420, 'local_type': 'City',
+977261	                            'county_unitary': 'Peterborough', 'region': 'East of England'}]}
+977262	    tmp = Path(tempfile.mkdtemp(prefix='pilot-subfind-test-'))
+977263	    (tmp / 'fx').mkdir()
+977264	    (tmp / 'fx' / 'grid_substations.geojson').write_text(json.dumps(SUBS))
+977265	def _open(browser, url, w=390, h=844, geo='ok', ga='/fx/', reduced=True, query=''):
+977266	    """geo: 'ok' (mocked answers) or 'fail' (postcodes.io and Nominatim answer 503)."""
+977267	    pg = ctx.new_page(); errs, hits = [], []
+977268	    pg.on('console', lambda m: errs.append(m.text) if m.type == 'error' and 'Failed to load resource' not in m.text else None)
+977269	    cors = {'access-control-allow-origin': '*'}
+977270	    def router(route):
+977271	        u = route.request.url
+977272	        if u.startswith('http://127.0.0.1'):
+977273	            if 'grid_substations.geojson' in u:
+977274	                hits.append(u)
+977276	        hits.append(u)
+977277	        p = urlparse(u)
+977278	        if p.hostname in ('api.postcodes.io', 'nominatim.openstreetmap.org') and geo == 'fail':
+977279	            return route.fulfill(status=503, headers=cors, body='unavailable')
+977280	        if p.hostname == 'api.postcodes.io':
+977281	            if p.path.startswith('/places'):
+977282	                q = parse_qs(p.query).get('q', [''])[0].lower()
+977283	                return route.fulfill(status=200, content_type='application/json', headers=cors, body=json.dumps({'status': 200, 'result': PLACES.get(q, [])}))
+977284	            if p.path in PC:
+977285	                return route.fulfill(status=200, content_type='application/json', headers=cors, body=json.dumps(PC[p.path]))
+977286	            return route.fulfill(status=404, content_type='application/json', headers=cors, body=json.dumps({'status': 404, 'error': 'Invalid postcode'}))
+977287	        if p.hostname == 'nominatim.openstreetmap.org':
+977288	            return route.fulfill(status=200, content_type='application/json', headers=cors, body='[]')
+977289	        return route.abort()
+977290	    pg.route('**/*', router)
+977291	    sep = '&' if query else '?'
+977292	    pg.goto(url + (query or '') + (sep + 'ga=' + ga if ga else ''), wait_until='load')
+977293	    pg.wait_for_function('window.PILOT && PILOT.subfind && document.querySelector("#p-subfind-q")')
+977294	    return ctx, pg, errs, hits
+977295	def _search(pg, text):
+977296	    pg.evaluate('PILOT.openPanel("subfind")')
+977297	    pg.fill('#p-subfind-q', text)
+977298	    pg.click('.p-subfind-go')
+977299	    pg.wait_for_function('!PILOT.subfind.state().busy', timeout=20000)
+977300	    pg.wait_for_timeout(100)
+977301	def _rows(pg, sel='.p-subfind-near'):
+977302	    return pg.evaluate('''(sel) => [...document.querySelectorAll(sel + ' .p-subfind-row')].map(li => ({
+977303	      name: li.querySelector('.p-subfind-name').textContent, kv: li.querySelector('.p-subfind-kv').textContent,
+977304	      op: (li.querySelector('.p-subfind-op') || {}).textContent || '', d: (li.querySelector('.p-subfind-d') || {}).textContent || '',
+977305	      brg: (li.querySelector('.p-subfind-brg') || {}).textContent || '', tie: !!li.querySelector('.p-subfind-tie'), ga: (li.querySelector('a.p-subfind-ga') || {}).href || '',
+977306	      acts: [...li.querySelectorAll('.p-subfind-acts > *')].map(b => b.textContent)}))''', sel)
+977307	def _status(pg):
+977308	    return pg.evaluate('(() => { const s = document.querySelector(".p-subfind-status"); return {text: s.textContent, cls: s.className}; })()')
+977309	# ---------------------------------------------------------------- search kinds
+977310	def test_postcode_with_space_ranks_nearest_with_ties_and_caveat(served, browser):
+977311	    ctx, pg, errs, hits = _open(browser, served)
+977312	    _search(pg, 'sw1a 1aa')
+977313	    assert any(h.endswith('/postcodes/SW1A1AA') for h in hits), hits
+977314	    assert 'SW1A 1AA' in pg.inner_text('.p-subfind-origin')
+977315	    r = _rows(pg)
+977316	    names = [x['name'] for x in r]
+977317	    # tie: engine order = file order (Beta is before Alpha in the file), never alphabetical (parity with GridAtlas / M2)
+977318	    assert names[:3] == ['Mystery Substation', 'Beta Substation', 'Alpha Grid Substation'], names
+977319	    assert r[1]['d'] == r[2]['d'] and r[1]['brg'].startswith('W ') and r[2]['brg'].startswith('E '), r[1:3]
+977320	    assert [x['tie'] for x in r[:4]] == [False, True, True, False], r[:4]                 # ties flagged, never hidden
+977321	    assert 'Railway Traction Feeder' not in names                                        # below 33 kV: out of scope (as M2)
+977322	    assert r[0]['kv'] == 'voltage unknown' and r[0]['brg'].startswith('N '), r[0]       # unknown, never zero
+977323	    assert r[2]['kv'] == '132 / 33 kV' and r[2]['op'] == 'Fixture Networks' and r[1]['kv'] == '132 kV', r[1:3]
+977324	    assert r[0]['acts'] == ['Fly there', 'Route there', 'Open in GridAtlas'], r[0]
+977325	    st = pg.evaluate('PILOT.subfind.state().grid.filter(s => s.name.startsWith("Alpha") || s.name.startsWith("Beta")).map(s => s.m)')
+977326	    assert st[0] == st[1], st                                                           # exact tie from the estate maths
+977327	    ga = urlparse(r[2]['ga'])
+977328	    assert r[2]['ga'].startswith(RECEIVER) and list(parse_qs(ga.query)) == ['project', 'latitude', 'longitude', 'zoom'], r[2]['ga']
+977329	    q = parse_qs(ga.query)
+977330	    assert q['project'] == ['Alpha Grid Substation'] and q['zoom'] == ['12'] and float(q['latitude'][0]) == PC_LAT, q
+977331	    foot = pg.inner_text('.p-subfind-foot')
+977332	    assert 'straight-line distance' in foot and 'not a connection offer' in foot and 'not capacity' in foot, foot
+977333	    assert 'does not confirm capacity' in foot, foot                                    # estate STRAIGHT_LINE_CAVEAT.substation
+977334	    assert pg.evaluate('JSON.parse(localStorage.getItem("p-subfind-recent"))[0].q') == 'sw1a 1aa'
+977335	    assert len([h for h in hits if 'grid_substations.geojson' in h]) == 1, hits          # same memoised fetch as pilot-grid
+977336	    assert 'SW1A 1AA' in pg.inner_text('#p-hud-status') or 'Mystery' in pg.inner_text('#p-hud-status')
+977337	def test_town_name_gives_point_then_list(served, browser):
+977338	    _search(pg, 'Peterborough')
+977339	    assert any('/places?q=Peterborough' in h for h in hits), hits
+977340	    assert 'Peterborough' in pg.inner_text('.p-subfind-origin')
+977341	    assert r[0]['name'] == 'Peterborough Central' and r[0]['d'] == '904 m', r[0]
+977342	    # the substation literally named "Peterborough ..." is also listed as a direct name match
+977343	    assert [x['name'] for x in _rows(pg, '.p-subfind-named')] == ['Peterborough Central']
+977344	    assert _status(pg)['text'] == ''
+977345	def test_substation_name_matches_directly(served, browser):
+977346	    ctx, pg, errs, _ = _open(browser, served)
+977347	    _search(pg, 'walpole')
+977348	    named = _rows(pg, '.p-subfind-named')
+977349	    assert [x['name'] for x in named] == ['Walpole 400kV Substation'], named
+977350	    assert named[0]['kv'] == '400 / 132 kV' and named[0]['op'] == 'National Grid', named
+977351	    assert 'p-subfind-error' not in _status(pg)['cls']
+977352	def test_unknown_place_says_so_never_silent(served, browser):
+977353	    _search(pg, 'Zzyzxqq')
+977354	    s = _status(pg)
+977355	    assert 'No postcode, town, place or substation named “Zzyzxqq”' in s['text'] and 'p-subfind-none' in s['cls'], s
+977356	    assert not _rows(pg) and not _rows(pg, '.p-subfind-named')
+977357	    _search(pg, 'ZZ99 9ZZ')                                                              # well-formed postcode that does not exist
+977358	    assert 'No such postcode' in _status(pg)['text'] or 'No postcode' in _status(pg)['text'], _status(pg)
+977359	def test_geocoder_failure_is_clear_and_unknown(served, browser):
+977360	    ctx, pg, errs, _ = _open(browser, served, geo='fail')
+977361	    _search(pg, 'SW1A 1AA')
+977362	    assert 'p-subfind-error' in s['cls'] and 'could not be reached' in s['text'] and 'unknown, not zero' in s['text'], s
+977363	    assert not _rows(pg)
+977364	    _search(pg, 'Nowhereton')
+977365	    assert 'p-subfind-error' in s['cls'] and 'unknown, not zero' in s['text'], s
+977366	def test_data_failure_is_clear_with_retry(served, browser):
+977367	    ctx, pg, errs, _ = _open(browser, served, ga='/missing/')
+977368	    out = pg.inner_text('.p-subfind-out')
+977369	    assert 'could not load' in out and 'unknown, not zero' in out, out
+977370	    assert pg.locator('[data-p-subfind-act="retry"]').count() == 1
+977371	def test_ukpn_failure_is_unknown(served, browser):
+977372	    pg.click('[data-p-subfind-ukpn]')
+977373	    pg.wait_for_function('!PILOT.subfind.state().busy', timeout=45000)
+977374	    assert 'UKPN secondaries' in out and 'unknown, not zero' in out, out
+977375	# ---------------------------------------------------------------- filters
+977376	def test_voltage_and_radius_filters(served, browser):
+977377	    pg.click('[data-p-subfind-kv="400"]')
+977378	    assert [x['name'] for x in _rows(pg)] == ['Walpole 400kV Substation']
+977379	    assert '1 substation with unknown voltage hidden' in pg.inner_text('.p-subfind-out')
+977380	    pg.click('[data-p-subfind-kv="400"]'); pg.click('[data-p-subfind-kv="132"]')
+977381	    assert [x['name'] for x in _rows(pg)] == ['Beta Substation', 'Alpha Grid Substation', 'Peterborough Central', 'Walpole 400kV Substation']
+977382	    pg.click('[data-p-subfind-r="5"]')
+977383	    assert [x['name'] for x in _rows(pg)] == ['Beta Substation', 'Alpha Grid Substation']   # 4.35 km each, file order
+977384	    pg.click('[data-p-subfind-kv="132"]'); pg.click('[data-p-subfind-kv="275"]')
+977385	    assert not _rows(pg) and 'No mapped substation matches these filters within 5 km' in pg.inner_text('.p-subfind-out')
+977386	    pg.click('[data-p-subfind-r="25"]')
+977387	    assert [x['name'] for x in _rows(pg)] == ['Gamma 275']
+977388	    assert pg.get_attribute('[data-p-subfind-r="25"]', 'aria-pressed') == 'true' and pg.get_attribute('[data-p-subfind-r="5"]', 'aria-pressed') == 'false'
+977389	# ---------------------------------------------------------------- actions, recents, motion
+977390	def test_fly_route_and_recent(served, browser):
+977391	    ctx, pg, errs, _ = _open(browser, served, reduced=True)
+977392	    pg.evaluate('window.__navs = []; PILOT.on("nav:route", d => window.__navs.push(d)); 0')
+977393	    pg.locator('.p-subfind-near .p-subfind-row').nth(2).locator('[data-p-subfind-act="route"]').click()
+977394	    pg.wait_for_function('window.__navs.length > 0', timeout=5000)
+977395	    nav = pg.evaluate('window.__navs')
+977396	    assert len(nav) == 1 and nav[0]['name'] == 'Alpha Grid Substation' and nav[0]['source'] == 'subfind:grid', nav
+977397	    assert 'air legs' in pg.inner_text('#note')
+977398	    pg.evaluate('window.__arr = []; PILOT.on("arrive", d => window.__arr.push(d)); 0')
+977399	    pg.locator('.p-subfind-near .p-subfind-row').nth(2).locator('[data-p-subfind-act="fly"]').click()
+977400	    pg.wait_for_function('window.__arr.length > 0', timeout=5000)
+977401	    c = pg.evaluate('PILOT.camLL()')
+977402	    d = pg.evaluate(f'PILOT.dist({c["lat"]}, {c["lon"]}, {PC_LAT}, {PC_LON + 0.0625})')
+977403	    assert d < 1500, (c, d)                                                             # reduced motion: instant jump, stand-off 600 m
+977404	    assert 'Alpha Grid Substation' in pg.inner_text('#card') and 'Open in GridAtlas' in pg.inner_text('#card')
+977405	    assert pg.evaluate('document.getElementById("p-sheet").hidden')                     # phone: panel closes to show the view
+977406	    # recent searches survive a reload and re-run from the stored point without a new geocode
+977407	    pg.reload(); pg.wait_for_function('window.PILOT && PILOT.subfind && document.querySelector("#p-subfind-q")')
+977408	    pg.click('[data-p-subfind-recent="0"]')
+977409	    pg.wait_for_function('!PILOT.subfind.state().busy && PILOT.subfind.state().rows.length > 0', timeout=20000)
+977410	    assert _rows(pg)[0]['name'] == 'Mystery Substation'
+977411	def test_offline_never_geocodes(served, browser):
+977412	    ctx, pg, errs, hits = _open(browser, served, query='?offline=1')
+977413	    assert 'Offline' in s['text'] and 'unknown, not zero' in s['text'], s
+977414	    assert not [h for h in hits if 'postcodes.io' in h or 'nominatim' in h], hits
+977415	# ---------------------------------------------------------------- layout
+977416	OVERLAP_JS = '''(sel) => { const box = document.querySelector(sel).getBoundingClientRect();
+977417	  const vis = e => { const s = getComputedStyle(e); return s.display !== 'none' && s.visibility !== 'hidden'; };
+977418	  const hits = [...document.querySelectorAll('#hud, #hud *, #pad, #pad *, #p-fast, #p-tabs, #joy, #credit, .p-hud-right, .p-hud-left, .p-ticker, .p-ticker *, .p-dark-row, .p-dark-row *, .p-hud-top > .p-hud-sub')]
+977419	    .filter(e => vis(e) && !e.contains(document.querySelector(sel)) && !document.querySelector(sel).contains(e))
+977420	    .map(e => [e.id || e.className, e.getBoundingClientRect()]).filter(([, r]) => r.width > 0 && r.height > 0)
+977421	    .filter(([, r]) => Math.min(r.right, box.right) - Math.max(r.left, box.left) > 1 && Math.min(r.bottom, box.bottom) - Math.max(r.top, box.top) > 1)
+977422	    .map(([n, r]) => String(n).slice(0, 40) + ' ' + [r.left, r.top, r.right, r.bottom].map(Math.round));
+977423	  return {box: [box.left, box.top, box.right, box.bottom].map(Math.round), hits}; }'''
+977424	SMALL_JS = '''() => [...document.querySelectorAll('.p-subfind-hudbtn, #p-sheet button, #p-sheet a.pbtn, #p-sheet a.p-subfind-link, #p-sheet input')]
+977425	  .filter(e => e.offsetParent && (e.closest('[data-p-panel="subfind"]') || e.closest('#p-sheet') && document.querySelector('#p-subfind-q').offsetParent))
+977426	  .map(e => [e.textContent.trim().slice(0, 24) || e.id, e.getBoundingClientRect()])
+977427	  .filter(([, r]) => r.width > 0 && Math.min(r.width, r.height) < 43.5).map(([n, r]) => n + ' ' + Math.round(r.width) + 'x' + Math.round(r.height))'''
+977428	def test_layout_targets_and_no_overlap(served, browser, w, h):
+977429	    ctx, pg, errs, _ = _open(browser, served, w, h, reduced=False)
+977430	    assert sw <= iw, (sw, iw)
+977431	    hud = pg.evaluate(OVERLAP_JS, '.p-subfind-hudbtn')
+977432	    assert not hud['hits'], hud
+977433	    b = hud['box']
+977434	    assert b[2] - b[0] >= (200 if w < 900 else 44) and b[3] - b[1] >= 44, b           # big button on the phone
+977435	    assert pg.evaluate('getComputedStyle(document.querySelector(".p-subfind-hudbtn")).pointerEvents') != 'none'
+977436	    pg.click('.p-subfind-hudbtn')
+977437	    assert pg.evaluate('document.activeElement && document.activeElement.id') == 'p-subfind-q'
+977438	    pg.click('[data-p-subfind-kv="132"]'); pg.click('[data-p-subfind-kv="132"]')
+977439	    pg.screenshot(path=str(SHOTS / f'pilot-subfind-{w}x{h}.png'))
+977440	    small = pg.evaluate(SMALL_JS)
+977441	    assert not small, small
+977442	    sheet = pg.evaluate('(() => { const s = document.getElementById("p-sheet"); return [s.scrollWidth, s.clientWidth]; })()')
+977443	    assert sheet[0] <= sheet[1] + 1, sheet                                              # no sideways scroll inside the sheet
+977444	def test_reduced_motion_fly_is_instant_and_motion_fly_animates(served, browser):
+977445	    ctx, pg, errs, _ = _open(browser, served, 1366, 768, reduced=True)
+977446	    pg.locator('.p-subfind-near .p-subfind-row').first.locator('[data-p-subfind-act="fly"]').click()
+977447	    assert pg.evaluate(f'PILOT.dist({c["lat"]}, {c["lon"]}, 52.58, -0.25)') < 1500, c
+977448	    ctx, pg, errs, _ = _open(browser, served, 1366, 768, reduced=False)
+977449	    pg.evaluate('window.__dep = []; PILOT.on("depart", d => window.__dep.push(d)); 0')
+977450	    pg.wait_for_function('window.__dep.length > 0', timeout=5000)
+977451	    dep = pg.evaluate('window.__dep')
+977452	    assert dep and dep[0]['source'] == 'subfind', dep
+977453	    assert pg.evaluate(f'PILOT.dist({c["lat"]}, {c["lon"]}, 52.58, -0.25)') > 5000, c  # long hop: still on its arc
+977454	"""Browser tests for the optional Pilot ticker module (theme/pilot-ticker.js, MARQUEE-53).
+977455	Builds pilot/ the way inject.py publishes it into a temp site and serves it on 127.0.0.1. Playwright routes the three
+977456	published feed URLs (Pipeline News live headlines, the saved snapshot and the data-gb-electricity price files) to
+977457	fixtures in this file. Every other external host is aborted, so nothing leaves the machine. The fixtures are
+977458	synthetic test data, not real headlines. Runs at 390x844 (phone, touch) and 1366x768.
+977459	Covers malformed dates, a stale feed, a failed load, the snapshot fallback, local relevance, tap to card, reduced
+977460	motion, the hide toggle, 44 px targets and no overlap with the HUD or controls. Skips without Playwright/Chromium.
+977462	Run: python3 -m pytest -q tools/explore/theme/test_pilot_ticker.py
+977464	LIVE = 'https://raw.githubusercontent.com/Ventusltd/globalgrid2050/pipeline-news-data/dist/pipeline_headlines.json'
+977465	SNAP_PART = '/uk_renewables_pipeline/202611280922/news/pipeline_headlines.snapshot.json'
+977466	PRICE_BASE = 'https://raw.githubusercontent.com/Ventusltd/data-gb-electricity/cf48c8d6fdd9ab686c4af7261149d81a0129f7fc/derived/price-daily-browser/'
+977467	PN_NEWS = 'https://globalgrid2050.com/uk_renewables_pipeline/202611280922/#headlinesHeading'
+977468	SCHEMA = 'globalgrid2050.news.pipeline-headlines.v1'
+977469	pytestmark = pytest.mark.skipif(CH is None or not (HERE / 'pilot-ticker.js').is_file(), reason='Playwright or pilot-ticker.js unavailable')
+977470	def iso(dt: datetime) -> str:
+977471	    return dt.strftime('%Y-%m-%dT%H:%M:%SZ')
+977472	NOW = datetime.now(timezone.utc).replace(microsecond=0)
+977473	def item(n, date=..., **kw):
+977474	    it = {'title': f'Fixture headline {n}', 'link': f'https://example.com/{n}', 'source': 'Fixture', 'category': 'other', 'technology': None, 'possible_match': None}
+977475	    if date is not ...:
+977476	        it['date'] = date
+977477	    it.update(kw)
+977478	    return it
+977479	def feed(items, generated=None, status='ok', **kw):
+977480	    d = {'schema': SCHEMA, 'generated_at': iso(generated or NOW - timedelta(hours=2)), 'status': status,
+977481	         'counts': {'items': len(items), 'feeds_ok': 3, 'feeds_failed': 0}, 'items': items}
+977482	    d.update(kw)
+977483	MALFORMED = feed([
+977484	    item(0, iso(NOW - timedelta(hours=3))),           # valid ISO
+977485	    item(1),                                           # date omitted, no first_seen
+977486	    item(2, 'bad'),                                    # malformed string
+977487	    item(3, 0),                                        # numeric
+977488	    item(4, ['2026-11-28']),                           # array
+977489	    item(5, iso(NOW - timedelta(days=1)).replace('T', ' ')),  # not the strict form
+977490	    item(6, '2026-02-30'),                             # impossible calendar date
+977491	    item(7, None, first_seen=iso(NOW - timedelta(hours=5))),  # falls back to First collected
+977492	    item(8, iso(NOW + timedelta(days=3))),             # ahead of the clock
+977493	    item(9, {'y': 2026}),                              # object
+977494	    item(10, (NOW - timedelta(days=2)).strftime('%Y-%m-%d')),  # date only, valid
+977495	    {'title': 'Unsafe link', 'link': 'javascript:alert(1)', 'source': 'Fixture', 'date': iso(NOW)},
+977496	    {'title': 'Duplicate', 'link': 'https://example.com/0', 'source': 'Fixture', 'date': iso(NOW - timedelta(days=9))},
+977497	    {'title': '', 'link': 'https://example.com/empty', 'source': 'Fixture'},
+977498	    'not an object', None, 42,
+977500	PRICE_INDEX = {'schema': 'data-gb-electricity.system-sell-daily.v1.index', 'unit': 'GBP/MWh', 'last_date': '2026-10-31',
+977501	               'parts': [{'year': 2026, 'path': '2026.json'}]}
+977502	PRICE_YEAR = {'schema': 'data-gb-electricity.system-sell-daily.v1', 'unit': 'GBP/MWh', 'year': 2026, 'rows': [
+977503	    {'date': '2026-10-30', 'priced_periods': 48, 'expected_periods': 48, 'mean_available_gbp_per_mwh': 81.5, 'minimum_observed_gbp_per_mwh': 40, 'maximum_observed_gbp_per_mwh': 120, 'coverage_status': 'COMPLETE_SOURCE_DAY'},
+977504	    {'date': '2026-10-31', 'priced_periods': 0, 'expected_periods': 48, 'mean_available_gbp_per_mwh': None, 'minimum_observed_gbp_per_mwh': None, 'maximum_observed_gbp_per_mwh': None, 'coverage_status': 'NO_OBSERVATIONS'}]}
+977505	    tmp = Path(tempfile.mkdtemp(prefix='pilot-ticker-test-'))
+977506	    # REPD fixture (test only, not real data): a site 1 km north of ORIGIN and one far away in Scotland
+977508	        'records': [{'repd_ref': '9001', 'name': 'Quillbrook Fen Solar Farm', 'technology': 'solar', 'status': 'operational', 'capacity_mw': 5,
+977510	                    {'repd_ref': '9002', 'name': 'Farhaven Moor Wind Farm', 'technology': 'wind_onshore', 'status': 'operational', 'capacity_mw': 50,
+977511	                     'latitude': 57.5, 'longitude': -4.5}]}))
+977512	def _open(browser, url, w=390, h=844, live=None, snapshot=None, price=True, reduced=False, query='', storage_hidden=False):
+977513	    """live/snapshot: dict (served as JSON), int (HTTP status) or None (= 503)."""
+977514	    if storage_hidden:
+977515	        ctx.add_init_script("localStorage.setItem('p-ticker-hidden','1')")
+977516	    def answer(route, body):
+977517	        if isinstance(body, dict):
+977518	            route.fulfill(status=200, content_type='application/json', headers={'access-control-allow-origin': '*'}, body=json.dumps(body))
+977519	            route.fulfill(status=body or 503, headers={'access-control-allow-origin': '*'}, body='unavailable')
+977520	        if u == LIVE:
+977521	            return answer(route, live)
+977522	        if u.endswith(SNAP_PART):
+977523	            return answer(route, snapshot)
+977524	        if u.startswith(PRICE_BASE):
+977525	            return answer(route, (PRICE_INDEX if u.endswith('index.json') else PRICE_YEAR) if price else 503)
+977526	    pg.goto(url + query, wait_until='load')
+977527	def _ticker(pg):
+977528	    return pg.evaluate('''(() => { const b = document.querySelector('.p-ticker');
+977529	      return b ? {state: b.dataset.state, motion: b.dataset.motion, chip: b.querySelector('.p-ticker-chip').textContent,
+977530	        chipLabel: b.querySelector('.p-ticker-chip').getAttribute('aria-label'),
+977531	        titles: [...b.querySelectorAll('ul.p-ticker-list .p-ticker-t')].map(e => e.textContent),
+977532	        dates: [...b.querySelectorAll('ul.p-ticker-list .p-ticker-d')].map(e => e.textContent),
+977533	        msg: (b.querySelector('.p-ticker-msg') || {}).textContent || ''} : null; })()''')
+977534	    return pg.evaluate('new Promise(r => PILOT.emit("ticker:query", {reply: r}))')
+977535	# ---------------------------------------------------------------- data rules
+977536	def test_malformed_dates_never_interrupt_rendering(served, browser):
+977537	    ctx, pg, errs, _ = _open(browser, served, live=MALFORMED, price=False)
+977538	    t = _ticker(pg)
+977539	    assert t and t['state'] == 'live' and t['chip'].startswith('LIVE'), t
+977540	    news = [x for x in t['titles'] if x.startswith('Fixture headline')]
+977541	    assert sorted(news) == sorted(f'Fixture headline {n} — Fixture' for n in range(11)), news   # every safe headline kept, once
+977542	    assert not any('Unsafe' in x or 'Duplicate' in x for x in t['titles']), t['titles']
+977543	    by = dict(zip(t['titles'], t['dates']))
+977544	    assert by['Fixture headline 0 — Fixture'].endswith('3 h ago'), by
+977545	    assert by['Fixture headline 7 — Fixture'].endswith('5 h ago'), by          # first_seen fallback
+977546	    assert by['Fixture headline 10 — Fixture'].endswith('2 days ago'), by      # date-only form
+977547	    for n in (1, 2, 3, 4, 5, 6, 9):
+977548	        assert by[f'Fixture headline {n} — Fixture'] == 'Date unavailable', (n, by)
+977549	    assert by['Fixture headline 8 — Fixture'] == 'Date unavailable (ahead of this clock)', by
+977550	    # dated first (newest first), undated after
+977551	    first_undated = next(i for i, d in enumerate(t['dates']) if d.startswith('Date unavailable'))
+977552	    assert all(not d.startswith('Date unavailable') for d in t['dates'][:first_undated]) and all(d.startswith('Date unavailable') for d in t['dates'][first_undated:])
+977553	    # card for First collected says so
+977554	    pg.evaluate('[...document.querySelectorAll("ul.p-ticker-list .p-ticker-item")].find(b => b.textContent.includes("headline 7")).click()')
+977555	    assert 'First collected' in pg.inner_text('#card')
+977556	def test_stale_feed_is_labelled_overdue(served, browser):
+977557	    stale = feed([item(1, iso(NOW - timedelta(hours=50)))], generated=NOW - timedelta(hours=40))
+977558	    ctx, pg, errs, _ = _open(browser, served, live=stale, price=False)
+977559	    assert t['state'] == 'overdue' and t['chip'].startswith('STALE'), t
+977560	    assert 'refresh is overdue' in t['chipLabel'], t
+977561	    st = _status(pg)
+977562	    assert st['source'] == 'live' and st['items'] == 1
+977563	    partial = feed([item(1, iso(NOW - timedelta(hours=1)))], status='partial', counts={'feeds_ok': 40, 'feeds_failed': 9})
+977564	    ctx, pg, errs2, _ = _open(browser, served, live=partial, price=False)
+977565	    assert t['state'] == 'partial' and '40 sources succeeded, 9 failed' in t['chipLabel'], t
+977566	    assert not errs and not errs2, errs + errs2
+977567	def test_failed_load_says_unknown_not_zero(served, browser):
+977568	    ctx, pg, errs, hits = _open(browser, served, live=503, snapshot=503, price=False)
+977569	    assert t['state'] == 'unavailable' and t['chip'] == 'NO FEED', t
+977570	    assert 'unknown, not zero' in t['msg'] and not t['titles'], t
+977571	    assert LIVE in hits and any(h.endswith(SNAP_PART) for h in hits), hits
+977572	    assert 'Pipeline News' not in pg.text_content('#credit')   # no credit line for data that is not shown
+977573	    # an invalid live document (wrong schema) is a failure too, and falls back to the saved snapshot
+977574	    snap = feed([item(1, iso(NOW - timedelta(days=19)))], generated=NOW - timedelta(days=19))
+977575	    ctx, pg, errs, _ = _open(browser, served, live={'schema': 'wrong', 'items': []}, snapshot=snap, price=False)
+977576	    assert t['state'] == 'snapshot' and t['chip'].startswith('SAVED') and 'saved snapshot' in t['chipLabel'], t
+977577	    assert t['titles'] == ['Fixture headline 1 — Fixture'], t
+977578	def test_offline_never_fetches(served, browser):
+977579	    ctx, pg, errs, hits = _open(browser, served, live=MALFORMED, query='?offline=1')
+977580	    assert t['state'] == 'offline' and 'unknown, not zero' in t['msg'], t
+977581	    assert not [h for h in hits if 'githubusercontent' in h], hits
+977582	def test_market_item_dated_and_historical(served, browser):
+977583	    ctx, pg, errs, _ = _open(browser, served, live=feed([item(1, iso(NOW - timedelta(hours=1)))]))
+977584	    m = [d for x, d in zip(t['titles'], t['dates']) if 'system sell price' in x]
+977585	    assert m and m[0].startswith('30 Oct 2026') and m[0].endswith('historical'), t    # last priced day, never the unpriced 31st
+977586	    assert any('£81.50/MWh' in x for x in t['titles']), t
+977587	    assert 'Elexon' in pg.inner_text('#credit')
+977588	# ---------------------------------------------------------------- context, tap, motion, hide
+977589	def test_local_items_float_only_when_the_feed_names_them(served, browser):
+977590	    items = [item(1, iso(NOW - timedelta(minutes=30)), title='Unrelated grid policy news'),
+977591	             item(2, iso(NOW - timedelta(hours=6)), title='Approval for Quillbrook Fen expansion'),
+977592	             item(3, iso(NOW - timedelta(hours=7)), title='Developer buys site', possible_match={'repd_ref': '9001', 'site_name': 'Quillbrook Fen Solar Farm', 'basis': 'technology'}),
+977593	             item(4, iso(NOW - timedelta(hours=8)), title='Farhaven Moor turbines arrive'),
+977594	             item(5, iso(NOW - timedelta(hours=9)), title='Panel prices fall', technology='solar')]
+977595	    ctx, pg, errs, _ = _open(browser, served, live=feed(items), price=False, query='?repdsrc=repd-fixture.json')
+977596	    if not pg.evaluate('!!(PILOT.layer && PILOT.layer("repd") && PILOT.layer("repd")._api)'):
+977598	    before = _ticker(pg)['titles']
+977599	    assert before[0].startswith('Unrelated'), before     # nothing floats before REPD is loaded
+977600	    pg.evaluate(f'PILOT.flyTo({ORIGIN[0]}, {ORIGIN[1]}, {{instant: true}})')
+977603	    order = [x.split(' — ')[0] for x in t['titles']]
+977604	    assert order[:3] == ['Developer buys site', 'Approval for Quillbrook Fen expansion', 'Panel prices fall'], order
+977605	    assert order[3:] == ['Unrelated grid policy news', 'Farhaven Moor turbines arrive'], order   # far site (Scotland) does not float
+977606	    assert pg.evaluate('document.querySelectorAll("ul.p-ticker-list .p-ticker-near").length') == 3
+977607	    pg.evaluate('document.querySelector("ul.p-ticker-list .p-ticker-item").click()')
+977608	    card = pg.inner_text('#card')
+977609	    assert 'REPD 9001' in card and 'not a confirmed link' in card, card
+977610	def test_tap_opens_card_with_pipeline_news_source(served, browser, w, h):
+977611	    ctx, pg, errs, _ = _open(browser, served, w, h, live=feed([item(1, iso(NOW - timedelta(hours=2))), item(2, iso(NOW - timedelta(hours=4)))]))
+977612	    assert _ticker(pg)['motion'] == 'flowing'
+977613	    pg.evaluate('[...document.querySelectorAll("ul.p-ticker-list .p-ticker-item")].find(b => b.textContent.includes("Fixture headline 1")).click()')
+977614	    links = pg.evaluate('[...document.querySelectorAll("#card a.p-ticker-link")].map(a => [a.textContent, a.href, a.target, a.rel])')
+977615	    assert [PN_NEWS] == [l[1] for l in links if l[0] == 'Open in Pipeline News'], links
+977616	    assert any(l[1].startswith('https://example.com/') and 'noreferrer' in l[3] for l in links), links
+977617	    assert 'Publisher date' in pg.inner_text('#card') and 'h ago' in pg.inner_text('#card')
+977618	    assert _ticker(pg)['motion'] == 'static'      # reading pauses the strip
+977619	def test_reduced_motion_is_static_and_pause_button(served, browser):
+977620	    two = feed([item(1, iso(NOW - timedelta(hours=2))), item(2, iso(NOW - timedelta(hours=4)))])
+977621	    ctx, pg, errs, _ = _open(browser, served, live=two, reduced=True, price=False)
+977622	    assert t['motion'] == 'static', t
+977623	    assert pg.evaluate('getComputedStyle(document.querySelector(".p-ticker-track")).animationName') == 'none'
+977624	    assert pg.evaluate('document.querySelector("[data-p-ticker-pause]").hidden')
+977625	    ctx, pg, errs, _ = _open(browser, served, live=two, price=False)
+977626	    pg.click('[data-p-ticker-pause]')
+977627	    assert _ticker(pg)['motion'] == 'static' and pg.get_attribute('[data-p-ticker-pause]', 'aria-pressed') == 'true'
+977628	def test_hide_toggle_persists_and_restores_from_panel(served, browser):
+977629	    ctx, pg, errs, _ = _open(browser, served, live=feed([item(1, iso(NOW - timedelta(hours=2)))]), price=False)
+977630	    pg.click('[data-p-ticker-hide]')
+977631	    assert _ticker(pg) is None
+977632	    assert pg.evaluate('localStorage.getItem("p-ticker-hidden")') == '1'
+977633	    pg.evaluate('PILOT.openPanel("ticker")')
+977634	    pg.click('[data-p-ticker-toggle]')
+977635	    assert _ticker(pg) is not None
+977636	    ctx, pg, errs2, _ = _open(browser, served, live=feed([item(1, iso(NOW - timedelta(hours=2)))]), price=False, storage_hidden=True)
+977637	    assert _ticker(pg) is None and _status(pg)['hidden'] is True
+977638	    assert not errs and not errs2
+977639	    many = feed([item(n, iso(NOW - timedelta(hours=n + 1)), title=f'A fairly long fixture headline number {n} about a grid connection') for n in range(12)])
+977640	    ctx, pg, errs, _ = _open(browser, served, w, h, live=many)
+977642	    pg.screenshot(path=str(SHOTS / f'pilot-ticker-{w}x{h}.png'))
+977643	    r = pg.evaluate('''(() => { const box = document.querySelector('.p-ticker').getBoundingClientRect();
+977644	      const hit = (sel) => [...document.querySelectorAll(sel)].filter(e => { const s = getComputedStyle(e); return s.display !== 'none' && s.visibility !== 'hidden'; })
+977645	        .map(e => [sel + (e.id ? '#' + e.id : ''), e.getBoundingClientRect()]).filter(([, r]) => r.width > 0 && r.height > 0)
+977646	        .filter(([, r]) => Math.min(r.right, box.right) - Math.max(r.left, box.left) > 1 && Math.min(r.bottom, box.bottom) - Math.max(r.top, box.top) > 1).map(([n]) => n);
+977647	      const small = [...document.querySelectorAll('.p-ticker button')].filter(b => !b.hidden).map(b => b.getBoundingClientRect())
+977648	        .filter(r => r.right > box.left && r.left < box.right).filter(r => Math.min(r.width, r.height) < 43.5).length;
+977649	      return {box: [box.left, box.top, box.right, box.bottom], hits: hit('#hud, #hud *, #pad, #pad *, #p-fast, #p-tabs, #joy, #credit, #card, .p-hud-left, .p-hud-right, .p-hud-status, .p-hud-top > .p-hud-sub:not(.p-ticker-host)'), small,
+977650	              h: box.height}; })()''')
+977651	    assert not r['hits'], r
+977652	    assert r['small'] == 0, r
+977653	    assert 44 <= r['h'] <= 48, r                 # thin: one 44 px row
+977654	    assert r['box'][0] >= 0 and r['box'][2] <= w, r
+977676	LIVE_EXPLORE_ROOT = os.environ.get('LIVE_EXPLORE_ROOT', '/tmp/site7/explore-code')  # stand-in for code.globalgrid2050.com/explore-code
+978069	                        explore_journey(w, 'https://code.globalgrid2050.com/explore-code/', homepage='https://globalgrid2050.com/')
+978398	        return 'https://code.globalgrid2050.com/explore-code/'
+979799	        'base': 'https://code.globalgrid2050.com/explore-code/',
+980373	"""EA 1 m DTM (EPSG:27700) -> Terrarium height tiles on the Web-Mercator z/x/y grid (TRIGPOINT-62, LiDAR PoC).
+980374	Each zoom is warped straight from the 1 m source (never from encoded tiles), on bounds snapped to the exact
+980375	tile grid, so every height tile lines up 1:1 with the Esri/AWS z/x/y tiles. Heights are quantised to --vstep metres
+980376	and encoded Terrarium (h = R*256 + G + B/256 - 32768, the AWS elevation-tiles-prod encoding Pilot already reads).
+980377	Pixels with no LiDAR (sea, voids, outside the source) get alpha 0, so the reader falls back to AWS there; tiles with
+980378	no LiDAR at all are not written.
+980379	Outputs, under --out:
+980380	  <dir>/{z}/{x}/{y}.png|webp   small tile files (what Pages serves)
+980381	  <name>.pmtiles               the same tiles in one PMTiles v3 file (for object storage later), if pmtiles is installed
+980382	  index.json                   square, bbox, zooms, URL template, every tile's bytes, per-zoom byte stats, source,
+980383	                               licence, reprojection used
+980384	  probe.json                   (--probe) z16 bytes for other encodings, measured on the same tiles
+980385	Needs GDAL Python bindings (apt python3-gdal), numpy, Pillow.
+980386	Run:  python3 build_tiles.py --src work/src/*.tif --square TR06 --sources work/src/sources.json --out work/out
+980387	import argparse, io, json, math, statistics, subprocess, sys, time
+980390	R = 6378137.0
+980391	ORIGIN = math.pi * R                       # 20037508.342789244
+980392	NODATA = -99999.0
+980393	ATTRIBUTION = 'Contains Environment Agency information © Environment Agency and/or database right, OGL v3'
+980394	def tile_res(z: int) -> float:
+980395	    return 2 * ORIGIN / (256 * 2 ** z)
+980396	def lonlat_to_tile(lon: float, lat: float, z: int) -> tuple[float, float]:
+980397	    n = 2 ** z
+980398	    r = math.radians(lat)
+980399	def tile_bounds_3857(x: int, y: int, z: int) -> tuple[float, float, float, float]:
+980400	    s = 2 * ORIGIN / 2 ** z
+980401	    return -ORIGIN + x * s, ORIGIN - (y + 1) * s, -ORIGIN + (x + 1) * s, ORIGIN - y * s
+980402	def tile_range(bbox_ll: tuple[float, float, float, float], z: int) -> tuple[int, int, int, int]:
+980403	    """(x0, y0, x1, y1) inclusive tile range covering a lon/lat bbox (w, s, e, n)."""
+980404	    w, s, e, n = bbox_ll
+980405	    x0, y0 = lonlat_to_tile(w, n, z)
+980406	    x1, y1 = lonlat_to_tile(e, s, z)
+980407	    return int(math.floor(x0)), int(math.floor(y0)), int(math.floor(x1 - 1e-9)), int(math.floor(y1 - 1e-9))
+980408	def terrarium_encode(h: np.ndarray, vstep: float) -> np.ndarray:
+980409	    """float heights (NaN = none) -> HxWx4 uint8 RGBA, alpha 0 where NaN. Quantised to vstep metres."""
+980410	    ok = np.isfinite(h)
+980411	    q = np.where(ok, h, 0.0).astype(np.float64)
+980412	    if vstep > 0:
+980413	        q = np.round(q / vstep) * vstep
+980414	    v = np.clip(q + 32768.0, 0, 65535.99609375)
+980415	    fl = np.floor(v)
+980416	    out = np.zeros(h.shape + (4,), np.uint8)
+980417	    out[..., 0] = (fl // 256).astype(np.uint8)
+980418	    out[..., 1] = (fl % 256).astype(np.uint8)
+980419	    out[..., 2] = np.floor((v - fl) * 256).astype(np.uint8)
+980420	    out[..., 3] = np.where(ok, 255, 0).astype(np.uint8)
+980421	    out[~ok, :3] = 0
+980422	def terrarium_decode(rgba: np.ndarray) -> np.ndarray:
+980423	    r, g, b = (rgba[..., i].astype(np.float64) for i in range(3))
+980424	    h = r * 256 + g + b / 256 - 32768
+980425	    if rgba.shape[-1] == 4:
+980426	        h = np.where(rgba[..., 3] > 0, h, np.nan)
+980427	def encode_image(rgba: np.ndarray, fmt: str) -> bytes:
+980428	    """PNG (RGB when every pixel has data, else RGBA) or lossless WebP."""
+980429	    full = bool((rgba[..., 3] == 255).all())
+980430	    im = Image.fromarray(rgba[..., :3] if full else rgba, 'RGB' if full else 'RGBA')
+980431	    b = io.BytesIO()
+980432	    if fmt == 'webp':
+980433	        im.save(b, 'WEBP', lossless=True, quality=100, method=6, exact=True)
+980434	        im.save(b, 'PNG', optimize=True, compress_level=9)
+980435	    return b.getvalue()
+980436	    from osgeo import gdal
+980437	    gdal.UseExceptions()
+980438	    return gdal
+980439	def square_bbox_ll(bng: tuple[int, int, int, int]):
+980440	    """WGS84 lon/lat bbox (w, s, e, n) of a BNG box, densified edges, with whatever transformation PROJ picks."""
+980441	    from osgeo import osr
+980442	    src = osr.SpatialReference(); src.ImportFromEPSG(27700)
+980443	    dst = osr.SpatialReference(); dst.ImportFromEPSG(4326)
+980444	    dst.SetAxisMappingStrategy(osr.OAMS_TRADITIONAL_GIS_ORDER)
+980445	    src.SetAxisMappingStrategy(osr.OAMS_TRADITIONAL_GIS_ORDER)
+980446	    ct = osr.CoordinateTransformation(src, dst)
+980447	    e0, n0, e1, n1 = bng
+980448	    pts = [(e0 + (e1 - e0) * i / 20, n) for i in range(21) for n in (n0, n1)] + \
+980449	          [(e, n0 + (n1 - n0) * i / 20) for i in range(21) for e in (e0, e1)]
+980450	    ll = [ct.TransformPoint(e, n)[:2] for e, n in pts]
+980451	    return (min(p[0] for p in ll), min(p[1] for p in ll), max(p[0] for p in ll), max(p[1] for p in ll))
+980452	def projection_used() -> dict:
+980453	    """The EPSG:27700 -> EPSG:3857 operation PROJ chooses here (first candidate), and whether it is OSTN15."""
+980454	        out = subprocess.run(['projinfo', '-s', 'EPSG:27700', '-t', 'EPSG:3857', '--spatial-test', 'intersects',
+980455	                              '--summary'], capture_output=True, text=True, timeout=60).stdout
+980456	        lines = [l.strip() for l in out.splitlines() if l.strip() and not l.startswith('Candidate')]
+980457	        first = lines[0] if lines else ''
+980458	        return {'operation': first, 'ostn15': 'OSTN15' in first}
+980459	        return {'operation': f'unknown ({e})', 'ostn15': False}
+980460	def warp_zoom(src_paths: list[str], rng, z: int, resample: str) -> np.ndarray:
+980461	    """Float32 heights (NaN = none) for tile range rng at zoom z, warped from the 1 m source on the tile grid."""
+980462	    x0, y0, x1, y1 = rng
+980463	    w0, _, _, n1 = tile_bounds_3857(x0, y0, z)
+980464	    _, s0, e1, _ = tile_bounds_3857(x1, y1, z)
+980465	    vrt = gdal.BuildVRT('/vsimem/src.vrt', src_paths)
+980466	    nd = vrt.GetRasterBand(1).GetNoDataValue()
+980467	    res = tile_res(z)
+980468	    ds = gdal.Warp('', vrt, format='MEM', dstSRS='EPSG:3857', outputBounds=(w0, s0, e1, n1),
+980469	                   width=(x1 - x0 + 1) * 256, height=(y1 - y0 + 1) * 256, resampleAlg=resample,
+980470	                   srcNodata=nd, dstNodata=NODATA, outputType=gdal.GDT_Float32, multithread=True,
+980471	                   warpMemoryLimit=1024, errorThreshold=0.0)
+980472	    a = ds.GetRasterBand(1).ReadAsArray().astype(np.float32)
+980473	    assert abs(ds.GetGeoTransform()[1] - res) < 1e-6, 'warp did not land on the tile grid'
+980474	    ds = None; vrt = None; gdal.Unlink('/vsimem/src.vrt')
+980475	    a[(a <= NODATA + 1) | (a < -1000) | (a > 2000)] = np.nan    # EA heights are metres ODN; outside this is not ground
+980477	def stats(sizes: list[int]) -> dict:
+980478	    if not sizes:
+980479	        return {'count': 0}
+980480	    s = sorted(sizes)
+980481	    return {'count': len(s), 'bytes_total': sum(s), 'bytes_mean': round(sum(s) / len(s)),
+980482	            'bytes_median': int(statistics.median(s)), 'bytes_p95': s[min(len(s) - 1, int(0.95 * len(s)))],
+980483	            'bytes_min': s[0], 'bytes_max': s[-1]}
+980484	def write_pmtiles(path: Path, tiles: dict, zooms, bbox_ll, fmt: str, meta: dict) -> bool:
+980485	        from pmtiles.tile import zxy_to_tileid, TileType, Compression
+980486	        from pmtiles.writer import Writer
+980487	        print('pmtiles not installed; skipping the .pmtiles file', file=sys.stderr)
+980488	    w_, s_, e_, n_ = bbox_ll
+980489	    with open(path, 'wb') as f:
+980490	        wr = Writer(f)
+980491	        for tid, data in sorted((zxy_to_tileid(z, x, y), d) for (z, x, y), d in tiles.items()):
+980492	            wr.write_tile(tid, data)
+980493	        wr.finalize({'tile_type': TileType.WEBP if fmt == 'webp' else TileType.PNG,
+980494	                     'tile_compression': Compression.NONE, 'min_zoom': min(zooms), 'max_zoom': max(zooms),
+980495	                     'min_lon_e7': int(w_ * 1e7), 'min_lat_e7': int(s_ * 1e7), 'max_lon_e7': int(e_ * 1e7),
+980496	                     'max_lat_e7': int(n_ * 1e7), 'center_zoom': max(zooms),
+980497	                     'center_lon_e7': int((w_ + e_) / 2 * 1e7), 'center_lat_e7': int((s_ + n_) / 2 * 1e7)}, meta)
+980498	    ap.add_argument('--src', nargs='+', required=True, help='EPSG:27700 GeoTIFF(s) covering the square')
+980499	    ap.add_argument('--square', default='TR06')
+980500	    ap.add_argument('--bng', nargs=4, type=int, help='e0 n0 e1 n1 (default: from --sources or the square name)')
+980501	    ap.add_argument('--sources', type=Path, help='sources.json from fetch_dtm.py')
+980502	    ap.add_argument('--out', type=Path, required=True)
+980503	    ap.add_argument('--zooms', nargs='+', type=int, default=[14, 15, 16])
+980504	    ap.add_argument('--format', choices=('png', 'webp'), default='png')
+980505	    ap.add_argument('--vstep', type=float, default=0.0625, help='height quantum in metres (0 = keep 1/256 m)')
+980506	    ap.add_argument('--resample', default='average')
+980507	    ap.add_argument('--probe', action='store_true', help='also measure z16 bytes for other encodings')
+980508	    ap.add_argument('--probe-every', type=int, default=25, help='probe every Nth z16 tile (WebP method 6 is slow)')
+980509	    ap.add_argument('--max-total-mb', type=float, default=300.0, help='fail above this (protects the 1 GB Pages site)')
+980510	    ap.add_argument('--run-url', default='')
+980511	    src_meta = json.loads(a.sources.read_text()) if a.sources and a.sources.is_file() else {}
+980512	    if a.bng:
+980513	        bng = tuple(a.bng)
+980514	    elif src_meta.get('bng_bbox'):
+980515	        bng = tuple(src_meta['bng_bbox'])
+980516	        sys.path.insert(0, str(Path(__file__).resolve().parent))
+980517	        from fetch_dtm import os_ref_to_en
+980518	        e0, n0 = os_ref_to_en(a.square); bng = (e0, n0, e0 + 10000, n0 + 10000)
+980519	    _gdal()
+980520	    sq = a.square.lower()
+980521	    bbox_ll = square_bbox_ll(bng)
+980522	    proj = projection_used()
+980523	    print(f'{a.square}: BNG {bng} -> lon/lat {tuple(round(v, 5) for v in bbox_ll)}; {proj["operation"]}')
+980524	    tiles: dict[tuple[int, int, int], bytes] = {}
+980525	    sizes: dict[int, list[int]] = {}
+980526	    probe: dict = {}
+980527	    for z in sorted(a.zooms):
+980528	        rng = tile_range(bbox_ll, z)
+980529	        h = warp_zoom(a.src, rng, z, a.resample)
+980530	        x0, y0, x1, y1 = rng
+980531	        sizes[z] = []
+980532	        for ty in range(y0, y1 + 1):
+980533	            for tx in range(x0, x1 + 1):
+980534	                blk = h[(ty - y0) * 256:(ty - y0 + 1) * 256, (tx - x0) * 256:(tx - x0 + 1) * 256]
+980535	                if not np.isfinite(blk).any():
+980536	                rgba = terrarium_encode(blk, a.vstep)
+980537	                data = encode_image(rgba, a.format)
+980538	                tiles[(z, tx, ty)] = data
+980539	                sizes[z].append(len(data))
+980540	                p = a.out / sq / str(z) / str(tx) / f'{ty}.{a.format}'
+980542	                p.write_bytes(data)
+980543	                if a.probe and z == max(a.zooms) and len(sizes[z]) % a.probe_every == 1:
+980544	                    for name, vs, fm in (('png_vstep_1/256', 0, 'png'), ('png_vstep_0.0625', 0.0625, 'png'),
+980545	                                         ('png_vstep_0.25', 0.25, 'png'), ('webp_vstep_0.0625', 0.0625, 'webp'),
+980546	                                         ('webp_vstep_1/256', 0, 'webp')):
+980547	                        probe.setdefault(name, []).append(len(encode_image(terrarium_encode(blk, vs), fm)))
+980548	        print(f'z{z}: range x {x0}-{x1} y {y0}-{y1}, {len(sizes[z])} tiles, {sum(sizes[z]):,} B '
+980549	              f'({time.time() - t0:.0f} s)')
+980550	        del h
+980551	    total = sum(len(d) for d in tiles.values())
+980552	    zst = {str(z): stats(sizes[z]) for z in sorted(sizes)}
+980553	    z16 = sizes.get(max(a.zooms), [])
+980554	    tile_m = 2 * ORIGIN / 2 ** max(a.zooms) * math.cos(math.radians((bbox_ll[1] + bbox_ll[3]) / 2))
+980555	    rel = f'{sq}/{{z}}/{{x}}/{{y}}.{a.format}'
+980557	        'id': a.square.upper(), 'bng_bbox': list(bng), 'bbox': [round(v, 6) for v in bbox_ll],
+980558	        'zooms': sorted(a.zooms), 'encoding': 'terrarium', 'format': a.format, 'vstep_m': a.vstep,
+980559	        'nodata': 'alpha 0', 'tile_px': 256, 'tile_m_at_centre': round(tile_m, 1),
+980560	        'tiles_url': rel, 'pmtiles': f'lidar-{sq}.pmtiles',
+980561	        'tiles': {f'{z}/{x}/{y}': len(d) for (z, x, y), d in sorted(tiles.items())},
+980562	        'stats': zst, 'total_bytes': total,
+980563	        'built_utc': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'build_seconds': round(time.time() - t0),
+980564	        'reprojection': proj, 'resample': a.resample,
+980565	        'source': {k: src_meta.get(k) for k in ('source', 'product', 'publisher', 'host', 'fetched_utc', 'files')}
+980566	                  if src_meta else {'files': [Path(p).name for p in a.src]},
+980567	        'licence': 'OGL-3.0', 'licence_url': 'https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/',
+980568	        'attribution': ATTRIBUTION, 'run_url': a.run_url,
+980570	    idx = {'schema': 'cosmic.lidar-index.v1', 'generated_utc': entry['built_utc'], 'squares': [entry]}
+980571	    (a.out / 'index.json').write_text(json.dumps(idx, separators=(',', ':')))
+980573	        (a.out / 'probe.json').write_text(json.dumps({'note': f'every {a.probe_every}th z{max(a.zooms)} tile, same heights',
+980574	                                                       **{k: stats(v) for k, v in probe.items()}}, indent=1))
+980575	    pm = write_pmtiles(a.out.parent / f'lidar-{sq}.pmtiles', tiles, a.zooms, bbox_ll, a.format,
+980576	                       {'name': f'EA LiDAR DTM {a.square.upper()}', 'attribution': ATTRIBUTION, 'encoding': 'terrarium',
+980577	                        'vstep_m': a.vstep, 'licence': 'OGL-3.0'})
+980578	    print(json.dumps({'total_bytes': total, 'tiles': len(tiles), 'stats': zst, 'pmtiles': pm}, indent=1))
+980579	    if z16 and statistics.median(z16) > 150_000:
+980580	        print(f'::warning::z16 median {int(statistics.median(z16)):,} B is over the VERDICT stop line (150 KB)')
+980581	    if total > a.max_total_mb * 1e6:
+980582	        print(f'::error::{total:,} B is over --max-total-mb {a.max_total_mb}', file=sys.stderr)
+980584	"""Download the Environment Agency 1 m LiDAR DTM for one OS 10 km square (TRIGPOINT-62, LiDAR PoC).
+980585	Free sources only, tried in this order:
+980586	  1. Source Cooperative "rebalance-earth/ea-dem" COGs (EA LIDAR Composite DTM 1 m, OGL v3, EPSG:27700,
+980587	     5 km tiles named <10km square><quadrant>_DTM_1m.tif, e.g. TR06ne_DTM_1m.tif). The STAC item list
+980588	     ea-lidar-dtm-1m-items.json gives the hrefs (DTM/DEFLATE/...); the LERC copy (2 cm max error, smaller) is tried
+980589	     first at the same name under DTM/LERC/.
+980590	  2. The EA's own WCS 2.0.1 GetCoverage service for the same product (the service the estate already used;
+980591	     ventus-grid-engine docs/site-tile.md). It refused about 10 requests in 3 minutes, so requests are 40 s apart.
+980592	Writes <out>/*.tif and <out>/sources.json (URL, bytes, sha256 of every file). Standard library only.
+980593	Run:  python3 fetch_dtm.py --square TR06 --out work/src [--source auto|sourcecoop|ea-wcs]
+980594	import argparse, hashlib, json, sys, time, urllib.error, urllib.request
+980595	SC_BASE = 'https://data.source.coop/rebalance-earth/ea-dem/'
+980596	SC_ITEMS = SC_BASE + 'ea-lidar-dtm-1m-items.json'
+980597	WCS_BASE = 'https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs'
+980598	WCS_COVERAGE = '13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m'
+980599	UA = 'cosmic-lidar-poc/1 (GitHub Actions)'
+980600	QUADS = {'sw': (0, 0), 'se': (5000, 0), 'nw': (0, 5000), 'ne': (5000, 5000)}
+980601	def os_ref_to_en(ref: str) -> tuple[int, int]:
+980602	    """OS grid reference of a 10 km square ('TR06') -> (easting, northing) of its south-west corner in metres."""
+980603	    ref = ref.strip().upper().replace(' ', '')
+980604	    if len(ref) != 4 or not ref[:2].isalpha() or not ref[2:].isdigit():
+980605	        raise ValueError(f'expected a 10 km square like TR06, got {ref!r}')
+980606	    def idx(c):
+980607	        i = ord(c) - ord('A')
+980608	        return i - 1 if i > 7 else i          # the grid has no I
+980609	    l1, l2 = idx(ref[0]), idx(ref[1])
+980610	    e100 = ((l1 - 2) % 5) * 5 + (l2 % 5)
+980611	    n100 = (19 - (l1 // 5) * 5) - (l2 // 5)
+980612	    return e100 * 100000 + int(ref[2]) * 10000, n100 * 100000 + int(ref[3]) * 10000
+980613	def _get(url: str, timeout: int = 120, method: str = 'GET') -> urllib.request.addinfourl:
+980615	    return urllib.request.urlopen(req, timeout=timeout)
+980616	def _download(url: str, dst: Path, tries: int = 3) -> dict:
+980617	    for k in range(tries):
+980618	            h = hashlib.sha256(); n = 0; t0 = time.time()
+980619	            with _get(url, timeout=300) as r, open(dst, 'wb') as f:
+980621	                    b = r.read(1 << 20)
+980623	                    f.write(b); h.update(b); n += len(b)
+980624	            return {'url': url, 'file': dst.name, 'bytes': n, 'sha256': h.hexdigest(), 'seconds': round(time.time() - t0, 1)}
+980625	        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+980626	            if isinstance(e, urllib.error.HTTPError) and e.code in (403, 404):
+980628	            print(f'  retry {k + 1}/{tries} {url}: {e}', file=sys.stderr); time.sleep(10 * (k + 1))
+980629	    raise RuntimeError(f'could not download {url}')
+980630	def _exists(url: str) -> bool:
+980631	        with _get(url, timeout=60, method='HEAD') as r:
+980632	            return r.status == 200
+980633	def sourcecoop_hrefs(square: str) -> list[str]:
+980634	    """DEFLATE hrefs of the 5 km tiles in this square, from the STAC item list (fallback: the known file names)."""
+980635	    sq = square.upper()
+980636	        with _get(SC_ITEMS, timeout=300) as r:
+980638	        hrefs = []
+980639	        for f in items.get('features', []):
+980640	            tile = str(f.get('properties', {}).get('ea:os_grid_tile', ''))
+980641	            if tile.upper().startswith(sq) and len(tile) == len(sq) + 2:
+980642	                href = (f.get('assets', {}).get('dtm') or {}).get('href')
+980643	                if href:
+980644	                    hrefs.append(href)
+980645	        print(f'STAC: {len(hrefs)} tiles for {sq}')
+980646	        if hrefs:
+980647	            return sorted(hrefs)
+980648	        print(f'STAC item list unavailable ({e}); using the file-name pattern', file=sys.stderr)
+980649	    return [f'{SC_BASE}DTM/DEFLATE/{sq}{q}_DTM_1m.tif' for q in QUADS]
+980650	def fetch_sourcecoop(square: str, out: Path) -> list[dict]:
+980652	    for href in sourcecoop_hrefs(square):
+980653	        name = href.rsplit('/', 1)[1]
+980654	        lerc = href.replace('/DTM/DEFLATE/', '/DTM/LERC/')
+980655	        for url, variant in ((lerc, 'LERC'), (href, 'DEFLATE')):
+980656	            if url == lerc and (lerc == href or not _exists(lerc)):
+980657	                rec = _download(url, out / name); rec['variant'] = variant
+980658	                got.append(rec); print(f"  {name} {variant} {rec['bytes']:,} B in {rec['seconds']} s"); break
+980660	                print(f'  {url}: HTTP {e.code}', file=sys.stderr)
+980661	    return got
+980662	def fetch_wcs(square: str, out: Path, pause: float = 40.0) -> list[dict]:
+980663	    e0, n0 = os_ref_to_en(square)
+980664	    cuts = [0, 3400, 6800, 10000]          # 3 x 3 boxes of <= 3.4 km (<= 46 MB float32 each)
+980665	    for j in range(3):
+980667	            a, b, c, d = e0 + cuts[i], e0 + cuts[i + 1], n0 + cuts[j], n0 + cuts[j + 1]
+980668	            url = (f'{WCS_BASE}?service=WCS&version=2.0.1&request=GetCoverage&CoverageId={WCS_COVERAGE}'
+980669	                   f'&format=image/tiff&subset=E({a},{b})&subset=N({c},{d})')
+980670	            if got:
+980671	                time.sleep(pause)           # polite pace (estate rule: >= 40 s apart)
+980672	            rec = _download(url, out / f'{square}_wcs_{i}{j}.tif'); rec['variant'] = 'WCS float32'
+980673	            got.append(rec); print(f"  box {i}{j} {rec['bytes']:,} B in {rec['seconds']} s")
+980674	    ap.add_argument('--source', choices=('auto', 'sourcecoop', 'ea-wcs'), default='auto')
+980675	    e0, n0 = os_ref_to_en(a.square)
+980676	    files, used = [], None
+980677	    if a.source in ('auto', 'sourcecoop'):
+980678	        files = fetch_sourcecoop(a.square, a.out); used = 'sourcecoop'
+980679	    if not files and a.source in ('auto', 'ea-wcs'):
+980680	        files = fetch_wcs(a.square, a.out); used = 'ea-wcs'
+980682	        print('no DTM downloaded from any source', file=sys.stderr); return 2
+980684	        'square': a.square.upper(), 'bng_bbox': [e0, n0, e0 + 10000, n0 + 10000], 'crs': 'EPSG:27700',
+980685	        'source': used,
+980686	        'product': 'Environment Agency LIDAR Composite DTM, 1 m (National LIDAR Programme and earlier surveys)',
+980687	        'publisher': 'Environment Agency', 'licence': 'OGL-3.0',
+980688	        'licence_url': 'https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/',
+980689	        'host': {'sourcecoop': 'https://source.coop/rebalance-earth/ea-dem', 'ea-wcs': WCS_BASE}[used],
+980690	        'fetched_utc': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'files': files,
+980691	        'bytes': sum(f['bytes'] for f in files),
+980692	    (a.out / 'sources.json').write_text(json.dumps(meta, indent=1))
+980693	    print(f"{len(files)} files, {meta['bytes']:,} B from {used}")
+980988	  /* Multi-agent session records (neural-link SESSIONS/<session>/, owner-filed vaccines 202612060144 to
+980989	     202612060153). The repo-wide text budget in `loops` is spent long before SESSIONS/ in a large link
+980990	     repository, so the session records get their own bounded read: the Markdown files of each session folder
+980991	     and of its CARRY/OUTBOX-SNAPSHOT/ and outbox/ folders, 192 KB a file, 4 MB in all. */
+980992	  const sessions = (() => {
+980993	    if (!exists('SESSIONS')) return null;
+980994	    const sources = {}; let budget = 4 * 1024 * 1024, truncated = false;
+980995	    for (const s of list('SESSIONS').sort()) {
+980996	      for (const sub of ['', '/CARRY/OUTBOX-SNAPSHOT', '/outbox']) {
+980997	        const d = `SESSIONS/${s}${sub}`;
+980998	        let isDir = false; try { isDir = statSync(join(root, d)).isDirectory(); } catch {}
+980999	        if (!isDir) continue;
+981000	        for (const f of list(d).sort()) {
+981001	          if (!f.endsWith('.md')) continue;
+981002	          const p = `${d}/${f}`; let st; try { st = statSync(join(root, p)); } catch { continue; }
+981003	          if (!st.isFile() || st.size > 192 * 1024) continue;
+981004	          if (budget - st.size < 0) { truncated = true; continue; }
+981005	          try { sources[p] = read(p); budget -= st.size; } catch {}
+981006	    return { sources, truncated };
+981009	  return { scopes, workflows, controlContracts, gpuReuse, pointer, pointerPath, liveSet, rollbackDrills, memoryManifest, rootDirs, config, checksums, cartridgeHashes, stateFresh, files, star, cells, loops, kuiper, k1, postFlag, sessions, registry, commits, shallow, gitAvailable, commitCount, exists: null };
+981300	  // Multi-agent session records (owner-filed 2026-12-06 01:34 Europe/London, V1 to V10). One planted
+981301	  // SESSIONS/<session>/ folder per vaccine; the clean fixture has no SESSIONS/, so each reports a skip there.
+981302	  'brief-in-repo-before-spawn': r => w(r, 'SESSIONS/s/ROSTER.md', 'AGENT-01 | player | /tmp/vk/1/ | 15:00Z\n'),
+981303	  'handback-has-two-anchors': r => { w(r, 'SESSIONS/s/RELAY-LOG.md', '- 2026-12-05 16:00 UTC | AGENT-01 | FINDING | 0123456789abcdef |\n'); w(r, 'SESSIONS/s/CARRY/OUTBOX-SNAPSHOT/AGENT-02.md', '[AGENT-02 -> ALL]\nTYPE: HANDOFF\n'); },
+981304	  'decision-is-a-dated-signed-record': r => w(r, 'SESSIONS/s/DECISIONS.md', '| D1 | licence wording | owner | UNTRACKED cosmic file |\n'),
+981305	  'continuity-first-2048': r => w(r, 'SESSIONS/s/CONTINUITY.md', '# continuity\n' + 'x'.repeat(2100) + '\n<!-- CVAA:CONTINUITY:START -->\nmain abc1234\n<!-- CVAA:CONTINUITY:END -->\n'),
+981306	  'one-committer-per-tree': r => w(r, 'SESSIONS/s/ROSTER.md', 'AGENT-01 | sole cosmic committer | repo/a | 15:00Z\nAGENT-02 | sole cosmic committer | repo/b | 15:01Z\n'),
+981307	  'no-tmp-as-evidence': r => w(r, 'SESSIONS/s/DECISIONS.md', '| D1 | 2026-12-05 21:00 | rule | owner | /tmp/vk/brief.md |\n'),
+981308	  'working-tree-is-not-memory': r => w(r, 'SESSIONS/s/CONTINUITY.md', '# continuity\nIn flight: five agents.\n'),
+981309	  'grid-first-for-agents': r => w(r, 'SESSIONS/s/PLAN.md', '# plan\n1. New ticker module.\n2. Advisor: the Earth radius is wrong.\n'),
+981310	  'live-means-read-back': r => w(r, 'SESSIONS/s/CONTINUITY.md', '- main abc1234, live abc1234\n'),
+981311	  'unknown-never-zero-in-records': r => w(r, 'SESSIONS/s/RELAY-LOG.md', '- relay round: 0 messages\n'),
+981540	<details id="solar-design-studio"><summary><span class="number">01</span><span class="title">Grid Explorer<small>Walk, fly and design on real terrain</small></span></summary><div class="inside"><p>Walk and fly over real ground from Environment Agency LiDAR, then design on it. The GIS, SLD &amp; Financial Sandbox remains available among the earlier releases.</p><a class="launch" href="https://globalgrid2050.com/energy-transition-simulator/202609282123/overlay.html">Open Grid Explorer &rarr;</a><details id="electrical-scene-explorer"><summary><span class="number">&#8611;</span><span class="title">Electrical Scene Explorer<small>Grid Explorer drawing prototype</small></span></summary><div class="inside"><p>Explore an illustrative electrical scene in 3D, inspect array geometry and follow modelled cable routes. Prototype, not a surveyed site or approved engineering design.</p><a class="launch" href="https://globalgrid2050.com/solar-design-studio/202609262041-site-world/">Open drawing prototype &rarr;</a></div></details><details id="energy-transition-simulator"><summary><span class="number">&#8611;</span><span class="title">Energy Transition Simulator<small>Solar farming with power grids, on real UK ground (preview)</small></span></summary><div class="inside"><p>Walk and fly anywhere in the UK over Environment Agency LiDAR, streamed where you arrive. Tables, trenches, lines and stations are modelled on the satellite, with source data, documentation and estimates distinguished. A preview, not a surveyed site or an approved engineering design.</p><a class="launch" href="https://globalgrid2050.com/energy-transition-simulator/202609282123/overlay.html">Open the simulator preview &rarr;</a></div></details><details id="drone-view"><summary><span class="number">&#8611;</span><span class="title">Drone View<small>Fly anywhere over the grid</small></span></summary><div class="inside"><p>Fly over any UK address, postcode or grid reference on a map or satellite view, with transmission lines, 33 kV and larger substations, UKPN secondary substations and REPD sites as layers, and the nearest grid assets listed for any point. Illustrative: mapped and published data, not a connection study. Needs the internet.</p><a class="launch" href="https://ventusltd.github.io/cosmic/explore-code/drone/">Open Drone View &rarr;</a></div></details><details id="grid-explorer-see-through"><summary><span class="number">&#8611;</span><span class="title">See Through<small>From the stars to one substation in 3D</small></span></summary><div class="inside"><p>Type the name of a UK substation and press GO to see the real map and an illustrative 3D model of that substation, combining mapped features with estimates. The same See Through app is also listed under Kuiper. Needs the internet.</p><a class="launch" href="https://ventusltd.github.io/kuiper-belt/see-through/">Open See Through &rarr;</a></div></details></div></details>
+981541	<tr data-entity-id="electrical-scene-explorer"><th scope="row"><a href="https://globalgrid2050.com/solar-design-studio/202609262041-site-world/">Electrical Scene Explorer</a><small class="entity-key">electrical-scene-explorer</small></th><td><details class="entity-type"><summary>drawing</summary><p>Intended purpose: Inspect illustrative electrical geometry and modelled cable routes in a browser prototype.</p><p>For: drawing reviewers, developers</p><p>Intended roles: drawing-workspace</p></details></td><td>Grid Explorer drawing prototype</td><td><details class="table-versions"><summary>Site world on real terrain - 26 September 2026</summary><div class="release"><span class="release-state">Archived</span><a href="https://ventusltd.github.io/graphics-engines-open-source/">Drawing prototype - 25 September 2026</a><small class="entity-key">prototype-20260925</small></div><div class="release"><span class="release-state">Candidate</span><a href="https://globalgrid2050.com/solar-design-studio/202609262200-site-world/">Site world - 26 September 2026</a><small class="entity-key">world-202609262200</small></div><div class="release"><span class="release-state">Operative</span><a href="https://globalgrid2050.com/solar-design-studio/202609262041-site-world/">Site world on real terrain - 26 September 2026</a><small class="entity-key">world-202609262041</small></div></details></td></tr>
+981543	"""Owner decision, 6 Dec 2026 01:34 Europe/London: the last visible
+981544	"Solar Design Studio" labels (the Electrical Scene Explorer sub-heading and the
+981545	ticker label) read "Grid Explorer". IDs, URLs and releases are unchanged and no
+981546	solar section is added. Audit records (promotion reasons) and the privacy
+981547	statement are left as written."""
+981550	SANDBOX = "https://globalgrid2050.com/solar-bess-topology-v7/gis-sld-financial-sandbox/index.html"
+981551	class GridExplorerLabelTests(unittest.TestCase):
+981552	    def test_sub_heading(self):
+981555	        e = by["electrical-scene-explorer"]
+981556	        self.assertEqual(e["subtitle"], "Grid Explorer drawing prototype")
+981557	        self.assertEqual(e["parent_id"], "solar-design-studio")
+981558	        self.assertEqual(e["operative_release_id"], "world-202609262041")
+981559	        for entity in d["entities"]:
+981560	            for key in ("title", "subtitle", "launch_label", "description"):
+981561	                self.assertNotIn("Solar Design Studio", entity.get(key, ""), (entity["id"], key))
+981565	    def test_fallback_html(self):
+981567	        self.assertEqual(h.count("Grid Explorer drawing prototype"), 2)
+981568	        body = h[:h.index('<details id="privacy"')]
+981569	        self.assertNotIn("Solar Design Studio", body)
+981570	    def test_ticker_label(self):
+981571	        for path in ("data/active-pages.json", "config/active-pages.yaml"):
+981572	            data = json.loads((ROOT / path).read_text(encoding="utf-8"))
+981573	            rows = data.get("items") or data.get("candidates")
+981574	            labels = {row["url"]: row["label"] for row in rows if "url" in row}
+981575	            self.assertEqual(labels[SANDBOX], "Grid Explorer", path)
+981576	            self.assertNotIn("Solar Design Studio", labels.values(), path)
+981578	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kuiper modular agent start</title><meta name="description" content="Canonical public engineering source keys for Gemini, Claude and ChatGPT"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/agents/"><style>body{background:#000;color:#fff;font:16px/1.6 monospace;max-width:960px;margin:32px auto;padding:0 20px}a{color:#66ccff}code{overflow-wrap:anywhere}section{border-top:1px solid #333}li{margin:12px 0}h2{font-size:18px}</style></head><body><header><p style="color:#66ccff">GLOBALGRID2050 / KUIPER</p><h1>Modular agent start</h1><p>One source directory for Gemini, Claude and ChatGPT. Default-branch observations, not production acceptance. Pages may lag; use raw text for the most recent committed index.</p><p><a href="../">Kuiper</a> · <a href="START.json">JSON</a> · <a href="START.md">Markdown</a> · <a href="https://raw.githubusercontent.com/Ventusltd/kuiper-belt/main/agents/START.md">Latest raw text</a></p><p>SHA-256: <code>41bc071bb02e0b6799bd21f008283a0ebb10a94afd8adc7806e1e4657706d6ff</code></p></header><main><section><h2>Ventusltd/gemini</h2><p>Branch: main · Commit time: 2026-12-05T10:34:18Z</p><p>Commit <code>bf5d9f7de72c07ce57ec64864ac5181cc46c8381</code><br>Tree <code>57033045ea7a6f3f46b9c73d81f7116d7a088472</code></p><ul><li><a href="https://github.com/Ventusltd/gemini/blob/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">context/ACTIVE_TASKS.md</a><br>Blob <code>ad4a941ce40f1feae6e8ec5881040cdf9e82ebc7</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md</code></li></ul></section><section><h2>Ventusltd/globalgrid2050</h2><p>Branch: main · Commit time: 2026-12-06T01:38:48Z</p><p>Commit <code>0aca5121f0795e469b6cf4fc3d3b628edba8d883</code><br>Tree <code>41fb2bf8933790eec67d5be5868e8fd7653254aa</code></p><ul><li><a href="https://github.com/Ventusltd/globalgrid2050/blob/0aca5121f0795e469b6cf4fc3d3b628edba8d883/index.html">index.html</a><br>Blob <code>cf1910cfb53034687a6679cf8ffbcc16d5a76f68</code><br><a href="https://raw.githubusercontent.com/Ventusltd/globalgrid2050/0aca5121f0795e469b6cf4fc3d3b628edba8d883/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/globalgrid2050/0aca5121f0795e469b6cf4fc3d3b628edba8d883/index.html</code></li></ul></section><section><h2>Ventusltd/gridatlas</h2><p>Branch: main · Commit time: 2026-12-06T02:18:23Z</p><p>Commit <code>98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5</code><br>Tree <code>824f5b23a19c188d8a5953c393f6f7f7361a98a4</code></p><ul><li><a href="https://github.com/Ventusltd/gridatlas/blob/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/track/recorder.mjs">tools/satnav/track/recorder.mjs</a><br>Blob <code>e276d7ee32243b731eb4db1cdaf2f720da4c9dbc</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/track/recorder.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/track/recorder.mjs</code></li><li><a href="https://github.com/Ventusltd/gridatlas/blob/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/walk/gate/handoff.mjs">tools/satnav/walk/gate/handoff.mjs</a><br>Blob <code>d10d92161c141e360eccf25e3d3221c476fb9503</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/walk/gate/handoff.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/walk/gate/handoff.mjs</code></li></ul></section><section><h2>Ventusltd/neural-link-between-agents</h2><p>Branch: main · Commit time: 2026-12-06T02:27:50Z</p><p>Commit <code>89bbb10e894edf59dd2f9a76c9d9ca396bfe88e2</code><br>Tree <code>96348401669278a3455931c28c314c99fa54d9b0</code></p><ul><li><a href="https://github.com/Ventusltd/neural-link-between-agents/blob/89bbb10e894edf59dd2f9a76c9d9ca396bfe88e2/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</a><br>Blob <code>be7343585fa34776159aa278af804edfa1284794</code><br><a href="https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/89bbb10e894edf59dd2f9a76c9d9ca396bfe88e2/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/89bbb10e894edf59dd2f9a76c9d9ca396bfe88e2/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</code></li></ul></section><section><h2>Ventusltd/registry_of_all_content_in_repos_and_dependencies</h2><p>Branch: main · Commit time: 2026-12-05T10:34:38Z</p><p>Commit <code>2205a7abf98723f320f00aa4a0f6b648cf7109df</code><br>Tree <code>38ac9020e4d8ac1e15ed2626410c972bb09ea0af</code></p><ul><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">registry/kernel.json</a><br>Blob <code>de03a566ecea0b3cba39c81b077ee20f3b240917</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json</code></li><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">registry/graph_latest.json</a><br>Blob <code>6e9f5754fe6a08aa5b6415c33e7dfc2c073a17f1</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json</code></li></ul></section><section><h2>Ventusltd/satnav</h2><p>Branch: main · Commit time: 2026-11-29T20:06:53Z</p><p>Commit <code>ea69138ca5d5a9632233220e5cbe1cd3f1c83432</code><br>Tree <code>399a9ad60329a9ad8ad9e7f52ff27e378e064356</code></p><ul><li><a href="https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">scope/index.html</a><br>Blob <code>2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff</code><br><a href="https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html</code></li></ul></section><section><h2>Ventusltd/spiders</h2><p>Branch: main · Commit time: 2026-12-06T02:17:50Z</p><p>Commit <code>78fc0f90bd5ca73f3d5d7c0e0b7b5712cfe781e5</code><br>Tree <code>6f534974428e9460d304e4ce268878aa0309a7e0</code></p><ul><li><a href="https://github.com/Ventusltd/spiders/blob/78fc0f90bd5ca73f3d5d7c0e0b7b5712cfe781e5/AI_NEW_REPO_MEMORY_LOADER.md">AI_NEW_REPO_MEMORY_LOADER.md</a><br>Blob <code>4c62805c441f6aab92015abb154a814f4b742735</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/78fc0f90bd5ca73f3d5d7c0e0b7b5712cfe781e5/AI_NEW_REPO_MEMORY_LOADER.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/78fc0f90bd5ca73f3d5d7c0e0b7b5712cfe781e5/AI_NEW_REPO_MEMORY_LOADER.md</code></li><li><a href="https://github.com/Ventusltd/spiders/blob/78fc0f90bd5ca73f3d5d7c0e0b7b5712cfe781e5/species/genome-spider/receipts/LATEST.json">species/genome-spider/receipts/LATEST.json</a><br>Blob <code>a92448e75a6a0832291a0ec32450b776034ce439</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/78fc0f90bd5ca73f3d5d7c0e0b7b5712cfe781e5/species/genome-spider/receipts/LATEST.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/78fc0f90bd5ca73f3d5d7c0e0b7b5712cfe781e5/species/genome-spider/receipts/LATEST.json</code></li></ul></section><section><h2>Ventusltd/vedic-</h2><p>Branch: main · Commit time: 2026-12-05T17:25:23Z</p><p>Commit <code>1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0</code><br>Tree <code>6f0e28a8786a096833e930ba8b5fb0b125facf42</code></p><ul><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">data/satnav-source-contracts.json</a><br>Blob <code>14f9e6991c887b970849085eba2f006041f73217</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json</code></li><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">docs/PAGED-COMMAND-REUSE.md</a><br>Blob <code>7b100d3edcaae9c7895abb17ebbb7dec742b5eab</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md</code></li></ul></section><section><h2>Ventusltd/ventus-grid-engine</h2><p>Branch: main · Commit time: 2026-11-29T15:10:36Z</p><p>Commit <code>ad566356a44e006682e956483d569f31ddbb9630</code><br>Tree <code>518d1e81b8807f4103896468f6a8296d256a4756</code></p><ul><li><a href="https://github.com/Ventusltd/ventus-grid-engine/blob/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">deeplink/contract.js</a><br>Blob <code>c0c9103f9198d2e8c76221fdc5138ad1e1f1da73</code><br><a href="https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js</code></li></ul></section></main></body></html>
 ```

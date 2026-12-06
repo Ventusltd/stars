@@ -1,5 +1,5 @@
 {
- "next": 2876,
+ "next": 2894,
  "auto": {
   "chatgpt-audits:automation/{stamp}-five-hour-study/run_study.py": 64,
   "chatgpt-audits:automation/{stamp}-overnight-swarm/assemble_controller.py": 65,
@@ -2812,6 +2812,24 @@
   "cosmic:tools/explore/theme/test_pilot_lightning.py": 2872,
   "cosmic:tools/explore/theme/test_pilot_static.py": 2873,
   "globalgrid2050-homepage:tests/test_grid_explorer_entry.py": 2874,
-  "globalgrid2050-homepage:tests/test_kuiper_universes_entry.py": 2875
+  "globalgrid2050-homepage:tests/test_kuiper_universes_entry.py": 2875,
+  "cosmic:tools/explore/repokuiper/kuiper_api.py": 2876,
+  "cosmic:tools/explore/repokuiper/bench_speed.py": 2877,
+  "cosmic:tools/explore/theme/pilot-lidar.js": 2878,
+  "cosmic:tools/explore/repokuiper/repokuiper-speed.js": 2879,
+  "cosmic:tools/explore/repokuiper/test_repokuiper_api.py": 2880,
+  "cosmic:tools/explore/repokuiper/test_repokuiper_speed.py": 2881,
+  "cosmic:tools/explore/theme/pilot-dark.js": 2882,
+  "cosmic:tools/explore/theme/pilot-darkfx.js": 2883,
+  "cosmic:tools/explore/theme/pilot-subfind.js": 2884,
+  "cosmic:tools/explore/theme/pilot-ticker.js": 2885,
+  "cosmic:tools/explore/theme/test_pilot_dark.py": 2886,
+  "cosmic:tools/explore/theme/test_pilot_darkfx.py": 2887,
+  "cosmic:tools/explore/theme/test_pilot_lidar.py": 2888,
+  "cosmic:tools/explore/theme/test_pilot_subfind.py": 2889,
+  "cosmic:tools/explore/theme/test_pilot_ticker.py": 2890,
+  "cosmic:tools/lidar/build_tiles.py": 2891,
+  "cosmic:tools/lidar/fetch_dtm.py": 2892,
+  "globalgrid2050-homepage:tests/test_grid_explorer_labels.py": 2893
  }
 }
