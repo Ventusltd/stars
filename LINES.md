@@ -1,6 +1,6 @@
 # Every unique line of code — Ventusltd public repositories
 
-551,299 unique lines, numbered 1 to 981,578. Generated 2026-12-06T04:17:45.903Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
+554,629 unique lines, numbered 1 to 989,674. Generated 2026-12-06T13:55:51.642Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
 
 ```text
 1	function byId(id) { return document.getElementById(id); }
@@ -551302,4 +551302,3334 @@
 981575	            self.assertEqual(labels[SANDBOX], "Grid Explorer", path)
 981576	            self.assertNotIn("Solar Design Studio", labels.values(), path)
 981578	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kuiper modular agent start</title><meta name="description" content="Canonical public engineering source keys for Gemini, Claude and ChatGPT"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/agents/"><style>body{background:#000;color:#fff;font:16px/1.6 monospace;max-width:960px;margin:32px auto;padding:0 20px}a{color:#66ccff}code{overflow-wrap:anywhere}section{border-top:1px solid #333}li{margin:12px 0}h2{font-size:18px}</style></head><body><header><p style="color:#66ccff">GLOBALGRID2050 / KUIPER</p><h1>Modular agent start</h1><p>One source directory for Gemini, Claude and ChatGPT. Default-branch observations, not production acceptance. Pages may lag; use raw text for the most recent committed index.</p><p><a href="../">Kuiper</a> · <a href="START.json">JSON</a> · <a href="START.md">Markdown</a> · <a href="https://raw.githubusercontent.com/Ventusltd/kuiper-belt/main/agents/START.md">Latest raw text</a></p><p>SHA-256: <code>41bc071bb02e0b6799bd21f008283a0ebb10a94afd8adc7806e1e4657706d6ff</code></p></header><main><section><h2>Ventusltd/gemini</h2><p>Branch: main · Commit time: 2026-12-05T10:34:18Z</p><p>Commit <code>bf5d9f7de72c07ce57ec64864ac5181cc46c8381</code><br>Tree <code>57033045ea7a6f3f46b9c73d81f7116d7a088472</code></p><ul><li><a href="https://github.com/Ventusltd/gemini/blob/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">context/ACTIVE_TASKS.md</a><br>Blob <code>ad4a941ce40f1feae6e8ec5881040cdf9e82ebc7</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md</code></li></ul></section><section><h2>Ventusltd/globalgrid2050</h2><p>Branch: main · Commit time: 2026-12-06T01:38:48Z</p><p>Commit <code>0aca5121f0795e469b6cf4fc3d3b628edba8d883</code><br>Tree <code>41fb2bf8933790eec67d5be5868e8fd7653254aa</code></p><ul><li><a href="https://github.com/Ventusltd/globalgrid2050/blob/0aca5121f0795e469b6cf4fc3d3b628edba8d883/index.html">index.html</a><br>Blob <code>cf1910cfb53034687a6679cf8ffbcc16d5a76f68</code><br><a href="https://raw.githubusercontent.com/Ventusltd/globalgrid2050/0aca5121f0795e469b6cf4fc3d3b628edba8d883/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/globalgrid2050/0aca5121f0795e469b6cf4fc3d3b628edba8d883/index.html</code></li></ul></section><section><h2>Ventusltd/gridatlas</h2><p>Branch: main · Commit time: 2026-12-06T02:18:23Z</p><p>Commit <code>98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5</code><br>Tree <code>824f5b23a19c188d8a5953c393f6f7f7361a98a4</code></p><ul><li><a href="https://github.com/Ventusltd/gridatlas/blob/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/track/recorder.mjs">tools/satnav/track/recorder.mjs</a><br>Blob <code>e276d7ee32243b731eb4db1cdaf2f720da4c9dbc</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/track/recorder.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/track/recorder.mjs</code></li><li><a href="https://github.com/Ventusltd/gridatlas/blob/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/walk/gate/handoff.mjs">tools/satnav/walk/gate/handoff.mjs</a><br>Blob <code>d10d92161c141e360eccf25e3d3221c476fb9503</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/walk/gate/handoff.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/walk/gate/handoff.mjs</code></li></ul></section><section><h2>Ventusltd/neural-link-between-agents</h2><p>Branch: main · Commit time: 2026-12-06T02:27:50Z</p><p>Commit <code>89bbb10e894edf59dd2f9a76c9d9ca396bfe88e2</code><br>Tree <code>96348401669278a3455931c28c314c99fa54d9b0</code></p><ul><li><a href="https://github.com/Ventusltd/neural-link-between-agents/blob/89bbb10e894edf59dd2f9a76c9d9ca396bfe88e2/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</a><br>Blob <code>be7343585fa34776159aa278af804edfa1284794</code><br><a href="https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/89bbb10e894edf59dd2f9a76c9d9ca396bfe88e2/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/89bbb10e894edf59dd2f9a76c9d9ca396bfe88e2/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</code></li></ul></section><section><h2>Ventusltd/registry_of_all_content_in_repos_and_dependencies</h2><p>Branch: main · Commit time: 2026-12-05T10:34:38Z</p><p>Commit <code>2205a7abf98723f320f00aa4a0f6b648cf7109df</code><br>Tree <code>38ac9020e4d8ac1e15ed2626410c972bb09ea0af</code></p><ul><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">registry/kernel.json</a><br>Blob <code>de03a566ecea0b3cba39c81b077ee20f3b240917</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json</code></li><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">registry/graph_latest.json</a><br>Blob <code>6e9f5754fe6a08aa5b6415c33e7dfc2c073a17f1</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json</code></li></ul></section><section><h2>Ventusltd/satnav</h2><p>Branch: main · Commit time: 2026-11-29T20:06:53Z</p><p>Commit <code>ea69138ca5d5a9632233220e5cbe1cd3f1c83432</code><br>Tree <code>399a9ad60329a9ad8ad9e7f52ff27e378e064356</code></p><ul><li><a href="https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">scope/index.html</a><br>Blob <code>2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff</code><br><a href="https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html</code></li></ul></section><section><h2>Ventusltd/spiders</h2><p>Branch: main · Commit time: 2026-12-06T02:17:50Z</p><p>Commit <code>78fc0f90bd5ca73f3d5d7c0e0b7b5712cfe781e5</code><br>Tree <code>6f534974428e9460d304e4ce268878aa0309a7e0</code></p><ul><li><a href="https://github.com/Ventusltd/spiders/blob/78fc0f90bd5ca73f3d5d7c0e0b7b5712cfe781e5/AI_NEW_REPO_MEMORY_LOADER.md">AI_NEW_REPO_MEMORY_LOADER.md</a><br>Blob <code>4c62805c441f6aab92015abb154a814f4b742735</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/78fc0f90bd5ca73f3d5d7c0e0b7b5712cfe781e5/AI_NEW_REPO_MEMORY_LOADER.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/78fc0f90bd5ca73f3d5d7c0e0b7b5712cfe781e5/AI_NEW_REPO_MEMORY_LOADER.md</code></li><li><a href="https://github.com/Ventusltd/spiders/blob/78fc0f90bd5ca73f3d5d7c0e0b7b5712cfe781e5/species/genome-spider/receipts/LATEST.json">species/genome-spider/receipts/LATEST.json</a><br>Blob <code>a92448e75a6a0832291a0ec32450b776034ce439</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/78fc0f90bd5ca73f3d5d7c0e0b7b5712cfe781e5/species/genome-spider/receipts/LATEST.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/78fc0f90bd5ca73f3d5d7c0e0b7b5712cfe781e5/species/genome-spider/receipts/LATEST.json</code></li></ul></section><section><h2>Ventusltd/vedic-</h2><p>Branch: main · Commit time: 2026-12-05T17:25:23Z</p><p>Commit <code>1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0</code><br>Tree <code>6f0e28a8786a096833e930ba8b5fb0b125facf42</code></p><ul><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">data/satnav-source-contracts.json</a><br>Blob <code>14f9e6991c887b970849085eba2f006041f73217</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json</code></li><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">docs/PAGED-COMMAND-REUSE.md</a><br>Blob <code>7b100d3edcaae9c7895abb17ebbb7dec742b5eab</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md</code></li></ul></section><section><h2>Ventusltd/ventus-grid-engine</h2><p>Branch: main · Commit time: 2026-11-29T15:10:36Z</p><p>Commit <code>ad566356a44e006682e956483d569f31ddbb9630</code><br>Tree <code>518d1e81b8807f4103896468f6a8296d256a4756</code></p><ul><li><a href="https://github.com/Ventusltd/ventus-grid-engine/blob/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">deeplink/contract.js</a><br>Blob <code>c0c9103f9198d2e8c76221fdc5138ad1e1f1da73</code><br><a href="https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js</code></li></ul></section></main></body></html>
+981606	PILOT_FILES = (('pilot.css', 'pilot/pilot.css'), ('pilot.js', 'pilot/pilot.js'), ('pilot-places.json', 'pilot/places.json'),
+981607	               ('pilot.webmanifest', 'pilot/manifest.webmanifest'),   # Drone View UI v2: home-screen launches run full screen
+981608	               # home-screen icons (FIRSTSCREEN lane): apple-touch-icon for iOS, 192/512 + maskable for the manifest
+981609	               ('pilot-icon-180.png', 'pilot/apple-touch-icon.png'), ('pilot-icon-192.png', 'pilot/icon-192.png'),
+981610	               ('pilot-icon-512.png', 'pilot/icon-512.png'), ('pilot-icon-maskable-512.png', 'pilot/icon-maskable-512.png'))
+981614	PILOT_MODULE_ORDER = ('sheet', 'estate', 'goto', 'modes', 'ukpn', 'grid', 'repd', 'vicinity', 'lightning', 'nav', 'lidar', 'dark', 'darkfx', 'ticker', 'subfind', 'stick', 'opening', 'legible')   # legible last: the token/type/focus layer (UI2 LEGIBILITY)
+982160	      '<button type="button" class="p-dark-btn" data-p-dark="toggle" aria-pressed="' + S.on + '" aria-label="DARK GRID: dark ground, only grid assets glow, focus on the immediate area">' +
+982209	  P.key('k', 'dark grid', function () { set(!S.on); }, { owner: 'dark', el: '.p-dark-btn' });
+982469	    mapb.addEventListener('click', function () { if (P.closePanel) P.closePanel(); openOverview(); });   // the picker takes the screen: the sheet steps aside
+982636	    // one entry point per feature (UI2 KEYMAP, DUPLICATES.md #1-#2): no HUD "Go to" / "Map" pills. Go to is its own
+982637	    // panel (listed by the command layer), and "Pick on map" (.p-goto-mapbtn) inside it opens the overview picker.
+982642	    // keys through the core keymap (M belongs to modes: cycle views); the overview picker moved from M to O
+982643	    var ovShut = function () { return !(ov && !ov.root.hidden); };
+982644	    P.key('g', 'go to', openSearch, { owner: 'goto', when: ovShut, el: '[data-p-panel="goto"], #p-tab-goto' });
+982645	    P.key('o', 'overview map', openOverview, { owner: 'goto', when: ovShut, el: '.p-goto-mapbtn' });
+982856	      if (P.label) {   // UI2 LEGIBILITY: the core placer declutters across layers, avoids the chrome and caps phones
+982857	        near.forEach(function (o) { var c = S.cls[o.i]; if (P.label(S.name[o.i], o.x, o.y, { pri: 40 + c / 100, d: o.d, r: 6, group: 'grid-subs', key: 'gs:' + o.i })) o.label = S.name[o.i]; });
+982858	        near = [];
+982918	  // ---- S09 panel: layers / find. No "Nearest" pane (DUPLICATES.md #4): Find substations (subfind) owns the nearest
+982919	  // list, from the same substations file. Find stays: it alone searches named circuits (lines).
+982924	      ['layers:Layers', 'find:Find'].map(function (t) { var p = t.split(':'); return '<button type="button" role="tab" class="p-grid-tab" data-p-grid-tab="' + p[0] + '" aria-selected="' + (p[0] === tab) + '">' + p[1] + '</button>'; }).join('') +
+982959	        if (tab === 'find') refreshFind();
+983033	  // ---- S17 HUD: legend only (the nearest asset is core #h-near's one read-out, DUPLICATES.md)
+983039	    var lg = legend();
+983040	    P.hud('status:grid', lg ? '<span class="p-grid-hud"><span class="p-grid-leg">' + lg + '</span></span>' : '');
+983055	  P.onFrame(hudTick);
+983266	      return '<button type="button" class="p-modes-btn" data-p-mode="' + n + '" aria-pressed="false" title="' + PILOT.esc(tit) + ' view">' + lab + '</button>';
+983268	      '</div>';   // no © button here (DUPLICATES.md #6): Credits is one panel in the command layer, plus the #credit line
+983291	  // ---- S12: M cycles the views (core keymap)
+983292	  PILOT.key('m', 'cycle views', function () {
+983293	    var m = PILOT.mode ? PILOT.mode() : cur, i = ORDER.indexOf(m);
+983294	    choose(ORDER[(i + 1) % ORDER.length]);
+983295	  }, { owner: 'modes', el: '.p-modes-bar' });
+983309	    panelEl = PILOT.panel('credits', html, { title: 'Credits', icon: '©' }) || panelEl;   // no open:false: a refresh must not close it
+983332	    // normal "MAP z14 · 3 loading" text is gone (DUPLICATES.md: the view control already shows the view); the line
+983333	    // speaks only when tiles are held, and keeps the STREET screening limit beside the view (review finding 3)
+983334	    return [held ? s.label + ' tiles paused' : '', m === 'street' ? 'map tiles, not street-level photography' : ''].filter(Boolean).join(' · ');
+983365	    panelBody(true);   // the Credits panel exists from the start, so the command layer can list it (no tab: panelTabs decides)
+983366	  if (PILOT.on) PILOT.on('panel', function (d) { if (d && d.open && d.name === 'credits') panelBody(true); });   // fresh on every open
+983368	/* Drone View opening (UI2 lane FIRSTSCREEN, FIRSTLIGHT-23). The first ten seconds for an infrastructure visitor.
+983369	   On a plain visit (no #at / #place / ?file / #sec / route / search link), the view opens low over a substation people in
+983370	   the industry know, Thorpe Marsh (400 kV and 275 kV), and circles it slowly, with one glass caption line:
+983371	     "Thorpe Marsh substation · 400 & 275 kV · touch to fly"
+983372	   The first touch, click, key or wheel anywhere hands the controls over: the circling stops (the camera glides to a halt
+983373	   on the core's own speed easing) and the caption fades. Under prefers-reduced-motion nothing moves: the view is framed on
+983374	   the substation, standing still, and the caption goes away on the first touch with no fade.
+983375	   Honest by construction: the substation, its name and its voltage classes come from the place data (pilot-places.json,
+983376	   OpenStreetMap via the GridAtlas release); if the place is missing, the opening does nothing and the core start stands.
+983377	   Optional: ?opening=0 turns it off, ?opening=1 forces it (tests); otherwise it runs once per tab session.
+983378	   Contract: PILOT.places / flyToPlace / fromLatLon / ground / cam / onFrame / on('depart') / hash. No core changes needed. */
+983379	  var W = window, D = document, P = W.PILOT;
+983381	  if (!P.ready || !P.onFrame || !D.body) return;
+983382	  if (P.module) P.module('opening', { version: '1', owner: 'FIRSTLIGHT-23' });
+983383	  // home-screen launches: the "Add to Home Screen" hint in MORE is not needed once the page runs as a web app
+983384	  var standalone = !!(W.navigator && W.navigator.standalone) ||
+983385	    !!(W.matchMedia && (W.matchMedia('(display-mode: standalone)').matches || W.matchMedia('(display-mode: fullscreen)').matches));
+983386	  if (standalone) D.body.classList.add('p-standalone');
+983387	  var PREFER = ['Thorpe Marsh Substation', 'Didcot Substation', 'Richborough 400kV Substation'];   // first one found wins
+983388	  var R = 650, AGL = 240, V = 30, PITCH = -0.30;    // orbit radius m, height above ground m, speed m/s (about 108 km/h), view tilt
+983389	  var KEY = 'p-opening-seen';
+983390	  var REDUCED = !!P.reduced || !!(W.matchMedia && W.matchMedia('(prefers-reduced-motion: reduce)').matches);
+983391	  var u = String(P.startURL || location.href), q = ('&' + u.replace(/^[^?#]*/, '')).replace(/[?#]/g, '&');   // as opened, not as the start flight rewrote it
+983392	  // automated browsers (navigator.webdriver) get the plain start unless a test asks for the opening with ?opening=1 (UI2-LEAD:
+983393	  // the other suites measure speed, layout and pixels from a standing start)
+983394	  var auto = false; try { auto = !!W.navigator.webdriver && W.localStorage.getItem('p-opening') !== '1'; } catch (e) {}
+983395	  var force = /&opening=1(&|$)/.test(q), off = /&opening=0(&|$)/.test(q);
+983396	  var deep = /&(at|place|file|sec|nav|subfind|lgp|q)=/.test(q);
+983397	  var seen = false; try { seen = W.sessionStorage.getItem(KEY) === '1'; } catch (e) {}
+983398	  var st = { on: false, ended: false, cap: null, theta: 0, c: null, name: '', kv: '', why: off ? 'off' : deep ? 'deep link' : seen && !force ? 'seen' : auto && !force ? 'automation' : '' };
+983399	  function pickSite() {
+983400	    var pl = P.places ? P.places() : [];
+983401	    for (var k = 0; k < PREFER.length; k++) {
+983402	      var order = pl.map(function (_, i) { return i; }).sort(function (a, b) {   // the place named after the substation first
+983403	        return (pl[b].name === PREFER[k]) - (pl[a].name === PREFER[k]) || a - b; });
+983404	      for (var n = 0; n < order.length; n++) { var i = order[n];
+983405	        var subs = pl[i].subs || [];
+983406	        for (var j = 0; j < subs.length; j++) if (subs[j][2] === PREFER[k]) return { i: i, sub: subs[j], place: pl[i] };
+983407	  function kvOf(place) {
+983408	    var s = {}; (place.lines || []).forEach(function (l) { if (+l.kv >= 132) s[l.kv] = 1; });
+983409	    return Object.keys(s).map(Number).sort(function (a, b) { return b - a; }).slice(0, 2).join(' & ');
+983410	  function plainName(n) { return String(n).replace(/\s*\d+\s*kV\b/i, '').replace(/\s+substation$/i, '') + ' substation'; }
+983412	    var p = D.createElement('p'); p.id = 'p-open-cap'; p.className = 'p-open-cap'; p.setAttribute('role', 'status');
+983413	    var how = W.matchMedia && W.matchMedia('(pointer: coarse)').matches ? 'touch to fly' : 'click to fly';
+983414	    var full = st.name + (st.kv ? ' · ' + st.kv + ' kV' : '') + ' · ' + how;
+983415	    p.textContent = full; D.body.appendChild(p);
+983416	    if (p.scrollWidth > p.clientWidth + 1) p.textContent = st.name + ' · ' + how;   // keep it to one line on narrow phones
+983417	    st.cap = p; place(); return p;
+983418	  function place() {   // just under the HUD (and its details panel when that is open on wide screens)
+983419	    if (!st.cap) return;
+983420	    var hud = D.getElementById('hud'), b = hud ? hud.getBoundingClientRect().bottom : 50;
+983421	    st.cap.style.top = Math.round(b + 10) + 'px';
+983422	  function pose(theta) {   // camera on the circle, looking at the substation
+983423	    var c = P.fromLatLon(st.c[0], st.c[1]), x = c[0] + R * Math.sin(theta), y = c[1] + R * Math.cos(theta);
+983424	    return { x: x, y: y, yaw: theta + Math.PI };
+983425	  function groundAt(x, y) { var ll = P.toLatLon(x, y); return P.ground(ll[0], ll[1]); }
+983426	  function apply(theta, dt) {
+983427	    var o = pose(theta), cam = P.cam, tz = groundAt(o.x, o.y) + AGL;
+983428	    cam.x = o.x; cam.y = o.y; cam.yaw = o.yaw; cam.pitch = PITCH;
+983429	    cam.z = dt ? cam.z + (tz - cam.z) * Math.min(1, dt * 1.5) : tz;   // follow the terrain gently as it loads
+983430	  function end(why) {
+983431	    if (st.ended) return; st.ended = true; st.on = false; st.why = why || 'touch';
+983432	    try { W.sessionStorage.setItem(KEY, '1'); } catch (e) {}
+983433	    ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(function (t) { W.removeEventListener(t, onTouch, true); });
+983434	    var p = st.cap; if (!p) return;
+983435	    if (REDUCED) { p.remove(); st.cap = null; return; }
+983436	    p.classList.add('p-open-out'); setTimeout(function () { if (p.parentNode) p.remove(); }, 700);
+983437	    st.cap = null;
+983438	  function onTouch() { end('touch'); }
+983439	    if (st.why) return;
+983440	    var s = pickSite(); if (!s) { st.why = 'no site'; return; }
+983441	    st.c = [s.sub[0], s.sub[1]]; st.name = plainName(s.sub[2]); st.kv = kvOf(s.place);
+983442	    P.flyToPlace(s.i, { instant: true });
+983443	    if (P.hash) P.hash('place', null);   // a plain visit keeps a plain address (deep links never reach here)
+983444	    var c = P.fromLatLon(st.c[0], st.c[1]);
+983445	    st.theta = Math.atan2(P.cam.x - c[0], P.cam.y - c[1]);   // start on the side the core framed, so the lines sit behind it
+983446	    apply(st.theta, 0); P.cam.speed = 0;
+983447	    st.on = true; caption();
+983448	    ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(function (t) { W.addEventListener(t, onTouch, { capture: true, passive: true }); });
+983449	    P.on('depart', function () { end('flight'); });          // a search, tour or route takes the view
+983450	    W.addEventListener('resize', place);
+983451	    if (W.ResizeObserver && D.getElementById('hud')) new W.ResizeObserver(place).observe(D.getElementById('hud'));
+983453	    if (!st.on) return;
+983454	    if (REDUCED) { apply(st.theta, 0); P.cam.speed = 0; return; }   // standing still, framed on the substation
+983455	    st.theta -= (V / R) * dt;                                        // slow circle, about two minutes a turn
+983456	    apply(st.theta, dt); P.cam.speed = V;                            // the HUD shows the real ground speed
+983457	  P.opening = { state: function () { return { on: st.on, ended: st.ended, why: st.why, name: st.name, kv: st.kv, reduced: REDUCED, theta: st.theta, standalone: standalone }; },
+983458	                stop: function () { end('api'); } };
+983459	/* Pilot command sheet (declutter lane SHEET, GANGWAY-46). One LAYERS button opens one sheet that holds every command
+983460	   group: search (Go to merged in), View (MAP / SAT / STREET, RELIEF, DARK and its chips), Find substations (with the
+983461	   UKPN secondaries layer switch and site list inside it), Grid, Vicinity, REPD sites, Lightning, Places (previous,
+983462	   card, next), any other panel a module registers, and Credits. Only one panel is open at a time: the sheet is the
+983463	   core #p-sheet, and this file registers its home view as the panel 'menu'.
+983464	   Pattern from GridAtlas (Ventusltd/gridatlas, Apache-2.0): the bottom-right LAYERS toggle (#gridatlas-dash-toggle in
+983465	   atlas/modules/202611222130-sld-without-layout.js and 202611222343-vicinity-controls-rescue.js) and the menu panel
+983466	   rows and group headings (atlas/modules/202609031958-menu-bar.js .gm-panel / .gm-layer-group), adapted and modified.
+983467	   Controls are MOVED, never cloned (GridAtlas move()): the modules' own buttons and listeners keep working.
+983468	   Needs core pilot.js with the SHEET core patch (PILOT.panelTabs, PILOT.panels, PILOT.hudRoute, PILOT.openPanelName,
+983469	   panel option {tab:false}). Without it the file does nothing and the old tab row stays (fail soft).
+983470	   Load it right after pilot.js, before the modules, so no tab is ever drawn; it also works when loaded last.
+983471	   Apache-2.0. */
+983472	  var D = document, W = window, P = W.PILOT;
+983473	  if (!P.panel || !P.panelTabs || !P.hudRoute || !P.panels) {
+983474	    try { console.warn('PILOT sheet: core without panelTabs/hudRoute; keeping the tab row'); } catch (e) {}
+983476	  if (P.module) P.module('sheet', { version: '1', owner: 'GANGWAY-46' });
+983477	  var esc = P.esc;
+983478	  var MENU = 'menu', MENU_TITLE = 'MENU';
+983479	  var CATS = [['go', 'GO', 'Search, places and SatNav'], ['view', 'VIEW', 'Base map and dark grid'], ['subs', 'SUBS', 'Find substations and UKPN secondaries'],
+983480	    ['grid', 'GRID', 'Grid lines, REPD sites, vicinity and lightning'], ['more', 'MORE', 'News, credits and about']];
+983481	  var cat = 'go';
+983482	  // groups of the home view, in order. Panels not named here and not hidden go under "More".
+983483	  var LAYER_ROWS = [['grid', 'Grid'], ['repd', 'REPD sites'], ['lightning', 'Lightning']];   // Vicinity lives under SUBS (owner rule)
+983484	  // GRID on/off switches relayed to the module's own control (GridAtlas proxy rule: original.click(), never a copy)
+983485	  var RELAY = { repd: ['.p-repd-tog input[type=checkbox]', function (o) { return !!o.checked; }, 'REPD sites on map'],
+983486	    lightning: ['[data-p-lightning="toggle"]', function (o) { return o.getAttribute('aria-pressed') === 'true'; }, 'Lightning archive on map'] };
+983487	  var OWNED = { menu: 1, goto: 1, nav: 1, keys: 1, ukpn: 1, credits: 1, subfind: 1, grid: 1, vicinity: 1, repd: 1, lightning: 1 };
+983488	  var FIND_HINT = 'Postcode, town or name · nearest list · kV · radius · UKPN secondaries';
+983489	  P.panelTabs(false);                 // every panel, now and later, lives only in the sheet
+983490	  D.body.classList.add('p-sheet-on');
+983491	  // ------------------------------------------------------------ home view (the 'menu' panel)
+983492	  var home = D.createElement('div'); home.className = 'p-sheet-home';
+983493	  // Drone View UI v2 (UI2-LEAD): the home view is split into five categories, one bottom-row button each
+983494	  // (GridAtlas mobile: SATNAV | GRID | SUBS | LAYERS). A category button opens the one sheet showing only its groups.
+983495	  home.innerHTML =
+983496	    '<form class="p-sheet-search p-sheet-grp" data-p-sheet-cat="go" data-p-zone="search" role="search" autocomplete="off" data-p-sheet-search>' +
+983497	      '<label class="p-sheet-sr" for="p-sheet-q">Go to a place, postcode, coordinate or grid reference, or find substations near it</label>' +
+983498	      '<div class="p-sheet-search-row"><input id="p-sheet-q" class="p-sheet-q" type="search" enterkeyhint="go" spellcheck="false" autocapitalize="off" ' +
+983499	        'placeholder="Place, postcode, grid ref or substation">' +
+983500	      '<button type="submit" class="p-sheet-btn p-sheet-go" aria-label="Go: fly to this place">GO</button>' +
+983501	      '<button type="button" class="p-sheet-btn p-sheet-subs" data-p-sheet-subs aria-label="Find substations near this place, or near the view if empty">SUBS</button></div>' +
+983502	      '<div class="p-sheet-goto-host" data-p-sheet-host="goto"></div>' +
+983503	    '</form>' +
+983504	    '<section class="p-sheet-grp" data-p-sheet-cat="go" aria-labelledby="p-sheet-h-go"><h3 class="p-sheet-h" id="p-sheet-h-go">Go to</h3>' +
+983505	      '<button type="button" class="p-sheet-row" data-p-panel="goto"><span class="p-sheet-row-t">Recent and where am I<small>Search history, coordinates and OS grid reference of the view</small></span><i aria-hidden="true">›</i></button>' +
+983506	      '<button type="button" class="p-sheet-row" data-p-panel="nav"><span class="p-sheet-row-t">SatNav<small>Route to a destination and fly it</small></span><i aria-hidden="true">›</i></button></section>' +
+983507	    '<section class="p-sheet-grp" data-p-sheet-cat="go" aria-labelledby="p-sheet-h-places"><h3 class="p-sheet-h" id="p-sheet-h-places">Place tour</h3>' +
+983508	      '<button type="button" class="p-sheet-row" data-p-places><span class="p-sheet-row-t">Fly between places<small>Real places this site\'s code is about, each with links to its source files</small></span><i aria-hidden="true">›</i></button>' +
+983509	      '<p class="p-sheet-place" data-p-sheet-place aria-live="polite"></p><div class="p-sheet-trio" data-p-sheet-host="places"></div></section>' +
+983510	    '<section class="p-sheet-grp" data-p-sheet-cat="view" aria-labelledby="p-sheet-h-view"><h3 class="p-sheet-h" id="p-sheet-h-view">Base map</h3>' +
+983511	      '<div class="p-sheet-host" data-p-sheet-host="modes"></div></section>' +
+983512	    '<section class="p-sheet-grp" data-p-sheet-cat="view" aria-labelledby="p-sheet-h-dark"><h3 class="p-sheet-h" id="p-sheet-h-dark">Dark grid</h3>' +
+983513	      '<div class="p-sheet-host" data-p-sheet-host="dark"></div></section>' +
+983514	    // CATEGORIES lane (TRAYLINE-62): VIEW > Display, two switches relayed to their originals (HUD #b-hudx, ticker events)
+983515	    '<section class="p-sheet-grp" data-p-sheet-cat="view" aria-labelledby="p-sheet-h-display" data-p-sheet-display><h3 class="p-sheet-h" id="p-sheet-h-display">Display</h3>' +
+983516	      '<button type="button" class="p-sheet-row p-sheet-sw" role="switch" aria-checked="false" data-p-sheet-sw="hud"><span class="p-sheet-row-t">Flight details<small>Nearest asset and position under the compass (I)</small></span><i class="p-sheet-sw-k" aria-hidden="true"></i></button>' +
+983517	      '<button type="button" class="p-sheet-row p-sheet-sw" role="switch" aria-checked="false" data-p-sheet-sw="ticker"><span class="p-sheet-row-t">News ticker strip<small>Thin headline strip on the bottom edge</small></span><i class="p-sheet-sw-k" aria-hidden="true"></i></button></section>' +
+983518	    '<section class="p-sheet-grp" data-p-sheet-cat="subs" aria-labelledby="p-sheet-h-find"><h3 class="p-sheet-h" id="p-sheet-h-find">Substations</h3>' +
+983519	      '<button type="button" class="p-sheet-row" data-p-panel="subfind"><span class="p-sheet-row-t">Find substations<small>' + esc(FIND_HINT) + '</small></span><i aria-hidden="true">›</i></button>' +
+983520	      '<button type="button" class="p-sheet-row" data-p-panel="ukpn"><span class="p-sheet-row-t">UKPN secondaries<small>Site list, networks and the map layer</small></span><i aria-hidden="true">›</i></button>' +
+983521	      '<button type="button" class="p-sheet-row" data-p-panel="vicinity"><span class="p-sheet-row-t">Vicinity<small>Nearest real assets around the view centre</small></span><i aria-hidden="true">›</i></button></section>' +
+983522	    '<section class="p-sheet-grp" data-p-sheet-cat="grid" aria-labelledby="p-sheet-h-layers"><h3 class="p-sheet-h" id="p-sheet-h-layers">Grid layers</h3><div data-p-sheet-rows="layers"></div></section>' +
+983523	    '<section class="p-sheet-grp" data-p-sheet-cat="more" aria-labelledby="p-sheet-h-more" data-p-sheet-more hidden><h3 class="p-sheet-h" id="p-sheet-h-more">Tools</h3><div data-p-sheet-rows="more"></div></section>' +
+983524	    '<section class="p-sheet-grp" data-p-sheet-cat="more" aria-labelledby="p-sheet-h-about"><h3 class="p-sheet-h" id="p-sheet-h-about">About</h3>' +
+983525	      '<button type="button" class="p-sheet-row" data-p-panel="keys"><span class="p-sheet-row-t">Keyboard help<small>Every key the Drone View answers to</small></span><i aria-hidden="true">›</i></button>' +
+983526	      '<button type="button" class="p-sheet-row" data-p-panel="credits"><span class="p-sheet-row-t">Credits<small>Map, imagery, terrain and data sources</small></span><i aria-hidden="true">›</i></button>' +
+983527	      '<p class="p-sheet-dim" data-p-a2hs>Full screen on iPhone: Share, then Add to Home Screen.</p></section>';
+983528	  var hostOf = function (k) { return home.querySelector('[data-p-sheet-host="' + k + '"]'); };
+983529	  P.panel(MENU, home, { title: MENU_TITLE, tab: false });
+983530	  var sheet = D.getElementById('p-sheet'), head = sheet.querySelector('header'), title = D.getElementById('p-sheet-t');
+983531	  sheet.setAttribute('role', 'region');
+983532	  title.setAttribute('tabindex', '-1');
+983533	  // HUD rows that become sheet content (View) or disappear because the sheet now does their job
+983534	  P.hudRoute('top:modes', hostOf('modes'));     // MAP · SAT · STREET · RELIEF (+ © hidden: Credits row instead)
+983535	  P.hudRoute('top:dark', hostOf('dark'));       // DARK + 1/2/5/10 km · WIRE · FX
+983536	  // ------------------------------------------------------------ the category row (Drone View UI v2)
+983537	  var dock = D.createElement('nav'); dock.id = 'p-sheet-dock'; dock.setAttribute('data-p-zone', 'br'); dock.setAttribute('aria-label', 'Commands');
+983538	  var btns = {};
+983539	  CATS.forEach(function (c) {
+983540	    var b = D.createElement('button'); b.type = 'button'; b.className = 'p-sheet-cat'; b.id = 'p-cat-' + c[0];
+983541	    b.setAttribute('data-p-cat', c[0]); b.setAttribute('data-p-sheet-toggle', ''); b.setAttribute('aria-controls', 'p-sheet');
+983542	    b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-label', c[1] + ': ' + c[2]); b.textContent = c[1];
+983543	    btns[c[0]] = b; dock.appendChild(b);
+983544	  var tog = btns.go;
+983545	  D.body.appendChild(dock);
+983546	  var back = D.createElement('button'); back.type = 'button'; back.className = 'pbtn p-sheet-back'; back.hidden = true;
+983547	  back.textContent = '‹'; back.setAttribute('aria-label', 'Back');
+983548	  head.insertBefore(back, head.firstChild);
+983549	  function catOf(name) {
+983550	    if (name === 'subfind' || name === 'ukpn' || name === 'vicinity') return 'subs';
+983551	    if (name === 'goto' || name === 'nav') return 'go';
+983552	    if (name === 'credits' || name === 'ticker' || name === 'keys') return 'more';
+983553	    if (name === MENU) return cat;
+983554	    var lay = LAYER_ROWS.some(function (r) { return r[0] === name; });
+983555	    return lay ? 'grid' : 'more';
+983556	  function showCat(c) {
+983557	    cat = c;
+983558	    Array.prototype.forEach.call(home.querySelectorAll('[data-p-sheet-cat]'), function (g) {
+983559	      var on = g.getAttribute('data-p-sheet-cat') === c && !((g.hasAttribute('data-p-sheet-more') || g.hasAttribute('data-p-sheet-display')) && g.__empty);
+983560	      g.style.display = on ? '' : 'none';
+983561	    var t = CATS.filter(function (x) { return x[0] === c; })[0];
+983562	    home.setAttribute('data-cat', c);
+983563	    return t ? t[1] : MENU_TITLE;
+983564	  function current() { return P.openPanelName(); }
+983566	    var n = current(), open = !!n, oc = open ? catOf(n) : null;
+983567	    CATS.forEach(function (c) { btns[c[0]].setAttribute('aria-expanded', String(oc === c[0])); });
+983568	    if (n === MENU) { var tt = CATS.filter(function (x) { return x[0] === cat; })[0]; if (tt) title.textContent = tt[1]; }
+983569	    back.hidden = !open || n === MENU;
+983570	    back.setAttribute('aria-label', 'Back to ' + (CATS.filter(function (x) { return x[0] === (oc || cat); })[0] || ['', MENU_TITLE])[1]);
+983571	    D.body.classList.toggle('p-sheet-open', open);
+983572	    Array.prototype.forEach.call(home.querySelectorAll('[data-p-panel]'), function (b) { b.setAttribute('aria-expanded', String(b.getAttribute('data-p-panel') === n)); });
+983573	    measure();
+983575	    var h = sheet.hidden ? 0 : Math.round(sheet.getBoundingClientRect().height);
+983576	    D.documentElement.style.setProperty('--p-sheet-sheet-h', h + 'px');
+983577	  if (W.ResizeObserver) new ResizeObserver(measure).observe(sheet);
+983578	  W.addEventListener('resize', measure);
+983579	  var opener = null;
+983580	  function openHome(focus, c) { if (c) cat = c; showCat(cat); renderRows(); placeName(); P.openPanel(MENU); reflect(); if (focus) focusTitle(); }
+983581	  function focusTitle() { try { title.focus({ preventScroll: true }); } catch (e) { title.focus(); } }
+983582	  function close() { P.closePanel(); }
+983583	    btns[c[0]].addEventListener('click', function () {
+983584	      opener = btns[c[0]]; tog = btns[c[0]];
+983585	      var n = current();
+983586	      if (n && catOf(n) === c[0]) close(); else openHome(true, c[0]);
+983587	  back.addEventListener('click', function () { var n = current(); openHome(true, n ? catOf(n) : cat); });
+983588	  P.on('panel', function (d) {
+983589	    if (d && !d.open && current() === null) {      // a real close (a switch emits close while openName is the old panel)
+983590	      var a = D.activeElement;
+983591	      if (!a || a === D.body || sheet.contains(a)) { try { tog.focus({ preventScroll: true }); } catch (e) { tog.focus(); } }
+983592	    if (d && d.open && d.name === 'subfind') findExtras();
+983593	    if (d && d.open && d.name === MENU) { adoptPlaces(); renderRows(); placeName(); }
+983595	  P.on('panel:add', function () { renderRows(); });   // ASSEMBLER (SPLICE-73): rows exist at rest, so every panel has a trigger in the DOM
+983596	  // Escape: from a panel opened in the sheet, step back to the home view; from home, close (focus returns to LAYERS).
+983597	  // Esc is the core keymap's one binding (UI2 KEYMAP): the sheet joins it through PILOT.back, not a document listener.
+983598	  function escBack(e) {
+983599	    var n = current(); if (!n) return false;
+983600	    var t = e && e.target, inSheet = !!t && sheet.contains(t);
+983601	    if (n !== MENU && cameFromMenu) { openHome(true, catOf(n)); return true; }
+983602	    if (n === MENU || inSheet || (t && dock.contains(t))) { close(); return true; }
+983604	  if (P.back) P.back(escBack);
+983605	  // fields inside the sheet keep their keys (the keymap skips typing): Esc in one is caught here, before the field
+983606	  sheet.addEventListener('keydown', function (e) {
+983607	    if (e.key !== 'Escape' || e.ctrlKey || e.metaKey || e.altKey || !/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+983609	    if (!escBack(e)) close();
+983611	  // GridAtlas close rules: ×, Escape, the same category button, or a short tap on the map (not a drag to look)
+983612	  (function () {
+983613	    var cv = D.getElementById('pv'), t0 = 0, x0 = 0, y0 = 0; if (!cv) return;
+983614	    cv.addEventListener('pointerdown', function (e) { t0 = Date.now(); x0 = e.clientX; y0 = e.clientY; });
+983615	    cv.addEventListener('pointerup', function (e) {
+983616	      if (current() && Date.now() - t0 < 350 && Math.abs(e.clientX - x0) < 8 && Math.abs(e.clientY - y0) < 8) close();
+983618	  // ------------------------------------------------------------ rows (built from what is actually registered)
+983619	  var cameFromMenu = false;
+983620	  function has(name) { return P.panels().some(function (p) { return p.name === name; }); }
+983621	  function titleOf(name, dflt) { var t = dflt; P.panels().forEach(function (p) { if (p.name === name && p.title && p.title !== name) t = p.title; }); return t; }
+983622	  function row(name, label) {
+983623	    return '<button type="button" class="p-sheet-row" data-p-panel="' + esc(name) + '"><span class="p-sheet-row-t">' + esc(label) + '</span><i aria-hidden="true">›</i></button>';
+983624	  function renderRows() {
+983625	    var lay = home.querySelector('[data-p-sheet-rows="layers"]'), more = home.querySelector('[data-p-sheet-rows="more"]');
+983626	    var h = LAYER_ROWS.filter(function (r) { return has(r[0]); }).map(function (r) {
+983627	      var x = row(r[0], titleOf(r[0], r[1])), q = RELAY[r[0]];
+983628	      if (q) x += '<button type="button" class="p-sheet-row p-sheet-sw" role="switch" aria-checked="false" data-p-sheet-relay="' + esc(r[0]) + '"><span class="p-sheet-row-t">' + esc(q[2]) + '</span><i class="p-sheet-sw-k" aria-hidden="true"></i></button>';
+983629	      return x; }).join('');
+983630	    lay.innerHTML = h || '<p class="p-sheet-dim">No layer modules loaded.</p>';
+983631	    var m = P.panels().filter(function (p) { return !OWNED[p.name]; });
+983632	    more.innerHTML = m.map(function (p) { return row(p.name, p.title || p.name); }).join('');
+983633	    var ms = home.querySelector('[data-p-sheet-more]'); ms.hidden = !m.length; ms.__empty = !m.length;
+983634	    ['ukpn', 'vicinity', 'goto', 'nav'].forEach(function (k) { var u = home.querySelector('[data-p-panel="' + k + '"]'); if (u) u.hidden = !has(k); });
+983635	    syncRelays();
+983636	    showCat(cat);
+983637	    var f = home.querySelector('[data-p-panel="subfind"]'); if (f) f.hidden = !has('subfind');
+983638	  function relayEl(name) { var q = RELAY[name], b = has(name) ? P.panel(name) : null; return q && b && b.querySelector ? b.querySelector(q[0]) : null; }
+983639	  function syncRelays() {
+983640	    Array.prototype.forEach.call(home.querySelectorAll('[data-p-sheet-relay]'), function (b) {
+983641	      var n = b.getAttribute('data-p-sheet-relay'), o = relayEl(n);
+983642	      b.hidden = !o; if (o) b.setAttribute('aria-checked', String(RELAY[n][1](o)));
+983643	  home.addEventListener('click', function (e) {
+983644	    var b = e.target.closest ? e.target.closest('[data-p-sheet-relay]') : null; if (!b) return;
+983645	    var o = relayEl(b.getAttribute('data-p-sheet-relay')); if (o) { o.click(); setTimeout(syncRelays, 0); setTimeout(syncRelays, 300); }
+983646	  // Keyboard help: one read-only list built from the core key registry (PILOT.keys), in MORE
+983647	  if (P.keys && !has('keys')) {
+983648	    var kb = D.createElement('div'); kb.className = 'p-sheet-keys';
+983649	    P.panel('keys', kb, { title: 'Keyboard help', tab: false });
+983650	    P.on('panel', function (d) {
+983651	      if (!d || !d.open || d.name !== 'keys') return;
+983652	      var seen = {};
+983653	      kb.innerHTML = '<dl class="p-sheet-kl">' + P.keys().filter(function (k) { var id = k.caps + '|' + k.label; if (seen[id] || !k.label) return false; seen[id] = 1; return true; })
+983654	        .map(function (k) { return '<div><dt>' + esc(k.caps || k.keys.join(' ')) + '</dt><dd>' + esc(k.label) + '</dd></div>'; }).join('') + '</dl>';
+983655	  function openFrom(name) {
+983656	    if (name === 'credits') {             // modes builds its credits panel on demand behind its © button
+983657	      var cr = D.querySelector('[data-p-credits]');
+983658	      if (cr) cr.click(); else if (has('credits')) P.openPanel('credits'); else { var c = D.getElementById('credit'); if (c) c.classList.toggle('open'); }
+983659	    } else if (name === 'ukpn') {
+983660	      if (!has('ukpn')) return;
+983661	      P.openPanel('ukpn');                // pilot-ukpn loads and lists on its own 'panel' open event
+983662	    } else if (has(name)) P.openPanel(name);
+983663	    cameFromMenu = true; focusTitle();
+983664	  // one delegated listener for every [data-p-panel] row in the sheet (home and the Find substations extras)
+983665	  sheet.addEventListener('click', function (e) {
+983666	    var b = e.target.closest ? e.target.closest('[data-p-panel]') : null;
+983667	    if (b && sheet.contains(b)) { e.preventDefault(); opener = b; openFrom(b.getAttribute('data-p-panel')); }
+983668	  P.on('panel', function (d) { if (d && d.open && d.name === MENU) cameFromMenu = false; });
+983669	  // a panel opened from outside the sheet (keys B / U / G, a map tap) closes back to the map, not to home
+983670	  ['keydown', 'pointerdown'].forEach(function (t) {
+983671	    D.addEventListener(t, function (e) { if (!sheet.contains(e.target) && !dock.contains(e.target)) cameFromMenu = false; }, true);
+983672	  // ------------------------------------------------------------ search: Go to merged in, SUBS = find substations
+983673	  var form = home.querySelector('[data-p-sheet-search]'), q = home.querySelector('#p-sheet-q');
+983674	  q.addEventListener('keydown', function (e) { if (e.key !== 'Escape') e.stopPropagation(); });   // typing never flies
+983675	  form.addEventListener('submit', function (e) {
+983677	    var t = q.value.trim(); if (!t) { q.focus(); return; }
+983678	    var gq = D.getElementById('p-goto-q'), gf = gq && gq.form;
+983679	    if (gq && gf && has('goto')) {
+983680	      gq.value = t; cameFromMenu = true; P.openPanel('goto');
+983681	      if (gf.requestSubmit) gf.requestSubmit(); else gf.dispatchEvent(new Event('submit', { cancelable: true }));
+983682	    } else findSubs(t);
+983683	  home.querySelector('[data-p-sheet-subs]').addEventListener('click', function () { findSubs(q.value.trim()); });
+983684	  function findSubs(t) {
+983685	    if (!has('subfind')) { if (P.note) P.note('Find substations is not loaded here.', 4000); return; }
+983686	    if (!t) { var c = P.camLL && P.camLL(); if (c) t = c.lat.toFixed(5) + ', ' + c.lon.toFixed(5); }
+983687	    cameFromMenu = true;
+983688	    if (t) P.emit('subfind:search', { q: t }); else P.emit('subfind:open', {});
+983689	  // ------------------------------------------------------------ Find substations: UKPN layer switch + list inside it
+983690	  function ukpnLayer() { return P.layer ? P.layer('ukpn') : null; }
+983691	  function findExtras() {
+983692	    var body = has('subfind') ? P.panel('subfind') : null; if (!body) return;
+983693	    var x = body.querySelector('.p-sheet-find-x');
+983694	    if (!x) {
+983695	      x = D.createElement('div'); x.className = 'p-sheet-find-x'; x.setAttribute('role', 'group'); x.setAttribute('aria-label', 'UKPN secondaries and nearest');
+983696	      x.innerHTML = '<button type="button" class="p-sheet-btn p-sheet-chip" data-p-sheet-near>Nearest to view</button>' +
+983697	        '<button type="button" class="p-sheet-btn p-sheet-chip" data-p-sheet-ukpn aria-pressed="false">UKPN secondaries on map</button>' +
+983698	        '<button type="button" class="p-sheet-btn p-sheet-chip" data-p-panel="ukpn">UKPN site list ›</button>';
+983699	      body.insertBefore(x, body.firstChild);
+983700	      x.querySelector('[data-p-sheet-near]').addEventListener('click', function () { findSubs(''); });
+983701	      x.querySelector('[data-p-sheet-ukpn]').addEventListener('click', function () {
+983702	        var l = ukpnLayer(); if (!l) return;
+983703	        var on = l.visible === false;
+983704	        // the ukpn panel's own "On map" switch keeps its state and loads data; fall back to the core call
+983705	        var own = D.querySelector('.p-ukpn-acts [aria-pressed]');
+983706	        if (own) own.click(); else P.setLayerVisible('ukpn', on);
+983707	        syncUkpn();
+983708	    var hasU = !!ukpnLayer();
+983709	    x.querySelector('[data-p-sheet-ukpn]').hidden = !hasU;
+983710	    x.querySelector('[data-p-panel="ukpn"]').hidden = !has('ukpn');
+983711	    syncUkpn();
+983712	  function syncUkpn() {
+983713	    var b = sheet.querySelector('[data-p-sheet-ukpn]'), l = ukpnLayer(); if (!b || !l) return;
+983714	    var on = l.visible !== false;
+983715	    b.setAttribute('aria-pressed', String(on));
+983716	    b.textContent = 'UKPN secondaries: ' + (on ? 'on' : 'off');
+983717	  // ------------------------------------------------------------ Places: the core's own prev / card / next buttons
+983718	  function placeName() {
+983719	    var n = D.getElementById('c-name'), el = home.querySelector('[data-p-sheet-place]');
+983720	    var cap = D.querySelector('#card .cap');
+983721	    el.textContent = n && n.textContent && (!cap || /place/i.test(cap.textContent)) ? n.textContent : '';
+983722	    el.hidden = !el.textContent;
+983723	  function adoptPlaces() {
+983724	    var h = hostOf('places'); if (h.__built || !P.tour) return; h.__built = 1;
+983725	    // key hints come from the core keymap as aria-keyshortcuts (PILOT.key el '#b-prev' / '#b-card' / '#b-next'), not letters in the label
+983726	    [['prev', '‹ Previous', 'Previous place'], ['card', 'Card', 'Show or fold the place card'], ['next', 'Next ›', 'Next place']].forEach(function (r) {
+983727	      var b = D.createElement('button'); b.type = 'button'; b.className = 'pbtn'; b.id = 'b-' + r[0]; b.textContent = r[1]; b.setAttribute('aria-label', r[2]);
+983728	      b.addEventListener('click', function () { P.tour[r[0]](); if (r[0] === 'card') close(); setTimeout(placeName, 60); });
+983729	      h.appendChild(b);
+983730	    if (P.keys && P.keys.sync) P.keys.sync();
+983731	  home.querySelector('[data-p-places]').addEventListener('click', function () { if (P.tour) { P.tour.start(); close(); setTimeout(placeName, 60); } });
+983732	  P.on('arrive', placeName);
+983733	  // ------------------------------------------------------------ VIEW > Display (CATEGORIES lane): relays, no second implementation
+983734	  var swHud = home.querySelector('[data-p-sheet-sw="hud"]'), swTick = home.querySelector('[data-p-sheet-sw="ticker"]');
+983735	  function tickerState() { var st = null; P.emit('ticker:query', { reply: function (x) { st = x; } }); return st; }
+983736	  function syncDisplay() {
+983737	    var hx = D.getElementById('b-hudx'), ts = tickerState();
+983738	    swHud.hidden = !hx; swHud.setAttribute('aria-checked', String(D.body.classList.contains('p-hudx')));
+983739	    swTick.hidden = !ts; if (ts) swTick.setAttribute('aria-checked', String(!ts.hidden));
+983740	    home.querySelector('[data-p-sheet-display]').__empty = swHud.hidden && swTick.hidden;
+983741	  swHud.addEventListener('click', function () {
+983742	    var hx = D.getElementById('b-hudx'); if (!hx) return;
+983743	    var turningOn = !D.body.classList.contains('p-hudx');
+983744	    if (turningOn && W.innerWidth < 900) close();   // on phones the details strip and a sheet never stack (core rule)
+983745	    hx.click(); syncDisplay();
+983746	  swTick.addEventListener('click', function () { var ts = tickerState(); if (ts) { P.emit('ticker:show', { hidden: !ts.hidden }); syncDisplay(); } });
+983747	  P.on('panel', function (d) { if (d && d.open && d.name === MENU) syncDisplay(); });
+983748	  // ------------------------------------------------------------ boot
+983749	  function boot() { if (dock.nextElementSibling) D.body.appendChild(dock);   // the row is last in focus order: bar, stick, row
+983750	    adoptPlaces(); renderRows(); placeName(); syncDisplay(); reflect(); }
+983751	  boot();
+983752	  if (P.ready) P.ready(function () { setTimeout(boot, 0); });
+983753	  W.addEventListener('load', function () { setTimeout(boot, 0); });   // after every module's own ready handler
+983754	  P.sheet = {
+983755	    el: sheet, button: tog,
+983756	    open: function (name) { if (name && name !== MENU && !btns[name]) { cameFromMenu = false; openFrom(name); } else openHome(true, btns[name] ? name : cat); },
+983757	    cats: CATS.map(function (c) { return c[0]; }), row: dock,
+983758	    close: close,
+983759	    toggle: function (c) { (btns[c] || tog).click(); },
+983760	    isOpen: function () { return !!current(); },
+983761	    // a top-bar lane may host the search elsewhere (GridAtlas keeps it on the map); the sheet keeps everything else
+983762	    mountSearch: function (el) { if (el) { el.appendChild(form); el.setAttribute('data-p-zone', 'search'); } return form; }
+983763	/* Drone View see-through flight stick (UI2 lane STICK, GIMBAL-38; builds on DECLUTTER STICK by YOKE-27).
+983764	   Owner, 2026-12-06: "only have the see-through joysticks ... maybe even a button to go forward and back, but make these
+983765	   almost transparent and not in the way of the full screen."
+983766	   SPEC.md section 13: this file is the one owner of #joy. It builds (or adopts) #p-bl[data-p-zone=bl] > #joy (disc + #knob)
+983767	   and #p-stick-r (#joy-rail/#rail-knob, forward, FAST, back), moving the core's own #p-fast button (moved, not cloned).
+983768	   Two thumbs (UI2-LEAD: turning and climbing must work at once):
+983769	     LEFT thumb, lower left: the disc (#joy).
+983770	     - disc: push up = speed up, pull down = slow down (rate control: let go and the speed holds); left / right = turn.
+983771	       Pitch stays on drag-to-look over the map and the arrow keys.
+983772	     RIGHT thumb, lower right (#p-stick-r, still inside #p-bl so it counts in the bl zone and keeps the focus order):
+983773	     - rail (#joy-rail, a thin line): slide up = climb, down = descend; springs back to "hold height".
+983774	       Disc, rail and buttons each have their own pointer, so the left thumb steers while the right climbs or speeds up.
+983775	     - optional forward / back buttons (on by default; PILOT.stick.buttons(false) hides them, remembered):
+983776	       hold forward = speed up, hold back = slow down to a stop. The core flies forward only, so "back" never reverses.
+983777	     - FAST (#p-fast): a toggle, off <-> on (level 1). While FAST is on, holding full speed at the level's top speed
+983778	       steps to the next level (2, 3); slowing below the level under it steps back. Keys unchanged: F cycles, Shift+F off.
+983779	   Look: thin ring, faint knob, no fill. Everything brightens only while touched or focused (see pilot-stick.css).
+983780	   One-time hint (localStorage 'p-stick-hint'): PILOT.note (top of the screen, under the HUD, never over the controls) on
+983781	   the first touch or keyboard focus, never at rest.
+983782	   Reduced motion: no transitions, climb/descend capped at 60 percent, no automatic FAST level steps. No vibration.
+983783	   Drives the core's input path, never a copy of its physics:
+983784	     - PILOT.stickInput({yaw, thr, lift}) (the core hook in INTEGRATE.md): values go straight into the core's stick and
+983785	       btnState channels, so acceleration, the height-scaled climb rate, the FAST height floor, cruise and userTook()
+983786	       stay the core's.
+983787	     - fallback for a core without the hook: the keyboard channel. Analogue values become a per-frame duty cycle
+983788	       (sigma-delta) of the same W/S, A/D, E/Q key states the keyboard uses. */
+983789	  if (!D.body || !P.onFrame) return;
+983790	  if (D.body.classList.contains('p-stick-on')) return;
+983791	  P.module('stick', { version: '2', owner: 'GIMBAL-38' });
+983792	  var MAXV = [140, 400, 1000, 2500];   // m/s top speed per FAST level (CONTRACT.md section 3)
+983793	  var DEAD = 0.12, HINT_KEY = 'p-stick-hint', FB_KEY = 'p-stick-fb';
+983794	  var MQ = W.matchMedia ? W.matchMedia('(prefers-reduced-motion: reduce)') : null;
+983795	  function reduced() { return !!P.reduced || !!(MQ && MQ.matches); }
+983796	  var axes = { yaw: 0, thr: 0, lift: 0 }, padThr = 0, btnThr = 0;
+983798	    Object.keys(attrs || {}).forEach(function (k) { n.setAttribute(k, attrs[k]); });
+983801	  function $(id) { return D.getElementById(id); }
+983803	  function curve(v) {   // dead zone, then a soft square for fine control near the middle
+983804	    var a = Math.abs(v); if (a < DEAD) return 0;
+983805	    a = (a - DEAD) / (1 - DEAD); a = a * (0.35 + 0.65 * a);
+983806	    return v < 0 ? -a : a;
+983807	  function store(k, v) { try { if (v == null) return W.localStorage.getItem(k); W.localStorage.setItem(k, v); } catch (e) {} return null; }
+983808	  // ---- DOM: adopt #p-bl if the page has it, always a fresh #joy (drops any legacy listeners on an old one)
+983809	  var bl = $('p-bl');
+983810	  if (!bl) {
+983811	    bl = el('div', { id: 'p-bl' });
+983812	    var before = $('p-br') || $('keys') || $('credit');
+983813	    if (before && before.parentNode === D.body) D.body.insertBefore(bl, before); else D.body.appendChild(bl);
+983814	  bl.setAttribute('data-p-zone', 'bl');
+983815	  bl.setAttribute('role', 'group');
+983816	  bl.setAttribute('aria-label', 'Flight controls');
+983817	  bl.classList.add('p-stick');
+983818	  var old = $('joy');
+983819	  if (old) old.parentNode.removeChild(old);
+983820	  var oldKnob = $('knob'); if (oldKnob) oldKnob.parentNode.removeChild(oldKnob);
+983821	  var help = el('p', { id: 'p-stick-help', hidden: '' },
+983822	    'Disc: up to speed up, down to slow down, left and right to turn. Right-hand rail: up to climb, down to descend; forward and back buttons: hold to speed up or slow down. ' +
+983823	    'Keys: W and S speed, A and D turn, E climb, Q descend, F fast mode.');
+983824	  var joy = el('div', { id: 'joy', 'class': 'p-stick-joy', role: 'application', tabindex: '0',
+983825	    'aria-label': 'Flight stick: left and right turn, up and down speed. Climb and descend: the rail on the right, or E and Q',
+983826	    'aria-describedby': 'p-stick-help', 'aria-keyshortcuts': 'W S A D E Q' });
+983827	  var disc = el('div', { 'class': 'p-stick-disc', 'data-p-decor': '' });
+983828	  var knob = el('div', { id: 'knob', 'class': 'p-stick-knob', 'aria-hidden': 'true' });
+983829	  disc.appendChild(knob);
+983830	  // the rail is not aria-hidden (the gate must see it), and has no role: touch only; keys E / Q do the same
+983831	  var rail = el('div', { id: 'joy-rail', 'class': 'p-stick-rail', 'data-p-decor': '' });
+983832	  rail.appendChild(el('span', { 'class': 'p-stick-chev p-stick-chev-up' }));
+983833	  var thumb = el('i', { id: 'rail-knob', 'class': 'p-stick-thumb' });
+983834	  rail.appendChild(thumb);
+983835	  rail.appendChild(el('span', { 'class': 'p-stick-chev p-stick-chev-dn' }));
+983836	  joy.appendChild(disc);
+983837	  var right = el('div', { id: 'p-stick-r', 'class': 'p-stick-r' });
+983838	  var col = el('div', { 'class': 'p-stick-col' });
+983839	  var fwdB = el('button', { id: 'p-stick-fwd', type: 'button', 'class': 'p-stick-btn p-stick-hold', 'data-dir': '1',
+983840	    'aria-label': 'Forward: hold to speed up', 'aria-keyshortcuts': 'W', title: 'Hold to speed up' });
+983841	  var backB = el('button', { id: 'p-stick-back', type: 'button', 'class': 'p-stick-btn p-stick-hold', 'data-dir': '-1',
+983842	    'aria-label': 'Back: hold to slow down and stop', 'aria-keyshortcuts': 'S', title: 'Hold to slow down' });
+983843	  var fastB = $('p-fast');
+983844	  if (!fastB) {   // a core without FAST: keep the same id so CSS and keys line up
+983845	    fastB = el('button', { id: 'p-fast', type: 'button' });
+983846	    fastB.addEventListener('click', function () { if (P.setFast) P.setFast(P.fast() > 0 ? 0 : 1); });
+983847	  fastB.classList.add('p-stick-btn', 'p-stick-fast');
+983848	  fastB.setAttribute('aria-keyshortcuts', 'F');
+983849	  fastB.title = 'Fast mode on or off (F steps levels, Shift+F off)';
+983850	  col.appendChild(fwdB); col.appendChild(fastB); col.appendChild(backB);
+983851	  right.appendChild(col); right.appendChild(rail);
+983852	  bl.textContent = '';
+983853	  bl.appendChild(joy); bl.appendChild(right); bl.appendChild(help);
+983854	  D.body.classList.add('p-stick-on');
+983855	  // Legacy hold buttons this replaces (INTEGRATE.md deletes them; until then hidden so the page never shows two).
+983856	  Array.prototype.forEach.call(D.querySelectorAll('[data-hold]'), function (n) { n.hidden = true; n.style.display = 'none'; n.setAttribute('aria-hidden', 'true'); });
+983857	  // ---- optional forward / back buttons
+983858	  function buttons(on) {
+983859	    if (on == null) return !fwdB.hidden;
+983860	    fwdB.hidden = backB.hidden = !on;
+983861	    bl.classList.toggle('p-stick-nofb', !on);
+983862	    store(FB_KEY, on ? '1' : '0');
+983863	    if (!on) { btnThr = 0; mix(); }
+983864	    P.emit('stick:buttons', { on: !!on });
+983865	    place();
+983866	    return !!on;
+983867	  // ---- placement: sit 8 px above whatever is docked at the bottom under the control (category row, ticker, credit,
+983868	  // card bar, old pad), so the module fits any layout lane; re-checked every 15 frames and on resize (a few rects).
+983869	  var DOCKS = '[data-p-dock], #p-sheet-dock, #p-cats, #p-catbar, #p-bottom, #p-tabs, #p-ticker-edge, #credit, #card, #pad, #keys, [data-p-zone="br"], .p-hud-bottom';
+983870	  var base = {};
+983871	  function lift(node, key) {
+983872	    var H = W.innerHeight;
+983873	    if (base[key] == null || !node.style.bottom) { node.style.bottom = ''; base[key] = parseFloat(getComputedStyle(node).bottom) || 0; }
+983874	    var a = node.getBoundingClientRect(); if (!a.width) return;
+983875	    var top = H - base[key];
+983876	    Array.prototype.forEach.call(D.querySelectorAll(DOCKS), function (n) {
+983877	      if (n.hidden || bl.contains(n) || n.contains(bl)) return;
+983878	      var r = n.getBoundingClientRect();
+983879	      if (r.height > 0 && r.width > 0 && r.top > H * 0.5 && r.top < H && r.left < a.right && r.right > a.left) top = Math.min(top, r.top - 8);
+983880	    var b = Math.max(0, Math.round(H - top)) + 'px';
+983881	    if (node.style.bottom !== b) node.style.bottom = b;
+983883	    lift(bl, 'l'); lift(right, 'r');
+983884	    var t = Math.round(Math.min(bl.getBoundingClientRect().top, right.getBoundingClientRect().top || 1e9)) + 'px';   // for layout lanes: where the stick starts (card max-height)
+983885	    if (D.documentElement.style.getPropertyValue('--p-stick-top') !== t) D.documentElement.style.setProperty('--p-stick-top', t);
+983886	  W.addEventListener('resize', function () { base = {}; bl.style.bottom = right.style.bottom = ''; place(); });
+983887	  P.on('sheet', function () { setTimeout(function () { base = {}; place(); }, 0); });
+983888	  // ---- drive the core
+983889	  var hook = typeof P.stickInput === 'function' ? P.stickInput : typeof P.input === 'function' ? P.input : null;   // SPEC 13 name, then the v1 name
+983890	  var mode = hook ? 'hook' : 'keys';
+983891	  function key(type, k) {
+983892	    try { D.dispatchEvent(new KeyboardEvent(type, { key: k, bubbles: true, cancelable: true })); } catch (e) {}
+983893	  var sdAcc = { yaw: 0, thr: 0, lift: 0 }, sdKey = { yaw: null, thr: null, lift: null };
+983894	  var KEYS = { yaw: ['a', 'd'], thr: ['s', 'w'], lift: ['q', 'e'] };
+983895	  function sd(ax, v) {   // sigma-delta: on for |v| of the frames, so the core's +/-1 key rate averages to v
+983896	    var want = null;
+983897	    if (v) { sdAcc[ax] += Math.abs(v); if (sdAcc[ax] >= 1 - 1e-9) { sdAcc[ax] -= 1; want = KEYS[ax][v > 0 ? 1 : 0]; } }
+983898	    else sdAcc[ax] = 0;
+983899	    if (sdKey[ax] !== want) { if (sdKey[ax]) key('keyup', sdKey[ax]); if (want) key('keydown', want); sdKey[ax] = want; }
+983900	  var sent = { yaw: 0, thr: 0, lift: 0 };
+983901	  function send(force) {
+983902	    if (mode === 'hook') {
+983903	      if (force || sent.yaw !== axes.yaw || sent.thr !== axes.thr || sent.lift !== axes.lift) {
+983904	        hook({ yaw: axes.yaw, thr: axes.thr, lift: axes.lift }); sent.yaw = axes.yaw; sent.thr = axes.thr; sent.lift = axes.lift;
+983905	    } else { sd('yaw', axes.yaw); sd('thr', axes.thr); sd('lift', axes.lift); }
+983906	  function mix() { axes.thr = clamp(padThr + btnThr, -1, 1); send(axes.thr === 0); }
+983907	  function take() {   // the core's userTook(): cancel a flyTo / route follow, as any flight input does
+983908	    if (mode === 'hook') { hook({ take: true }); return; }
+983909	    if (!sdKey.thr) { key('keydown', 'w'); key('keyup', 'w'); }
+983910	  function releaseAll() {
+983911	    axes.yaw = axes.thr = axes.lift = 0; padThr = btnThr = 0; knob.style.transform = thumb.style.transform = '';
+983912	    Array.prototype.forEach.call(bl.querySelectorAll('.p-stick-drag'), function (n) { n.classList.remove('p-stick-drag'); });
+983913	    bl.classList.remove('p-stick-live');
+983914	    if (mode === 'hook') send(true);
+983915	    else Object.keys(sdKey).forEach(function (ax) { if (sdKey[ax]) key('keyup', sdKey[ax]); sdKey[ax] = null; sdAcc[ax] = 0; });
+983916	  // FAST levels follow full speed while FAST is on (never switches FAST on or off by itself; off under reduced motion)
+983917	  var upHold = 0, nFrame = 0;
+983918	    if (++nFrame % 15 === 1) place();
+983919	    if (!axes.yaw && !axes.thr && !axes.lift && mode === 'hook') { upHold = 0; return; }
+983920	    send(false);
+983921	    if (reduced() || !P.setFast) return;
+983922	    var l = P.fast ? P.fast() : 0, v = P.cam ? P.cam.speed : 0;
+983923	    if (l > 0 && l < 3 && axes.thr > 0.6 && v >= MAXV[l] * 0.97) { upHold += dt; if (upHold > 0.6) { upHold = 0; P.setFast(l + 1); } }
+983924	    else upHold = 0;
+983925	    if (l > 1 && axes.thr < -0.2 && v < MAXV[l - 1] * 0.97) P.setFast(l - 1);
+983926	  // FAST: the core's button is a 0-1-2-3 cycle; here a tap is off <-> on. A capture listener on #p-bl runs before the
+983927	  // core's own click handler on the button and stops it (keys F / Shift+F still go to the core unchanged).
+983928	  function syncFast(lv) {
+983929	    var l = lv == null ? (P.fast ? P.fast() : 0) : lv;
+983930	    fastB.textContent = '';   // the visible label is CSS (attr(data-label)) with a two-tone halo; the name is aria-label
+983931	    fastB.setAttribute('data-label', l ? 'F' + l : 'FAST');
+983932	    fastB.setAttribute('aria-pressed', l ? 'true' : 'false');
+983933	    fastB.setAttribute('data-level', String(l));
+983934	    fastB.setAttribute('aria-label', l ? 'Fast mode on, level ' + l + ' of 3. Tap for off' : 'Fast mode off. Tap for on');
+983935	  P.on('fast', function (d) { syncFast(d && d.level); });
+983936	  bl.addEventListener('click', function (e) {
+983937	    if (e.target !== fastB && !fastB.contains(e.target)) return;
+983938	    e.stopPropagation(); e.preventDefault();
+983939	    if (P.setFast) P.setFast(P.fast() > 0 ? 0 : 1);
+983940	    used();
+983941	  syncFast();
+983942	  // ---- pointer handling (each part has its own pointer)
+983943	  function grab(node, onMove, onEnd) {
+983944	    var id = null;
+983946	      if (e.pointerId !== id) return; id = null; node.classList.remove('p-stick-drag');
+983947	      if (!bl.querySelector('.p-stick-drag')) bl.classList.remove('p-stick-live');
+983948	      onEnd();
+983949	    node.addEventListener('pointerdown', function (e) {
+983950	      if (id !== null || (e.button != null && e.button > 0)) return;
+983951	      id = e.pointerId; try { node.setPointerCapture(id); } catch (x) {}
+983952	      node.classList.add('p-stick-drag'); bl.classList.add('p-stick-live');
+983953	      take(); used(); onMove(e); e.preventDefault();
+983954	    node.addEventListener('pointermove', function (e) { if (e.pointerId === id) { onMove(e); e.preventDefault(); } });
+983955	    ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (ev) { node.addEventListener(ev, end); });
+983956	    node.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+983957	  grab(disc, function (e) {
+983958	    var r = disc.getBoundingClientRect(), R = Math.max(1, r.width / 2 - knob.offsetWidth / 4),
+983959	        dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2), l = Math.hypot(dx, dy);
+983961	    axes.yaw = curve(dx / R); padThr = curve(-dy / R); axes.thr = clamp(padThr + btnThr, -1, 1);
+983962	    knob.style.transform = 'translate(' + Math.round(dx) + 'px,' + Math.round(dy) + 'px)';
+983963	  }, function () {
+983964	    axes.yaw = 0; padThr = 0; knob.style.transform = '';
+983965	    axes.thr = clamp(btnThr, -1, 1);
+983966	    if (mode === 'hook') send(true); else { sd('yaw', 0); sd('thr', axes.thr); }
+983967	  grab(rail, function (e) {
+983968	    var r = rail.getBoundingClientRect(), T = Math.max(1, (r.height - thumb.offsetHeight) / 2 - 4),
+983969	        dy = clamp(e.clientY - (r.top + r.height / 2), -T, T);
+983970	    axes.lift = curve(-dy / T) * (reduced() ? 0.6 : 1);
+983971	    thumb.style.transform = 'translateY(' + Math.round(dy) + 'px)';
+983972	    axes.lift = 0; thumb.style.transform = '';
+983973	    if (mode === 'hook') send(true); else sd('lift', 0);
+983974	  [fwdB, backB].forEach(function (b) {
+983975	    var dir = +b.getAttribute('data-dir');
+983976	    grab(b, function () { btnThr = dir; axes.thr = clamp(padThr + btnThr, -1, 1); send(false); },
+983977	      function () { btnThr = 0; mix(); });
+983978	    // keyboard: Enter held = hold (W / S remain the keyboard way; Space stays the core's climb key)
+983979	    b.addEventListener('keydown', function (e) {
+983980	      if (e.key !== 'Enter' || e.repeat) return;
+983981	      e.preventDefault(); take(); used(); btnThr = dir; b.classList.add('p-stick-drag'); mix();
+983982	    b.addEventListener('keyup', function (e) { if (e.key === 'Enter') { btnThr = 0; b.classList.remove('p-stick-drag'); mix(); } });
+983983	    b.addEventListener('blur', function () { if (btnThr === dir) { btnThr = 0; b.classList.remove('p-stick-drag'); mix(); } });
+983984	  W.addEventListener('blur', releaseAll);
+983985	  D.addEventListener('visibilitychange', function () { if (D.hidden) releaseAll(); });
+983986	  // ---- one-time hint: on first use (touch or keyboard focus), through the core's own note; never at rest
+983987	  var HINT = 'Flight stick (left thumb): up faster, down slower, left and right turn. Right thumb: thin rail up to climb, ' +
+983988	    'down to descend; arrows hold to speed up or slow down; FAST on or off.';
+983989	  var hinted = false;
+983990	  function used() {
+983991	    if (hinted) return; hinted = true;
+983992	    if (store(HINT_KEY) === '1') return;
+983993	    store(HINT_KEY, '1');
+983994	    if (P.note) P.note(HINT, 6000);
+983995	  joy.addEventListener('focus', function () { if (joy.matches && joy.matches(':focus-visible')) used(); });
+983996	  buttons(store(FB_KEY) !== '0');
+983998	  if (P.ready) P.ready(function () { setTimeout(place, 0); });
+983999	  // ---- small API for tests and other lanes (numbers only)
+984000	  P.stick = { version: '2', mode: function () { return mode; },
+984001	    axes: function () { return { yaw: axes.yaw, thr: axes.thr, lift: axes.lift }; },
+984002	    buttons: buttons, release: releaseAll, place: place, el: bl, right: right, hint: HINT,
+984003	    get reduced() { return reduced(); } };
+984004	  if (typeof P.sheetRow === 'function') {   // a sheet lane that offers rows gets a switch for the optional buttons
+984005	    var sw = el('button', { type: 'button', 'class': 'pbtn p-stick-fbswitch', 'aria-pressed': String(buttons()) }, 'Forward and back buttons');
+984006	    sw.addEventListener('click', function () { sw.setAttribute('aria-pressed', String(buttons(!buttons()))); });
+984007	    try { P.sheetRow('view', sw); } catch (e) {}
+984354	        var t = String(o.label).slice(0, 28); if (P.label) P.label(t, po.x, po.y - 10, { pri: 90, r: 8, group: 'subfind', key: 'sf:origin' }); else { g.strokeText(t, po.x + 10, po.y - 10); g.fillText(t, po.x + 10, po.y - 10); }
+984360	    // no floating "Find substations" HUD button (owner addendum 2, DUPLICATES.md #4): the command layer's SUBS entry
+984361	    // ([data-p-panel="subfind"]) and the B key open this panel
+984367	  if (P.key) P.key('b', 'find substations', openFind, { owner: 'subfind', el: '[data-p-panel="subfind"], #p-tab-subfind' });
+984371	   A thin headline strip, streamed at run time from the same published feeds Pipeline News reads.
+984373	   Edge strip (owner rule, UI2 FULLSCREEN, EDGEWISE-12): one thin screen-wide strip on the bottom edge, straight above the
+984374	   attribution line (#credit), in the --p-edge band that pilot-sheet.css reserves under the category row. Headlines
+984375	   only, each a link to its article: no status chip, no pause or close button, no NEAR/category tags, no dates or ages. Feed status, dates, "shown first because" reasons, the details card and the
+984376	   show/hide switch live in the Pipeline News panel. The strip holds still on hover, while a finger is on it, while a
+984377	   card is open and while a headline has keyboard focus, and it never moves under reduced motion. It is not shown while
+984378	   the feed is offline or failed (the panel says headlines are unknown, not zero). body.p-news-on (not a *ticker*
+984379	   class: QA's [class*=ticker] selector must find only the strip) sets --p-edge to the strip's height, which lifts the category row and everything docked
+984380	   above it; with the strip off the band closes to 0.
+984548	  var S = { doc: null, source: P.offline ? 'offline' : 'loading', rows: [], price: null, priceErr: '', shown: [], key: '', hidden: false, fetchedAt: 0 };
+984586	      context: ctx.state, near: S.shown.filter(function (x) { return x.rel && x.rel.score > 0; }).length, hidden: S.hidden, shown: !!host, reduced: reduced(),
+984595	  /* Strip item: headline and publisher only, linked to the article. The market item names its settlement day inside the
+984596	     headline, so a historical price never reads as a live quote; it links to Pipeline News, which shows it. */
+984597	  function itemHTML(e) {
+984598	    if (e.kind === 'price') return '<span class="p-ticker-t">GB system sell price £' + e.p.mean.toFixed(2) + '/MWh, ' + esc(fmtDay(e.p.ms)) + ' daily mean — Elexon</span>';
+984599	    return '<span class="p-ticker-t">' + esc(e.row.title + ' — ' + e.row.source) + '</span>';
+984600	  function itemHref(e) { return e.kind === 'price' ? PN_URL : e.row.link; }
+984601	  // the strip is not drawn for these states: an empty or "failed" strip would read as "no news" (unknown, never zero)
+984602	  var NO_STRIP = { offline: 1, unavailable: 1 };
+984603	  function unmount() {
+984604	    if (host && host.parentNode) host.parentNode.removeChild(host);
+984605	    host = null; D.body.classList.remove('p-news-on');
+984607	    if (!host || !host.parentNode) {
+984608	      host = D.createElement('div'); host.id = 'p-ticker-edge'; host.className = 'p-ticker'; host.setAttribute('role', 'region');
+984609	      D.body.appendChild(host); wire(host);
+984610	    D.body.classList.add('p-news-on');
+984611	    return host;
+984614	    if (S.hidden || NO_STRIP[lab.state] || (lab.state !== 'loading' && !list.length)) {
+984615	      S.key = ''; unmount(); P.credit('ticker', null); P.credit('ticker-price', null); renderPanel(); emitLayout(); return;
+984616	    var key = JSON.stringify([lab.state, lab.text, list.map(function (e) { return e.kind === 'price' ? 'p' + e.p.date : e.row.link; })]);
+984617	    if (host && host.parentNode && key === S.key) { sync(); renderPanel(); return; }
+984619	    var el = mount();
+984620	    el.setAttribute('data-state', lab.state);
+984621	    el.setAttribute('aria-label', 'Pipeline News headlines, each opens its article in a new tab. Feed status: ' + lab.text);
+984622	    if (lab.state === 'loading') { el.setAttribute('aria-busy', 'true'); el.innerHTML = ''; }   // a quiet empty band; nothing claimed yet
+984624	      el.removeAttribute('aria-busy');
+984625	      var items = list.map(function (e) {
+984626	        return '<li><a class="p-ticker-item" href="' + esc(itemHref(e)) + '" target="_blank" rel="noopener noreferrer">' + itemHTML(e) + '</a></li>';
+984628	      var copy = list.map(function (e) { return '<span class="p-ticker-item">' + itemHTML(e) + '</span>'; }).join('');
+984629	      el.innerHTML = '<div class="p-ticker-vp"><div class="p-ticker-track"><ul class="p-ticker-list" aria-label="Headlines with publisher">' + items + '</ul>' +
+984630	        (list.length > 1 ? '<div class="p-ticker-list p-ticker-copy" aria-hidden="true" inert>' + copy + '</div>' : '') + '</div></div>';
+984633	    sync(); measure(); renderPanel(); emitLayout();
+984634	  // floating controls move with --p-edge; core slots that are placed in JS (layoutSlots) follow on the next resize event
+984635	  var lastOn = null;
+984636	  function emitLayout() {
+984637	    var on = !!host;
+984638	    if (on === lastOn) return; lastOn = on;
+984639	    try { W.dispatchEvent(new Event('resize')); } catch (e) { /* old engines */ }
+984640	  /* data-motion: flowing (the loop runs) | held (paused where it is: finger on the strip, a card open) |
+984641	     static (no loop, from the start, swipe to scroll: reduced motion, keyboard focus, a single item). */
+984642	  var focused = false, cardOpen = false, touching = false, touchT = 0;
+984645	    var box = host;
+984646	    var stat = reduced() || focused || S.shown.length < 2, held = touching || cardOpen;
+984647	    box.setAttribute('data-motion', stat ? 'static' : held ? 'held' : 'flowing');
+984649	    var box = host, list = host.querySelector('ul.p-ticker-list'); if (!list) return;
+984654	    // keyboard focus on a headline stops the loop and lets the browser scroll that headline into view (as in Pipeline News)
+984655	    el.addEventListener('focusin', function () { focused = true; sync(); });
+984656	    el.addEventListener('focusout', function (e) { if (!el.contains(e.relatedTarget)) { focused = false; sync(); } });
+984657	    // a finger on the strip holds it where it is, so the headline under it can be read and tapped
+984658	    el.addEventListener('pointerdown', function () { touching = true; clearTimeout(touchT); sync(); });
+984659	    var lift = function () { clearTimeout(touchT); touchT = setTimeout(function () { touching = false; sync(); }, 1500); };
+984660	    el.addEventListener('pointerup', lift); el.addEventListener('pointercancel', lift); el.addEventListener('pointerleave', lift);
+984664	    if (on && P.note) P.note('Ticker hidden. Show it again from Pipeline News.', 3500);
+984694	    var more = function (k, what) { return ' <button type="button" class="pbtn p-ticker-more" data-p-ticker-i="' + k + '" aria-label="Details: ' + esc(what) + '">Details</button>'; };
+984696	      if (e.kind === 'price') return '<li><b>MARKET</b> GB system sell price £' + e.p.mean.toFixed(2) + '/MWh · ' + esc(fmtDay(e.p.ms)) + ' (historical)' + more(k, 'GB system sell price') + '</li>';
+984698	        ' · <span class="' + (r.dt.kind ? '' : 'p-ticker-unk') + '">' + esc(r.dt.kind ? r.dt.kind + ' ' + dateText(r.dt, now) : r.dt.note) + '</span>' + more(k, r.title) + '</li>';
+984703	      '<p class="p-ticker-cnote">' + esc(S.rows.length + ' headlines, newest first. Refresh is overdue after 36 h. The collector runs at 04:41, 10:41 and 16:41 UTC. ' +
+984704	      (S.price ? 'Market item: settlement date ' + S.price.date + ' (historical, not a live quote). ' : S.priceErr ? 'Market item unavailable (' + S.priceErr + '). ' : '')) + '</p>' +
+984708	      if (panelBody) panelBody.addEventListener('click', function (e) {
+984709	        var t = e.target && e.target.closest ? e.target : null; if (!t) return;
+984710	        if (t.closest('[data-p-ticker-toggle]')) { setHidden(!S.hidden); return; }
+984711	        var it = t.closest('[data-p-ticker-i]'); if (it) openItem(+it.getAttribute('data-p-ticker-i'));
+984722	  D.addEventListener('pointerdown', function (e) { if (cardOpen && !(e.target.closest && (e.target.closest('#card') || e.target.closest('.p-ticker') || e.target.closest('.p-ticker-panel')))) { cardOpen = false; sync(); } }, true);
+984723	  // before the first frame: the strip's empty band (and --p-edge) is in place, so controls do not jump when headlines arrive
+984724	  if (!S.hidden && !P.offline) { mount().setAttribute('data-state', 'loading'); host.setAttribute('aria-busy', 'true'); host.setAttribute('aria-label', 'Pipeline News headlines, loading'); lastOn = true; }
+985054	        if (P.label) { P.label(DATA.ids[j], q.x, q.y, { pri: j === selected ? 60 : 20, d: list[k].m, color: COLOR, r: 5, at: 'above', group: 'ukpn', key: 'uk:' + j }); labels++; continue; }   // UI2 LEGIBILITY
+985068	  var ui = null, dnoSel = null, hudErr = false;
+985072	    if (P.hud && /unavailable|Offline|cannot/.test(t)) { hudErr = true; P.hud('status:ukpn', esc(t)); }
+985138	  var triggerAt = 0;
+985146	    // no always-on "Nearest UKPN secondary" HUD line (DUPLICATES.md: core #h-near is the one nearest read-out; the
+985147	    // panel list and the J key give the nearest secondaries). The status slot carries only a load error, cleared here.
+985148	    if (hudErr && P.hud) { hudErr = false; P.hud('status:ukpn', ''); }
+985149	  if (P.key) {
+985150	    P.key('u', 'UKPN secondaries', openPanel, { owner: 'ukpn', el: '[data-p-panel="ukpn"], #p-tab-ukpn' });
+985151	    P.key('j', 'next nearest secondary', nextNearest, { owner: 'ukpn' });
+985166	    // no "SS" HUD button (DUPLICATES.md #4): the UKPN list opens from Find substations in the command layer and with U
+985509	        if (P.label) { labels.forEach(function (l, k) { P.label(l[1], l[0].x, l[0].y, { pri: 25 - k, color: '#d6e4ff', r: 4, at: 'above', group: 'vicinity', key: 'vc:' + l[1] }); drawn.labels++; }); labels = []; }   // UI2 LEGIBILITY
+985569	<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Drone View"><meta name="theme-color" content="#000000"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+985570	<title>Drone View — fly over Britain's electricity grid — GlobalGrid2050 Explore Code</title>
+985571	<meta name="description" content="Fly over Britain's electricity grid in 3D: real substations, pylons and 400 kV, 275 kV and 132 kV lines from OpenStreetMap, and the places this site's code is about.">
+985572	<link rel="stylesheet" href="pilot.css"><!--pilot-module-css--><link rel="stylesheet" href="pilot-sheet.css"><link rel="stylesheet" href="pilot-goto.css"><link rel="stylesheet" href="pilot-modes.css"><link rel="stylesheet" href="pilot-ukpn.css"><link rel="stylesheet" href="pilot-grid.css"><link rel="stylesheet" href="pilot-repd.css"><link rel="stylesheet" href="pilot-vicinity.css"><link rel="stylesheet" href="pilot-lightning.css"><link rel="stylesheet" href="pilot-nav.css"><link rel="stylesheet" href="pilot-dark.css"><link rel="stylesheet" href="pilot-darkfx.css"><link rel="stylesheet" href="pilot-ticker.css"><link rel="stylesheet" href="pilot-subfind.css"><link rel="stylesheet" href="pilot-stick.css"><link rel="stylesheet" href="pilot-opening.css"><link rel="stylesheet" href="pilot-legible.css"></head><body data-pl-nohud>
+985574	<header id="hud" aria-live="off" data-p-zone="bar">
+985575	  <div class="hud-strip">
+985576	    <a id="b-back" class="pbtn" href="../index.html" aria-label="Back to Explore Code" title="Back to Explore Code">‹ Explore Code</a>
+985577	    <button type="button" id="b-hudx" aria-haspopup="dialog" aria-expanded="false" aria-controls="hud-x" aria-keyshortcuts="I" title="Show flight details">
+985578	      <span class="hud-ro">
+985579	        <span class="ro"><span class="rt">HDG</span> <span id="h-hdg">—</span></span>
+985580	        <span class="ro"><span class="rt" id="h-alt-t">ALT</span> <span id="h-alt">—</span></span>
+985581	        <span class="ro"><span class="rt">SPD</span> <span id="h-spd">—</span></span>
+985583	      <span class="tape" aria-hidden="true" data-p-decor><span id="h-tape"></span><i></i></span>
+985584	      <span class="hudx-ch" aria-hidden="true">▾</span>
+985585	    </button>
+985587	  <p id="hud-alert" role="status" hidden></p>
+985588	  <div id="hud-x" role="region" aria-label="Flight details" hidden>
+985589	    <dl class="read">
+985590	      <div><dt>NEAREST</dt><dd id="h-near">—</dd></div>
+985591	      <div><dt>GROUND</dt><dd id="h-gnd">unknown (terrain not loaded)</dd></div>
+985592	      <div><dt>POS</dt><dd id="h-pos">—</dd></div>
+985597	  <p class="cap">Place tour</p>
+985606	<p id="keys" class="dim"></p><!-- generated by pilot.js from the PILOT.key registry -->
+985610	<script src="pilot-sheet.js"></script>
+985625	<script src="pilot-stick.js"></script>
+985626	<script src="pilot-opening.js"></script>
+985687	  PILOT.startURL = location.href;   // the address as opened, before the start flight writes #place= (FIRSTSCREEN opening reads it)
+985694	  function fireReady() { if (isReady) return; isReady = true; readyQ.splice(0).forEach(function (fn) { try { fn(PILOT); } catch (e) { warnOnce('ready', e); } }); PILOT.emit('ready', {}); if (PILOT.keys) PILOT.keys.sync(); }
+985933	    var gk = demOK || !!gsrc;   // same test ground() uses: without terrain the ground is unknown, never zero
+985934	    $('h-alt-t').textContent = gk ? 'AGL' : 'ALT';
+985935	    $('h-alt').textContent = gk ? Math.round(c.agl) + ' m' : '~' + Math.round(cam.z) + ' m';
+985936	    $('h-alt').title = gk ? 'Height above ground' : 'Terrain not loaded: height above sea level, ground unknown';
+985937	    $('h-gnd').textContent = gk ? Math.round(cam.z - c.agl) + ' m AMSL · you ' + Math.round(cam.z) + ' m AMSL' : 'unknown (terrain not loaded)';
+985939	    $('h-spd').setAttribute('data-fast', fast ? String(fast) : '');   // FAST shows as colour here; the level is on #p-fast
+985954	    // no SAT badge (DUPLICATES.md #3): the view control shows the view, and a failure is in this credit line ("Imagery offline: …");
+985955	    // it also flashes once under the HUD strip, the only text that shows over the map while the HUD is collapsed (GLASSHUD-17)
+985956	    var satBad = mode === 'sat' && !satOK && (satTried || NO_NET);
+985957	    // first screen stays calm (owner review): a failure on first load is told only by the credit line; a later SAT choice that fails flashes
+985958	    if (satBad && !satBadShown && (W.performance ? performance.now() : 1e9) > 10000) hudAlert('Satellite imagery not loaded: showing the plain ground grid');
+985959	    satBadShown = satBad;
+985960	  var satBadShown = false;
+985965	    var cap = $('card').querySelector('.cap'); if (cap) cap.textContent = 'Place tour';
+985982	    el.classList.remove('min'); if (!internal) D.body.classList.remove('p-card-off');
+986001	    var el = D.createElement('div'); el.id = 'p-hud-' + name; el.className = 'p-hud p-hud-' + name;
+986002	    (name === 'status' ? $('hud-x') : D.body).appendChild(el);   // status lines live in the HUD details, never stacked over the map
+986003	    slots[name] = el; layoutSlots(); return el;
+986005	    if (!slots) return;   // early credits()/alert calls run before the slot table exists
+986011	      var fl = $('p-bl'), card = $('card'), ref = fl && fl.offsetHeight ? fl : card.offsetHeight ? card : null;   // above the stick, else the card
+986012	      if (ref) slots.bottom.style.bottom = (W.innerHeight - ref.getBoundingClientRect().top + 6) + 'px';
+986013	  // HUD details toggle (HUD.md): collapsed strip by default on phones, expanded on wide pointer-fine screens
+986014	  function setHudX(on) {
+986015	    on = !!on; $('hud-x').hidden = !on; D.body.classList.toggle('p-hudx', on);
+986016	    var b = $('b-hudx'); b.setAttribute('aria-expanded', on ? 'true' : 'false'); b.title = (on ? 'Hide' : 'Show') + ' flight details';
+986017	    if (on) { $('hud-alert').hidden = true; clearTimeout(alertT); }
+986019	  // alerts (UI2 lane HUD, GLASSHUD-17): the only HUD text over the map while collapsed, and only for a few seconds
+986020	  var ALERT_RX = /unavailable|offline|could not|cannot|failed|error|not loaded/i, alertT = 0;
+986021	  function hudAlert(text, ms) {
+986022	    var a = $('hud-alert'); a.textContent = String(text || ''); a.hidden = !text; clearTimeout(alertT);
+986023	    alertT = setTimeout(function () { a.hidden = true; a.textContent = ''; layoutSlots(); }, ms || 6000); layoutSlots();
+986024	  PILOT.hudAlert = hudAlert;
+986025	  PILOT.hudDetails = function (on) { if (on != null) setHudX(on); return D.body.classList.contains('p-hudx'); };
+986026	  function flipHudX() { setHudX(!D.body.classList.contains('p-hudx')); }
+986027	  function slotKey(slot) {
+986030	    return { base: base, key: key, id: base + ':' + key };
+986031	  // hudRoute (declutter SHEET, GANGWAY-46): send one HUD row (e.g. 'top:modes') into another container, such as the
+986032	  // command sheet; the module keeps calling PILOT.hud as before. host null puts the row back in its slot.
+986033	  var hudRoutes = {};
+986034	  PILOT.hudRoute = function (slot, host) {
+986035	    var s = slotKey(slot), from = hudRoutes[s.id] || slots[s.base];
+986036	    if (host) hudRoutes[s.id] = host; else delete hudRoutes[s.id];
+986037	    var to = host || slotEl(s.base);
+986038	    if (from && from !== to) for (var i = from.children.length - 1; i >= 0; i--) if (from.children[i].getAttribute('data-key') === s.key) to.appendChild(from.children[i]);
+986039	    layoutSlots(); return to;
+986041	    var s = slotKey(slot), base = s.base, key = s.key;
+986042	    var el = hudRoutes[s.id] || slotEl(base), sub = null;
+986047	    if (base === 'status') {   // alerts flash once under the strip (hudAlert); the line itself stays in the details
+986048	      var al = !sub.hidden && ALERT_RX.test(sub.textContent), t = sub.textContent.trim();
+986049	      if (al) { sub.setAttribute('data-alert', ''); if (sub.getAttribute('data-alerted') !== t) { sub.setAttribute('data-alerted', t); hudAlert(t); } }
+986050	      else { sub.removeAttribute('data-alert'); sub.removeAttribute('data-alerted'); }
+986051	    layoutSlots(); if (PILOT.keys) PILOT.keys.sync();
+986054	  var panels = {}, openName = null, tabsEl = null, sheet = null, sheetT = null, sheetB = null, tabDefault = true;
+986069	    if (W.innerWidth < 900 && D.body.classList.contains('p-hudx')) setHudX(false);   // the details panel and a sheet never stack on phones
+986077	    o = o || {}; ensureDock(); name = String(name); var p = panels[name], isNew = false;
+986083	      p = panels[name] = { tab: tab, body: body, title: name, icon: '', tabbed: false }; isNew = true;
+986084	      setTab(p, o.tab != null ? o.tab !== false : tabDefault);
+986085	    } else if (o.tab != null) setTab(p, o.tab !== false);
+986086	    if (o.icon) p.icon = String(o.icon);
+986091	    if (isNew) PILOT.emit('panel:add', { name: name, title: p.title, icon: p.icon, tab: p.tabbed });
+986093	    if (PILOT.keys) PILOT.keys.sync();
+986095	  // {tab:false} (declutter SHEET, GANGWAY-46): the panel lives only in the sheet, with no #p-tabs button; a command
+986096	  // layer lists it from PILOT.panels() / the 'panel:add' event. PILOT.panelTabs(false) makes that the default for
+986097	  // every panel, including those already registered (call it before the modules load).
+986098	  function setTab(p, on) {
+986099	    on = !!on;
+986100	    if (on && !p.tabbed) tabsEl.appendChild(p.tab);
+986101	    else if (!on && p.tab.parentNode) p.tab.parentNode.removeChild(p.tab);
+986102	    p.tabbed = on;
+986103	  PILOT.panelTabs = function (on) { ensureDock(); tabDefault = on !== false; Object.keys(panels).forEach(function (k) { setTab(panels[k], tabDefault); }); return tabDefault; };
+986104	  PILOT.panels = function () { return Object.keys(panels).map(function (k) { var p = panels[k]; return { name: k, title: p.title, icon: p.icon, tab: p.tabbed, open: openName === k }; }); };
+986105	  PILOT.openPanelName = function () { return openName; };
+986239	      if (l[2] > NEAR && l[2] < 4000) { var q = scr(l); PILOT.label(s.name.slice(0, 28), q[0], q[1], { pri: 30, d: l[2], color: '#ffae00', r: 2, group: 'places', key: 'pl:' + s.name }); }
+986244	      html: '<p class="dim">Mapped in OpenStreetMap (ODbL), as published in the GridAtlas atlas-v9 release, within 6 km of a place on the place tour.</p>' } : null;
+986254	    if (b1[2] > NEAR && target.label) { var q = scr(b1); PILOT.label(target.label, q[0], q[1], { pri: 100, color: '#00ffff', r: 4, weight: 700, max: 40, group: 'beacon', key: 'beacon' }); }
+986255	  PILOT.addLayer({ id: 'places', title: 'Grid round the tour places (OpenStreetMap)', order: 40, credit: CREDIT.osm, draw: drawPlaces, pick: pickPlaces });
+986264	  // ---- map labels (UI2 LEGIBILITY, KERNING-23): one placer for every layer's text, so names never overprint each
+986265	  // other or run under the chrome. Layers queue with PILOT.label(); after the last layer the queue is placed by
+986266	  // priority (then distance), each label tries right/left/above/below its marker, boxes keep a gap, nothing lands
+986267	  // under a visible control, and a cap by screen class and zoom keeps a phone readable. Drawn with a dark outline halo.
+986268	  var lq = [], lstat = { queued: 0, drawn: [], culled: { cap: 0, overlap: 0, chrome: 0, edge: 0 }, cap: 0 }, lprev = {}, lavoid = [], lavoidAt = -1e9, lstyle = null;
+986269	  var LABEL_AVOID = '#hud, [data-p-zone], .p-stick, #p-sheet, #card, #credit, .p-hud-sub, .p-ticker-host, #note, #keys, .p-stick-hint, [data-p-label-avoid]';
+986270	  function labelStyle() {
+986271	    var cs = getComputedStyle(D.documentElement), v = function (k, d) { var x = cs.getPropertyValue(k).trim(); return x || d; };
+986272	    return { fs: parseFloat(v('--ga-fs-label', '12px')) || 12, fam: v('--ga-mono', 'ui-monospace, Menlo, monospace'), halo: v('--ga-label-halo', 'rgba(0,0,0,.92)') };
+986273	  function labelAvoid(now) {
+986274	    if (now - lavoidAt < 250) return lavoid;
+986275	    lavoidAt = now; lavoid = [];
+986276	    var els = D.querySelectorAll(LABEL_AVOID);
+986277	    for (var i = 0; i < els.length; i++) {
+986278	      var e = els[i]; if (e.hidden || e.closest('[hidden]')) continue;
+986279	      var st = getComputedStyle(e); if (st.display === 'none' || st.visibility === 'hidden' || +st.opacity < 0.05) continue;
+986280	      var r = e.getBoundingClientRect(); if (r.width < 2 || r.height < 2) continue;
+986281	      lavoid.push([r.left - 4, r.top - 4, r.right + 4, r.bottom + 4]);
+986282	    return lavoid;
+986283	  function labelCap(v) {
+986284	    var phone = Math.min(v.w, v.h) < 600, base = phone ? 8 : v.w < 1100 ? 14 : 22, k = [1, 0.75, 0.5, 0.35][Math.min(3, v.lod || 0)];
+986285	    return Math.max(phone ? 3 : 4, Math.round(base * k));
+986286	  // PILOT.label(text, x, y, {pri, d, color, r, at: 'right'|'above', key, group, weight}) -> queued (true/false)
+986287	  PILOT.label = function (t, x, y, o) {
+986288	    if (t == null || !isFinite(x) || !isFinite(y)) return false;
+986289	    o = o || {}; t = String(t).slice(0, o.max || 32); if (!t) return false;
+986290	    lq.push({ t: t, x: x, y: y, pri: +o.pri || 0, d: o.d == null ? 0 : +o.d, color: o.color || '#fff', r: o.r == null ? 6 : +o.r, at: o.at || 'right',
+986291	              key: o.key || t, group: o.group || '', weight: o.weight || 600, n: lq.length });
+986293	  PILOT.labels = function () { return JSON.parse(JSON.stringify(lstat)); };
+986294	  function flushLabels(v, now) {
+986295	    var q = lq; lq = [];
+986296	    var st = { queued: q.length, drawn: [], culled: { cap: 0, overlap: 0, chrome: 0, edge: 0 }, cap: v ? labelCap(v) : 0 };
+986297	    lstat = st; if (!q.length || !v) { lprev = {}; return; }
+986298	    if (!lstyle) lstyle = labelStyle();
+986299	    var fs = lstyle.fs, gap = (Math.min(v.w, v.h) < 600 ? 6 : 4) + 2 * Math.min(3, v.lod || 0), hh = Math.round(fs * 1.25) + 4, av = labelAvoid(now), placed = [], next = {};
+986300	    q.forEach(function (l) { if (lprev[l.key]) l.pri += 0.5; });          // hysteresis: last frame's labels hold their place
+986301	    q.sort(function (a, b) { return b.pri - a.pri || a.d - b.d || a.n - b.n; });
+986302	    cx.save(); cx.textBaseline = 'middle'; cx.lineJoin = 'round'; cx.miterLimit = 2;
+986303	    var hit = function (b, list, pad) { for (var i = 0; i < list.length; i++) { var o = list[i]; if (b[0] < o[2] + pad && b[2] + pad > o[0] && b[1] < o[3] + pad && b[3] + pad > o[1]) return true; } return false; };
+986304	    for (var i = 0; i < q.length; i++) {
+986305	      var l = q[i];
+986306	      if (st.drawn.length >= st.cap) { st.culled.cap++; continue; }
+986307	      cx.font = l.weight + ' ' + fs + 'px ' + lstyle.fam;
+986308	      var w = Math.ceil(cx.measureText(l.t).width) + 4, off = l.r + 4, sides = l.at === 'above' ? ['above', 'right', 'left', 'below'] : ['right', 'left', 'above', 'below'];
+986309	      if (lprev[l.key]) sides = [lprev[l.key]].concat(sides.filter(function (s) { return s !== lprev[l.key]; }));
+986310	      var why = 'edge', box = null, side = null;
+986311	      for (var k = 0; k < sides.length && !box; k++) {
+986312	        var s = sides[k], x0 = s === 'right' ? l.x + off : s === 'left' ? l.x - off - w : l.x - w / 2,
+986313	            y0 = s === 'above' ? l.y - off - hh : s === 'below' ? l.y + off : l.y - hh / 2, b = [x0, y0, x0 + w, y0 + hh];
+986314	        if (b[0] < 2 || b[1] < 2 || b[2] > v.w - 2 || b[3] > v.h - 2) continue;
+986315	        if (hit(b, av, 0)) { why = 'chrome'; continue; }
+986316	        if (hit(b, placed, gap)) { if (why !== 'chrome') why = 'overlap'; continue; }
+986317	        box = b; side = s;
+986318	      if (!box) { st.culled[why]++; continue; }
+986319	      placed.push(box); next[l.key] = side;
+986320	      var tx = box[0] + 2, ty = (box[1] + box[3]) / 2;
+986321	      cx.strokeStyle = lstyle.halo; cx.lineWidth = 3.5; cx.shadowColor = 'rgba(0,0,0,.55)'; cx.shadowBlur = 3; cx.strokeText(l.t, tx, ty);
+986322	      cx.shadowBlur = 0; cx.fillStyle = l.color; cx.fillText(l.t, tx, ty);
+986323	      st.drawn.push({ t: l.t, group: l.group, box: box.map(Math.round), side: side });
+986324	    cx.restore(); lprev = next;
+986325	  W.addEventListener('resize', function () { lstyle = null; lavoidAt = -1e9; });
+986332	    flushLabels(view, now);
+986383	  // ---- keymap (DECLUTTER KEYMAP lane): ONE registry and ONE keydown/keyup listener for every module's keys.
+986384	  // PILOT.key(keys, label, fn, o) binds 'm' or ['n', ']'] (KeyboardEvent.key names, case-insensitive; 'space' for
+986385	  // the space bar). fn(e, key) runs on keydown; with o.hold, fn(true|false, e, key) runs on keydown and keyup.
+986386	  // o.when(e) returning false skips the key. o.el: CSS selector(s) that get aria-keyshortcuts. o.caps: help text
+986387	  // for the keys (default K/L). o.help === false keeps it off the #keys line. o.owner: module name for messages.
+986388	  // fn returning false leaves the browser default. Ctrl/Meta/Alt, typing in a field, focus inside an aria-modal dialog
+986389	  // and events a nearer handler already handled (defaultPrevented) are skipped.
+986390	  // Binding a key twice throws in tests (navigator.webdriver, or PILOT.key.strict = true); otherwise the first
+986391	  // binding wins, a warning is logged and PILOT.keys.conflicts() lists it. #keys is generated from this registry.
+986392	  var keymap = [], keyOf = {}, keyHints = [], keyConflicts = [], held = {}, keyT = 0;
+986393	  var KEYNAME = { ' ': 'space', spacebar: 'space', esc: 'escape', left: 'arrowleft', right: 'arrowright', up: 'arrowup', down: 'arrowdown' };
+986394	  var KEYCAP = { space: 'Space', escape: 'Esc', shift: 'Shift', arrowup: '↑', arrowdown: '↓', arrowleft: '←', arrowright: '→' };
+986395	  var KEYARIA = { space: 'Space', escape: 'Escape', shift: 'Shift', arrowup: 'ArrowUp', arrowdown: 'ArrowDown', arrowleft: 'ArrowLeft', arrowright: 'ArrowRight' };
+986396	  function keyNorm(k) { k = String(k == null ? '' : k).toLowerCase(); return KEYNAME[k] || k; }
+986397	  function keyStrict() { return PILOT.key.strict != null ? !!PILOT.key.strict : !!(W.navigator && W.navigator.webdriver); }
+986398	  function keyCaps(b) { return b.caps || b.keys.map(function (k) { return KEYCAP[k] || k.toUpperCase(); }).join('/'); }
+986399	  function keyAria(b) { return b.keys.map(function (k) { return KEYARIA[k] || (k.length === 1 ? k.toUpperCase() : k); }).join(' '); }
+986400	  function keySync() { if (!keyT) keyT = setTimeout(keyRender, 0); }
+986401	  function keyRender() {
+986402	    keyT = 0;
+986403	    var el = $('keys'), txt = keymap.filter(function (b) { return b.help && b.label; }).map(function (b) { return keyCaps(b) + ' ' + b.label; }).concat(keyHints).join(' · ');
+986404	    if (el && el.textContent !== txt) el.textContent = txt;
+986405	    var seen = [], vals = [];
+986406	    keymap.forEach(function (b) {
+986407	      if (!b.el) return;
+986408	      var list; try { list = D.querySelectorAll(b.el); } catch (e) { warnOnce('key el ' + b.el, e); return; }
+986409	      Array.prototype.forEach.call(list, function (n) { var i = seen.indexOf(n); if (i < 0) { seen.push(n); vals.push(keyAria(b)); } else vals[i] += ' ' + keyAria(b); });
+986410	    seen.forEach(function (n, i) { if (n.getAttribute('aria-keyshortcuts') !== vals[i]) n.setAttribute('aria-keyshortcuts', vals[i]); });
+986411	  PILOT.key = function (keys, label, fn, o) {
+986412	    o = o || {}; keys = (Array.isArray(keys) ? keys : [keys]).map(keyNorm).filter(Boolean);
+986413	    if (!keys.length || typeof fn !== 'function') throw new TypeError('PILOT.key(keys, label, fn): keys and fn are required');
+986414	    var b = { keys: [], label: String(label || ''), fn: fn, hold: !!o.hold, when: typeof o.when === 'function' ? o.when : null,
+986415	              el: o.el || null, caps: o.caps || null, help: o.help !== false, owner: String(o.owner || '') };
+986416	    var clash = keys.filter(function (k, i) { return keyOf[k] || keys.indexOf(k) !== i; });
+986417	    if (clash.length) {
+986418	      var had = keyOf[clash[0]] || b, msg = 'PILOT.key: "' + clash[0] + '" is already bound to "' + had.label + '"' + (had.owner ? ' (' + had.owner + ')' : '') +
+986419	        '; cannot also bind it to "' + b.label + '"' + (b.owner ? ' (' + b.owner + ')' : '');
+986420	      keyConflicts.push(msg);
+986421	      if (keyStrict()) throw new Error(msg);
+986422	      warnOnce('key ' + clash[0], msg);
+986423	    keys.forEach(function (k, i) { if (!keyOf[k] && keys.indexOf(k) === i) { keyOf[k] = b; b.keys.push(k); } });
+986424	    if (b.keys.length) { keymap.push(b); keySync(); }
+986425	  PILOT.key.strict = null;
+986426	  PILOT.keyHint = function (text) { keyHints.push(String(text)); keySync(); };
+986427	  PILOT.keys = function () { return keymap.map(function (b) { return { keys: b.keys.slice(), label: b.label, owner: b.owner, hold: b.hold, help: b.help, caps: keyCaps(b), aria: keyAria(b), el: b.el }; }); };
+986428	  PILOT.keys.conflicts = function () { return keyConflicts.slice(); };
+986429	  PILOT.keys.sync = keySync;
+986430	  function typingIn(t) { return !!t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName || '') || !!(t.closest && t.closest('[aria-modal="true"]'))); }   // fields and open modal dialogs keep their keys
+986431	  function keyRelease(k, e) { var b = held[k]; if (!b) return; delete held[k]; try { b.fn(false, e, k); } catch (x) { warnOnce('key ' + k, x); } }
+986433	    if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || typingIn(e.target)) return;
+986434	    var k = keyNorm(e.key), b = keyOf[k], r; if (!b) return;
+986435	    try { if (b.when && !b.when(e)) return; } catch (x) { warnOnce('key ' + k, x); return; }
+986436	    if (b.hold) { if (held[k]) { e.preventDefault(); return; } held[k] = b; }
+986437	    try { r = b.hold ? b.fn(true, e, k) : b.fn(e, k); } catch (x) { warnOnce('key ' + k, x); }
+986438	    if (r !== false) e.preventDefault();
+986439	  D.addEventListener('keyup', function (e) { keyRelease(keyNorm(e.key), e); });
+986440	  PILOT.on('panel', keySync); PILOT.on('panel:add', keySync);   // command-layer rows are drawn on open: label them again
+986441	  W.addEventListener('blur', function () { Object.keys(held).forEach(function (k) { keyRelease(k, null); }); });
+986442	  // core keys (registered first, so they lead the #keys line)
+986443	  var kd = {};
+986445	    input.yaw = (kd.d || kd.arrowright ? 1 : 0) - (kd.a || kd.arrowleft ? 1 : 0) + stick.x;
+986446	    input.pitch = (kd.arrowup ? 1 : 0) - (kd.arrowdown ? 1 : 0);
+986447	    input.thr = (kd.w ? 1 : 0) - (kd.s ? 1 : 0) + btnState.thr + stick.thr;
+986448	    input.lift = (kd.e || kd.space ? 1 : 0) - (kd.q || kd.shift ? 1 : 0) + btnState.lift;
+986449	  function holdKey(on, e, k) { kd[k] = on; if (on && k !== 'shift') userTook(); applyKeys(); }
+986450	  PILOT.key(['w', 's'], 'throttle', holdKey, { hold: true, owner: 'core' });
+986451	  PILOT.key(['a', 'd', 'arrowleft', 'arrowright'], 'turn', holdKey, { hold: true, caps: 'A/D or ←/→', owner: 'core' });
+986452	  PILOT.key(['arrowup', 'arrowdown'], 'pitch', holdKey, { hold: true, owner: 'core' });
+986453	  PILOT.key(['e', 'space'], 'climb', holdKey, { hold: true, owner: 'core' });
+986454	  PILOT.key(['q', 'shift'], 'descend', holdKey, { hold: true, owner: 'core' });
+986455	  PILOT.keyHint('drag to look'); PILOT.keyHint('wheel speed');
+986456	  PILOT.key(['n', ']'], 'next place', function () { D.body.classList.remove('p-card-off'); flyToPlace(idx + 1); }, { caps: 'N or ]', el: '#b-next', owner: 'core' });
+986457	  PILOT.key(['p', '['], 'previous place', function () { D.body.classList.remove('p-card-off'); flyToPlace(idx - 1); }, { caps: 'P or [', el: '#b-prev', owner: 'core' });
+986458	  PILOT.key('f', 'fast mode (Shift+F off)', function (e) { setFast(e.shiftKey ? 0 : (fast + 1) % 4); }, { el: '#p-fast', owner: 'core' });
+986459	  PILOT.key('h', 'card', function () { PILOT.tour.card(); }, { el: '#b-card', owner: 'core' });
+986460	  PILOT.key('i', 'flight details', function () { flipHudX(); }, { el: '#b-hudx', owner: 'core' });
+986461	  // Esc is one binding; steps that belong to a module (the command sheet going back to its home view, say) join it
+986462	  // through PILOT.back(fn): the newest handler runs first, and returning true means "handled, stop here".
+986463	  var backQ = [];
+986464	  PILOT.back = function (fn) { if (typeof fn === 'function') backQ.push(fn); return function () { var i = backQ.indexOf(fn); if (i >= 0) backQ.splice(i, 1); }; };
+986465	  function goBack(e) {
+986466	    for (var i = backQ.length - 1; i >= 0; i--) { try { if (backQ[i](e) === true) return; } catch (x) { warnOnce('back', x); } }
+986467	    if (D.body.classList.contains('p-hudx') && W.innerWidth < 900) { setHudX(false); return; }
+986468	    if (openName) { closePanel(); return; }
+986469	    if (cardMode === 'ext') { showCard(null); return; }
+986470	    D.body.classList.add('p-card-off');   // UI v2: Esc only closes; it never leaves the page (the ‹ link does)
+986471	  PILOT.key('escape', 'back', goBack, { owner: 'core' });
+986472	  PILOT.keyHint('tap or click the ground to inspect');
+986502	  // ---- touch flight: theme/pilot-stick.js owns #joy (SPEC.md section 13) and feeds these channels through PILOT.stickInput
+986503	  var stick = { x: 0, thr: 0 }, btnState = { thr: 0, lift: 0 };
+986504	  PILOT.stickInput = function (o) {   // {yaw, thr, lift} in -1..1, analogue like the keys; take: true = the user took control
+986505	    o = o || {}; var v = function (x) { return clamp(+x || 0, -1, 1); };
+986506	    if ('yaw' in o) stick.x = v(o.yaw); if ('thr' in o) stick.thr = v(o.thr); if ('lift' in o) btnState.lift = v(o.lift);
+986507	    if (o.take || stick.x || stick.thr || btnState.lift) userTook();
+986508	    applyKeys();
+986509	  if ($('b-next')) $('b-next').addEventListener('click', function () { flyToPlace(idx + 1); });   // place buttons live in the command sheet / card bar
+986510	  if ($('b-prev')) $('b-prev').addEventListener('click', function () { flyToPlace(idx - 1); });
+986511	  if ($('b-card')) $('b-card').addEventListener('click', function () { $('card').classList.toggle('min'); });
+986513	  // Drone View UI v2 (UI2-LEAD): the place card is hidden until the visitor starts the "Place tour", arrives on a
+986514	  // #place= / ?file= / #sec= link, or a module opens a card. It closes with its own ✕.
+986515	  if (!/[#&?](place|sec|file)=/.test(location.hash + location.search)) D.body.classList.add('p-card-off');
+986516	    var x = D.createElement('button'); x.type = 'button'; x.id = 'c-close'; x.className = 'pbtn'; x.textContent = '✕';
+986517	    x.setAttribute('aria-label', 'Close card'); $('card').insertBefore(x, $('card').firstChild);
+986518	    x.addEventListener('click', function () { D.body.classList.add('p-card-off'); });
+986519	  function cardOn() { D.body.classList.remove('p-card-off'); }
+986520	  PILOT.tour = {   // UI v2: start, next, prev, card (PILOT.places() stays the list)
+986521	    start: function () { cardOn(); $('card').classList.remove('min'); flyToPlace(idx); },
+986522	    next: function () { cardOn(); flyToPlace(idx + 1); }, prev: function () { cardOn(); flyToPlace(idx - 1); },
+986523	    card: function () { if (D.body.classList.contains('p-card-off')) { cardOn(); $('card').classList.remove('min'); } else $('card').classList.toggle('min'); },
+986524	    count: function () { return DATA && DATA.places ? DATA.places.length : 0; }
+986557	  $('b-hudx').addEventListener('click', flipHudX);
+986558	  // UI v2: on phones a short tap on the map folds the flight details away again (GridAtlas close rule)
+986559	  (function () { var cv = $('pv'), t0 = 0, x0 = 0, y0 = 0;
+986560	      if (W.innerWidth < 900 && D.body.classList.contains('p-hudx') && Date.now() - t0 < 350 && Math.abs(e.clientX - x0) < 8 && Math.abs(e.clientY - y0) < 8) setHudX(false);
+986561	  setHudX(false);   // UI v2 (QA V1/V2): every screen starts with the slim strip only; tap it, or I, for the details
+986563	  if (W.visualViewport) W.visualViewport.addEventListener('resize', resize);   // iOS toolbars and standalone launch change 100dvh without a window resize
+986572	"""Rendered-pixel text legibility for the Drone View chrome (UI2 lane LEGIBILITY, KERNING-23; for UI2-LEAD).
+986573	Why: the declutter gate's old contrast check composited only CSS *background* layers over a flat backdrop, so a
+986574	near-transparent glass HUD (10-20 % alpha) always failed over bright imagery, even when a tight dark halo made the
+986575	text perfectly readable, and a halo it guessed from the text-shadow string could pass text that is not readable.
+986576	This module measures what is actually painted.
+986577	How (per backdrop):
+986578	  1. The flight canvas is hidden and a deterministic, seeded imagery texture is put under all chrome (bright:
+986579	     cloud/concrete/sunlit fields; dark: woodland/night; mixed: urban patchwork of both). Backdrop-filter blur and
+986580	     saturate on the glass act on it for real.
+986581	  2. Four screenshots: as drawn (A1), every text fill forced to pure red (R), then pure green (G), as drawn again (A2).
+986582	     -webkit-text-fill-color changes only glyph fill, not text-shadow, borders or backgrounds, so per pixel
+986583	     coverage = ((R.r - G.r) + (G.g - R.g)) / 510 is exactly how much glyph ink covers it. Pixels that differ between A1
+986584	     and A2 (live readouts, carets) are excluded.
+986585	  3. For each text-bearing element, inside the client rects of its own text nodes: the glyph core is coverage >=
+986586	     60 % of the element's peak; the local backdrop ring is the glyph-free pixels 0.5-2.5 CSS px from any glyph
+986587	     (where a halo, plate or bare glass actually sits). Text luminance is the median of the core in A1; backdrop
+986588	     luminance is the 85th percentile of the ring in the direction of the text (the brightest 15 % behind light text
+986589	     are forgiven, as WCAG forgives isolated texture). The ratio uses WCAG 2.x relative luminance and must reach 4.5:1
+986590	     (3:1 for large text: 24 px, or 18.66 px bold).
+986591	The analysis runs in a blank page of the same browser (canvas getImageData), so it needs Playwright only: no numpy,
+986592	no Pillow. Canvas map labels are not DOM text and are covered by test_pilot_legibility.py's label tests instead.
+986594	BACKDROPS = ('bright', 'dark')            # the gate default: imagery can be cloud-bright or night-dark
+986595	ALL_BACKDROPS = ('bright', 'dark', 'mixed')
+986596	RING_IN, RING_OUT = 0.5, 2.5              # CSS px from the glyph edge: where the local backdrop is read
+986597	CORE = 0.6                                # glyph core: coverage >= CORE x the element's peak coverage
+986598	PCT = 0.85                                # backdrop percentile taken in the direction of the text
+986599	MIN_CORE = 6                              # fewer core pixels than this (device px) = not measurable
+986600	INSTALL_JS = r'''
+986601	async ([kind, seed]) => {
+986602	  const old = document.getElementById('__lg-bd'); if (old) old.remove();
+986603	  const W = innerWidth, H = innerHeight, dpr = devicePixelRatio || 1;
+986604	  const c = document.createElement('canvas'); c.width = Math.ceil(W * dpr); c.height = Math.ceil(H * dpr);
+986605	  const g = c.getContext('2d'); g.scale(dpr, dpr);
+986606	  let s = seed >>> 0; const rnd = () => { s = (s + 0x6D2B79F5) >>> 0; let t = s; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+986607	  const px = (x, y, w, h, r, gg, b) => { g.fillStyle = `rgb(${r|0},${gg|0},${b|0})`; g.fillRect(x, y, w, h); };
+986608	  const clamp = v => Math.max(0, Math.min(255, v));
+986609	  if (kind === 'bright') {            // cloud, concrete, sunlit stubble: 200-255 with fine grain and a few lanes
+986610	    px(0, 0, W, H, 236, 234, 226);
+986611	    for (let i = 0; i < W * H / 9; i++) { const v = 236 + (rnd() - 0.5) * 44; px(rnd() * W, rnd() * H, 2, 2, clamp(v), clamp(v - 2), clamp(v - 10)); }
+986612	    for (let i = 0; i < 14; i++) { const v = 196 + rnd() * 30; px(0, rnd() * H, W, 2 + rnd() * 4, v, v, v - 6); px(rnd() * W, 0, 2 + rnd() * 3, H, v, v, v - 6); }
+986613	  } else if (kind === 'dark') {       // woodland, water, night: 5-45 with sparse lights
+986614	    px(0, 0, W, H, 22, 30, 26);
+986615	    for (let i = 0; i < W * H / 9; i++) { const v = 22 + (rnd() - 0.5) * 30; px(rnd() * W, rnd() * H, 2, 2, clamp(v - 4), clamp(v + 4), clamp(v)); }
+986616	    for (let i = 0; i < 40; i++) px(rnd() * W, rnd() * H, 2, 2, 150, 140, 110);
+986617	  } else {                            // mixed urban patchwork: roofs, roads, parks, shadows at 6-48 px
+986618	    px(0, 0, W, H, 120, 120, 112);
+986619	    for (let i = 0; i < W * H / 260; i++) {
+986620	      const k = rnd(), w = 6 + rnd() * 42, h = 6 + rnd() * 42, x = rnd() * W, y = rnd() * H;
+986621	      if (k < 0.42) { const v = 205 + rnd() * 50; px(x, y, w, h, v, v, v - 8); }
+986622	      else if (k < 0.8) { const v = 12 + rnd() * 40; px(x, y, w, h, v, v + 3, v); }
+986623	      else px(x, y, w, h, 70 + rnd() * 40, 110 + rnd() * 40, 60 + rnd() * 30);
+986624	  const url = c.toDataURL('image/png');
+986625	  const d = document.createElement('div'); d.id = '__lg-bd'; d.setAttribute('aria-hidden', 'true');
+986626	  d.style.cssText = 'position:fixed;inset:0;z-index:0;pointer-events:none;background:#000 url(' + url + ') 0 0/' + W + 'px ' + H + 'px no-repeat';
+986627	  document.body.insertBefore(d, document.body.firstChild);
+986628	  let st = document.getElementById('__lg-st');
+986629	  if (!st) { st = document.createElement('style'); st.id = '__lg-st'; document.head.appendChild(st); }
+986630	  st.textContent = '#pv{visibility:hidden!important}*,*::before,*::after{animation-play-state:paused!important;transition:none!important;caret-color:transparent!important}';
+986631	  if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+986632	  await new Promise(r => { const im = new Image(); im.onload = r; im.onerror = r; im.src = url; });
+986633	  await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+986634	  return [W, H, dpr];
+986636	FILL_JS = r'''
+986637	async (col) => {
+986638	  let f = document.getElementById('__lg-fill');
+986639	  if (!col) { if (f) f.remove(); }
+986640	  else { if (!f) { f = document.createElement('style'); f.id = '__lg-fill'; document.head.appendChild(f); }
+986641	         f.textContent = '*,*::before,*::after,*::placeholder{-webkit-text-fill-color:' + col + '!important}'; }
+986642	RESTORE_JS = r'''
+986643	() => { for (const id of ['__lg-bd', '__lg-st', '__lg-fill']) { const e = document.getElementById(id); if (e) e.remove(); } }
+986644	# text-bearing elements with the client rects of their own text nodes (CSS px, clipped to scrollers and the viewport)
+986645	ITEMS_JS = r'''
+986646	(scope) => {
+986647	  const root = scope ? document.querySelector(scope) : document.body; if (!root) return [];
+986648	  const vis = e => {
+986649	    if (!e.isConnected || e.closest('[aria-hidden="true"], [inert], [data-p-decor], noscript, script, style, #__lg-bd')) return false;
+986650	    for (let n = e; n && n.nodeType === 1; n = n.parentElement) { const s = getComputedStyle(n); if (s.display === 'none' || +s.opacity < 0.05) return false; }
+986651	    const b = e.getBoundingClientRect(); if (b.width <= 2 || b.height <= 2) return false;   // visually hidden (screen-reader-only) text
+986652	    return getComputedStyle(e).visibility !== 'hidden';
+986653	  const clip = e => {
+986654	    const r = e.getBoundingClientRect(); let L = 0, T = 0, R = innerWidth, B = innerHeight;
+986655	    for (let n = e.parentElement; n && n !== document.body; n = n.parentElement) {
+986656	      const s = getComputedStyle(n);
+986657	      if (s.overflowX !== 'visible' || s.overflowY !== 'visible') { const q = n.getBoundingClientRect(); L = Math.max(L, q.left); T = Math.max(T, q.top); R = Math.min(R, q.right); B = Math.min(B, q.bottom); }
+986658	    return [L, T, R, B];
+986659	  const name = e => (e.id ? '#' + e.id : e.tagName.toLowerCase() + (typeof e.className === 'string' && e.className.trim() ? '.' + e.className.trim().split(/\s+/).join('.') : '')) +
+986660	    '[' + (e.textContent || e.value || '').replace(/\s+/g, ' ').trim().slice(0, 24) + ']';
+986662	  const els = [root, ...root.querySelectorAll('*')];
+986663	  for (const e of els) {
+986664	    if (e.id === 'pv' || !vis(e)) continue;
+986665	    const s = getComputedStyle(e), fs = parseFloat(s.fontSize), fw = parseInt(s.fontWeight, 10) || 400;
+986666	    const [L, T, R, B] = clip(e), rects = [];
+986667	    const add = r => { const l = Math.max(r.left, L), t = Math.max(r.top, T), rr = Math.min(r.right, R), b = Math.min(r.bottom, B); if (rr - l >= 2 && b - t >= 2) rects.push([l, t, rr, b]); };
+986668	    for (const n of e.childNodes) {
+986669	      if (n.nodeType !== 3 || !n.textContent.trim()) continue;
+986670	      const rg = document.createRange(); rg.selectNodeContents(n); for (const r of rg.getClientRects()) add(r);
+986671	    if (!rects.length && e.tagName === 'INPUT' && e.value && !/^(checkbox|radio|range|hidden|color)$/.test(e.type)) add(e.getBoundingClientRect());
+986672	    if (!rects.length) continue;
+986673	    out.push({ id: name(e), rects, fs, need: (fs >= 24 || (fs >= 18.66 && fw >= 700)) ? 3 : 4.5 });
+986674	ANALYSE_JS = r'''
+986675	async ([shots, items, k]) => {
+986676	  const load = async b64 => { const bm = await createImageBitmap(await (await fetch('data:image/png;base64,' + b64)).blob());
+986677	    const c = new OffscreenCanvas(bm.width, bm.height), g = c.getContext('2d'); g.drawImage(bm, 0, 0); return g.getImageData(0, 0, bm.width, bm.height); };
+986678	  const [A1, R, G, A2] = await Promise.all(shots.map(load));
+986679	  const Wd = A1.width, Hd = A1.height, s = Wd / k.cssW, a = A1.data, r = R.data, gg = G.data, a2 = A2.data;
+986680	  const lin = v => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); };
+986681	  const LUT = new Float64Array(256); for (let i = 0; i < 256; i++) LUT[i] = lin(i);
+986682	  const lum = i => 0.2126 * LUT[a[i]] + 0.7152 * LUT[a[i + 1]] + 0.0722 * LUT[a[i + 2]];
+986683	  const cov = i => Math.max(0, Math.min(1, ((r[i] - gg[i]) + (gg[i + 1] - r[i + 1])) / 510));
+986684	  const unstable = i => Math.abs(a[i] - a2[i]) + Math.abs(a[i + 1] - a2[i + 1]) + Math.abs(a[i + 2] - a2[i + 2]) > 24;
+986685	  const dIn = Math.max(1, Math.round(k.ringIn * s)), dOut = Math.max(dIn + 1, Math.round(k.ringOut * s)), pad = dOut + 2;
+986686	  const dilate = (m, w, h, d) => {       // Chebyshev dilation by d: separable running max
+986687	    const t = new Uint8Array(w * h), o = new Uint8Array(w * h);
+986688	    for (let y = 0; y < h; y++) { let last = -1e9; for (let x = 0; x < w; x++) { if (m[y * w + x]) last = x; t[y * w + x] = x - last <= d ? 1 : 0; }
+986689	      last = 1e9; for (let x = w - 1; x >= 0; x--) { if (m[y * w + x]) last = x; if (last - x <= d) t[y * w + x] = 1; } }
+986690	    for (let x = 0; x < w; x++) { let last = -1e9; for (let y = 0; y < h; y++) { if (t[y * w + x]) last = y; o[y * w + x] = y - last <= d ? 1 : 0; }
+986691	      last = 1e9; for (let y = h - 1; y >= 0; y--) { if (t[y * w + x]) last = y; if (last - y <= d) o[y * w + x] = 1; } }
+986693	    let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+986694	    for (const q of it.rects) { x0 = Math.min(x0, q[0]); y0 = Math.min(y0, q[1]); x1 = Math.max(x1, q[2]); y1 = Math.max(y1, q[3]); }
+986695	    const X0 = Math.max(0, Math.floor(x0 * s) - pad), Y0 = Math.max(0, Math.floor(y0 * s) - pad), X1 = Math.min(Wd, Math.ceil(x1 * s) + pad), Y1 = Math.min(Hd, Math.ceil(y1 * s) + pad);
+986696	    const w = X1 - X0, h = Y1 - Y0; if (w <= 0 || h <= 0) { out.push({ id: it.id, status: 'offscreen' }); continue; }
+986697	    const inR = new Uint8Array(w * h);
+986698	    for (const q of it.rects) for (let y = Math.max(Y0, Math.floor(q[1] * s)); y < Math.min(Y1, Math.ceil(q[3] * s)); y++) for (let x = Math.max(X0, Math.floor(q[0] * s)); x < Math.min(X1, Math.ceil(q[2] * s)); x++) inR[(y - Y0) * w + (x - X0)] = 1;
+986699	    const C = new Float32Array(w * h), U = new Uint8Array(w * h); let peak = 0;
+986700	    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const j = y * w + x, i = ((Y0 + y) * Wd + X0 + x) * 4; C[j] = cov(i); U[j] = unstable(i) ? 1 : 0; if (inR[j] && !U[j] && C[j] > peak) peak = C[j]; }
+986701	    if (peak < 0.25) { out.push({ id: it.id, status: 'unmeasured', peak: +peak.toFixed(2) }); continue; }
+986702	    const ink = new Uint8Array(w * h), anyInk = new Uint8Array(w * h), core = [];
+986703	    for (let j = 0; j < w * h; j++) { if (C[j] >= 0.04) anyInk[j] = 1; if (inR[j] && C[j] >= 0.3) ink[j] = 1;
+986704	      if (inR[j] && !U[j] && C[j] >= Math.max(0.2, k.core * peak)) { const y = (j / w) | 0, x = j - y * w; core.push(lum(((Y0 + y) * Wd + X0 + x) * 4)); } }
+986705	    if (core.length < k.minCore) { out.push({ id: it.id, status: 'unmeasured', core: core.length }); continue; }
+986706	    // Chebyshev distance (device px) of each glyph-free pixel from the ink, up to dOut
+986707	    const dist = new Uint8Array(w * h).fill(255); let cur = ink;
+986708	    for (let d = 1; d <= dOut; d++) { const nx = dilate(cur, w, h, 1); for (let j = 0; j < w * h; j++) if (nx[j] && !cur[j]) dist[j] = d; cur = nx; }
+986709	    // the local backdrop is the best band, at least one CSS px wide, that hugs the glyphs within dOut: a halo, an
+986710	    // outline or a plate all qualify; bare glass over bright imagery does not
+986711	    const bw = Math.max(1, Math.round(s)), Lt0 = core.sort((p, q) => p - q)[core.length >> 1];
+986712	    let best = null, nRing = 0;
+986713	    for (let d = dIn; d + bw - 1 <= dOut; d++) {
+986714	      const band = [];
+986715	      for (let j = 0; j < w * h; j++) if (dist[j] >= d && dist[j] <= d + bw - 1 && !anyInk[j] && !U[j]) { const y = (j / w) | 0, x = j - y * w; band.push(lum(((Y0 + y) * Wd + X0 + x) * 4)); }
+986716	      if (band.length < k.minCore) continue;
+986717	      band.sort((p, q) => p - q); nRing = Math.max(nRing, band.length);
+986718	      const med = band[band.length >> 1], light = Lt0 >= med;
+986719	      const Lb = light ? band[Math.min(band.length - 1, Math.floor(band.length * k.pct))] : band[Math.floor(band.length * (1 - k.pct))];
+986720	      const rr = (Math.max(Lt0, Lb) + 0.05) / (Math.min(Lt0, Lb) + 0.05);
+986721	      if (!best || rr > best.ratio) best = { ratio: rr, Lb, d };
+986722	    if (!best) { out.push({ id: it.id, status: 'unmeasured', ring: nRing }); continue; }
+986723	    const Lt = Lt0, Lb = best.Lb, ratio = best.ratio, ring = { length: nRing };
+986724	    out.push({ id: it.id, status: ratio >= it.need ? 'pass' : 'fail', ratio: +ratio.toFixed(2), need: it.need, fs: it.fs,
+986725	               text: +Lt.toFixed(3), back: +Lb.toFixed(3), band: +(best.d / s).toFixed(1), core: core.length, ring: ring.length });
+986726	def _b64(png: bytes) -> str:
+986727	    return base64.b64encode(png).decode('ascii')
+986728	def _analyser(pg):
+986729	    """A blank page in the same browser context, reused for the pixel analysis."""
+986730	    ap = getattr(pg, '_lg_analyser', None)
+986731	    if ap is None or ap.is_closed():
+986732	        ap = pg.context.new_page()
+986733	        ap.goto('about:blank')
+986734	        pg._lg_analyser = ap
+986736	def measure(pg, backdrops=BACKDROPS, scope=None, seed=20261206, shots=None, keep=False):
+986737	    """Legibility of every visible text element (or those under `scope`) over each backdrop.
+986738	    Returns [{backdrop, id, status: pass|fail|unmeasured|offscreen, ratio, need, ...}]. `shots`: optional dict that
+986739	    receives {backdrop: A1 png bytes}. The page is restored afterwards unless keep=True."""
+986742	        for n, kind in enumerate(backdrops):
+986743	            css_w, _, _ = pg.evaluate(INSTALL_JS, [kind, seed + n])
+986744	            a1 = pg.screenshot()
+986745	            pg.evaluate(FILL_JS, '#ff0000'); r = pg.screenshot()
+986746	            pg.evaluate(FILL_JS, '#00ff00'); g = pg.screenshot()
+986747	            pg.evaluate(FILL_JS, None); a2 = pg.screenshot()
+986748	            items = pg.evaluate(ITEMS_JS, scope)
+986749	            if shots is not None:
+986750	                shots[kind] = a1
+986751	            k = {'cssW': css_w, 'ringIn': RING_IN, 'ringOut': RING_OUT, 'core': CORE, 'pct': PCT, 'minCore': MIN_CORE}
+986752	            for row in _analyser(pg).evaluate(ANALYSE_JS, [[_b64(a1), _b64(r), _b64(g), _b64(a2)], items, k]):
+986753	                row['backdrop'] = kind
+986754	                res.append(row)
+986757	            pg.evaluate(RESTORE_JS)
+986759	def failures(rows):
+986760	    """Readable failure lines, one per element (worst backdrop)."""
+986761	    worst = {}
+986763	        if r['status'] != 'fail':
+986764	        if r['id'] not in worst or r['ratio'] < worst[r['id']]['ratio']:
+986765	            worst[r['id']] = r
+986766	    return [f"{r['id']} {r['ratio']}:1 over {r['backdrop']} imagery (needs {r['need']}; text L {r['text']}, backdrop L {r['back']})"
+986767	            for r in sorted(worst.values(), key=lambda r: r['ratio'])]
+986768	def unmeasured(rows):
+986769	    return sorted({r['id'] for r in rows if r['status'] == 'unmeasured'})
+986917	def _open_view(pg):
+986918	    """Open the command layer that holds the View group: a v2 VIEW category button ([data-p-cat]), else PILOT.sheet."""
+986919	    pg.evaluate('''() => { const c = document.querySelector('[data-p-cat="view" i]');
+986920	      if (c) c.click(); else if (window.PILOT && PILOT.sheet && PILOT.sheet.open) PILOT.sheet.open(); }''')
+986921	    pg.locator('.p-dark-btn').wait_for(state='visible', timeout=3000)
+986929	    assert btn.count() == 1
+986930	    if not btn.is_visible():   # DARK lives in the command layer's View group (UI2), not as a HUD pill: open it first
+986931	        _open_view(pg)
+986932	    assert btn.is_visible() and btn.inner_text().strip() == 'DARK'
+986991	"""Declutter acceptance gate for the Pilot / Drone View page (DECLUTTER lane ACCESS, VERNIER-44; for CAPSTAN-41).
+986992	Enforces /tmp/vk/declutter/ACCESS.md: one top bar with menus, one search, at most 3 always-visible controls per
+986993	bottom corner, everything else in menus or one bottom sheet, 44 px taps, no overlaps or occlusion at 390x844,
+986994	375x667 and 430x932, iPhone safe-area insets (emulated through CDP Emulation.setSafeAreaInsetsOverride),
+986995	16 px inputs, focus order, aria for menus/sheet/card, reduced motion, contrast in satellite, dark and map views,
+986996	and every feature still reachable.
+986997	Layout contract the page must expose (ACCESS.md section 2):
+986998	  [data-p-zone="bar"]     the one top bar (nav, aria-label); menu triggers inside carry aria-haspopup,
+986999	                          aria-expanded and aria-controls -> their menu panel
+987000	  [data-p-zone="search"]  the one search field (+ optional GO)
+987001	  [data-p-zone="bl"]      bottom-left corner group  (<= 3 controls)
+987002	  [data-p-zone="br"]      bottom-right corner group (<= 3 controls); holds [data-p-sheet-toggle] (aria-controls="p-sheet")
+987003	  #joy                    flight stick, exempt from the count, must still not overlap anything
+987004	  #p-sheet                the one bottom sheet; panel triggers are #p-tab-<name> or [data-p-panel="<name>"]
+987005	Builds pilot/ exactly as inject.py publishes it into a temp site, serves it locally, runs with ?offline=1 and aborts
+987006	every non-local request. Skips without Playwright/Chromium. Screenshots: $PILOT_SHOTS (default /tmp/vk/declutter/shots/access).
+987007	Run: python3 -m pytest -q tools/explore/theme/test_pilot_declutter.py
+987008	import functools, http.server, importlib.util, os, re, shutil, socketserver, tempfile, threading
+987009	THEME = HERE if (HERE / 'inject.py').exists() else Path(os.environ.get('PILOT_THEME', '/home/claude/cosmic/tools/explore/theme'))
+987010	SHOTS = Path(os.environ.get('PILOT_SHOTS', '/tmp/vk/declutter/shots/access'))
+987012	# (w, h, safe-area top, safe-area bottom): iPhone 12-15 / SE 2-3 / Plus-Pro Max class, portrait
+987013	PHONES = [(390, 844, 47, 34), (375, 667, 20, 0), (430, 932, 59, 34)]
+987014	PHONE_IDS = [f'{w}x{h}' for w, h, _, _ in PHONES]
+987015	BUDGET = {'bar': 7, 'search': 2, 'bl': 3, 'br': 5}   # UI v2: br is the one row of <= 5 category buttons
+987016	BUDGET_TOTAL = 15          # every visible control at rest, joystick excluded
+987017	EXTRA_BOXES = 2            # fixed text boxes outside the zones at rest (e.g. one status line + the credit line)
+987018	TAP = 43.5                 # 44 CSS px, half a pixel for sub-pixel layout
+987019	INPUT_PX = 16
+987020	PANELS = {'goto': 'goto', 'grid': 'grid', 'lightning': 'lightning', 'credits': 'modes', 'nav': 'nav', 'repd': 'repd',
+987021	          'subfind': 'subfind', 'ticker': 'ticker', 'ukpn': 'ukpn', 'vicinity': 'vicinity'}   # panel -> module
+987022	# features that must stay reachable (visible at rest, or after opening one bar menu, or the sheet): label -> selector
+987023	FEATURES = {   # SPEC.md section 11 edits (owner addenda 2, 3, 5); stick ids from pilot-stick.js (SPEC section 13)
+987024	    'back to Explore Code': '#b-back',
+987025	    'MAP view': '[data-p-mode="map"]', 'SAT view': '[data-p-mode="sat"]', 'STREET view': '[data-p-mode="street"]',
+987026	    'relief shading': '[data-p-relief]', 'credits': '[data-p-credits], #p-tab-credits, [data-p-panel="credits"]',
+987027	    'DARK GRID': '.p-dark-btn', 'FAST': '#p-fast, #p-stick-fast',
+987028	    'overview map': '.p-goto-mapbtn', 'find substations': '#p-tab-subfind, [data-p-panel="subfind"]',
+987029	    'UKPN secondaries': '[data-p-panel="subfind"], #p-tab-subfind',
+987030	    'places in the code': '[data-p-places]',
+987031	    'flight stick': '#joy, #p-stick-pad', 'climb rail': '#joy-rail, #p-stick-rail',
+987032	NESTED_PANELS = {'ukpn'}   # one level down inside Find substations by owner decision (addendum 2)
+987033	INSIDE = {'overview map': 'goto'}   # feature -> panel that holds it ("Pick on map" in Go to; no HUD "Map" pill, UI2 KEYMAP)
+987035	# ---------------------------------------------------------------- page-side helpers (window.__acc)
+987036	JS_LIB = r'''
+987037	window.__acc = (() => {
+987038	  const CTRL = 'a[href], button, input:not([type=hidden]), select, textarea, summary, [role=button], [role=menuitem], ' +
+987039	    '[role=menuitemcheckbox], [role=menuitemradio], [role=tab], [role=switch], [role=checkbox], [role=radio], [role=slider], ' +
+987040	    '[role=application], [tabindex]:not([tabindex="-1"])';
+987041	  const box = e => e.getBoundingClientRect();
+987042	    if (!e || !e.isConnected || e.closest('[aria-hidden="true"], [inert]')) return false;
+987043	    let op = 1;
+987044	    for (let n = e; n && n.nodeType === 1; n = n.parentElement) {
+987045	      if (s.display === 'none' || (n === e && s.visibility === 'hidden')) return false;
+987046	      op *= +s.opacity;
+987047	    if (getComputedStyle(e).visibility === 'hidden' || op < 0.05) return false;
+987048	    const r = box(e); return r.width > 0 && r.height > 0 && r.bottom > 0 && r.right > 0 && r.top < innerHeight && r.left < innerWidth;
+987049	  const inline = e => e.tagName === 'A' && !e.classList.contains('pbtn') && e.parentElement &&
+987050	    e.parentElement.textContent.trim().length > e.textContent.trim().length + 10;
+987051	  const ctrls = (root) => [...(root || document).querySelectorAll(CTRL)].filter(e => e.id !== 'pv' && vis(e) && !e.disabled &&
+987052	    !(e.tagName === 'INPUT' && /^(checkbox|radio)$/.test(e.type) && e.closest('label')));   // a wrapped box is tapped via its label
+987053	  const name = e => {
+987054	    const by = e.getAttribute('aria-labelledby');
+987055	    if (by) return by.split(/\s+/).map(i => (document.getElementById(i) || {}).textContent || '').join(' ').trim();
+987056	    if (e.getAttribute('aria-label')) return e.getAttribute('aria-label').trim();
+987057	    if (e.labels && e.labels.length) return [...e.labels].map(l => l.textContent).join(' ').trim();
+987058	    if (/^(INPUT|SELECT|TEXTAREA)$/.test(e.tagName)) return (e.getAttribute('title') || '').trim();   // placeholder is not a label
+987059	    return (e.textContent || '').replace(/\s+/g, ' ').trim() || (e.getAttribute('title') || '').trim();
+987060	  const id = e => (e.id ? '#' + e.id : e.tagName.toLowerCase() + (e.className && typeof e.className === 'string' ? '.' + e.className.trim().split(/\s+/).join('.') : '')) +
+987061	    '[' + name(e).slice(0, 24) + ']';
+987062	  const hit = (a, b, t = 1) => Math.min(a.right, b.right) - Math.max(a.left, b.left) > t && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > t;
+987063	  const zone = e => { const z = e.closest('[data-p-zone]'); return z ? z.getAttribute('data-p-zone') : null; };
+987064	  const related = (a, b) => a.contains(b) || b.contains(a);
+987065	  const clipRect = e => {     // the part of e not clipped by scrolling/overflow ancestors or the viewport
+987066	    let r = box(e), L = r.left, T = r.top, R = r.right, B = r.bottom;
+987067	      if (s.overflowX !== 'visible' || s.overflowY !== 'visible') { const q = box(n); L = Math.max(L, q.left); T = Math.max(T, q.top); R = Math.min(R, q.right); B = Math.min(B, q.bottom); }
+987068	    return { left: Math.max(L, 0), top: Math.max(T, 0), right: Math.min(R, innerWidth), bottom: Math.min(B, innerHeight) };
+987069	  const occluded = e => {
+987070	    const c = clipRect(e); if (c.right - c.left < 2 || c.bottom - c.top < 2) return 'clipped';
+987071	    // UI v2: round see-through controls (stick disc, forward/back) have no paint in their box corners; probe inside the circle
+987072	    const rr = parseFloat(getComputedStyle(e).borderTopLeftRadius) || 0, w = c.right - c.left, hh = c.bottom - c.top;
+987073	    const k = rr >= Math.min(w, hh) / 4 ? 0.3 : 0, ix = Math.max(3, w * k), iy = Math.max(3, hh * k);
+987074	    const pts = [[(c.left + c.right) / 2, (c.top + c.bottom) / 2], [c.left + ix, c.top + iy], [c.right - ix, c.bottom - iy]];
+987075	    for (const [x, y] of pts) {
+987076	      const h = document.elementFromPoint(x, y);
+987077	      // an ancestor never paints over its own child: a round control's box corners hit its wrapper (UI v2 stick ring)
+987078	      if (!h || !(h === e || e.contains(h) || h.contains(e))) return h ? id(h) : 'nothing';
+987079	  // fixed/sticky boxes on top of the canvas that are not nested in another such box
+987080	  const fixedBoxes = () => [...document.body.querySelectorAll('*')].filter(e => {
+987081	    if (e.id === 'pv' || !vis(e)) return false;
+987082	    const p = getComputedStyle(e).position; if (p !== 'fixed') return false;
+987083	    for (let n = e.parentElement; n && n !== document.body; n = n.parentElement) if (getComputedStyle(n).position === 'fixed') return false;
+987084	  // ---- colour
+987085	  const rgba = c => {
+987086	    let m = /rgba?\(([^)]+)\)/.exec(c);
+987087	    if (m) { const p = m[1].split(/[\s,\/]+/).filter(Boolean).map(parseFloat); return [p[0], p[1], p[2], p.length > 3 ? p[3] : 1]; }
+987088	    m = /color\(srgb ([^)]+)\)/.exec(c);
+987089	    if (m) { const p = m[1].split(/[\s\/]+/).filter(Boolean).map(parseFloat); return [p[0] * 255, p[1] * 255, p[2] * 255, p.length > 3 ? p[3] : 1]; }
+987090	  const over = (top, bot) => { const a = top[3]; return [top[0] * a + bot[0] * (1 - a), top[1] * a + bot[1] * (1 - a), top[2] * a + bot[2] * (1 - a), 1]; };
+987091	  const lum = c => { const f = v => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }; return 0.2126 * f(c[0]) + 0.7152 * f(c[1]) + 0.0722 * f(c[2]); };
+987092	  const ratio = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+987093	  const bgOver = (e, backdrop) => {
+987094	    const chain = []; for (let n = e; n && n !== document.body && n !== document.documentElement; n = n.parentElement) chain.push(n);   // html/body paint under the canvas: ignore
+987095	    let c = backdrop.concat(1);
+987096	    for (const n of chain.reverse()) { const b = rgba(getComputedStyle(n).backgroundColor); if (b && b[3] > 0) c = over(b, c); }
+987098	  const opacity = e => { let o = 1; for (let n = e; n && n.nodeType === 1; n = n.parentElement) o *= +getComputedStyle(n).opacity; return o; };
+987099	  const contrast = (backdrops) => {
+987101	    for (const e of document.body.querySelectorAll('*')) {
+987102	      if (e.id === 'pv' || e.closest('[data-p-decor], noscript, script, style') || !vis(e)) continue;
+987103	      if (e.disabled || e.getAttribute('aria-disabled') === 'true') continue;
+987104	      const own = [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim());
+987105	      if (!own && !(e.tagName === 'INPUT' && e.value)) continue;
+987106	      const s = getComputedStyle(e), fs = parseFloat(s.fontSize), fw = parseInt(s.fontWeight, 10) || 400;
+987107	      const need = (fs >= 24 || (fs >= 18.66 && fw >= 700)) ? 3 : 4.5;
+987108	      const fg0 = rgba(s.color); if (!fg0) continue;
+987109	      for (const bd of backdrops) {
+987110	        const bg = bgOver(e, bd), fg = over([fg0[0], fg0[1], fg0[2], fg0[3] * opacity(e)], bg), r = ratio(fg, bg);
+987111	        if (r < need) { bad.push(id(e) + ' ' + r.toFixed(2) + ':1 over ' + (bd[0] > 128 ? 'bright' : 'dark') + ' imagery (needs ' + need + ')'); break; }
+987112	    return bad;
+987113	  const ring = e => {    // focus indicator must reach 3:1 against both bright and dark imagery (two-tone ring)
+987114	    const s = getComputedStyle(e), cols = [];
+987115	    if (s.outlineStyle !== 'none' && parseFloat(s.outlineWidth) >= 2) cols.push(rgba(s.outlineColor));
+987116	    (s.boxShadow.match(/rgba?\([^)]+\)|color\(srgb[^)]+\)/g) || []).forEach(c => cols.push(rgba(c)));
+987117	    const ok = bd => cols.some(c => c && c[3] > 0.5 && ratio(c, bd) >= 3);
+987118	    return { white: ok([255, 255, 255]), black: ok([0, 0, 0]), n: cols.length };
+987119	  return { CTRL, vis, inline, ctrls, name, id, hit, zone, related, occluded, fixedBoxes, contrast, ring, box, clipRect };
+987121	    tmp = Path(tempfile.mkdtemp(prefix='pilot-declutter-'))
+987125	def _open(browser, url, w, h, top=0, bottom=0, reduced=False, hash_=''):
+987126	    ctx = browser.new_context(viewport={'width': w, 'height': h}, has_touch=w < 900, is_mobile=w < 900, device_scale_factor=2 if w < 900 else 1,
+987127	    insets = False
+987128	    if top or bottom:
+987130	            ctx.new_cdp_session(pg).send('Emulation.setSafeAreaInsetsOverride', {'insets': {'top': top, 'bottom': bottom, 'left': 0, 'right': 0}})
+987131	            insets = True
+987133	            insets = False
+987134	    pg.goto(url + '?offline=1' + f'#at={ORIGIN[0]},{ORIGIN[1]},600' + hash_, wait_until='load')
+987135	    pg.wait_for_function('window.PILOT && PILOT.modules && PILOT.modules().length > 0', timeout=10000)
+987136	    pg.evaluate(JS_LIB)
+987137	    return ctx, pg, errs, insets
+987138	def _shot(pg, name):
+987139	    pg.screenshot(path=str(SHOTS / f'declutter-{name}.png'))
+987140	def _triggers(pg):
+987141	    """Bar menu triggers as [{i, name, controls}] (index into the live NodeList)."""
+987142	    return pg.evaluate('''[...document.querySelectorAll('[data-p-zone="bar"] [aria-haspopup]')].filter(__acc.vis)
+987143	        .map((e, i) => ({i, name: __acc.name(e), controls: e.getAttribute('aria-controls'), expanded: e.getAttribute('aria-expanded'), popup: e.getAttribute('aria-haspopup')}))''')
+987144	def _trigger(pg, i):
+987145	    return pg.locator('[data-p-zone="bar"] [aria-haspopup]').filter(visible=True).nth(i)
+987146	def _rest_layout_problems(pg, w, h, top, bottom):
+987147	    return pg.evaluate('''([top, bottom, TAP]) => {
+987148	      const A = __acc, out = {small: [], overlap: [], occluded: [], unsafe: [], boxOverlap: []};
+987149	      const cs = A.ctrls();
+987150	      for (const e of cs) {
+987151	        const r = A.box(e);
+987152	        if (!A.inline(e) && Math.min(r.width, r.height) < TAP) out.small.push(A.id(e) + ' ' + Math.round(r.width) + 'x' + Math.round(r.height));
+987153	        const o = A.occluded(e); if (o) out.occluded.push(A.id(e) + ' under ' + o);
+987154	        if (r.top < top - 0.5 || r.bottom > innerHeight - bottom + 0.5 || r.left < -0.5 || r.right > innerWidth + 0.5)
+987155	          out.unsafe.push(A.id(e) + ' y ' + Math.round(r.top) + '-' + Math.round(r.bottom) + ' (safe ' + top + '-' + (innerHeight - bottom) + ')');
+987156	      for (let i = 0; i < cs.length; i++) for (let j = i + 1; j < cs.length; j++)
+987157	        if (!A.related(cs[i], cs[j]) && A.hit(A.clipRect(cs[i]), A.clipRect(cs[j]))) out.overlap.push(A.id(cs[i]) + ' x ' + A.id(cs[j]));
+987158	      const fb = A.fixedBoxes().filter(e => !e.classList.contains('reticle') && !e.matches('[role=status], [role=alert], [aria-live], .pl-toast'));   // transient toasts: occlusion check only
+987159	      for (let i = 0; i < fb.length; i++) for (let j = i + 1; j < fb.length; j++)
+987160	        if (A.hit(A.box(fb[i]), A.box(fb[j]), 2)) out.boxOverlap.push(A.id(fb[i]) + ' x ' + A.id(fb[j]));
+987161	    }''', [top, bottom, TAP])
+987162	# ---------------------------------------------------------------- static rules
+987163	def test_viewport_meta_allows_zoom_and_covers_notch():
+987164	    html = (THEME / 'pilot.html').read_text()
+987165	    m = re.search(r'<meta\s+name="viewport"\s+content="([^"]+)"', html)
+987166	    assert m, 'viewport meta missing'
+987167	    v = m.group(1).replace(' ', '')
+987168	    assert 'viewport-fit=cover' in v, 'viewport-fit=cover is needed for env(safe-area-inset-*)'
+987169	    assert 'user-scalable=no' not in v and 'user-scalable=0' not in v, 'pinch zoom must stay available (WCAG 1.4.4)'
+987170	    ms = re.search(r'maximum-scale=([\d.]+)', v)
+987171	    assert not ms or float(ms.group(1)) >= 5, 'maximum-scale below 5 blocks zoom'
+987172	def test_css_uses_safe_area_for_edges_and_no_tiny_input_text():
+987173	    css = '\n'.join(p.read_text() for p in sorted(THEME.glob('pilot*.css')))
+987174	    for side in ('top', 'bottom'):
+987175	        assert f'safe-area-inset-{side}' in css, f'no env(safe-area-inset-{side}) in pilot*.css'
+987176	    # inputs/selects declared with a font-size under 16 px get iOS focus zoom
+987178	    for sel, body in re.findall(r'([^{}]+)\{([^{}]*)\}', css):
+987179	        if re.search(r'(^|[\s,>+~])(input|select|textarea)\b|-q\b|-input\b', sel) and not re.search(r'range|checkbox|radio|::placeholder', sel):
+987180	            fs = re.search(r'font(?:-size)?\s*:[^;]*?(\d+(?:\.\d+)?)px', body)
+987181	            if fs and float(fs.group(1)) < INPUT_PX:
+987182	                bad.append(sel.strip()[:80] + ' ' + fs.group(1) + 'px')
+987183	    assert not bad, f'inputs under {INPUT_PX} px: {bad}'
+987184	# ---------------------------------------------------------------- at rest, three phones
+987185	@pytest.mark.parametrize('w,h,top,bottom', PHONES, ids=PHONE_IDS)
+987186	def test_zones_budget_one_search_no_duplicates(served, browser, w, h, top, bottom):
+987187	    ctx, pg, errs, _ = _open(browser, served, w, h, top, bottom)
+987188	    _shot(pg, f'rest-{w}x{h}')
+987189	    r = pg.evaluate('''(BUDGET) => {
+987190	      const A = __acc, cs = A.ctrls(), z = {}, stray = [], names = {};
+987191	      for (const k of ['bar', 'search', 'bl', 'br']) z[k] = document.querySelectorAll('[data-p-zone="' + k + '"]').length;
+987192	      const count = {bar: 0, search: 0, bl: 0, br: 0};
+987193	        if (e.id === 'joy') continue;
+987194	        if (e.closest('#p-ticker-edge')) continue;   // UI v2: the edge ticker's headline links (owner rule: one thin strip, no buttons)
+987195	        const k = A.zone(e);
+987196	        if (k in count) count[k]++; else stray.push(A.id(e));
+987197	        const n = A.name(e).toLowerCase(); if (n) (names[n] = names[n] || []).push(A.id(e));
+987198	      const dup = Object.entries(names).filter(([, v]) => v.length > 1).map(([k, v]) => k + ': ' + v.join(' | '));
+987199	      const unnamed = cs.filter(e => !A.name(e)).map(A.id);
+987200	      const searches = [...document.querySelectorAll('input[type=search], [role=search] input, input[role=searchbox]')].filter(A.vis);
+987201	      const scrollRows = [...document.querySelectorAll('[data-p-zone], [data-p-zone] *')].filter(e => A.vis(e) && e.scrollWidth > e.clientWidth + 1 &&
+987202	        getComputedStyle(e).overflowX !== 'visible').map(A.id);
+987203	      const extra = A.fixedBoxes().filter(e => !(e.id === 'pv' || e.id === 'joy' || e.id === 'p-ticker-edge' || !!e.closest('#p-ticker-edge') || e.classList.contains('reticle') || e.closest('[data-p-zone]') || e.querySelector('[data-p-zone]'))).map(A.id);
+987204	      return {z, count, total: Object.values(count).reduce((a, b) => a + b, 0) + stray.length, stray, dup, unnamed,
+987205	              searches: searches.map(e => [A.zone(e), parseFloat(getComputedStyle(e).fontSize)]), scrollRows, extra,
+987206	              sw: document.documentElement.scrollWidth};
+987207	    }''', BUDGET)
+987208	    missing = [k for k, n in r['z'].items() if n != 1]
+987209	    assert not missing, f'each zone must exist exactly once: {r["z"]}'
+987210	    assert not r['stray'], f'controls visible at rest outside the bar, search and corner zones: {r["stray"]}'
+987211	    over = {k: n for k, n in r['count'].items() if n > BUDGET[k]}
+987212	    assert not over, f'zone budget exceeded {over} (limits {BUDGET})'
+987213	    assert r['total'] <= BUDGET_TOTAL, f'{r["total"]} controls visible at rest (max {BUDGET_TOTAL})'
+987214	    assert not r['dup'], f'duplicate controls visible at rest: {r["dup"]}'
+987215	    assert not r['unnamed'], f'controls without an accessible name: {r["unnamed"]}'
+987216	    # UI v2 brief: "one search affordance (can live in a category)": at most one at rest, and it is the search zone's
+987217	    assert len(r['searches']) <= 1 and all(z == 'search' and px >= INPUT_PX for z, px in r['searches']), f'one search field, in the search zone: {r["searches"]}'
+987218	    if not r['searches']:
+987219	        pg.locator('[data-p-sheet-toggle]').filter(visible=True).first.click(); pg.wait_for_timeout(250)
+987220	        s2 = pg.evaluate('''[...document.querySelectorAll('input[type=search], [role=search] input, input[role=searchbox]')].filter(__acc.vis)
+987221	            .map(e => [__acc.zone(e), parseFloat(getComputedStyle(e).fontSize)])''')
+987222	        assert len(s2) == 1 and s2[0][0] == 'search' and s2[0][1] >= INPUT_PX, f'the first category holds the one search field: {s2}'
+987223	        pg.keyboard.press('Escape'); pg.wait_for_timeout(150)
+987224	    assert not r['scrollRows'], f'rows that scroll or overflow sideways at rest: {r["scrollRows"]}'
+987225	    assert len(r['extra']) <= EXTRA_BOXES, f'{len(r["extra"])} info boxes on the map at rest (max {EXTRA_BOXES}): {r["extra"]}'
+987226	    assert r['sw'] <= w, f'sideways page scroll {r["sw"]} > {w}'
+987227	    assert not pg.evaluate("__acc.vis(document.getElementById('card'))"), 'the place card must appear only on tap (closed at rest)'
+987228	def test_taps_overlaps_occlusion_and_safe_area(served, browser, w, h, top, bottom):
+987229	    ctx, pg, errs, insets = _open(browser, served, w, h, top, bottom)
+987230	    if not insets and (top or bottom):
+987231	        top = bottom = 0   # this Chromium cannot emulate insets; still check the rest
+987232	    p = _rest_layout_problems(pg, w, h, top, bottom)
+987233	    assert not p['small'], f'tap targets under 44 px at {w}x{h}: {p["small"]}'
+987234	    assert not p['overlap'], f'overlapping controls at {w}x{h}: {p["overlap"]}'
+987235	    assert not p['boxOverlap'], f'overlapping fixed boxes at {w}x{h}: {p["boxOverlap"]}'
+987236	    assert not p['occluded'], f'controls covered by something else at {w}x{h}: {p["occluded"]}'
+987237	    assert not p['unsafe'], f'controls under the notch/home bar (insets {top}/{bottom}) at {w}x{h}: {p["unsafe"]}'
+987238	    joy = pg.evaluate("(() => { const j = document.getElementById('joy') || document.getElementById('p-stick-pad'); return j && __acc.vis(j) ? [__acc.box(j).width, __acc.box(j).height] : null; })()")
+987239	    if joy:
+987240	        assert min(joy) >= 96, f'flight stick {joy} smaller than 96 px'
+987241	def test_desktop_no_overlaps(served, browser):
+987243	    p = _rest_layout_problems(pg, 1366, 768, 0, 0)
+987244	    assert not p['overlap'] and not p['occluded'] and not p['boxOverlap'], p
+987245	# ---------------------------------------------------------------- menus, sheet, card
+987246	@pytest.mark.parametrize('w,h,top,bottom', [PHONES[0], PHONES[1]], ids=PHONE_IDS[:2])
+987247	def test_menus_aria_keyboard_and_fit(served, browser, w, h, top, bottom):
+987248	    if not insets:
+987249	        top = bottom = 0
+987250	    trig = _triggers(pg)
+987251	    assert trig, 'the top bar has no menus ([data-p-zone="bar"] [aria-haspopup])'
+987252	    for t in trig:
+987253	        assert t['name'], f'menu trigger {t["i"]} has no accessible name'
+987254	        assert t['popup'] in ('true', 'menu', 'dialog', 'listbox'), f'{t["name"]}: aria-haspopup={t["popup"]}'
+987255	        assert t['expanded'] == 'false', f'{t["name"]}: aria-expanded must be "false" at rest'
+987256	        assert t['controls'] and pg.evaluate('id => !!document.getElementById(id)', t['controls']), f'{t["name"]}: aria-controls must name its panel'
+987257	        assert not pg.evaluate('id => __acc.vis(document.getElementById(id))', t['controls']), f'{t["name"]}: panel visible at rest'
+987258	        b = _trigger(pg, t['i'])
+987259	        b.focus(); pg.keyboard.press('Enter'); pg.wait_for_timeout(250)
+987260	        assert b.get_attribute('aria-expanded') == 'true', f'{t["name"]}: Enter did not open'
+987261	        r = pg.evaluate('''([pid, top, bottom, TAP]) => { const A = __acc, p = document.getElementById(pid), r = A.box(p);
+987262	            const items = A.ctrls(p);
+987263	            return { vis: A.vis(p), label: !!(p.getAttribute('aria-labelledby') || p.getAttribute('aria-label')),
+987264	                     fits: r.left >= -0.5 && r.right <= innerWidth + 0.5 && r.top >= top - 0.5 && r.bottom <= innerHeight - bottom + 0.5,
+987265	                     n: items.length,
+987266	                     small: items.filter(e => !A.inline(e) && Math.min(A.box(e).width, A.box(e).height) < TAP).map(A.id),
+987267	                     hidden: items.map(e => [e, A.occluded(e)]).filter(x => x[1]).map(x => A.id(x[0]) + ' under ' + x[1]),
+987268	                     open: [...document.querySelectorAll('[data-p-zone="bar"] [aria-haspopup][aria-expanded="true"]')].length }; }''',
+987269	                    [t['controls'], top, bottom, TAP])
+987270	        assert r['vis'] and r['label'], f'{t["name"]}: panel must show and be labelled ({r})'
+987271	        assert r['fits'], f'{t["name"]}: menu panel runs off screen or under the notch/home bar'
+987272	        assert r['n'] > 0 or t['popup'] == 'dialog', f'{t["name"]}: empty menu'   # UI v2: the HUD details popup is read-only
+987273	        assert not r['small'], f'{t["name"]}: menu items under 44 px: {r["small"]}'
+987274	        assert not r['hidden'], f'{t["name"]}: menu items covered: {r["hidden"]}'
+987275	        assert r['open'] == 1, f'{t["name"]}: {r["open"]} menus open at once'
+987276	        _shot(pg, f'menu-{re.sub(r"[^a-z0-9]+", "-", t["name"].lower())[:20]}-{w}x{h}')
+987277	        pg.keyboard.press('Escape'); pg.wait_for_timeout(200)
+987278	        assert b.get_attribute('aria-expanded') == 'false', f'{t["name"]}: Escape did not close'
+987279	        assert pg.evaluate('id => !__acc.vis(document.getElementById(id))', t['controls'])
+987280	        assert pg.evaluate("document.activeElement && document.activeElement.matches('[data-p-zone=\"bar\"] [aria-haspopup]')"), \
+987281	            f'{t["name"]}: focus must return to the trigger after Escape'
+987282	        # tap outside closes too
+987283	        b.click(); pg.wait_for_timeout(200)
+987284	        pg.mouse.click(w / 2, h / 2); pg.wait_for_timeout(250)
+987285	        assert b.get_attribute('aria-expanded') == 'false', f'{t["name"]}: a tap on the map must close the menu'
+987286	def test_sheet_dialog_focus_and_fit(served, browser, w, h, top, bottom):
+987287	    tog = pg.locator('[data-p-zone="br"] [data-p-sheet-toggle]').filter(visible=True)
+987288	    assert 1 <= tog.count() <= 5, 'one row of <= 5 sheet toggles ([data-p-sheet-toggle]) in the bottom zone'
+987289	    tog = tog.first
+987290	    assert tog.get_attribute('aria-controls') == 'p-sheet' and tog.get_attribute('aria-expanded') == 'false'
+987291	    tog.focus(); pg.keyboard.press('Enter'); pg.wait_for_timeout(300)
+987292	    assert tog.get_attribute('aria-expanded') == 'true'
+987293	    r = pg.evaluate('''([top, bottom, TAP]) => { const A = __acc, s = document.getElementById('p-sheet'), r = A.box(s);
+987294	        const bar = document.querySelector('[data-p-zone="bar"]'), bb = bar ? A.box(bar) : {bottom: 0};
+987295	        const x = [...s.querySelectorAll('button, [role=button]')].filter(e => A.vis(e) && /close/i.test(A.name(e)));
+987296	        const others = A.ctrls().filter(e => !s.contains(e));
+987297	        return { vis: A.vis(s), role: s.getAttribute('role'), named: !!A.name(s) || !!s.getAttribute('aria-labelledby'),
+987298	                 focusIn: s.contains(document.activeElement), close: x.map(e => [A.box(e).width, A.box(e).height]),
+987299	                 barClear: r.top >= bb.bottom - 0.5, bottomSafe: r.bottom <= innerHeight - bottom + 0.5,
+987300	                 small: A.ctrls(s).filter(e => !A.inline(e) && Math.min(A.box(e).width, A.box(e).height) < TAP).map(A.id),
+987301	                 covered: others.map(e => [e, A.occluded(e)]).filter(q => q[1]).map(q => A.id(q[0]) + ' under ' + q[1]) }; }''',
+987302	                [top, bottom, TAP])
+987303	    _shot(pg, f'sheet-{w}x{h}')
+987304	    assert r['vis'], 'sheet did not open'
+987305	    assert r['role'] in ('dialog', 'region') and r['named'], f'sheet needs role dialog/region and a name: {r}'
+987306	    assert r['focusIn'], 'focus must move into the sheet when it opens'
+987307	    assert r['close'] and min(r['close'][0]) >= TAP, f'sheet needs a 44 px close button named "Close ...": {r["close"]}'
+987308	    assert r['barClear'], 'sheet must leave the top bar visible'
+987309	    assert r['bottomSafe'], 'sheet content runs under the home bar'
+987310	    assert not r['small'], f'sheet controls under 44 px: {r["small"]}'
+987311	    assert not r['covered'], f'controls left half-covered by the sheet (hide them or keep them clear): {r["covered"]}'
+987312	    pg.keyboard.press('Escape'); pg.wait_for_timeout(250)
+987313	    assert not pg.evaluate("__acc.vis(document.getElementById('p-sheet'))"), 'Escape must close the sheet'
+987314	    assert tog.get_attribute('aria-expanded') == 'false'
+987315	    assert pg.evaluate("document.activeElement && document.activeElement.hasAttribute('data-p-sheet-toggle')"), 'focus must return to the sheet toggle'
+987316	def test_info_card_opens_on_tap_and_closes(served, browser):
+987317	    w, h, top, bottom = PHONES[0]
+987318	    pg.evaluate("PILOT.card({cap: 'TEST', title: 'Declutter test card', html: '<p>Body text for the card.</p>'})")
+987320	    r = pg.evaluate('''([top, bottom, TAP]) => { const A = __acc, c = document.getElementById('card'), r = A.box(c);
+987321	        const x = [...c.querySelectorAll('button, [role=button]')].filter(e => A.vis(e) && /close/i.test(A.name(e)));
+987322	        const zs = [...document.querySelectorAll('[data-p-zone="bar"], [data-p-zone="search"]')];
+987323	        return { vis: A.vis(c), named: !!(c.getAttribute('aria-label') || c.getAttribute('aria-labelledby')),
+987324	                 close: x.map(e => [A.box(e).width, A.box(e).height]), safe: r.bottom <= innerHeight - bottom + 0.5,
+987325	                 overBar: zs.filter(z => A.hit(A.box(z), r)).map(A.id),
+987326	                 covered: A.ctrls().filter(e => !c.contains(e)).map(e => [e, A.occluded(e)]).filter(q => q[1]).map(q => A.id(q[0]) + ' under ' + q[1]) }; }''',
+987327	    _shot(pg, f'card-{w}x{h}')
+987328	    assert r['vis'] and r['named'], f'card must show and be labelled: {r}'
+987329	    assert r['close'] and min(r['close'][0]) >= TAP, f'card needs a 44 px close button named "Close ...": {r["close"]}'
+987330	    assert r['safe'] and not r['overBar'], f'card must stay clear of the bar, search and home bar: {r}'
+987331	    assert not r['covered'], f'controls half-covered by the card: {r["covered"]}'
+987332	    pg.locator('#card').get_by_role('button', name=re.compile('close', re.I)).first.click(); pg.wait_for_timeout(250)
+987333	    assert not pg.evaluate("__acc.vis(document.getElementById('card'))"), 'close must hide the card'
+987334	# ---------------------------------------------------------------- keyboard focus order
+987335	def test_focus_order_and_visible_ring(served, browser):
+987337	    assert pg.evaluate("[...document.querySelectorAll('[tabindex]')].filter(e => +e.getAttribute('tabindex') > 0).length") == 0, 'no positive tabindex'
+987338	    seen, rows = [], []
+987340	        pg.keyboard.press('Tab')
+987341	        f = pg.evaluate('''(() => { const A = __acc, e = document.activeElement; if (!e || e === document.body) return null;
+987342	            const r = A.box(e); return { id: A.id(e), vis: A.vis(e), zone: A.zone(e), x: r.left, y: r.top, ring: A.ring(e),
+987343	              inClosed: !!e.closest('[hidden]') || !!(e.closest('#p-sheet') && !A.vis(document.getElementById('p-sheet'))) }; })()''')
+987344	        if f is None or (seen and f['id'] == seen[0]):
+987346	        seen.append(f['id']); rows.append(f)
+987347	    assert rows, 'Tab reaches nothing'
+987348	    lost = [r['id'] for r in rows if not r['vis'] or r['inClosed']]
+987349	    assert not lost, f'focus lands on hidden controls: {lost}'
+987350	    order = [r['zone'] for r in rows if r['zone']]
+987351	    rank = {'bar': 0, 'search': 1, 'bl': 2, 'br': 3}
+987352	    ranks = [rank[z] for z in order]
+987353	    assert ranks == sorted(ranks), f'focus order must run bar -> search -> bottom-left -> bottom-right: {order}'
+987354	    bar = [r for r in rows if r['zone'] == 'bar']
+987355	    assert all(bar[i]['x'] <= bar[i + 1]['x'] + 1 for i in range(len(bar) - 1)), f'bar focus must run left to right: {[b["id"] for b in bar]}'
+987356	    weak = [r['id'] for r in rows if not (r['ring']['white'] and r['ring']['black'])]
+987357	    assert not weak, f'focus ring must reach 3:1 on bright and dark imagery (two-tone outline + shadow): {weak}'
+987358	# ---------------------------------------------------------------- reduced motion
+987359	def test_reduced_motion_no_running_animation(served, browser):
+987361	    if trig:
+987362	        _trigger(pg, trig[0]['i']).click(); pg.wait_for_timeout(150)
+987363	    tog = pg.locator('[data-p-sheet-toggle]').filter(visible=True)
+987364	    if tog.count():
+987365	        pg.keyboard.press('Escape'); tog.first.click(); pg.wait_for_timeout(150)
+987366	    r = pg.evaluate('''document.getAnimations().filter(a => a.playState === 'running').map(a => {
+987367	        const t = a.effect && a.effect.getComputedTiming ? a.effect.getComputedTiming() : {}; const tg = a.effect && a.effect.target;
+987368	        return { d: t.duration || 0, it: t.iterations, who: tg ? __acc.id(tg) : '?' }; }).filter(a => a.d > 0)''')
+987369	    assert not r, f'animations still running under prefers-reduced-motion: {r[:6]}'
+987370	    sb = pg.evaluate("[document.documentElement, document.body, ...document.querySelectorAll('[data-p-zone], #p-sheet')].filter(e => getComputedStyle(e).scrollBehavior === 'smooth').map(__acc.id)")
+987371	    assert not sb, f'smooth scrolling under reduced motion: {sb}'
+987372	# ---------------------------------------------------------------- 16 px inputs everywhere (iOS focus zoom)
+987373	def test_every_input_16px_after_opening_everything(served, browser):
+987374	    names = pg.evaluate(f"{list(PANELS)!r}.filter(n => document.getElementById('p-tab-' + n) || document.querySelector('[data-p-panel=\"' + n + '\"]'))")
+987376	        pg.evaluate('n => PILOT.openPanel(n)', n); pg.wait_for_timeout(200)
+987377	    for t in _triggers(pg):
+987378	        _trigger(pg, t['i']).click(); pg.wait_for_timeout(120); pg.keyboard.press('Escape')
+987379	    bad = pg.evaluate('''[...document.querySelectorAll('input:not([type=hidden]):not([type=range]):not([type=checkbox]):not([type=radio]):not([type=button]):not([type=submit]), select, textarea')]
+987380	        .map(e => [__acc.id(e), parseFloat(getComputedStyle(e).fontSize)]).filter(x => x[1] < 16)''')
+987381	    assert not bad, f'inputs under {INPUT_PX} px zoom the page on iPhone focus: {bad}'
+987382	    unlabeled = pg.evaluate('''[...document.querySelectorAll('input:not([type=hidden]), select, textarea')].filter(e => !__acc.name(e)).map(__acc.id)''')
+987383	    assert not unlabeled, f'inputs without a label or aria-label (placeholder is not a label): {unlabeled}'
+987384	# ---------------------------------------------------------------- contrast in each ground view
+987385	VIEWS = {  # name -> (hash, imagery kinds the UI must read against: pilot_legibility.py rendered-pixel backdrops)
+987386	    'sat': ('', ('bright', 'dark')),            # imagery can be cloud-bright or night-dark
+987387	    'dark': ('&dark=2', ('dark',)),
+987388	    'map': ('&mode=map', ('bright',)),
+987389	def _legible(pg, kinds):
+987390	    """UI v2: text legibility measured on rendered pixels (glyph core vs the 0.5-2.5 px ring round it), so glass with a
+987391	    real halo passes and a fake one fails (KERNING-23 pilot_legibility.py). Replaces the background-only composite."""
+987393	    sys.path.insert(0, str(THEME))
+987394	    import pilot_legibility as LG
+987395	    return LG.failures(LG.measure(pg, kinds))
+987396	@pytest.mark.parametrize('view', list(VIEWS))
+987397	def test_contrast_at_rest_and_in_sheet(served, browser, view):
+987398	    hash_, bds = VIEWS[view]
+987399	    ctx, pg, errs, _ = _open(browser, served, 390, 844, hash_=hash_)
+987400	    if view == 'dark':
+987401	        assert pg.evaluate("document.documentElement.classList.contains('p-dark-on')"), '#dark=2 did not switch DARK GRID on'
+987402	    bad = _legible(pg, bds)
+987403	    _shot(pg, f'contrast-{view}')
+987404	    for i in range(tog.count()):
+987405	        tog.nth(i).click(); pg.wait_for_timeout(250)
+987406	        bad += ['(sheet) ' + b for b in _legible(pg, bds)]
+987407	        pg.keyboard.press('Escape'); _trigger(pg, t['i']).click(); pg.wait_for_timeout(150)
+987408	        bad += [f'(menu {t["name"]}) ' + b for b in _legible(pg, bds)]
+987409	    bad = sorted(set(bad))
+987410	    assert not bad, f'{view}: text under WCAG AA contrast ({len(bad)}): {bad[:12]}'
+987411	# ---------------------------------------------------------------- nothing lost
+987412	def test_every_feature_still_reachable(served, browser):
+987413	    pg.evaluate("PILOT.setMode && PILOT.setMode('map')"); pg.wait_for_timeout(150)   # relief shading shows in MAP / STREET only
+987414	    panels = pg.evaluate(f"{list(PANELS)!r}.filter(n => document.getElementById('p-tab-' + n) || document.querySelector('[data-p-panel=\"' + n + '\"]'))")
+987415	    mods = set(pg.evaluate('PILOT.modules().map(m => m.name)'))
+987416	    orphan = [n for n, m in PANELS.items() if m in mods and n not in panels and n != 'nav']
+987417	    feats = dict(FEATURES)
+987418	    feats.update({f'panel {n}': f'#p-tab-{n}, [data-p-panel="{n}"]' for n in panels if n not in NESTED_PANELS})
+987419	    vis = lambda sel: pg.evaluate('s => [...document.querySelectorAll(s)].some(__acc.vis)', sel)  # noqa: E731
+987420	    where = {k: 'rest' for k, s in feats.items() if vis(s)}
+987421	        _trigger(pg, t['i']).click(); pg.wait_for_timeout(200)
+987422	        for k, s in feats.items():
+987423	            if k not in where and vis(s):
+987424	                where[k] = 'menu ' + t['name']
+987425	        pg.keyboard.press('Escape'); pg.wait_for_timeout(100)
+987426	                where[k] = 'sheet'
+987427	    for k, pn in INSIDE.items():   # one level down: open the panel that holds it (its own trigger is checked as 'panel <name>')
+987428	        if k not in where and pg.evaluate('n => PILOT.panels().some(p => p.name === n)', pn):
+987429	            pg.evaluate('n => PILOT.openPanel(n)', pn); pg.wait_for_timeout(200)
+987430	            if vis(feats[k]):
+987431	                where[k] = 'panel ' + pn
+987432	    lost = [k for k in feats if k not in where and pg.evaluate('s => !!document.querySelector(s)', feats[k])]
+987433	    gone = [k for k in feats if not pg.evaluate('s => !!document.querySelector(s)', feats[k])]
+987434	    assert not orphan, f'modules registered but their panel has no trigger: {orphan}'
+987435	    assert not lost, f'features in the DOM but not reachable from rest, a bar menu or the sheet: {lost}'
+987436	    assert not gone, f'features removed from the page (keep every feature reachable): {gone}'
+987437	"""Drone View first screen (UI2 lane FIRSTSCREEN, FIRSTLIGHT-23; owner request 2026-12-06 11:07 Europe/London).
+987438	The first ten seconds for an infrastructure visitor:
+987439	  - plain words: the back link says "‹ Explore Code" (the phone strip keeps the ‹ glyph with the same accessible name);
+987440	    no "‹ Code", "place named in code" or "Places in the code" anywhere on the page;
+987441	  - no amber NO SAT on first load: the badge shows only after the visitor asked for satellite and it failed;
+987442	  - an optional opening: a slow circle over Thorpe Marsh substation (from the place data) with one caption line that
+987443	    fades on the first touch; standing still under reduced motion; off for deep links, once per tab session;
+987444	  - home screen: web app manifest with 192/512/maskable icons, apple-touch-icon and the iOS web-app meta, so a launch
+987445	    from the iPhone home screen runs full screen.
+987446	Builds pilot/ the way inject.py publishes it, serves it on 127.0.0.1 and aborts every other request (so satellite
+987447	tiles fail, as offline). Skips the browser part without Playwright/Chromium.
+987448	Run: python3 -m pytest -q tools/explore/theme/test_pilot_firstscreen.py
+987449	import functools, http.server, importlib.util, json, re, shutil, socketserver, struct, tempfile, threading
+987450	HTML = (HERE / 'pilot.html').read_text()
+987451	JS = (HERE / 'pilot.js').read_text()
+987452	SHEET = (HERE / 'pilot-sheet.js').read_text()
+987453	OPEN_JS = (HERE / 'pilot-opening.js').read_text()
+987454	needs_browser = pytest.mark.skipif(CH is None, reason='Playwright unavailable')
+987455	# optional parts (homescreen-optional.diff, nosat-optional.diff): their tests skip when the part is not applied
+987456	HAS_ICONS = 'rel="apple-touch-icon"' in HTML
+987457	HAS_NOSAT = 'function satFailed' in JS
+987458	needs_icons = pytest.mark.skipif(not HAS_ICONS, reason='homescreen-optional.diff not applied')
+987459	needs_nosat = pytest.mark.skipif(not HAS_NOSAT, reason='nosat-optional.diff not applied')
+987461	    spec = importlib.util.spec_from_file_location('inject_fs', HERE / 'inject.py')
+987462	    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+987463	def _meta(name):
+987464	    m = re.search(rf'<meta\s+name="{re.escape(name)}"\s+content="([^"]*)"', HTML)
+987466	def _png_size(p: Path):
+987467	    b = p.read_bytes()
+987468	    assert b[:8] == b'\x89PNG\r\n\x1a\n', p
+987469	    w, h = struct.unpack('>II', b[16:24])
+987470	    return w, h, b[25]   # colour type: 2 = RGB (no alpha), 6 = RGBA
+987471	# ---------------------------------------------------------------- static: wording
+987472	def test_back_link_is_plain():
+987473	    a = re.search(r'<a id="b-back"[^>]*>([^<]*)</a>', HTML)
+987474	    assert a and a.group(1) == '‹ Explore Code', a and a.group(1)
+987475	    assert 'aria-label="Back to Explore Code"' in a.group(0)
+987476	    assert '‹ Code<' not in HTML
+987477	@pytest.mark.parametrize('src', ['HTML', 'JS', 'SHEET'])
+987478	def test_no_code_jargon_in_visible_strings(src):
+987479	    text = {'HTML': HTML, 'JS': JS, 'SHEET': SHEET}[src]
+987480	    for bad in ('named in code', 'Place in the code', 'Places in the code', 'places the code names'):
+987481	        assert bad.lower() not in text.lower(), (src, bad)
+987482	def test_title_says_what_it_is():
+987483	    t = re.search(r'<title>([^<]*)</title>', HTML).group(1)
+987484	    assert 'grid' in t.lower() and 'Drone View' in t, t
+987485	# ---------------------------------------------------------------- static: home screen
+987486	@needs_icons
+987487	def test_ios_web_app_meta_and_links():
+987488	    v = (_meta('viewport') or '').replace(' ', '')
+987489	    assert 'viewport-fit=cover' in v
+987490	    assert _meta('apple-mobile-web-app-capable') == 'yes' and _meta('mobile-web-app-capable') == 'yes'
+987491	    assert _meta('apple-mobile-web-app-status-bar-style') == 'black-translucent'   # the map runs under the status bar
+987492	    assert _meta('apple-mobile-web-app-title') and _meta('theme-color')
+987493	    assert '<link rel="manifest" href="manifest.webmanifest">' in HTML
+987494	    assert '<link rel="apple-touch-icon" href="apple-touch-icon.png">' in HTML
+987495	def test_manifest_runs_full_screen_with_icons():
+987496	    m = json.loads((HERE / 'pilot.webmanifest').read_text())
+987497	    assert m['display'] in ('fullscreen', 'standalone') and 'standalone' in m.get('display_override', ['standalone'])
+987498	    assert m['start_url'].startswith('./') and m['scope'] == './' and m.get('id')
+987499	    assert m['short_name'] and len(m['short_name']) <= 12
+987500	    icons = {(i['sizes'], i.get('purpose', 'any')): i['src'] for i in m['icons']}
+987501	    assert ('192x192', 'any') in icons and ('512x512', 'any') in icons and ('512x512', 'maskable') in icons, icons
+987502	    shipped = {dst.split('/', 1)[1]: src for src, dst in _inject().PILOT_FILES}
+987503	    for (size, _), src in icons.items():
+987504	        assert src in shipped, (src, 'not shipped by inject.PILOT_FILES')
+987505	        w, h, _ct = _png_size(HERE / shipped[src])
+987506	        assert f'{w}x{h}' == size, (src, w, h)
+987507	    assert 'apple-touch-icon.png' in shipped
+987508	    w, h, ct = _png_size(HERE / shipped['apple-touch-icon.png'])
+987509	    assert (w, h) == (180, 180) and ct == 2, 'apple-touch-icon: 180 px, opaque (iOS draws transparency as black)'
+987510	def test_opening_module_is_shipped_and_tagged():
+987512	    assert ('opening', 'js') in inj.pilot_modules(HERE) and ('opening', 'css') in inj.pilot_modules(HERE)
+987513	    assert '<script src="pilot-opening.js"></script>' in HTML and 'href="pilot-opening.css"' in HTML
+987514	    assert 'Thorpe Marsh Substation' in OPEN_JS
+987515	    places = json.loads((HERE / 'pilot-places.json').read_text())['places']
+987516	    assert any(s[2] == 'Thorpe Marsh Substation' for p in places for s in p.get('subs', [])), 'opening site is in the data'
+987517	    tmp = Path(tempfile.mkdtemp(prefix='pilot-firstscreen-test-'))
+987518	    for f in ('manifest.webmanifest', 'pilot-opening.js') + (('apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png') if HAS_ICONS else ()):
+987519	        assert (tmp / 'pilot' / f).is_file(), f
+987520	def _open(browser, url, w, h, q='', reduced=False, init=None):
+987521	    ctx.add_init_script("localStorage.setItem('p-ticker-hidden','1'); localStorage.setItem('p-stick-hint','1'); localStorage.setItem('p-opening','1')")   # opening is off for automation unless asked
+987522	    if init:
+987523	        ctx.add_init_script(init)
+987526	    pg.goto(url + q, wait_until='load')
+987527	    pg.wait_for_function('window.PILOT && PILOT.debug && PILOT.debug().ready', timeout=15000)
+987529	SAT = '''(() => { const e = document.getElementById('h-sat'), c = document.getElementById('credit').textContent;   // KEYMAP lane removed the badge
+987530	  if (!e) return {shown: false, text: '', credit: c};
+987531	  const r = e.getBoundingClientRect();
+987532	  return {shown: getComputedStyle(e).display !== 'none' && r.width > 0, text: e.textContent, credit: c}; })()'''
+987534	@pytest.mark.parametrize('q', ['?offline=1&opening=0', '?opening=0'])
+987535	def test_no_sat_badge_on_first_load(served, browser, w, h, q):
+987536	    ctx, pg, errs = _open(browser, served, w, h, q)
+987537	        s = pg.evaluate(SAT)
+987538	        assert not s['shown'], s                                  # first load: never the amber badge
+987539	        if HAS_NOSAT:
+987540	            assert 'Imagery offline' not in s['credit'], s
+987541	        if 'offline' in q and HAS_NOSAT:
+987542	            assert 'satellite imagery not loaded' in s['credit'], s   # but the credit line says what is drawn
+987545	def test_no_sat_badge_after_tiles_fail_unasked(served, browser):
+987546	    ctx, pg, errs = _open(browser, served, 390, 844, '?opening=0')
+987547	        pg.wait_for_timeout(2500)                                 # every satellite tile request is aborted here
+987548	        assert not s['shown'], s
+987549	@needs_nosat
+987550	def test_no_sat_shows_when_satellite_is_asked_for_and_fails(served, browser):
+987551	    ctx, pg, errs = _open(browser, served, 390, 844, '?offline=1&opening=0')
+987552	        assert not pg.evaluate(SAT)['shown']
+987553	        pg.click('#p-cat-view'); pg.wait_for_timeout(200)          # the visitor opens VIEW and picks MAP, then SAT
+987554	        pg.click('[data-p-mode="map"]'); pg.wait_for_timeout(150)
+987555	        pg.click('[data-p-mode="sat"]'); pg.wait_for_timeout(250)
+987556	        assert s['shown'] and s['text'] == 'NO SAT', s
+987557	        assert 'did not load' in pg.evaluate("document.getElementById('note').textContent"), 'one plain note says why'
+987558	        pg.evaluate("PILOT.setMode('map', {user: true})"); pg.wait_for_timeout(100)
+987559	        assert not pg.evaluate(SAT)['shown'], 'leaving satellite clears the badge'
+987560	CAP = '''(() => { const c = document.getElementById('p-open-cap'); if (!c) return null; const b = c.getBoundingClientRect();
+987561	  const rect = s => { const e = document.querySelector(s); if (!e) return null; const r = e.getBoundingClientRect();
+987562	    return (r.width && getComputedStyle(e).display !== 'none' && getComputedStyle(e).visibility !== 'hidden') ? [r.left, r.top, r.right, r.bottom] : null; };
+987563	  const lh = parseFloat(getComputedStyle(c).lineHeight);
+987564	  return {r: [b.left, b.top, b.right, b.bottom], text: c.textContent, lines: Math.round((c.clientHeight - 14) / lh), op: +getComputedStyle(c).opacity,
+987565	          pe: getComputedStyle(c).pointerEvents, over: c.scrollWidth > c.clientWidth + 1, w: innerWidth, h: innerHeight,
+987566	          others: {strip: rect('.hud-strip'), hx: rect('#hud-x'), stick: rect('#p-stick'), dock: rect('#p-sheet-dock'), card: rect('#card'), keys: rect('#keys')}}; })()'''
+987567	STATE = '''(() => { const s = PILOT.opening.state(), c = PILOT.cam;
+987568	  return Object.assign(s, {x: c.x, y: c.y, yaw: c.yaw, speed: c.speed, hash: location.hash, spd: document.getElementById('h-spd').textContent}); })()'''
+987569	def _hit(a, b):
+987570	    return a and b and a[0] < b[2] and b[0] < a[2] and a[1] < b[3] and b[1] < a[3]
+987571	@pytest.mark.parametrize('w,h', [(390, 844), (375, 667), (1366, 768)])
+987572	def test_opening_circles_the_substation_with_one_caption_line(served, browser, w, h):
+987573	    ctx, pg, errs = _open(browser, served, w, h, '?offline=1&opening=1')
+987574	        s0 = pg.evaluate(STATE)
+987575	        assert pg.evaluate("PILOT.places()[PILOT.debug && window.__pilot.idx()].name") == 'Thorpe Marsh Substation'
+987576	        assert s0['on'] and s0['name'] == 'Thorpe Marsh substation' and s0['kv'] == '400 & 275', s0
+987577	        assert 'place=' not in s0['hash'], 'a plain visit keeps a plain address'
+987578	        c = pg.evaluate(CAP)
+987579	        assert c and c['text'].startswith('Thorpe Marsh substation'), c
+987580	        assert c['lines'] == 1 and not c['over'], c                # one line, nothing cut off
+987581	        assert c['r'][0] >= 0 and c['r'][2] <= c['w'] and c['r'][1] >= 0, c
+987582	        assert c['pe'] == 'none', 'the caption never catches the first touch'
+987583	        for k, r in c['others'].items():
+987584	            assert not _hit(c['r'], r), (k, c)
+987585	        pg.wait_for_timeout(1000)
+987586	        s1 = pg.evaluate(STATE)
+987587	        assert abs(s1['theta'] - s0['theta']) > 0.02, 'gentle motion: the circle advances'
+987588	        assert ((s1['x'] - s0['x']) ** 2 + (s1['y'] - s0['y']) ** 2) ** .5 > 10
+987589	        assert 80 <= int(s1['spd'].split()[0]) <= 130, s1['spd']  # the HUD shows the real (slow) ground speed
+987590	def test_first_touch_hands_over_and_fades_the_caption(served, browser):
+987591	    ctx, pg, errs = _open(browser, served, 390, 844, '?offline=1&opening=1')
+987592	        assert pg.evaluate(STATE)['on']
+987593	        pg.touchscreen.tap(195, 420)                               # a tap on the map
+987594	        pg.wait_for_timeout(120)
+987595	        s = pg.evaluate(STATE)
+987596	        assert s['ended'] and not s['on'] and s['why'] == 'touch', s
+987597	        op = pg.evaluate("(() => { const c = document.getElementById('p-open-cap'); return c ? c.className : null; })()")
+987598	        assert op is None or 'p-open-out' in op, op
+987599	        pg.wait_for_timeout(900)
+987600	        assert pg.evaluate("document.getElementById('p-open-cap')") is None
+987601	        t0 = pg.evaluate(STATE)['theta']; pg.wait_for_timeout(400)
+987602	        assert pg.evaluate(STATE)['theta'] == t0, 'no circling after the hand-over'
+987603	        assert pg.evaluate("sessionStorage.getItem('p-opening-seen')") == '1'
+987604	def test_opening_is_still_under_reduced_motion(served, browser):
+987605	    ctx, pg, errs = _open(browser, served, 390, 844, '?offline=1&opening=1', reduced=True)
+987606	        s0 = pg.evaluate(STATE); assert s0['on'] and s0['reduced'], s0
+987607	        pg.wait_for_timeout(800)
+987608	        assert s1['theta'] == s0['theta'] and abs(s1['x'] - s0['x']) < 0.01 and abs(s1['y'] - s0['y']) < 0.01, (s0, s1)
+987609	        assert float(pg.evaluate("getComputedStyle(document.getElementById('p-open-cap')).transitionDuration").rstrip('s') or 0) < 0.01
+987610	        assert 'place=' not in s1['hash']
+987611	        pg.keyboard.press('Shift')
+987613	        assert pg.evaluate("document.getElementById('p-open-cap')") is None, 'gone at once, no fade'
+987614	@pytest.mark.parametrize('q,why', [('?offline=1#place=3', 'deep link'), ('?offline=1&opening=0', 'off'), ('?offline=1&file=1', 'deep link')])
+987615	def test_opening_stays_out_of_the_way(served, browser, q, why):
+987616	    ctx, pg, errs = _open(browser, served, 390, 844, q)
+987617	        assert not s['on'] and s['why'] == why, s
+987618	def test_opening_runs_on_a_plain_visit_once_per_session(served, browser):
+987619	    ctx, pg, errs = _open(browser, served, 390, 844, '?offline=1')
+987620	        assert pg.evaluate(STATE)['on'], 'default on for a plain visit'
+987621	        pg.keyboard.press('w'); pg.wait_for_timeout(50)
+987622	        pg.reload(wait_until='load'); pg.wait_for_function('window.PILOT && PILOT.debug && PILOT.debug().ready'); pg.wait_for_timeout(300)
+987623	        assert not s['on'] and s['why'] == 'seen', s
+987624	def test_home_screen_launch_hides_the_add_to_home_screen_hint(served, browser):
+987625	    ctx, pg, errs = _open(browser, served, 390, 844, '?offline=1&opening=0', init="Object.defineProperty(navigator, 'standalone', {get: () => true})")
+987626	        assert pg.evaluate("document.body.classList.contains('p-standalone')")
+987627	        pg.click('#p-cat-more'); pg.wait_for_timeout(200)
+987628	        assert pg.evaluate("getComputedStyle(document.querySelector('[data-p-a2hs]')).display") == 'none'
+987629	def test_back_link_reads_explore_code_on_desktop_and_keeps_44px_on_phones(served, browser):
+987630	    for w, h in ((1366, 768), (390, 844)):
+987631	        ctx, pg, errs = _open(browser, served, w, h, '?offline=1&opening=0')
+987632	            b = pg.evaluate("(() => { const e = document.getElementById('b-back'), r = e.getBoundingClientRect(); return {t: e.innerText.trim(), n: e.getAttribute('aria-label'), w: r.width, h: r.height}; })()")
+987633	            assert b['n'] == 'Back to Explore Code' and min(b['w'], b['h']) >= 43.5, b
+987634	            if w >= 900:
+987635	                assert b['t'] == '‹ Explore Code', b
+987639	"""Full-screen Drone View (DECLUTTER lane FULLSCREEN, FULLBLEED-19; owner addendum 2026-12-06 02:38, binding; UI2 FULLSCREEN,
+987640	EDGEWISE-12: the Pipeline News ticker moves to the bottom edge).
+987641	Rules: viewport-fit=cover with the standalone / web-app meta; the map canvas fills the viewport edge to edge (100dvh, under
+987642	the notch and the home bar); safe-area insets apply to floating controls only; no stacked header rows: the HUD is one slim
+987643	floating strip (back | HDG ALT SPD over the compass tape | details toggle), with NEAREST / POS / GROUND and the module
+987644	status lines behind the toggle (HUD.md, BEZEL-52). Builds pilot/ the way inject.py publishes it, serves it on 127.0.0.1
+987645	with ?offline=1 and aborts every other request. Skips the browser part without Playwright/Chromium.
+987646	Edge ticker (UI2, owner rule): one thin screen-wide strip on the bottom edge straight above the attribution line (which is the
+987647	very bottom line, above the home bar); the category row and everything docked over it sit above the strip; turning the
+987648	strip off closes its band; the play layer's 1100 px cap leaves the HUD, the credit line and the strip at full width.
+987649	Run: python3 -m pytest -q tools/explore/theme/test_pilot_fullscreen.py
+987650	import functools, http.server, importlib.util, json, re, shutil, socketserver, tempfile, threading
+987651	CSS = (HERE / 'pilot.css').read_text()
+987652	def test_viewport_and_standalone_meta():
+987653	    assert 'viewport-fit=cover' in v and 'width=device-width' in v, v
+987654	    assert 'user-scalable=no' not in v and 'maximum-scale=1' not in v, 'pinch zoom stays available'
+987655	    assert _meta('apple-mobile-web-app-capable') == 'yes'
+987656	    assert _meta('mobile-web-app-capable') == 'yes'
+987657	    assert _meta('theme-color')
+987658	def test_canvas_is_full_bleed_and_insets_are_for_floating_controls_only():
+987659	    pv = re.search(r'#pv\s*\{([^}]*)\}', CSS).group(1)
+987660	    assert 'inset: 0' in pv and '100dvh' in pv and 'safe-area' not in pv, pv
+987661	    assert re.search(r'html, body \{[^}]*height: 100dvh', CSS)
+987662	    hud = re.search(r'#hud \{([^}]*)\}', CSS).group(1)
+987663	    assert 'var(--p-top)' in hud and 'var(--p-l)' in hud and 'var(--p-r)' in hud, hud
+987664	    assert 'safe-area-inset-top' in re.search(r'body \{ --p-top:[^}]*\}', CSS).group(0)
+987665	def test_hud_is_one_strip_and_keeps_every_id():
+987666	    hud = HTML[HTML.index('<header id="hud"'):HTML.index('</header>')]
+987667	    for i in ('b-back', 'h-tape', 'h-hdg', 'h-alt', 'h-spd', 'h-near', 'h-pos', 'b-hudx', 'hud-x', 'h-gnd'):
+987668	        assert f'id="{i}"' in hud, i
+987669	    assert 'id="h-sat"' not in HTML, 'no SAT badge: the view control shows the view, a failure goes to the status slot (UI2 KEYMAP)'
+987670	    strip = hud[hud.index('class="hud-strip"'):hud.index('id="hud-x"')]
+987671	    assert 'id="h-tape"' in strip and 'id="h-hdg"' in strip, 'the tape and readouts share the one strip'
+987672	    assert 'id="h-near"' not in strip and 'id="h-pos"' not in strip, 'details stay behind the toggle'
+987673	    tmp = Path(tempfile.mkdtemp(prefix='pilot-fullscreen-test-'))
+987674	def _open(browser, url, w, h, insets=None, hidden_ticker=True):
+987675	    ctx = browser.new_context(viewport={'width': w, 'height': h}, has_touch=w < 900, is_mobile=w < 900)
+987676	    if hidden_ticker:   # the ticker strip has its own tests; here the HUD sits at the top on its own
+987679	    if insets:
+987680	            ctx.new_cdp_session(pg).send('Emulation.setSafeAreaInsetsOverride', {'insets': insets}); applied = True
+987681	            applied = False
+987684	    return ctx, pg, errs, applied
+987685	GEOM = '''(() => { const r = s => { const e = document.querySelector(s); if (!e) return null; const b = e.getBoundingClientRect(); return [b.left, b.top, b.right, b.bottom]; };
+987686	  return {w: innerWidth, h: innerHeight, pv: r('#pv'), hud: r('#hud'), strip: r('.hud-strip'), back: r('#b-back'), x: r('#b-hudx'),
+987687	          tape: r('.tape'), sat: document.getElementById('h-sat') ? getComputedStyle(document.getElementById('h-sat')).display : 'none',
+987688	          hx: getComputedStyle(document.getElementById('hud-x')).display, sw: document.documentElement.scrollWidth}; })()'''
+987689	@pytest.mark.parametrize('w,h', [(390, 844), (375, 667), (430, 932), (1366, 768)])
+987690	def test_map_fills_viewport_and_hud_is_one_slim_row(served, browser, w, h):
+987691	    ctx, pg, errs, _ = _open(browser, served, w, h)
+987692	    g = pg.evaluate(GEOM)
+987693	    assert g['pv'] == [0, 0, w, h], g                        # canvas edge to edge
+987694	    assert g['sw'] <= w, g
+987695	    s = g['strip']
+987696	    assert 44 <= s[3] - s[1] <= 45, g                        # one 44 px row
+987697	    assert s[1] <= 6, g                                      # no safe area here: the strip floats at the top
+987698	    for k in ('back', 'x'):
+987699	        b = g[k]; assert min(b[2] - b[0], b[3] - b[1]) >= 43.5, (k, g)
+987700	    assert s[1] <= g['tape'][1] and g['tape'][3] <= s[3] + 0.5, 'the tape is inside the strip, not a second row'
+987701	    assert g['sat'] == 'none', g                             # no mode badge (the MAP/SAT/STREET control shows it)
+987703	        assert g['hx'] == 'none', g                          # phones start collapsed
+987704	def test_details_toggle_by_button_key_and_escape(served, browser):
+987705	    assert pg.get_attribute('#b-hudx', 'aria-expanded') == 'false'
+987706	    pg.click('#b-hudx')
+987707	    assert pg.get_attribute('#b-hudx', 'aria-expanded') == 'true' and pg.evaluate('getComputedStyle(document.getElementById("hud-x")).display') != 'none'
+987708	    assert pg.inner_text('#h-gnd') in ('unknown (terrain not loaded)',) or 'AMSL' in pg.inner_text('#h-gnd')   # unknown, never zero
+987709	    pg.keyboard.press('Escape')                              # Esc collapses first on phones, it does not leave the page
+987710	    assert pg.get_attribute('#b-hudx', 'aria-expanded') == 'false' and pg.url.endswith('offline=1')
+987711	    pg.keyboard.press('i')
+987712	    assert pg.get_attribute('#b-hudx', 'aria-expanded') == 'true'
+987713	    if pg.evaluate('!!document.querySelector("#p-tabs .pbtn")'):
+987714	        pg.evaluate('document.querySelector("#p-tabs .pbtn").click()')   # opening a sheet collapses the details on phones
+987715	        assert pg.get_attribute('#b-hudx', 'aria-expanded') == 'false'
+987716	def test_collapsed_status_shows_alerts_only(served, browser):
+987717	    pg.evaluate('PILOT.hud("status:fstest", "Fixture line"); PILOT.hud("status:fsalert", "Fixture feed unavailable")')
+987718	    vis = pg.evaluate('''[...document.querySelectorAll('#p-hud-status > .p-hud-sub')].filter(e => e.offsetHeight).map(e => e.dataset.key)''')
+987719	    assert vis == [], vis                                    # UI v2: no status lines over the map while collapsed
+987720	    assert 'unavailable' in pg.inner_text('#hud-alert')      # an alert flashes briefly under the strip instead (GLASSHUD-17)
+987721	    assert 'fstest' in vis and 'fsalert' in vis, vis
+987722	def test_safe_area_insets_move_floating_controls_not_the_map(served, browser):
+987723	    ctx, pg, errs, applied = _open(browser, served, 390, 844, insets={'top': 47, 'bottom': 34, 'left': 0, 'right': 0})
+987724	    if not applied or g['strip'][1] < 47:
+987725	        ctx.close(); pytest.skip('safe-area inset emulation unavailable in this Chromium')
+987726	    assert g['pv'] == [0, 0, 390, 844], g                    # the map still runs under the notch and home bar
+987727	    assert 47 <= g['strip'][1] <= 53, g                      # the HUD floats just below the notch
+987728	    cr = pg.evaluate('document.getElementById("credit").getBoundingClientRect().bottom')
+987729	    assert cr == 844 - 34, cr                                # the attribution line sits just above the home bar
+987730	# ---------------------------------------------------------------- edge ticker (UI2 FULLSCREEN, EDGEWISE-12)
+987731	TICKER_CSS = (HERE / 'pilot-ticker.css').read_text() if (HERE / 'pilot-ticker.css').is_file() else ''
+987733	def _feed():
+987734	    from datetime import datetime, timedelta, timezone
+987735	    now = datetime.now(timezone.utc).replace(microsecond=0)
+987736	    f = lambda d: d.strftime('%Y-%m-%dT%H:%M:%SZ')   # noqa: E731
+987737	    return {'schema': 'globalgrid2050.news.pipeline-headlines.v1', 'generated_at': f(now - timedelta(hours=2)), 'status': 'ok',
+987738	            'counts': {'items': 6, 'feeds_ok': 3, 'feeds_failed': 0},
+987739	            'items': [{'title': f'Fixture headline {n} about a grid connection', 'link': f'https://example.com/{n}', 'source': 'Fixture',
+987740	                       'date': f(now - timedelta(hours=n + 1))} for n in range(6)]}   # synthetic test data, not real headlines
+987741	def test_edge_strip_css_contract():
+987742	    if not TICKER_CSS:
+987743	        pytest.skip('ticker module not shipped')
+987744	    assert 'body.p-news-on' in TICKER_CSS and 'p-ticker-on' not in TICKER_CSS + CSS, 'body class must not match [class*=ticker]'
+987745	    edge = re.search(r'#p-ticker-edge \{([^}]*)\}', TICKER_CSS).group(1)
+987746	    assert 'left: 0' in edge and 'right: 0' in edge and 'var(--p-credit-h' in edge and 'safe-area-inset-bottom' in edge, edge
+987747	    assert 'pointer-events: none' in edge, edge
+987748	    cr = re.search(r'#credit \{ bottom: ([^;]*);', CSS).group(1)
+987749	    assert cr.strip() == 'env(safe-area-inset-bottom, 0px)', cr           # the attribution is the very bottom line
+987750	    assert re.search(r'#hud, #credit, #p-sheet-dock, #p-ticker-edge \{ max-width: none; \}', CSS)   # play.css 1100 px cap undone
+987751	def _open_news(browser, url, w, h, on=True):
+987752	    if not on:
+987753	    body = json.dumps(_feed())
+987759	            return route.fulfill(status=200, content_type='application/json', headers={'access-control-allow-origin': '*'}, body=body)
+987763	EDGE = '''(() => { const r = e => { if (!e) return null; const s = getComputedStyle(e); if (s.display === 'none' || s.visibility === 'hidden') return null;
+987764	    const b = e.getBoundingClientRect(); return b.width && b.height ? [b.left, b.top, b.right, b.bottom] : null; };
+987765	  const q = s => r(document.querySelector(s));
+987766	  const docked = [...document.querySelectorAll('#p-sheet-dock, .p-stick, #p-fast, #p-tabs, #pad, #keys, .p-hud-bottom')].map(e => [e.id || e.className, r(e)]).filter(x => x[1]);
+987767	  return {pv: q('#pv'), hud: q('#hud'), credit: q('#credit'), tk: q('#p-ticker-edge'), docked, sw: document.documentElement.scrollWidth,
+987768	          cls: document.body.className, links: document.querySelectorAll('#p-ticker-edge ul a[href]').length,
+987769	          btns: document.querySelectorAll('#p-ticker-edge button').length, text: (document.getElementById('p-ticker-edge') || {}).textContent || ''}; })()'''
+987770	def test_edge_ticker_on_bottom_edge_above_credit_and_below_everything(served, browser, w, h):
+987771	    ctx, pg, errs = _open_news(browser, served, w, h)
+987772	    g = pg.evaluate(EDGE)
+987773	    assert g['pv'] == [0, 0, w, h], g                         # map edge to edge
+987774	    c, t = g['credit'], g['tk']
+987775	    assert c and c[0] == 0 and c[2] == w and c[3] == h, g     # attribution: the very bottom line, full width (no 1100 px cap)
+987776	    assert t and t[0] == 0 and t[2] == w, g                   # strip: screen wide, edge to edge
+987777	    assert abs(t[3] - c[1]) <= 0.5, g                         # straight above the attribution
+987778	    for name, b in g['docked']:
+987779	        assert b[3] <= t[1] + 0.5, (name, b, t)               # the row, the stick and everything else float above the strip
+987780	    assert g['links'] >= 2 and g['btns'] == 0, g              # headlines linked; no pause, close or chip
+987781	    assert not re.search(r'LIVE|PARTIAL|STALE|SAVED|NO FEED|NEAR|MARKET|\bago\b|Date unavailable', g['text']), g['text']
+987782	    assert 'ticker' not in g['cls'], g['cls']                 # QA's [class*=ticker] finds only the strip
+987783	    if w >= 900:
+987784	        assert g['hud'] and g['hud'][2] - g['hud'][0] > 0, g
+987785	def test_edge_ticker_off_closes_the_band(served, browser):
+987786	    ctx, pg, errs = _open_news(browser, served, 390, 844)
+987787	    on = dict(pg.evaluate(EDGE)['docked']).get('p-sheet-dock')
+987788	    ctx, pg, errs2 = _open_news(browser, served, 390, 844, on=False)
+987789	    off = dict(g['docked']).get('p-sheet-dock')
+987790	    assert g['tk'] is None, g
+987791	    if on and off:
+987792	        assert 40 <= off[3] - on[3] <= 48, (on, off)          # the row drops by the band (44 px) when the strip is off
+987794	"""Near-transparent top HUD for Drone View (UI2 lane HUD, GLASSHUD-17; for UI2-LEAD).
+987795	Checks the glass strip contract from /tmp/vk/ui2/BRIEF.md and /tmp/vk/declutter/HUD.md:
+987796	  * one slim 44 px strip (HDG / ALT / SPD over the compass tape), background alpha 10-20 %, light backdrop blur, safe-area-inset-top;
+987797	  * no SAT badge, no stacked status lines at rest; only alerts flash briefly (#hud-alert) and then hide;
+987798	  * tap (or I) expands the details: NEAREST, GROUND ("unknown" until terrain loads), POS, then the OS grid ref line;
+987799	    Esc and opening a panel collapse it on phones;
+987800	  * unknown is never zero: without terrain the height reads "ALT ~N m", never "N m AGL";
+987801	  * WCAG AA text contrast over bright AND dark imagery, measured on pixels: the canvas is swapped for a pure white or
+987802	    pure black backdrop, each HUD text is shot with and without its glyph colour, and every pixel that touches a glyph
+987803	    (up to 1 CSS px out) must reach 4.5:1 against the glyph colour. This is the halo rule of WCAG 2.x Understanding 1.4.3
+987804	    (a halo round the letters is their background); it fails if the halo is missing, too thin or translucent.
+987805	Builds pilot/ with inject.py into a temp site (like test_pilot_browser.py), serves it locally with ?offline=1 and
+987806	aborts every non-local request. Skips without Playwright/Chromium.
+987807	Run: python3 -m pytest -q tools/explore/theme/test_pilot_hud.py   (or PILOT_THEME=<scratch theme dir> from elsewhere)
+987808	import functools, http.server, importlib.util, io, os, re, shutil, socketserver, tempfile, threading
+987809	SHOTS = Path(os.environ.get('PILOT_SHOTS', '/tmp/vk/ui2/hud/shots'))
+987810	AA = 4.5
+987811	def _css():
+987812	    return (THEME / 'pilot.css').read_text(encoding='utf-8')
+987813	def _rule(css, sel):
+987814	    m = re.search(r'(?m)^' + re.escape(sel) + r'\s*\{([^}]*)\}', css)
+987815	    assert m, f'no top-level rule for {sel}'
+987816	    return m.group(1)
+987817	def test_static_glass_strip_rules():
+987818	    css, html, js = _css(), (THEME / 'pilot.html').read_text(encoding='utf-8'), (THEME / 'pilot.js').read_text(encoding='utf-8')
+987819	    hud = _rule(css, '#hud')
+987820	    assert 'var(--p-top)' in hud or 'safe-area-inset-top' in hud, 'the HUD must sit below safe-area-inset-top'
+987821	    assert 'safe-area-inset-top' in css
+987822	    halo = re.search(r'--hud-halo:([^;]*);', css)
+987823	    assert halo, 'HUD text needs its own halo token'
+987824	    offs = re.findall(r'(-?[\d.]+)px (-?[\d.]+)px 0 #000\b', halo.group(1))
+987825	    assert len(offs) >= 8 and max(abs(float(x)) + abs(float(y)) for x, y in offs) >= 2, 'a solid outline halo, not only a soft blur'
+987826	    head = html[html.index('<header id="hud"'):html.index('</header>')]
+987827	    assert 'data-p-zone="bar"' in head
+987828	    assert 'id="b-hudx"' in head and 'aria-haspopup="dialog"' in head and 'aria-controls="hud-x"' in head and 'aria-expanded="false"' in head
+987829	    assert re.search(r'id="hud-x"[^>]*\bhidden\b', head), 'details hidden at rest'
+987830	    assert 'h-sat' not in html and "'h-sat'" not in js, 'no SAT badge'
+987831	    assert 'id="h-gnd"' in head and 'unknown' in head.split('id="h-gnd"')[1][:60], 'GROUND reads unknown until terrain loads'
+987832	    strip = head[head.index('class="hud-strip"'):head.index('id="hud-alert"')]
+987833	    assert 'id="h-tape"' in strip and 'id="h-hdg"' in strip and 'id="h-near"' not in strip, 'one strip: readouts + tape; details behind the tap'
+987834	pw = pytest.mark.skipif(CH is None, reason='Playwright unavailable')
+987835	    tmp = Path(tempfile.mkdtemp(prefix='pilot-hud-'))
+987836	def _open(browser, url, w, h, top=0, bottom=0, fine=False):
+987837	    ctx = browser.new_context(viewport={'width': w, 'height': h}, has_touch=not fine, is_mobile=not fine and w < 900,
+987838	                              device_scale_factor=2 if w < 900 else 1)
+987839	VIS = '''e => { if (!e) return false; const s = getComputedStyle(e), r = e.getBoundingClientRect();
+987840	  return s.display !== 'none' && s.visibility !== 'hidden' && +s.opacity > 0 && r.width > 0 && r.height > 0 && !e.closest('[hidden]'); }'''
+987841	def _vis(pg, sel):
+987842	    return pg.evaluate(f'(sel) => ({VIS})(document.querySelector(sel))', sel)
+987843	@pw
+987844	@pytest.mark.parametrize('w,h,top,bottom', PHONES, ids=[f'{p[0]}x{p[1]}' for p in PHONES])
+987845	def test_slim_glass_strip_at_rest(served, browser, w, h, top, bottom):
+987846	    ctx, pg, errs = _open(browser, served, w, h, top, bottom)
+987847	    pg.screenshot(path=str(SHOTS / f'hud-rest-{w}x{h}.png'), clip={'x': 0, 'y': 0, 'width': w, 'height': 160})
+987848	    r = pg.evaluate('''() => { const hd = document.getElementById('hud'), sp = hd.querySelector('.hud-strip'), s = getComputedStyle(sp), b = sp.getBoundingClientRect();
+987849	      const env = (() => { const p = document.createElement('div'); p.style.cssText = 'position:fixed;top:0;height:env(safe-area-inset-top,0px)'; document.body.appendChild(p); const v = p.offsetHeight; p.remove(); return v; })();
+987850	      const st = hd.querySelector('.tape').getBoundingClientRect(), bx = document.getElementById('b-hudx').getBoundingClientRect();
+987851	      const m = /rgba?\\(([^)]+)\\)/.exec(s.backgroundColor), a = m ? (m[1].split(/[\\s,\\/]+/).filter(Boolean).map(parseFloat)[3] ?? 1) : 0;
+987852	      const ro = [...hd.querySelectorAll('#b-hudx .ro')].map(e => { const q = e.getBoundingClientRect(); return { t: e.textContent.trim(), lines: e.getClientRects().length, h: q.height,
+987853	          inside: q.left >= bx.left - 0.5 && q.right <= bx.right + 0.5, over: e.scrollWidth > e.clientWidth + 1 }; });
+987854	      return { env, top: b.top, h: b.height, tapeIn: st.top >= b.top - 0.5 && st.bottom <= b.bottom + 0.5, alpha: a, blur: s.backdropFilter || s.webkitBackdropFilter || '',
+987855	               sat: !!document.getElementById('h-sat'), ro }; }''')
+987857	        assert r['env'] in (top, 0), r    # 0 only where this Chromium cannot emulate insets
+987858	    assert r['top'] >= r['env'] - 0.5, f'strip under the notch: {r}'
+987859	    assert 0.10 <= r['alpha'] <= 0.20, f'strip tint alpha {r["alpha"]} outside 10-20 %'
+987860	    assert 'blur(' in r['blur'], r
+987861	    assert r['tapeIn'] and 43.5 <= r['h'] <= 45, f'one slim 44 px strip holding the readouts and the tape: {r}'
+987862	    assert not r['sat'], 'no SAT badge'
+987863	    bad = [x for x in r['ro'] if x['lines'] > 1 or x['h'] > 20 or not x['inside']]
+987864	    assert len(r['ro']) == 3 and not bad, f'HDG / ALT / SPD must sit on one line, unclipped, at {w}: {bad or r["ro"]}'
+987865	    assert not _vis(pg, '#hud-x'), 'details are collapsed at rest on phones'
+987866	    # no stacked status line is visible at rest (the OS ref line exists, but only inside the details)
+987867	    lines = pg.evaluate(f'''() => [...document.querySelectorAll('.p-hud-status > .p-hud-sub')].filter(e => !e.hidden).map(e => [e.dataset.key, ({VIS})(e)])''')
+987868	    assert lines and all(not v for _, v in lines), f'status lines visible at rest: {lines}'
+987869	    # 44 px taps, and both controls are on top at their centres (not covered by another lane's boxes)
+987870	    for sel in ('#b-back', '#b-hudx'):
+987871	        b = pg.evaluate('''sel => { const e = document.querySelector(sel), r = e.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, t = document.elementFromPoint(x, y);
+987872	          return { w: r.width, h: r.height, top: r.top, onTop: !!t && (t === e || e.contains(t)) }; }''', sel)
+987873	        assert b['w'] >= 43.5 and b['h'] >= 43.5, (sel, b)
+987874	        assert b['onTop'], (sel, 'covered', b)
+987875	        assert b['top'] >= r['env'] - 0.5, (sel, 'inside the notch', b)
+987878	def test_tap_expands_details_and_collapses(served, browser):
+987879	    ctx, pg, errs = _open(browser, served, 390, 844, 47, 34)
+987880	    url0 = pg.url.split('#')[0]
+987881	    pg.click('#b-hudx'); pg.wait_for_timeout(200)
+987882	    assert pg.get_attribute('#b-hudx', 'aria-expanded') == 'true' and _vis(pg, '#hud-x')
+987883	    pg.screenshot(path=str(SHOTS / 'hud-expanded-390x844.png'), clip={'x': 0, 'y': 0, 'width': 390, 'height': 260})
+987884	    txt = pg.inner_text('#hud-x')
+987885	    for k in ('NEAREST', 'GROUND', 'POS'):
+987886	        assert k in txt, (k, txt)
+987887	    assert pg.inner_text('#h-gnd').startswith('unknown'), 'offline: no terrain, GROUND must read unknown'
+987888	    assert re.search(r'-?\d+\.\d{5}, -?\d+\.\d{5}', pg.inner_text('#h-pos')), pg.inner_text('#h-pos')
+987889	    pg.wait_for_timeout(400)
+987890	    assert _vis(pg, '#hud-x .p-goto-os') and 'OS' in pg.inner_text('#hud-x .p-goto-os'), 'OS grid ref shows in the details'
+987891	    # the details fit on screen and do not scroll sideways
+987892	    b = pg.evaluate("(() => { const r = document.getElementById('hud').getBoundingClientRect(); return [r.right, r.bottom]; })()")
+987893	    assert b[0] <= 390.5 and b[1] < 844 / 2, b
+987894	    # Esc collapses first on phones and does not leave the page
+987895	    pg.keyboard.press('Escape'); pg.wait_for_timeout(150)
+987896	    assert pg.url.split('#')[0] == url0 and pg.get_attribute('#b-hudx', 'aria-expanded') == 'false' and not _vis(pg, '#hud-x')
+987897	    # bar-zone disclosure: Enter opens, Escape closes and focus stays on the trigger
+987898	    pg.focus('#b-hudx'); pg.keyboard.press('Enter'); pg.wait_for_timeout(100)
+987899	    pg.keyboard.press('Escape'); pg.wait_for_timeout(100)
+987900	    assert pg.get_attribute('#b-hudx', 'aria-expanded') == 'false' and pg.evaluate("document.activeElement.id") == 'b-hudx'
+987901	    # a short tap on the map folds the details away (GridAtlas close rule)
+987902	    pg.click('#b-hudx'); pg.wait_for_timeout(100); pg.mouse.click(195, 400); pg.wait_for_timeout(200)
+987903	    assert pg.get_attribute('#b-hudx', 'aria-expanded') == 'false', 'a tap on the map must close the details'
+987904	    # I toggles
+987905	    pg.keyboard.press('i'); pg.wait_for_timeout(100)
+987906	    # opening any panel collapses the details on phones
+987907	    pg.click('#b-hudx'); pg.wait_for_timeout(100)
+987908	    opened = pg.evaluate("(() => { const n = Object.keys(PILOT.panels ? PILOT.panels() : {})[0] || 'goto'; PILOT.openPanel(n); return !document.getElementById('p-sheet') || !document.getElementById('p-sheet').hidden; })()")
+987910	        assert pg.get_attribute('#b-hudx', 'aria-expanded') == 'false', 'panel open must collapse the HUD details on phones'
+987911	def test_desktop_starts_collapsed_and_opens_on_click(served, browser):
+987912	    # UI v2 QA (V1/V2): desktop also starts with the slim strip only; a click or I opens the details
+987913	    ctx, pg, errs = _open(browser, served, 1366, 768, fine=True)
+987914	    assert pg.get_attribute('#b-hudx', 'aria-expanded') == 'false' and not _vis(pg, '#hud-x')
+987915	    pg.click('#b-hudx'); pg.wait_for_timeout(150)
+987916	    pg.screenshot(path=str(SHOTS / 'hud-1366x768.png'), clip={'x': 0, 'y': 0, 'width': 1366, 'height': 240})
+987917	def test_only_alerts_flash_then_hide(served, browser):
+987918	    pg.evaluate("PILOT.hudAlert('', 1)"); pg.wait_for_timeout(50)   # clear the start-up offline flash (satellite not loaded)
+987919	    pg.evaluate("PILOT.hud('status:hudtest', 'Plain info line')")
+987921	    assert not _vis(pg, '#hud-alert') and not _vis(pg, '[data-key=hudtest]'), 'plain status lines stay in the details'
+987922	    pg.evaluate("PILOT.hud('status:hudtest2', 'Test feed unavailable offline')")
+987923	    assert _vis(pg, '#hud-alert') and 'unavailable' in pg.inner_text('#hud-alert'), 'alerts flash under the strip'
+987924	    assert pg.get_attribute('#hud-alert', 'role') == 'status'
+987925	    # the same alert text does not flash again on every refresh
+987926	    pg.evaluate("document.getElementById('hud-alert').hidden = true; PILOT.hud('status:hudtest2', 'Test feed unavailable offline')")
+987927	    assert not _vis(pg, '#hud-alert')
+987928	    pg.evaluate("PILOT.hudAlert('short alert', 300)")
+987929	    assert _vis(pg, '#hud-alert')
+987930	    assert not _vis(pg, '#hud-alert'), 'alerts hide again by themselves'
+987931	    assert pg.evaluate("document.querySelector('[data-key=hudtest2]').hasAttribute('data-alert')") and _vis(pg, '[data-key=hudtest2]')
+987932	def test_unknown_ground_is_never_zero(served, browser):
+987933	    ctx, pg, errs = _open(browser, served, 390, 844)
+987934	    t, a = pg.inner_text('#h-alt-t'), pg.inner_text('#h-alt')
+987935	    assert t == 'ALT' and a.startswith('~') and 'AGL' not in a, (t, a)
+987936	    pg.evaluate("PILOT.groundSource(function () { return 12; })"); pg.wait_for_timeout(300)
+987937	    t, a, g = pg.inner_text('#h-alt-t'), pg.inner_text('#h-alt'), pg.inner_text('#h-gnd')
+987938	    assert t == 'AGL' and not a.startswith('~') and 'm AMSL' in g, (t, a, g)
+987939	    pg.evaluate("PILOT.setFast(2)"); pg.wait_for_timeout(100)
+987940	    assert pg.get_attribute('#h-spd', 'data-fast') == '2' and 'FAST' not in pg.inner_text('#h-spd')
+987941	# ---------------------------------------------------------------- pixel contrast over bright and dark backdrops
+987942	TEXTS = ['#b-back', '#h-hdg', '#b-hudx .rt', '#h-alt', '#h-spd', '#h-tape']
+987943	TEXTS_X = ['#h-near', '#h-gnd', '#h-pos', '#hud-x dt', '#hud-x .p-goto-os', '#hud-alert']
+987944	def _lin(v):
+987946	    v = v / 255.0
+987947	    return np.where(v <= 0.03928, v / 12.92, ((v + 0.055) / 1.055) ** 2.4)
+987948	def _lum(rgb):
+987949	    l = _lin(rgb.astype(float))
+987950	    return 0.2126 * l[..., 0] + 0.7152 * l[..., 1] + 0.0722 * l[..., 2]
+987951	def _dilate(mask, r):
+987952	    out = mask.copy()
+987953	    for dy in range(-r, r + 1):
+987954	        for dx in range(-r, r + 1):
+987955	            out |= np.roll(np.roll(mask, dy, 0), dx, 1)
+987957	def _measure_np(pg, sel, dpr, centre=1.0):
+987959	    box = pg.evaluate('''sel => { const e = document.querySelector(sel); const r = e.getBoundingClientRect(); const s = getComputedStyle(e);
+987960	      const m = /rgba?\\(([^)]+)\\)/.exec(s.color)[1].split(/[\\s,\\/]+/).filter(Boolean).map(parseFloat);
+987961	      return { x: Math.max(0, r.left - 10), y: Math.max(0, r.top - 6), w: r.width + 20, h: r.height + 12, fg: m }; }''', sel)
+987962	    if centre < 1:   # the tape fades out at both ends by design (decorative, aria-hidden): judge its unfaded middle
+987963	        cx = box['x'] + box['w'] / 2; box['w'] *= centre; box['x'] = cx - box['w'] / 2
+987964	    clip = {'x': box['x'], 'y': box['y'], 'width': min(box['w'], pg.viewport_size['width'] - box['x']), 'height': box['h']}
+987965	    shot = lambda: np.asarray(Image.open(io.BytesIO(pg.screenshot(clip=clip))).convert('RGB')).astype(int)
+987966	    for _ in range(8):   # live readouts (HDG, ALT) can tick between shots: keep only a pair taken while the text stood still
+987967	        a = shot()
+987968	        pg.evaluate("sel => document.querySelector(sel).classList.add('__ht')", sel)
+987969	        b = shot()
+987970	        pg.evaluate("sel => document.querySelector(sel).classList.remove('__ht')", sel)
+987971	        if np.array_equal(a, shot()):
+987973	    mask = np.abs(a - b).max(axis=2) > 20                         # every pixel the glyph colour touches (incl. antialias)
+987974	    if mask.sum() < 4:
+987975	    ring = _dilate(mask, max(1, round(dpr))) & ~mask                # up to 1 CSS px outside the glyphs
+987976	    ring[:2, :] = False; ring[-2:, :] = False; ring[:, :2] = False; ring[:, -2:] = False
+987977	    fg = np.array(box['fg'][:3], dtype=float)
+987978	    lf, lr = _lum(fg[None, :])[0], _lum(a[ring])
+987979	    cr = (np.maximum(lf, lr) + 0.05) / (np.minimum(lf, lr) + 0.05)
+987980	    return float(np.percentile(cr, 2)), float(np.median(cr)), int(ring.sum())
+987981	@pytest.mark.parametrize('backdrop', ['white', 'black'])
+987982	def test_text_meets_aa_over_bright_and_dark_imagery(served, browser, backdrop):
+987983	    pg.add_style_tag(content=f'#pv {{ visibility: hidden !important; }} html, body {{ background: {backdrop} !important; }} '
+987984	                             '.__ht, .__ht * { color: transparent !important; } '
+987985	                             'body > :not(#hud):not(#pv) { visibility: hidden !important; }')
+987986	    pg.evaluate("PILOT.hudAlert('Test alert: feed unavailable', 60000)")
+987987	    pg.evaluate("window.__raf = window.requestAnimationFrame; window.requestAnimationFrame = () => 0; 0"); pg.wait_for_timeout(300)
+987988	    bad, seen = [], []
+987989	    for sel in TEXTS + ['#hud-alert']:
+987990	        r = _measure_np(pg, sel, 2, 0.6 if sel == '#h-tape' else 1.0)
+987992	            bad.append(f'{sel}: no glyph pixels found'); continue
+987993	        seen.append((sel, round(r[0], 2), round(r[1], 2)))
+987994	        if r[0] < AA:
+987995	            bad.append(f'{sel}: {r[0]:.2f}:1 over {backdrop} (median {r[1]:.2f})')
+987996	    pg.evaluate("window.requestAnimationFrame = window.__raf; 0"); pg.evaluate("PILOT.hudDetails(true)"); pg.wait_for_timeout(600)
+987997	    pg.evaluate("window.requestAnimationFrame = () => 0; 0"); pg.wait_for_timeout(300)   # freeze the frame loop: HDG/POS/OS tick while flying
+987998	    for sel in TEXTS_X[:-1]:
+987999	        r = _measure_np(pg, sel, 2)
+988000	    pg.screenshot(path=str(SHOTS / f'hud-contrast-{backdrop}.png'), clip={'x': 0, 'y': 0, 'width': 390, 'height': 260})
+988001	    print(backdrop, seen)
+988002	    assert not bad, bad
+988003	"""Keymap tests for the Pilot / Drone View page (DECLUTTER KEYMAP lane, KEYSTONE-64; UI2 KEYMAP lane, KEYWAY-64).
+988004	One registry in core pilot.js, PILOT.key(keys, label, fn, opts), owns every keyboard shortcut. Modules register through it;
+988005	core keeps the only document keydown/keyup listeners, throws on a double binding in tests, writes the #keys help line and
+988006	sets aria-keyshortcuts from the registry. Regression covered: goto used to swallow M in the capture phase, so the modes
+988007	"M cycles views" never ran. The overview picker is now O. Esc stays one binding; modules add back steps with PILOT.back.
+988008	UI2: one entry point per feature (DUPLICATES.md): no HUD Go to / Map pills, SAT badge, SS, floating Find substations,
+988009	(c) credits button, always-on UKPN / grid / modes status lines or grid Nearest pane. Keys label the command-layer
+988010	triggers ([data-p-panel=...]) through aria-keyshortcuts instead.
+988011	Static checks run everywhere; browser checks skip without Playwright/Chromium. Builds pilot/ the way inject.py publishes it.
+988012	Run: python3 -m pytest -q tools/explore/theme/test_pilot_keymap.py
+988013	import functools, http.server, importlib.util, re, shutil, socketserver, tempfile, threading
+988014	JS = sorted(HERE.glob('pilot*.js'))
+988015	# every module key, with its owner and the element that must carry aria-keyshortcuts (None: no single control)
+988016	EXPECT = {
+988017	    'g': ('goto', '[data-p-panel="goto"]'), 'o': ('goto', '.p-goto-mapbtn'), 'm': ('modes', '.p-modes-bar'), 'k': ('dark', '.p-dark-btn'),
+988018	    'b': ('subfind', '[data-p-panel="subfind"]'), 'u': ('ukpn', '[data-p-panel="ukpn"]'), 'j': ('ukpn', None),
+988019	    'n': ('core', '#b-next'), ']': ('core', '#b-next'), 'p': ('core', '#b-prev'), '[': ('core', '#b-prev'),
+988020	    'f': ('core', '#p-fast'), 'h': ('core', '#b-card'), 'i': ('core', '#b-hudx'), 'escape': ('core', None),
+988021	    'w': ('core', None), 's': ('core', None), 'a': ('core', None), 'd': ('core', None), 'q': ('core', None), 'e': ('core', None),
+988022	    'space': ('core', None), 'shift': ('core', None), 'arrowup': ('core', None), 'arrowdown': ('core', None),
+988023	    'arrowleft': ('core', None), 'arrowright': ('core', None),
+988024	# ---------------------------------------------------------------- static (no browser)
+988025	def test_one_document_key_listener_only_in_core():
+988026	    pat = re.compile(r"\b(?:D|document|W\.document)\.addEventListener\(\s*['\"]key(?:down|up|press)['\"]")
+988027	    hits = {p.name: len(pat.findall(p.read_text(encoding='utf-8'))) for p in JS}
+988028	    hits = {k: v for k, v in hits.items() if v}
+988029	    assert hits == {'pilot.js': 2}, f'document key listeners outside the core keymap (or missing keydown/keyup in core): {hits}'
+988030	def test_no_capture_phase_key_swallowing():
+988031	    # document / window capture listeners would run before the keymap and could swallow its keys (the old goto M bug).
+988032	    # A capture listener on a module's own element (a sheet catching Esc before its own fields) is allowed.
+988033	    pat = re.compile(r"\b(?:D|document|W|window)\.addEventListener\(\s*['\"]key(?:down|up|press)['\"](?:[^()]|\([^()]*\))*?,\s*(?:true|\{[^}]*capture\s*:\s*true)")
+988034	    for p in JS:
+988035	        s = p.read_text(encoding='utf-8')
+988036	        assert not pat.search(s), f'{p.name}: capture-phase document/window key listener'
+988037	def test_help_line_and_labels_are_not_hand_written():
+988038	    html = (HERE / 'pilot.html').read_text(encoding='utf-8')
+988039	    m = re.search(r'<p id="keys"[^>]*>(.*?)</p>', html, re.S)
+988040	    assert m is not None and m.group(1).strip() == '', '#keys must be empty in pilot.html: pilot.js generates it'
+988041	    for p in JS + [HERE / 'pilot.html']:
+988042	        assert not re.search(r"\((?:[A-Z]|Shift\+[A-Z])\)[\"']", s), f'{p.name}: hard-coded key hint "(X)" in a label; use aria-keyshortcuts from PILOT.key'
+988043	def _src(name):
+988044	    return (HERE / name).read_text(encoding='utf-8')
+988045	def test_duplicate_entry_points_are_gone_at_source():
+988046	    """DUPLICATES.md: each feature keeps one entry point; the command layer (sheet / categories) lists the panels."""
+988047	    gone = {
+988048	        'pilot-goto.js': ["'top:goto'", 'p-goto-open', 'class="pbtn p-goto-map"'],           # HUD Go to + Map pill
+988049	        'pilot-subfind.js': ["'top:subfind'", 'p-subfind-hudbtn'],                          # floating Find substations
+988050	        'pilot-subfind.css': ['p-subfind-hudbtn'],
+988051	        'pilot-ukpn.js': ["'right:ukpn'", 'p-ukpn-hudbtn', 'Nearest UKPN secondary <b>'],    # SS + always-on nearest line
+988052	        'pilot-ukpn.css': ['p-ukpn-hudbtn'],
+988053	        'pilot-modes.js': ['p-modes-cr"', 'data-p-credits'],                                   # (c) button: Credits is one panel
+988054	        'pilot.html': ['id="h-sat"'], 'pilot.css': ['#h-sat'], 'pilot.js': ["$('h-sat')"],   # SAT badge
+988055	        'pilot-grid.js': ["'near:Nearest'", 'p-grid-nres', '<span>Grid: '],                  # grid Nearest pane + nearest line
+988056	    left = {f: [t for t in toks if t in _src(f)] for f, toks in gone.items()}
+988057	    left = {f: t for f, t in left.items() if t}
+988058	    assert not left, f'duplicate entry points still in the source: {left}'
+988059	    assert "P.hud('status:ukpn', esc(t))" in _src('pilot-ukpn.js'), 'the UKPN status slot keeps its load error'
+988060	    assert "PILOT.panel('credits'" in _src('pilot-modes.js'), 'Credits stays one panel'
+988061	    assert "CREDIT.off" in _src('pilot.js'), 'a SAT failure still speaks (credit line "Imagery offline", not a badge)'
+988062	def test_every_module_key_is_registered_through_the_keymap():
+988063	    calls = {p.name: re.findall(r"\bP(?:ILOT)?\.key\(\s*(\[[^\]]*\]|'[^']*')", p.read_text(encoding='utf-8')) for p in JS}
+988065	    for v in calls.values():
+988066	        for a in v:
+988067	            keys.update(k.lower() for k in re.findall(r"'([^']+)'", a))
+988068	    for k in ('g', 'o', 'm', 'k', 'b', 'u', 'j', 'i', 'escape'):
+988069	        assert k in keys, f'{k!r} is not bound through PILOT.key'
+988070	    tmp = Path(tempfile.mkdtemp(prefix='pilot-keymap-'))
+988072	def page(served, browser):
+988073	    ctx = browser.new_context(viewport={'width': 1366, 'height': 768})
+988075	    # the goto overview fetches OSM tiles even with ?offline=1 (pre-existing, outside this lane): answer them locally
+988076	    pg.route(lambda u: not u.startswith(('http://127.0.0.1', 'data:', 'blob:')), lambda r: r.fulfill(status=204, body=''))
+988077	    pg.goto(served + '?offline=1', wait_until='load')
+988078	    pg.wait_for_function('window.PILOT && PILOT.keys && PILOT.modules().length > 0')
+988080	    yield pg, errs
+988081	def test_registry_has_every_key_once_with_its_owner(page):
+988082	    pg, errs = page
+988083	    reg = pg.evaluate('PILOT.keys()')
+988084	    owner = {}
+988086	        for k in b['keys']:
+988087	            assert k not in owner, f'{k!r} bound twice'
+988088	            owner[k] = b['owner']
+988089	    assert pg.evaluate('PILOT.keys.conflicts()') == []
+988090	    for k, (who, _) in EXPECT.items():
+988091	        assert owner.get(k) == who, f'key {k!r}: owner {owner.get(k)!r}, want {who!r}'
+988092	def test_double_binding_throws_in_tests_and_warns_otherwise(page):
+988093	    assert pg.evaluate('navigator.webdriver') is True
+988094	    msg = pg.evaluate("(() => { try { PILOT.key('m', 'clash', () => 0, {owner: 'test'}); return null; } catch (e) { return String(e.message); } })()")
+988095	    assert msg and '"m"' in msg and 'modes' in msg and 'test' in msg, msg
+988096	    # same-call duplicates are a conflict too
+988097	    assert pg.evaluate("(() => { try { PILOT.key(['x', 'x'], 'dup', () => 0); return false; } catch (e) { return true; } })()")
+988098	    # non-strict (production): first binding wins, the clash is listed, nothing throws
+988099	    pg.evaluate("PILOT.key.strict = false; window.__hit = 0; PILOT.key('k', 'clash', () => { window.__hit++; }, {owner: 'test'}); PILOT.key.strict = null")
+988100	    assert any('"k"' in c for c in pg.evaluate('PILOT.keys.conflicts()'))
+988101	    assert [b['owner'] for b in pg.evaluate('PILOT.keys()') if 'k' in b['keys']] == ['dark']
+988102	    assert pg.evaluate('window.__hit') == 0
+988103	def test_m_cycles_views_and_o_opens_the_overview(page):
+988104	    before = pg.evaluate('PILOT.mode()')
+988105	    pg.keyboard.press('m')
+988106	    after = pg.evaluate('PILOT.mode()')
+988107	    assert after != before, f'M must cycle the views (was swallowed by goto): {before} -> {after}'
+988108	    ov = pg.locator('.p-goto-ov')
+988109	    assert ov.count() == 0 or ov.first.is_hidden(), 'M must not open the overview picker any more'
+988110	    pg.keyboard.press('o')
+988111	    assert pg.locator('.p-goto-ov').first.is_visible(), 'O opens the overview picker'
+988112	    mode = pg.evaluate('PILOT.mode()')
+988113	    pg.keyboard.press('m')                       # global keys stay quiet while the modal overview has focus
+988114	    assert pg.evaluate('PILOT.mode()') == mode
+988115	    pg.keyboard.press('Escape')                  # Esc closes only the overview; core Esc must not also leave the page
+988117	    assert pg.locator('.p-goto-ov').first.is_hidden()
+988118	    assert pg.url.split('?')[0].endswith('/pilot/index.html'), f'Esc in the overview navigated away: {pg.url}'
+988119	def test_escape_runs_module_back_steps_first(page):
+988120	    pg.evaluate("(() => { window.__b = []; window.__off = PILOT.back(function () { window.__b.push(1); return true; }); })()")
+988121	    pg.evaluate('PILOT.openPanel("credits")'); pg.wait_for_timeout(100)
+988122	    pg.keyboard.press('Escape')
+988123	    assert pg.evaluate('__b.length') == 1 and pg.evaluate('PILOT.openPanelName()') == 'credits', 'a back step that returns true stops core Esc'
+988124	    pg.evaluate('__off()')
+988125	    assert pg.evaluate('__b.length') == 1 and pg.evaluate('PILOT.openPanelName()') is None, 'removed back step: core Esc closes the panel'
+988126	    assert pg.url.split('?')[0].endswith('/pilot/index.html')
+988127	def test_no_duplicate_controls_or_status_lines_at_rest(page):
+988128	    r = pg.evaluate('''(() => ({
+988129	      dup: [...document.querySelectorAll('.p-goto-open, .p-goto-map, #h-sat, .p-subfind-hudbtn, .p-ukpn-hudbtn, .p-modes-cr, [data-p-credits]')].map(e => e.className || e.id),
+988130	      rows: [...document.querySelectorAll('.p-hud-sub[data-key]')].filter(e => !e.hidden && e.textContent.trim()).map(e => [e.getAttribute('data-key'), e.textContent.trim()]),
+988131	      credits: PILOT.panels().filter(p => p.name === 'credits').length }))()''')
+988132	    assert not r['dup'], f"duplicate controls on the page: {r['dup']}"
+988133	    rows = dict(r['rows'])
+988134	    assert 'ukpn' not in rows and 'subfind' not in rows, f'nearest / button rows at rest: {rows}'   # core #h-near is the one nearest line
+988135	    assert 'Grid:' not in rows.get('grid', ''), rows
+988136	    assert not re.search(r'\bz\d+\b|loading', rows.get('modes', '')), rows                     # view status only when it matters
+988137	    assert r['credits'] == 1, 'Credits is one panel, listed by the command layer'
+988138	def test_keys_are_ignored_while_typing(page):
+988139	    pg.keyboard.press('g')
+988140	    q = pg.locator('#p-goto-q')
+988141	    q.wait_for(state='visible')
+988142	    q.focus(); pg.keyboard.type('mkbu')
+988143	    assert q.input_value().endswith('mkbu')
+988144	    assert pg.evaluate('PILOT.mode()') == before
+988145	def test_help_line_and_aria_keyshortcuts_come_from_the_registry(page):
+988146	    txt = pg.evaluate("document.getElementById('keys').textContent")
+988147	    want = pg.evaluate("PILOT.keys().filter(b => b.help && b.label).map(b => b.caps + ' ' + b.label)")
+988148	    for part in want:
+988149	        assert part in txt, f'#keys is missing {part!r}: {txt!r}'
+988150	    for cap in ('G go to', 'O overview map', 'M cycle views', 'K dark grid', 'B find substations', 'U UKPN secondaries', 'J next nearest', 'I flight details', 'Esc back'):
+988151	        assert cap in txt, f'#keys is missing {cap!r}'
+988152	    for k, (_, sel) in EXPECT.items():
+988153	        if not sel:
+988154	        got = pg.evaluate(f"(() => {{ const e = document.querySelector({sel!r}); return e && e.getAttribute('aria-keyshortcuts'); }})()")
+988155	        if got is None and pg.locator(sel).count() == 0:
+988156	            continue                             # control not built in this layout; the registry still binds the key
+988157	        aria = k.upper() if len(k) == 1 else k
+988158	        assert got and aria in got.split(' '), f'{sel}: aria-keyshortcuts {got!r} lacks {aria!r}'
+988159	"""Drone View legibility gate (UI2 lane LEGIBILITY, KERNING-23; for UI2-LEAD).
+988160	1. Map labels: one core placer (PILOT.label) for substation, UKPN, place, beacon, search and vicinity names. Placed labels
+988161	   never overlap, never sit under a visible control, stay inside the view, keep to a cap by screen class and zoom
+988162	   (8 on a phone at low level, 3 high up), keep priority order and hold their place from frame to frame.
+988163	2. Focus ring: every control reached by Tab, at rest and inside an open category sheet, shows the same two-tone ring
+988164	   (white 2 px outline with black either side), and each tone reaches 3:1 against the other.
+988165	3. Text legibility measured on rendered pixels (pilot_legibility.py) instead of composited CSS backgrounds: the self-test
+988166	   proves that the measure passes readable glass and fails unreadable glass, and the glass HUD must pass over bright and
+988167	   dark imagery.
+988168	4. Tokens and type scale: --ga-* palette and font sizes are defined once (pilot.css); every visible chrome text uses
+988169	   the scale 10 / 12 / 13 / 15 / 16 px in the monospace family, at rest and in every category sheet.
+988170	Run: python3 -m pytest -q tools/explore/theme/test_pilot_legibility.py   (skips without Playwright/Chromium)
+988171	import functools, http.server, importlib.util, re, shutil, socketserver, sys, tempfile, threading
+988173	import pilot_legibility as LG  # noqa: E402
+988174	SCALE = {10.0, 12.0, 13.0, 15.0, 16.0}
+988175	ORIGIN = (51.5072, -0.1276)
+988176	GA_TOKENS = ('--ga-glass', '--ga-panel-bg', '--ga-text', '--ga-dim', '--ga-cyan', '--ga-focus', '--ga-halo', '--ga-ring-in', '--ga-ring-out',
+988177	             '--ga-mono', '--ga-fs-micro', '--ga-fs-chrome', '--ga-fs-read', '--ga-fs-title', '--ga-fs-input', '--ga-fs-label')
+988178	def _css(name):
+988179	def test_tokens_defined_once_in_core_css():
+988180	    core = _css('pilot.css')
+988181	    for t in GA_TOKENS:
+988182	        assert re.search(re.escape(t) + r'\s*:', core), f'{t} missing from pilot.css :root'
+988183	    for f in sorted(HERE.glob('pilot-*.css')):
+988184	        defs = re.findall(r'(--ga-(?:[a-z-]+))\s*:', f.read_text(encoding='utf-8'))
+988185	        dup = [d for d in defs if d in GA_TOKENS or d.startswith(('--ga-fs-', '--ga-chip', '--ga-ring'))]
+988186	        assert not dup, f'{f.name} redefines shared tokens (keep them in pilot.css only): {sorted(set(dup))}'
+988187	def test_legible_layer_loads_last_and_core_places_labels():
+988188	    html = _css('pilot.html')
+988189	    css = re.findall(r'href="(pilot-[a-z0-9]+\.css)"', html)
+988190	    assert css and css[-1] == 'pilot-legible.css', f'pilot-legible.css must be the last module stylesheet: {css[-3:]}'
+988191	    js = _css('pilot.js')
+988192	    assert 'PILOT.label = function' in js and 'flushLabels(view, now)' in js
+988193	    for mod in ('pilot-grid.js', 'pilot-ukpn.js', 'pilot-subfind.js', 'pilot-vicinity.js'):
+988194	        assert 'P.label(' in _css(mod), f'{mod} must queue its names with the core placer'
+988195	    assert "cx.fillText(s.name" not in js and "cx.fillText(target.label" not in js, 'core labels go through PILOT.label'
+988196	def test_focus_ring_rule_is_two_tone_and_wins():
+988197	    css = _css('pilot-legible.css')
+988198	    m = re.search(r'(?m)^:focus-visible \{([^}]*)\}', css)
+988199	    assert m and 'var(--ga-ring-in) !important' in m.group(1) and 'var(--ga-ring-out) !important' in m.group(1)
+988200	    tmp = Path(tempfile.mkdtemp(prefix='pilot-legible-'))
+988202	def _open(browser, url, w, h, alt=600):
+988203	    ctx = browser.new_context(viewport={'width': w, 'height': h}, has_touch=w < 900, is_mobile=w < 900, device_scale_factor=2 if w < 900 else 1)
+988204	    pg.goto(url + f'?offline=1#at={ORIGIN[0]},{ORIGIN[1]},{alt}', wait_until='load')
+988205	    pg.wait_for_function('window.PILOT && PILOT.modules && PILOT.modules().length > 0', timeout=15000)
+988206	    pg.evaluate('PILOT.stop && PILOT.stop()')
+988207	# a test layer that queues a crowd of names: a cluster round the centre, a column under the HUD and a row on the dock
+988208	CROWD_JS = r'''
+988209	() => {
+988210	  PILOT.addLayer({ id: '__crowd', order: 99, draw: (g, v) => {
+988211	    const cx = v.w / 2, cy = v.h / 2;
+988212	    for (let i = 0; i < 40; i++) { const a = i * 2.4, r = 12 + i * 4; PILOT.label('Substation ' + i, cx + Math.cos(a) * r, cy + Math.sin(a) * r, { pri: 10, d: i, key: 'c' + i, group: 'crowd' }); }
+988213	    for (let i = 0; i < 6; i++) PILOT.label('Under HUD ' + i, 20 + i * 50, 30, { pri: 99, key: 'h' + i, group: 'hud' });
+988214	    for (let i = 0; i < 6; i++) PILOT.label('Under row ' + i, 20 + i * 50, v.h - 60, { pri: 99, key: 'r' + i, group: 'row' });
+988215	    PILOT.label('PRIORITY TARGET', cx + 30, cy - 120, { pri: 100, key: 'top', group: 'top' });
+988217	CHECK_JS = r'''
+988218	  const s = PILOT.labels(), sel = '#hud, [data-p-zone], .p-stick, #p-sheet, #card, #credit, .p-hud-sub, .p-ticker-host, #note, .p-stick-hint';
+988219	  const vis = e => { if (e.hidden || e.closest('[hidden]')) return false; const st = getComputedStyle(e); return st.display !== 'none' && st.visibility !== 'hidden' && +st.opacity >= .05; };
+988220	  const chrome = [...document.querySelectorAll(sel)].filter(vis).map(e => e.getBoundingClientRect()).filter(r => r.width > 1 && r.height > 1);
+988221	  const hit = (a, b) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
+988222	  const over = [], under = [], out = [];
+988223	  s.drawn.forEach((l, i) => {
+988224	    const b = l.box;
+988225	    s.drawn.slice(i + 1).forEach(m => { if (hit(b, m.box)) over.push(l.t + ' x ' + m.t); });
+988226	    chrome.forEach(r => { if (hit(b, [r.left, r.top, r.right, r.bottom])) under.push(l.t); });
+988227	    if (b[0] < 0 || b[1] < 0 || b[2] > innerWidth || b[3] > innerHeight) out.push(l.t);
+988228	  return { n: s.drawn.length, cap: s.cap, queued: s.queued, culled: s.culled, over, under: [...new Set(under)], out, names: s.drawn.map(l => l.t) };
+988229	def test_labels_declutter_avoid_chrome_and_cap_on_phone(served, browser):
+988230	    pg.evaluate(CROWD_JS); pg.wait_for_timeout(400)
+988231	    a = pg.evaluate(CHECK_JS)
+988232	    assert a['queued'] >= 53, a
+988233	    assert 4 <= a['cap'] <= 8 and 3 <= a['n'] <= a['cap'], f'phone: at most 8 labels (fewer as the view climbs), got {a["n"]} (cap {a["cap"]})'
+988234	    assert not a['over'], f'labels overprint each other: {a["over"]}'
+988235	    assert not a['under'], f'labels under controls: {a["under"]}'
+988236	    assert not a['out'], f'labels cut by the screen edge: {a["out"]}'
+988237	    assert 'PRIORITY TARGET' in a['names'], 'the highest-priority label must be placed'
+988238	    assert a['culled']['chrome'] >= 1 and a['culled']['cap'] + a['culled']['overlap'] >= 1, a['culled']
+988239	    b = pg.evaluate(CHECK_JS)
+988240	    c = pg.evaluate(CHECK_JS)
+988241	    assert set(b['names']) == set(c['names']), 'labels must hold their place between frames (no flicker)'
+988242	def test_labels_thin_out_when_high_and_widen_on_desktop(served, browser):
+988243	    ctx, pg, errs = _open(browser, served, 390, 844, alt=9000)
+988244	    assert a['cap'] <= 3 and a['n'] <= 3 and not a['over'] and not a['under'], a
+988245	    ctx, pg, errs2 = _open(browser, served, 1366, 768)
+988246	    d = pg.evaluate(CHECK_JS)
+988247	    assert d['cap'] >= 14 and d['n'] > 8 and not d['over'] and not d['under'] and not d['out'], d
+988248	RING_JS = r'''
+988249	  const e = document.activeElement; if (!e || e === document.body) return null;
+988250	  const s = getComputedStyle(e), cols = (s.boxShadow.match(/rgba?\([^)]+\)/g) || []);
+988251	  const spread = [...s.boxShadow.matchAll(/(?:inset\s+)?(?:rgba?\([^)]+\)\s+)?0px 0px 0px ([\d.]+)px/g)].map(m => +m[1]);
+988252	  return { id: (e.id ? '#' + e.id : e.tagName.toLowerCase() + '.' + (e.className || '')).slice(0, 60), outline: s.outlineStyle, ow: parseFloat(s.outlineWidth),
+988253	           oc: s.outlineColor, shadow: cols, spread: Math.max(0, ...spread) };
+988254	def _ring_ok(r):
+988255	    white = r['oc'] in ('rgb(255, 255, 255)', 'rgba(255, 255, 255, 1)')
+988256	    black = any(c in ('rgb(0, 0, 0)', 'rgba(0, 0, 0, 1)') for c in r['shadow'])
+988257	    return r['outline'] == 'solid' and r['ow'] >= 2 and white and black and r['spread'] >= 4   # 21:1 between the tones
+988258	def test_two_tone_focus_ring_at_rest_and_in_sheets(served, browser):
+988259	    for _ in range(25):
+988260	        pg.keyboard.press('Tab'); r = pg.evaluate(RING_JS)
+988261	        if not r or (seen and r['id'] == seen[0]):
+988262	        seen.append(r['id'])
+988263	        if not _ring_ok(r):
+988264	            bad.append(r)
+988265	    cats = pg.locator('[data-p-sheet-toggle]').filter(visible=True)
+988266	    for i in range(cats.count()):
+988267	        cats.nth(i).focus(); pg.keyboard.press('Enter'); pg.wait_for_timeout(200)
+988268	        for _ in range(6):
+988269	            pg.keyboard.press('Tab'); r = pg.evaluate(RING_JS)
+988270	            if r and not _ring_ok(r):
+988271	                bad.append(r)
+988272	        pg.keyboard.press('Escape'); pg.wait_for_timeout(120)
+988273	    assert len(seen) >= 4, f'Tab reaches too little: {seen}'
+988274	    assert not bad, f'controls without the two-tone ring: {bad[:6]}'
+988275	# fixtures for the measure's self-test: the same 12 px HUD line on 16 % glass with different halos
+988276	OLD_HALO = '0 0 2px #000, 0 0 3px #000, 0 0 8px #000c'
+988277	GA_HALO = '1px 0 0 #000,-1px 0 0 #000,0 1px 0 #000,0 -1px 0 #000,1px 1px 0 #000,-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000,0 0 3px #000'
+988278	GLASS = 'background:rgba(4,10,13,.16);backdrop-filter:blur(8px) saturate(.6);'
+988279	FIX = {   # name -> (style, expected over bright, expected over dark)
+988280	    'ga-halo': (GLASS + f'color:#fff;text-shadow:{GA_HALO}', 'pass', 'pass'),
+988281	    'ga-halo-cyan': (GLASS + f'color:#00ffff;text-shadow:{GA_HALO}', 'pass', 'pass'),
+988282	    'no-halo': (GLASS + 'color:#fff', 'fail', 'pass'),
+988283	    'soft-halo': (GLASS + 'color:#fff;text-shadow:0 0 8px #0006', 'fail', 'pass'),
+988284	    'blur-halo': (GLASS + f'color:#fff;text-shadow:{OLD_HALO}', 'fail', 'pass'),    # the string check passed this
+988285	    'dim-grey': (GLASS + f'color:#5a6070;text-shadow:{GA_HALO}', 'fail', 'fail'),
+988286	    'faded': (GLASS + f'color:#fff;opacity:.4;text-shadow:{OLD_HALO}', 'fail', 'fail'),
+988287	    'plate': ('background:rgba(11,14,20,.86);color:#fff', 'pass', 'pass'),
+988288	def test_measure_passes_readable_glass_and_fails_unreadable(browser):
+988289	    html = '<!doctype html><body style="margin:0;background:#000;font:12px ui-monospace,monospace">' + ''.join(
+988290	        f'<div style="position:fixed;z-index:5;left:10px;top:{10 + i * 40}px;padding:6px 10px;border-radius:8px;{s}"><span id="f-{k}">HDG 245° ALT 230 m SPD 120</span></div>'
+988291	        for i, (k, (s, _, _)) in enumerate(FIX.items())) + '</body>'
+988292	    for dpr in (2, 1):
+988293	        ctx = browser.new_context(viewport={'width': 390, 'height': 400}, device_scale_factor=dpr)
+988294	        pg = ctx.new_page(); pg.set_content(html)
+988295	        rows = LG.measure(pg, ('bright', 'dark'))
+988296	        got = {(r['id'].split('[')[0][3:], r['backdrop']): r['status'] for r in rows}
+988297	        wrong = [f'{k}/{bd}: {got.get((k, bd))} (want {want})' for k, (_, wb, wd) in FIX.items() for bd, want in (('bright', wb), ('dark', wd))
+988298	                 if got.get((k, bd)) != want]
+988299	        assert not wrong, f'dpr {dpr}: measure disagrees with the eye: {wrong}'
+988300	def test_glass_hud_text_is_legible_over_bright_and_dark_imagery(served, browser):
+988301	    rows = LG.measure(pg, LG.BACKDROPS, scope='#hud')
+988302	    assert [r for r in rows if r['status'] in ('pass', 'fail')], f'nothing measured in the HUD: {rows}'
+988303	    bad = LG.failures(rows)
+988304	    assert not bad, f'HUD text not legible on rendered pixels: {bad}'
+988305	    assert pg.evaluate("parseFloat(getComputedStyle(document.querySelector('.hud-strip')).backgroundColor.split(',')[3]) <= .2"), 'HUD glass alpha must stay <= 20 %'
+988306	TYPE_JS = r'''
+988307	  for (const e of document.body.querySelectorAll('*')) {
+988308	    if (e.id === 'pv' || e.closest('noscript, script, style, [aria-hidden="true"]')) continue;
+988309	    const own = [...e.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent.trim()).join('');
+988310	    if (!own) continue;
+988311	    const s = getComputedStyle(e); if (s.display === 'none' || s.visibility === 'hidden') continue;
+988312	    let hid = false; for (let n = e; n; n = n.parentElement) if (getComputedStyle(n).display === 'none') { hid = true; break; }
+988313	    const r = e.getBoundingClientRect(); if (hid || r.width < 1 || r.height < 1) continue;
+988314	    const icon = !/[A-Za-z0-9]/.test(own) && own.length <= 2;      // glyph icons (‹ ✕ ⓘ ▲) are exempt; font-size 0 = text swapped for an icon
+988315	    out.push({ id: (e.id ? '#' + e.id : e.tagName.toLowerCase() + '.' + String(e.className).split(' ')[0]) + '[' + own.slice(0, 16) + ']',
+988316	               fs: parseFloat(s.fontSize), mono: /mono|Menlo|Consolas/i.test(s.fontFamily), icon });
+988317	def test_one_type_scale_and_family_for_all_chrome(served, browser):
+988318	    found = pg.evaluate(TYPE_JS)
+988319	        cats.nth(i).click(); pg.wait_for_timeout(250)
+988320	        found += pg.evaluate(TYPE_JS)
+988321	    off = sorted({f"{t['id']} {t['fs']}px" for t in found if not t['icon'] and t['fs'] > 0 and t['fs'] not in SCALE})
+988322	    sans = sorted({t['id'] for t in found if not t['icon'] and not t['mono']})
+988323	    assert not off, f'text off the type scale {sorted(SCALE)}: {off[:12]}'
+988324	    assert not sans, f'chrome text not in the monospace family: {sans[:12]}'
+988325	"""Browser tests for the Pilot command sheet (theme/pilot-sheet.js + .css, declutter lane SHEET, GANGWAY-46).
+988326	Drone View UI v2 (UI2-LEAD): one bottom row of five category buttons, GO | VIEW | SUBS | GRID | MORE (GridAtlas mobile
+988327	row style). Each opens the one sheet showing its own groups: GO search with Go to merged in and Places (previous/card/next),
+988328	VIEW (MAP/SAT/STREET, RELIEF, DARK + chips), SUBS (Find substations with the UKPN switch and site list inside it, UKPN),
+988329	GRID (Grid, Vicinity, REPD sites, Lightning), MORE (other panels, Credits). Only one panel is open at a time; Escape steps
+988330	back to the category view, then closes and returns focus to the category button.
+988331	Builds pilot/ the way inject.py publishes it into a temp site, serves it on 127.0.0.1 with ?offline=1 and aborts every
+988332	non-local request. Needs the SHEET core patch in pilot.js (PILOT.panelTabs / hudRoute / panels). Skips without
+988333	Playwright/Chromium or without pilot-sheet.js. Screenshots: $PILOT_SHOTS (default /tmp/vk/declutter/build/sheet/shots).
+988334	Theme dir: this file's folder when it holds inject.py, else $PILOT_THEME.
+988335	Run: python3 -m pytest -q tools/explore/theme/test_pilot_sheet.py
+988336	import functools, http.server, importlib.util, os, shutil, socketserver, tempfile, threading
+988337	SHOTS = Path(os.environ.get('PILOT_SHOTS', '/tmp/vk/declutter/build/sheet/shots'))
+988338	SIZES = [(390, 844), (1366, 768)]
+988339	IDS = ['390x844', '1366x768']
+988340	TAP = 43.5
+988341	READY = (THEME / 'pilot-sheet.js').is_file() and 'panelTabs' in (THEME / 'pilot.js').read_text(encoding='utf-8')
+988342	pytestmark = pytest.mark.skipif(CH is None or not READY, reason='Playwright, pilot-sheet.js or the SHEET core patch unavailable')
+988343	    spec = importlib.util.spec_from_file_location('inject_sheet', THEME / 'inject.py')
+988344	    tmp = Path(tempfile.mkdtemp(prefix='pilot-sheet-test-'))
+988345	JS = r'''window.__ps = {
+988346	  vis: e => { if (!e) return false; const s = getComputedStyle(e), r = e.getBoundingClientRect();
+988347	    return s.display !== 'none' && s.visibility !== 'hidden' && +s.opacity > 0 && r.width > 0 && r.height > 0 && !e.closest('[hidden]'); },
+988348	  box: e => e.getBoundingClientRect(),
+988349	  ctrls: (root) => [...(root || document).querySelectorAll('button, a[href], input, select, [role=button]')].filter(__ps.vis),
+988350	  id: e => e.id ? '#' + e.id : e.tagName.toLowerCase() + (e.className && typeof e.className === 'string' ? '.' + e.className.trim().split(/\s+/).join('.') : '') + (e.textContent ? '[' + e.textContent.trim().slice(0, 18) + ']' : ''),
+988351	  top: e => { const r = e.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; const t = document.elementFromPoint(x, y); return !!t && (t === e || e.contains(t)); },
+988353	def _open(browser, url, w, h, reduced=True):
+988354	    pg.wait_for_function('window.PILOT && PILOT.sheet && document.getElementById("p-cat-go")')
+988355	    pg.evaluate(JS)
+988356	    pg.screenshot(path=str(SHOTS / f'{name}.png'))
+988357	CATS = ['go', 'view', 'subs', 'grid', 'more']
+988358	def _toggle(pg, cat='go'):
+988359	    pg.click(f'#p-cat-{cat}'); pg.wait_for_timeout(200)
+988360	def _row(pg, name):
+988361	    pg.click(f'#p-sheet [data-p-panel="{name}"]'); pg.wait_for_timeout(200)
+988362	def _shown_bodies(pg):
+988363	    return pg.evaluate('[...document.querySelectorAll("#p-sheet .p-pbody")].filter(b => !b.hidden).length')
+988364	# ---------------------------------------------------------------- at rest: one button, no rows of commands
+988365	@pytest.mark.parametrize('w,h', SIZES, ids=IDS)
+988366	def test_rest_one_category_row_no_command_rows(served, browser, w, h):
+988367	    r = pg.evaluate('''(() => { const A = __ps, v = s => [...document.querySelectorAll(s)].filter(A.vis).map(A.id);
+988368	      const cats = [...document.querySelectorAll('[data-p-cat]')];
+988369	      return { tabs: v('#p-tabs .pbtn'), gone: v('.p-subfind-hudbtn, .p-ukpn-hudbtn, .p-goto-open, .p-goto-map, .p-modes-bar, .p-dark-row, #b-prev, #b-next, #b-card'),
+988370	        cats: cats.map(t => { const b = A.box(t); return { id: t.getAttribute('data-p-cat'), zone: t.closest('[data-p-zone]') && t.closest('[data-p-zone]').getAttribute('data-p-zone'),
+988371	          ctl: t.getAttribute('aria-controls'), exp: t.getAttribute('aria-expanded'), text: t.textContent, size: [b.width, b.height],
+988372	          inView: b.right <= innerWidth && b.bottom <= innerHeight && b.left >= 0, onTop: A.top(t), y: Math.round(b.top) }; }),
+988373	        tabbed: PILOT.panels().filter(p => p.tab).map(p => p.name), panels: PILOT.panels().map(p => p.name), layers: v('[data-p-sheet-toggle]').filter(i => /LAYERS/.test(i)) }; })()''')
+988374	    assert not r['tabs'] and not r['tabbed'], f'panel tab row still drawn: {r["tabs"]} {r["tabbed"]}'
+988375	    assert not r['gone'], f'commands still floating over the map at rest: {r["gone"]}'
+988376	    assert [c['id'] for c in r['cats']] == CATS, r['cats']
+988377	    assert len({c['y'] for c in r['cats']}) == 1, f'the categories sit in one row: {r["cats"]}'
+988378	    for c in r['cats']:
+988379	        assert c['zone'] == 'br' and c['ctl'] == 'p-sheet' and c['exp'] == 'false' and c['text'] == c['id'].upper(), c
+988380	        assert min(c['size']) >= TAP and c['inView'] and c['onTop'], c
+988381	    for n in ('menu', 'goto', 'subfind', 'grid', 'vicinity', 'repd', 'lightning', 'ukpn'):
+988382	        assert n in r['panels'], (n, r['panels'])
+988383	    hit = pg.evaluate('''(() => { const A = __ps, row = document.getElementById('p-sheet-dock'), t = A.box(row);
+988384	      return A.ctrls().filter(e => !row.contains(e)).filter(e => { const b = A.box(e); return b.left < t.right && b.right > t.left && b.top < t.bottom && b.bottom > t.top; }).map(A.id); })()''')
+988385	    assert not hit, f'the category row overlaps {hit}'
+988386	# ---------------------------------------------------------------- open: every group in one sheet
+988387	def test_sheet_holds_every_group(served, browser, w, h):
+988389	    for i, cat in enumerate(CATS):
+988390	        tog = pg.locator(f'#p-cat-{cat}'); tog.focus(); pg.keyboard.press('Enter'); pg.wait_for_timeout(250)
+988391	        _shot(pg, f'sheet-{cat}-{w}x{h}')
+988392	        r = pg.evaluate('''(cat) => { const A = __ps, s = document.getElementById('p-sheet'), b = A.box(s), t = document.getElementById('p-cat-' + cat), tb = A.box(t);
+988393	          const q = document.getElementById('p-sheet-q');
+988394	          const has = sel => !!s.querySelector(sel) && A.vis(s.querySelector(sel));
+988395	          return { vis: A.vis(s), role: s.getAttribute('role'), title: document.getElementById('p-sheet-t').textContent, focusIn: s.contains(document.activeElement),
+988396	            exp: [...document.querySelectorAll('[data-p-cat]')].filter(x => x.getAttribute('aria-expanded') === 'true').map(x => x.getAttribute('data-p-cat')),
+988397	            toggleClear: tb.top >= b.bottom - 0.5 || tb.right <= b.left + 0.5, toggleTop: A.top(t),
+988398	            inView: b.top >= 0 && b.bottom <= innerHeight + 0.5 && b.left >= -0.5 && b.right <= innerWidth + 0.5,
+988399	            qFont: parseFloat(getComputedStyle(q).fontSize), qVis: A.vis(q),
+988400	            groups: { map: has('[data-p-mode="map"]'), sat: has('[data-p-mode="sat"]'), street: has('[data-p-mode="street"]'), relief: !!s.querySelector('[data-p-relief]'),
+988401	              dark: has('.p-dark-btn'), find: has('[data-p-panel="subfind"]'), grid: has('[data-p-panel="grid"]'), vicinity: has('[data-p-panel="vicinity"]'),
+988402	              repd: has('[data-p-panel="repd"]'), lightning: has('[data-p-panel="lightning"]'), prev: has('#b-prev'), card: has('#b-card'), next: has('#b-next'),
+988403	              places: has('[data-p-places]'), credits: has('[data-p-panel="credits"]'), go: has('.p-sheet-go'), subs: has('[data-p-sheet-subs]') },
+988404	            dupCopyright: A.vis(s.querySelector('[data-p-credits]')), hide: [...document.querySelectorAll('button')].filter(A.vis).filter(x => /HIDE/.test(x.textContent)).length,
+988405	            small: A.ctrls(s).filter(e => Math.min(A.box(e).width, A.box(e).height) < 43.5).map(A.id),
+988406	            covered: A.ctrls().filter(e => !s.contains(e) && !e.closest('#p-sheet-dock') && !A.top(e)).map(A.id),
+988407	            joy: A.vis(document.getElementById('joy')), fast: A.vis(document.getElementById('p-fast')) }; }''', cat)
+988408	        assert r['vis'] and r['role'] == 'region' and r['title'] == cat.upper() and r['focusIn'], (cat, r)
+988409	        assert r['exp'] == [cat] and r['toggleClear'] and r['toggleTop'], (cat, r)
+988410	        assert r['inView'], f'{cat}: sheet leaves the viewport'
+988411	        assert not r['hide'], 'no separate HIDE control: the category button and the sheet x close it'
+988412	        if cat == 'go':
+988413	            assert r['qVis'] and r['qFont'] >= 16, r
+988414	        assert not r['dupCopyright'], 'the © in the view row duplicates More > Credits'
+988415	        assert not r['small'], f'{cat}: controls under 44 px in the sheet: {r["small"]}'
+988416	        assert not r['covered'], f'{cat}: controls half-covered by the sheet: {r["covered"]}'
+988417	        if w < 900:
+988418	            assert not r['joy'] and not r['fast'], 'stick and FAST step aside while the sheet is open on a phone'
+988419	        for k, v in r['groups'].items():
+988420	            seen[k] = seen.get(k) or v
+988421	    missing = [k for k, v in seen.items() if not v]
+988422	    assert not missing, f'groups missing from every category: {missing}'
+988423	# ---------------------------------------------------------------- one panel at a time, back, Escape, focus
+988424	def test_one_panel_at_a_time_back_and_escape(served, browser, w, h):
+988425	    for name, title in (('grid', 'Grid'), ('vicinity', 'Vicinity'), ('repd', 'REPD sites'), ('lightning', 'Lightning')):
+988426	        if pg.evaluate('PILOT.openPanelName()') is None:
+988427	            _toggle(pg, 'subs' if name == 'vicinity' else 'grid')
+988428	        elif name == 'vicinity':
+988429	            _toggle(pg, 'subs')
+988430	        _row(pg, name)
+988431	        st = pg.evaluate('({ t: document.getElementById("p-sheet-t").textContent, open: PILOT.openPanelName(), back: __ps.vis(document.querySelector(".p-sheet-back")) })')
+988432	        assert st['open'] == name and st['t'] == title and st['back'], (name, st)
+988433	        assert _shown_bodies(pg) == 1, f'{name}: more than one panel body shown'
+988434	        if name == 'grid':
+988435	            _shot(pg, f'sheet-grid-{w}x{h}')
+988436	        pg.click('.p-sheet-back'); pg.wait_for_timeout(150)
+988437	        assert pg.evaluate('PILOT.openPanelName()') == 'menu'
+988438	        if name == 'vicinity':
+988439	            assert pg.get_attribute('#p-cat-subs', 'aria-expanded') == 'true', 'Vicinity lives under SUBS'
+988440	            _toggle(pg, 'grid')
+988441	    _row(pg, 'repd')
+988442	    assert pg.evaluate('PILOT.openPanelName()') == 'menu', 'Escape from a panel steps back to the home view first'
+988443	    assert pg.evaluate('PILOT.openPanelName()') is None
+988444	    assert pg.get_attribute('#p-cat-grid', 'aria-expanded') == 'false'
+988445	    assert pg.evaluate('document.activeElement && document.activeElement.id') == 'p-cat-grid', 'focus returns to the category button'
+988446	    # the category button closes whatever of its own is open; another category switches the sheet
+988447	    _toggle(pg, 'grid'); _row(pg, 'grid'); _toggle(pg, 'grid')
+988448	    _toggle(pg, 'grid'); _toggle(pg, 'view')
+988449	    assert pg.evaluate('PILOT.openPanelName()') == 'menu' and pg.get_attribute('#p-cat-view', 'aria-expanded') == 'true'
+988450	    pg.mouse.click(w // 2, int(h * 0.3)); pg.wait_for_timeout(200)
+988451	def test_panel_opened_from_outside_closes_straight_to_map(served, browser):
+988452	    pg.mouse.click(200, 400)                      # focus the page, outside the sheet
+988453	    pg.keyboard.press('b'); pg.wait_for_timeout(200)
+988454	    assert pg.evaluate('PILOT.openPanelName()') == 'subfind'
+988455	    assert pg.get_attribute('#p-cat-subs', 'aria-expanded') == 'true', 'SUBS shows its sheet is open whatever opened it'
+988456	    pg.locator('#p-sheet-t').focus(); pg.keyboard.press('Escape'); pg.wait_for_timeout(150)
+988457	# ---------------------------------------------------------------- Find substations: UKPN inside it
+988458	def test_find_substations_holds_ukpn_switch_and_list(served, browser, w, h):
+988459	    _toggle(pg, 'subs'); _row(pg, 'subfind')
+988460	    _shot(pg, f'sheet-find-{w}x{h}')
+988461	    r = pg.evaluate('''(() => { const A = __ps, x = document.querySelector('#p-sheet .p-sheet-find-x'), u = x && x.querySelector('[data-p-sheet-ukpn]');
+988462	      return { title: document.getElementById('p-sheet-t').textContent, x: !!x && A.vis(x), u: !!u && A.vis(u), pressed: u && u.getAttribute('aria-pressed'),
+988463	        layer: PILOT.layer('ukpn') ? PILOT.layer('ukpn').visible !== false : null, list: A.vis(x && x.querySelector('[data-p-panel="ukpn"]')),
+988464	        form: A.vis(document.getElementById('p-subfind-q')), qFont: parseFloat(getComputedStyle(document.getElementById('p-subfind-q')).fontSize),
+988465	        kv: [...document.querySelectorAll('[data-p-subfind-kv]')].filter(A.vis).length, radius: [...document.querySelectorAll('[data-p-subfind-r]')].filter(A.vis).length }; })()''')
+988466	    assert r['title'] == 'Find substations' and r['x'] and r['u'] and r['list'] and r['form'], r
+988467	    assert r['kv'] >= 3 and r['radius'] >= 2 and r['qFont'] >= 16, r
+988468	    assert r['pressed'] == ('true' if r['layer'] else 'false'), r
+988469	    pg.click('#p-sheet [data-p-sheet-ukpn]'); pg.wait_for_timeout(150)
+988470	    r2 = pg.evaluate('({ layer: PILOT.layer("ukpn").visible !== false, pressed: document.querySelector("[data-p-sheet-ukpn]").getAttribute("aria-pressed"), own: (document.querySelector(".p-ukpn-acts [aria-pressed]") || {}).getAttribute && document.querySelector(".p-ukpn-acts [aria-pressed]").getAttribute("aria-pressed") })')
+988471	    assert r2['layer'] != r['layer'] and r2['pressed'] == ('true' if r2['layer'] else 'false'), (r, r2)
+988472	    assert r2['own'] in (None, r2['pressed']), 'the UKPN panel\'s own "On map" switch must agree'
+988473	    pg.click('#p-sheet .p-sheet-find-x [data-p-panel="ukpn"]'); pg.wait_for_timeout(200)
+988474	    assert pg.evaluate('PILOT.openPanelName()') == 'ukpn' and _shown_bodies(pg) == 1
+988475	    assert pg.evaluate('PILOT.openPanelName()') == 'menu'
+988476	# ---------------------------------------------------------------- View: the modules' own controls, moved in
+988477	def test_view_group_drives_modes_and_dark(served, browser):
+988478	    _toggle(pg, 'view')
+988479	    pg.click('#p-sheet [data-p-mode="map"]'); pg.wait_for_timeout(150)
+988480	    assert pg.evaluate('PILOT.mode()') == 'map'
+988481	    pg.click('#p-sheet [data-p-mode="sat"]'); pg.wait_for_timeout(150)
+988482	    assert pg.evaluate('PILOT.mode()') == 'sat'
+988483	    pg.click('#p-sheet .p-dark-btn'); pg.wait_for_timeout(200)
+988484	    r = pg.evaluate('''({ on: document.documentElement.classList.contains('p-dark-on'), chips: [...document.querySelectorAll('#p-sheet .p-dark-chip')].filter(__ps.vis).length,
+988485	        top: [...document.querySelectorAll('#p-hud-top .p-dark-row, #p-hud-top .p-modes-bar')].length, open: PILOT.openPanelName() })''')
+988486	    _shot(pg, 'sheet-dark-390x844')
+988487	    assert r['on'] and r['chips'] >= 4, r           # 1 / 2 / 5 / 10 km + WIRE, re-rendered inside the sheet
+988488	    assert r['top'] == 0, 'DARK re-render must stay in the sheet, not come back to the HUD'
+988489	    assert r['open'] == 'menu', 'a View choice keeps the sheet open'
+988490	    pg.click('#p-sheet .p-dark-btn'); pg.wait_for_timeout(150)
+988491	    assert not pg.evaluate("document.documentElement.classList.contains('p-dark-on')")
+988492	# ---------------------------------------------------------------- search: Go to merged in
+988493	def test_search_goes_to_a_coordinate_and_subs_finds_nearest(served, browser):
+988494	    _toggle(pg)
+988495	    pg.fill('#p-sheet-q', '51.5, -0.12'); pg.click('.p-sheet-go'); pg.wait_for_timeout(600)
+988496	    r = pg.evaluate('({ open: PILOT.openPanelName(), goto: (document.getElementById("p-goto-q") || {}).value, st: (document.querySelector(".p-goto-status") || {}).textContent })')
+988497	    assert r['goto'] == '51.5, -0.12', r
+988498	    assert r['open'] is None or r['open'] == 'goto', r          # a direct hit flies and closes; otherwise results show in Go to
+988499	    _toggle(pg) if pg.evaluate('PILOT.openPanelName()') is None else None
+988500	    if pg.evaluate('PILOT.openPanelName()') != 'menu':
+988501	    pg.fill('#p-sheet-q', ''); pg.click('[data-p-sheet-subs]'); pg.wait_for_timeout(300)
+988502	    r = pg.evaluate('({ open: PILOT.openPanelName(), q: document.getElementById("p-subfind-q").value })')
+988503	    assert r['open'] == 'subfind' and ',' in r['q'], f'empty SUBS searches round the view centre: {r}'
+988504	def test_pick_on_map_and_typing_never_flies(served, browser):
+988505	    pg.fill('#p-sheet-q', 'wasd qe'); pg.wait_for_timeout(100)
+988506	    assert pg.evaluate('PILOT.openPanelName()') == 'menu', 'typing letters in the search must not trigger flight or module keys'
+988507	    # "Pick on map" has one home: the Go to panel (no HUD "Map" pill, UI2 KEYMAP / DUPLICATES.md #2)
+988508	    assert pg.locator('.p-goto-map').count() == 0
+988509	    pg.evaluate('PILOT.openPanel("goto")'); pg.wait_for_timeout(150)
+988510	    assert pg.inner_text('#p-sheet .p-goto-mapbtn') == 'Pick on map'
+988511	    pg.click('#p-sheet .p-goto-mapbtn'); pg.wait_for_timeout(200)
+988512	    assert pg.evaluate('PILOT.openPanelName()') is None, 'Pick on map closes the sheet for the overview picker'
+988513	# ---------------------------------------------------------------- Places and Credits
+988514	def test_places_prev_next_card_and_credits(served, browser):
+988515	    if not pg.evaluate('PILOT.places().length > 1'):
+988516	        pytest.skip('fewer than two places in places.json')
+988517	    assert pg.evaluate("document.body.classList.contains('p-card-off')"), 'the place card is hidden at rest'
+988518	    a = pg.evaluate('document.getElementById("c-name").textContent')
+988519	    pg.click('#p-sheet #b-next'); pg.wait_for_timeout(300)
+988520	    b = pg.evaluate('document.getElementById("c-name").textContent')
+988521	    assert a != b, 'Next place moves on'
+988522	    assert pg.inner_text('[data-p-sheet-place]') == b
+988523	    pg.evaluate('document.getElementById("card").classList.add("min")')
+988524	    pg.click('#p-sheet #b-card'); pg.wait_for_timeout(150)
+988525	    assert pg.evaluate('PILOT.openPanelName()') is None and not pg.evaluate('document.getElementById("card").classList.contains("min")'), 'Card shows the card and closes the sheet'
+988526	    assert pg.evaluate("!document.body.classList.contains('p-card-off') && __ps.vis(document.getElementById('card'))")
+988527	    pg.click('#c-close'); pg.wait_for_timeout(100)
+988528	    assert not pg.evaluate("__ps.vis(document.getElementById('card'))"), 'the card closes with its x'
+988529	    _toggle(pg, 'more'); _row(pg, 'credits')
+988530	    assert pg.evaluate('PILOT.openPanelName()') == 'credits' and _shown_bodies(pg) == 1
+988531	    assert 'Terrain' in pg.inner_text('#p-sheet')
+988532	def test_reduced_motion_no_running_animations(served, browser):
+988533	    ctx, pg, errs = _open(browser, served, 390, 844, reduced=True)
+988534	    r = pg.evaluate('document.getAnimations().filter(a => a.playState === "running" && a.effect && a.effect.target && a.effect.target.closest && a.effect.target.closest("#p-sheet, #p-sheet-dock")).length')
+988535	    assert r == 0
+988536	"""VIEW > Display switches in the category sheet (CATEGORIES lane patch on pilot-sheet.js). Adapted from the tests for the Drone View category row (theme/pilot-categories.js + .css, UI v2 lane CATEGORIES, TRAYLINE-62).
+988537	One bottom row of at most five GridAtlas-style category buttons (VIEW | SUBS | GRID | MORE). Each opens the one core
+988538	sheet (#p-sheet) with grouped sub-commands. Only one sheet is open at a time; it closes with x, Escape or the same
+988539	button. Module buttons, panel tabs and HUD rows are MOVED into the sheets (one node each), so their handlers still work.
+988540	non-local request. Runs at 390x844 and 1366x768. Skips without Playwright/Chromium or without pilot-categories.js.
+988541	Screenshots: $PILOT_SHOTS (default /tmp/vk/ui2/categories/shots-display).
+988542	Theme dir: this file's folder when it holds inject.py, else $PILOT_THEME (default the scratch copy).
+988543	Run: python3 -m pytest -q tools/explore/theme/test_pilot_categories.py
+988544	THEME = HERE if (HERE / 'inject.py').exists() else Path(os.environ.get('PILOT_THEME', '/tmp/vk/ui2/categories/wtfix/theme'))
+988545	SHOTS = Path(os.environ.get('PILOT_SHOTS', '/tmp/vk/ui2/categories/shots-display'))
+988546	READY = (THEME / 'pilot-sheet.js').is_file() and 'data-p-sheet-display' in (THEME / 'pilot-sheet.js').read_text(encoding='utf-8')
+988547	pytestmark = pytest.mark.skipif(CH is None or not READY, reason='Playwright or the VIEW > Display patch unavailable')
+988548	    spec = importlib.util.spec_from_file_location('inject_categories', THEME / 'inject.py')
+988549	    tmp = Path(tempfile.mkdtemp(prefix='pilot-categories-test-'))
+988550	JS = r'''window.__pc = {
+988551	  ctrls: root => [...(root || document).querySelectorAll('button, a[href], input, select, [role=button]')].filter(__pc.vis),
+988552	  open: () => { const s = document.getElementById('p-sheet'); return !!s && !s.hidden; },
+988553	  title: () => document.getElementById('p-sheet-t').textContent,
+988554	  shown: () => [...document.querySelectorAll('#p-sheet .p-sheet-b > .p-pbody')].filter(b => !b.hidden).length,
+988555	def _open(browser, url, w, h):
+988556	    ctx = browser.new_context(viewport={'width': w, 'height': h}, has_touch=w < 900, is_mobile=w < 900, reduced_motion='reduce')
+988557	    pg.goto(url + '?offline=1', wait_until='load', timeout=90000)
+988558	    pg.wait_for_function('window.PILOT && PILOT.sheet && document.getElementById("p-sheet-dock")')
+988559	    pg.wait_for_timeout(1800)   # past the second boot pass (late tabs / HUD rows)
+988560	def _cat(pg, c):
+988561	    pg.click(f'#pc-cat-{c}'); pg.wait_for_timeout(200)
+988562	def _cur(pg):
+988563	    return pg.evaluate('PILOT.categories.current()')
+988564	def test_view_display_switches_relay(served, browser, w, h):
+988565	    pg.click('#p-cat-view'); pg.wait_for_timeout(200)
+988566	    _shot(pg, f'view-display-{w}x{h}')
+988567	    st = lambda: pg.evaluate("""(() => { let t; PILOT.emit('ticker:query', { reply: x => t = x });
+988568	      const s = q => document.querySelector('[data-p-sheet-sw="' + q + '"]');
+988569	      return { hudVis: __pc.vis(s('hud')), tickVis: __pc.vis(s('ticker')), hud: s('hud').getAttribute('aria-checked'), tick: s('ticker').getAttribute('aria-checked'),
+988570	        hx: document.body.classList.contains('p-hudx'), hidden: t ? t.hidden : null,
+988571	        h: [s('hud'), s('ticker')].map(e => e.getBoundingClientRect().height),
+988572	        dup: document.querySelectorAll('#b-hudx').length }; })()""")
+988573	    a = st()
+988574	    assert a['hudVis'] and a['tickVis'] and min(a['h']) >= TAP and a['dup'] == 1, a
+988575	    assert a['hud'] == str(a['hx']).lower() and a['tick'] == str(not a['hidden']).lower(), a
+988576	    pg.click('[data-p-sheet-sw="ticker"]'); pg.wait_for_timeout(150)
+988577	    b = st(); assert b['hidden'] != a['hidden'] and b['tick'] == str(not b['hidden']).lower(), b
+988578	    hx0 = st()['hx']
+988579	    pg.click('[data-p-sheet-sw="hud"]'); pg.wait_for_timeout(200)
+988580	    assert pg.evaluate("document.body.classList.contains('p-hudx')") != hx0, 'HUD details did not change through #b-hudx'
+988581	    if w < 900 and not hx0:
+988582	        assert pg.evaluate('PILOT.openPanelName()') is None, 'phone: details on closes the sheet (never stacked)'
+988583	    pg.click('#p-cat-subs'); pg.wait_for_timeout(150)
+988584	    assert not pg.evaluate("__pc.vis(document.querySelector('[data-p-sheet-display]'))"), 'Display group only in VIEW'
+988585	"""Browser tests for the see-through flight stick (theme/pilot-stick.js, UI2 lane STICK, GIMBAL-38).
+988586	Owner 2026-12-06: see-through joystick, maybe forward/back buttons, almost transparent, not in the way of the full screen.
+988587	SPEC.md section 13: pilot-stick.js owns #p-bl / #joy / #joy-rail and moves the core's #p-fast; the core exposes
+988588	PILOT.stickInput({yaw, thr, lift}).
+988589	Two thumbs (UI2-LEAD): the disc lower left (turn + speed), the climb rail with forward / FAST / back lower right.
+988590	Never touches a real theme folder: the base theme (default: the UI2-LEAD worktree, /tmp/vk/ui2/wt/tools/explore/theme) is
+988591	copied to a scratch directory, the module is dropped in, and two variants are published with inject.py and served locally:
+988592	  - dropin:     the base exactly as it is plus pilot-stick.js/.css (its core hook PILOT.input, the v1 name)
+988593	  - integrated: the INTEGRATE.md edits applied (core PILOT.stickInput per SPEC.md section 13, #p-bl in layoutSlots, tests)
+988594	Most checks run on 'integrated' only (the machine is shared); 'dropin' gets a smoke test.
+988595	Every external host is aborted and the page runs with ?offline=1. Phones 390x844 and 375x667 (touch), desktop 1366x768.
+988596	Covers: see-through look (no fills, thin ring, faint knob, brighter only while touched, pixels behind the stick barely
+988597	change), 44 px targets, no overlap, bl zone budget, turn / speed / climb through the core, analogue control, forward and
+988598	back hold buttons (and switching them off), two-thumb input, FAST toggle and levels, flight cancel, the one-time hint,
+988599	reduced-motion safety, keyboard unchanged, focus ring, no vibration, and the theme's static suite on the integrated copy.
+988600	Skips without Playwright/Chromium.
+988601	Where it runs from: next to pilot-stick.js in theme/ (after integration), or from the lane folder with the theme at
+988602	$PILOT_THEME (default /tmp/vk/ui2/wt/tools/explore/theme). Screenshots: $PILOT_SHOTS (default /tmp/vk/ui2/stick/shots).
+988603	Run: python3 -m pytest -q tools/explore/theme/test_pilot_stick.py
+988604	import functools, http.server, importlib.util, io, os, re, shutil, socketserver, subprocess, sys, tempfile, threading
+988605	SRC = HERE if (HERE / 'pilot.js').is_file() else Path(os.environ.get('PILOT_THEME', '/tmp/vk/ui2/wt/tools/explore/theme'))
+988606	MOD = HERE if (HERE / 'pilot-stick.js').is_file() else SRC
+988607	SHOTS = Path(os.environ.get('PILOT_SHOTS', '/tmp/vk/ui2/stick/shots'))
+988608	VARIANTS = ('dropin', 'integrated')
+988609	INT = ('integrated',)
+988610	DISC, RAIL, FAST, FWD, BACK = '#joy .p-stick-disc', '#joy-rail', '#p-fast', '#p-stick-fwd', '#p-stick-back'
+988611	pytestmark = pytest.mark.skipif(CH is None or not (MOD / 'pilot-stick.js').is_file() or not (SRC / 'pilot.js').is_file(),
+988612	                                reason='Playwright, pilot-stick.js or the theme folder unavailable')
+988613	# ------------------------------------------------------------------ INTEGRATE.md edits (file, old, new); idempotent
+988614	HOOK_OLD = re.compile(r"  // ---- touch flight: theme/pilot-stick\.js \(one joystick\) feeds these channels through PILOT\.input \(DECLUTTER STICK\)\n.*?\n  \};\n", re.S)
+988615	HOOK = """  // ---- touch flight: theme/pilot-stick.js owns #joy (SPEC.md section 13) and feeds these channels through PILOT.stickInput
+988616	EDITS = [
+988617	    ('pilot.js', HOOK_OLD, HOOK),
+988618	    ('pilot.js', "    input.pitch = (kd.arrowup ? 1 : 0) - (kd.arrowdown ? 1 : 0) - stick.y * 0.6;\n"
+988619	                 "    input.thr = (kd.w ? 1 : 0) - (kd.s ? 1 : 0) + btnState.thr;\n",
+988620	                 "    input.pitch = (kd.arrowup ? 1 : 0) - (kd.arrowdown ? 1 : 0);\n"
+988621	                 "    input.thr = (kd.w ? 1 : 0) - (kd.s ? 1 : 0) + btnState.thr + stick.thr;\n"),
+988622	    ('pilot.js', "var fl = $('p-stick'), card", "var fl = $('p-bl'), card"),
+988623	    ('test_pilot_ticker.py', "'#hud, #hud *, #p-stick, #p-stick *,", "'#hud, #hud *, #p-bl, #p-bl *,"),
+988624	    ('test_pilot_subfind.py', "'#hud, #hud *, #p-stick, #p-stick *,", "'#hud, #hud *, #p-bl, #p-bl *,"),
+988626	def integrate(theme: Path) -> None:
+988627	    for name, old, new in EDITS:
+988628	        f = theme / name
+988629	        if not f.is_file():
+988630	        s = f.read_text(encoding='utf-8')
+988631	        if isinstance(old, re.Pattern):
+988632	            n = len(old.findall(s))
+988633	            if n == 0 and (new == '' or new in s):
+988634	                continue   # already applied
+988635	            assert n == 1, f'{name}: {old.pattern[:60]!r} matched {n} times; INTEGRATE.md is out of date'
+988636	            s = old.sub(lambda m: new, s)
+988638	            if new and new in s or (not new and old not in s):
+988640	            if name.startswith('test_') and old not in s:
+988641	                continue   # another lane rewrote that test's selector list (UI2-LEAD)
+988642	            assert s.count(old) == 1, f'{name}: {old[:60]!r} found {s.count(old)} times; INTEGRATE.md is out of date'
+988643	            s = s.replace(old, new)
+988644	        f.write_text(s, encoding='utf-8')
+988645	def _scratch(root: Path, variant: str) -> Path:
+988646	    theme = root / variant / 'theme'
+988647	    shutil.copytree(SRC, theme, ignore=shutil.ignore_patterns('__pycache__', '.pytest_cache'))
+988648	    for n in ('pilot-stick.js', 'pilot-stick.css', 'test_pilot_stick.py'):
+988649	        if (MOD / n).is_file() and MOD != theme:
+988650	            shutil.copyfile(MOD / n, theme / n)
+988651	    if variant == 'integrated':
+988652	        integrate(theme)
+988653	    return theme
+988654	def _publish(theme: Path) -> Path:
+988655	    spec = importlib.util.spec_from_file_location(f'inject_{theme.parent.name}', theme / 'inject.py')
+988656	    site = theme.parent / 'site'
+988659	    (site / 'index.html').write_text('<!doctype html><title>Explore Code</title><p>hub</p>')
+988660	    (site / 'favicon.ico').write_bytes(b'')
+988661	    (site / 'theme' / 'play-index.json').write_text('{}')
+988663	class _Quiet(http.server.SimpleHTTPRequestHandler):
+988666	def scratch():
+988667	    root = Path(tempfile.mkdtemp(prefix='pilot-stick-test-'))
+988668	    out, servers = {}, []
+988669	    for v in VARIANTS:
+988670	        theme = _scratch(root, v)
+988671	        site = _publish(theme)
+988672	        handler = functools.partial(_Quiet, directory=str(site))
+988673	        srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), handler)
+988674	        srv.daemon_threads = True
+988675	        threading.Thread(target=srv.serve_forever, daemon=True).start()
+988676	        servers.append(srv)
+988677	        out[v] = {'theme': theme, 'url': f'http://127.0.0.1:{srv.server_address[1]}/pilot/index.html'}
+988678	    yield out
+988679	    for s in servers:
+988680	        s.shutdown()
+988681	    shutil.rmtree(root, ignore_errors=True)
+988682	def _open(browser, url, w=390, h=844, reduced=False, hint_seen=True, ctx=None, init=None):
+988684	        ctx = browser.new_context(viewport={'width': w, 'height': h}, has_touch=w < 900, is_mobile=w < 900,
+988685	                                  reduced_motion='reduce' if reduced else 'no-preference')
+988686	        if hint_seen:
+988687	            ctx.add_init_script("try { localStorage.setItem('p-stick-hint', '1'); } catch (e) {}")
+988688	        if init:
+988689	            ctx.add_init_script(init)
+988690	    pg.wait_for_function('window.PILOT && PILOT.debug && PILOT.debug().ready && PILOT.stick', timeout=15000)
+988691	    pg.evaluate('PILOT.stop()')
+988692	def _cam(pg):
+988693	    return pg.evaluate('PILOT.camLL()')
+988694	def _centre(pg, sel):
+988695	    b = pg.locator(sel).bounding_box()
+988696	    return b['x'] + b['width'] / 2, b['y'] + b['height'] / 2, b
+988697	def _hold(pg, sel, fx, fy, ms):
+988698	    """Press the centre of sel, slide to (fx, fy) x half-size from the centre, hold ms, release. Returns the axes held."""
+988699	    cx, cy, b = _centre(pg, sel)
+988700	    pg.mouse.move(cx, cy); pg.mouse.down()
+988701	    if fx or fy:
+988702	        pg.mouse.move(cx + fx * b['width'] / 2, cy + fy * b['height'] / 2, steps=4)
+988704	    axes = pg.evaluate('PILOT.stick.axes()')
+988705	    pg.mouse.up()
+988706	    pg.wait_for_timeout(60)
+988707	    return axes
+988708	def _dh(a, b):
+988709	    return (b - a + 540) % 360 - 180
+988710	def _overlap(a, b):
+988711	    return a['x'] < b['x'] + b['width'] - 1 and b['x'] < a['x'] + a['width'] - 1 and a['y'] < b['y'] + b['height'] - 1 and b['y'] < a['y'] + a['height'] - 1
+988712	def _alpha(c):
+988713	    m = re.match(r'rgba?\(([^)]+)\)', c or '')
+988715	        return 1.0 if c and c not in ('transparent', 'none') else 0.0
+988716	    p = [float(x) for x in re.split(r'[\s,/]+', m.group(1).strip()) if x]
+988717	    return p[3] if len(p) > 3 else 1.0
+988718	STYLE_JS = '''sel => { const e = document.querySelector(sel), s = getComputedStyle(e);
+988719	  return {bg: s.backgroundColor, bc: s.borderTopColor, bw: parseFloat(s.borderTopWidth), op: +s.opacity, td: s.transitionDuration}; }'''
+988720	# bl-zone controls the ACCESS gate counts (same selector as test_pilot_declutter.py CTRL)
+988721	CTRL = ("a[href], button, input:not([type=hidden]), select, textarea, summary, [role=button], [role=menuitem], [role=tab], "
+988722	        "[role=switch], [role=checkbox], [role=radio], [role=slider], [role=application], [tabindex]:not([tabindex='-1'])")
+988723	BL_CTRLS_JS = '''ctrl => [...document.querySelectorAll('[data-p-zone="bl"]')].flatMap(z => [...z.querySelectorAll(ctrl)])
+988724	  .filter(e => e.id !== 'joy' && !e.closest('[aria-hidden="true"]') && getComputedStyle(e).display !== 'none' && e.getClientRects().length).map(e => e.id)'''
+988725	# ------------------------------------------------------------------ layout and accessibility
+988726	@pytest.mark.parametrize('variant,w,h', [('integrated', 390, 844), ('integrated', 375, 667), ('integrated', 430, 932), ('dropin', 390, 844)])
+988727	def test_phone_layout_two_thumbs_targets_zone(scratch, browser, variant, w, h):
+988728	    ctx, pg, errs = _open(browser, scratch[variant]['url'], w, h)
+988729	        r = pg.evaluate('''(() => {
+988730	          const box = s => { const e = document.querySelector(s); if (!e || !e.getClientRects().length) return null; const r = e.getBoundingClientRect(); return {x: r.x, y: r.y, width: r.width, height: r.height}; };
+988731	          const vis = e => !!e && getComputedStyle(e).display !== 'none' && e.getClientRects().length > 0;
+988732	          const top = s => { const b = box(s); const e = document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2); return !!e && !!e.closest('#p-bl'); };
+988733	          const parts = ['#joy .p-stick-disc', '#joy-rail', '#p-fast', '#p-stick-fwd', '#p-stick-back'];
+988734	          return {bl: box('#p-bl'), right: box('#p-stick-r'), joy: box('#joy'), parts: Object.fromEntries(parts.map(s => [s, box(s)])),
+988735	            card: box('#card'), credit: box('#credit'), dock: box('#p-sheet-dock'), tabs: vis(document.getElementById('p-tabs')) ? box('#p-tabs') : null,
+988736	            ticker: box('#p-ticker-edge'), keys: box('#keys'),
+988737	            zone: document.getElementById('p-bl').getAttribute('data-p-zone'), nJoy: document.querySelectorAll('#joy').length,
+988738	            fastIn: !!document.querySelector('#p-bl #p-fast'), nFast: document.querySelectorAll('#p-fast').length,
+988739	            holdVisible: [...document.querySelectorAll('[data-hold]')].filter(vis).length, holdPresent: document.querySelectorAll('[data-hold]').length,
+988740	            onTop: parts.filter(s => !top(s)), mode: PILOT.stick.mode(), hook: typeof PILOT.stickInput, railHidden: document.getElementById('joy-rail').closest('[aria-hidden="true"]') !== null};
+988741	        })()''')
+988742	        for k, b in r['parts'].items():
+988743	            assert b and b['width'] >= 44 and b['height'] >= 44, (k, b)
+988744	        assert min(r['joy']['width'], r['joy']['height']) >= 96, r['joy']
+988745	        s, rt = r['bl'], r['right']
+988746	        for b in (s, rt):
+988747	            assert b['x'] >= 0 and b['y'] >= 0 and b['x'] + b['width'] <= w and b['y'] + b['height'] <= h, b
+988748	        assert s['x'] + s['width'] <= w * 0.4, 'disc lower left'
+988749	        assert rt['x'] >= w * 0.6, 'climb rail and buttons lower right (right thumb)'
+988750	        assert rt['x'] - (s['x'] + s['width']) >= 100, 'the middle of the view stays clear'
+988751	        assert s['y'] > h * 0.55 and rt['y'] > h * 0.55, 'both low on the screen'
+988752	        assert r['zone'] == 'bl' and r['nJoy'] == 1 and r['nFast'] == 1 and r['fastIn'], r
+988753	        assert not r['railHidden'], 'the rail is visible to the gate (feature "climb rail")'
+988754	        assert r['holdVisible'] == 0, 'old hold buttons are gone'
+988755	        assert r['onTop'] == [], f'stick parts covered: {r["onTop"]}'
+988756	        for k in ('card', 'credit', 'tabs', 'dock', 'ticker', 'keys'):
+988757	            if r[k] and r[k]['height'] > 0:
+988758	                assert not _overlap(s, r[k]) and not _overlap(rt, r[k]), (k, s, rt, r[k])
+988759	        bl = pg.evaluate(BL_CTRLS_JS, CTRL)
+988760	        assert len(bl) <= 3, f'bottom-left zone budget is 3 controls besides #joy: {bl}'
+988761	        assert r['holdPresent'] == 0 and r['mode'] == 'hook'
+988762	        assert r['hook'] == 'function' or variant == 'dropin'   # UI v2: the core already carries the hook, so the drop-in sees it too
+988763	        SHOTS.mkdir(parents=True, exist_ok=True)
+988764	        pg.screenshot(path=str(SHOTS / f'stick-{w}-{variant}.png'))
+988765	def test_see_through_at_rest_brighter_only_while_touched(scratch, browser):
+988766	    ctx, pg, errs = _open(browser, scratch['integrated']['url'])
+988767	        st = lambda s: pg.evaluate(STYLE_JS, s)
+988768	        for sel in ('#p-bl', '#joy', DISC, RAIL, FAST, FWD, BACK, '#rail-knob', '#knob'):
+988769	            v = st(sel)
+988770	            assert _alpha(v['bg']) <= 0.1, f'{sel}: no fill at rest ({v["bg"]})'
+988771	            assert v['op'] == 1, 'colours, not opacity (opacity would hide it from assistive checks)'
+988772	        for sel in (DISC, FAST, FWD, BACK):
+988773	            assert v['bw'] <= 1.5 and _alpha(v['bc']) <= 0.5, f'{sel}: thin faint ring at rest ({v})'
+988774	        k0, d0 = st('#knob'), st(DISC)
+988775	        assert _alpha(k0['bc']) <= 0.6
+988776	        cx, cy, b = _centre(pg, DISC)
+988777	        pg.mouse.move(cx, cy); pg.mouse.down(); pg.mouse.move(cx + 10, cy, steps=2); pg.wait_for_timeout(250)
+988778	        k1, d1 = st('#knob'), st(DISC)
+988779	        pg.mouse.up(); pg.wait_for_timeout(300)
+988780	        k2, d2 = st('#knob'), st(DISC)
+988781	        assert _alpha(k1['bg']) > _alpha(k0['bg']) + 0.1 and d1['bc'] != d0['bc'], ('brighter while touched', k0, k1, d0, d1)
+988782	        assert k2['bg'] == k0['bg'] and d2['bc'] == d0['bc'], 'back to faint after release'
+988783	def test_pixels_behind_the_stick_barely_change(scratch, browser):
+988784	    from PIL import Image, ImageChops
+988785	        pg.evaluate('PILOT._timeScale = 0.1'); pg.wait_for_timeout(300)
+988786	        b = pg.locator('#joy').bounding_box()
+988787	        clip = {'x': b['x'], 'y': b['y'], 'width': b['width'], 'height': b['height']}
+988788	        shot = lambda: Image.open(io.BytesIO(pg.screenshot(clip=clip))).convert('L')
+988789	        hide = lambda on: pg.evaluate(f"document.getElementById('p-bl').style.visibility = '{'hidden' if on else ''}'")
+988790	        hide(True); pg.wait_for_timeout(120); a1 = shot(); pg.wait_for_timeout(120); a2 = shot()
+988791	        hide(False); pg.wait_for_timeout(120); s = shot()
+988792	        noise = sum(1 for p in ImageChops.difference(a1, a2).get_flattened_data() if p > 48)
+988793	        diff = sum(1 for p in ImageChops.difference(a1, s).get_flattened_data() if p > 48) - noise
+988794	        n = a1.width * a1.height
+988795	        assert diff / n < 0.12, f'the stick covers {diff / n:.0%} of its box with strong marks; it must stay see-through'
+988796	        assert diff / n > 0.004, 'but it must still be visible'
+988797	def test_aria_names_and_keyshortcuts(scratch, browser):
+988798	        r = pg.evaluate('''[...document.querySelectorAll('#joy, #p-fast, #p-stick-fwd, #p-stick-back')].map(e =>
+988799	          ({id: e.id, label: e.getAttribute('aria-label'), keys: e.getAttribute('aria-keyshortcuts'), focus: e.tabIndex >= 0}))''')
+988800	        assert len(r) == 4 and all(x['label'] and x['keys'] and x['focus'] for x in r), r
+988801	        assert pg.evaluate("document.getElementById('joy').getAttribute('role')") == 'application'
+988802	        help_ = pg.evaluate("(() => { const h = document.getElementById(document.getElementById('joy').getAttribute('aria-describedby')); return [h.hidden, h.textContent]; })()")
+988803	        assert help_[0] is True and help_[1].startswith('Disc:')
+988804	        own_text = pg.evaluate('''[...document.querySelectorAll('#p-bl *')].filter(e => !e.hidden && getComputedStyle(e).display !== 'none' &&
+988805	          [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim())).map(e => e.id || e.className)''')
+988806	        assert own_text == [], f'visible labels are CSS text with a halo, not text on a plate: {own_text}'
+988807	def test_focus_order_and_two_tone_ring(scratch, browser):
+988808	        pg.focus('#joy')
+988809	        order = ['joy']
+988811	            pg.keyboard.press('Tab'); order.append(pg.evaluate('document.activeElement.id'))
+988812	        assert order == ['joy', 'p-stick-fwd', 'p-fast', 'p-stick-back'], order
+988813	        pg.keyboard.press('Shift+Tab'); pg.keyboard.press('Shift+Tab')
+988814	        ring = pg.evaluate('''(() => { const s = getComputedStyle(document.activeElement); return [s.outlineStyle, parseFloat(s.outlineWidth), s.outlineColor, s.boxShadow]; })()''')
+988815	        assert ring[0] != 'none' and ring[1] >= 2 and ring[2] == 'rgb(255, 255, 255)' and ('rgba(0, 0, 0, 0.9)' in ring[3] or 'rgb(0, 0, 0)' in ring[3]), ring   # legibility lane: opaque black outer ring
+988816	# ------------------------------------------------------------------ flight through the core
+988817	@pytest.mark.parametrize('variant', VARIANTS)
+988818	def test_turn_left_and_right(scratch, browser, variant):
+988819	    ctx, pg, errs = _open(browser, scratch[variant]['url'])
+988820	        h0 = _cam(pg)['hdg']; ax = _hold(pg, DISC, 0.95, 0, 900); h1 = _cam(pg)['hdg']
+988821	        assert ax['yaw'] > 0.8 and abs(ax['thr']) < 0.05, ax
+988822	        assert _dh(h0, h1) > 15, (h0, h1)
+988823	        assert pg.evaluate('PILOT.stick.axes().yaw') == 0
+988824	        assert pg.evaluate("document.getElementById('knob').style.transform") == ''
+988825	        pg.wait_for_timeout(150); h2 = _cam(pg)['hdg']
+988826	        assert abs(_dh(h1, h2)) < 3, 'turning stops when released'
+988827	        _hold(pg, DISC, -0.95, 0, 900); h3 = _cam(pg)['hdg']
+988828	        assert _dh(h2, h3) < -15, (h2, h3)
+988829	@pytest.mark.parametrize('variant', INT)
+988830	def test_speed_up_holds_and_slows_analogue(scratch, browser, variant):
+988831	        assert _cam(pg)['speed'] < 1
+988832	        p0 = _cam(pg)['pitch'] if 'pitch' in _cam(pg) else None
+988833	        ax = _hold(pg, DISC, 0, -0.5, 1200); v_half = _cam(pg)['speed']
+988834	        assert 0.2 < ax['thr'] < 0.7, ax
+988835	        pg.evaluate('PILOT.stop()'); pg.wait_for_timeout(100)
+988836	        ax = _hold(pg, DISC, 0, -0.98, 1200); v_full = _cam(pg)['speed']
+988837	        assert ax['thr'] > 0.9, ax
+988838	        assert v_full > 18 and v_half < v_full * 0.8, (v_half, v_full)
+988839	        if p0 is not None:
+988840	            assert abs(_cam(pg)['pitch'] - p0) < 2, 'the stick no longer pitches the view'
+988841	        pg.wait_for_timeout(800); v_hold = _cam(pg)['speed']
+988842	        assert v_hold > v_full * 0.8, 'speed holds after release (cruise)'
+988843	        _hold(pg, DISC, 0, 0.98, 1500); v_slow = _cam(pg)['speed']
+988844	        assert v_slow < v_hold - 25 or v_slow < 1, (v_hold, v_slow)
+988845	        assert v_full <= 140 + 1, 'normal mode never passes the level 0 top speed'
+988846	def test_rail_climbs_and_descends(scratch, browser, variant):
+988847	        a0 = _cam(pg)['alt']; ax = _hold(pg, RAIL, 0, -0.95, 900); a1 = _cam(pg)['alt']
+988848	        assert ax['lift'] > 0.8 and ax['yaw'] == 0 and ax['thr'] == 0, ax
+988849	        assert a1 - a0 > 30, (a0, a1)
+988850	        assert pg.evaluate("document.getElementById('rail-knob').style.transform") == ''
+988851	        pg.wait_for_timeout(200); a2 = _cam(pg)['alt']
+988852	        assert abs(a2 - a1) < 8, 'height holds when released'
+988853	        _hold(pg, RAIL, 0, 0.95, 700); a3 = _cam(pg)['alt']
+988854	        assert a2 - a3 > 30, (a2, a3)
+988855	def test_forward_and_back_buttons_hold_to_move(scratch, browser, variant):
+988856	        ax = _hold(pg, FWD, 0, 0, 1200); v1 = _cam(pg)['speed']
+988857	        assert ax['thr'] == 1 and ax['yaw'] == 0, ax
+988858	        assert v1 > 18, v1
+988859	        assert pg.evaluate('PILOT.stick.axes().thr') == 0
+988860	        pg.wait_for_timeout(600); v2 = _cam(pg)['speed']
+988861	        assert v2 > v1 * 0.8, 'speed holds after release, like the stick'
+988862	        ax = _hold(pg, BACK, 0, 0, 2500); v3 = _cam(pg)['speed']
+988863	        assert ax['thr'] == -1, ax
+988864	        assert v3 < 2, f'holding back slows to a stop ({v2} -> {v3}); the core never flies backwards'
+988865	        assert pg.evaluate('PILOT.camLL().speed') >= 0
+988866	def test_buttons_are_optional_and_remembered(scratch, browser):
+988867	        assert pg.evaluate('PILOT.stick.buttons()') is True
+988868	        w_on = pg.locator('#p-stick-r').bounding_box()
+988869	        assert pg.evaluate('PILOT.stick.buttons(false)') is False
+988870	        assert not pg.locator(FWD).is_visible() and not pg.locator(BACK).is_visible() and pg.locator(FAST).is_visible()
+988871	        assert len(pg.evaluate(BL_CTRLS_JS, CTRL)) == 1
+988872	        pg.close()
+988873	        _, pg, errs2 = _open(browser, scratch['integrated']['url'], ctx=ctx)
+988874	        assert pg.evaluate('PILOT.stick.buttons()') is False, 'remembered (localStorage p-stick-fb)'
+988875	        assert pg.locator('#p-stick-r').bounding_box()['height'] < w_on['height']
+988876	        pg.evaluate('PILOT.stick.buttons(true)')
+988877	        assert pg.locator(FWD).is_visible() and pg.locator(BACK).is_visible()
+988878	        assert not errs and not errs2, errs + errs2
+988879	def test_two_thumbs_turn_and_climb_together(scratch, browser):
+988880	        px, py, pb = _centre(pg, DISC); rx, ry, rb = _centre(pg, RAIL)
+988882	        c0 = _cam(pg)
+988883	        pts = [{'x': px + pb['width'] * 0.45, 'y': py, 'id': 1}, {'x': rx, 'y': ry - rb['height'] * 0.45, 'id': 2}]
+988884	        cdp.send('Input.dispatchTouchEvent', {'type': 'touchStart', 'touchPoints': pts})
+988885	        ax = pg.evaluate('PILOT.stick.axes()')
+988886	        cdp.send('Input.dispatchTouchEvent', {'type': 'touchEnd', 'touchPoints': []})
+988887	        pg.wait_for_timeout(100)
+988888	        c1 = _cam(pg)
+988889	        assert ax['yaw'] > 0.6 and ax['lift'] > 0.6, ax
+988890	        assert _dh(c0['hdg'], c1['hdg']) > 10 and c1['alt'] - c0['alt'] > 20, (c0, c1)
+988891	        assert pg.evaluate('PILOT.stick.axes()') == {'yaw': 0, 'thr': 0, 'lift': 0}
+988892	def test_left_thumb_turns_while_right_thumb_speeds_up(scratch, browser):
+988893	        px, py, pb = _centre(pg, DISC); fx, fy, fb = _centre(pg, FWD)
+988894	        cdp.send('Input.dispatchTouchEvent', {'type': 'touchStart', 'touchPoints': [{'x': px - pb['width'] * 0.45, 'y': py, 'id': 1}, {'x': fx, 'y': fy, 'id': 2}]})
+988895	        assert ax['yaw'] < -0.6 and ax['thr'] == 1, ax
+988896	        assert _dh(c0['hdg'], c1['hdg']) < -10 and c1['speed'] > 15, (c0, c1)
+988897	def test_stick_takes_over_from_a_flight(scratch, browser, variant):
+988898	        for sel in (DISC, FWD):
+988899	            pg.evaluate('(() => { const c = PILOT.camLL(); PILOT.flyTo(c.lat + 0.4, c.lon).catch(() => {}); })()')
+988901	            assert pg.evaluate('PILOT.debug().flight') is not None
+988902	            _hold(pg, sel, 0.3 if sel == DISC else 0, 0, 150)
+988903	            assert pg.evaluate('PILOT.debug().flight') is None, sel
+988904	# ------------------------------------------------------------------ FAST
+988905	FAST_ST = "(() => { const b = document.getElementById('p-fast'); return [PILOT.fast(), b.getAttribute('data-label'), b.getAttribute('aria-pressed'), b.textContent]; })()"
+988906	def test_fast_toggle_and_keyboard_stay_in_step(scratch, browser, variant):
+988907	        st = lambda: pg.evaluate(FAST_ST)
+988908	        assert st() == [0, 'FAST', 'false', '']
+988909	        pg.click(FAST); assert st() == [1, 'F1', 'true', '']
+988910	        pg.click(FAST); assert st() == [0, 'FAST', 'false', ''], 'a tap is off <-> on, not the core 0-1-2-3 cycle'
+988911	        pg.keyboard.press('f'); pg.keyboard.press('f'); assert st() == [2, 'F2', 'true', ''], 'F still steps levels'
+988912	        pg.click(FAST); assert st() == [0, 'FAST', 'false', ''], 'tap when on = off'
+988913	        pg.keyboard.press('f'); pg.keyboard.press('Shift+F'); assert st()[0] == 0, 'Shift+F off'
+988914	def test_fast_levels_follow_the_stick(scratch, browser, variant):
+988915	        pg.click(FAST); pg.evaluate('PILOT._timeScale = 8')
+988916	        pg.mouse.move(cx, cy); pg.mouse.down(); pg.mouse.move(cx, cy - b['height'] * 0.49, steps=4)
+988917	        pg.wait_for_function('PILOT.fast() >= 2', timeout=15000)   # held fully up at the level's top speed
+988918	        pg.mouse.move(cx, cy + b['height'] * 0.49, steps=4)
+988919	        pg.wait_for_function('PILOT.fast() === 1 && PILOT.camLL().speed < 380', timeout=15000)
+988920	        pg.wait_for_timeout(600)
+988921	        down = pg.evaluate('[PILOT.fast(), PILOT.camLL().speed]')
+988922	        pg.mouse.up(); pg.evaluate('PILOT._timeScale = 1')
+988923	        assert down[0] == 1, ('slowing never switches FAST off by itself', down)
+988924	# ------------------------------------------------------------------ hint, motion, keyboard
+988925	def test_hint_shows_once_on_first_use_never_at_rest(scratch, browser):
+988926	    ctx, pg, errs = _open(browser, scratch['integrated']['url'], hint_seen=False)
+988928	        note = lambda: pg.evaluate("(() => { const n = document.getElementById('note'); return n.hidden ? '' : n.textContent; })()")
+988929	        assert 'Flight stick' not in note(), 'nothing extra at rest'
+988930	        _hold(pg, RAIL, 0, -0.3, 100)
+988931	        t = note()
+988932	        assert 'Flight stick' in t and 'climb' in t and 'FAST' in t, t
+988933	        nb = pg.locator('#note').bounding_box()
+988934	        for sel in ('#p-bl', '#p-stick-r'):
+988935	            assert not _overlap(nb, pg.locator(sel).bounding_box()), f'the hint must not cover the controls ({sel})'
+988936	        pg.screenshot(path=str(SHOTS / 'stick-390-hint.png'))
+988937	        assert pg.evaluate("localStorage.getItem('p-stick-hint')") == '1'
+988938	        _hold(pg, DISC, 0.3, 0, 100)
+988939	        assert 'Flight stick' not in note(), 'one time only'
+988940	def test_reduced_motion_is_safe(scratch, browser):
+988941	    q = "getComputedStyle(document.getElementById('knob')).transitionDuration"
+988942	    ctx, pg, _ = _open(browser, scratch['integrated']['url'])
+988943	        assert pg.evaluate(q) != '0s'
+988944	        assert pg.evaluate('PILOT.stick.reduced') is False
+988945	    ctx, pg, errs = _open(browser, scratch['integrated']['url'], reduced=True)
+988946	        assert pg.evaluate(q) == '0s'
+988947	        for sel in ('#rail-knob', DISC, FAST, FWD):
+988948	            assert pg.evaluate(f"getComputedStyle(document.querySelector('{sel}')).transitionDuration") == '0s', sel
+988949	        assert pg.evaluate('PILOT.stick.reduced') is True
+988950	        ax = _hold(pg, RAIL, 0, -0.98, 300)
+988951	        assert 0.5 < ax['lift'] <= 0.6 + 1e-9, f'climb and descend capped under reduced motion: {ax}'
+988952	        pg.wait_for_timeout(2500)
+988953	        lv = pg.evaluate('[PILOT.fast(), PILOT.camLL().speed]')
+988954	        assert lv[0] == 1, f'no automatic FAST level steps under reduced motion: {lv}'
+988955	        run = pg.evaluate("document.getAnimations().filter(a => a.playState === 'running' && a.effect && a.effect.target && a.effect.target.closest && a.effect.target.closest('#p-bl')).length")
+988956	        assert run == 0
+988957	def test_desktop_keyboard_unchanged_and_layout(scratch, browser, variant):
+988958	    ctx, pg, errs = _open(browser, scratch[variant]['url'], w=1366, h=768)
+988959	        pg.keyboard.down('w'); pg.keyboard.down('d'); pg.wait_for_timeout(700); pg.keyboard.up('w'); pg.keyboard.up('d')
+988960	        assert c1['speed'] > 10 and _dh(c0['hdg'], c1['hdg']) > 10, (c0, c1)
+988961	        pg.keyboard.down('e'); pg.wait_for_timeout(500); pg.keyboard.up('e')
+988962	        assert _cam(pg)['alt'] > c1['alt'] + 20
+988963	        pg.keyboard.press('f'); assert pg.get_attribute(FAST, 'data-label') == 'F1'
+988964	        boxes = pg.evaluate('''(() => { const b = s => { const e = document.querySelector(s); if (!e || !e.getClientRects().length) return null; const r = e.getBoundingClientRect(); return {x: r.x, y: r.y, width: r.width, height: r.height}; };
+988965	          return {bl: b('#p-bl'), joy: b('#joy'), card: b('#card'), keys: b('#keys'), credit: b('#credit'), pad: b('#pad')}; })()''')
+988966	        s = boxes['bl']
+988967	        assert s['x'] < 100 and s['y'] + s['height'] <= 768, 'lower left on wide screens too'
+988968	        assert min(boxes['joy']['width'], boxes['joy']['height']) >= 96
+988969	        for k in ('card', 'keys', 'credit', 'pad'):
+988970	            if boxes[k] and boxes[k]['height'] > 0:
+988971	                assert not _overlap(s, boxes[k]), (k, s, boxes[k])
+988972	        rt = pg.locator('#p-stick-r').bounding_box()
+988973	        assert rt['x'] > 683, 'right thumb cluster on the right'
+988974	        cat = pg.locator('#p-sheet-dock button').filter(visible=True)
+988975	        if cat.count():
+988976	            cat.first.click(); pg.wait_for_timeout(300)
+988977	            sh = pg.evaluate("(() => { const e = document.getElementById('p-sheet'); if (!e || !e.getClientRects().length || getComputedStyle(e).display === 'none') return null; const r = e.getBoundingClientRect(); return {x: r.x, y: r.y, width: r.width, height: r.height}; })()")
+988978	            if sh:
+988979	                rt2 = pg.locator('#p-stick-r').bounding_box()
+988980	                assert not _overlap(rt2, sh), ('an open side sheet never covers the right thumb', rt2, sh)
+988981	                vis = pg.evaluate("(() => { const b = document.getElementById('p-stick-fwd').getBoundingClientRect(); const e = document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2); return !!e && !!e.closest('#p-bl'); })()")
+988982	                assert vis
+988983	            SHOTS.mkdir(parents=True, exist_ok=True)
+988984	            pg.screenshot(path=str(SHOTS / 'stick-1366-sheet.png'))
+988986	        pg.screenshot(path=str(SHOTS / f'stick-1366-{variant}.png'))
+988987	def test_open_sheet_hides_stick_on_phone(scratch, browser):
+988988	        for cls in ('p-panel-open', 'p-sheet-open'):
+988989	            pg.evaluate(f"document.body.classList.add('{cls}')")
+988990	            assert pg.evaluate("getComputedStyle(document.getElementById('p-bl')).display") == 'none', cls
+988991	            pg.evaluate(f"document.body.classList.remove('{cls}')")
+988992	        assert pg.evaluate("getComputedStyle(document.getElementById('p-bl')).display") != 'none'
+988993	def test_sits_above_a_docked_bottom_row(scratch, browser):
+988994	        pg.evaluate('''(() => { const n = document.createElement('nav'); n.id = 'p-cats'; n.setAttribute('data-p-dock', '');
+988995	          n.style.cssText = 'position:fixed;left:0;right:0;bottom:40px;height:52px;z-index:7'; document.body.appendChild(n); PILOT.stick.place(); })()''')
+988996	        bl, cats = pg.locator('#p-bl').bounding_box(), pg.locator('#p-cats').bounding_box()
+988997	        assert bl['y'] + bl['height'] <= cats['y'] - 6, (bl, cats)
+988998	        pg.evaluate("document.getElementById('p-cats').remove(); PILOT.stick.place()")
+988999	        assert pg.locator('#p-bl').bounding_box()['y'] >= bl['y']
+989000	# ------------------------------------------------------------------ static rules
+989001	def test_module_is_haptic_free_and_self_contained():
+989002	    js = (MOD / 'pilot-stick.js').read_text()
+989003	    assert 'vibrate' not in js.replace('No vibration', ''), 'no haptics'
+989004	    assert 'fetch(' not in js and 'innerHTML' not in js
+989005	    assert 'FASTV' not in js and 'cam.yaw' not in js and 'cam.z' not in js, 'drives the core, never its internals'
+989006	    css = (MOD / 'pilot-stick.css').read_text()
+989007	    assert 'prefers-reduced-motion' in css and 'safe-area-inset-bottom' in css
+989008	    assert not re.search(r'@keyframes|animation\s*:(?!\s*none)', css), 'no animations'
+989009	def test_theme_static_suite_passes_on_integrated_copy(scratch):
+989010	    theme = scratch['integrated']['theme']
+989011	    r = subprocess.run([sys.executable, '-m', 'pytest', '-q', '-p', 'no:cacheprovider', str(theme / 'test_pilot_static.py')],
+989012	                       capture_output=True, text=True, cwd=str(theme))
+989013	    assert r.returncode == 0, r.stdout[-3000:] + r.stderr[-2000:]
+989196	def _subs_entry(pg):
+989197	    """Selector of the visible entry to Find substations: a v2 SUBS category button ([data-p-cat]) if it opens the
+989198	    panel itself, else the "Find substations" row of the command layer (opened through its category or PILOT.sheet)."""
+989199	    cat = '[data-p-cat="subs" i]'
+989200	    if pg.locator(cat).count() and pg.locator(cat).first.is_visible():
+989201	        if pg.locator(cat).first.get_attribute('data-p-panel') == 'subfind':
+989202	            return cat
+989203	        pg.click(cat); pg.wait_for_timeout(300)
+989204	    row = '#p-sheet [data-p-panel="subfind"]'
+989205	    if not (pg.locator(row).count() and pg.locator(row).first.is_visible()):
+989206	        pg.evaluate('window.PILOT && PILOT.sheet && PILOT.sheet.open && PILOT.sheet.open()'); pg.wait_for_timeout(300)
+989207	    assert pg.locator(row).first.is_visible(), 'no visible Find substations entry in the command layer'
+989211	  const hits = [...document.querySelectorAll('#hud, #hud *, #p-bl, #p-bl *, #p-tabs, #credit, .p-hud-right, .p-hud-left, .p-ticker, .p-ticker *, .p-dark-row, .p-dark-row *, .p-hud-top > .p-hud-sub')]
+989217	SMALL_JS = '''() => [...document.querySelectorAll('#p-sheet button, #p-sheet a.pbtn, #p-sheet a.p-subfind-link, #p-sheet input')]
+989223	    # no floating "Find substations" button over the view (owner addendum 2, DUPLICATES.md #4): the entry is the
+989224	    # command layer's SUBS category / "Find substations" row, a 44 px target that does not overlap the HUD or the stick
+989225	    assert pg.locator('.p-subfind-hudbtn').count() == 0
+989226	    assert pg.evaluate('!document.querySelector(\'.p-hud-sub[data-key="subfind"] button\')'), 'no button in a subfind HUD row'
+989227	    trig = _subs_entry(pg)
+989228	    hud = pg.evaluate(OVERLAP_JS, trig)
+989231	    assert b[2] - b[0] >= 44 and b[3] - b[1] >= 44, b
+989232	    pg.click(trig)
+989233	    pg.locator('#p-subfind-q').wait_for(state='visible', timeout=3000)
+989234	    if pg.evaluate('PILOT.openPanelName()'):
+989235	        pg.evaluate('PILOT.closePanel()')
+989236	    pg.keyboard.press('b')                                                              # the B key opens it with focus in the field
+989259	Covers malformed dates, a stale feed, a failed load, the snapshot fallback, local relevance, linked headlines, the
+989260	details card from the panel, reduced motion, the hide toggle, 44 px targets and no overlap with the HUD or controls.
+989261	Edge strip rules (owner, UI2 FULLSCREEN, EDGEWISE-12): one thin screen-wide strip on the bottom edge straight above the
+989262	attribution line; headlines only, each a link to its article; no status chip, no pause or close button, no tags, no
+989263	dates or ages; static under reduced motion; not drawn while offline or failed. Feed status and dates are checked
+989264	through ticker:query and the Pipeline News panel. Skips without Playwright/Chromium.
+989330	    return pg.evaluate('''(() => { const b = document.getElementById('p-ticker-edge');
+989331	      return b ? {state: b.dataset.state, motion: b.dataset.motion, label: b.getAttribute('aria-label') || '',
+989333	        links: [...b.querySelectorAll('ul.p-ticker-list a.p-ticker-item')].map(a => [a.textContent, a.href, a.target, a.rel]),
+989334	        text: b.textContent,
+989335	        chrome: b.querySelectorAll('button, .p-ticker-chip, .p-ticker-btn, [data-p-ticker-pause], [data-p-ticker-hide], .p-ticker-tag, .p-ticker-d, .p-ticker-msg').length} : null; })()''')
+989336	def _panel_dates(pg):
+989337	    """Pipeline News panel rows: headline title -> its date text (the strip itself carries no dates)."""
+989338	    return pg.evaluate('''Object.fromEntries([...document.querySelectorAll('.p-ticker-plist li')].filter(li => li.querySelector('a'))
+989339	      .map(li => [li.querySelector('a').textContent, li.querySelector('span') ? li.querySelector('span').textContent : '']))''')
+989340	def _no_labels(t):
+989342	    assert t['chrome'] == 0, t                       # no chip, pause, close, tag, date or message element in the strip
+989343	    assert not re.search(r'\b(LIVE|PARTIAL|STALE|SAVED|NO FEED|OFFLINE|NEAR|MARKET|CONSENTED|POLICY)\b|\bago\b|Date unavailable|Publisher date|Loading', t['text']), t['text']
+989344	def _details(pg, needle):
+989345	    """Open a headline's details card from the Pipeline News panel (the strip links straight to the article)."""
+989347	    pg.evaluate(f'[...document.querySelectorAll(".p-ticker-plist li")].find(li => li.textContent.includes({needle!r})).querySelector("[data-p-ticker-i]").click()')
+989348	    pg.wait_for_timeout(150)
+989354	    assert t and t['state'] == 'live' and _status(pg)['chip'].startswith('LIVE'), t
+989355	    _no_labels(t)
+989359	    by = _panel_dates(pg)                            # dates live in the Pipeline News panel (same rules, same order)
+989360	    assert by['Fixture headline 0'].endswith('3 h ago'), by
+989361	    assert by['Fixture headline 7'].startswith('First collected') and by['Fixture headline 7'].endswith('5 h ago'), by   # first_seen fallback
+989362	    assert by['Fixture headline 10'].endswith('2 days ago'), by      # date-only form
+989364	        assert by[f'Fixture headline {n}'] == 'Date unavailable', (n, by)
+989365	    assert by['Fixture headline 8'] == 'Date unavailable (ahead of this clock)', by
+989366	    # dated first (newest first), undated after, and the strip uses the same order
+989367	    dates = list(by.values())
+989368	    first_undated = next(i for i, d in enumerate(dates) if d.startswith('Date unavailable'))
+989369	    assert all(not d.startswith('Date unavailable') for d in dates[:first_undated]) and all(d.startswith('Date unavailable') for d in dates[first_undated:])
+989370	    assert [x.split(' — ')[0] for x in t['titles']] == list(by), (t['titles'], list(by))
+989371	    # details card for First collected says so
+989372	    _details(pg, 'Fixture headline 7')
+989378	    assert t['state'] == 'overdue' and st['chip'].startswith('STALE'), (t, st)
+989379	    assert 'refresh is overdue' in st['text'] and 'refresh is overdue' in t['label'], (t, st)   # said to screen readers, not drawn
+989383	    assert t['state'] == 'partial' and '40 sources succeeded, 9 failed' in _status(pg)['text'], t
+989384	    assert '40 sources succeeded, 9 failed' in pg.inner_text('.p-ticker-panel')   # the feed state lives in the panel
+989387	    assert _ticker(pg) is None, _ticker(pg)          # no strip at all: an empty strip would read as "no news"
+989388	    assert st['state'] == 'unavailable' and st['chip'] == 'NO FEED' and st['shown'] is False, st
+989389	    assert pg.evaluate('getComputedStyle(document.body).getPropertyValue("--p-edge").trim()') in ('0px', '0'), 'no space kept for a strip that is not there'
+989390	    assert 'unknown, not zero' in pg.inner_text('.p-ticker-panel')
+989396	    assert t['state'] == 'snapshot' and st['chip'].startswith('SAVED') and 'saved snapshot' in st['text'], (t, st)
+989400	    assert _ticker(pg) is None and _status(pg)['state'] == 'offline'
+989404	    m = [x for x in t['titles'] if 'system sell price' in x]
+989405	    assert m and '£81.50/MWh' in m[0] and '30 Oct 2026' in m[0], t    # last priced day, never the unpriced 31st; the day is in the headline
+989407	    _details(pg, 'system sell price')
+989408	    assert 'not a live quote' in pg.inner_text('#card')
+989426	    assert pg.evaluate('document.querySelectorAll("ul.p-ticker-list .p-ticker-near").length') == 0   # no tag in the strip
+989427	    assert _status(pg)['near'] == 3
+989428	    _details(pg, 'Developer buys site')
+989429	    assert pg.evaluate('document.querySelectorAll(".p-ticker-plist .p-ticker-near").length') == 3   # the panel says why
+989432	def test_headlines_are_links_and_details_card_has_pipeline_news_source(served, browser, w, h):
+989434	    assert t['motion'] == 'flowing', t
+989435	    by = {l[0]: l for l in t['links']}
+989436	    a = by['Fixture headline 1 — Fixture']
+989437	    assert a[1] == 'https://example.com/1' and a[2] == '_blank' and 'noopener' in a[3] and 'noreferrer' in a[3], a
+989438	    m = [l for l in t['links'] if 'system sell price' in l[0]]
+989439	    assert m and m[0][1] == PN_NEWS.split('#')[0], m          # the market item links to Pipeline News, which shows it
+989440	    assert pg.evaluate('document.querySelectorAll("#p-ticker-edge .p-ticker-copy a, #p-ticker-edge .p-ticker-copy [tabindex]").length') == 0   # the loop copy is inert
+989441	    _details(pg, 'Fixture headline 1')
+989446	    pg.evaluate('PILOT.closePanel && PILOT.closePanel()')
+989447	    assert _ticker(pg)['motion'] == 'held'        # reading a card holds the strip where it is
+989448	def test_reduced_motion_is_static_and_no_pause_button(served, browser):
+989451	    assert t['motion'] == 'static' and t['chrome'] == 0, t
+989453	    assert pg.evaluate('getComputedStyle(document.querySelector(".p-ticker-copy")).display') == 'none'
+989454	    assert pg.evaluate("document.getAnimations().filter(a => a.playState === 'running' && a.effect && a.effect.target && a.effect.target.closest && a.effect.target.closest('#p-ticker-edge')).length") == 0
+989455	    assert len(t['links']) == 2, t                # still linked
+989456	    ctx, pg, errs2, _ = _open(browser, served, live=two, price=False)
+989458	    pg.focus('#p-ticker-edge a.p-ticker-item')     # keyboard focus stops the loop (no pause button needed)
+989459	    assert _ticker(pg)['motion'] == 'static'
+989460	    pg.evaluate('document.activeElement.blur()')
+989461	    pg.dispatch_event('#p-ticker-edge a.p-ticker-item', 'pointerdown')   # a finger on the strip holds it
+989462	    assert _ticker(pg)['motion'] == 'held'
+989465	    assert _ticker(pg) is not None and pg.locator('[data-p-ticker-hide], [data-p-ticker-pause]').count() == 0
+989466	    pg.click('[data-p-ticker-toggle]')              # the one show/hide switch is in the Pipeline News panel
+989474	def test_layout_edge_strip_above_attribution_targets_and_no_overlap(served, browser, w, h):
+989479	    r = pg.evaluate('''(() => { const t = document.getElementById('p-ticker-edge'), box = t.getBoundingClientRect(), cr = document.getElementById('credit').getBoundingClientRect();
+989480	      const vis = e => { const s = getComputedStyle(e); return s.display !== 'none' && s.visibility !== 'hidden'; };
+989481	      const hit = (sel) => [...document.querySelectorAll(sel)].filter(vis)
+989484	      const links = [...t.querySelectorAll('ul.p-ticker-list a')].map(a => a.getBoundingClientRect()).filter(r => r.right > 0 && r.left < innerWidth);
+989485	      const bg = getComputedStyle(t).backgroundImage;
+989486	      return {box: [box.left, box.top, box.right, box.bottom], credit: [cr.top, cr.bottom], h: box.height,
+989487	              hits: hit('#hud, #hud *, #pad, #pad *, #p-fast, #p-tabs, #joy, #card, #p-sheet-dock, #p-sheet-dock *, .p-stick, .p-hud-left, .p-hud-right, .p-hud-status, .p-hud-top, .p-hud-bottom'),
+989488	              small: links.filter(r => r.height < 43.5).length, nLinks: links.length, bg,
+989489	              buttons: t.querySelectorAll('button').length, pe: getComputedStyle(t).pointerEvents}; })()''')
+989491	    assert r['nLinks'] and r['small'] == 0, r     # every visible headline is a 44 px tap target
+989492	    assert r['buttons'] == 0, r                   # no pause, no close, no chip
+989493	    assert 43.5 <= r['h'] <= 44.5, r              # 44 px reserved, of which only the lowest 24 px is drawn (thin band)
+989494	    assert 'transparent' in r['bg'] or 'rgba(0, 0, 0, 0)' in r['bg'], r
+989495	    assert r['pe'] == 'none', r                   # map drags pass through between headlines
+989496	    assert r['box'][0] == 0 and r['box'][2] == w, r   # screen-wide, edge to edge
+989497	    assert 'ticker' not in pg.evaluate('document.body.className'), 'body class must not match QA\'s [class*=ticker]'
+989498	    assert abs(r['box'][3] - r['credit'][0]) <= 0.5 and r['credit'][1] == h, r   # straight above the attribution line, which is the bottom edge
+989571	<details id="solar-design-studio"><summary><span class="number">01</span><span class="title">Grid Explorer<small>Walk, fly and design on real terrain</small></span></summary><div class="inside"><p>Walk and fly over real ground from Environment Agency LiDAR, then design on it. The GIS, SLD &amp; Financial Sandbox remains available among the earlier releases. Drone View now has its own section, 14.</p><a class="launch" href="https://globalgrid2050.com/energy-transition-simulator/202609282123/overlay.html">Open Grid Explorer &rarr;</a><details id="electrical-scene-explorer"><summary><span class="number">&#8611;</span><span class="title">Electrical Scene Explorer<small>Grid Explorer drawing prototype</small></span></summary><div class="inside"><p>Explore an illustrative electrical scene in 3D, inspect array geometry and follow modelled cable routes. Prototype, not a surveyed site or approved engineering design.</p><a class="launch" href="https://globalgrid2050.com/solar-design-studio/202609262041-site-world/">Open drawing prototype &rarr;</a></div></details><details id="energy-transition-simulator"><summary><span class="number">&#8611;</span><span class="title">Energy Transition Simulator<small>Solar farming with power grids, on real UK ground (preview)</small></span></summary><div class="inside"><p>Walk and fly anywhere in the UK over Environment Agency LiDAR, streamed where you arrive. Tables, trenches, lines and stations are modelled on the satellite, with source data, documentation and estimates distinguished. A preview, not a surveyed site or an approved engineering design.</p><a class="launch" href="https://globalgrid2050.com/energy-transition-simulator/202609282123/overlay.html">Open the simulator preview &rarr;</a></div></details><details id="grid-explorer-see-through"><summary><span class="number">&#8611;</span><span class="title">See Through<small>From the stars to one substation in 3D</small></span></summary><div class="inside"><p>Type the name of a UK substation and press GO to see the real map and an illustrative 3D model of that substation, combining mapped features with estimates. The same See Through app is also listed under Kuiper. Needs the internet.</p><a class="launch" href="https://ventusltd.github.io/kuiper-belt/see-through/">Open See Through &rarr;</a></div></details></div></details>
+989572	<details id="drone-view"><summary><span class="number">14</span><span class="title">Drone View<small>Fly over real UK terrain and the grid</small></span></summary><div class="inside"><p>Fly over real UK terrain and the grid: substations, lines, REPD sites and lightning screening, built for phones first. Illustrative, not a connection study.</p><a class="launch" href="https://code.globalgrid2050.com/explore-code/pilot/">Open Drone View &rarr;</a></div></details>
+989574	"""Drone View (Pilot) is its own homepage section, 14 (owner request,
+989575	6 Dec 2026 11:07 Europe/London). The entity ID is kept; it moved from under
+989576	Grid Explorer (01), which keeps a short pointer. The earlier release is kept."""
+989579	ID = "drone-view"
+989580	URL = "https://code.globalgrid2050.com/explore-code/pilot/"
+989581	class DroneViewEntryTests(unittest.TestCase):
+989582	    def test_drone_view_section(self):
+989588	        self.assertNotIn("parent_id", e)
+989589	        self.assertEqual(e["title"], "Drone View")
+989590	        self.assertEqual(d["view"]["items"][13], {"entity_id": ID, "open": False})
+989591	        self.assertEqual(d["view"]["items"][12]["entity_id"], "explore-code")
+989592	        self.assertEqual(len(d["view"]["items"]), 14)
+989593	        rel = {r["id"]: r for r in e["releases"]}
+989594	        self.assertEqual(e["operative_release_id"], "20261206-pilot")
+989595	        self.assertEqual(rel["20261206-pilot"]["url"], URL)
+989596	        self.assertEqual(rel["20261206-pilot"]["status"], "available")
+989597	        self.assertRegex(rel["20261206-pilot"]["source_ref"], r"^https://github\.com/Ventusltd/cosmic/commit/[0-9a-f]{40}$")
+989598	        self.assertIn("20261205-drone-view", rel, "earlier release retained")
+989599	        self.assertEqual(d["promotions"][-1]["to_release_id"], "20261206-pilot")
+989600	        self.assertEqual(m["records"][ID]["type"], "application")
+989601	        self.assertEqual(h.count('<details id="drone-view">'), 1)
+989602	        self.assertIn('<span class="number">14</span><span class="title">Drone View<small>', h)
+989603	        self.assertIn(f'href="{URL}">Open Drone View', h)
+989604	        self.assertLess(h.index('id="explore-code"'), h.index('id="drone-view"'))
+989605	        self.assertLess(h.index('id="drone-view"'), h.index('id="catalogueArchive"'))
+989606	        for word in ("lightning", "REPD", "substations"):
+989607	            self.assertIn(word, e["description"])
+989610	"""Section 01 is Grid Explorer: renamed from Solar Design Studio, links kept.
+989611	Drone View moved to its own section, 14 (owner request 6 Dec 2026); 01 keeps a
+989612	short pointer to it."""
+989626	        self.assertEqual(children, ["electrical-scene-explorer", "energy-transition-simulator", "grid-explorer-see-through"])
+989627	        for cid, url in (("grid-explorer-see-through", SEE),):
+989637	        for url in [SEE] + KEPT:
+989641	        self.assertNotIn('id="drone-view"', nest)
+989642	        self.assertTrue(g["description"].endswith("Drone View now has its own section, 14."))
+989643	        self.assertIn("Drone View now has its own section, 14.", nest)
+989645	        self.assertEqual(len(roots), 14)
+989674	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kuiper modular agent start</title><meta name="description" content="Canonical public engineering source keys for Gemini, Claude and ChatGPT"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/agents/"><style>body{background:#000;color:#fff;font:16px/1.6 monospace;max-width:960px;margin:32px auto;padding:0 20px}a{color:#66ccff}code{overflow-wrap:anywhere}section{border-top:1px solid #333}li{margin:12px 0}h2{font-size:18px}</style></head><body><header><p style="color:#66ccff">GLOBALGRID2050 / KUIPER</p><h1>Modular agent start</h1><p>One source directory for Gemini, Claude and ChatGPT. Default-branch observations, not production acceptance. Pages may lag; use raw text for the most recent committed index.</p><p><a href="../">Kuiper</a> · <a href="START.json">JSON</a> · <a href="START.md">Markdown</a> · <a href="https://raw.githubusercontent.com/Ventusltd/kuiper-belt/main/agents/START.md">Latest raw text</a></p><p>SHA-256: <code>959f22fc46adbcfc4e8a74986bf7251c71e97d47eb375d4f3b2343bfedc98427</code></p></header><main><section><h2>Ventusltd/gemini</h2><p>Branch: main · Commit time: 2026-12-05T10:34:18Z</p><p>Commit <code>bf5d9f7de72c07ce57ec64864ac5181cc46c8381</code><br>Tree <code>57033045ea7a6f3f46b9c73d81f7116d7a088472</code></p><ul><li><a href="https://github.com/Ventusltd/gemini/blob/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">context/ACTIVE_TASKS.md</a><br>Blob <code>ad4a941ce40f1feae6e8ec5881040cdf9e82ebc7</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md</code></li></ul></section><section><h2>Ventusltd/globalgrid2050</h2><p>Branch: main · Commit time: 2026-12-06T11:17:46Z</p><p>Commit <code>bec6cdd6af5aa0fa7a8c7abaf3a1f57dfbe851bc</code><br>Tree <code>ce7977c0257871b38df6de9d9010df8dbb03fee4</code></p><ul><li><a href="https://github.com/Ventusltd/globalgrid2050/blob/bec6cdd6af5aa0fa7a8c7abaf3a1f57dfbe851bc/index.html">index.html</a><br>Blob <code>cf1910cfb53034687a6679cf8ffbcc16d5a76f68</code><br><a href="https://raw.githubusercontent.com/Ventusltd/globalgrid2050/bec6cdd6af5aa0fa7a8c7abaf3a1f57dfbe851bc/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/globalgrid2050/bec6cdd6af5aa0fa7a8c7abaf3a1f57dfbe851bc/index.html</code></li></ul></section><section><h2>Ventusltd/gridatlas</h2><p>Branch: main · Commit time: 2026-12-06T02:18:23Z</p><p>Commit <code>98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5</code><br>Tree <code>824f5b23a19c188d8a5953c393f6f7f7361a98a4</code></p><ul><li><a href="https://github.com/Ventusltd/gridatlas/blob/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/track/recorder.mjs">tools/satnav/track/recorder.mjs</a><br>Blob <code>e276d7ee32243b731eb4db1cdaf2f720da4c9dbc</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/track/recorder.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/track/recorder.mjs</code></li><li><a href="https://github.com/Ventusltd/gridatlas/blob/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/walk/gate/handoff.mjs">tools/satnav/walk/gate/handoff.mjs</a><br>Blob <code>d10d92161c141e360eccf25e3d3221c476fb9503</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/walk/gate/handoff.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/98b5004c5eda9f2ed915fb6fca4b9bbcaa426ca5/tools/satnav/walk/gate/handoff.mjs</code></li></ul></section><section><h2>Ventusltd/neural-link-between-agents</h2><p>Branch: main · Commit time: 2026-12-06T02:58:50Z</p><p>Commit <code>598eff3f59afe11738d64cb14cb8befe5e37cdc2</code><br>Tree <code>7cd7b7ccc1793c2a58dfbce410a7fce47ce3fb5e</code></p><ul><li><a href="https://github.com/Ventusltd/neural-link-between-agents/blob/598eff3f59afe11738d64cb14cb8befe5e37cdc2/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</a><br>Blob <code>be7343585fa34776159aa278af804edfa1284794</code><br><a href="https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/598eff3f59afe11738d64cb14cb8befe5e37cdc2/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/598eff3f59afe11738d64cb14cb8befe5e37cdc2/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</code></li></ul></section><section><h2>Ventusltd/registry_of_all_content_in_repos_and_dependencies</h2><p>Branch: main · Commit time: 2026-12-05T10:34:38Z</p><p>Commit <code>2205a7abf98723f320f00aa4a0f6b648cf7109df</code><br>Tree <code>38ac9020e4d8ac1e15ed2626410c972bb09ea0af</code></p><ul><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">registry/kernel.json</a><br>Blob <code>de03a566ecea0b3cba39c81b077ee20f3b240917</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json</code></li><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">registry/graph_latest.json</a><br>Blob <code>6e9f5754fe6a08aa5b6415c33e7dfc2c073a17f1</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json</code></li></ul></section><section><h2>Ventusltd/satnav</h2><p>Branch: main · Commit time: 2026-11-29T20:06:53Z</p><p>Commit <code>ea69138ca5d5a9632233220e5cbe1cd3f1c83432</code><br>Tree <code>399a9ad60329a9ad8ad9e7f52ff27e378e064356</code></p><ul><li><a href="https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">scope/index.html</a><br>Blob <code>2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff</code><br><a href="https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html</code></li></ul></section><section><h2>Ventusltd/spiders</h2><p>Branch: main · Commit time: 2026-12-06T11:44:48Z</p><p>Commit <code>2bc0581badf4917fd17ba3b9df80b70b26243eb5</code><br>Tree <code>0cf2c8a8d76ef8224fa102e335751a7b8b051bc2</code></p><ul><li><a href="https://github.com/Ventusltd/spiders/blob/2bc0581badf4917fd17ba3b9df80b70b26243eb5/AI_NEW_REPO_MEMORY_LOADER.md">AI_NEW_REPO_MEMORY_LOADER.md</a><br>Blob <code>4c62805c441f6aab92015abb154a814f4b742735</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/2bc0581badf4917fd17ba3b9df80b70b26243eb5/AI_NEW_REPO_MEMORY_LOADER.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/2bc0581badf4917fd17ba3b9df80b70b26243eb5/AI_NEW_REPO_MEMORY_LOADER.md</code></li><li><a href="https://github.com/Ventusltd/spiders/blob/2bc0581badf4917fd17ba3b9df80b70b26243eb5/species/genome-spider/receipts/LATEST.json">species/genome-spider/receipts/LATEST.json</a><br>Blob <code>a92448e75a6a0832291a0ec32450b776034ce439</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/2bc0581badf4917fd17ba3b9df80b70b26243eb5/species/genome-spider/receipts/LATEST.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/2bc0581badf4917fd17ba3b9df80b70b26243eb5/species/genome-spider/receipts/LATEST.json</code></li></ul></section><section><h2>Ventusltd/vedic-</h2><p>Branch: main · Commit time: 2026-12-05T17:25:23Z</p><p>Commit <code>1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0</code><br>Tree <code>6f0e28a8786a096833e930ba8b5fb0b125facf42</code></p><ul><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">data/satnav-source-contracts.json</a><br>Blob <code>14f9e6991c887b970849085eba2f006041f73217</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json</code></li><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">docs/PAGED-COMMAND-REUSE.md</a><br>Blob <code>7b100d3edcaae9c7895abb17ebbb7dec742b5eab</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md</code></li></ul></section><section><h2>Ventusltd/ventus-grid-engine</h2><p>Branch: main · Commit time: 2026-11-29T15:10:36Z</p><p>Commit <code>ad566356a44e006682e956483d569f31ddbb9630</code><br>Tree <code>518d1e81b8807f4103896468f6a8296d256a4756</code></p><ul><li><a href="https://github.com/Ventusltd/ventus-grid-engine/blob/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">deeplink/contract.js</a><br>Blob <code>c0c9103f9198d2e8c76221fdc5138ad1e1f1da73</code><br><a href="https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js</code></li></ul></section></main></body></html>
 ```

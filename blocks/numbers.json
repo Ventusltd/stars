@@ -1,5 +1,5 @@
 {
- "next": 2894,
+ "next": 2908,
  "auto": {
   "chatgpt-audits:automation/{stamp}-five-hour-study/run_study.py": 64,
   "chatgpt-audits:automation/{stamp}-overnight-swarm/assemble_controller.py": 65,
@@ -2830,6 +2830,20 @@
   "cosmic:tools/explore/theme/test_pilot_ticker.py": 2890,
   "cosmic:tools/lidar/build_tiles.py": 2891,
   "cosmic:tools/lidar/fetch_dtm.py": 2892,
-  "globalgrid2050-homepage:tests/test_grid_explorer_labels.py": 2893
+  "globalgrid2050-homepage:tests/test_grid_explorer_labels.py": 2893,
+  "cosmic:tools/explore/theme/pilot-opening.js": 2894,
+  "cosmic:tools/explore/theme/pilot-sheet.js": 2895,
+  "cosmic:tools/explore/theme/pilot-stick.js": 2896,
+  "cosmic:tools/explore/theme/pilot_legibility.py": 2897,
+  "cosmic:tools/explore/theme/test_pilot_declutter.py": 2898,
+  "cosmic:tools/explore/theme/test_pilot_firstscreen.py": 2899,
+  "cosmic:tools/explore/theme/test_pilot_fullscreen.py": 2900,
+  "cosmic:tools/explore/theme/test_pilot_hud.py": 2901,
+  "cosmic:tools/explore/theme/test_pilot_keymap.py": 2902,
+  "cosmic:tools/explore/theme/test_pilot_legibility.py": 2903,
+  "cosmic:tools/explore/theme/test_pilot_sheet.py": 2904,
+  "cosmic:tools/explore/theme/test_pilot_sheet_display.py": 2905,
+  "cosmic:tools/explore/theme/test_pilot_stick.py": 2906,
+  "globalgrid2050-homepage:tests/test_drone_view_entry.py": 2907
  }
 }

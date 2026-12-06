@@ -1,27 +1,27 @@
 {
- "generated_utc": "2026-12-06T04:16:07.799Z",
+ "generated_utc": "2026-12-06T13:54:38.272Z",
  "note": "A family uses the families that define a name it needs; hubs are the most used.",
- "families_with_uses": 15944,
+ "families_with_uses": 16005,
  "hubs": [
   {
    "family": 172767,
    "name": "document",
-   "used_by": 3173
+   "used_by": 3176
   },
   {
    "family": 173796,
    "name": "document",
-   "used_by": 3173
+   "used_by": 3176
   },
   {
    "family": 176250,
    "name": "document",
-   "used_by": 3173
+   "used_by": 3176
   },
   {
    "family": 173891,
    "name": "window",
-   "used_by": 1745
+   "used_by": 1748
   },
   {
    "family": 70873,
@@ -61,7 +61,7 @@
   {
    "family": 164912,
    "name": "st",
-   "used_by": 404
+   "used_by": 410
   },
   {
    "family": 5175,
@@ -76,12 +76,12 @@
   {
    "family": 3938,
    "name": "esc",
-   "used_by": 375
+   "used_by": 376
   },
   {
    "family": 1199,
    "name": "esc",
-   "used_by": 371
+   "used_by": 372
   },
   {
    "family": 7364,
@@ -214,6 +214,11 @@
    "used_by": 181
   },
   {
+   "family": 65297,
+   "name": "esc",
+   "used_by": 181
+  },
+  {
    "family": 130544,
    "name": "origin",
    "used_by": 181
@@ -222,11 +227,6 @@
    "family": 144643,
    "name": "origin",
    "used_by": 181
-  },
-  {
-   "family": 65297,
-   "name": "esc",
-   "used_by": 180
   },
   {
    "family": 8597,
@@ -246,7 +246,7 @@
   {
    "family": 164893,
    "name": "cx",
-   "used_by": 174
+   "used_by": 175
   },
   {
    "family": 32733,
