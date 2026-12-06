@@ -1,7 +1,7 @@
 # Structure of globalgrid2050 architecture development
 
-Updated 2026-12-06 13:55 UTC by GitHub Actions. Top-down: globalgrid2050 architecture development, its repositories, the categories of the periodic table, the named blocks with their interdependencies, and the canonical modules of the engine in the engine graph's own order.
-The same structure, card by card, is `structure/graph.json` (129 KB, 141 cards, 455 links), registered for the Spider dashboard as **Structure of globalgrid2050 architecture development**. Amber is a block whose value is not yet settled; grey has no function inside yet.
+Updated 2026-12-06 22:05 UTC by GitHub Actions. Top-down: globalgrid2050 architecture development, its repositories, the categories of the periodic table, the named blocks with their interdependencies, and the canonical modules of the engine in the engine graph's own order.
+The same structure, card by card, is `structure/graph.json` (130 KB, 141 cards, 460 links), registered for the Spider dashboard as **Structure of globalgrid2050 architecture development**. Amber is a block whose value is not yet settled; grey has no function inside yet.
 
 ## Repositories (46)
 
@@ -23,6 +23,8 @@ flowchart TD
   estate --> n_Ventusltd_testcode
   n_Ventusltd_code_generator["code-generator · 10 blocks"]:::ok
   estate --> n_Ventusltd_code_generator
+  n_Ventusltd_neural_link_between_agents["neural-link-between-agents · 9 blocks"]:::ok
+  estate --> n_Ventusltd_neural_link_between_agents
   n_Ventusltd_pipelinenews["pipelinenews · 8 blocks"]:::ok
   estate --> n_Ventusltd_pipelinenews
   n_Ventusltd_cosmic["cosmic · 6 blocks"]:::ok
@@ -33,8 +35,6 @@ flowchart TD
   estate --> n_Ventusltd_claude
   n_Ventusltd_data_grid_gb["data-grid-gb · 4 blocks"]:::ok
   estate --> n_Ventusltd_data_grid_gb
-  n_Ventusltd_neural_link_between_agents["neural-link-between-agents · 4 blocks"]:::ok
-  estate --> n_Ventusltd_neural_link_between_agents
   n_Ventusltd_data_gridatlas["data-gridatlas · 3 blocks"]:::ok
   estate --> n_Ventusltd_data_gridatlas
   n_Ventusltd_galaxies_wafers["galaxies-wafers · 3 blocks"]:::ok
