@@ -1,47 +1,47 @@
 {
- "generated_utc": "2026-12-07T03:46:28.759Z",
+ "generated_utc": "2026-12-07T16:10:43.695Z",
  "note": "A family uses the families that define a name it needs; hubs are the most used.",
- "families_with_uses": 17545,
+ "families_with_uses": 17678,
  "hubs": [
   {
    "family": 172767,
    "name": "document",
-   "used_by": 3261
+   "used_by": 3275
   },
   {
    "family": 173796,
    "name": "document",
-   "used_by": 3261
+   "used_by": 3275
   },
   {
    "family": 176250,
    "name": "document",
-   "used_by": 3261
+   "used_by": 3275
   },
   {
    "family": 173891,
    "name": "window",
-   "used_by": 1728
+   "used_by": 1741
   },
   {
    "family": 191614,
    "name": "window",
-   "used_by": 1132
+   "used_by": 1144
   },
   {
    "family": 191678,
    "name": "window",
-   "used_by": 1132
+   "used_by": 1144
   },
   {
    "family": 70873,
    "name": "assert",
-   "used_by": 975
+   "used_by": 1008
   },
   {
    "family": 72282,
    "name": "invariant",
-   "used_by": 684
+   "used_by": 717
   },
   {
    "family": 1318,
@@ -51,22 +51,22 @@
   {
    "family": 146349,
    "name": "path",
-   "used_by": 530
+   "used_by": 538
+  },
+  {
+   "family": 77688,
+   "name": "assert",
+   "used_by": 518
   },
   {
    "family": 146501,
    "name": "path",
-   "used_by": 510
+   "used_by": 518
   },
   {
    "family": 134305,
    "name": "state",
    "used_by": 491
-  },
-  {
-   "family": 77688,
-   "name": "assert",
-   "used_by": 485
   },
   {
    "family": 164912,
@@ -81,12 +81,12 @@
   {
    "family": 3938,
    "name": "esc",
-   "used_by": 408
+   "used_by": 415
   },
   {
    "family": 1199,
    "name": "esc",
-   "used_by": 404
+   "used_by": 411
   },
   {
    "family": 5175,
@@ -94,14 +94,19 @@
    "used_by": 380
   },
   {
+   "family": 7364,
+   "name": "fetch",
+   "used_by": 374
+  },
+  {
    "family": 7992,
    "name": "fmt",
    "used_by": 373
   },
   {
-   "family": 7364,
+   "family": 130547,
    "name": "fetch",
-   "used_by": 372
+   "used_by": 359
   },
   {
    "family": 70695,
@@ -109,14 +114,9 @@
    "used_by": 357
   },
   {
-   "family": 130547,
-   "name": "fetch",
-   "used_by": 357
-  },
-  {
    "family": 169638,
    "name": "fetch",
-   "used_by": 354
+   "used_by": 356
   },
   {
    "family": 379,
@@ -179,14 +179,14 @@
    "used_by": 224
   },
   {
+   "family": 65297,
+   "name": "esc",
+   "used_by": 220
+  },
+  {
    "family": 151717,
    "name": "fmt",
    "used_by": 217
-  },
-  {
-   "family": 65297,
-   "name": "esc",
-   "used_by": 213
   },
   {
    "family": 151895,
@@ -194,29 +194,29 @@
    "used_by": 212
   },
   {
-   "family": 130262,
-   "name": "card",
-   "used_by": 199
+   "family": 775,
+   "name": "root",
+   "used_by": 202
   },
   {
    "family": 402,
    "name": "fetch",
-   "used_by": 198
+   "used_by": 200
   },
   {
    "family": 454,
    "name": "fetch",
-   "used_by": 198
+   "used_by": 200
   },
   {
    "family": 1085,
    "name": "fetch",
-   "used_by": 198
+   "used_by": 200
   },
   {
-   "family": 775,
-   "name": "root",
-   "used_by": 198
+   "family": 130262,
+   "name": "card",
+   "used_by": 199
   },
   {
    "family": 1595,

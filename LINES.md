@@ -1,6 +1,6 @@
 # Every unique line of code — Ventusltd public repositories
 
-603,760 unique lines, numbered 1 to 1,070,188. Generated 2026-12-07T03:48:24.879Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
+609,672 unique lines, numbered 1 to 1,084,209. Generated 2026-12-07T16:13:22.022Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
 
 ```text
 1	function byId(id) { return document.getElementById(id); }
@@ -603763,4 +603763,5916 @@
 1070186	    once(type, fn) { if (type === 'moveend') onceEnd.push(fn); return map; },
 1070187	    easeTo(o) { const was = ease; ease = null; if (was) moveend(); log.push(['easeTo', o]); ease = { from: { lng: st.center.lng, lat: st.center.lat, zoom: st.zoom, pitch: st.pitch, bearing: st.bearing }, o, t0: now, d: o.duration == null ? 500 : o.duration }; },
 1070188	    if (k >= 1) { ease = null; moveend(); }
+1070215	  * Shell change (SHELL-1 c; owner addendum 65) a pointer that moves to a generation whose shell id differs from the
+1070216	                shell that was live is refused unless it carries a "shell change" record: from, to, the reason and the
+1070217	                ruling (by the coordinator or the owner). Cartridge changes stay routine. A rollback to the generation
+1070218	                that was live just before writes its own record (kind "rollback"): it returns to a shell that already
+1070219	                passed this gate.
+1070224	                           [--shell-change REASON --ruling-by WHO [--ruling-note TEXT]]   when the shell id changes
+1070487	    return out + shell_change_problems(p)
+1070488	def shell_change_problems(p: dict, previous_shell: str | None = None) -> list[str]:
+1070489	    """A changed shell needs a record naming the change, its reason and its ruling (SHELL-1 c). <previous_shell> is the
+1070490	    shell of the generation that was live before; it defaults to what the pointer says (previous_shell)."""
+1070491	    prev, now = previous_shell or p.get('previous_shell'), (p.get('shell') or {}).get('id')
+1070492	    if not prev or not now or prev == now:
+1070494	    sc = p.get('shell_change') or {}
+1070495	    if sc.get('from') != prev or sc.get('to') != now:
+1070496	        return [f'the shell changed ({prev} -> {now}) and no "shell change" record names that change '
+1070497	                f'(drone_seal.py live --shell-change REASON --ruling-by coordinator|owner)']
+1070498	    if not str(sc.get('reason') or '').strip():
+1070499	        out.append('the "shell change" record gives no reason')
+1070500	    if not str((sc.get('ruling') or {}).get('by') or '').strip():
+1070501	        out.append('the "shell change" record names no ruling (by the coordinator or the owner)')
+1070523	    elif prev:
+1070524	        pshell = ((read_manifest(site / (GEN_PREFIX + prev)) or {}).get('shell') or {}).get('id')
+1070525	        if pshell and p.get('previous_shell') and p['previous_shell'] != pshell:
+1070526	            out.append(f'previous_shell {p["previous_shell"]} is not the shell of previous_generation {prev} ({pshell})')
+1070527	        elif pshell and 'previous_shell' in p:   # written under the rule (move always writes the key, null at first); a
+1070528	            # pointer written before the rule has no such key and is read as it was made (the deploy that lands it must not stop)
+1070529	            out += [x for x in shell_change_problems(p, pshell) if x not in out]
+1070530	POINTER_KEYS = ('schema', 'architecture', 'generation', 'previous_generation', 'previous_shell', 'shell_change', 'live_route', 'generation_route',
+1070550	def move(path: Path, generation: str | None, source: str, check: dict | None = None, shell_reason: str | None = None,
+1070551	         ruling_by: str | None = None, ruling_note: str | None = None) -> dict:
+1070553	    target generation's own manifest; the check for it must already be recorded (or be passed in). A move that changes
+1070554	    the shell needs shell_reason and ruling_by (SHELL-1 c); a rollback to the shell live just before records itself."""
+1070556	    rolling_back = generation is None
+1070568	    old_shell, new_shell = (old.get('shell') or {}).get('id'), p['shell']['id']
+1070569	    record = None
+1070570	    # a pointer written before this rule has no previous_shell key: its previous_generation was still the generation live
+1070571	    # just before it, so going back to it is a rollback like any other and never needs a ruling
+1070572	    before_rule = 'previous_shell' not in old
+1070573	    if old_shell and new_shell != old_shell:
+1070574	        if rolling_back and (new_shell == old.get('previous_shell') or before_rule):
+1070575	            record = {'from': old_shell, 'to': new_shell, 'kind': 'rollback',
+1070576	                      'reason': f'rollback to {generation}, live before {old.get("generation")}; its shell was live then',
+1070577	                      'ruling': {'by': (ruling_by or '').strip() or 'rollback'}}
+1070578	        elif (shell_reason or '').strip() and (ruling_by or '').strip():
+1070579	            record = {'from': old_shell, 'to': new_shell, 'kind': 'change', 'reason': shell_reason.strip(),
+1070580	                      'ruling': {'by': ruling_by.strip(), **({'note': ruling_note.strip()} if (ruling_note or '').strip() else {})}}
+1070582	            raise SystemExit(f'drone_seal REFUSED: generation {generation} changes the shell ({old_shell} -> {new_shell}). '
+1070583	                             'A shell change is an event: give --shell-change "the reason" and --ruling-by coordinator|owner.')
+1070584	    p |= {'previous_shell': old_shell, 'shell_change': record}
+1070601	             *([f'- Shell change: `{p["shell_change"].get("from")}` → `{p["shell_change"].get("to")}` ({p["shell_change"].get("kind")}): '
+1070602	                f'{p["shell_change"].get("reason")}; ruling by {(p["shell_change"].get("ruling") or {}).get("by")}'] if p.get('shell_change') else []),
+1070639	        x.add_argument('--ruling-by', help='who ruled on a shell change: the coordinator or the owner (SHELL-1 c)')
+1070640	    lv.add_argument('--shell-change', dest='shell_reason', help='why the shell changes (needed when the shell id differs)')
+1070641	    lv.add_argument('--ruling-note', help='the ruling, in a few words (optional)')
+1070661	        p = move(o.pointer, o.generation if o.cmd == 'live' else None, o.source, chk,
+1070662	                 getattr(o, 'shell_reason', None), o.ruling_by, getattr(o, 'ruling_note', None))
+1070683	"""A shell change is an event (SHELL-1 c; owner addendum 65). No network, no browser.
+1070684	The shell is the page and the core (index.html, pilot.js, pilot.css, gridnav-core.js; its id is in each generation's
+1070685	manifest). Moving the pointer to a generation whose shell id differs from the live one is refused unless a "shell
+1070686	change" record names the change, the reason and the ruling; a cartridge change stays routine; a rollback to the shell
+1070687	that was live just before records itself; a hand-edited pointer that drops the record is refused by the gate, also at
+1070688	deploy time, where the previous generation's own manifest decides what the old shell was.
+1070689	Run: python3 -m pytest -q tools/explore/ci/test_drone_shell_gate.py
+1070690	import hashlib, importlib.util, json
+1070699	df = _load('drone_fast_sg', HERE / 'drone_fast.py')
+1070701	inj = _load('inject_sg', THEME / 'inject.py')
+1070702	SHA = {k: k * 40 for k in 'abcd'}
+1070703	G = {'a': '202612070100-aaaaaaa', 'b': '202612070110-bbbbbbb', 'c': '202612070120-ccccccc'}
+1070704	WHEN = {'a': '2026-12-07T01:00:00Z', 'b': '2026-12-07T01:10:00Z', 'c': '2026-12-07T01:20:00Z'}
+1070705	def build(tmp: Path, k: str, edit=None) -> Path:
+1070706	    ec = tmp / k / 'explore-code'
+1070710	    (ec / 'pilot' / 'build.json').write_text(json.dumps({'sha': SHA[k], 'built_utc': WHEN[k]}))
+1070716	    ok = {'result': 'pass', 'utc': '2026-12-07T01:30:00Z'}
+1070718	def shell_edit(pilot: Path):      # one byte more in the core: a new shell id
+1070719	    f = pilot / 'pilot.js'; f.write_text(f.read_text(encoding='utf-8') + '\n', encoding='utf-8')
+1070720	def cartridge_edit(pilot: Path):  # a cartridge changes, the shell does not
+1070721	    f = pilot / 'pilot-ticker.js'; f.write_text(f.read_text(encoding='utf-8') + '\n', encoding='utf-8')
+1070724	    """G[a] live by the pointer; G[b] (shell changed) and G[c] (only a cartridge changed) published as previews."""
+1070726	    a = build(tmp_path, 'a'); df.publish(a, None, None, SHA['a'], WHEN['a'])
+1070727	    ds.move(ptr, G['a'], str(a), check(a, G['a']))
+1070728	    b = build(tmp_path, 'b', shell_edit); df.publish(b, a, ptr, SHA['b'], WHEN['b'])
+1070729	    c = build(tmp_path, 'c', cartridge_edit); df.publish(c, b, ptr, SHA['c'], WHEN['c'])
+1070730	    return ptr, c
+1070731	def shell_of(ec: Path, k: str) -> str:
+1070732	    return json.loads((ec / f'pilot-{G[k]}' / 'manifest.json').read_text())['shell']['id']
+1070733	def test_the_fixture_changes_the_shell_only_where_meant(world):
+1070734	    ptr, site = world
+1070735	    assert shell_of(site, 'b') != shell_of(site, 'a') and shell_of(site, 'c') == shell_of(site, 'a')
+1070736	def test_a_changed_shell_without_a_record_is_refused(world):
+1070737	    with pytest.raises(SystemExit, match='changes the shell'):
+1070738	        ds.move(ptr, G['b'], str(site), check(site, G['b']))
+1070739	    assert json.loads(ptr.read_text())['generation'] == G['a']   # the pointer did not move
+1070740	def test_a_cartridge_change_stays_routine(world):
+1070741	    p = ds.move(ptr, G['c'], str(site), check(site, G['c']))
+1070742	    assert p['generation'] == G['c'] and p['shell_change'] is None and ds.gate(ptr, site) == []
+1070743	def test_a_recorded_shell_change_goes_live_and_rolls_back(world):
+1070744	    p = ds.move(ptr, G['b'], str(site), check(site, G['b']), 'the isolation boundary (SHELL-1 a)', 'coordinator', 'night ruling 01:50Z')
+1070745	    sc = p['shell_change']
+1070746	    assert sc == {'from': shell_of(site, 'a'), 'to': shell_of(site, 'b'), 'kind': 'change', 'reason': 'the isolation boundary (SHELL-1 a)',
+1070747	                  'ruling': {'by': 'coordinator', 'note': 'night ruling 01:50Z'}}
+1070748	    assert ds.gate(ptr, site) == []
+1070749	    st = ds.state_md(json.loads(ptr.read_text()))
+1070750	    assert '- Shell change: ' in st and 'ruling by coordinator' in st
+1070751	    r = ds.move(ptr, None, str(site))   # rollback: back to the shell that was live just before, recorded by itself
+1070752	    assert r['generation'] == G['a'] and r['shell_change']['kind'] == 'rollback' and ds.gate(ptr, site) == []
+1070753	def test_a_record_needs_a_reason_and_a_ruling(world):
+1070754	    for reason, by in (('', 'owner'), ('why', ''), (None, None)):
+1070755	        with pytest.raises(SystemExit, match='changes the shell'):
+1070756	            ds.move(ptr, G['b'], str(site), check(site, G['b']), reason, by)
+1070757	def test_a_hand_edited_pointer_without_the_record_is_refused(world):
+1070758	    ds.move(ptr, G['b'], str(site), check(site, G['b']), 'the isolation boundary', 'owner')
+1070760	    p['shell_change'] = None
+1070761	    ptr.write_text(json.dumps(p))
+1070762	    assert any('shell changed' in x for x in ds.gate(ptr))          # the pointer alone
+1070763	    p['previous_shell'] = None                                          # and with the old shell id dropped as well:
+1070764	    # (the pointer alone can no longer tell; the deploy gate reads the site)
+1070765	    assert any('shell changed' in x for x in ds.gate(ptr, site))    # the previous generation's own manifest decides
+1070766	# ---- pointers written before this rule (SHELL-2, on Drone View 5). Drone View 5's pointer is made on main by the drone_seal.py
+1070767	# without this package, and Drone View 5 changes the shell (pilot.js), so the live pointer this package meets carries neither
+1070768	# previous_shell nor shell_change. The deploy that lands the package must not stop on it, and the way back from it must work.
+1070769	def made_before_the_rule(ptr: Path, site: Path) -> None:
+1070770	    ds.move(ptr, G['b'], str(site), check(site, G['b']), 'the move', 'coordinator')
+1070771	    del p['previous_shell'], p['shell_change']           # what drone_seal.py wrote before SHELL-1 c
+1070772	def test_a_pointer_made_before_the_rule_still_deploys(world):
+1070773	    made_before_the_rule(ptr, site)
+1070774	def test_a_pointer_made_before_the_rule_rolls_back_without_a_ruling(world):
+1070775	    r = ds.move(ptr, None, str(site))
+1070776	def test_the_first_move_under_the_rule_needs_the_record(world):
+1070777	    made_before_the_rule(ptr, site)                      # live: G[b]; G[c] has G[a]'s shell, so going there changes the shell
+1070778	        ds.move(ptr, G['c'], str(site), check(site, G['c']))
+1070779	    p = ds.move(ptr, G['c'], str(site), check(site, G['c']), 'back to the earlier shell', 'owner')
+1070780	    assert p['shell_change']['from'] == shell_of(site, 'b') and p['previous_shell'] == shell_of(site, 'b') and ds.gate(ptr, site) == []
+1070821	  notLoaded: /\bnot loaded\b/i, failed: /could not load|failed to load|unavailable/i, notBuilt: /not built|not in this release/i };
+1070822	// the ground attribute a ground row carries, and the words its row must then hold
+1070823	export const GROUND_ATTR = { 'terrain-model': /terrain model \(not LiDAR\)/, procedural: /\bprocedural\b/, measured: /\bmeasured \((EA|Environment Agency) LiDAR/, flat: /\bno heights\b/ };
+1070834	/** The problems with one layer row. state: 'on' | 'loading' | 'off' | 'notLoaded' | 'failed' | 'notBuilt' (what the layer really is);
+1070837	  if (id && state !== 'notBuilt' && MODEL_LAYERS.includes(String(id).replace(/^grid:/, '')) && checkLabel(t).length) out.push('a model layer whose row does not say how its things are placed or drawn (estimated, mapped, procedural, measured, LiDAR-derived)');
+1070862	    .concat(checkLayerRow('LiDAR substation meshes', 'on', 'meshes').length ? [] : ['model row should fail: LiDAR substation meshes'])
+1070863	    .concat(checkLayerRow('LiDAR substation meshes, not in this release', 'notBuilt', 'meshes').length ? ['not-built row should pass: LiDAR substation meshes, not in this release'] : []);
+1070867	// SHELL-1 a (owner addendum 65): a throwing cartridge stops alone, with a plain line on screen; everything else runs.
+1070868	//   node tools/explore/theme/headless/test_isolation.mjs        (A2's harness beside this file)
+1070870	// The theme is copied with two planted cartridges: pilot-zzdraw.js (its layer's draw throws every frame; it also has a
+1070871	// frame listener) and pilot-zzcount.js (healthy: counts its own draws and frames). The harness runs the page's own
+1070872	// scripts in node (no browser). A throw while a cartridge's script first runs reaches the window 'error' event only in a
+1070873	// browser, so that case is in test_pilot_isolation.py.
+1070881	  console.log(`headless isolation: skipped, no harness in ${HL} (pkg/A2 brings it; or set PILOT_HEADLESS)`);
+1070885	const SRC = process.env.PILOT_THEME ? path.resolve(process.env.PILOT_THEME) : path.resolve(HERE, '..');
+1070886	const THEME = fs.mkdtempSync(path.join(os.tmpdir(), 'dv-isolation-'));
+1070887	for (const f of fs.readdirSync(SRC)) { const p = path.join(SRC, f); if (fs.statSync(p).isFile()) fs.copyFileSync(p, path.join(THEME, f)); }
+1070888	fs.writeFileSync(path.join(THEME, 'pilot-zzdraw.js'), `(function () { var P = window.PILOT; P.module('zzdraw', { version: '1', owner: 'test' });
+1070889	  P.addLayer({ id: 'zzdraw-layer', order: 98, draw: function () { window.__zzDrawCalls = (window.__zzDrawCalls || 0) + 1; throw new Error('planted draw fault'); } });
+1070890	  P.onFrame(function () { window.__zzDrawFrames = (window.__zzDrawFrames || 0) + 1; }); })();\n`);
+1070891	fs.writeFileSync(path.join(THEME, 'pilot-zzcount.js'), `(function () { var P = window.PILOT; P.module('zzcount', { version: '1', owner: 'test' });
+1070892	  P.addLayer({ id: 'zzcount-layer', order: 97, draw: function () { window.__zzCountDraws = (window.__zzCountDraws || 0) + 1; } });
+1070893	  P.onFrame(function () { window.__zzCountFrames = (window.__zzCountFrames || 0) + 1; }); })();\n`);
+1070894	fs.writeFileSync(path.join(THEME, 'pilot-zztitle.js'), `(function () { window.PILOT.module('zztitle', { version: '1', owner: 'test', title: 'Planted title' }); })();\n`);
+1070895	const t = suite('isolation boundary (SHELL-1 a)');
+1070896	const page = openPage({ theme: THEME, url: '?offline=1' });
+1070897	page.allow(/^PILOT cartridge zzdraw /, 'the planted draw fault: the boundary logs it once before it stops the cartridge');
+1070898	page.allow(/^PILOT layer zzdraw-layer/, 'the planted draw fault, as the shell logged it before the boundary existed');
+1070900	page.frames(120);
+1070901	const counts = () => page.eval(() => ({ dc: window.__zzDrawCalls || 0, df: window.__zzDrawFrames || 0, cd: window.__zzCountDraws || 0, cf: window.__zzCountFrames || 0 }));
+1070902	const c1 = counts();
+1070903	t.ok('the shell has a cartridge list (PILOT.cartridges)', () => assert.equal(page.eval(() => typeof PILOT.cartridges), 'function'));
+1070904	const carts = page.eval(() => PILOT.cartridges());
+1070905	t.ok('exactly the throwing cartridge is stopped (no real cartridge is)', () =>
+1070906	  assert.deepEqual(carts.filter(c => c.stopped).map(c => c.id), ['zzdraw']));
+1070907	t.ok('a cartridge can name itself: PILOT.module(name, { title })', () =>
+1070908	  assert.equal((carts.find(c => c.id === 'zztitle') || {}).title, 'Planted title'));
+1070909	t.ok('a plain line on screen names it and says the rest is running', () => {
+1070910	  const s = page.eval(() => { const n = document.getElementById('note'); return n && !n.hidden ? n.textContent : ''; });
+1070911	  assert.match(s, /Zzdraw module stopped; the rest is running/); return s; });
+1070912	t.ok('it was called at most 3 times before it was stopped', () => assert.ok(c1.dc >= 1 && c1.dc <= 3, JSON.stringify(c1)));
+1070913	page.frames(90);
+1070914	const c2 = counts();
+1070915	t.ok('its layer is no longer drawn and its frame listener no longer called', () => assert.ok(c2.dc === c1.dc && c2.df === c1.df, JSON.stringify([c1, c2])));
+1070916	t.ok('the healthy cartridge keeps drawing and getting frames', () => assert.ok(c2.cd > c1.cd + 60 && c2.cf > c1.cf + 60, JSON.stringify([c1, c2])));
+1070917	const x0 = page.eval(() => [PILOT.cam.x, PILOT.cam.y]);
+1070918	page.keyDown('w'); page.frames(90); page.eval(() => window.__headless.key('keyup', 'w', {}));
+1070919	const x1 = page.eval(() => [PILOT.cam.x, PILOT.cam.y]);
+1070920	t.ok('holding W still flies the camera', () => { const d = Math.hypot(x1[0] - x0[0], x1[1] - x0[1]); assert.ok(d > 5, d); return Math.round(d) + ' m'; });
+1070921	const late = page.eval(() => PILOT.cartridges());   // after 300 frames the on-demand ones (pylons, walk here) have registered too
+1070922	t.ok('no two cartridges share a name on screen', () => {
+1070923	  const seen = {}; for (const c of late) (seen[c.title] = seen[c.title] || []).push(c.id);
+1070924	  assert.deepEqual(Object.entries(seen).filter(([, ids]) => ids.length > 1), []); return late.length + ' cartridges'; });
+1070926	fs.rmSync(THEME, { recursive: true, force: true });
+1070927	// TF15 (owner addendum 62): Drone View's "Layers and ground views" section in the GRID sheet (pilot-layers.js), the way
+1070928	// GridAtlas's Grid panel lists its layers and basemaps (Neural school/GA-LAYERS.md). Checks:
+1070929	//   rows       one row per layer and per ground view, in ENGINE-1's catalogue order and ids (grid-engine.mjs 0.1.2),
+1070930	//              with TF20's attributes: data-p-layer / data-p-ground-view, data-p-ground, data-p-state;
+1070931	//   unloaded   a switched-off file reads "off · not loaded (size)", never a count of 0 (unloaded-layer-reported-as-unloaded);
+1070932	//   switch     a tap on a row switches the original module (pilot-grid.js on[k], pilot-view.js view) and the row follows
+1070933	//              it through loading to on with its count; a file that fails reads "could not load", with Retry;
+1070934	//   grounds    each ground row says what the ground is made of (TF20's words); slate and the navigator switch come with
+1070935	//              TF1's PILOT.groundViews() and say "not in this release" until then; LiDAR follows arrival, no switch;
+1070936	//   engine     with PILOT.engine (catalogue, set) the same rows read the engine and taps go to engine.set (carry-over);
+1070937	//   kept       nothing existing is moved, hidden or reworded: every other sheet section, GRID's own rows and the VIEW
+1070938	//              radio ([data-p-view]) are the same before and after.
+1070939	// Run: node tools/explore/theme/headless/test_layers_panel.mjs   (PILOT_THEME=<tree>/tools/explore/theme)
+1070940	// Lane TF15. Apache-2.0. Grid data: OpenStreetMap contributors (ODbL) via GridAtlas atlas-v9.
+1070942	import { openPage, gaData } from './pilot-headless.mjs';
+1070945	const MODULE = path.join(THEME, 'pilot-layers.js');
+1070946	const t = suite('layers and ground views (GRID sheet)');
+1070947	t.ok('pilot-layers.js is in this tree', () => assert.ok(fs.existsSync(MODULE), 'no pilot-layers.js'));
+1070948	// TF20's checks (pkg/TF20-2 headless/model_words.mjs) when that file is in the tree; else the same two rules, copied.
+1070949	let checkGroundView, checkLayerRow;
+1070950	try { ({ checkGroundView, checkLayerRow } = await import('./model_words.mjs')); } catch (e) {
+1070951	  const GROUND = /terrain model \(not LiDAR\)|procedural|measured \((EA|Environment Agency) LiDAR|no heights|flat map/;
+1070952	  const ST = { loading: /\bloading\b/i, off: /\boff\b/i, notLoaded: /\bnot loaded\b/i, failed: /could not load/i };
+1070953	  checkGroundView = s => (GROUND.test(s) ? [] : ['does not say what the ground is']).concat(/\bmeasured\b/.test(s) && /LiDAR/.test(s) && !/\b(19|20)\d\d\b|survey year not stated/.test(s) ? ['LiDAR without its survey year'] : []);
+1070954	  checkLayerRow = (s, st) => (st && st !== 'on' && ST[st] && !ST[st].test(s) ? [`${st} not said`] : []).concat(/(^|[^\d.,])0 (sections?|sites?|lines?|projects?|pylons?)\b/i.test(s) ? ['a count of 0'] : []);
+1070955	const DS = { on: 'on', loading: 'loading', off: 'off', 'not-loaded': 'notLoaded', failed: 'failed' };
+1070958	const ENGINE_IDS = { grounds: ['sat', 'navigator', 'highway', 'map', 'slate', 'lidar'],
+1070959	  layers: ['grid:400', 'grid:275', 'grid:132', 'grid:66', 'pylons', 'grid:subs', 'repd', 'flow', 'labels', 'meshes', 'dated'] };
+1070960	const tagged = () => { const h = fs.readFileSync(path.join(THEME, 'pilot.html'), 'utf8'); return h.includes('src="pilot-layers.js"') || h.includes('content="pilot-layers.js'); };
+1070961	// what the page shows apart from this module: every other sheet section with its rows' words, GRID's own rows, VIEW's radio
+1070962	const KEPT = () => {
+1070963	  const home = document.querySelector('.p-sheet-home');
+1070964	  const secs = Array.from(home ? home.querySelectorAll('[data-p-sheet-cat]') : []).filter(s => !s.hasAttribute('data-p-layers'));
+1070965	  return { sections: secs.map(s => s.getAttribute('data-p-sheet-cat') + ':' + (s.getAttribute('aria-labelledby') || s.className)),
+1070966	    views: Array.from(document.querySelectorAll('[data-p-view]')).map(b => b.getAttribute('data-p-view') + '=' + (b.textContent || '').trim()),
+1070967	    gridRows: Array.from(document.querySelectorAll('[data-p-grid-on]')).map(b => b.getAttribute('data-p-grid-on') + '=' + (b.textContent || '').trim()) };
+1070968	const ROWS = () => Array.from(document.querySelectorAll('[data-p-layers] [data-p-layer], [data-p-layers] [data-p-ground-view]')).map(b => ({
+1070969	  layer: b.getAttribute('data-p-layer'), ground: b.getAttribute('data-p-ground-view'), kind: b.getAttribute('data-p-ground'),
+1070970	  state: b.getAttribute('data-p-state'), checked: b.getAttribute('aria-checked'), disabled: b.getAttribute('aria-disabled') === 'true',
+1070971	  text: (b.textContent || '').replace(/\s+/g, ' ').trim(), label: b.getAttribute('aria-label') || '' }));
+1070972	function open(opts = {}) {
+1070973	  const page = openPage({ theme: THEME, storage: OFF, ga: GA, ...opts });
+1070975	  page.run(400);
+1070976	  const before = page.eval(KEPT);
+1070977	  if (fs.existsSync(MODULE) && !page.eval(() => !!PILOT.layersPanel)) page.script(fs.readFileSync(MODULE, 'utf8'));   // the pilot.html hunk is WP01's
+1070978	  page.eval(() => { PILOT.openPanel('menu'); return 1; }); page.run(1200);
+1070979	  return { page, before };
+1070980	const row = (rows, id) => rows.find(r => r.layer === id || r.ground === id);
+1070981	if (fs.existsSync(MODULE)) {
+1070982	  if (!tagged()) t.note('pilot-layers.js is not named in this tree\'s pilot.html (the hunk is for WP01): loaded by the test after the page');
+1070983	  // ---------------------------------------------------------------- rows, unloaded, kept
+1070984	  const { page: a, before } = open();
+1070985	  let rows = a.eval(ROWS);
+1070986	  t.ok('one row per layer, in the engine\'s order and ids', () => assert.deepEqual(rows.filter(r => r.layer).map(r => r.layer), ENGINE_IDS.layers));
+1070987	  t.ok('one row per ground view, in the engine\'s order and ids', () => assert.deepEqual(rows.filter(r => r.ground).map(r => r.ground), ENGINE_IDS.grounds));
+1070988	  t.ok('every row carries data-p-state from TF20\'s contract (on, loading, off, not-loaded, failed)', () => rows.forEach(r => assert.ok(/^(on|loading|off|not-loaded|failed)$/.test(r.state), JSON.stringify(r))));
+1070989	  t.ok('a switched-off file reads off and not loaded, with its size, never 0', () => {
+1070990	    for (const k of ['400', '275', '132', '66', 'subs']) {
+1070991	      const r = row(rows, 'grid:' + k); assert.equal(r.state, 'off', k); assert.equal(r.checked, 'false', k);
+1070992	      assert.match(r.text, /\boff · not loaded \(\d+(\.\d)? MB\)/, r.text); assert.deepEqual(checkLayerRow(r.text, 'notLoaded'), [], r.text);
+1070994	  t.ok('no row anywhere shows a count of 0', () => rows.forEach(r => assert.ok(!/(^|[^\d.,])0 (sections?|sites?|lines?|projects?|pylons?|tiles?)\b/.test(r.text), r.text)));
+1070995	  t.ok('each row says its state in words (TF20)', () => rows.filter(r => r.layer && r.state !== 'on').forEach(r => assert.deepEqual(checkLayerRow(r.text, DS[r.state]), [], r.text)));
+1070996	  t.ok('each ground row says what the ground is made of (TF20)', () => rows.filter(r => r.ground).forEach(r => assert.deepEqual(checkGroundView(r.text), [], r.text)));
+1070997	  t.ok('ground kinds: terrain model, procedural, flat, measured', () => assert.deepEqual(rows.filter(r => r.ground).map(r => r.ground + ':' + r.kind),
+1070998	    ['sat:terrain-model', 'navigator:procedural', 'highway:procedural', 'map:flat', 'slate:procedural', 'lidar:measured']));
+1070999	  // in the Satellite view the ground in force is the photographs, or, while imagery is offline (the credit line says so;
+1071000	  // the harness refuses imagery), the stylised grid: exactly one of the two rows is on, never both
+1071001	  const offline = a.eval(() => /Imagery offline/.test((document.getElementById('credit') || {}).textContent || ''));
+1071002	  const native = a.eval(() => typeof PILOT.groundViews === 'function');   // TF1's ground entries are in this tree's core
+1071003	  t.ok('at start one ground is in force: Satellite, or the navigator while imagery is offline', () => {
+1071004	    assert.equal(row(rows, 'sat').checked, offline ? 'false' : 'true'); assert.equal(row(rows, 'navigator').checked, offline ? 'true' : 'false');
+1071005	    if (offline) assert.match(row(rows, 'sat').text, /imagery offline: the stylised grid stands in|\boff\b/, row(rows, 'sat').text);
+1071006	    assert.equal(row(rows, 'highway').checked, 'false'); assert.equal(row(rows, 'map').checked, 'false');
+1071007	  // TF20's LAYER_WORDS (pkg/TF20-4 f559698): a model layer's row says how its things are placed and drawn
+1071008	  t.ok('the pylons row says estimated positions, procedural shape and sag (TF20)', () => assert.ok(row(rows, 'pylons').text.includes('Pylons: estimated positions (mapped points of the line); shape and sag procedural (by voltage class)'), row(rows, 'pylons').text));
+1071009	  t.ok('the substations row says mapped points and outlines, procedural columns (TF20)', () => assert.ok(row(rows, 'grid:subs').text.includes('Substations: mapped points and outlines (OpenStreetMap); columns by voltage class (procedural)'), row(rows, 'grid:subs').text));
+1071010	  t.ok('labels, meshes and dated views have no switch here, and say so', () => {
+1071011	    assert.ok(row(rows, 'labels').disabled && /no switch of their own yet/.test(row(rows, 'labels').text));
+1071012	    for (const id of ['meshes', 'dated']) assert.ok(row(rows, id).disabled && row(rows, id).state === 'not-loaded' && /not loaded · not in this release/.test(row(rows, id).text), id + ': ' + row(rows, id).text);
+1071013	  t.ok('flow, switched on but not drawn, says "off here" and why (coordinator\'s words)', () => {
+1071014	    const r = row(rows, 'flow');
+1071015	    if (a.eval(() => PILOT.darkfx && PILOT.darkfx.status().on && !PILOT.darkfx.status().active)) assert.match(r.text, /off here · its switch is on; drawn only with the dark grid \(VIEW\)/, r.text);
+1071016	    else assert.ok(/^(on|off)$/.test(r.state), r.text);
+1071017	  t.ok('the section lives in the GRID category, after GRID\'s own section', () => assert.deepEqual(a.eval(() => {
+1071018	    const s = document.querySelector('[data-p-layers]'), prev = s && s.previousElementSibling;
+1071019	    return [s && s.getAttribute('data-p-sheet-cat'), prev && prev.getAttribute('aria-labelledby')];
+1071020	  }), ['grid', 'p-sheet-h-layers']));
+1071021	  t.ok('nothing existing moved, hidden or reworded (other sections, GRID rows, the VIEW radio)', () => assert.deepEqual(a.eval(KEPT), before));
+1071022	  t.ok('rows are the sheet\'s own row and switch (no new style)', () => assert.ok(a.eval(() => Array.from(document.querySelectorAll('[data-p-layers] [data-p-layer]')).every(b => b.classList.contains('p-sheet-row') && b.classList.contains('p-sheet-sw')))));
+1071023	  // ---------------------------------------------------------------- a tap switches the original
+1071024	  a.click('[data-p-layer="grid:132"]'); a.run(50);
+1071025	  t.ok('a tap on 132 kV switches pilot-grid.js\'s own switch', () => assert.equal(a.eval(() => PILOT.layer('grid')._api.on['132']), true));
+1071026	  t.ok('and GRID\'s own row follows (one implementation)', () => assert.equal(a.eval(() => document.querySelector('[data-p-grid-on="132"]').getAttribute('aria-checked')), 'true'));
+1071027	  a.until(() => PILOT.layer('grid')._api.state['132'].state === 'ready', { what: '132 kV file', idle: 200 }); a.run(1200);
+1071028	  rows = a.eval(ROWS);
+1071029	  t.ok('loaded: on, with its count of sections', () => { const r = row(rows, 'grid:132'); assert.equal(r.state, 'on'); assert.equal(r.checked, 'true'); assert.match(r.text, /\bon · [\d,]+ sections\b/, r.text); });
+1071030	  t.ok('the pylons row now answers for a switched-on line', () => assert.ok(/^(on|not-loaded|off)$/.test(row(rows, 'pylons').state)));
+1071031	  a.click('[data-p-layer="grid:132"]'); a.run(400);
+1071032	  t.ok('a second tap switches it off: loaded, not drawn', () => { const r = row(a.eval(ROWS), 'grid:132'); assert.equal(r.state, 'off'); assert.match(r.text, /loaded, not drawn/); assert.equal(a.eval(() => PILOT.layer('grid')._api.on['132']), false); });
+1071033	  // grounds through the VIEW control's own implementation
+1071034	  a.click('[data-p-ground-view="highway"]'); a.run(600);
+1071035	  t.ok('a tap on Grid Highway sets pilot-view.js\'s view', () => assert.equal(a.eval(() => PILOT.view.get()), 'highway'));
+1071036	  t.ok('and the ground rows follow: Grid Highway on, Satellite off', () => { assert.equal(row(rows, 'highway').checked, 'true'); assert.equal(row(rows, 'sat').checked, 'false'); });
+1071037	  t.ok('the VIEW radio shows the same view', () => assert.ok(a.eval(() => { const b = document.querySelector('[data-p-view="highway"]'); return !b || b.getAttribute('aria-checked') === 'true' || b.getAttribute('aria-pressed') === 'true' || b.classList.contains('on') || b.checked === true; })));
+1071038	  a.click('[data-p-ground-view="sat"]'); a.run(600);
+1071039	  t.ok('and back to Satellite', () => assert.equal(a.eval(() => PILOT.view.get()), 'sat'));
+1071040	  if (!native) t.ok('without TF1\'s ground entries: slate is not in this release, the navigator says how it shows today', () => {
+1071041	    assert.equal(row(rows, 'slate').state, 'not-loaded'); assert.ok(row(rows, 'slate').disabled); assert.match(row(rows, 'slate').text, /not in this release/);
+1071042	    assert.match(row(rows, 'navigator').text, offline ? /while imagery is offline/ : /when imagery is offline/);
+1071043	  else t.ok('with TF1\'s ground entries in the core: slate is a switch, off by default (the stylised grid stays the default)', () => {
+1071044	    assert.equal(row(rows, 'slate').state, 'off'); assert.ok(!row(rows, 'slate').disabled); assert.equal(a.eval(() => PILOT.groundStyle()), 'grid');
+1071045	  t.ok('LiDAR ground: no switch here; it says when it loads or that it is not here', () => { const r = row(rows, 'lidar'); assert.ok(r.disabled); assert.ok(/not in this release|loads after you arrive|survey tiles?|switched off/.test(r.text), r.text); });
+1071046	  await t.done(a);
+1071047	  // ---------------------------------------------------------------- one Pylons switch: PILOT.setLayerVisible('pylons'), also before it loads
+1071049	    const { page: q } = open({ storage: { 'p-grid-on': { 400: true, 275: false, 132: false, 66: false, subs: false } } });
+1071050	    q.pose({ lat: 53.5755, lon: -1.0894, agl: 9000, pitch: -0.6 }); q.run(600);
+1071051	    const loaded0 = q.eval(() => !!(PILOT.layer('pylons') && PILOT.pylons));
+1071052	    let r0 = row(q.eval(ROWS), 'pylons');
+1071053	    if (!loaded0) t.ok('pylons not loaded high up: the row says when they load, and its switch shows on', () => { assert.equal(r0.state, 'not-loaded'); assert.equal(r0.checked, 'true'); assert.match(r0.text, /loads when you first come below 5,000 m/); });
+1071054	    const gridRow = () => q.eval(() => { const b = document.querySelector('[data-p-grid-pylons]'); return b ? b.getAttribute('aria-checked') : null; });
+1071055	    const hasGridRow = gridRow() !== null;
+1071056	    // one VISIBLE Pylons row (coordinator's ruling for Drone View 6, option a): while GRID's own row (ART-1) is on the page
+1071057	    // the panel's row carries hidden (still in the list and still its proxy, as the checks below drive it); without that row it shows
+1071058	    const proxyHidden = () => q.eval(() => { const b = document.querySelector('[data-p-layers] [data-p-layer="pylons"]'); return b ? b.hasAttribute('hidden') : null; });
+1071059	    t.ok('one visible Pylons row: the panel\'s row is hidden while GRID\'s own Pylons row is on the page, shown when it is not', () => assert.equal(proxyHidden(), hasGridRow));
+1071060	    q.click('[data-p-layer="pylons"]'); q.run(300); r0 = row(q.eval(ROWS), 'pylons');
+1071061	    t.ok('a tap turns pylons off (kept if they have not loaded yet)', () => { assert.equal(r0.state, 'off', r0.text); assert.equal(r0.checked, 'false'); });
+1071062	    if (hasGridRow) t.ok('one Pylons switch: the tap went through GRID\'s own Pylons row (ART-1), which follows and stores it', () => {
+1071063	      assert.equal(gridRow(), 'false'); assert.equal(q.eval(() => localStorage.getItem('p-pylons-on')), '0'); });
+1071064	    q.pose({ lat: 53.5755, lon: -1.0894, agl: 600, pitch: -0.4 });
+1071065	    q.until(() => !!(PILOT.layer('pylons') && PILOT.pylons), { what: 'the pylons module below 5,000 m', idle: 300 }); q.run(800);
+1071066	    t.ok('once the pylons load they stay off: the layer itself is hidden (PILOT.setLayerVisible)', () => assert.equal(q.eval(() => PILOT.layer('pylons').visible), false));
+1071067	    q.click('[data-p-layer="pylons"]'); q.run(300);
+1071068	    t.ok('and a tap shows them again, the same switch', () => { assert.equal(q.eval(() => PILOT.layer('pylons').visible), true); assert.equal(row(q.eval(ROWS), 'pylons').checked, 'true'); if (hasGridRow) assert.equal(gridRow(), 'true'); });
+1071069	    t.ok('still one visible Pylons row after the switch was used', () => assert.equal(proxyHidden(), hasGridRow));
+1071070	    await t.done(q);
+1071072	  // ---------------------------------------------------------------- a file that cannot load
+1071073	  const { page: f } = open({ routes: [{ url: /grid_66kv/, fail: true }] });
+1071074	  f.click('[data-p-layer="grid:66"]');
+1071075	  f.until(() => ['failed', 'offline'].includes(PILOT.layer('grid')._api.state['66'].state), { what: '66 kV failure', idle: 200 }); f.run(1200);
+1071076	  const fr = row(f.eval(ROWS), 'grid:66');
+1071077	  t.ok('a file that could not load says so, never 0, and offers Retry', () => {
+1071078	    assert.equal(fr.state, 'failed', JSON.stringify(fr)); assert.match(fr.text, /could not load/); assert.deepEqual(checkLayerRow(fr.text, 'failed'), [], fr.text);
+1071079	    assert.equal(f.eval(() => document.querySelectorAll('[data-p-layers-retry="grid:66"]').length), 1);
+1071080	  f.allow(/^PILOT (grid|data)/, 'the 66 kV file is made to fail on purpose');
+1071081	  await t.done(f);
+1071082	  // ---------------------------------------------------------------- TF1's ground entries, when they are in the tree
+1071083	  // imagery answers here (images: 'ok'), so Satellite shows photographs and the navigator is a choice, not a stand-in
+1071084	  const { page: g } = open({ images: 'ok' });
+1071085	  g.eval(() => {
+1071086	    let imagery = true, ground = 'grid'; window.__tf1 = [];
+1071087	    PILOT.groundViews = () => [
+1071088	      { id: 'imagery', kind: 'toggle', group: 'Ground', label: 'Satellite imagery', get: () => imagery, set: v => { imagery = !!v; window.__tf1.push('imagery=' + imagery); } },
+1071089	      { id: 'ground', kind: 'choice', group: 'Ground', label: 'Ground where there is no imagery', get: () => ground, set: v => { ground = v; window.__tf1.push('ground=' + v); } },
+1071090	      { id: 'land', kind: 'toggle', group: 'Ground', label: 'Land and sea', get: () => false, set: () => {} }];
+1071091	    PILOT.layersPanel.render(); return 1;
+1071092	  g.run(100);
+1071093	  let gr = g.eval(ROWS);
+1071094	  t.ok('with TF1: slate is a switch, off', () => { assert.equal(row(gr, 'slate').state, 'off'); assert.ok(!row(gr, 'slate').disabled); });
+1071095	  g.click('[data-p-ground-view="slate"]'); g.run(300); gr = g.eval(ROWS);
+1071096	  t.ok('a tap on slate sets TF1\'s ground choice', () => { assert.deepEqual(g.eval(() => window.__tf1), ['ground=slate']); assert.equal(row(gr, 'slate').state, 'on'); });
+1071097	  g.click('[data-p-ground-view="navigator"]'); g.run(300); gr = g.eval(ROWS);
+1071098	  t.ok('a tap on the navigator turns imagery off in Satellite (TF1\'s switch)', () => { assert.ok(g.eval(() => window.__tf1.includes('imagery=false'))); assert.equal(row(gr, 'navigator').state, 'on'); assert.equal(row(gr, 'sat').state, 'off'); });
+1071099	  g.click('[data-p-ground-view="sat"]'); g.run(300); gr = g.eval(ROWS);
+1071100	  t.ok('Satellite again turns imagery back on', () => { assert.ok(g.eval(() => window.__tf1.includes('imagery=true'))); assert.equal(row(gr, 'sat').state, 'on'); assert.equal(row(gr, 'navigator').state, 'off'); });
+1071101	  await t.done(g);
+1071102	  // ---------------------------------------------------------------- ENGINE-1 on the page: the same rows, read from it
+1071103	  const { page: e } = open();
+1071104	  e.eval(() => {
+1071105	    window.__set = [];
+1071106	    const st = { 'grid:132': 'on', meshes: 'not built', sat: 'off', navigator: 'on' };
+1071107	    PILOT.engine = {
+1071108	      catalogue: () => ({ grounds: ['sat', 'navigator', 'highway', 'map', 'slate', 'lidar'].map(id => ({ id, title: id, state: st[id] || 'off', how: '' })),
+1071109	        layers: ['grid:400', 'grid:275', 'grid:132', 'grid:66', 'pylons', 'grid:subs', 'repd', 'flow', 'labels', 'meshes'].map(id => ({ id, title: id + ' (engine)', state: st[id] || 'not loaded', how: '' })) }),
+1071110	      set: (id, on) => { window.__set.push(id + '=' + on); st[id] = on ? 'on' : 'off'; return st[id]; } };
+1071111	  e.run(100);
+1071112	  let er = e.eval(ROWS);
+1071113	  t.ok('with the engine: the panel reads catalogue()', () => { assert.equal(e.eval(() => PILOT.layersPanel.source()), 'engine'); assert.equal(row(er, 'grid:132').state, 'on'); assert.match(row(er, 'grid:132').text, /\(engine\)/); assert.equal(row(er, 'grid:400').state, 'not-loaded'); });
+1071114	  e.click('[data-p-layer="grid:400"]'); e.run(400); er = e.eval(ROWS);
+1071115	  t.ok('and a tap goes to engine.set(id, on), the row follows', () => { assert.deepEqual(e.eval(() => window.__set), ['grid:400=true']); assert.equal(row(er, 'grid:400').state, 'on'); });
+1071116	  await t.done(e);
+1071117	// ---------------------------------------------------------------- the ids match ENGINE-1's own tables
+1071118	let engineSrc = null;
+1071119	const inTree = path.join(THEME, 'grid-engine.mjs');
+1071120	if (fs.existsSync(inTree)) engineSrc = fs.readFileSync(inTree, 'utf8');
+1071121	else { try { engineSrc = execSync('git -C ' + JSON.stringify(THEME) + ' show pkg/ENGINE-1:tools/explore/theme/grid-engine.mjs', { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); } catch (err) { engineSrc = null; } }
+1071122	if (engineSrc && /export const GROUNDS/.test(engineSrc)) {
+1071123	  const ids = name => (new RegExp('export const ' + name + ' = \\[([\\s\\S]*?)\\n\\];').exec(engineSrc) || [, ''])[1].match(/id: '([^']+)'/g).map(s => s.slice(5, -1));
+1071124	  t.ok('the panel\'s ids are ENGINE-1\'s GROUNDS and LAYERS, in order', () => { assert.deepEqual(ids('GROUNDS'), ENGINE_IDS.grounds); assert.deepEqual(ids('LAYERS'), ENGINE_IDS.layers); });
+1071125	} else t.note('grid-engine.mjs is in neither this tree nor pkg/ENGINE-1 here: the ids were checked against the copy above only');
+1071149	import { checkLabel, checkGroundView, checkLayerRow, selfCheck, GROUND, GROUND_ATTR } from './model_words.mjs';
+1071214	// data-p-state="on|loading|off|not-loaded|failed|not-built" to each layer's row. Today's view rows do not name their ground: xfail,
+1071221	           g: Array.prototype.map.call(document.querySelectorAll('[data-p-ground]'), function (e) { return { ground: e.getAttribute('data-p-ground'), text: txt(e) }; }),
+1071225	const KEY = { on: 'on', loading: 'loading', off: 'off', 'not-loaded': 'notLoaded', failed: 'failed', 'not-built': 'notBuilt' };
+1071226	// Ground rows: every element carrying data-p-ground (TF15's panel puts it on each ground view's row; the older compact
+1071227	// view buttons, [data-p-view], stay as they are: nothing withdrawn, addendum 62).
+1071228	const VIEWS_BUILT = VL.g.length > 0;
+1071229	t.ok('views: every ground row says what its ground is (terrain model, procedural, measured LiDAR with its year, or no heights)', () => {
+1071230	  assert.ok(VL.g.length, 'no [data-p-ground] rows'); VL.g.forEach(r => assert.deepEqual(checkGroundView(r.text), [], r.ground + ': ' + r.text)); },
+1071231	  { unless: VIEWS_BUILT ? undefined : 'not built yet: each ground view row names its ground, data-p-ground (owner addendum 62, TF15; words: VIEW_WORDS in model_words.mjs); today: ' + VL.v.map(r => r.id + ' "' + r.text + '"').join(', ') });
+1071232	t.ok("views: each ground row's data-p-ground agrees with its words", () => {
+1071233	  assert.ok(VL.g.length, 'no [data-p-ground] rows'); VL.g.forEach(r => { assert.ok(GROUND_ATTR[r.ground], 'unknown data-p-ground ' + r.ground); assert.match(r.text, GROUND_ATTR[r.ground], r.ground + ': ' + r.text); }); },
+1071234	  { unless: VIEWS_BUILT ? undefined : 'not built yet: data-p-ground on the ground rows (owner addendum 62, TF15)' });
+1071239	// PF1 gate: the phone budget's frame-time governor at 60, 20 and uneven frame rates (ENGINE-1 phone budget, orders/VR-1.md).
+1071240	// The governor (pilot-budget.js) times the script work of each frame and steps quality down when the 90th percentile is
+1071241	// over 28 ms for 2 s, and up when it is under 14 ms for 4 s; quality sets the canvas pixel ratio (q1 = 1.5 on a phone,
+1071242	// q0 = 2, q2 = 1.25, q3 = 1) and the effects. Script work is not the whole frame: on a phone the raster of the canvas,
+1071243	// compositing, the GPU and heat take time the script never sees. A phone that gives 20 frames a second while its script
+1071244	// works 10 ms is busy elsewhere, and raising the pixel ratio from 1.5 to 2 there gives it 1.78 times the pixels to raster.
+1071245	// Before PF1 the governor did exactly that, at 20 frames a second and at uneven rates alike, as at 60 (measured on
+1071246	// pkg/ENGINE-1 6909ce4 and train/4c-pre: q1 -> q0, pixel ratio 2, after 4.05 s at 20 fps and 5.07 s uneven).
+1071247	// Checks, on A2's harness at 390x844 @3x (the governor starts at q1, pixel ratio 1.5), with the page's script work
+1071248	// pretended per frame (page.work) and the frame rate set by the test's own clock (20 fps: one frame every 50 ms;
+1071249	// uneven: every other frame on average 50 ms late, from a fixed seed):
+1071250	//   1. 60 fps, 40 ms of work: one step down after 2 s, the next 2 s later (q3, pixel ratio 1), as the governor's law says.
+1071251	//   2. 20 fps, 40 ms of work: the same steps in page time (the law counts milliseconds, not frames).
+1071252	//   3. 60 fps, 10 ms of work: one step up after 4 s (q0, pixel ratio 2): the phone has room, the picture gets sharper.
+1071253	//   4. 20 fps, 10 ms of work: no step up in 10 s (fails before PF1).
+1071254	//   5. Uneven frames, 10 ms of work: no step up in 10 s (fails before PF1).
+1071255	//   6. 20 fps, 20 ms of work: no step either way (between the two thresholds).
+1071256	// Run: node tools/explore/theme/headless/test_pf1_governor.mjs     (PILOT_THEME=<theme> for another tree)
+1071257	const { openPage } = await import(pathToFileURL(path.join(HERE, 'pilot-headless.mjs')).href);
+1071260	const t = suite('PF1 governor at 60, 20 and uneven frame rates');
+1071261	// one page per scenario, all grid layers off: the governor reads only the pretended work and the clock
+1071262	function scenario(fps, work, seconds = 10) {
+1071263	  const page = openPage({ theme: THEME, reducedMotion: true, dpr: 3, storage: { 'p-grid-on': { 400: false, 275: false, 132: false, 66: false, subs: false } } });
+1071264	  page.until(() => window.PILOT && PILOT.debug().ready && PILOT.budget, { what: 'the page and its phone budget ready' });
+1071265	  const start = page.eval(() => ({ q: PILOT.budget.stats().q, dpr: PILOT.dprCap || null }));
+1071266	  page.work(work);
+1071267	  let seed = 7; const rnd = () => (seed = (Math.imul(seed, 1103515245) + 12345) >>> 0) / 4294967296;
+1071268	  const t0 = page.now, track = [[0, start.q, start.dpr]];
+1071269	  while (page.now - t0 < seconds * 1000) {
+1071270	    if (fps === 20) page.sleep(1000 / 20 - 1000 / 60);          // one frame every 50 ms
+1071271	    else if (fps === 'uneven') page.sleep(rnd() < 0.5 ? 0 : 50);  // every other frame on average 50 ms late
+1071273	    const s = page.eval(() => [PILOT.budget.stats().q, PILOT.dprCap || null]);
+1071274	    const last = track[track.length - 1];
+1071275	    if (s[0] !== last[1]) track.push([Math.round(page.now - t0), s[0], s[1]]);
+1071276	  page.work(0);
+1071277	  return { page, start, track };
+1071278	const show = s => s.track.map(([ms, q, d]) => `${(ms / 1000).toFixed(2)} s q${q} dpr ${d}`).join(', ');
+1071279	const pages = [];
+1071280	const a = scenario(60, 40); pages.push(a.page);
+1071281	t.ok('60 fps with 40 ms of work: a step down after about 2 s, the next 2 s later, to q3 at pixel ratio 1', () => {
+1071282	  assert.equal(a.start.q, 1, `a phone starts at q1 (pixel ratio 1.5): ${JSON.stringify(a.start)}`);
+1071283	  assert.ok(a.track.length >= 3, `expected two steps down: ${show(a)}`);
+1071284	  assert.ok(a.track[1][1] === 2 && a.track[1][0] >= 1800 && a.track[1][0] <= 2600, `first step: ${show(a)}`);
+1071285	  assert.ok(a.track[2][1] === 3 && a.track[2][0] - a.track[1][0] >= 1800 && a.track[2][0] - a.track[1][0] <= 2600, `second step: ${show(a)}`);
+1071286	  assert.equal(a.track[a.track.length - 1][2], 1, `pixel ratio 1 at q3: ${show(a)}`);
+1071287	  return show(a);
+1071288	const b = scenario(20, 40); pages.push(b.page);
+1071289	t.ok('20 fps with 40 ms of work: the same steps in page time', () => {
+1071290	  assert.ok(b.track.length >= 3 && b.track[1][1] === 2 && b.track[2][1] === 3, `expected q2 then q3: ${show(b)}`);
+1071291	  assert.ok(b.track[1][0] >= 1800 && b.track[1][0] <= 2700 && b.track[2][0] - b.track[1][0] >= 1800 && b.track[2][0] - b.track[1][0] <= 2700, `timing: ${show(b)}`);
+1071292	  return show(b);
+1071293	const c = scenario(60, 10); pages.push(c.page);
+1071294	t.ok('60 fps with 10 ms of work: one step up after about 4 s (q0, pixel ratio 2): the phone has room', () => {
+1071295	  assert.ok(c.track.length >= 2 && c.track[1][1] === 0 && c.track[1][2] === 2, `expected q0 at pixel ratio 2: ${show(c)}`);
+1071296	  assert.ok(c.track[1][0] >= 3800 && c.track[1][0] <= 5000, `after about 4 s: ${show(c)}`);
+1071297	  return show(c);
+1071298	const d = scenario(20, 10); pages.push(d.page);
+1071299	t.ok('20 fps with 10 ms of work: no step up in 10 s (the phone is busy where the script cannot see; a higher pixel ratio would add raster work)', () => {
+1071300	  const up = d.track.filter(x => x[1] < d.start.q);
+1071301	  assert.equal(up.length, 0, `quality rose at 20 frames a second: ${show(d)}`);
+1071302	  return show(d);
+1071303	const e = scenario('uneven', 10); pages.push(e.page);
+1071304	t.ok('uneven frames (every other one on average 50 ms late) with 10 ms of work: no step up in 10 s', () => {
+1071305	  const up = e.track.filter(x => x[1] < e.start.q);
+1071306	  assert.equal(up.length, 0, `quality rose with uneven frames: ${show(e)}`);
+1071307	  return show(e);
+1071308	const f = scenario(20, 20); pages.push(f.page);
+1071309	t.ok('20 fps with 20 ms of work: no step either way (between 14 and 28 ms)', () => {
+1071310	  assert.equal(f.track.length, 1, `quality moved: ${show(f)}`);
+1071311	  return show(f);
+1071313	// PF1 gate: ENGINE-1's phone budget at 390x844, measured (orders/VR-1.md, ENGINE-1.md rule 4, GRIDATLAS-WAY rule 11).
+1071314	// One descent per place, 35 degrees down at the picture bench's headings (art1_bench.py), from 25 km to 40 m:
+1071315	// Thorpe Marsh, Cleve Hill and Abham, at 25,000, 2,500, 1,500, 500, 294, 233, 100 and 40 m, on the real pinned GridAtlas
+1071316	// release, the line-points release gridatlas@e8a8017 and the outline file globalgrid2050@9a12d0e2 (as ART-1's gate).
+1071317	//   1. Pool use (ART-1's binding numbers): in every frame, segments granted from the shared pool <= caps.seg, and from the
+1071318	//      pylons' own reserve <= caps.towerSeg (a tree without the reserve reports xfail: it is pkg/ART-1's).
+1071319	//   2. Level of detail by height at 390x844: tier 4 at 25 km, 2 at 2.5 km, 1 at 1.5 km, 0 at 500 m and below; nothing
+1071320	//      of the pylons is stroked at tier 2 and above.
+1071321	//   3. Lazily loaded: a page opened at 25 km has not fetched the pylons' module, the line points or the outlines; below
+1071322	//      5 km it fetches them. The data fetched on the way down (what 25 km had not asked for) stays <= LAZY_DATA_MAX raw
+1071323	//      bytes, and the lazily loaded code (pilot-pylons.js) <= LAZY_CODE_MAX bytes.
+1071324	//   4. Memory: the JS heap the page retains after a full collection stays <= HEAP_MAX at every height of the first place
+1071325	//      (measured from the harness alone, before any page), and the part the pylons add (40 m less 2.5 km, the same page)
+1071326	//      <= PYLONS_HEAP_MAX at every place. The canvas backing store is the browser's and not in it.
+1071327	//   5. Pylons script time at Thorpe Marsh 294 m (ART-1's binding number): by a fixed method, 15 samples of 3 frames on
+1071328	//      this machine's clock, the least disturbed sample (the minimum: load only ever adds time) <= 4 ms a frame. The
+1071329	//      spread (p50, p90) is reported. Script time into the harness's recording canvas, never a phone's time.
+1071330	//   6. Segments stroked per frame by all layers <= STROKES_MAX at every pose at full quality (q0 or q1). The 2D canvas's
+1071331	//      ceiling measured in Chromium (PF1 browser runs 1 and 2, software raster, scaled to the reference phone): 8,000 short
+1071332	//      segments take 21.8 to 25.0 ms at pixel ratio 1.5 in three measurements, so about 9,000 fill a 28 ms frame before
+1071333	//      the ground is drawn. The limit sits at that ceiling: the frame's strokes do not grow without a new measurement
+1071334	//      (a real phone, or a GPU renderer) and a ruling.
+1071335	//   7. At the governor's lowest step (q3, pixel ratio 1, segments x0.5, the pylons' dark edge off) the frame's strokes stay
+1071336	//      <= STROKES_MAX_Q3 at every pose: the step the governor relies on on a slow phone reaches the strokes.
+1071337	//   8. The satellite ground's drawImage calls per frame <= GROUND_IMAGES_MAX at every pose (imagery answered, as a phone
+1071338	//      gets it). The harness's count equals Chromium's at all 24 poses of PF1's browser run 1 (e.g. Thorpe Marsh 118, 214,
+1071339	//      164, 198, 178, 236, 264, 332 from 25 km to 40 m); a 256 px tile drawn tilted costs about 1.2 ms on a software canvas
+1071340	//      at pixel ratio 1.5. Live 05bac4e (before B06's tile windows) makes up to 640 at 2.5 km and fails this check.
+1071341	// The limits, measured by PF1 on 7 December 2026 (pkg/ENGINE-1 6909ce4; out/ in /tmp/vk/build/PF1):
+1071342	//   lazily fetched data 2,873,643 bytes (line points 1,692,914, outlines 1,180,729; gzip 1,124,660); pilot-pylons.js
+1071343	//   50,341; heap peak 55.9 MB, pylons 8.5 MB; pylons script time at 294 m min 0.4 to 2.0 ms on a loaded 2-core host;
+1071344	//   strokes per frame at most 8,374 at full quality (Thorpe 1,500 m; train/4c-pre at most 2,864) and 5,850 at q3;
+1071345	//   the ground's drawImage calls at most 354 a frame (Abham 40 m; 4c-pre and ENGINE-1 alike).
+1071346	//   Each limit is that measurement plus a margin; raising one needs a measurement and a ruling, never a quiet edit.
+1071347	// Run: node tools/explore/theme/headless/test_pf1_phone_budget.mjs     (PILOT_THEME=<theme> for another tree)
+1071348	import v8 from 'node:v8';
+1071352	const t = suite('PF1 phone budget (pool, level of detail, lazy bytes, memory, pylons script time) at 390x844');
+1071353	const LAZY_DATA_MAX = 3_200_000, LAZY_CODE_MAX = 80_000, HEAP_MAX = 64 * 1048576, PYLONS_HEAP_MAX = 12 * 1048576, PYLONS_MS_MAX = 4;
+1071354	const STROKES_MAX = 9_000, STROKES_MAX_Q3 = 6_300, GROUND_IMAGES_MAX = 380;
+1071355	const PLACES = { thorpe: [53.5755438, -1.0894264, 240], cleve: [51.3330, 0.9130, 90], abham: [50.4716794, -3.7303549, 20] };
+1071356	const HEIGHTS = [25000, 2500, 1500, 500, 294, 233, 100, 40], TILT = 35;
+1071357	const TIER = h => h >= 25000 ? 4 : h >= 2500 ? 2 : h >= 1500 ? 1 : 0;
+1071358	v8.setFlagsFromString('--expose-gc');
+1071359	const gc = vm.runInNewContext('gc');
+1071360	const heap = () => { gc(); gc(); return process.memoryUsage().heapUsed; };
+1071361	const MB = b => (b / 1048576).toFixed(1) + ' MB';
+1071365	  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'pf1-budget-'));
+1071372	const LP = GA ? extract() : null;
+1071373	if (LP) process.on('exit', () => { try { fs.rmSync(LP, { recursive: true, force: true }); } catch (e) { /* already gone */ } });   // also when a check fails
+1071375	const FP = path.join(LP, 'fp.json');
+1071377	const hasPylons = fs.existsSync(path.join(THEME, 'pilot-pylons.js'));
+1071378	const lazyMeta = /<meta name="pilot-lazy" content="pilot-pylons\.js/.test(fs.readFileSync(path.join(THEME, 'pilot.html'), 'utf8'));
+1071379	// the bytes a fetch brought, from the files the routes serve (line points, outlines, GridAtlas mirror)
+1071380	function fileOf(url) {
+1071381	  const u = url.split('?')[0];
+1071382	  let m = /\/data\/line-points\/202612061900\/(.+)$/.exec(u); if (m) return path.join(LP, m[1]);
+1071383	  if (/substations-footprints/.test(u)) return FP;
+1071384	  for (const h of ['https://gridatlas.globalgrid2050.com/', 'https://ventusltd.github.io/gridatlas/']) if (u.startsWith(h)) return path.join(GA_ROOT, u.slice(h.length));
+1071385	  m = /^https:\/\/raw\.githubusercontent\.com\/Ventusltd\/gridatlas\/[^/]+\/(.+)$/.exec(u); if (m) return path.join(GA_ROOT, m[1]);
+1071387	const bytesOf = reqs => reqs.filter(r => r.outcome === 'ok' && (!r.status || r.status === 200)).map(r => fileOf(r.url)).filter(f => f && fs.existsSync(f))
+1071388	  .reduce((o, f) => (o.raw += fs.statSync(f).size, o.files.push(path.basename(f)), o), { raw: 0, files: [] });
+1071389	const rows = [], probs = [];
+1071390	let pylonsMs = null; const heap0 = heap();   // the harness alone: the first place's heap is measured from here
+1071391	for (const [site, [la, lo, hdg]] of Object.entries(PLACES)) {
+1071392	  const page = openPage({ theme: THEME, url: `#at=${la},${lo},25000,${hdg}`, reducedMotion: true, dpr: 3, images: 'ok', mirror: GA_ROOT,   // a phone: 390x844 @3x (the governor starts at q1), imagery answered
+1071393	    storage: { 'p-grid-on': { 400: true, 275: true, 132: true, 66: true, subs: true } },
+1071394	    routes: [{ url: '/data/line-points/202612061900/', dir: LP }, { url: 'substations-footprints.odbl.json', file: FP }] });
+1071395	  page.until(() => window.PILOT && PILOT.debug().ready && !PILOT.debug().flight, { what: 'the page ready', frames: 3000 });
+1071396	  page.run(3000);   // the gated 132 / 66 kV files arrive after the first paint
+1071397	  const atTop = { need: page.eval(() => PILOT.need && PILOT.need.list ? PILOT.need.list().filter(m => m.name === 'pylons').map(m => m.state)[0] || 'not listed' : 'no PILOT.need'), reqs: page.requests().length };
+1071398	  const lazyTop = page.requests().filter(r => /line-points|substations-footprints/.test(r.url)).map(r => r.url);
+1071399	  // a probe layer last in the order: what the budget granted in this frame, read after every layer has drawn
+1071401	    window.__pf1 = [];
+1071402	    PILOT.addLayer({ id: 'pf1-probe', group: 'tools', title: 'PF1 probe (no drawing)', order: 1e6, visible: true, wide: true, maxLod: 9, draw: function () {
+1071403	      var B = PILOT.budget, c = B.caps();
+1071404	      window.__pf1.push({ given: B.frameGiven(), seg: c.seg, tower: B.frameTower ? B.frameTower() : null, towerSeg: c.towerSeg == null ? null : c.towerSeg, lod: c.lod });
+1071405	      if (window.__pf1.length > 12) window.__pf1.shift();
+1071408	  page.allow(/^PILOT layer pf1-probe/, 'the PF1 probe layer, which draws nothing');
+1071410	    page.eval((a) => { PILOT.flyTo(a[0], a[1], { alt: a[3], dist: a[3] / Math.tan(a[4] * Math.PI / 180), hdg: a[2], instant: true, source: 'test', beacon: false }); return 1; }, [la, lo, hdg, h, TILT]);
+1071411	    page.run(h < 5000 ? 3000 : 1500);
+1071412	    const shot = page.frames(6).shot(), by = shot.byLayer();
+1071413	    const pr = page.eval(() => window.__pf1.slice(-6));
+1071414	    const st = page.eval(() => ({ lod: PILOT.debug().lod, need: PILOT.need && PILOT.need.list ? (PILOT.need.list().filter(m => m.name === 'pylons')[0] || {}).state : null }));
+1071415	    const q1 = page.eval(() => PILOT.budget.stats().q);
+1071416	    page.eval(() => { PILOT.budget.quality(3); return 1; }); page.run(300);
+1071417	    const s3 = page.frames(2).shot(), q3 = { segs: s3.segments(), q: page.eval(() => PILOT.budget.stats().q) };
+1071418	    page.eval((q) => { PILOT.budget.quality(q); return 1; }, q1); page.run(300);
+1071419	    rows.push({ site, h, lod: st.lod, need: st.need, pr, q1, q3, pylonsSegs: (by.pylons || {}).segs || 0, segs: shot.segments(), images: shot.select({ op: 'drawImage' }).length, heapAbs: heap(), heap: site === 'thorpe' ? heap() - heap0 : null });
+1071420	    if (site === 'thorpe' && h === 294 && hasPylons) {   // ART-1's (c), by the fixed method
+1071421	      const H = () => Number(process.hrtime.bigint()) / 1e6; page.g.__pf1hr = H;
+1071422	      page.eval(() => { var l = PILOT.layer('pylons'); if (!l || l.__pf1t) return 0; var d = l.draw; window.__pf1ms = 0; l.draw = function () { var s = __pf1hr(); try { return d.apply(this, arguments); } finally { window.__pf1ms += __pf1hr() - s; } }; l.__pf1t = true; return 1; });
+1071423	      const s = []; for (let k = 0; k < 15; k++) { page.eval(() => { window.__pf1ms = 0; return 1; }); page.frames(3); s.push(page.eval(() => window.__pf1ms) / 3); }
+1071424	      s.sort((x, y) => x - y); pylonsMs = { min: s[0], p50: s[7], p90: s[13] };
+1071425	  const down = page.requests().slice(atTop.reqs), lazy = bytesOf(down.filter(r => /line-points|substations-footprints/.test(r.url)));
+1071426	  rows.push({ site, atTop, lazyTop, lazy, allDown: bytesOf(down) });
+1071427	  probs.push(...page.problems().map(p => `${site}: ${p.message}`));
+1071428	const poses = rows.filter(r => r.h != null), tops = rows.filter(r => r.atTop);
+1071429	const pp = r => `${r.site} ${r.h} m`;
+1071430	t.ok('pool use in every frame at 24 poses: granted from the shared pool <= caps.seg', () => {
+1071431	  const bad = poses.flatMap(r => r.pr.filter(f => !(f.given <= f.seg)).map(f => `${pp(r)}: ${f.given} > ${f.seg}`));
+1071432	  assert.deepEqual(bad, []);
+1071433	  return 'largest ' + Math.max(...poses.flatMap(r => r.pr.map(f => f.given)));
+1071434	t.ok('pool use in every frame at 24 poses: granted from the pylons\' reserve <= caps.towerSeg', () => {
+1071435	  assert.ok(poses.every(r => r.pr.every(f => f.tower != null && f.towerSeg != null)), 'this tree has no tower reserve (frameTower, caps.towerSeg)');
+1071436	  const bad = poses.flatMap(r => r.pr.filter(f => !(f.tower <= f.towerSeg)).map(f => `${pp(r)}: ${f.tower} > ${f.towerSeg}`));
+1071437	  return 'largest ' + Math.max(...poses.flatMap(r => r.pr.map(f => f.tower))) + ' (reserve 6,000 / 5,000 / 0 by tier)';
+1071438	}, { unless: hasPylons && /towerSeg/.test(fs.readFileSync(path.join(THEME, 'pilot-budget.js'), 'utf8')) ? undefined : 'no tower reserve in this tree: pkg/ART-1 brings it' });
+1071439	t.ok('level of detail by height at 390x844: tier 4 at 25 km, 2 at 2.5 km, 1 at 1.5 km, 0 at 500 m and below', () => {
+1071440	  const bad = poses.filter(r => r.lod !== TIER(r.h)).map(r => `${pp(r)}: tier ${r.lod}, expected ${TIER(r.h)}`);
+1071441	t.ok('nothing of the pylons is stroked at tier 2 and above (2.5 km, 25 km)', () => {
+1071442	  const bad = poses.filter(r => r.lod >= 2 && r.pylonsSegs > 0).map(r => `${pp(r)}: ${r.pylonsSegs} segments`);
+1071443	if (hasPylons) {
+1071444	  t.ok('pylons stand at every place at 1,500 m and below (the art the budget protects is there)', () => {
+1071445	    const bad = poses.filter(r => r.h <= 1500 && !(r.pylonsSegs > 0)).map(pp);
+1071446	    assert.deepEqual(bad, []);
+1071447	t.ok('lazily loaded: a page opened at 25 km has not fetched the pylons\' module, the line points or the outlines', () => {
+1071448	  assert.ok(lazyMeta, 'pilot-pylons.js is in the first load: pilot.html names no <meta name="pilot-lazy" content="pilot-pylons.js ...">');
+1071449	  const bad = tops.filter(r => r.atTop.need !== 'waiting' || r.lazyTop.length).map(r => `${r.site}: pylons ${r.atTop.need}, fetched ${r.lazyTop.join(' ')}`);
+1071450	  return 'pilot-pylons.js waiting at 25 km at all three places';
+1071451	}, { unless: hasPylons ? undefined : 'no pylons in this tree (live before 4c): nothing to load lazily yet' });
+1071452	t.ok(`lazily loaded data on the way down <= ${LAZY_DATA_MAX.toLocaleString('en-GB')} bytes at each place; pilot-pylons.js <= ${LAZY_CODE_MAX.toLocaleString('en-GB')} bytes`, () => {
+1071453	  const bad = tops.filter(r => r.lazy.raw > LAZY_DATA_MAX).map(r => `${r.site}: ${r.lazy.raw} bytes (${r.lazy.files.join(', ')})`);
+1071454	  const code = hasPylons ? fs.statSync(path.join(THEME, 'pilot-pylons.js')).size : 0;
+1071455	  if (code > LAZY_CODE_MAX) bad.push(`pilot-pylons.js ${code} bytes`);
+1071456	  return tops.map(r => `${r.site} ${r.lazy.raw.toLocaleString('en-GB')}`).join(', ') + `; code ${code.toLocaleString('en-GB')}`;
+1071457	const pyHeap = s => { const a = poses.find(r => r.site === s && r.h === 2500), b = poses.find(r => r.site === s && r.h === 40); return a && b ? b.heapAbs - a.heapAbs : null; };
+1071458	t.ok(`retained JS heap <= ${MB(HEAP_MAX)} at every height (Thorpe Marsh); the pylons' part (40 m less 2.5 km) <= ${MB(PYLONS_HEAP_MAX)} at every place`, () => {
+1071459	  const bad = poses.filter(r => r.heap != null && r.heap > HEAP_MAX).map(r => `${pp(r)}: ${MB(r.heap)}`);
+1071460	  for (const s of Object.keys(PLACES)) { const d = pyHeap(s); if (d == null || d > PYLONS_HEAP_MAX) bad.push(`${s}: pylons ${d == null ? 'not measured' : MB(d)}`); }
+1071461	  return 'peak ' + MB(Math.max(...poses.filter(r => r.heap != null).map(r => r.heap))) + '; pylons ' + Object.keys(PLACES).map(s => s + ' ' + MB(pyHeap(s))).join(', ');
+1071462	  t.ok(`pylons script time at Thorpe Marsh 294 m: the least disturbed of 15 samples <= ${PYLONS_MS_MAX} ms a frame (spread reported)`, () => {
+1071463	    assert.ok(pylonsMs, 'not measured');
+1071464	    assert.ok(pylonsMs.min <= PYLONS_MS_MAX, `min ${pylonsMs.min.toFixed(2)} ms (p50 ${pylonsMs.p50.toFixed(2)}, p90 ${pylonsMs.p90.toFixed(2)}; load ${os.loadavg()[0].toFixed(1)})`);
+1071465	    return `min ${pylonsMs.min.toFixed(2)} ms, p50 ${pylonsMs.p50.toFixed(2)}, p90 ${pylonsMs.p90.toFixed(2)} (load ${os.loadavg()[0].toFixed(1)} on ${os.cpus().length} cores)`;
+1071466	t.ok(`segments stroked per frame by all layers <= ${STROKES_MAX.toLocaleString('en-GB')} at every pose at full quality (q0 or q1: segments x1)`, () => {
+1071467	  const bad = poses.filter(r => !(r.segs <= STROKES_MAX)).map(r => `${pp(r)}: ${r.segs} (q${r.q1})`);
+1071468	  const m = poses.reduce((a, r) => r.segs > a.segs ? r : a, poses[0]);
+1071469	  return `largest ${m.segs.toLocaleString('en-GB')} at ${pp(m)} (q${m.q1})`;
+1071470	t.ok(`at the governor's lowest step (q3) the frame's strokes stay <= ${STROKES_MAX_Q3.toLocaleString('en-GB')} at every pose`, () => {
+1071471	  const bad = poses.filter(r => r.q3.q !== 3 || r.q3.segs > STROKES_MAX_Q3).map(r => `${pp(r)}: q${r.q3.q} ${r.q3.segs} (full quality ${r.segs})`);
+1071472	  const ps = poses.filter(r => r.pylonsSegs > 0).map(r => r.q3.segs / r.segs);
+1071473	  return `largest ${Math.max(...poses.map(r => r.q3.segs)).toLocaleString('en-GB')}; q3 against full quality where the pylons draw ${ps.length ? Math.min(...ps).toFixed(2) + ' to ' + Math.max(...ps).toFixed(2) : '-'}`;
+1071474	t.ok(`the satellite ground's drawImage calls per frame <= ${GROUND_IMAGES_MAX} at every pose`, () => {
+1071475	  const bad = poses.filter(r => !(r.images <= GROUND_IMAGES_MAX)).map(r => `${pp(r)}: ${r.images}`);
+1071476	  const m = poses.reduce((a, r) => r.images > a.images ? r : a, poses[0]);
+1071477	  assert.ok(poses.some(r => r.images > 0), 'no drawImage call at any pose: the imagery did not draw');
+1071478	  return `largest ${m.images} at ${pp(m)}`;
+1071479	t.ok('the pages reported no problems', () => assert.deepEqual(probs, []));
+1071480	for (const r of poses) t.note(`${pp(r)}: tier ${r.lod}, ${r.segs} segments stroked at q${r.q1} (pylons ${r.pylonsSegs}), ${r.q3.segs} at q3, ${r.images} drawImage, granted ${r.pr.length ? r.pr[r.pr.length - 1].given + '/' + r.pr[r.pr.length - 1].seg : '-'} tower ${r.pr.length ? r.pr[r.pr.length - 1].tower + '/' + r.pr[r.pr.length - 1].towerSeg : '-'}, heap ${r.heap != null ? MB(r.heap) : '-'}`);
+1071481	// SHELL-1 b (owner addendum 65): the shell alone (pilot.html, pilot.js, pilot.css, gridnav-core.js) starts, flies and
+1071482	// draws the dark navigator grid with ZERO cartridges.
+1071483	//   node tools/explore/theme/headless/test_shell_boot.mjs        (A2's harness beside this file)
+1071484	// The theme is copied without a single pilot-<name>.js / .css (data files stay), so the page is assembled by inject.py's
+1071485	// rule with no cartridge tag at all. The browser twin is test_pilot_shell_boot.py.
+1071486	  console.log(`headless shell boot: skipped, no harness in ${HL} (pkg/A2 brings it; or set PILOT_HEADLESS)`);
+1071487	const CARTRIDGE = /^pilot-[a-z0-9]+\.(js|css)$/;
+1071488	const THEME = fs.mkdtempSync(path.join(os.tmpdir(), 'dv-shell-'));
+1071489	for (const f of fs.readdirSync(SRC)) { const p = path.join(SRC, f); if (fs.statSync(p).isFile() && !CARTRIDGE.test(f)) fs.copyFileSync(p, path.join(THEME, f)); }
+1071490	const t = suite('shell boots with nothing (SHELL-1 b)');
+1071491	t.ok('no cartridge in the theme folder', () => assert.deepEqual(fs.readdirSync(THEME).filter(f => CARTRIDGE.test(f)), []));
+1071492	t.ok('no cartridge registered', () => assert.deepEqual(page.eval(() => PILOT.modules()), []));
+1071493	t.ok('no cartridge asked for', () => assert.deepEqual(page.requests(/\/pilot-[a-z0-9]+\.(js|css)/), []));
+1071494	const shot = page.frames(30).shot();
+1071495	const cyan = shot.strokes({ hue: ['#00ffff', 12] }).length;
+1071496	t.ok('the core\'s cyan wire grid is drawn on the ground', () => { assert.ok(cyan > 20, cyan); return cyan + ' strokes'; });
+1071497	t.ok('holding W flies the camera', () => { const d = Math.hypot(x1[0] - x0[0], x1[1] - x0[1]); assert.ok(d > 5, d); return Math.round(d) + ' m'; });
+1071624	  // PF1 (ENGINE-1 phone budget): quality rises only while the frames also come 45 a second or faster (the 90th percentile
+1071625	  // of the interval between frames at or under 22 ms). Script work is not the whole frame: the canvas's raster, compositing,
+1071626	  // the GPU and heat do not show in it, and a higher pixel ratio adds raster work (2 / 1.5 = 1.78 times the pixels). The
+1071627	  // steps down and their timing are unchanged. headless/test_pf1_governor.mjs.
+1071628	  var ROOMY_GAP_MS = 22;
+1071977	    var t = now(), w = t - t0; S.ema = S.ema ? S.ema * 0.9 + w * 0.1 : w;
+1071979	    // PF1: the interval since the last frame ended, beside the work (0 for the first frame, which has none yet)
+1071980	    var gaps = S.gaps || (S.gaps = []); gaps.push(S.lastEnd ? t - S.lastEnd : 0); S.lastEnd = t; if (gaps.length > 240) gaps.shift();
+1071981	    var n = Math.max(10, Math.round(2 / Math.max(0.008, dt || 0.016))), win = S.work.slice(-n), p90 = pct(win, 0.9), ms = (dt || 0.016) * 1000;
+1071982	    var gap90 = pct(gaps.slice(-n), 0.9);
+1071984	    else if (p90 < ROOMY_MS && gap90 <= ROOMY_GAP_MS) { S.roomyMs += ms; S.slowMs = 0; if (S.roomyMs > UP_AFTER_MS) setQ(S.q - 1); }
+1071985	    else { S.slowMs = Math.max(0, S.slowMs - ms); if (p90 < ROOMY_MS) S.roomyMs = 0; }   // PF1: slow frames break a roomy run
+1072009	  // PF1: the interval between frames the governor reads, in ms over its last 240 frames ('not run' before two frames)
+1072010	  EXTRA.frameGap = function () { var g = (S.gaps || []).filter(function (x) { return x > 0; }); return g.length ? { p50: +pct(g, 0.5).toFixed(1), p90: +pct(g, 0.9).toFixed(1) } : 'not run'; };
+1072044	/* Drone View module "layers" (lane TF15; owner addendum 62: "Not withdraw additional views add them as additional layers
+1072045	   and additional views learn from gridatlas layers panel"). One more section in the GRID sheet, "Layers and ground views":
+1072046	   every layer and every ground view, each with its state in words, the way GridAtlas's Grid panel lists its layers and
+1072047	   its Basemap group (gridatlas@1bccceba atlas/modules/202609031958-menu-bar.js :1428-1475; the engine's live states
+1072048	   [WAIT]/[LOAD]/[OK]/[FAIL] in atlas/releases/202608300453-atlas-v9/ventus-corev8engine.js :621-640). The study is
+1072049	   Neural school/GA-LAYERS.md.
+1072050	   - Added, never swapped: no existing row, section or switch is moved, hidden, restyled or reworded. The VIEW radio,
+1072051	     GRID's own rows and every module panel stay as they are; a row here forwards to the same implementation they use.
+1072052	   - One visible Pylons row (coordinator's ruling for Drone View 6, option a): while GRID's own Pylons row (ART-1,
+1072053	     [data-p-grid-pylons]) is on the page, this section's Pylons row stays in the list but carries `hidden`; it is still
+1072054	     the proxy of that row (same switch, same stored choice), and shows again only if that row is not there.
+1072055	   - Unloaded is said as unloaded (GridAtlas unloaded-layer-reported-as-unloaded): a layer whose data has not arrived
+1072056	     reads "not loaded", with its size where it is known; never a count of 0. Could not load says so, with Retry.
+1072057	   - The catalogue is ENGINE-1's (grid-engine.mjs 0.1.2, pkg/ENGINE-1 1db60d3): catalogue() -> { grounds, layers } with
+1072058	     state 'on' | 'off' | 'not loaded' | 'not built', and set(id, on) -> state. When the engine is on the page
+1072059	     (PILOT.engine with catalogue and set) the panel reads it unchanged. Until then the same ids are wired here to
+1072060	     today's modules (pilot-view.js, pilot-grid.js, pilot-pylons.js, pilot-repd.js, pilot-darkfx.js, pilot-lidar.js,
+1072061	     TF1's PILOT.groundViews() when it is in the tree), with two extra words the engine may add later: 'loading' and
+1072062	     'failed' (note), so nothing that is happening is hidden behind 'not loaded'.
+1072063	   - A model layer's row says how its things are placed and drawn (TF20's LAYER_WORDS, pkg/TF20-4 f559698): on a phone the
+1072064	     credit line that says "estimated" is clipped, so this row is where it can be read.
+1072065	   - Rows carry data-p-layer="<id>" or data-p-ground-view="<id>" with data-p-ground="terrain-model|procedural|measured|
+1072066	     flat", and data-p-state="on|loading|off|not-loaded|failed" (TF20's contract, SW/context/honesty-and-tone.md; a slot
+1072067	     not built yet is "not-loaded" and says "not in this release").
+1072068	     Not data-p-view: pilot-view.js dispatches on that ("borrow the styling, never the attribute another owner dispatches
+1072069	     on", gridatlas 202609030048-pipeline-news-layers.js). The words for each ground are TF20's VIEW_WORDS.
+1072070	   - Reads nothing about the visitor, stores nothing of its own, fetches nothing: a row switches its original, and the
+1072071	     original loads what it needs, as it does from its own panel.
+1072072	   API: PILOT.layersPanel = { catalogue(), set(id, on), render(), source() }. Licence: Apache-2.0 (Ventus Ltd). */
+1072075	  if (P.module) P.module('layers', { version: '1', owner: 'TF15' });
+1072076	  // ---------------------------------------------------------------- the catalogue's ids (ENGINE-1 0.1.2, unchanged)
+1072077	  // titles and 'says' copied from grid-engine.mjs 0.1.3 (pkg/ENGINE-1 62a04cc; TF20's words), so the rows read the same
+1072078	  // whichever source answers; 'ground' is TF20's kind for data-p-ground
+1072079	  var GROUNDS = [
+1072080	    { id: 'sat', title: 'Satellite', ground: 'terrain-model',
+1072081	      says: 'Satellite: photographs (picture date not recorded) on the terrain model (not LiDAR)' },
+1072082	    { id: 'navigator', title: 'Dark view navigator (stylised grid)', ground: 'procedural',
+1072083	      says: 'Dark view navigator: stylised grid on procedural ground, no imagery; the offline default' },
+1072084	    { id: 'highway', title: 'Grid Highway', ground: 'procedural',
+1072085	      says: 'Grid Highway: wire ground and glow by voltage, no imagery (procedural)' },
+1072086	    { id: 'map', title: 'Map (CARTO dark)', ground: 'flat', says: 'Map: flat map tiles (CARTO), no heights' },
+1072087	    { id: 'slate', title: 'Slate ground', ground: 'procedural',
+1072088	      says: 'Slate ground: procedural surface with horizon haze, on the terrain model (not LiDAR)' },
+1072089	    { id: 'lidar', title: 'LiDAR measured ground', ground: 'measured',
+1072090	      says: 'LiDAR ground: measured (EA LiDAR 1 m, survey year not stated) where surveyed; terrain model (not LiDAR) elsewhere, marked' }
+1072091	  var LAYERS = [
+1072092	    { id: 'grid:400', title: '400 kV lines', says: '400 kV lines: mapped routes (OpenStreetMap via GridAtlas)' },
+1072093	    { id: 'grid:275', title: '275 kV lines', says: '275 kV lines: mapped routes (OpenStreetMap via GridAtlas)' },
+1072094	    { id: 'grid:132', title: '132 kV lines', says: '132 kV lines: mapped routes (OpenStreetMap via GridAtlas)' },
+1072095	    { id: 'grid:66', title: '66 kV lines', says: '66 kV lines: mapped routes (OpenStreetMap via GridAtlas)' },
+1072096	    { id: 'pylons', title: 'Pylons',
+1072097	      says: 'Pylons: estimated positions (mapped points of the line); shape and sag procedural (by voltage class); drawn below 2,500 m' },
+1072098	    { id: 'grid:subs', title: 'Substations',
+1072099	      says: 'Substations: mapped points and outlines (OpenStreetMap); columns by voltage class (procedural)' },
+1072100	    { id: 'repd', title: 'REPD projects', says: 'REPD projects: register locations (DESNZ REPD via GridAtlas); size "not stated" where unknown' },
+1072101	    { id: 'flow', title: 'Flow', says: 'Flow: moving dots only on overhead sections seen from above (illustrative, not live)' },
+1072102	    { id: 'labels', title: 'Labels', says: 'Labels: names from the mapped data' },
+1072103	    { id: 'meshes', title: 'LiDAR substation massing', says: 'LiDAR-derived (EA LiDAR, survey year not stated), metre scale, not a survey' },   // 0.1.3 reads 'survey years from the manifest': no year until built (TF20's rule)
+1072104	    { id: 'dated', title: 'Dated views of the site (5 x 5 km)',
+1072105	      says: 'Dated views: each picture with its date and source, shown over the satellite inside the box, one at a time; added, never replacing' }
+1072106	  // data-p-state: TF20's five (test_model_labels.mjs KEY); a slot not built yet is not loaded, and its words say why
+1072107	  var STATES = { 'on': 'on', 'off': 'off', 'not loaded': 'not-loaded', 'not built': 'not-loaded', 'loading': 'loading', 'failed': 'failed' };
+1072109	  function mb(v) { return fin(v) && v > 0 ? (v < 10 ? v.toFixed(1) : Math.round(v)) + ' MB' : ''; }
+1072110	  function count(n, one, many) { return fin(n) && n > 0 ? n.toLocaleString('en-GB') + ' ' + (n === 1 ? one : many) : ''; }
+1072111	  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+1072112	  // ---------------------------------------------------------------- today's modules, wired to the engine's ids
+1072113	  var GRID_MB = { '400': 1.47, '275': 1.02, '132': 2.84, '66': 0.60, subs: 1.19 };   // pilot-grid.js K table (file sizes)
+1072115	  function tf1(id) {   // TF1's ground entries (pkg/TF1-ground): { id, kind, group, label, get(), set(v) }
+1072116	    var list = null; try { list = typeof P.groundViews === 'function' ? P.groundViews() : null; } catch (e) { list = null; }
+1072117	    if (!list || !list.length) return null;
+1072118	    for (var i = 0; i < list.length; i++) if (list[i] && list[i].id === id && typeof list[i].get === 'function') return list[i];
+1072120	  function viewIs(v) { return !!(P.view && P.view.get && P.view.get() === v); }
+1072121	  function imageryOffline() { var cr = D.getElementById ? D.getElementById('credit') : null; return !!(cr && /Imagery offline/.test(cr.textContent || '')); }
+1072122	  function groundToday(g) {
+1072123	    if (g.id === 'sat' || g.id === 'highway' || g.id === 'map') {
+1072124	      if (!P.view || !P.view.get) return { state: 'not loaded', note: 'the view control has not loaded' };
+1072125	      if (g.id !== 'sat') return { state: viewIs(g.id) ? 'on' : 'off' };
+1072126	      // on only while the photographs show: switched off (TF1) is the navigator; offline, the stylised grid stands in
+1072127	      var im = tf1('imagery');
+1072128	      if (!viewIs('sat') || (im && im.get() === false)) return { state: 'off' };
+1072129	      if (imageryOffline()) return { state: 'not loaded', note: 'imagery offline: the stylised grid stands in' };
+1072130	      return { state: 'on' };
+1072131	    if (g.id === 'navigator') {
+1072132	      var t = tf1('imagery');
+1072133	      if (t && viewIs('sat') && t.get() === false) return { state: 'on' };
+1072134	      if (viewIs('sat') && imageryOffline()) return { state: 'on', note: 'shown by itself while imagery is offline' };
+1072135	      if (t) return { state: 'off' };
+1072136	      return { state: 'off', note: 'shown by itself when imagery is offline; its own switch comes with the slate ground (TF1)' };
+1072137	    if (g.id === 'slate') {
+1072138	      var s = tf1('ground');
+1072139	      if (!s) return { state: 'not built', note: 'not in this release' };
+1072140	      return { state: s.get() === 'slate' ? 'on' : 'off' };
+1072141	    if (g.id === 'lidar') {
+1072142	      if (!P.lidar || typeof P.lidar.status !== 'function') return { state: 'not built', note: 'not in this release' };
+1072143	      var st = null; try { st = P.lidar.status(); } catch (e) { st = null; }
+1072144	      if (!st || st.enabled === false) return { state: 'off', note: 'LiDAR is switched off on this page' };
+1072145	      if (st.loaded > 0) return { state: 'on', note: count(st.loaded, 'survey tile', 'survey tiles') + ' in use here' };
+1072146	      if (st.errors > 0 && !st.loaded) return { state: 'failed', note: 'could not load the survey tiles here' };
+1072147	      if (st.queued > 0 || st.active > 0) return { state: 'loading', note: 'loading the survey tiles here' };
+1072148	      return { state: 'not loaded', note: 'loads after you arrive somewhere the survey covers, never in flight' };
+1072149	    return { state: 'not built' };
+1072150	  function layerToday(L) {
+1072151	    if (L.id.indexOf('grid:') === 0) {
+1072152	      var a = gridApi(), k = L.id.slice(5), size = mb(GRID_MB[k]);
+1072153	      if (!a) return { state: 'not loaded', note: 'the grid module has not loaded' };
+1072154	      var s = a.state && a.state[k] ? a.state[k] : { state: 'off' };
+1072155	      if (s.state === 'failed') return { state: 'failed', note: 'could not load' + (a.on[k] ? '' : ' (switched off)'), retry: true };
+1072156	      if (!a.on[k]) return { state: 'off', note: s.state === 'ready' ? 'loaded, not drawn' : 'not loaded' + (size ? ' (' + size + ')' : '') };
+1072157	      if (s.state === 'ready') return { state: 'on', note: count(s.count, k === 'subs' ? 'site' : 'section', k === 'subs' ? 'sites' : 'sections') };
+1072158	      if (s.state === 'loading') return { state: 'loading', note: 'loading' + (size ? ' ' + size : '') };
+1072159	      if (s.state === 'offline') return { state: 'not loaded', note: 'offline: not loaded' };
+1072160	      return { state: 'not loaded', note: 'not loaded yet' + (size ? ' (' + size + ')' : '') };
+1072161	    if (L.id === 'pylons') {
+1072162	      var a2 = gridApi(), any = a2 && ['400', '275', '132', '66'].some(function (k) { return a2.on[k]; });
+1072163	      var lp = P.layer && P.layer('pylons');
+1072164	      var orow = gridRowOf('data-p-grid-pylons'), want = orow ? orow.getAttribute('aria-checked') === 'true' : layerWant !== false;
+1072165	      if (!lp || !P.pylons) return !want ? { state: 'off', note: 'stays off when the pylons load (below 5,000 m)', intent: false }
+1072166	        : { state: 'not loaded', note: 'loads when you first come below 5,000 m', intent: true };
+1072167	      if (lp.visible === false) return { state: 'off' };
+1072168	      if (!any) return { state: 'off', note: 'stand along switched-on lines only: no line is switched on' };
+1072169	      var f = null; try { f = P.pylons.towers ? P.pylons.towers().length : null; } catch (e) { f = null; }
+1072170	      return { state: 'on', note: count(f, 'pylon', 'pylons') ? count(f, 'pylon', 'pylons') + ' in the window' : 'none in view yet' };
+1072171	    if (L.id === 'repd') {
+1072172	      var lr = P.layer && P.layer('repd'), ar = lr && lr._api;
+1072173	      if (!lr || !ar) return { state: 'not loaded', note: 'the REPD module has not loaded' };
+1072174	      var rs = ar.state ? ar.state() : 'idle';
+1072175	      if (rs === 'failed') return { state: 'failed', note: 'could not load the register' };
+1072176	      if (lr.visible === false) return { state: 'off', note: rs === 'ready' ? 'loaded, not drawn' : 'not loaded (about 1.7 MB)' };
+1072177	      if (rs === 'loading') return { state: 'loading', note: 'loading the register (about 1.7 MB)' };
+1072178	      if (rs === 'ready') return { state: 'on', note: count(ar.count ? ar.count() : null, 'project', 'projects') };
+1072179	      return { state: 'not loaded', note: 'not loaded yet (about 1.7 MB)' };
+1072180	    if (L.id === 'flow') {
+1072181	      if (!P.darkfx || !P.darkfx.status) return { state: 'not loaded', note: 'the flow module has not loaded' };
+1072182	      var fs = P.darkfx.status();
+1072183	      if (!fs.on) return { state: 'off' };
+1072184	      if (!fs.active) return { state: 'off', word: 'off here', note: 'its switch is on; drawn only with the dark grid (VIEW)' };
+1072185	      return { state: 'on', note: fs.reduced ? 'reduced motion: the dots stay still' : '' };
+1072186	    if (L.id === 'labels') return { state: 'on', note: 'placed without overlap; no switch of their own yet', fixed: true };
+1072187	    return { state: 'not built', note: 'not in this release', fixed: true };
+1072188	  function setToday(id, on) {
+1072189	    var g = null, L = null, i;
+1072190	    for (i = 0; i < GROUNDS.length; i++) if (GROUNDS[i].id === id) g = GROUNDS[i];
+1072191	    for (i = 0; i < LAYERS.length; i++) if (LAYERS[i].id === id) L = LAYERS[i];
+1072192	    if (!g && !L) throw new Error('layers: no ground or layer ' + id);
+1072194	      if (!on) return groundToday(g).state;   // a ground is chosen, not switched off: choose another
+1072195	      if ((g.id === 'sat' || g.id === 'highway' || g.id === 'map') && P.view && P.view.set) {
+1072196	        if (g.id === 'sat') { var im = tf1('imagery'); if (im && im.get() === false) im.set(true); }
+1072197	        if (!viewIs(g.id)) P.view.set(g.id);   // remembered, as the VIEW radio remembers it
+1072198	      } else if (g.id === 'navigator') {
+1072199	        var t = tf1('imagery'); if (t && P.view && P.view.set) { if (!viewIs('sat')) P.view.set('sat'); t.set(false); }
+1072200	      } else if (g.id === 'slate') {
+1072201	        var s = tf1('ground'); if (s) s.set('slate');
+1072202	      return groundToday(g).state;
+1072203	      var a = gridApi(), k = L.id.slice(5); if (!a) return 'not loaded';
+1072204	      if (!!a.on[k] !== !!on) a.setOn(k, !!on);
+1072205	      return layerToday(L).state;
+1072206	    if (L.id === 'repd') {   // the REPD panel's own switch: its listener loads the register
+1072207	      var box = D.querySelector ? D.querySelector('.p-repd-tog input[type="checkbox"]') : null;
+1072208	      if (box && !!box.checked !== !!on) box.click();
+1072209	      else if (!box && P.layer && P.layer('repd') && P.setLayerVisible) P.setLayerVisible('repd', !!on);
+1072210	    if (L.id === 'flow') { if (P.darkfx && P.darkfx.set) P.darkfx.set(!!on); return layerToday(L).state; }
+1072211	    if (L.id === 'pylons') {   // one Pylons switch: GRID's own row (ART-1, pilot-grid.js) when it is there, which stores the
+1072212	      var orow = gridRowOf('data-p-grid-pylons');   // stores the choice and calls PILOT.setLayerVisible('pylons'); this row is its proxy
+1072213	      if (orow) { if ((orow.getAttribute('aria-checked') === 'true') !== !!on) orow.click(); return layerToday(L).state; }
+1072214	      if (P.layer && P.layer('pylons') && P.setLayerVisible) { layerWant = null; P.setLayerVisible('pylons', !!on); }
+1072215	      else { layerWant = !!on; holdUntilLoaded(); }   // no GRID row and not loaded yet: kept for this page, applied on arrival
+1072216	    return layerToday(L).state;
+1072217	  // a module's own row in GRID, by its attribute (GridAtlas layer-control-found-by-data-layer-id); this module draws nothing
+1072218	  function gridRowOf(attr) { return D.querySelector ? D.querySelector('[' + attr + ']') : null; }
+1072219	  var layerWant = null, layerWait = null;   // a choice made before a lazily loaded layer exists, for this page only
+1072220	  function holdUntilLoaded() {
+1072221	    if (layerWait || !P.on) return;
+1072222	    layerWait = P.on('frame', function () {
+1072223	      if (layerWant === null) { if (layerWait) layerWait(); layerWait = null; return; }
+1072224	      if (P.layer && P.layer('pylons') && P.setLayerVisible) { P.setLayerVisible('pylons', layerWant); layerWant = null; if (layerWait) layerWait(); layerWait = null; }
+1072225	    }) || null;
+1072226	  var today = {
+1072227	    catalogue: function () {
+1072229	        grounds: GROUNDS.map(function (g) { var s = groundToday(g); return { id: g.id, title: g.title, says: g.says, state: s.state, note: s.note || '' }; }),
+1072230	        layers: LAYERS.map(function (L) { var s = layerToday(L); return { id: L.id, title: L.title, says: L.says, state: s.state, word: s.word || '', note: s.note || '', retry: !!s.retry, fixed: !!s.fixed, intent: s.intent }; })
+1072233	    set: setToday
+1072234	  function engine() { var e = P.engine; return e && typeof e.catalogue === 'function' && typeof e.set === 'function' ? e : null; }
+1072235	  function source() { return engine() || today; }
+1072236	  // ---------------------------------------------------------------- the rows (the sheet's own row and switch styles)
+1072237	  var sec = null, rows = {};
+1072238	  function stateWords(e) {
+1072239	    var w = e.word || (e.state === 'not built' ? 'not loaded' : e.state === 'failed' ? 'could not load' : e.state);
+1072240	    var n = e.state === 'not built' ? (e.note && e.note !== 'not in this release' ? 'not in this release; ' + e.note : 'not in this release')
+1072241	      : e.note && e.note !== w && e.note.indexOf(w) !== 0 ? e.note : '';
+1072242	    if (e.state === 'failed' && n.indexOf('could not load') === 0) n = n.slice('could not load'.length).replace(/^[\s:,]+/, '');
+1072243	    return w + (n ? ' · ' + n : '');
+1072244	  function dataState(e) { return STATES[e.state] || 'not-loaded'; }
+1072246	    if (sec && D.contains(sec)) return sec;
+1072247	    var grid = D.querySelector ? D.querySelector('.p-sheet-home section[data-p-sheet-cat="grid"]') : null;
+1072248	    if (!grid || !grid.parentNode) return null;
+1072249	    sec = D.createElement('section');
+1072250	    sec.className = 'p-sheet-grp'; sec.setAttribute('data-p-sheet-cat', 'grid'); sec.setAttribute('data-p-layers', '1');
+1072251	    sec.setAttribute('aria-labelledby', 'p-sheet-h-catalogue');
+1072252	    sec.innerHTML = '<h3 class="p-sheet-h" id="p-sheet-h-catalogue">Layers and ground views</h3>' +
+1072253	      '<p class="p-sheet-dim">Each layer loads only when it is switched on; one not loaded says so. Illustrative public data, not live.</p>' +
+1072254	      '<div role="group" aria-label="Layers" data-p-layers-group="layers"></div>' +
+1072255	      '<p class="p-sheet-dim">Ground views: what the ground is made of</p>' +
+1072256	      '<div role="group" aria-label="Ground views" data-p-layers-group="grounds"></div>';
+1072257	    grid.parentNode.insertBefore(sec, grid.nextSibling);
+1072258	    // the sheet shows one category at a time (pilot-sheet.js showCat): a section added later follows the one showing
+1072259	    var home = sec.closest ? sec.closest('.p-sheet-home') : null, cat = home ? home.getAttribute('data-cat') : null;
+1072260	    if (cat && cat !== 'grid') sec.style.display = 'none';
+1072261	    sec.addEventListener('click', function (ev) {
+1072262	      var b = ev.target && ev.target.closest ? ev.target.closest('[data-p-layer],[data-p-ground-view],[data-p-layers-retry]') : null;
+1072263	      if (!b || !sec.contains(b)) return;
+1072264	      ev.preventDefault(); ev.stopPropagation();
+1072265	      if (b.hasAttribute('data-p-layers-retry')) { if (P.emit) P.emit('data:retry', {}); setTimeout(render, 0); return; }
+1072266	      if (b.getAttribute('aria-disabled') === 'true') return;
+1072267	      var id = b.getAttribute('data-p-layer') || b.getAttribute('data-p-ground-view');
+1072268	      try { source().set(id, b.getAttribute('aria-checked') !== 'true'); } catch (e) { /* the row keeps its last true state */ }
+1072269	      render(); setTimeout(render, 300);
+1072271	  function rowHtml(e, kind, g) {
+1072272	    var on = e.state === 'on' || (e.state === 'not loaded' && e.intent === true), fixed = e.fixed || e.state === 'not built' || (kind === 'ground' && e.id === 'lidar');
+1072273	    var attr = kind === 'layer' ? 'data-p-layer="' + esc(e.id) + '"' : 'data-p-ground-view="' + esc(e.id) + '" data-p-ground="' + esc(g.ground) + '"';
+1072274	    var says = e.says || '', head = says && says.indexOf(e.title + ':') === 0;   // what it is made of, verbatim (TF20)
+1072275	    var main = head ? says : e.title, sub = (says && !head ? says + ' · ' : '') + stateWords(e);
+1072276	    return '<button type="button" class="p-sheet-row p-sheet-sw" role="switch" aria-checked="' + on + '" ' + attr +
+1072277	      ' data-p-state="' + dataState(e) + '"' + (fixed ? ' aria-disabled="true"' : '') + (kind === 'layer' && e.id === 'pylons' && gridRowOf('data-p-grid-pylons') ? ' hidden' : '') + ' aria-label="' + esc(main + ', ' + (head ? '' : (says ? says + ', ' : '')) + stateWords(e)) + '">' +
+1072278	      '<span class="p-sheet-row-t">' + esc(main) + ' <small>' + esc(sub) + '</small></span>' +
+1072279	      '<i class="p-sheet-sw-k" aria-hidden="true"></i></button>' +
+1072280	      (e.retry ? '<button type="button" class="p-sheet-row" data-p-layers-retry="' + esc(e.id) + '"><span class="p-sheet-row-t">Retry ' + esc(e.title) + '</span></button>' : '');
+1072281	  function byId(list, id) { for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i]; return null; }
+1072283	    var s = mount(); if (!s) return null;
+1072284	    var c = null; try { c = source().catalogue(); } catch (e) { c = null; }
+1072286	    var L = s.querySelector('[data-p-layers-group="layers"]'), G = s.querySelector('[data-p-layers-group="grounds"]');
+1072287	    var lh = (c.layers || []).map(function (e) {
+1072288	      var L = byId(LAYERS, e.id) || {};
+1072289	      return rowHtml({ id: e.id, title: e.title || L.title || e.id, says: e.says || L.says || '', state: e.state, word: e.word || '', note: e.note || '', retry: e.retry, fixed: e.fixed || e.id === 'labels', intent: e.intent }, 'layer');
+1072291	    var gh = (c.grounds || []).map(function (e) {
+1072292	      var g = byId(GROUNDS, e.id) || { id: e.id, title: e.title, ground: 'procedural', says: '' };
+1072293	      return rowHtml({ id: e.id, title: e.title || g.title, says: e.says || g.says, state: e.state, note: e.note || '' }, 'ground', g);
+1072294	    if (L.innerHTML !== lh) L.innerHTML = lh;
+1072295	    if (G.innerHTML !== gh) G.innerHTML = gh;
+1072296	  // ---------------------------------------------------------------- when to look again: the sheet open, once a second
+1072297	  var tick = 0;
+1072298	  function sheetOpen() { return !!(P.openPanelName && P.openPanelName() === 'menu'); }
+1072299	  function poll() { if (!sheetOpen()) { tick = 0; return; } render(); tick = setTimeout(poll, 1000); }
+1072300	    P.on('panel', function (d) { if (d && d.name === 'menu' && d.open && !tick) { render(); tick = setTimeout(poll, 1000); } });
+1072301	    P.on('view:change', function () { if (sheetOpen()) render(); });
+1072302	  (P.ready || function (f) { f(); })(function () { render(); });
+1072303	  P.layersPanel = { version: '1', catalogue: function () { return source().catalogue(); }, set: function (id, on) { return source().set(id, on); },
+1072304	    render: render, source: function () { return engine() ? 'engine' : 'today'; }, GROUNDS: GROUNDS, LAYERS: LAYERS };
+1072324	  var BUILD = '202612070220';
+1072368	<meta name="pilot-lazy" content="pilot-pylons.js below 5000"><meta name="pilot-lazy" content="pilot-ground.js above 9000"><meta name="pilot-lazy" content="pilot-walkhere.js after 3000"><meta name="pilot-lazy" content="pilot-layers.js after 3000"><link rel="stylesheet" href="pilot.css"><!--pilot-module-css--><link rel="stylesheet" href="pilot-sheet.css"><link rel="stylesheet" href="pilot-goto.css"><link rel="stylesheet" href="pilot-modes.css"><link rel="stylesheet" href="pilot-ukpn.css"><link rel="stylesheet" href="pilot-grid.css"><link rel="stylesheet" href="pilot-repd.css"><link rel="stylesheet" href="pilot-vicinity.css"><link rel="stylesheet" href="pilot-lightning.css"><link rel="stylesheet" href="pilot-nav.css"><link rel="stylesheet" href="pilot-dark.css"><link rel="stylesheet" href="pilot-darkfx.css"><link rel="stylesheet" href="pilot-highway.css"><link rel="stylesheet" href="pilot-ticker.css"><link rel="stylesheet" href="pilot-subfind.css"><link rel="stylesheet" href="pilot-stick.css"><link rel="stylesheet" href="pilot-opening.css"><link rel="stylesheet" href="pilot-zoomout.css"><link rel="stylesheet" href="pilot-inspect.css"><link rel="stylesheet" href="pilot-legible.css"><link rel="stylesheet" href="pilot-arrival.css"><link rel="stylesheet" href="pilot-compass.css"><link rel="stylesheet" href="pilot-offline.css"></head><body data-pl-nohud>
+1072506	  // ---- cartridge isolation boundary (SHELL-1 a; owner addendum 65: "make the shell bullet proof"). A cartridge is a
+1072507	  // theme/pilot-<name>.js; everything else here is the shell. Work a cartridge hands the shell (its layers' draw and
+1072508	  // onOrigin, its mode's ground, its frame and event listeners, its ready callbacks) runs inside a boundary, and so does
+1072509	  // its own script (a throw while it first runs, or later in its own callbacks, reaches the window 'error' listener with
+1072510	  // its file name). A cartridge that throws while its script first runs, or 3 times within 10 s afterwards, is switched
+1072511	  // off by itself: its layers stop drawing, its listeners stop being called, and one plain line on screen names it
+1072512	  // ("Pylons module stopped; the rest is running"). The shell and every other cartridge carry on. The owner of a
+1072513	  // registration is the cartridge whose script is running (document.currentScript), or the cartridge whose callback the
+1072514	  // shell is running; anything else is the shell's own and behaves as before. PILOT.cartridges() lists them.
+1072515	  // The line names a cartridge by the title it gives itself, PILOT.module(name, { title: 'Walk here' }), else by the table
+1072516	  // below, so a new cartridge never needs a shell change for its name (SHELL-1 c: cartridge changes stay routine).
+1072517	  var carts = {}, running = null, CART_RE = /(?:^|\/)pilot-([a-z0-9]+)\.js(?:[?#]|$)/, CART_MAX = 3, CART_MS = 10000, cartNamed = {};
+1072518	  var CART_TITLE = { arrival: 'Arrival', back: 'Back', budget: 'Load budget', compass: 'Compass', dark: 'Dark view', darkfx: 'Dark effects',
+1072519	    estate: 'Estate geodesy', fuse: 'GridAtlas link', goto: 'Go to', graph: 'Grid graph', grid: 'Grid lines', ground: 'Slate ground',
+1072520	    highway: 'Grid Highway', horizon: 'Horizon', hyperjump: 'Hyperjump', inspect: 'Inspection', legible: 'Legibility', lidar: 'LiDAR',
+1072521	    lightning: 'Lightning', lines3d: 'Line markers', modes: 'Views', nav: 'SatNav', need: 'Module loader', offline: 'Offline', opening: 'Opening',
+1072522	    pylons: 'Pylons', repd: 'Renewables', sheet: 'Command sheet', stamp: 'Build stamp', stick: 'Thumb stick', subfind: 'Substation finder',
+1072523	    ticker: 'Ticker', ukpn: 'UKPN', vicinity: 'Vicinity', view: 'View', walkhere: 'Walk here', zoomout: 'Zoom out' };
+1072524	  function cartOf() { if (running) return running; var s = D.currentScript, m = s && CART_RE.exec(s.getAttribute('src') || ''); return m ? m[1] : null; }
+1072525	  function cartStopped(k) { return !!(k && carts[k] && carts[k].stopped); }
+1072526	  function cartTitle(k) { return cartNamed[k] || CART_TITLE[k] || (k.charAt(0).toUpperCase() + k.slice(1)); }
+1072527	  function within(k, fn, self, args) { var prev = running; running = k || prev; try { return fn.apply(self, args); } finally { running = prev; } }
+1072528	  function cartFail(k, where, e) {
+1072529	    warnOnce((k ? 'cartridge ' + k + ' ' : '') + where, e);
+1072530	    if (!k) return;
+1072531	    var c = carts[k] || (carts[k] = { errors: [], stopped: false, reason: '' }); if (c.stopped) return;
+1072532	    var t = Date.now(); c.errors = c.errors.filter(function (x) { return t - x < CART_MS; }); c.errors.push(t);
+1072533	    if (where === 'start' || c.errors.length >= CART_MAX) cartStop(k, where, e);
+1072534	  function cartStop(k, where, e) {
+1072535	    var c = carts[k]; c.stopped = true; c.reason = where + ': ' + String(e && e.message || e).slice(0, 200);
+1072536	    var names = Object.keys(carts).filter(cartStopped).map(cartTitle);
+1072537	    var line = (names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] + ' modules' : names[0] + ' module') +
+1072538	      ' stopped; the rest is running';
+1072539	    try { if (PILOT.note) PILOT.note(line, 0); } catch (x) { warnOnce('cartridge note', x); }
+1072540	    try { D.documentElement.setAttribute('data-dv-stopped', Object.keys(carts).filter(cartStopped).join(' ')); } catch (x) {}
+1072541	    PILOT.emit('cartridge:stopped', { id: k, title: cartTitle(k), where: where, message: c.reason });
+1072542	  PILOT.cartridges = function () {
+1072543	    var seen = {}; mods.forEach(function (m) { seen[m.name] = 1; }); Object.keys(carts).forEach(function (k) { seen[k] = 1; });
+1072544	    return Object.keys(seen).sort().map(function (k) { var c = carts[k] || {}; return { id: k, title: cartTitle(k), stopped: !!c.stopped, errors: (c.errors || []).length, reason: c.reason || '' }; });
+1072545	  W.addEventListener('error', function (ev) {   // a cartridge's own script: its first run ('start') or its own callbacks later
+1072546	    var m = CART_RE.exec(String(ev && ev.filename || '')); if (m) cartFail(m[1], D.readyState === 'loading' ? 'start' : 'script', ev.error || ev.message);
+1072548	  function listener(fn, k) { if (!k) return fn; var w = function (d) { return fn(d); }; w._fn = fn; w._cart = k; return w; }
+1072549	  PILOT.on = function (n, fn) { (bus[n] = bus[n] || []).push(listener(fn, cartOf())); return function () { PILOT.off(n, fn); }; };
+1072550	  PILOT.off = function (n, fn) { var a = bus[n] || []; for (var i = 0; i < a.length; i++) if (a[i] === fn || a[i]._fn === fn) { a.splice(i, 1); return; } };
+1072551	  PILOT.emit = function (n, d) { (bus[n] || []).slice().forEach(function (fn) {
+1072552	    var k = fn._cart; if (k && cartStopped(k)) return;
+1072553	    try { if (k) within(k, fn, null, [d]); else fn(d); } catch (e) { if (k) cartFail(k, 'listener ' + n, e); else warnOnce('listener ' + n, e); } }); };
+1072555	  function runReady(fn) { var k = fn._cart; if (k && cartStopped(k)) return; try { if (k) within(k, fn, null, [PILOT]); else fn(PILOT); } catch (e) { if (k) cartFail(k, 'ready', e); else warnOnce('ready', e); } }
+1072556	  PILOT.ready = function (fn) { var w = listener(fn, cartOf()); if (isReady) runReady(w); else readyQ.push(w); };
+1072557	  function fireReady() { if (isReady) return; isReady = true; readyQ.splice(0).forEach(runReady); PILOT.emit('ready', {}); if (PILOT.keys) PILOT.keys.sync(); }
+1072558	  PILOT.module = function (name, info) { info = info || {}; mods = mods.filter(function (m) { return m.name !== name; }); mods.push({ name: String(name), version: String(info.version || ''), owner: String(info.owner || '') });
+1072559	    var t = String(info.title || '').trim().slice(0, 60), k = cartOf(); if (t) { cartNamed[String(name)] = t; if (k) cartNamed[k] = t; } return PILOT; };   // its own title (SHELL-1 a)
+1072587	    layers.forEach(function (l) { if (l.onOrigin && !cartStopped(l._cart)) try { within(l._cart, l.onOrigin, l, []); } catch (e) { if (l._cart) cartFail(l._cart, 'layer ' + l.id + ' onOrigin', e); else warnOnce('layer ' + l.id + ' onOrigin', e); } });
+1073329	    if (l.order == null) l.order = 50; if (l.visible == null) l.visible = true; l._ms = 0; l._cart = cartOf();   // its cartridge (SHELL-1 a)
+1073336	  PILOT.registerMode = function (name, m) { if (!name || !m) return; m._cart = cartOf(); modes[name] = m; if (name === mode) credits(); };
+1073598	      var l = layers[i]; if (l.visible === false || !l.draw || cartStopped(l._cart)) continue;   // a stopped cartridge's layer is not drawn (SHELL-1 a)
+1073601	      try { if (l._cart) within(l._cart, l.draw, l, [cx, view, now]); else l.draw(cx, view, now); } catch (e) { if (l._cart) cartFail(l._cart, 'layer ' + l.id, e); else warnOnce('layer ' + l.id, e); }
+1073696	    var m = modes[mode] || modes.sat; if (cartStopped(m._cart)) m = modes.sat;   // a stopped cartridge's view falls back to the shell's (SHELL-1 a)
+1073697	    cx.save(); try { if (m._cart) within(m._cart, m.ground, m, [cx, view, now]); else m.ground(cx, view, now); } catch (e) { if (m._cart) cartFail(m._cart, 'mode ' + mode, e); else warnOnce('mode ' + mode, e); cx.restore(); cx.save(); drawGrid(cx, view); } cx.restore();
+1074069	# Modules loaded when first needed (B14, pilot-need.js): the page names each once in a pilot-lazy meta with its moment
+1074070	# ('below <m>' / 'above <m>' metres above the ground, 'after <ms>' from PILOT.ready). Their contract: none is loaded with
+1074071	# the page; each loads when its moment comes, and then registers like any other module. test_pilot_static.py keeps the
+1074072	# static half (named once in a meta, never tagged); the tests here keep the moments, read from the page's own list.
+1074073	LAZY_MS = 15000   # the most a lazy module may take to register once its moment came (fetch and run, local server)
+1074074	FRAMES = 60       # frames drawn at a pose before "its moment has not come" is read (pilot-need.js checks once a frame)
+1074075	def _lazy(pg):
+1074076	    """{name: when} for every module the page loads when first needed, from PILOT.need.list() (the pilot-lazy metas)."""
+1074077	    return {m['name']: m['when'] for m in pg.evaluate('window.PILOT && PILOT.need && PILOT.need.list ? PILOT.need.list() : []')}
+1074078	def _fire(pg, when):
+1074079	    """Bring a lazy module's moment the way a person does: fly below or above its height (instantly), or let time pass."""
+1074080	    d, v = when.split()[0], float(when.split()[1])
+1074081	    if d == 'below':
+1074082	        pg.evaluate(f'PILOT.flyTo({ORIGIN[0]}, {ORIGIN[1]}, {{instant: true, alt: {min(300.0, v / 2)}, dist: 0}})')
+1074083	    elif d == 'above':
+1074084	        pg.evaluate(f'PILOT.flyTo({ORIGIN[0]}, {ORIGIN[1]}, {{instant: true, alt: {v + 6000}, dist: 0}})')
+1074085	def _registers(pg, name, ms):
+1074086	    """True once PILOT.modules() names it, within ms (a condition, checked every frame)."""
+1074087	        pg.wait_for_function(f'PILOT.modules().some(m => m.name === {name!r})', polling='raf', timeout=ms)
+1074090	def _registered(pg):
+1074091	    return pg.evaluate('PILOT.modules().map(m => m.name)')
+1074092	def _open_at(browser, url, at):
+1074093	    """The page at 390x844 with touch, opened hovering at a pose (#at=lat,lon,height,heading; reduced motion, so no
+1074094	    arrival swoop), read within a frame of PILOT.ready; it then counts its own frames in window.__frames."""
+1074096	    pg = ctx.new_page(); errs, reqs = [], []
+1074097	    pg.on('request', lambda r: reqs.append(r.url))
+1074098	    pg.goto(url + '?offline=1#at=' + at, wait_until='commit')
+1074099	    pg.wait_for_function('window.PILOT && PILOT.debug && PILOT.debug().ready', polling='raf', timeout=20000)
+1074100	    pg.evaluate('window.__t0 = performance.now(); window.__frames = 0; PILOT.onFrame(() => { window.__frames++; }); 1')
+1074130	    lazy = _lazy(pg)
+1074131	    assert set(lazy) <= set(MOD_NAMES), f'a pilot-lazy meta names a module that is not shipped: {sorted(set(lazy) - set(MOD_NAMES))}'
+1074132	    got = _registered(pg)
+1074133	    first = sorted(set(MOD_NAMES) - set(lazy))
+1074134	    assert not [n for n in first if n not in got], f'first-load modules not registered with the page: {[n for n in first if n not in got]}'
+1074135	    assert set(got) <= set(MOD_NAMES), f'registered modules that are not shipped: {sorted(set(got) - set(MOD_NAMES))}'
+1074136	    for name, when in sorted(lazy.items()):   # each module loaded when first needed registers once its moment comes (B14)
+1074137	        _fire(pg, when)
+1074138	        wait = LAZY_MS + (int(float(when.split()[1])) if when.startswith('after') else 0)
+1074139	        assert _registers(pg, name, wait), f'{name} ({when}) did not register within {wait} ms of its moment: {pg.evaluate("PILOT.need.list()")}'
+1074143	def test_lazy_modules_wait_for_their_moment(served, browser):
+1074144	    """B14's contract for modules loaded when first needed, in place of "every module at page load": opened where its
+1074145	    moment has not come, a lazy module is neither fetched nor registered, even after FRAMES frames there; it registers
+1074146	    once the moment comes. 'below <m>': opened hovering above every such height, then flown below; 'above <m>': opened
+1074147	    below every such height, then flown above; 'after <ms>': read within a frame of PILOT.ready, and registered no
+1074148	    sooner than its time (1 s of slack for reading ready late) and within LAZY_MS after it."""
+1074149	    lo = f'{ORIGIN[0]:.5f},{ORIGIN[1]:.5f},300,0'
+1074150	    ctx, pg, errs, _ = _open_at(browser, served, lo)
+1074151	    lazy = _lazy(pg); ctx.close()
+1074152	    if not lazy:
+1074153	        pytest.skip('no module in this tree is loaded when first needed (no pilot-lazy meta)')
+1074154	    kinds = sorted({w.split()[0] for w in lazy.values()})
+1074155	    assert set(kinds) <= {'below', 'above', 'after'}, f'a moment this test does not know: {lazy}'
+1074156	    for kind in kinds:
+1074157	        group = {n: w for n, w in lazy.items() if w.split()[0] == kind}
+1074158	        m = [float(w.split()[1]) for w in group.values()]
+1074159	        h = max(m) + 15000 if kind == 'below' else (max(40.0, min(300.0, min(m) / 2)) if kind == 'above' else 300.0)
+1074160	        ctx, pg, errs, reqs = _open_at(browser, served, f'{ORIGIN[0]:.5f},{ORIGIN[1]:.5f},{h:.0f},0')
+1074161	        early = [n for n in group if n in _registered(pg)]
+1074162	        if kind != 'after':   # hold the pose for FRAMES frames: pilot-need.js looks for the moment once a frame
+1074163	            pg.wait_for_function(f'window.__frames >= {FRAMES}', polling='raf', timeout=30000)
+1074164	            agl = pg.evaluate('PILOT.camLL().agl')
+1074165	            assert (agl > max(m)) if kind == 'below' else (agl < min(m)), f'{kind}: the camera stood at {agl} m, not on the far side of {m}'
+1074166	            early += [n for n in group if n in _registered(pg) and n not in early]
+1074167	        fetched = [n for n in group if any(f'/pilot-{n}.js' in u for u in reqs)]
+1074168	        assert not early and not fetched, f'{kind}: loaded before its moment, opened at {h:.0f} m: registered {early}, fetched {fetched}; {pg.evaluate("PILOT.need.list()")}'
+1074169	        for name, when in sorted(group.items()):
+1074170	            _fire(pg, when)
+1074171	            wait = LAZY_MS + (int(float(when.split()[1])) if kind == 'after' else 0)
+1074172	            assert _registers(pg, name, wait), f'{name} ({when}) did not register within {wait} ms of its moment: {pg.evaluate("PILOT.need.list()")}'
+1074173	            if kind == 'after':
+1074174	                took = pg.evaluate('performance.now() - window.__t0')
+1074175	                assert took >= float(when.split()[1]) - 1000, f'{name} ({when}) registered {took:.0f} ms after PILOT.ready, before its moment'
+1074198	    if name in lazy:   # loaded when first needed (B14): its moment comes first, then it must register
+1074199	        _fire(pg, lazy[name])
+1074200	        wait = LAZY_MS + (int(float(lazy[name].split()[1])) if lazy[name].startswith('after') else 0)
+1074201	        assert _registers(pg, name, wait), f'{name} ({lazy[name]}) did not register within {wait} ms of its moment: {pg.evaluate("PILOT.need.list()")}'
+1074273	"""Cartridge isolation boundary (SHELL-1 a; owner addendum 65: "make the shell bullet proof").
+1074274	A cartridge is a theme/pilot-<name>.js; pilot.js, pilot.css, gridnav-core.js and the page are the shell. The real page,
+1074275	as inject.py writes it, gets three planted cartridges:
+1074276	  * pilot-zzstart.js registers a layer, then throws while its script first runs;
+1074277	  * pilot-zzdraw.js has a layer whose draw throws on every frame, and a frame listener;
+1074278	  * pilot-zzcount.js is healthy: it counts its own draws and frames.
+1074279	Then, in a phone-size headless Chromium (390x844, touch, every non-local request aborted, ?offline=1):
+1074280	  * one plain line on screen names both broken cartridges and says the rest is running;
+1074281	  * PILOT.cartridges() marks exactly those two as stopped: no real cartridge is stopped (no false stop);
+1074282	  * a stopped cartridge's layer is no longer drawn and its listeners are no longer called;
+1074283	  * the healthy cartridge keeps drawing and receiving frames, and holding W still flies the camera.
+1074284	Run: /tmp/vk/build/bin/brun.sh <ID> python3 -m pytest -q tools/explore/theme/test_pilot_isolation.py
+1074287	LINE = 'stopped; the rest is running'
+1074288	PLANTED = {
+1074289	    'pilot-zzstart.js': """(function () { var P = window.PILOT; P.module('zzstart', { version: '1', owner: 'test' });
+1074290	  P.addLayer({ id: 'zzstart-layer', order: 99, draw: function () { window.__zzStartDraws = (window.__zzStartDraws || 0) + 1; } });
+1074291	  throw new Error('planted start fault'); })();
+1074293	    'pilot-zzdraw.js': """(function () { var P = window.PILOT; P.module('zzdraw', { version: '1', owner: 'test' });
+1074294	  P.onFrame(function () { window.__zzDrawFrames = (window.__zzDrawFrames || 0) + 1; }); })();
+1074295	    'pilot-zzcount.js': """(function () { var P = window.PILOT; P.module('zzcount', { version: '1', owner: 'test' });
+1074296	  P.onFrame(function () { window.__zzCountFrames = (window.__zzCountFrames || 0) + 1; }); })();
+1074298	    spec = importlib.util.spec_from_file_location('inject_isolation', THEME / 'inject.py')
+1074302	def planted_page(page: str) -> str:
+1074303	    """The real page with the start-fault cartridge first among the cartridges and the other two last."""
+1074304	    mark = '<!--pilot-module-js-->'
+1074305	    assert page.count(mark) == 1 and page.count('</body>') == 1
+1074306	    page = page.replace(mark, mark + '<script src="pilot-zzstart.js"></script>', 1)
+1074307	    return page.replace('</body>', '<script src="pilot-zzdraw.js"></script><script src="pilot-zzcount.js"></script></body>', 1)
+1074308	def test_planted_page_keeps_every_real_cartridge(tmp_path):
+1074312	    page = (site / 'pilot' / 'index.html').read_text(encoding='utf-8')
+1074313	    real = re.findall(r'src="(pilot-[a-z0-9]+\.js)', page)
+1074314	    assert real and re.findall(r'src="(pilot-[a-z0-9]+\.js)', planted_page(page)) == ['pilot-zzstart.js'] + real + ['pilot-zzdraw.js', 'pilot-zzcount.js']
+1074315	    tmp = Path(tempfile.mkdtemp(prefix='pilot-isolation-'))
+1074316	    site = tmp / 'site'; site.mkdir()
+1074317	    pg = site / 'pilot' / 'index.html'
+1074318	    pg.write_text(planted_page(pg.read_text(encoding='utf-8')), encoding='utf-8')
+1074319	    for name, body in PLANTED.items():
+1074320	        (site / 'pilot' / name).write_text(body, encoding='utf-8')
+1074323	COUNTS = '({ sd: window.__zzStartDraws || 0, dc: window.__zzDrawCalls || 0, df: window.__zzDrawFrames || 0, cd: window.__zzCountDraws || 0, cf: window.__zzCountFrames || 0 })'
+1074325	def test_a_throwing_cartridge_stops_alone_and_everything_else_runs(served):
+1074326	        ctx = b.new_context(viewport={'width': 390, 'height': 844}, has_touch=True, is_mobile=True, device_scale_factor=2)
+1074327	        ctx.route(re.compile(r'^https?://(?!127\.0\.0\.1).*'), lambda r: r.abort())
+1074328	        pg = ctx.new_page(); errs = []
+1074330	        pg.goto(served + '?offline=1')
+1074331	        pg.wait_for_function("document.body.classList.contains('ready')", timeout=30000)
+1074332	        try:   # both planted cartridges stopped and the healthy one 60 frames on (bounded by the old 2.5 s; the assertions say what is missing)
+1074333	            pg.wait_for_function("window.PILOT.cartridges && window.PILOT.cartridges().filter(c => c.stopped).length >= 2 && (window.__zzCountFrames || 0) >= 60", timeout=2500)
+1074336	        has_api = pg.evaluate('typeof window.PILOT.cartridges === "function"')
+1074337	        carts = pg.evaluate('window.PILOT.cartridges ? window.PILOT.cartridges() : []')
+1074338	        note = pg.evaluate("(() => { const n = document.getElementById('note'); return n && !n.hidden ? n.textContent : ''; })()")
+1074339	        c1 = pg.evaluate(COUNTS)
+1074340	        x0 = pg.evaluate('[PILOT.cam.x, PILOT.cam.y]')
+1074341	        pg.keyboard.down('w'); pg.wait_for_timeout(1500); pg.keyboard.up('w')   # fixed-wait: W is held for 1.5 s; the hold is the input, as a person's
+1074342	        x1 = pg.evaluate('[PILOT.cam.x, PILOT.cam.y]')
+1074343	        c2 = pg.evaluate(COUNTS)
+1074344	    assert has_api, 'PILOT.cartridges() is missing: there is no isolation boundary'
+1074345	    stopped = {c['id']: c['reason'] for c in carts if c['stopped']}
+1074346	    assert set(stopped) == {'zzstart', 'zzdraw'}, f'stopped: {stopped}'
+1074347	    assert LINE in note and 'Zzstart' in note and 'Zzdraw' in note, f'the line on screen reads: {note!r}'
+1074348	    assert c2['sd'] == c1['sd'] == 0, f'the start-fault cartridge\'s layer was drawn: {c1} {c2}'
+1074349	    assert c2['dc'] == c1['dc'] and c1['dc'] <= 3, f'the draw-fault layer is still being drawn: {c1} {c2}'
+1074350	    assert c2['df'] == c1['df'], f'the stopped cartridge still gets frames: {c1} {c2}'
+1074351	    assert c2['cd'] > c1['cd'] and c2['cf'] > c1['cf'], f'the healthy cartridge stopped running: {c1} {c2}'
+1074352	    moved = ((x1[0] - x0[0]) ** 2 + (x1[1] - x0[1]) ** 2) ** 0.5
+1074353	    assert moved > 5, f'holding W moved the camera only {moved:.1f} m'
+1074354	    assert [e for e in errs if 'planted start fault' not in e] == [], errs
+1074355	"""Drone View's shell boots with nothing (SHELL-1 b; owner addendum 65: "make the shell bullet proof").
+1074356	The shell is the page, the loader and the core: pilot.html, pilot.js, pilot.css and gridnav-core.js (GV1's CORE in
+1074357	tools/explore/ci/drone_seal.py). Every pilot-<name>.js / .css is a cartridge. With ZERO cartridges the shell alone must:
+1074358	  * start: body.ready, no uncaught page error, no cartridge registered (PILOT.modules() is empty);
+1074359	  * fly: holding W (the core's throttle key) moves the camera;
+1074360	  * draw the dark navigator grid: the core's wire grid (cyan lines on the dark ground, pilot.js drawGrid) is on the canvas.
+1074361	The page is made the way inject.py makes the real one (pilot_module_html drops the tag of every module that is not on
+1074362	disk), from a theme folder that holds only the shell, so this also proves no cartridge tag is written by hand.
+1074363	Phone size, touch, every non-local request aborted, ?offline=1 (no imagery: the grid is the ground).
+1074364	Run: /tmp/vk/build/bin/brun.sh <ID> python3 -m pytest -q tools/explore/theme/test_pilot_shell_boot.py
+1074365	SHELL = ('pilot.html', 'pilot.js', 'pilot.css', 'gridnav-core.js')
+1074366	CARTRIDGE_TAG = re.compile(r'<script[^>]*\bsrc="pilot-[a-z0-9]+\.js[^"]*"|<link[^>]*\bhref="pilot-[a-z0-9]+\.css[^"]*"')
+1074367	    spec = importlib.util.spec_from_file_location('inject_shell_boot', THEME / 'inject.py')
+1074368	def shell_only_page(tmp: Path) -> str:
+1074369	    """The Pilot page as inject.py writes it from a theme folder that holds only the shell."""
+1074370	    only = tmp / 'shell-theme'; only.mkdir()
+1074371	    for n in SHELL:
+1074372	        shutil.copyfile(THEME / n, only / n)
+1074373	    return inj.pilot_module_html((only / 'pilot.html').read_text(encoding='utf-8'), only)
+1074374	def test_shell_only_page_has_no_cartridge_tag(tmp_path):
+1074375	    page = shell_only_page(tmp_path)
+1074376	    assert not CARTRIDGE_TAG.search(page), CARTRIDGE_TAG.search(page).group(0)
+1074377	    assert 'src="pilot.js' in page and 'href="pilot.css' in page and 'src="gridnav-core.js' in page
+1074378	    tmp = Path(tempfile.mkdtemp(prefix='pilot-shell-'))
+1074379	    (site / 'pilot' / 'index.html').write_text(shell_only_page(tmp), encoding='utf-8')
+1074380	    for f in (site / 'pilot').glob('pilot-*.*'):   # the cartridges are not even on the server
+1074382	# share of sampled ground pixels that are the grid's cyan (G and B well above R), and of dark ground pixels
+1074383	GRID_JS = '''() => { const c = document.getElementById('pv'), g = c.getContext('2d'), w = c.width, h = c.height;
+1074384	  const d = g.getImageData(0, Math.floor(h * 0.55), w, Math.floor(h * 0.4)).data; let cyan = 0, dark = 0, n = 0;
+1074385	  for (let i = 0; i < d.length; i += 4 * 7) { n++; const r = d[i], gg = d[i + 1], b = d[i + 2];
+1074386	    if (gg > r + 12 && b > r + 12) cyan++; if (r < 24 && gg < 40 && b < 48) dark++; }
+1074387	  return { cyan: cyan / n, dark: dark / n, w: w, h: h }; }'''
+1074388	def test_shell_alone_starts_flies_and_draws_the_dark_navigator_grid(served):
+1074389	        pg = ctx.new_page(); errs, asked = [], []
+1074390	        pg.on('request', lambda r: asked.append(r.url))
+1074391	        mods = pg.evaluate('window.PILOT.modules()')
+1074392	        pg.wait_for_timeout(1500)   # fixed-wait: the window in which the shell alone must ask for no cartridge (a negative: nothing to wait for)
+1074393	        grid = pg.evaluate(GRID_JS)
+1074394	        pg.keyboard.down('w'); pg.wait_for_timeout(1800); pg.keyboard.up('w')   # fixed-wait: W is held for 1.8 s; the hold is the input, as a person's
+1074395	    assert mods == [], f'cartridges registered with no cartridge on the page: {mods}'
+1074396	    assert not [u for u in asked if re.search(r'/pilot-[a-z0-9]+\.(js|css)', u)], 'the shell asked for a cartridge'
+1074397	    assert grid['dark'] > 0.5, f'the ground is not dark: {grid}'
+1074398	    assert grid['cyan'] > 0.004, f'no navigator grid lines on the ground: {grid}'
+1074606	    // 16 MiB, not 4 (7 December 2026): cosmic carries 6.65 MiB of code and text in 605 files, and at 4 MiB the read stopped
+1074607	    // inside tools/explore/theme/, so unknown-never-zero-in-code and the trillion loop skipped about 2.65 MiB (115 files)
+1074608	    // without saying so whenever they had findings elsewhere; any growth earlier in the walk (a workflow step) pushed more
+1074609	    // files out. Coverage must not fall silently. Past 16 MiB the trillion loop's D0 line still says the read was cut.
+1074610	    let scanned = 0, oversize = 0, budget = 16 * 1024 * 1024, files = 0, leakFiles = 0, truncated = false;
+1074845	/* Drone View, the GridAtlas way (GRIDATLAS-WAY.md rules 1 to 8; swarm of 6-7 December 2026, lane IG4, owner addenda 53
+1074846	   and 54). Two kinds of target. A cosmic source tree (tools/explore/theme/pilot.html): the pointer
+1074847	   tools/explore/theme/pilot-live.json, the pylon module, the state file, and git history of the pointer, the test files,
+1074848	   the ratchet files and the pylon code. A built site (a folder holding pilot-generations.json, at its root, under
+1074849	   explore-code/ or _site/explore-code/): every generation folder pilot-<YYYYMMDDHHMM>-<sha7>/ and the live copy pilot/,
+1074850	   each hashed the way tools/explore/ci/drone_fast.py hashes it (sorted relative paths, each with the SHA-256 of its
+1074851	   bytes), so the antibody compares what the deploy recorded with what is there. git runs with argument lists, never a
+1074852	   shell. Bounded: 400 MB hashed per site, 4,000 files a generation, 150 test commits, 400 diff lines a commit. Data only;
+1074853	   the antibodies open nothing. */
+1074854	ctx.droneView = (() => {
+1074855	  const T = 'tools/explore/theme';
+1074856	  const ex = p => existsSync(join(target, p));
+1074857	  const rd = (p, max = 1024 * 1024) => { try { const st = statSync(join(target, p)); if (!st.isFile() || st.size > max) return null; return readFileSync(join(target, p), 'utf8'); } catch { return null; } };
+1074858	  const git = (...a) => { try { return execFileSync('git', a, { cwd: target, stdio: 'pipe', maxBuffer: 64 * 1024 * 1024 }).toString(); } catch { return null; } };
+1074859	  const tree = ex(`${T}/pilot.html`);
+1074860	  const GEN = /^pilot-(\d{12}-[0-9a-f]{7})$/;
+1074861	  // ---- built sites
+1074862	  const sites = [];
+1074863	  let hashBudget = 400 * 1024 * 1024, hashTruncated = false;
+1074864	  const cmpParts = (a, b) => { const A = a.split('/'), B = b.split('/'); for (let i = 0; i < Math.min(A.length, B.length); i++) if (A[i] !== B[i]) return A[i] < B[i] ? -1 : 1; return A.length - B.length; };
+1074865	  const digestOf = (dir, perFile) => {
+1074866	    const files = [];
+1074867	    const walk = rel => { let es; try { es = readdirSync(join(dir, rel || '.')); } catch { return; } for (const f of es) { const r = rel ? `${rel}/${f}` : f; let st; try { st = statSync(join(dir, r)); } catch { continue; } if (st.isDirectory()) walk(r); else if (st.isFile()) files.push([r, st.size]); if (files.length > 4000) return; } };
+1074868	    if (files.length > 4000) return { digest: null, files: files.length, why: 'over 4,000 files' };
+1074869	    files.sort((x, y) => cmpParts(x[0], y[0]));
+1074870	    const h = createHash('sha256');
+1074871	    for (const [r, size] of files) {
+1074872	      if ((hashBudget -= size) < 0) { hashTruncated = true; return { digest: null, files: files.length, why: 'hash budget spent' }; }
+1074873	      const fh = createHash('sha256').update(readFileSync(join(dir, r))).digest('hex');
+1074874	      if (perFile) perFile[r] = fh;
+1074875	      h.update(r + '\0' + fh + '\n');
+1074876	    return { digest: h.digest('hex'), files: files.length };
+1074877	  const peek = (dir, perFile) => {
+1074878	    let buildSha = null, absLive = 0, hasIndex = false, manifest = null, drawn = null;
+1074879	    // GV1's seal (drone_seal.py): manifest.json, written once at publication: every file's SHA-256, the modules, the
+1074880	    // preservation record (changes: inherits, inherited, changed, added, removed), and optional drawn counts.
+1074881	      const raw = readFileSync(join(dir, 'manifest.json'));
+1074882	      if (raw.length <= 4 * 1024 * 1024) {
+1074883	        const m = JSON.parse(raw.toString('utf8')); const want = m.files || {};
+1074884	        const bad = Object.keys(want).filter(f => f !== 'manifest.json' && perFile && perFile[f] !== want[f]).slice(0, 20);
+1074885	        const unlisted = perFile ? Object.keys(perFile).filter(f => f !== 'manifest.json' && !(f in want)).slice(0, 20) : [];
+1074886	        const ch = m.changes || {};
+1074887	        manifest = { sha256: createHash('sha256').update(raw).digest('hex'), generation: m.generation || null, files: Object.keys(want).length, bad, unlisted,
+1074888	          cartridges: Object.fromEntries((m.cartridges || []).map(c => [c.file, c.sha256])),
+1074889	          changes: { inherits: ch.inherits ?? null, removed: ch.removed || [], rulings: ch.rulings || ch.removed_rulings || {} },
+1074890	          drawn: m.drawn || null };
+1074892	    try { drawn = JSON.parse(readFileSync(join(dir, 'drawn.json'), 'utf8')); } catch {}
+1074893	    let look = null;
+1074894	    try { const raw = readFileSync(join(dir, 'look.json')); if (raw.length <= 2 * 1024 * 1024) look = JSON.parse(raw.toString('utf8')); } catch {}
+1074895	    try { buildSha = JSON.parse(readFileSync(join(dir, 'build.json'), 'utf8')).sha || null; } catch {}
+1074896	    try { const html = readFileSync(join(dir, 'index.html'), 'utf8'); hasIndex = true; absLive = (html.match(/(?:["'(]\/explore-code\/pilot\/|["'(]\.\.\/pilot\/)/g) || []).length; } catch {}
+1074897	    return { buildSha, hasIndex, absLive, manifest, drawn: drawn || (manifest && manifest.drawn) || null, look };
+1074898	  for (const root of ['', 'explore-code', '_site/explore-code', 'site/explore-code', '_site', 'site']) {
+1074899	    const base = root ? join(target, root) : target;
+1074900	    if (!existsSync(join(base, 'pilot-generations.json'))) continue;
+1074901	    const s = { root: root || '.', index: null, error: null, folders: {}, pilot: null };
+1074902	    try { const j = JSON.parse(readFileSync(join(base, 'pilot-generations.json'), 'utf8')); s.index = { schema: j.schema || null, live: j.live || null, preview: j.preview || null, gens: (j.generations || []).map(g => ({ id: g.id, sha: g.sha || null, digest: g.digest || null })) }; }
+1074903	    catch (e) { s.error = `pilot-generations.json does not parse: ${String(e.message).slice(0, 120)}`; }
+1074904	    let es = []; try { es = readdirSync(base); } catch {}
+1074905	    for (const f of es.sort()) { const m = f.match(GEN); if (!m) continue; let st; try { st = statSync(join(base, f)); } catch { continue; } if (!st.isDirectory()) continue; const pf = {}; s.folders[m[1]] = { ...digestOf(join(base, f), pf), ...peek(join(base, f), pf) }; }
+1074906	    if (existsSync(join(base, 'pilot'))) { const pf = {}; s.pilot = { ...digestOf(join(base, 'pilot'), pf), ...peek(join(base, 'pilot'), pf) }; }
+1074907	    sites.push(s);
+1074908	  if (!tree && !sites.length) return null;
+1074909	  // ---- the pointer
+1074910	  let pointer = null;
+1074911	  if (ex(`${T}/pilot-live.json`)) {
+1074912	    const raw = rd(`${T}/pilot-live.json`, 256 * 1024);
+1074913	    try { const j = JSON.parse(raw); pointer = { generation: j.generation ?? null, previous: j.previous_generation ?? j.previous ?? null, manifest_sha256: j.manifest_sha256 ?? null,
+1074914	      cartridges: Object.fromEntries(Object.entries(j.cartridges || {}).map(([f, c]) => [f, c && c.sha256 || null])), error: null }; }
+1074915	    catch (e) { pointer = { generation: null, previous: null, manifest_sha256: null, cartridges: {}, error: `does not parse: ${String(e && e.message).slice(0, 120)}` }; }
+1074916	  const out = { tree, sites, hashTruncated, pointer, pointerCommits: [], testCommits: [], ratchets: [], pylons: null, pylonHistory: [], labelHistory: [], state: [], gitAvailable: false };
+1074917	  if (!tree) return out;
+1074918	  // ---- the pylon art (N4's module: the lattice and attach tables carried from pilot.js, the September art)
+1074919	  const pj = rd(`${T}/pilot-pylons.js`, 2 * 1024 * 1024);
+1074920	  const html = rd(`${T}/pilot.html`) || '', inject = rd(`${T}/inject.py`) || '', need = rd(`${T}/pilot-need.js`) || '';
+1074921	  out.pylons = pj === null ? { present: false } : {
+1074922	    present: true, bytes: Buffer.byteLength(pj),
+1074923	    loaded: /pilot-pylons\.js/.test(html) || /['"]pylons['"]/.test(inject) || /pilot-pylons/.test(need),
+1074924	    lattice: /function\s+lattice\s*\(/.test(pj), attach: /function\s+attach\s*\(/.test(pj),
+1074925	    latticeDrawn: /lattice\s*\(\s*\w+\s*\)\s*\.\s*forEach/.test(pj), api: /PILOT\.pylons|P\.pylons\s*=/.test(pj),
+1074926	    // honesty (TF20's proposal 5): a mapped point is not a surveyed pylon, and the label, the note and the layer title say so
+1074927	    estimated: { label: /\b(?:var|let|const)\s+LABEL\s*=\s*['"`][^\n]*estimated positions?/i.test(pj), note: /\b(?:var|let|const)\s+NOTE\s*=\s*['"`][^\n]*estimated positions?/i.test(pj),
+1074928	      title: /\btitle\s*:\s*['"`][^\n]*estimated positions?/i.test(pj) },
+1074929	  // the owner's dark view look (owner addendum 61): the approved reference, its history, and the headless guard that measures it
+1074930	    const REFP = `${T}/preserve/dark-view-look.json`, rt = rd(REFP, 2 * 1024 * 1024), gt = rd(`${T}/headless/test_dark_view_look.mjs`, 512 * 1024);
+1074931	    let ref = null, refError = null;
+1074932	    if (rt !== null) { try { ref = JSON.parse(rt); } catch (e) { refError = `does not parse: ${String(e && e.message).slice(0, 100)}`; } }
+1074933	    out.look = { path: REFP, present: rt !== null, ref, refError, guard: { present: gt !== null, readsRef: gt !== null && /dark-view-look\.json/.test(gt) }, commits: [] };
+1074934	  // ---- the card says the model is not live (TF20's proposal 2): the words in the two card sources
+1074935	  const NOTLIVE = /Illustrative public-data model;?\s*not live/i;
+1074936	  const gridSrc = rd(`${T}/pilot-grid.js`, 4 * 1024 * 1024), coreSrc = rd(`${T}/pilot.js`, 4 * 1024 * 1024);
+1074937	  out.notLive = { grid: gridSrc === null ? null : NOTLIVE.test(gridSrc), core: coreSrc === null ? null : NOTLIVE.test(coreSrc) };
+1074938	  // ---- a state file an agent reads (rule 8)
+1074939	  for (const p of [`${T}/pilot-state.md`, `${T}/DRONE-VIEW-STATE.md`, `${T}/STATE.md`, 'tools/explore/DRONE-VIEW-STATE.md']) { const t = rd(p, 256 * 1024); if (t !== null) out.state.push({ path: p, head: t.slice(0, 4000) }); }
+1074940	  // ---- history
+1074941	  if (git('rev-parse', '--is-inside-work-tree') === null) return out;
+1074942	  out.gitAvailable = true;
+1074943	  const show = sha => (git('show', '--name-only', '--format=', sha) || '').split('\n').filter(Boolean);
+1074944	  for (const l of (git('log', '-100', '--format=%H%x09%s', '--', `${T}/pilot-live.json`) || '').split('\n').filter(Boolean)) {
+1074945	    const [sha, subject] = l.split('\t'); let generation = null;
+1074946	    try { generation = JSON.parse(git('show', `${sha}:${T}/pilot-live.json`) || 'null')?.generation ?? null; } catch {}
+1074947	    out.pointerCommits.push({ sha, subject, generation, body: (git('log', '-1', '--format=%b', sha) || '').slice(0, 2000), files: show(sha).slice(0, 200) });
+1074948	  if (out.look) {
+1074950	    for (const l of (git('log', '-60', '--format=@%H%x09%s', '--name-status', '--', out.look.path) || '').split('\n')) {
+1074951	      if (l.startsWith('@')) { const [sha, subject] = l.slice(1).split('\t'); cur = { sha, subject, status: '' }; out.look.commits.push(cur); }
+1074952	      else if (cur && /^[AMDR]\d*\t/.test(l)) cur.status = l[0];
+1074953	  const TESTSPEC = [':(glob)tools/explore/**/test_*.py', ':(glob)tools/explore/**/test_*.mjs', ':(glob)tools/explore/**/test_*.js'];
+1074954	  for (const l of (git('log', '-150', '--no-merges', '--format=%H%x09%s', '--', ...TESTSPEC) || '').split('\n').filter(Boolean)) {
+1074955	    const [sha, subject] = l.split('\t');
+1074956	    const d = git('show', '--no-color', '-U0', '--format=', sha, '--', ...TESTSPEC) || '';
+1074957	    const files = []; let cur = null, n = 0;
+1074958	    for (const line of d.split('\n')) {
+1074959	      if (line.startsWith('+++ ')) { cur = line.startsWith('+++ b/') ? { path: line.slice(6), added: [], removed: [] } : null; if (cur) files.push(cur); continue; }
+1074960	      if (!cur || line.startsWith('--- ') || line.startsWith('@@')) continue;
+1074961	      if (++n > 400) break;
+1074962	      if (line[0] === '+') cur.added.push(line.slice(1, 300)); else if (line[0] === '-') cur.removed.push(line.slice(1, 300));
+1074963	    out.testCommits.push({ sha, subject, files });
+1074964	  // ratchet files: a count may only fall (ci.sh's baselines)
+1074965	  for (const p of [`${T}/ci_cvaa_baseline.tsv`, `${T}/ci_baseline.txt`]) {
+1074966	    const shas = (git('log', '-60', '--format=%H%x09%s', '--', p) || '').split('\n').filter(Boolean).reverse();
+1074967	    const versions = [];
+1074968	    for (const l of shas) {
+1074969	      const [sha, subject] = l.split('\t'); const t = git('show', `${sha}:${p}`); if (t === null) continue;
+1074970	      const counts = {}; let lines = 0;
+1074971	      for (const row of t.split('\n')) { if (!row.trim() || row.startsWith('#')) continue; lines++; const f = row.split('\t'); if (f.length >= 2 && /^\d+$/.test(f[1])) counts[f[0]] = Number(f[1]); }
+1074972	      versions.push({ sha, subject, counts, lines, tsv: p.endsWith('.tsv') });
+1074973	    if (versions.length) out.ratchets.push({ path: p, versions });
+1074974	  // pylon code taken away: lines naming the art (lattice, crossarm, tower, pylon) removed net, per commit
+1074975	  const ART = /lattice|crossarm|cross-arm|\btowers?\b|\bpylons?\b|\bsag\b/i;
+1074976	  for (const l of (git('log', '-200', '--no-merges', '--format=%H%x09%s', '--', `${T}/pilot-pylons.js`, `${T}/pilot-lines3d.js`, `${T}/pilot.js`) || '').split('\n').filter(Boolean)) {
+1074977	    const d = git('show', '--no-color', '-U0', '--format=', sha, '--', `${T}/pilot-pylons.js`, `${T}/pilot-lines3d.js`, `${T}/pilot.js`) || '';
+1074978	    let removed = 0, added = 0;
+1074979	    const inC = { '-': false, '+': false };   // inside a block comment, tracked separately for the old and the new side
+1074980	    const CODE = /[=;{}]|\bfunction\b|\breturn\b|\bvar\b|\blet\b|\bconst\b/;
+1074981	      if (line.startsWith('+++') || line.startsWith('---')) continue;
+1074982	      if (line.startsWith('@@')) { inC['-'] = inC['+'] = false; continue; }
+1074983	      const side = line[0]; if (side !== '-' && side !== '+') continue;
+1074984	      const body = line.slice(1).trim(); if (!body) continue;
+1074985	      if (inC[side]) { if (body.includes('*/')) inC[side] = false; continue; }
+1074986	      if (body.startsWith('/*')) { if (!body.includes('*/')) inC[side] = true; continue; }
+1074987	      if (/^(\/\/|\*)/.test(body) || !CODE.test(body.replace(/\/\/.*$/, ''))) continue;   // code lines only, not comments or prose
+1074988	      if (!ART.test(body.replace(/\/\/.*$/, ''))) continue;
+1074989	      if (side === '-') removed++; else added++;
+1074990	    if (removed >= 25 && removed - added >= 10) out.pylonHistory.push({ sha, subject, removed, added });
+1074991	  // labels taken away (owner addendum 59: "labels stay"): the same count over every Drone View module, for code lines
+1074992	  // that make or place a label (label, caption, title text, fillText, the honesty words measured / LiDAR / procedural)
+1074993	  out.labelHistory = [];
+1074994	  const LBL = /label|caption|fillText|strokeText|\bmeasured\b|lidar-derived|\bprocedural\b|\bestimated\b/i, CODE2 = /[=;{}]|\bfunction\b|\breturn\b|\bvar\b|\blet\b|\bconst\b/;
+1074995	  const LSPEC = [':(glob)tools/explore/theme/pilot*.js', ':(glob)tools/explore/theme/*engine*.mjs'];
+1074996	  for (const l of (git('log', '-200', '--no-merges', '--format=%H%x09%s', '--', ...LSPEC) || '').split('\n').filter(Boolean)) {
+1074997	    const d = git('show', '--no-color', '-U0', '--format=', sha, '--', ...LSPEC) || '';
+1074998	    let removed = 0, added = 0; const inC = { '-': false, '+': false };
+1074999	      const code = body.replace(/\/\/.*$/, '');
+1075000	      if (/^(\/\/|\*)/.test(body) || !CODE2.test(code) || !LBL.test(code)) continue;
+1075001	    if (removed >= 25 && removed - added >= 15) out.labelHistory.push({ sha, subject, removed, added });
+1075002	/* Model lines (TF20's proposals to IG4, 7 December 2026, VR-1 part B: honesty labels). One bounded walk over the
+1075003	   JavaScript sources, keeping only two kinds of line: a call that reads the ground or the terrain height
+1075004	   (queryTerrainElevation, getElevation, elevationAt, groundAt, terrainAt, heightAt, P.ground / PILOT.ground), and a
+1075005	   provenance tag (prov: '...', provenance: '...'). 1 MB a file, 64 MB in all, 60,000 files, 8,000 lines kept. Data
+1075006	   only; the antibodies open nothing. */
+1075007	ctx.modelLines = (() => {
+1075008	  const SKIP = /(^|\/)(\.git|node_modules|__pycache__|\.venv|venv|\.tox|dist|build|vendor|coverage|\.next|target)$/;
+1075009	  const JS = /\.(?:m?js|cjs)$/, KEEP = /queryTerrainElevation|getElevation|elevationAt|groundAt|terrainAt|heightAt|\b(?:P|PILOT)\.ground\b|\bprov(?:enance)?\s*[:=]\s*['"]/;
+1075010	  const lines = []; let budget = 64 * 1024 * 1024, files = 0, truncated = false;
+1075011	    let es; try { es = readdirSync(join(target, dir || '.')); } catch { return; }
+1075012	    for (const f of es.sort()) {
+1075013	      if (!JS.test(f) || /\.min\.js$/.test(f)) continue;
+1075014	      if (++files > 60000 || st.size > 1024 * 1024) { truncated = true; continue; }
+1075015	      if ((budget -= st.size) < 0) { truncated = true; return; }
+1075016	      let t; try { t = readFileSync(join(target, rel), 'utf8'); } catch { continue; }
+1075017	      if (!KEEP.test(t)) continue;
+1075018	      const ls = t.split('\n');
+1075019	      for (let i = 0; i < ls.length; i++) if (KEEP.test(ls[i])) { if (lines.length >= 8000) { truncated = true; return; } lines.push({ path: rel, line: i + 1, text: ls[i].slice(0, 400) }); }
+1075020	  return { lines, files, truncated };
+1075147	// cvaa/tools/drone-view.test.mjs: the Drone View vaccines (GRIDATLAS-WAY.md rules 1 to 8, and H1's two proposals),
+1075148	// each immune on a clean scratch Drone View tree and site, and each turned red by one deliberate break in a copy.
+1075149	//   node tools/drone-view.test.mjs            (needs node and git; no network; about a minute)
+1075150	// A clean fixture: a cosmic-shaped tree (tools/explore/theme/pilot.html, pilot-pylons.js with lattice() and attach(),
+1075151	// the pointer pilot-live.json and its generated pilot-state.md, a deploy workflow gated by ci.sh, a browser workflow in
+1075152	// WebKit and Chromium at 390x844) with git history, and a built site under _site/explore-code/ with two generations,
+1075153	// each sealed with a manifest.json and drawn counts, hashed the way tools/explore/ci/drone_fast.py hashes them.
+1075154	import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync, cpSync, readdirSync, statSync } from 'node:fs';
+1075159	const VACCINES = ['drone-live-equals-pointer', 'drone-generations-immutable', 'drone-rollback-is-a-pointer-move', 'drone-gate-before-deploy',
+1075160	  'drone-no-test-weakened', 'drone-pylon-art-preserved', 'drone-phone-proof-two-engines', 'drone-preview-boots-from-own-link',
+1075161	  'drone-state-generated', 'preservation-manifest', 'rule-filter-empties-real-data', 'drone-ground-not-black', 'drone-labels-stay',
+1075162	  'terrain-unknown-never-zero', 'card-says-not-live', 'model-provenance-tag', 'dark-view-look-preserved', 'pylon-positions-said-estimated'];
+1075163	const EXTRA_BREAKS = ['dark-view-look-preserved#site'];   // a second break for a vaccine with a tree half and a site half
+1075166	const git = (root, ...a) => execFileSync('git', a, { cwd: root, stdio: 'pipe' }).toString();
+1075167	const commit = (root, msg) => { git(root, 'add', '-A'); git(root, '-c', 'user.name=t', '-c', 'user.email=t@example.invalid', 'commit', '-q', '-m', msg); };
+1075168	const files = dir => { const out = []; const walk = r => { for (const f of readdirSync(join(dir, r || '.'))) { const p = r ? `${r}/${f}` : f; statSync(join(dir, p)).isDirectory() ? walk(p) : out.push(p); } }; walk(''); return out; };
+1075169	const cmp = (a, b) => { const A = a.split('/'), B = b.split('/'); for (let i = 0; i < Math.min(A.length, B.length); i++) if (A[i] !== B[i]) return A[i] < B[i] ? -1 : 1; return A.length - B.length; };
+1075170	const digest = dir => { const h = createHash('sha256'); for (const f of files(dir).sort(cmp)) h.update(f + '\0' + sha(readFileSync(join(dir, f))) + '\n'); return h.digest('hex'); };
+1075171	const A = '202612062330-aaaaaaa', B = '202612070010-bbbbbbb';
+1075172	const NOTLIVE = 'Illustrative public-data model; ' + 'not live.';
+1075173	const READ = 'P.gro' + 'und(lat, lon)', PROV = 'pr' + 'ov: ';
+1075174	const T = 'tools/explore/theme';
+1075175	const LOOKREC = { poses: { start: { layers: { horizon: { 'stroke:156,219,255': { calls: 9, segs: 259 }, 'stroke:150,225,255': { calls: 1, segs: 64 } }, darkfx: { 'stroke:255,171,46': { calls: 1, segs: 11 } } },
+1075176	  labels: [{ text: 'London', rgb: '0,255,255', font: '700 Npx ui-monospace' }, { text: 'Leicester Square Substation', rgb: '255,255,255', font: '600 Npx ui-monospace' }] } } };
+1075177	const PYLONS = `(function () {\n  var P = window.PILOT; if (!P) return;\n  var LABEL = 'Pylons stand at the mapped points of overhead lines, at estimated positions';\n  var NOTE = 'Pylons stand at the mapped points: estimated positions, not surveyed.';\n  var layer = { id: 'pylons', title: 'Pylons at the mapped points (estimated positions)' };\n  function lattice(g) { var S = []; return S; }\n  function attach(g) { var Q = []; return Q; }\n` +
+1075178	  `  function shape(kind) { var g = {}, S = [];\n    lattice(g).forEach(function (s) { S.push(s); });\n    return S; }\n  P.pylons = { shape: shape };\n})();\n`;
+1075179	const GATE_WF = `name: explore-code\non: push\npermissions:\n  contents: read\njobs:\n  gate:\n    runs-on: ubuntu-24.04\n    steps:\n      - run: tools/explore/theme/ci.sh .\n` +
+1075180	  `  build:\n    needs: gate\n    runs-on: ubuntu-24.04\n    steps:\n      - uses: actions/upload-pages-artifact@v3\n` +
+1075181	  `  deploy:\n    needs: [gate, build]\n    if: always() && needs.build.result == 'success'\n    runs-on: ubuntu-24.04\n    steps:\n      - uses: actions/deploy-pages@v4\n`;
+1075182	const BROWSER_WF = `name: drone-view-browser\non: push\njobs:\n  phone:\n    strategy:\n      matrix:\n        engine: [chromium, webkit]\n    steps:\n` +
+1075183	  `      - run: python3 -m pytest -q tools/explore/theme/test_pilot_tiles.py --browser \${{ matrix.engine }} --viewport 390x844\n      - run: npx playwright install\n`;
+1075184	function makeGeneration(ec, id, commitSha, extra, prevId, removed = [], rulings = {}, drawn = { 'thorpe-marsh/pylons': 153, 'thorpe-marsh/labels': 12, ground: { 'thorpe-marsh-233m': { dark_fraction: 0.08 } } }) {
+1075185	  const d = join(ec, `pilot-${id}`);
+1075186	  w(d, 'index.html', `<!doctype html><script src="pilot.js"></script><script src="pilot-pylons.js"></script>`);
+1075187	  w(d, 'pilot.js', `// core ${id}\n`);
+1075188	  w(d, 'pilot-pylons.js', PYLONS);
+1075189	  for (const [f, t] of Object.entries(extra)) w(d, f, t);
+1075190	  w(d, 'build.json', JSON.stringify({ sha: commitSha, built_utc: '2026-12-07T00:10:00Z' }));
+1075191	  w(d, 'drawn.json', JSON.stringify(drawn));
+1075192	  w(d, 'look.json', JSON.stringify(LOOKREC));
+1075193	  const fl = {}; for (const f of files(d)) fl[f] = sha(readFileSync(join(d, f)));
+1075194	  const cart = Object.keys(fl).filter(f => /^pilot-.*\.js$/.test(f)).map(f => ({ file: f, sha256: fl[f] }));
+1075195	  w(d, 'manifest.json', JSON.stringify({ schema: 'drone-view.generation-manifest.v1', generation: id, files: fl, cartridges: cart,
+1075196	    changes: { inherits: prevId, removed, rulings } }));
+1075197	  return { id, sha: commitSha, digest: digest(d) };
+1075198	function clean() {
+1075199	  const root = mkdtempSync(join(tmpdir(), 'cvaa-dv-'));
+1075200	  git(root, 'init', '-q');
+1075201	  w(root, 'README.md', '# scratch Drone View tree');
+1075202	  w(root, `${T}/pilot.html`, '<script src="pilot.js"></script><script src="pilot-pylons.js"></script>');
+1075203	  w(root, `${T}/pilot-pylons.js`, PYLONS);
+1075204	  w(root, `${T}/pilot-grid.js`, `function srcLine(kind) { return '<p>Source: GridAtlas. ${NOTLIVE}</p>'; }\n`);
+1075205	  w(root, `${T}/pilot.js`, `function showCard(h) { return h + '<p>${NOTLIVE}</p>'; }\nfunction groundOr(lat, lon) { var g = ${READ}; return g == null ? null : g; }\n`);
+1075206	  w(root, `${T}/grid-engine.mjs`, `export const block = { kind: 'pylon', ${PROV}'procedural' };\n`);
+1075207	  w(root, `${T}/test_pilot_pylons.py`, 'def test_count():\n    n = 153\n    assert n >= 100\n');
+1075208	  w(root, `${T}/ci_cvaa_baseline.tsv`, 'trillion-loop\t34\tx\ty\n');
+1075209	  w(root, `${T}/test_pilot_tiles.py`, '# the ground is never black: a failed tile shows the offline ground\ndef test_ground():\n    assert 1\n');
+1075210	  w(root, '.github/workflows/explore-code.yml', GATE_WF);
+1075211	  w(root, '.github/workflows/drone-view-browser.yml', BROWSER_WF);
+1075212	  commit(root, 'base');
+1075213	  w(root, `${T}/preserve/dark-view-look.json`, JSON.stringify({ schema: 'drone-view.dark-view-look.v1', owner: 'owner addendum 61', ...LOOKREC }));
+1075214	  w(root, `${T}/headless/test_dark_view_look.mjs`, `// compares the record with preserve/dark-view-look.json\n`);
+1075215	  commit(root, 'Drone View: the owner\'s dark view look, kept (owner addendum 61)');
+1075216	  w(root, `${T}/test_pilot_pylons.py`, 'def test_count():\n    n = 153\n    assert n >= 120\n');   // a stricter bound: never a finding
+1075217	  w(root, `${T}/ci_cvaa_baseline.tsv`, 'trillion-loop\t30\tx\ty\n');                          // a ratchet that fell
+1075218	  commit(root, 'tests: stricter');
+1075219	  const ec = join(root, '_site/explore-code');
+1075220	  const ga = makeGeneration(ec, A, 'a'.repeat(40), { 'pilot-grid.js': 'grid A' }, null);
+1075221	  const gb = makeGeneration(ec, B, 'b'.repeat(40), { 'pilot-grid.js': 'grid B', 'pilot-words.js': 'words' }, A);
+1075222	  cpSync(join(ec, `pilot-${B}`), join(ec, 'pilot'), { recursive: true });
+1075223	  w(ec, 'pilot-generations.json', JSON.stringify({ schema: 'explore-pilot-generations-v1', live: B, preview: null, generations: [ga, gb] }));
+1075224	  commit(root, 'site: two generations published');
+1075225	  const man = readFileSync(join(ec, `pilot-${B}`, 'manifest.json'));
+1075226	  const mj = JSON.parse(man);
+1075227	  w(root, `${T}/pilot-live.json`, JSON.stringify({ generation: B, previous_generation: A, manifest_sha256: sha(man),
+1075228	    cartridges: Object.fromEntries(mj.cartridges.map(c => [c.file, { sha256: c.sha256 }])) }));
+1075229	  w(root, `${T}/pilot-state.md`, `<!-- generated by drone_seal.py state -->\n# Drone View state\nLive: ${B}\n`);
+1075230	  commit(root, 'Drone View: go live on ' + B);
+1075232	function run(root) {
+1075233	  const out = join(root, '..', `${root.split('/').pop()}.json`);
+1075234	  const r = spawnSync(process.execPath, [join(here, 'inoculate.mjs'), root, '--no-write', '--json'], { encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 });
+1075235	  const line = (r.stdout || '').split('\n').find(l => l.startsWith('{"schema":"cvaa.run.v1"'));
+1075236	  if (!line) throw new Error('inoculate gave no result: ' + (r.stderr || '').slice(0, 400));
+1075237	  writeFileSync(out, line);
+1075238	  return Object.fromEntries(JSON.parse(line).results.map(x => [x.vaccine, x]));
+1075239	const ec = root => join(root, '_site/explore-code');
+1075240	const reindex = (root, f) => { const p = join(ec(root), 'pilot-generations.json'); const j = JSON.parse(readFileSync(p, 'utf8')); f(j); writeFileSync(p, JSON.stringify(j)); };
+1075241	// one deliberate break per vaccine, applied to a copy of the clean fixture
+1075242	const BREAKS = {
+1075243	  'drone-live-equals-pointer': r => writeFileSync(join(ec(r), 'pilot', 'pilot-grid.js'), 'grid B, one byte changed!'),
+1075244	  'drone-generations-immutable': r => writeFileSync(join(ec(r), `pilot-${A}`, 'pilot-grid.js'), 'grid A edited after publication'),
+1075245	  'drone-rollback-is-a-pointer-move': r => { w(r, `${T}/pilot-live.json`, JSON.stringify({ generation: A, previous_generation: B })); w(r, `${T}/pilot-pylons.js`, PYLONS + '// and a code change\n'); w(r, `${T}/pilot-state.md`, `<!-- generated by drone_seal.py state -->\nLive: ${A}\n`); commit(r, 'roll back and change code in the same commit'); },
+1075246	  'drone-gate-before-deploy': r => { w(r, '.github/workflows/explore-code.yml', GATE_WF.replace('tools/explore/theme/ci.sh .', 'tools/explore/theme/ci.sh . || true')); },
+1075247	  'drone-no-test-weakened': r => { w(r, `${T}/test_pilot_pylons.py`, 'def test_count():\n    n = 153\n    assert n >= 10\n'); commit(r, 'tests: make it pass'); },
+1075248	  'drone-pylon-art-preserved': r => w(r, `${T}/pilot-pylons.js`, PYLONS.replace(/function attach[^\n]*\n/, '')),
+1075249	  'drone-phone-proof-two-engines': r => w(r, '.github/workflows/drone-view-browser.yml', BROWSER_WF.replace('[chromium, webkit]', '[chromium]')),
+1075250	  'drone-preview-boots-from-own-link': r => { const p = join(ec(r), `pilot-${A}`, 'index.html'); writeFileSync(p, readFileSync(p, 'utf8') + '<script src="/explore-code/pilot/pilot.js"></script>'); reindex(r, j => { const d = join(ec(r), `pilot-${A}`); j.generations[0].digest = digest(d); }); },
+1075251	  'drone-state-generated': r => w(r, `${T}/pilot-state.md`, `<!-- generated by drone_seal.py state -->\nLive: ${A}\n`),
+1075252	  'preservation-manifest': r => { const p = join(ec(r), `pilot-${B}`, 'manifest.json'); const m = JSON.parse(readFileSync(p, 'utf8')); m.changes.removed = ['pilot-pylons.js']; writeFileSync(p, JSON.stringify(m)); },
+1075253	  'rule-filter-empties-real-data': r => { writeFileSync(join(ec(r), `pilot-${B}`, 'drawn.json'), JSON.stringify({ 'thorpe-marsh/pylons': 0 })); },
+1075254	  'drone-ground-not-black': r => { writeFileSync(join(ec(r), `pilot-${B}`, 'drawn.json'), JSON.stringify({ 'thorpe-marsh/pylons': 153, 'thorpe-marsh/labels': 12, ground: { 'thorpe-marsh-233m': { dark_fraction: 0.97 } } })); },
+1075255	  'terrain-unknown-never-zero': r => w(r, `${T}/pilot-walk.js`, `function eye(lat, lon) { return (${READ} ?` + `? 0) + 1.7; }\n`),
+1075256	  'card-says-not-live': r => w(r, `${T}/pilot-grid.js`, `function srcLine(kind) { return '<p>Source: GridAtlas.</p>'; }\n`),
+1075257	  'model-provenance-tag': r => w(r, `${T}/grid-engine.mjs`, `export const block = { kind: 'pylon', ${PROV}'real' };\n`),
+1075258	  'dark-view-look-preserved': r => { const p = join(r, T, 'preserve', 'dark-view-look.json'); const j = JSON.parse(readFileSync(p, 'utf8')); j.poses.start.labels.pop(); writeFileSync(p, JSON.stringify(j)); commit(r, 'tidy the reference'); },
+1075259	  'dark-view-look-preserved#site': r => { const p = join(ec(r), `pilot-${B}`, 'look.json'); const j = JSON.parse(readFileSync(p, 'utf8')); j.poses.start.layers.darkfx = { 'stroke:255,0,170': { calls: 1, segs: 11 } }; writeFileSync(p, JSON.stringify(j)); },
+1075260	  'pylon-positions-said-estimated': r => w(r, `${T}/pilot-pylons.js`, PYLONS.replace(/, at estimated positions/, '')),
+1075261	  'drone-labels-stay': r => { writeFileSync(join(ec(r), `pilot-${B}`, 'drawn.json'), JSON.stringify({ 'thorpe-marsh/pylons': 153, 'thorpe-marsh/labels': 0, ground: { 'thorpe-marsh-233m': { dark_fraction: 0.08 } } })); },
+1075263	const base = clean();
+1075264	const res = run(base);
+1075265	for (const v of VACCINES) {
+1075266	  const x = res[v];
+1075267	  if (!x) { console.log(`FAIL ${v}: not in the registry`); failed++; continue; }
+1075268	  if (x.state !== 'immune') { console.log(`FAIL ${v}: expected immune on the clean fixture, got ${x.state}: ${(x.findings || []).join(' | ').slice(0, 300)}`); failed++; }
+1075269	for (const key of [...VACCINES, ...EXTRA_BREAKS]) {
+1075270	  const v = key.split('#')[0];
+1075271	  const copy = mkdtempSync(join(tmpdir(), 'cvaa-dv-broken-'));
+1075272	  rmSync(copy, { recursive: true, force: true });
+1075273	  cpSync(base, copy, { recursive: true });
+1075274	  BREAKS[key](copy);
+1075275	  const y = run(copy)[v];
+1075276	  if (y && y.state === 'fail' && y.findings.length) console.log(`ok   ${key}: red on the broken copy: ${y.findings[0].slice(0, 150)}`);
+1075277	  else { console.log(`FAIL ${key}: expected red on the broken copy, got ${y && y.state}`); failed++; }
+1075278	rmSync(base, { recursive: true, force: true });
+1075279	console.log(failed ? `drone-view vaccines: ${failed} FAILED` : `drone-view vaccines: all ${VACCINES.length} immune on the clean fixture and red on their broken copy`);
+1075475	  // Drone View, the GridAtlas way (GRIDATLAS-WAY.md rules 1 to 8; IG4, owner addendum 54). Each seed is one break;
+1075476	  // tools/drone-view.test.mjs proves the same eleven immune on a whole clean Drone View tree and site.
+1075477	  'drone-live-equals-pointer': r => w(r, '_site/explore-code/pilot-generations.json', JSON.stringify({ live: '202612070010-bbbbbbb', generations: [{ id: '202612070010-bbbbbbb', sha: 'b'.repeat(40), digest: '0'.repeat(64) }] })),
+1075478	  'drone-generations-immutable': r => { w(r, '_site/explore-code/pilot-generations.json', JSON.stringify({ live: '202612070010-bbbbbbb', generations: [{ id: '202612062330-aaaaaaa', digest: '0'.repeat(64) }, { id: '202612070010-bbbbbbb', digest: '0'.repeat(64) }] })); w(r, '_site/explore-code/pilot-202612070010-bbbbbbb/index.html', 'x'); },
+1075479	  'drone-rollback-is-a-pointer-move': r => { w(r, 'tools/explore/theme/pilot.html', '<p>'); w(r, 'tools/explore/theme/pilot-live.json', '{"generation":"202612070010-bbbbbbb"}'); gitify(r); w(r, 'tools/explore/theme/pilot-live.json', '{"generation":"202612062330-aaaaaaa"}'); w(r, 'tools/explore/theme/pilot.html', '<p>changed with the pointer'); execSync('git add . && git commit -q -m "202612070011: roll back and change code"', { cwd: r, stdio: 'pipe' }); },
+1075480	  'drone-gate-before-deploy': r => { w(r, 'tools/explore/theme/pilot.html', '<p>'); w(r, '.github/workflows/site.yml', 'on: push\njobs:\n  build:\n    steps:\n      - run: echo build\n  deploy:\n    needs: build\n    steps:\n      - uses: actions/deploy-pages@v4\n'); },
+1075481	  'drone-no-test-weakened': r => { w(r, 'tools/explore/theme/pilot.html', '<p>'); w(r, 'tools/explore/theme/test_pilot_x.py', 'def test_x():\n    assert n >= 120\n'); gitify(r); w(r, 'tools/explore/theme/test_pilot_x.py', 'def test_x():\n    assert n >= 10\n'); execSync('git add . && git commit -q -m "202612070012: make it pass"', { cwd: r, stdio: 'pipe' }); },
+1075482	  'drone-pylon-art-preserved': r => w(r, 'tools/explore/theme/pilot.html', '<script src="pilot.js"></script>'),
+1075483	  'drone-phone-proof-two-engines': r => w(r, 'tools/explore/theme/pilot.html', '<p>'),
+1075484	  'drone-preview-boots-from-own-link': r => { w(r, '_site/explore-code/pilot-generations.json', JSON.stringify({ live: '202612070010-bbbbbbb', generations: [{ id: '202612070010-bbbbbbb' }] })); w(r, '_site/explore-code/pilot-202612070010-bbbbbbb/pilot.js', 'x'); },
+1075485	  'drone-state-generated': r => { w(r, 'tools/explore/theme/pilot.html', '<p>'); w(r, 'tools/explore/theme/pilot-live.json', '{"generation":"202612070010-bbbbbbb"}'); },
+1075486	  'preservation-manifest': r => { const e = '_site/explore-code'; w(r, `${e}/pilot-generations.json`, JSON.stringify({ live: '202612070010-bbbbbbb', generations: [{ id: '202612062330-aaaaaaa' }, { id: '202612070010-bbbbbbb' }] })); w(r, `${e}/pilot-202612062330-aaaaaaa/manifest.json`, JSON.stringify({ files: {}, changes: { removed: [] } })); w(r, `${e}/pilot-202612070010-bbbbbbb/manifest.json`, JSON.stringify({ files: {}, changes: { inherits: '202612062330-aaaaaaa', removed: ['pilot-pylons.js'] } })); },
+1075487	  'rule-filter-empties-real-data': r => { const e = '_site/explore-code'; w(r, `${e}/pilot-generations.json`, JSON.stringify({ live: '202612070010-bbbbbbb', generations: [{ id: '202612062330-aaaaaaa' }, { id: '202612070010-bbbbbbb' }] })); w(r, `${e}/pilot-202612062330-aaaaaaa/drawn.json`, '{"pylons":153}'); w(r, `${e}/pilot-202612070010-bbbbbbb/drawn.json`, '{"pylons":0}'); },
+1075488	  // TF20's three (7 December 2026); the shapes are assembled from parts so this file does not carry them itself
+1075489	  'terrain-unknown-never-zero': r => w(r, 'mod/walk.js', 'const g = map.queryTerrain' + 'Elevation([1, 2]) ?' + '? 0;\n'),
+1075490	  'card-says-not-live': r => { w(r, 'tools/explore/theme/pilot.html', '<p>'); w(r, 'tools/explore/theme/pilot-grid.js', 'function srcLine(k) { return "<p>Source</p>"; }\n'); },
+1075491	  'model-provenance-tag': r => w(r, 'mod/model.js', 'push({ kind: "pylon", pr' + 'ov: "real" });\n'),
+1075492	  'dark-view-look-preserved': r => w(r, 'tools/explore/theme/pilot.html', '<p>'),
+1075493	  'pylon-positions-said-estimated': r => { w(r, 'tools/explore/theme/pilot.html', '<p>'); w(r, 'tools/explore/theme/pilot-pylons.js', 'var LABEL = "Pylons";\nvar NOTE = "Pylons";\n'); },
+1075494	  'drone-ground-not-black': r => w(r, 'tools/explore/theme/pilot.html', '<p>'),
+1075495	  'drone-labels-stay': r => { const e = '_site/explore-code'; w(r, `${e}/pilot-generations.json`, JSON.stringify({ live: '202612070010-bbbbbbb', generations: [{ id: '202612062330-aaaaaaa' }, { id: '202612070010-bbbbbbb' }] })); w(r, `${e}/pilot-202612062330-aaaaaaa/drawn.json`, '{"labels":40}'); w(r, `${e}/pilot-202612070010-bbbbbbb/drawn.json`, '{"labels":0}'); },
+1075773	                       survey=survey, transform="none (fixture is in EPSG:27700)",
+1075774	                       fence_built=False)   # the fixture tests the classifier itself; the fence rule has its own test
+1075970	    from .sources import overpass_post
+1075971	    res = overpass_post(http, q, timeout=180)
+1076239	               margin_m: float = 25.0, transform: str | None = None, osm_features: dict | None = None,
+1076240	               fence_built: bool = True) -> dict:
+1076264	    fence_reassigned = 0
+1076265	    if fence_built and not footprint.get("estimated"):
+1076266	        # Inside a mapped substation fence, above-ground cells are drawn as built forms: lattice gantries are rough and,
+1076267	        # without return counts (rasters), would otherwise be called trees. Estimated; outside the fence unchanged.
+1076268	        veg_in = (res.classes == 3) & inside
+1076269	        fence_reassigned = int(veg_in.sum())
+1076270	        res.classes[veg_in] = 2
+1076271	        res.stats["cells_structure"] = int((res.classes == 2).sum())
+1076272	        res.stats["cells_vegetation"] = int((res.classes == 3).sum())
+1076316	            "estimated": "the ground / built form / tree classes (inside a mapped fence every above-ground cell is drawn "
+1076317	                         "as a built form; stats.vegetation_cells_in_fence_drawn_as_built counts them); the footprint "
+1076318	                         "if footprint.estimated is true",
+1076342	            "vegetation_cells_in_fence_drawn_as_built": fence_reassigned,
+1076461	       "attribution": "(c) OpenStreetMap contributors", "overpass": "https://overpass-api.de/api/interpreter",
+1076462	       # public Overpass instances listed on the OSM wiki, tried in order when one cannot be reached or refuses (run
+1076463	       # 47738562099: overpass-api.de answered "Network is unreachable" to all three requests)
+1076464	       "overpass_mirrors": ["https://overpass-api.de/api/interpreter",
+1076465	                            "https://overpass.private.coffee/api/interpreter",
+1076466	                            "https://overpass.kumi.systems/api/interpreter"]}
+1076467	QUICK_HOSTS = ("overpass-api.de", "overpass.private.coffee", "overpass.kumi.systems")
+1076476	                 opener=None, quick: tuple = QUICK_HOSTS):
+1076535	            except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
+1076536	                rec.update(status=None, error=f"{type(e).__name__}: {e}")
+1076537	                self.log.append(rec)                 # counted against the host like any other request
+1076539	def overpass_post(http: Polite, query: str, timeout: int = 180) -> dict:
+1076540	    """POST one Overpass query to the public instances in turn until one answers. Each attempt is a request to that
+1076541	    instance's host (counted, paced and backed off by Polite). Returns {'record', 'body', 'tried'}."""
+1076542	    tried, last = [], None
+1076543	    for url in OSM["overpass_mirrors"]:
+1076544	            res = http.request(url, data=urllib.parse.urlencode({"data": query}).encode(),
+1076545	                               headers={"Content-Type": "application/x-www-form-urlencoded"}, timeout=timeout)
+1076546	            res["tried"] = tried + [url]
+1076548	        except Exception as e:  # noqa: BLE001 - the next instance is tried; the reasons are kept
+1076549	            tried.append(url)
+1076551	    raise RuntimeError(f"no Overpass instance answered ({', '.join(tried)}): {type(last).__name__}: {last}")
+1076556	    res = overpass_post(http, q, timeout=120)
+1076914	class TestFenceRule(unittest.TestCase):
+1076915	    def test_trees_inside_a_mapped_fence_are_drawn_as_built_forms(self):
+1076916	        rng = np.random.default_rng(5)
+1076917	        dtm = np.full((50, 50), 3.0)                               # grid 0..50 m: the fence 10..40 plus a 10 m margin
+1076919	        dsm[20:30, 20:30] = 3 + rng.uniform(2, 9, (10, 10))      # rough, inside the fence (rows 20-30 = y 20-30 m)
+1076920	        dsm[1:8, 42:49] = 3 + rng.uniform(2, 9, (7, 7))           # rough, outside the fence (y 42-49 m, x 42-49 m): trees
+1076921	        ring = [[[10, 10], [40, 10], [40, 40], [10, 40], [10, 10]]]
+1076922	            for built, est in ((True, False), (False, False), (True, True)):
+1076923	                m = build_site({"id": "t"}, {"rings_bng": ring, "estimated": est, "source": "test"}, Path(td) / f"{built}{est}",
+1076924	                               rasters={"dsm": dsm, "dtm": dtm}, inputs=[{"licence": "OGL-3.0", "attribution": "a"}],
+1076925	                               survey={}, margin_m=10.0, fence_built=built)
+1076926	                cls = read_png((Path(td) / f"{built}{est}" / "classes.png").read_bytes())[..., 0]
+1076927	                inside_rough = cls[21:29, 21:29]               # rows run north to south
+1076928	                outside_rough = cls[2:7, 43:48]
+1076929	                if built and not est:
+1076930	                    self.assertTrue((inside_rough[inside_rough > 1] == STRUCTURE).all())
+1076931	                    self.assertGreater(m["stats"]["vegetation_cells_in_fence_drawn_as_built"], 0)
+1076932	                    self.assertGreater((outside_rough == VEGETATION).mean(), 0.5, "trees outside the fence stay trees")
+1076933	                    self.assertEqual(m["stats"]["vegetation_cells_in_fence_drawn_as_built"], 0)
+1076934	                    self.assertGreater((inside_rough == VEGETATION).mean(), 0.3)
+1076935	            self.assertIn("inside a mapped fence", m["geometry_provenance"]["estimated"])
+1077165	            mds = []
+1077166	            for lon, lat in pts:          # a release is a mosaic: read its capture records at all five points
+1077168	                    mds.append(wayback.metadata(self.client, by[r]['metadata_url'], lon, lat, layers_cache=layers_cache) if by[r]['metadata_url'] else {})
+1077170	                    self._err('wayback metadata %d' % r, e)
+1077171	            dates = sorted({m['capture_date'] for m in mds if m.get('capture_date')})
+1077172	            first = next((m for m in mds if m.get('capture_date')), mds[0] if mds else {})
+1077173	            out.append(dict(by[r], points_with_this_version=len(hits[r]), capture_date=dates[-1] if dates else None,
+1077174	                            capture_dates=dates, points_with_metadata=sum(1 for m in mds if m.get('capture_date')),
+1077175	                            providers=sorted({m['provider'] for m in mds if m.get('provider')}),
+1077176	                            **{k: first.get(k) for k in ('provider', 'resolution_m', 'accuracy_m', 'layer')}))
+1077182	                'Esri Wayback picture %s%s, published %s' % (
+1077183	                    wayback.capture_phrase(row.get('capture_dates')),
+1077186	                how=row['tile_url'], date=cap, date_kind='capture (newest of %d in the box); publish %s' % (len(row.get('capture_dates') or []), row['publish_date']),
+1077194	                               'rule': 'tilemap local changes at five points, newest release first; capture dates read at all five points; one view per distinct set of capture dates'}
+1077488	    """One entry per distinct picture: rows (newest release first) grouped by the capture dates found in the box.
+1077489	    Esri re-renders tiles and renames providers (DigitalGlobe to Maxar to Vantor) between releases, so tilemap reports
+1077490	    a "local change" for the same picture. Releases whose capture dates at the box's sample points are the same are
+1077491	    one picture; the newest release stands for it and the others are listed with it. Unknown dates are never merged.
+1077493	        dates = tuple(r.get('capture_dates') or ([r['capture_date']] if r.get('capture_date') else []))
+1077494	        key = dates if dates else ('unknown', r['release'])
+1077496	            index[key]['same_capture_releases'].append({'release': r['release'], 'publish_date': r.get('publish_date'),
+1077497	                                                        'provider': r.get('provider')})
+1077501	def capture_phrase(dates):
+1077502	    """'captured 13 Jun 2025', or 'captured 13 May 2021 to 13 Jun 2025 (a mosaic)' when the box holds several."""
+1077503	    from .manifest import human_date
+1077504	    if not dates:
+1077505	        return 'capture date not stated'
+1077506	    if len(dates) == 1:
+1077507	        return 'captured %s' % human_date(dates[0])
+1077508	    return 'captured %s to %s (a mosaic)' % (human_date(dates[0]), human_date(dates[-1]))
+1077652	        rows = [{'release': 30, 'publish_date': '2026-11-18', 'capture_dates': ['2025-06-13'], 'provider': 'Vantor'},
+1077653	                {'release': 29, 'publish_date': '2025-03-26', 'capture_dates': ['2025-06-13'], 'provider': 'Maxar'},
+1077654	                {'release': 20, 'publish_date': '2025-07-31', 'capture_dates': ['2021-05-13', '2025-06-13'], 'provider': 'Maxar'},
+1077655	                {'release': 15, 'publish_date': '2024-05-09', 'capture_dates': [], 'provider': None},
+1077656	                {'release': 12, 'publish_date': '2023-01-01', 'capture_dates': [], 'provider': None}]
+1077658	        self.assertEqual([x['release'] for x in d], [30, 20, 15, 12])      # a provider rename is the same picture
+1077659	        self.assertEqual(d[0]['same_capture_releases'], [{'release': 29, 'publish_date': '2025-03-26', 'provider': 'Maxar'}])
+1077660	        self.assertEqual(wayback.capture_phrase(['2021-05-13', '2025-06-13']), 'captured 13 May 2021 to 13 Jun 2025 (a mosaic)')
+1077661	        self.assertEqual(wayback.capture_phrase(['2025-06-13']), 'captured 13 Jun 2025')
+1077662	        self.assertEqual(wayback.capture_phrase([]), 'capture date not stated')
+1077844	<title>Drone View search: substations, lines, REPD projects and places</title>
+1077846	  :root { color-scheme: dark; --bg: #05080a; --fg: #e6edf0; --dim: #9fb0b8; --line: #23313a; --accent: #9cdbff; }
+1077848	  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+1077849	  main { max-width: 640px; margin: 0 auto; padding: 16px; }
+1077850	  h1 { font-size: 20px; margin: 4px 0 2px; } h2 { font-size: 16px; margin: 18px 0 6px; color: var(--accent); }
+1077851	  p { margin: 6px 0; } .dim { color: var(--dim); font-size: 14px; }
+1077852	  form, .row { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+1077853	  input, select, button { font: inherit; color: var(--fg); background: #0d151a; border: 1px solid var(--line); border-radius: 8px; min-height: 44px; padding: 8px 10px; }
+1077854	  input[type=search] { flex: 1 1 220px; } input.num { width: 9.5em; } button { cursor: pointer; border-color: #3a5563; }
+1077855	  ol { margin: 0; padding-left: 20px; } li { margin: 0 0 8px; } li b { display: block; } li span { color: var(--dim); font-size: 14px; }
+1077856	  #st { min-height: 1.5em; } footer { border-top: 1px solid var(--line); margin-top: 20px; padding-top: 8px; }
+1077860	<main id="dv-search">
+1077861	  <h1>Search the grid</h1>
+1077862	  <p class="dim">Substations, lines and cables, REPD projects and places, from public data. Illustrative, not live; not a connection study.</p>
+1077863	  <form id="f-text" role="search">
+1077864	    <label class="dim" for="q" hidden>Name or postcode</label>
+1077865	    <input id="q" type="search" placeholder="Name or postcode, e.g. Cleve Hill or ME13 9EE" autocomplete="off" required minlength="2">
+1077866	    <button type="submit">Search</button>
+1077868	  <div class="row" role="group" aria-label="Near a point">
+1077869	    <input id="lat" class="num" inputmode="decimal" placeholder="Latitude" aria-label="Latitude">
+1077870	    <input id="lon" class="num" inputmode="decimal" placeholder="Longitude" aria-label="Longitude">
+1077871	    <select id="kv" aria-label="Voltage"></select>
+1077872	    <button id="b-near" type="button">Nearest substations</button>
+1077873	    <button id="b-box" type="button">Projects in a 5 × 5 km square</button>
+1077874	  <p id="st" class="dim" aria-live="polite">The search engine loads when you first search.</p>
+1077875	  <div id="out"></div>
+1077877	    <div id="src">Sources: OpenStreetMap contributors (ODbL 1.0) via GridAtlas atlas-v9; the Renewable Energy Planning Database (DESNZ, Open Government Licence v3.0).</div>
+1077878	    <p>Distances are straight-line estimates, not routes. Unknown voltage or capacity is said as not stated, never 0.</p>
+1077881	<script type="module" src="./search-page.mjs"></script>
+1077884	// Drone View search page: one small page over the search plane (data/search/), for a phone first.
+1077885	// The engine (DuckDB-WASM 1.29.0, pinned, from jsDelivr) and the Parquet load only when a person searches, never with the
+1077886	// page: search and drawing are separate data planes (GridAtlas AGENTS.md). Plain words: every distance is a straight-line
+1077887	// estimate, a capacity or voltage the source does not state is said as not stated, never 0. Illustrative public data, not live.
+1077888	// The render functions are pure and exported, so tests/search-page.test.mjs checks the words on real results in node.
+1077890	import { loadManifests, createSearchPlane, openDuckDBWasm, normalisePostcode, VOLTAGE_CLASSES } from '../src/search/search-plane.mjs';
+1077891	export const DUCKDB_VERSION = '1.29.0';
+1077892	export const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+1077893	export function distanceWords(m) {
+1077894	  if (m == null || !isFinite(m)) return 'distance unknown';
+1077895	  const t = m < 1000 ? Math.max(10, Math.round(m / 10) * 10) + ' m' : (m < 10000 ? (m / 1000).toFixed(1) : Math.round(m / 1000)) + ' km';
+1077896	  return m < 30 ? 'here' : t + ' (straight-line estimate)';
+1077897	export function kvWords(list) {
+1077898	  const v = (Array.isArray(list) ? list : []).filter(x => x > 0);
+1077899	  return v.length ? v.map(x => +(+x).toFixed(1)).join(' / ') + ' kV' : 'voltage not stated';
+1077900	export const mwWords = mw => (mw != null && isFinite(mw) && mw > 0 ? (+mw).toLocaleString('en-GB', { maximumFractionDigits: 1 }) + ' MW' : 'MW not stated');
+1077901	const cap = s => (s ? String(s).charAt(0).toUpperCase() + String(s).slice(1) : '');
+1077902	const at = (lat, lon) => (isFinite(lat) && isFinite(lon) ? `${(+lat).toFixed(5)}, ${(+lon).toFixed(5)}` : 'location not stated');
+1077903	const li = (title, meta) => `<li><b>${esc(title)}</b><span>${esc(meta)}</span></li>`;
+1077904	const section = (head, rows, none) => `<section><h2>${esc(head)}</h2>${rows.length ? `<ol>${rows.join('')}</ol>` : `<p class="dim">${esc(none)}</p>`}</section>`;
+1077905	export function renderSubstation(s, withDistance) {
+1077906	  return li(s.name || 'Substation (unnamed in OpenStreetMap)', [kvWords(s.voltages_kv), s.operator || 'operator not mapped', withDistance ? distanceWords(s.distance_m) : null, at(s.lat, s.lon)].filter(Boolean).join(' · '));
+1077907	export function renderProject(p, withDistance) {
+1077908	  return li(p.name || `REPD ${p.repd_ref}`, [`REPD ${p.repd_ref}`, p.technology || 'technology not stated', mwWords(p.capacity_mw), cap(p.status) || 'Status not stated',
+1077909	    p.postcode || 'no postcode in the register', withDistance ? distanceWords(p.distance_m) : null, at(p.lat, p.lon)].filter(Boolean).join(' · '));
+1077910	export function renderByName(r) {
+1077911	  if (r.note && !r.substations.length && !r.projects.length) return `<p class="dim">${esc(r.note)}</p>`;
+1077912	  return section('Substations', r.substations.map(s => renderSubstation(s)), 'No substation by that name in the data loaded.')
+1077913	    + section('Projects (REPD)', r.projects.map(p => renderProject(p)), 'No REPD project by that name in the register loaded.')
+1077914	    + section('Places', r.places.map(p => li(p.name, [cap(String(p.kind).replace(/_/g, ' ')), p.subtype, p.area, at(p.lat, p.lon)].filter(Boolean).join(' · '))), 'No place by that name in this generation.')
+1077915	    + section('Lines and cables', r.lines.map(l => li(l.name, `${l.voltage_class} kV · ${l.runs} mapped run${l.runs === 1 ? '' : 's'} · ${distanceWords(l.length_m).replace(' (straight-line estimate)', '')} along the mapped points`)), 'No line by that name in the data loaded.');
+1077916	export function renderByPostcode(r) {
+1077917	  if (!r.postcode) return `<p class="dim">${esc(r.note || 'Not shaped like a UK postcode.')}</p>`;
+1077918	  return section(`Projects (REPD) with postcode ${r.postcode.full ? r.postcode.full.replace(/(...)$/, ' $1') : r.postcode.outward}`, r.projects.map(p => renderProject(p)), 'No REPD project with that postcode in the register loaded.')
+1077919	    + (r.places.length ? section('Postcode units', r.places.map(p => li(p.name, [p.area, at(p.lat, p.lon)].filter(Boolean).join(' · '))), '') : '')
+1077920	    + (r.note ? `<p class="dim">${esc(r.note)}</p>` : '');
+1077921	export function renderNearest(r) {
+1077922	  return section(`Nearest substations carrying ${r.voltage_class === 'unknown' ? 'no stated voltage' : r.voltage_class + ' kV'}`, r.substations.map(s => renderSubstation(s, true)), r.note || 'None in this generation.')
+1077923	    + `<p class="dim">${esc('Straight-line estimate, not a route; not a connection study.')}</p>`;
+1077924	export function renderBox(r) {
+1077925	  return section('Projects (REPD) in the 5 × 5 km square', r.projects.map(p => renderProject(p, true)), 'No REPD project in this square (register loaded).')
+1077926	    + `<p class="dim">${esc('Distances from the centre are straight-line estimates. A capacity the register does not state reads "MW not stated", never 0.')}</p>`;
+1077927	export function renderSources(manifests) {
+1077928	  const ds = Object.values(manifests.datasets);
+1077929	  return `<p>Generation ${esc(manifests.generation)}. ${ds.map(d => esc(d.attribution)).filter((x, i, a) => a.indexOf(x) === i).join(' ')}</p>`;
+1077930	/** The hash #at=lat,lon (Drone View's form) -> [lat, lon] or null. */
+1077931	export function hashPoint(hash) {
+1077932	  const m = /(?:^|[#&])at=(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)/.exec(String(hash || ''));
+1077933	  const lat = +m[1], lon = +m[2];
+1077934	  return lat >= 49 && lat <= 61.5 && lon >= -9 && lon <= 2.5 ? [lat, lon] : null;
+1077935	// ---- the page (only in a browser)
+1077936	if (typeof document !== 'undefined' && document.getElementById('dv-search')) {
+1077937	  const $ = id => document.getElementById(id), st = $('st'), out = $('out');
+1077938	  const say = t => { st.textContent = t; };
+1077939	  let plane = null, loading = null;
+1077940	  const root = new URL('../data/search/', import.meta.url).href;
+1077941	  async function open() {
+1077942	    if (plane) return plane;
+1077943	    if (!loading) loading = (async () => {
+1077944	      say(`Loading the search engine (DuckDB-WASM ${DUCKDB_VERSION}) and the search plane…`);
+1077945	      const manifests = await loadManifests(fetch, root);
+1077946	      const duckdb = await import(`https://cdn.jsdelivr.net/npm/@duckdb/duckdb-wasm@${DUCKDB_VERSION}/+esm`);
+1077947	      const { query } = await openDuckDBWasm(duckdb, duckdb.getJsDelivrBundles());
+1077948	      $('src').innerHTML = renderSources(manifests);
+1077949	      return (plane = createSearchPlane({ query, manifests }));
+1077950	    })().catch(e => { loading = null; throw e; });
+1077952	  async function run(what, fn) {
+1077953	      const s = await open(); say(what + '…');
+1077954	      const t0 = performance.now(), html = await fn(s);
+1077955	      out.innerHTML = html; say(`${what}: done in ${((performance.now() - t0) / 1000).toFixed(1)} s.`);
+1077957	      console.warn(e);
+1077958	      say('Search could not load or run (the network is slow or offline, or a download was blocked). This is not the same as no result.');
+1077959	  const p0 = hashPoint(location.hash);
+1077960	  if (p0) { $('lat').value = p0[0]; $('lon').value = p0[1]; }
+1077961	  $('kv').innerHTML = VOLTAGE_CLASSES.map(c => `<option value="${c}"${c === '132' ? ' selected' : ''}>${c === 'unknown' ? 'voltage not stated' : c === 'below_20' ? 'below 20 kV' : c + ' kV'}</option>`).join('');
+1077962	  $('f-text').addEventListener('submit', e => {
+1077964	    const q = $('q').value.trim();
+1077965	    if (normalisePostcode(q)) run(`Postcode ${q}`, s => s.findByPostcode(q).then(renderByPostcode));
+1077966	    else run(`Names holding “${q}”`, s => s.findByName(q).then(renderByName));
+1077967	  const point = () => { const lat = parseFloat($('lat').value), lon = parseFloat($('lon').value); return isFinite(lat) && isFinite(lon) ? [lat, lon] : null; };
+1077968	  $('b-near').addEventListener('click', () => { const p = point(); if (!p) return say('Give a latitude and a longitude (or open with #at=lat,lon).'); run('Nearest substations', s => s.nearestByVoltage(p[0], p[1], $('kv').value, { n: 5 }).then(renderNearest)); });
+1077969	  $('b-box').addEventListener('click', () => { const p = point(); if (!p) return say('Give a latitude and a longitude (or open with #at=lat,lon).'); run('Projects in the 5 × 5 km square', s => s.projectsInBox(p[0], p[1]).then(renderBox)); });
+1078129	    // a worker from another origin (jsDelivr) cannot be started directly: start it from a same-origin blob that imports it
+1078130	    // (Explore Code's search.html and GridAtlas's broker do the same)
+1078131	    const here = globalThis.location && globalThis.location.origin;
+1078132	    const blob = here && !String(b.mainWorker).startsWith(here) ? URL.createObjectURL(new Blob([`importScripts(${JSON.stringify(b.mainWorker)});`], { type: 'text/javascript' })) : null;
+1078133	    const db = new duckdb.AsyncDuckDB(new duckdb.ConsoleLogger(duckdb.LogLevel.WARNING), new Worker(blob || b.mainWorker));
+1078134	    try { await db.instantiate(b.mainModule, b.pthreadWorker); } finally { if (blob) URL.revokeObjectURL(blob); }
+1078140	// The search page's words, on real results from the search plane (search/search-page.mjs render functions; DuckDB 1.1.3 native).
+1078141	// The page itself (DuckDB-WASM from jsDelivr in a browser) is not run here; its render path is.
+1078146	import { loadManifests, createSearchPlane } from '../src/search/search-plane.mjs';
+1078147	import { renderByName, renderByPostcode, renderNearest, renderBox, renderSources, distanceWords, kvWords, mwWords, esc, hashPoint } from '../search/search-page.mjs';
+1078150	const conn = await (await DuckDBInstance.create(':memory:')).connect();
+1078151	const js = v => (typeof v === 'bigint' ? Number(v) : v && Array.isArray(v.items) ? v.items.map(js) : v && typeof v === 'object' && /^DuckDB/.test(v.constructor && v.constructor.name) ? v.toString() : v);
+1078154	  params.forEach((v, i) => { if (v == null) ps.bindNull(i + 1); else if (typeof v === 'number') ps.bindDouble(i + 1, v); else ps.bindVarchar(i + 1, String(v)); });
+1078155	  return (await ps.runAndReadAll()).getRowObjects().map(o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, js(v)])));
+1078156	const M = await loadManifests(fileFetch, path.join(ROOT, 'data/search') + '/');
+1078158	const text = html => html.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ');
+1078159	test('the words: straight-line estimates, voltage and capacity not stated, never 0', () => {
+1078160	  assert.equal(distanceWords(1234), '1.2 km (straight-line estimate)');
+1078161	  assert.equal(distanceWords(12), 'here');
+1078162	  assert.equal(distanceWords(null), 'distance unknown');
+1078163	  assert.equal(kvWords([400, 132]), '400 / 132 kV'); assert.equal(kvWords([]), 'voltage not stated');
+1078164	  assert.equal(mwWords(null), 'MW not stated'); assert.equal(mwWords(0), 'MW not stated'); assert.equal(mwWords(373), '373 MW');
+1078165	  assert.equal(esc('<a href="x">'), '&lt;a href=&quot;x&quot;&gt;');
+1078166	  assert.deepEqual(hashPoint('#at=51.338,0.9404'), [51.338, 0.9404]); assert.equal(hashPoint('#at=10,10'), null);
+1078167	test('Cleve Hill by name: substations and both projects, each with its own size and status', async () => {
+1078168	  const t = text(renderByName(await S.findByName('Cleve Hill')));
+1078169	  assert.match(t, /Cleve Hill 400kV Substation 400 kV/);
+1078170	  assert.match(t, /REPD 6502 · solar · 373 MW · Operational · ME13 9EE/);
+1078171	  assert.match(t, /REPD 7856 · bess · 150 MW · Operational · ME13 9EE/);
+1078172	  assert.doesNotMatch(t, /(^|[^\d.])0 MW/);
+1078173	test('a postcode, the nearest 132 kV to Bicker Fen and the 5 km square at Cleve Hill read in plain words', async () => {
+1078174	  const pc = text(renderByPostcode(await S.findByPostcode('me13 9ee')));
+1078175	  assert.match(pc, /with postcode ME13 9EE/); assert.match(pc, /REPD 6502/); assert.match(pc, /not the same as no such postcode/);
+1078176	  const nr = text(renderNearest(await S.nearestByVoltage(52.9314045, -0.2209349, '132', { n: 3 })));
+1078177	  assert.match(nr, /Nearest substations carrying 132 kV/); assert.match(nr, /Bicker Fen Substation 400 \/ 132 kV · .* · here/); assert.match(nr, /Straight-line estimate, not a route/);
+1078178	  const bx = text(renderBox(await S.projectsInBox(51.3381981, 0.9404896)));
+1078179	  assert.match(bx, /in the 5 × 5 km square/); assert.match(bx, /REPD 7856/); assert.match(bx, /straight-line estimate\)/); assert.doesNotMatch(bx, /(^|[^\d.])0 MW/);
+1078180	  const unnamed = text(renderNearest(await S.nearestByVoltage(53.5755438, -1.0894264, '275', { n: 1 })));
+1078181	  assert.match(unnamed, /Substation \(unnamed in OpenStreetMap\) 275 kV/);
+1078182	test('the sources line names the generation and every licence', () => {
+1078183	  const t = text(renderSources(M));
+1078184	  assert.match(t, new RegExp('Generation ' + M.generation));
+1078185	  assert.match(t, /OpenStreetMap contributors \(ODbL 1\.0\)/); assert.match(t, /Open Government Licence v3\.0/);
+1078186	test('the page loads nothing heavy by itself: no Parquet, no engine until the first search', async () => {
+1078187	  const html = await readFile(path.join(ROOT, 'search/index.html'), 'utf8');
+1078188	  assert.doesNotMatch(html, /\.parquet|duckdb-wasm/i, 'the HTML names neither the files nor the engine');
+1078189	  const mod = await readFile(path.join(ROOT, 'search/search-page.mjs'), 'utf8');
+1078190	  assert.match(mod, /async function open\(\)/); assert.match(mod, /await import\(`https:\/\/cdn\.jsdelivr\.net\/npm\/@duckdb\/duckdb-wasm@\$\{DUCKDB_VERSION\}\/\+esm`\)/);
+1078197	  assert.deepEqual(readBudget(readFileSync(path.join(ROOT, 'docs/BUDGET.md'), 'utf8')).map(b => b.mb), [50, 300, 200, 300, 50, 100]);
+1078219	test('LiDAR products under lidar/ count to the LiDAR line, not to code', () => {
+1078220	  const d = tree({ 'lidar/terrain/TR06/202612070000-run/14/1/1.png': 60 * 1000000 / 2, 'lidar/README.md': 100 });
+1078221	    assert.equal(r.ok, true, r.red.join('; '));
+1078222	    assert.ok(r.use['LiDAR (derived height tiles, pmtiles, hillshade)'] >= 30 * 1000000);
+1078223	    assert.ok(r.use['Code (shell + cartridges)'] < 1000000);
+1078224	"""Offline tests of tools/site_imagery_import.py on a synthetic site-imagery artifact (no network, standard library)."""
+1078225	import hashlib, io, json, math, struct, sys, tempfile, unittest, zipfile, zlib
+1078226	sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+1078227	import site_imagery_import as si  # noqa: E402
+1078228	BNG = [491820.0, 408020.0, 496820.0, 413020.0]
+1078229	WGS = [-0.6150, 53.5760, -0.5380, 53.6220]
+1078230	CREDIT = "Contains modified Copernicus Sentinel data %s"
+1078231	def png(w, h):
+1078232	    raw = b"".join(b"\x00" + b"\x00" * (4 * w) for _ in range(h))
+1078233	    chunk = lambda t, d: struct.pack(">I", len(d)) + t + d + struct.pack(">I", zlib.crc32(t + d) & 0xFFFFFFFF)
+1078234	    return si.PNG_SIG + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 6, 0, 0, 0)) + chunk(b"IDAT", zlib.compress(raw)) + chunk(b"IEND", b"")
+1078235	def tile_in_box(z):
+1078236	    lon, lat = (WGS[0] + WGS[2]) / 2, (WGS[1] + WGS[3]) / 2
+1078238	    x = int((lon + 180) / 360 * n)
+1078239	    y = int((1 - math.asinh(math.tan(math.radians(lat))) / math.pi) / 2 * n)
+1078241	def view(vid, kind, title, date, files, credit=None, source=None, date_kind="capture", newer=None):
+1078242	    return {"id": vid, "title": title, "state": "available", "how": "", "kind": kind, "date": date, "date_kind": date_kind,
+1078243	            "source": source or {}, "licence": "Copernicus Sentinel data terms", "credit": credit, "live": False,
+1078244	            "files": files, "newer_than_basemap": newer, "notes": []}
+1078245	def site_files(sid="repd-6557", mutate=None):
+1078246	    x, y = tile_in_box(14)
+1078248	        "s2/s2-20261203.png": png(500, 500),
+1078249	        "s2/s2-20251128.png": png(500, 500),
+1078250	        "tiles/s2-20261203/14/%d/%d.png" % (x, y): png(256, 256),
+1078251	        "s2/change-20251128-20261203.png": png(500, 500),
+1078252	        "s1/radar-20261206.png": png(500, 500),
+1078253	        "s1/water-estimate-20261206.png": png(500, 500),
+1078254	        "flood/flood-zones.geojson": json.dumps({"type": "FeatureCollection", "features": []}).encode(),
+1078255	        "flood/flood-snapshot.json": json.dumps({"retrieved_utc": "2026-12-07T03:21:00Z", "label": "EA ... as of 2026-12-07T03:21:00Z; not live"}).encode(),
+1078256	    views = [
+1078257	        view("site:%s:s2:2026-12-03" % sid, "optical", "Sentinel-2 true colour, captured 3 Dec 2026 (10 m), newer than the basemap",
+1078258	             "2026-12-03", ["s2/s2-20261203.png", "tiles/s2-20261203/14/%d/%d.png" % (x, y)], CREDIT % 2026,
+1078259	             {"item": "S2C_T30UXE_20261203T112359_L2A"}, newer=True),
+1078260	        view("site:%s:s2:2025-11-28" % sid, "optical", "Sentinel-2 true colour, captured 28 Nov 2025 (10 m), newer than the basemap",
+1078261	             "2025-11-28", ["s2/s2-20251128.png"], CREDIT % 2025, {"item": "S2B_T30UXE_20251128T112349_L2A"}, newer=True),
+1078262	        view("site:%s:change:2025-11-28:2026-12-03" % sid, "change",
+1078263	             "Change in vegetation index, 28 Nov 2025 to 3 Dec 2026 (simple NDVI difference, not a classification)",
+1078264	             "2026-12-03", ["s2/change-20251128-20261203.png"], CREDIT % "2025-2026",
+1078265	             {"newer": "S2C_T30UXE_20261203T112359_L2A", "earlier": "S2B_T30UXE_20251128T112349_L2A"},
+1078266	             date_kind="capture pair; earlier 2025-11-28", newer=True),
+1078267	        view("site:%s:s1:2026-12-06" % sid, "radar", "Sentinel-1 radar (VV), captured 6 Dec 2026; sees through cloud", "2026-12-06",
+1078268	             ["s1/radar-20261206.png"], CREDIT % 2026, {"item": "S1C_IW_GRDH_1SDV_20261206T174028_20261206T174053_010657_015508_rtc"}),
+1078269	        view("site:%s:s1water:2026-12-06" % sid, "radar-water", "Possible standing water from radar, 6 Dec 2026 (an estimate)",
+1078270	             "2026-12-06", ["s1/water-estimate-20261206.png"], CREDIT % 2026,
+1078271	             {"item": "S1C_IW_GRDH_1SDV_20261206T174028_20261206T174053_010657_015508_rtc"}),
+1078272	        dict(view("site:%s:floodzones" % sid, "flood-zones", "Environment Agency flood zones (planning context, not an event): 0 areas in the box",
+1078273	                  "2026-12-07", ["flood/flood-zones.geojson"], "Environment Agency", date_kind="retrieved"), licence="OGL v3"),
+1078274	        dict(view("site:%s:basemap" % sid, "basemap", "Esri World Imagery basemap, captured 13 Jun 2025", "2025-06-13", [],
+1078275	                  "Esri"), licence="Esri terms of use"),
+1078277	    man = {"schema": si.SRC_SCHEMA, "generated_utc": "2026-12-07T03:21:00Z", "not_live": True,
+1078278	           "label": "Dated pictures of a 5 x 5 km box; not live; not a survey",
+1078279	           "site": {"id": sid, "repd_ref": "6557", "name": "Little Crow Solar Park"},
+1078280	           "box": {"bounds_bng": BNG, "bounds_wgs84": WGS}, "basemap": {"newest_capture": "2025-06-13"}, "views": views}
+1078281	    if mutate:
+1078282	        mutate(files, man)
+1078283	    man.setdefault("files", {k: {"sha256": hashlib.sha256(b).hexdigest(), "bytes": len(b)} for k, b in files.items()})
+1078284	    files["manifest.json"] = json.dumps(man, indent=1, sort_keys=True).encode()
+1078286	def artifact(mutate=None, after=None):
+1078287	    sf = site_files(mutate=mutate)
+1078288	    idx = {"schema": si.SRC_INDEX_SCHEMA, "generated_utc": "2026-12-07T03:25:02Z", "not_live": True,
+1078289	           "sites": [{"id": "repd-6557", "manifest": "repd-6557/manifest.json",
+1078290	                      "manifest_sha256": hashlib.sha256(sf["manifest.json"]).hexdigest()}]}
+1078291	    out = {"index.json": json.dumps(idx).encode(), "run-report.json": b"{}"}
+1078292	    out.update({"repd-6557/" + k: b for k, b in sf.items()})
+1078293	    if after:
+1078294	        after(out)
+1078295	def zipped(files, d):
+1078296	    p = Path(d) / "a.zip"
+1078297	    with zipfile.ZipFile(p, "w", zipfile.ZIP_DEFLATED) as z:
+1078299	            z.writestr(k, b)
+1078300	class ImportTest(unittest.TestCase):
+1078303	        self.root = Path(self.tmp.name) / "repo"
+1078304	        self.root.mkdir()
+1078307	    def refused(self, files, pattern):
+1078308	        with self.assertRaises(SystemExit) as c:
+1078309	            si.import_generation(files, "123", self.root)
+1078310	        self.assertRegex(str(c.exception), pattern)
+1078311	        self.assertFalse((self.root / "imagery").exists(), "nothing may be written when an import is refused")
+1078312	    def test_good_artifact_imports_and_verifies(self):
+1078313	        z = zipped(artifact(), self.tmp.name)
+1078314	        files = si.read_zip(z, 10 ** 8)
+1078315	        r = si.import_generation(files, "123", self.root, head_sha="abc", artifact={"zip_sha256": si.sha(z.read_bytes())})
+1078316	        self.assertEqual(r["generation"], "202612070325-123")
+1078317	        gen = self.root / r["path"]
+1078318	        self.assertEqual(si.verify(gen), [])
+1078319	        m = json.loads((gen / "import.json").read_text())
+1078320	        self.assertTrue(m["not_live"])
+1078321	        self.assertEqual(m["sites"][0]["manifest_sha256"], hashlib.sha256((gen / "repd-6557/manifest.json").read_bytes()).hexdigest())
+1078322	        self.assertIn("measured", m["sites"][0]["views"][0]["provenance"])
+1078323	        self.assertEqual(set(m["files"]), {k for k in files})
+1078324	    def test_verify_catches_a_changed_byte_and_an_extra_file(self):
+1078325	        r = si.import_generation(artifact(), "123", self.root)
+1078326	        p = gen / "repd-6557/s1/radar-20261206.png"
+1078327	        b = bytearray(p.read_bytes()); b[-1] ^= 1; p.write_bytes(bytes(b))
+1078328	        self.assertTrue(any("SHA-256" in x for x in si.verify(gen)))
+1078329	        p.write_bytes(bytes(b[:-1]) + bytes([b[-1] ^ 1]))
+1078330	        (gen / "repd-6557/extra.txt").write_text("x")
+1078331	        self.assertTrue(any("not in import.json" in x for x in si.verify(gen)))
+1078332	    def test_generations_are_immutable(self):
+1078333	        si.import_generation(artifact(), "123", self.root)
+1078334	            si.import_generation(artifact(), "123", self.root)
+1078335	        self.assertIn("immutable", str(c.exception))
+1078336	    def test_esri_bytes_and_unknown_members_are_refused(self):
+1078337	        self.refused(artifact(after=lambda o: o.update({"repd-6557/wayback/1.png": png(256, 256)})), "unexpected member")
+1078338	        self.refused(artifact(after=lambda o: o.update({"repd-6557/../x.png": b"x"})), "unsafe member")
+1078339	        self.refused(artifact(after=lambda o: o.update({"/etc/x": b"x"})), "unsafe member")
+1078340	    def test_a_file_that_differs_from_its_manifest_is_refused(self):
+1078341	        def flip(o):
+1078342	            o["repd-6557/s2/s2-20261203.png"] = png(500, 499)
+1078343	        self.refused(artifact(after=flip), "SHA-256 or size differs")
+1078344	    def test_a_tile_outside_the_box_is_refused(self):
+1078345	        def far(files, man):
+1078346	            files["tiles/s2-20261203/14/1/1.png"] = png(256, 256)
+1078347	        self.refused(artifact(mutate=far), "outside the 5 x 5 km box")
+1078348	    def test_the_copernicus_line_and_its_year_are_required(self):
+1078349	        def drop(files, man):
+1078350	            man["views"][0]["credit"] = "Copernicus"
+1078351	        self.refused(artifact(mutate=drop), "Contains modified Copernicus Sentinel data")
+1078352	        def wrong_year(files, man):
+1078353	            man["views"][2]["credit"] = CREDIT % 2026
+1078354	        self.refused(artifact(mutate=wrong_year), "does not match its capture year")
+1078355	    def test_capture_date_must_match_scene_id_and_title(self):
+1078356	        def bad_id(files, man):
+1078357	            man["views"][0]["source"]["item"] = "S2C_T30UXE_20261201T112359_L2A"
+1078358	        self.refused(artifact(mutate=bad_id), "differ from its scene ids")
+1078359	        def bad_title(files, man):
+1078360	            man["views"][3]["title"] = "Sentinel-1 radar (VV); sees through cloud"
+1078361	        self.refused(artifact(mutate=bad_title), "title does not say its capture date")
+1078362	    def test_newer_than_basemap_needs_proof_and_live_is_refused(self):
+1078363	        def claim(files, man):
+1078364	            man["basemap"]["newest_capture"] = "2026-12-05"
+1078365	        self.refused(artifact(mutate=claim), "claims newer than the basemap")
+1078366	        def live(files, man):
+1078367	            man["views"][1]["live"] = True
+1078368	        self.refused(artifact(mutate=live), "not marked live: false")
+1078369	    def test_index_must_name_the_manifest_sha(self):
+1078370	        def stale(o):
+1078371	            idx = json.loads(o["index.json"]); idx["sites"][0]["manifest_sha256"] = "0" * 64
+1078372	            o["index.json"] = json.dumps(idx).encode()
+1078373	        self.refused(artifact(after=stale), "manifest SHA-256 differs")
+1078374	    def test_png_sizes_follow_the_box_grid(self):
+1078375	        def small(files, man):
+1078376	            files["s1/radar-20261206.png"] = png(100, 100)
+1078377	        self.refused(artifact(mutate=small), "expected 500x500")
+1078379	            si.import_generation(artifact(), "123", self.root, site_mb=0.001)
+1078380	        self.assertIn("a site may be", str(c.exception))
+1078381	        (self.root / "imagery").mkdir()
+1078382	        (self.root / "imagery" / "old.bin").write_bytes(b"\0" * 2_000_000)
+1078383	            si.import_generation(artifact(), "123", self.root, imagery_mb=2)
+1078384	        self.assertIn("site imagery line", str(c.exception))
+1078385	    def test_cli_checks_the_artifact_digest(self):
+1078386	            si.main(["import", "--zip", str(z), "--run", "123", "--root", str(self.root), "--artifact-digest", "sha256:" + "0" * 64])
+1078387	        self.assertIn("not the artifact digest", str(c.exception))
+1078388	        self.assertEqual(si.main(["import", "--zip", str(z), "--run", "123", "--root", str(self.root),
+1078389	                                  "--artifact-digest", "sha256:" + si.sha(z.read_bytes())]), 0)
+1078390	        gen = next((self.root / "imagery" / "sites").iterdir())
+1078391	        self.assertEqual(si.main(["verify", str(gen)]), 0)
+1078392	"""Import one data-grid-gb site-imagery generation into imagery/sites/<generation>/ (imagery/README.md).
+1078393	Input: the workflow artifact site-imagery-<run> of data-grid-gb's site-imagery workflow, as the zip GitHub serves
+1078394	(`GET /repos/<repo>/actions/artifacts/<id>/zip`), or the same files as a folder. Only these members are taken:
+1078395	index.json and run-report.json at the top, and per site folder <site-id>/: manifest.json, s2/s2-<date>.png,
+1078396	s2/change-<date>-<date>.png, tiles/s2-<date>/<z>/<x>/<y>.png, s1/radar-<date>.png, s1/water-estimate-<date>.png,
+1078397	flood/flood-zones.geojson and flood/flood-snapshot.json. Anything else (Esri Wayback bytes included), any absolute
+1078398	path, any '..' and any link is refused, never written.
+1078399	Before anything is written, every site must pass data-grid-gb's own verify rules (re-stated here, standard library only)
+1078400	and a few more: the schema, "not live", the SHA-256 and bytes of every file, views with id, title, state, how, date,
+1078401	source, licence and credit, live false, the line "Contains modified Copernicus Sentinel data <year>" on every Sentinel
+1078402	view with the year(s) of its capture date(s), a capture date that matches the scene id and the title, "newer than the
+1078403	basemap" only when the dates prove it, tiles only inside the site's 5 x 5 km box, PNG sizes as the box grid says, and
+1078404	index.json naming each site's manifest with its SHA-256. Budgets: each site (8 MB), the generation (20 MB), the site
+1078405	imagery line of docs/BUDGET.md (50 MB) and 50 MB a file. The generation folder must be new (generations are immutable).
+1078406	The site folders are copied byte for byte, so each manifest keeps the SHA-256 data-grid-gb's index.json gives it;
+1078407	import.json is written beside them with the source run, the artifact digest, what each kind of view is (measured,
+1078408	derived or an estimate), the licences, and the SHA-256 and bytes of every file. Nothing here is live.
+1078409	Usage: site_imagery_import.py import (--zip Z | --dir D) --run R [--source-repo Ventusltd/data-grid-gb] [--head-sha H]
+1078410	                                     [--artifact-id A] [--artifact-digest sha256:H] [--root .]
+1078411	       site_imagery_import.py verify DIR [DIR ...]
+1078412	import argparse, hashlib, json, math, re, stat, struct, sys, zipfile
+1078413	SCHEMA = "drone-view.site-imagery-import.v1"
+1078414	SRC_SCHEMA = "data-grid-gb.site-imagery.v1"
+1078415	SRC_INDEX_SCHEMA = "data-grid-gb.site-imagery-index.v1"
+1078416	LABEL = "Dated satellite and flood views of a 5 x 5 km box; not live; not a survey"
+1078417	FILE_MAX = 50 * 1000 * 1000
+1078418	TOP_FILE = re.compile(r"^(index|run-report)\.json$")
+1078419	SITE_ID = re.compile(r"^[a-z0-9][a-z0-9-]{0,63}$")
+1078420	SITE_FILE = re.compile(
+1078421	    r"^(manifest\.json|s2/s2-\d{8}\.png|s2/change-\d{8}-\d{8}\.png|tiles/s2-\d{8}/1[0-5]/\d{1,6}/\d{1,6}\.png"
+1078422	    r"|s1/radar-\d{8}\.png|s1/water-estimate-\d{8}\.png|flood/flood-zones\.geojson|flood/flood-snapshot\.json)$")
+1078423	VIEW_KEYS = ("id", "title", "state", "how", "kind", "date", "date_kind", "source", "licence", "credit", "live")
+1078424	STATES = ("available", "not found", "failed", "not built")
+1078425	SENTINEL_KINDS = ("optical", "change", "radar", "radar-water")
+1078426	COPERNICUS = re.compile(r"^Contains modified Copernicus Sentinel data (\d{4})(?:-(\d{4}))?$")
+1078427	PROVENANCE = {
+1078428	    "optical": "measured: Copernicus Sentinel-2 L2A surface reflectance (B04, B03, B02), resampled to the box grid at 10 m",
+1078429	    "change": "derived from two measured Sentinel-2 scenes (a simple NDVI difference); not a classification",
+1078430	    "radar": "measured: Copernicus Sentinel-1 radiometrically terrain-corrected backscatter (VV), on the box grid",
+1078431	    "radar-water": "an estimate derived from measured radar (VV below -18 dB): water, smooth surfaces and shadow all show dark",
+1078432	    "flood-zones": "a published planning dataset (Environment Agency Flood Map for Planning), clipped to the box; not an event",
+1078433	    "flood-snapshot": "EA warnings and river levels as of the run; a snapshot, not live",
+1078434	    "basemap": "not stored here: Esri World Imagery, shown from Esri at view time",
+1078435	    "wayback": "not stored here: Esri Wayback, shown from Esri at view time",
+1078436	PNG_SIG = b"\x89PNG\r\n\x1a\n"
+1078437	def sha(b: bytes) -> str:
+1078438	def human_date(d: str) -> str:
+1078439	    """data-grid-gb's way of writing a date in a title: 3 Dec 2026."""
+1078440	    y, m, day = (int(x) for x in d[:10].split("-"))
+1078441	    return "%d %s %d" % (day, "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()[m - 1], y)
+1078442	def png_size(b: bytes):
+1078443	    """(width, height, bit depth, colour type) from a PNG's IHDR, or None when it is not a PNG."""
+1078444	    if len(b) < 33 or b[:8] != PNG_SIG or b[12:16] != b"IHDR":
+1078445	    w, h, depth, ctype = struct.unpack(">IIBB", b[16:26])
+1078446	    return w, h, depth, ctype
+1078447	def tile_lonlat(z: int, x: int, y: int):
+1078448	    """(west, south, east, north) of an XYZ web-mercator tile in degrees."""
+1078449	    lat = lambda yy: math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * yy / n))))
+1078450	    return x / n * 360 - 180, lat(y + 1), (x + 1) / n * 360 - 180, lat(y)
+1078451	def read_zip(path: Path, limit: int) -> dict[str, bytes]:
+1078452	        infos = [i for i in z.infolist() if not i.is_dir()]
+1078453	        if sum(i.file_size for i in infos) > limit:
+1078454	            raise SystemExit(f"refused: the artifact unpacks to more than {limit:,} B")
+1078455	        for i in infos:
+1078456	            mode = i.external_attr >> 16
+1078457	            if mode and stat.S_ISLNK(mode):
+1078458	                raise SystemExit(f"refused: {i.filename!r} is a link")
+1078459	            out[i.filename] = z.read(i)
+1078460	def read_dir(path: Path, limit: int) -> dict[str, bytes]:
+1078461	    out, total = {}, 0
+1078462	    for p in sorted(path.rglob("*")):
+1078463	        if p.is_symlink():
+1078464	            raise SystemExit(f"refused: {p} is a link")
+1078466	            total += p.stat().st_size
+1078468	                raise SystemExit(f"refused: the folder holds more than {limit:,} B")
+1078469	            out[p.relative_to(path).as_posix()] = p.read_bytes()
+1078470	def split_members(files: dict[str, bytes]):
+1078471	    """Top files and {site: {relative path: bytes}}; refuses any member that is not a known product file."""
+1078472	    top, sites = {}, {}
+1078473	    for name, b in files.items():
+1078474	        if name.startswith("/") or "\\" in name or ".." in name.split("/") or "" in name.split("/"):
+1078475	            raise SystemExit(f"refused: unsafe member {name!r}")
+1078476	        if len(b) > FILE_MAX:
+1078477	            raise SystemExit(f"refused: {name} is {len(b):,} B, over 50 MB")
+1078478	        if TOP_FILE.match(name):
+1078479	            top[name] = b
+1078480	        site, _, rel = name.partition("/")
+1078481	        if not SITE_ID.match(site) or not SITE_FILE.match(rel):
+1078482	            raise SystemExit(f"refused: unexpected member {name!r}")
+1078483	        sites.setdefault(site, {})[rel] = b
+1078484	    if "index.json" not in top:
+1078485	        raise SystemExit("refused: no index.json")
+1078487	        raise SystemExit("refused: no site folder")
+1078488	    return top, sites
+1078489	def dates_of(v: dict) -> list[str]:
+1078490	    return sorted(set(re.findall(r"\d{4}-\d{2}-\d{2}", "%s %s" % (v.get("date") or "", v.get("date_kind") or ""))))
+1078491	def item_dates(src) -> list[str]:
+1078492	    ids = [src.get(k) for k in ("item", "newer", "earlier")] if isinstance(src, dict) else []
+1078493	        m = re.search(r"_(\d{8})(?:T|_)", i or "")
+1078495	            d = m.group(1)
+1078496	            out.append("%s-%s-%s" % (d[:4], d[4:6], d[6:]))
+1078498	def check_site(site: str, files: dict[str, bytes]) -> list[str]:
+1078499	    """Problems in one site folder (empty = it passes). Fails closed: a missing piece is a problem, never a skip."""
+1078500	    if "manifest.json" not in files:
+1078501	        return [f"{site}: no manifest.json"]
+1078502	        man = json.loads(files["manifest.json"])
+1078504	        return [f"{site}: manifest.json does not parse: {e}"]
+1078505	    p = []
+1078506	    if man.get("schema") != SRC_SCHEMA:
+1078507	        p.append(f"{site}: schema is {man.get('schema')!r}, expected {SRC_SCHEMA!r}")
+1078508	    if man.get("not_live") is not True or "not live" not in (man.get("label") or ""):
+1078509	        p.append(f"{site}: the manifest must say not_live: true and 'not live' in its label")
+1078510	    if (man.get("site") or {}).get("id") != site:
+1078511	        p.append(f"{site}: the manifest names site {(man.get('site') or {}).get('id')!r}")
+1078512	    listed = man.get("files") or {}
+1078513	    present = set(files) - {"manifest.json"}
+1078514	    for rel in sorted(present - set(listed)):
+1078515	        p.append(f"{site}: file not in the manifest: {rel}")
+1078516	    for rel, meta in sorted(listed.items()):
+1078518	            p.append(f"{site}: listed file missing: {rel}")
+1078519	        elif sha(files[rel]) != meta.get("sha256") or len(files[rel]) != meta.get("bytes"):
+1078520	            p.append(f"{site}: SHA-256 or size differs from the manifest: {rel}")
+1078521	    box = man.get("box") or {}
+1078522	    bng, wgs = box.get("bounds_bng") or [], box.get("bounds_wgs84") or []
+1078523	    if len(bng) != 4 or len(wgs) != 4:
+1078524	        p.append(f"{site}: the manifest has no box bounds")
+1078526	    gw, gh = round((bng[2] - bng[0]) / 10), round((bng[3] - bng[1]) / 10)
+1078527	    if (bng[2] - bng[0], bng[3] - bng[1]) != (5000, 5000):
+1078528	        p.append(f"{site}: the box is {bng[2] - bng[0]} x {bng[3] - bng[1]} m, not 5 x 5 km")
+1078529	    for rel, b in sorted(files.items()):
+1078530	        if rel.endswith(".png"):
+1078531	            s = png_size(b)
+1078532	            if not s:
+1078533	                p.append(f"{site}: {rel} is not a PNG")
+1078534	            want = (256, 256) if rel.startswith("tiles/") else (gw, gh)
+1078535	            if s[:2] != want or s[2:] != (8, 6):
+1078536	                p.append(f"{site}: {rel} is {s[0]}x{s[1]} depth {s[2]} type {s[3]}, expected {want[0]}x{want[1]} RGBA 8-bit")
+1078537	            if rel.startswith("tiles/"):
+1078538	                z, x, y = (int(k) for k in rel.rsplit(".", 1)[0].split("/")[-3:])
+1078539	                w, s_, e, n = tile_lonlat(z, x, y)
+1078540	                if not (w < wgs[2] and e > wgs[0] and s_ < wgs[3] and n > wgs[1]):
+1078541	                    p.append(f"{site}: tile {rel} lies outside the 5 x 5 km box")
+1078542	        elif rel.endswith(".geojson"):
+1078543	                if json.loads(b).get("type") != "FeatureCollection":
+1078544	                    p.append(f"{site}: {rel} is not a FeatureCollection")
+1078545	                p.append(f"{site}: {rel} does not parse")
+1078546	        elif rel == "flood/flood-snapshot.json":
+1078547	                snap = json.loads(b)
+1078548	                if not snap.get("retrieved_utc") or "not live" not in (snap.get("label") or ""):
+1078549	                    p.append(f"{site}: the flood snapshot lacks its time or 'not live'")
+1078550	    gen = (man.get("generated_utc") or "")[:10]
+1078551	    newest = (man.get("basemap") or {}).get("newest_capture")
+1078552	    views = man.get("views") or []
+1078554	        p.append(f"{site}: no views")
+1078557	        vid = v.get("id")
+1078560	                p.append(f"{site}: view {vid} lacks {k}")
+1078561	        if vid in seen:
+1078562	            p.append(f"{site}: duplicate view id {vid}")
+1078563	        seen.add(vid)
+1078564	        if v.get("live") is not False:
+1078565	            p.append(f"{site}: view {vid} is not marked live: false")
+1078566	        if v.get("state") not in STATES:
+1078567	            p.append(f"{site}: view {vid} has state {v.get('state')!r}")
+1078568	        if v.get("newer_than_basemap") is True and not (newest and v.get("date") and v["date"][:10] > newest[:10]):
+1078569	            p.append(f"{site}: view {vid} claims newer than the basemap without a later capture date")
+1078570	        if "newer than the basemap" in (v.get("title") or "") and v.get("newer_than_basemap") is not True:
+1078571	            p.append(f"{site}: view {vid} says newer than the basemap in its title only")
+1078572	        if v.get("state") != "available":
+1078573	        for rel in v.get("files") or []:
+1078574	            if rel not in listed:
+1078575	                p.append(f"{site}: view {vid} names a file not in the manifest: {rel}")
+1078576	        if v.get("date") and gen and v["date"][:10] > gen:
+1078577	            p.append(f"{site}: view {vid} is dated after the run")
+1078578	        if v.get("kind") in SENTINEL_KINDS:
+1078579	            ds = dates_of(v)
+1078580	            m = COPERNICUS.match(v.get("credit") or "")
+1078581	            if not ds:
+1078582	                p.append(f"{site}: view {vid} has no capture date")
+1078583	            elif not m:
+1078584	                p.append(f"{site}: view {vid} lacks the line 'Contains modified Copernicus Sentinel data <year>'")
+1078585	                yrs = sorted({d[:4] for d in ds})
+1078586	                if (m.group(1), m.group(2) or m.group(1)) != (yrs[0], yrs[-1]):
+1078587	                    p.append(f"{site}: view {vid} credit {v.get('credit')!r} does not match its capture year(s) {yrs}")
+1078588	            ids = item_dates(v.get("source"))
+1078589	            if ds and ids and ids != ds:
+1078590	                p.append(f"{site}: view {vid} dates {ds} differ from its scene ids' dates {ids}")
+1078591	            for d in ds:
+1078592	                if human_date(d) not in (v.get("title") or ""):
+1078593	                    p.append(f"{site}: view {vid} title does not say its capture date {human_date(d)}")
+1078594	def check_index(top: dict, sites: dict) -> list[str]:
+1078595	        idx = json.loads(top["index.json"])
+1078596	        return [f"index.json does not parse: {e}"]
+1078597	    if idx.get("schema") != SRC_INDEX_SCHEMA or idx.get("not_live") is not True:
+1078598	        p.append("index.json: schema or not_live missing")
+1078599	    named = {s.get("id"): s for s in idx.get("sites") or []}
+1078600	    if set(named) != set(sites):
+1078601	        p.append(f"index.json names sites {sorted(named)}, the folders are {sorted(sites)}")
+1078602	    for sid, files in sites.items():
+1078603	        rec = named.get(sid) or {}
+1078604	        if "manifest.json" in files and rec.get("manifest_sha256") != sha(files["manifest.json"]):
+1078605	            p.append(f"index.json: {sid} manifest SHA-256 differs")
+1078606	def tree_bytes(d: Path) -> int:
+1078608	def import_generation(files: dict[str, bytes], run: str, root: Path, source_repo: str = "Ventusltd/data-grid-gb",
+1078609	                      head_sha: str | None = None, artifact: dict | None = None, site_mb: float = 8,
+1078610	                      generation_mb: float = 20, imagery_mb: float = 50) -> dict:
+1078611	    if not re.fullmatch(r"\d{1,20}", str(run)):
+1078612	        raise SystemExit(f"refused: run must be a number, got {run!r}")
+1078613	    top, sites = split_members(files)
+1078614	    probs = check_index(top, sites)
+1078615	    for sid in sorted(sites):
+1078616	        probs += check_site(sid, sites[sid])
+1078617	        raise SystemExit("refused: the generation does not verify:\n  - " + "\n  - ".join(probs))
+1078618	    idx = json.loads(top["index.json"])
+1078619	    stamp = re.sub(r"\D", "", str(idx.get("generated_utc") or ""))[:12]
+1078623	    dest = root / "imagery" / "sites" / gen
+1078626	    out = dict(top)
+1078627	    out.update({f"{sid}/{rel}": b for sid, fs in sites.items() for rel, b in fs.items()})
+1078628	    total = sum(len(b) for b in out.values())
+1078629	    for sid, fs in sites.items():
+1078630	        sb = sum(len(b) for b in fs.values())
+1078631	        if sb > site_mb * 1e6:
+1078632	            raise SystemExit(f"refused: {sid} is {sb:,} B, over the {site_mb} MB a site may be (imagery/README.md)")
+1078633	    if total > generation_mb * 1e6:
+1078634	        raise SystemExit(f"refused: {total:,} B is over the generation allowance of {generation_mb} MB")
+1078635	    line = tree_bytes(root / "imagery")
+1078636	    if line + total > imagery_mb * 1e6:
+1078637	        raise SystemExit(f"refused: the site imagery line would reach {(line + total) / 1e6:.1f} MB, over {imagery_mb} MB")
+1078638	    site_recs = []
+1078639	        man = json.loads(sites[sid]["manifest.json"])
+1078640	        site_recs.append({
+1078641	            "id": sid, "repd_ref": man["site"].get("repd_ref"), "name": man["site"].get("name"),
+1078642	            "manifest_sha256": sha(sites[sid]["manifest.json"]), "generated_utc": man.get("generated_utc"),
+1078643	            "box_bounds_bng": man["box"]["bounds_bng"], "box_bounds_wgs84": man["box"]["bounds_wgs84"],
+1078644	            "basemap_newest_capture": (man.get("basemap") or {}).get("newest_capture"),
+1078645	            "files": len(sites[sid]), "bytes": sum(len(b) for b in sites[sid].values()),
+1078646	            "views": [{k: v.get(k) for k in ("id", "kind", "state", "date", "title", "credit", "licence", "newer_than_basemap")}
+1078647	                      | {"provenance": PROVENANCE.get(v.get("kind"), "as the manifest says")} for v in man["views"]],
+1078649	        "schema": SCHEMA, "label": LABEL, "not_live": True, "generation": gen,
+1078650	        "source": {"repo": source_repo, "workflow": "site-imagery", "run": str(run), "head_sha": head_sha,
+1078651	                   "artifact": artifact or {}, "index_sha256": sha(top["index.json"])},
+1078652	        "provenance": PROVENANCE,
+1078653	            "sentinel": "Contains modified Copernicus Sentinel data <year> (free, full and open); the year is on each view",
+1078654	            "environment_agency": "Open Government Licence v3.0, as each EA service states (recorded per view)",
+1078655	            "esri": "no Esri bytes are stored; Wayback and World Imagery views are shown from Esri under its terms",
+1078656	        "sites": site_recs,
+1078657	        "files": {k: {"bytes": len(b), "sha256": sha(b)} for k, b in sorted(out.items())},
+1078658	    for k, b in out.items():
+1078659	        q = dest / k
+1078660	        q.parent.mkdir(parents=True, exist_ok=True)
+1078661	        q.write_bytes(b)
+1078662	    (dest / "import.json").write_text(json.dumps(manifest, indent=1, sort_keys=True, ensure_ascii=False) + "\n")
+1078663	    return {"generation": gen, "path": dest.relative_to(root).as_posix(), "sites": sorted(sites), "files": len(out) + 1,
+1078664	            "bytes": tree_bytes(dest), "imagery_line_bytes": tree_bytes(root / "imagery")}
+1078666	    """Every file in a generation folder against import.json, then every site against its own manifest."""
+1078667	        m = json.loads((gen_dir / "import.json").read_text())
+1078669	        return [f"import.json: {e}"]
+1078671	    if m.get("schema") != SCHEMA or m.get("label") != LABEL or m.get("not_live") is not True:
+1078672	        probs.append("import.json: schema, label or not_live changed")
+1078673	    present = {p.relative_to(gen_dir).as_posix(): p for p in gen_dir.rglob("*") if p.is_file() and p.name != "import.json"}
+1078674	    for k, rec in sorted((m.get("files") or {}).items()):
+1078675	        if k not in present:
+1078677	        elif sha(present[k].read_bytes()) != rec.get("sha256") or present[k].stat().st_size != rec.get("bytes"):
+1078678	            probs.append(f"{k}: SHA-256 or size differs")
+1078679	    for k in sorted(set(present) - set(m.get("files") or {})):
+1078680	        probs.append(f"{k}: not in import.json")
+1078681	        return probs
+1078682	        top, sites = split_members({k: p.read_bytes() for k, p in present.items()})
+1078684	        return [str(e)]
+1078685	    probs += check_index(top, sites)
+1078690	    g = i.add_mutually_exclusive_group(required=True)
+1078691	    g.add_argument("--zip", type=Path); g.add_argument("--dir", type=Path)
+1078692	    i.add_argument("--run", required=True); i.add_argument("--source-repo", default="Ventusltd/data-grid-gb")
+1078693	    i.add_argument("--head-sha"); i.add_argument("--artifact-id"); i.add_argument("--artifact-name")
+1078694	    i.add_argument("--artifact-digest"); i.add_argument("--root", type=Path, default=Path("."))
+1078695	    i.add_argument("--site-mb", type=float, default=8); i.add_argument("--generation-mb", type=float, default=20)
+1078696	    i.add_argument("--imagery-mb", type=float, default=50)
+1078699	        if not re.fullmatch(r"Ventusltd/[A-Za-z0-9._-]+", a.source_repo):
+1078700	            raise SystemExit("refused: the source must be a Ventusltd repository")
+1078701	        limit = int(a.generation_mb * 1e6)
+1078702	        files = read_zip(a.zip, limit) if a.zip else read_dir(a.dir, limit)
+1078703	        art = {}
+1078704	        if a.zip:
+1078705	            zsha = sha(a.zip.read_bytes())
+1078706	            if a.artifact_digest and a.artifact_digest.removeprefix("sha256:") != zsha:
+1078707	                raise SystemExit(f"refused: the zip's SHA-256 {zsha} is not the artifact digest {a.artifact_digest}")
+1078708	            art = {"id": a.artifact_id, "name": a.artifact_name, "digest": a.artifact_digest, "zip_sha256": zsha,
+1078709	                   "digest_checked": bool(a.artifact_digest)}
+1078710	        r = import_generation(files, a.run, a.root, a.source_repo, a.head_sha, art, a.site_mb, a.generation_mb, a.imagery_mb)
+1078996	    // Arrival hooks, no edits to the overlay: a flyTo (find/go) that ends, and the Glide (id walk; "Walk" before build
+1078997	    // 202612070939), Drone and Build here buttons. The second word is only what the arrival line says.
+1079007	    for (const [id, w] of [['walk', 'Glide'], ['drone', 'Drone'], ['here', 'Build here']]) {
+1079019	// mod/menu-bar.js - one menu bar instead of a toolbar: File, Edit, View, Scope, Grid, About, with Glide (id walk), Drone
+1079020	// and Map at the right end. Plain script; load it LAST in mod/index.json (menu-style.js first).
+1079042	    ['View', 'walk-item', { make: 'Glide (1)', proxy: 'walk' }],   // the bar's 10 m/s glide (id walk); "Walk (1)" before 202612070939
+1079274	      // The 22 controls of 28 Sept: 19 in the six menus, plus Walk (labelled Glide from 202612070939), Drone and Map at the bar's right end.
+1079300	// Build 202612070939 (dated child of 202612070220, which is unchanged): words only. The bar's 10 m/s view is labelled
+1079301	// "Glide" (its id stays walk), so the help below names it so; first person itself is unchanged.
+1079509	        'Joystick or W A S D to walk, its rim or Shift to run, drag or the mouse to look (Esc frees the mouse); V, or Glide, Drone or Map, to leave. Tables, substation fences and pylon legs are solid. Live numbers under the cross.');
+1079600	<div id="bar"><button id="sat" class="on">Satellite</button><button id="dark">Dark</button><button id="wire">Wire</button><button id="tilt">3D tilt</button><button id="here">Build here</button><button id="survey">Survey</button><button id="rows">Solar rows</button><button id="detect">Rows from satellite</button><button id="pylons">Pylons</button><button id="walk">Glide</button><button id="drone">Drone</button><button id="map2d">Map</button><span id="spd" style="align-self:center;font:13px sans-serif;color:#dfe;background:rgba(0,0,0,.6);padding:6px 8px;border-radius:6px"></span></div>
+1079601	<div id="joy"><div id="knob"></div></div><div id="here-readout" style="position:absolute;right:8px;top:62px;z-index:2;font:13px monospace;color:#dfe;background:rgba(0,0,0,.65);padding:6px 8px;border-radius:6px"></div><div id="pf-readout" style="position:absolute;right:8px;top:100px;z-index:2;font:12px monospace;color:#dfe;background:rgba(0,0,0,.7);padding:6px 8px;border-radius:6px;white-space:pre"></div><div id="info">Glide (1), Drone (2), Map (3). W A S D or the joystick to move, Q and E to turn, R and F to tilt, Shift for fast. "Solar rows" stands up the real mapped panel rows (OpenStreetMap) in 3D. "Build here" drops a 3D wireframe solar block at the map centre, fixed in real coordinates. "Survey" shows the onsite ground grid (LiDAR topography plugs in here).</div>
+1079686	// Build 202612070939 (the owner, 7 December 2026): the first of these is labelled "Glide", because it is a 10 m/s glide;
+1079687	// "walk" now means only first person (View > First person, or V; Drone View's Walk here). Only the words change: its id
+1079688	// and mode key stay 'walk', with the same speed, camera and key 1, so every module and test that finds it works as before.
+1079721	  document.getElementById('spd').textContent = `${mode === 'walk' ? 'glide' : mode} · ${Math.round(MODES[mode].speed * boost)} m/s · ${(MODES[mode].speed * boost * 3.6).toFixed(0)} km/h`;
+1079833	  document.getElementById('info').textContent = `Rows estimated from satellite imagery (not measured): ${n} panel runs over about ${Math.round(768 * mpp)} m square around you. Glide (1) to glide between them.`;
+1079855	<li><a href="202612070939/overlay.html">202612070939</a>: Candidate (latest/ still opens 202612062324). The same as 202612070220 with one name changed, as the owner asked: the bar's Walk button now reads "Glide", because it is a 10 m/s glide over the map, not a walk. Its help, its View menu entry ("Glide (1)") and its speed line ("glide · 10 m/s") say the same. Nothing moves differently: the same speed, the same view and the same key 1. The walk itself is still first person (View > First person, or V), and Drone View's "Walk here" still opens it.</li>
+1079934	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kuiper modular agent start</title><meta name="description" content="Canonical public engineering source keys for Gemini, Claude and ChatGPT"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/agents/"><style>body{background:#000;color:#fff;font:16px/1.6 monospace;max-width:960px;margin:32px auto;padding:0 20px}a{color:#66ccff}code{overflow-wrap:anywhere}section{border-top:1px solid #333}li{margin:12px 0}h2{font-size:18px}</style></head><body><header><p style="color:#66ccff">GLOBALGRID2050 / KUIPER</p><h1>Modular agent start</h1><p>One source directory for Gemini, Claude and ChatGPT. Default-branch observations, not production acceptance. Pages may lag; use raw text for the most recent committed index.</p><p><a href="../">Kuiper</a> · <a href="START.json">JSON</a> · <a href="START.md">Markdown</a> · <a href="https://raw.githubusercontent.com/Ventusltd/kuiper-belt/main/agents/START.md">Latest raw text</a></p><p>SHA-256: <code>83896a077bb2e2ba3f9b608da61d6b65803279fa7a46bafbb176921d0b8ec754</code></p></header><main><section><h2>Ventusltd/gemini</h2><p>Branch: main · Commit time: 2026-12-05T10:34:18Z</p><p>Commit <code>bf5d9f7de72c07ce57ec64864ac5181cc46c8381</code><br>Tree <code>57033045ea7a6f3f46b9c73d81f7116d7a088472</code></p><ul><li><a href="https://github.com/Ventusltd/gemini/blob/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">context/ACTIVE_TASKS.md</a><br>Blob <code>ad4a941ce40f1feae6e8ec5881040cdf9e82ebc7</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md</code></li></ul></section><section><h2>Ventusltd/globalgrid2050</h2><p>Branch: main · Commit time: 2026-12-07T10:14:37Z</p><p>Commit <code>0ccf568cba309c175fd329c7c377a83ffc50baef</code><br>Tree <code>77e62bd6f2c0d53bff48fdb4f21fa26a63c61b5b</code></p><ul><li><a href="https://github.com/Ventusltd/globalgrid2050/blob/0ccf568cba309c175fd329c7c377a83ffc50baef/index.html">index.html</a><br>Blob <code>cf1910cfb53034687a6679cf8ffbcc16d5a76f68</code><br><a href="https://raw.githubusercontent.com/Ventusltd/globalgrid2050/0ccf568cba309c175fd329c7c377a83ffc50baef/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/globalgrid2050/0ccf568cba309c175fd329c7c377a83ffc50baef/index.html</code></li></ul></section><section><h2>Ventusltd/gridatlas</h2><p>Branch: main · Commit time: 2026-12-07T00:10:02Z</p><p>Commit <code>1bccceba6ea9f17c746bcaea863063b79352fd9f</code><br>Tree <code>5c69d0eef590ea3e4aef76c8590f27962b0ed3de</code></p><ul><li><a href="https://github.com/Ventusltd/gridatlas/blob/1bccceba6ea9f17c746bcaea863063b79352fd9f/tools/satnav/track/recorder.mjs">tools/satnav/track/recorder.mjs</a><br>Blob <code>e276d7ee32243b731eb4db1cdaf2f720da4c9dbc</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/1bccceba6ea9f17c746bcaea863063b79352fd9f/tools/satnav/track/recorder.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/1bccceba6ea9f17c746bcaea863063b79352fd9f/tools/satnav/track/recorder.mjs</code></li><li><a href="https://github.com/Ventusltd/gridatlas/blob/1bccceba6ea9f17c746bcaea863063b79352fd9f/tools/satnav/walk/gate/handoff.mjs">tools/satnav/walk/gate/handoff.mjs</a><br>Blob <code>d10d92161c141e360eccf25e3d3221c476fb9503</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/1bccceba6ea9f17c746bcaea863063b79352fd9f/tools/satnav/walk/gate/handoff.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/1bccceba6ea9f17c746bcaea863063b79352fd9f/tools/satnav/walk/gate/handoff.mjs</code></li></ul></section><section><h2>Ventusltd/neural-link-between-agents</h2><p>Branch: main · Commit time: 2026-12-07T12:09:49Z</p><p>Commit <code>a4b65c9280e2dfc2d6a8e5dee0c1f1a5dd566d6d</code><br>Tree <code>fcf282ef55c902234fd94bf02bc6c7eccce64b08</code></p><ul><li><a href="https://github.com/Ventusltd/neural-link-between-agents/blob/a4b65c9280e2dfc2d6a8e5dee0c1f1a5dd566d6d/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</a><br>Blob <code>be7343585fa34776159aa278af804edfa1284794</code><br><a href="https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/a4b65c9280e2dfc2d6a8e5dee0c1f1a5dd566d6d/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/a4b65c9280e2dfc2d6a8e5dee0c1f1a5dd566d6d/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</code></li></ul></section><section><h2>Ventusltd/registry_of_all_content_in_repos_and_dependencies</h2><p>Branch: main · Commit time: 2026-12-05T10:34:38Z</p><p>Commit <code>2205a7abf98723f320f00aa4a0f6b648cf7109df</code><br>Tree <code>38ac9020e4d8ac1e15ed2626410c972bb09ea0af</code></p><ul><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">registry/kernel.json</a><br>Blob <code>de03a566ecea0b3cba39c81b077ee20f3b240917</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json</code></li><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">registry/graph_latest.json</a><br>Blob <code>6e9f5754fe6a08aa5b6415c33e7dfc2c073a17f1</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json</code></li></ul></section><section><h2>Ventusltd/satnav</h2><p>Branch: main · Commit time: 2026-11-29T20:06:53Z</p><p>Commit <code>ea69138ca5d5a9632233220e5cbe1cd3f1c83432</code><br>Tree <code>399a9ad60329a9ad8ad9e7f52ff27e378e064356</code></p><ul><li><a href="https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">scope/index.html</a><br>Blob <code>2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff</code><br><a href="https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html</code></li></ul></section><section><h2>Ventusltd/spiders</h2><p>Branch: main · Commit time: 2026-12-07T13:07:51Z</p><p>Commit <code>50fce6b01475545aa8cd3a4504aee2a67be1c494</code><br>Tree <code>186134286edf9fcf8cad0a96279bb1b6a28260f6</code></p><ul><li><a href="https://github.com/Ventusltd/spiders/blob/50fce6b01475545aa8cd3a4504aee2a67be1c494/AI_NEW_REPO_MEMORY_LOADER.md">AI_NEW_REPO_MEMORY_LOADER.md</a><br>Blob <code>4c62805c441f6aab92015abb154a814f4b742735</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/50fce6b01475545aa8cd3a4504aee2a67be1c494/AI_NEW_REPO_MEMORY_LOADER.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/50fce6b01475545aa8cd3a4504aee2a67be1c494/AI_NEW_REPO_MEMORY_LOADER.md</code></li><li><a href="https://github.com/Ventusltd/spiders/blob/50fce6b01475545aa8cd3a4504aee2a67be1c494/species/genome-spider/receipts/LATEST.json">species/genome-spider/receipts/LATEST.json</a><br>Blob <code>a92448e75a6a0832291a0ec32450b776034ce439</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/50fce6b01475545aa8cd3a4504aee2a67be1c494/species/genome-spider/receipts/LATEST.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/50fce6b01475545aa8cd3a4504aee2a67be1c494/species/genome-spider/receipts/LATEST.json</code></li></ul></section><section><h2>Ventusltd/vedic-</h2><p>Branch: main · Commit time: 2026-12-05T17:25:23Z</p><p>Commit <code>1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0</code><br>Tree <code>6f0e28a8786a096833e930ba8b5fb0b125facf42</code></p><ul><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">data/satnav-source-contracts.json</a><br>Blob <code>14f9e6991c887b970849085eba2f006041f73217</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json</code></li><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">docs/PAGED-COMMAND-REUSE.md</a><br>Blob <code>7b100d3edcaae9c7895abb17ebbb7dec742b5eab</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md</code></li></ul></section><section><h2>Ventusltd/ventus-grid-engine</h2><p>Branch: main · Commit time: 2026-11-29T15:10:36Z</p><p>Commit <code>ad566356a44e006682e956483d569f31ddbb9630</code><br>Tree <code>518d1e81b8807f4103896468f6a8296d256a4756</code></p><ul><li><a href="https://github.com/Ventusltd/ventus-grid-engine/blob/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">deeplink/contract.js</a><br>Blob <code>c0c9103f9198d2e8c76221fdc5138ad1e1f1da73</code><br><a href="https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js</code></li></ul></section></main></body></html>
+1079935	"""JOY-1 touch flight measurement (one brun.sh ticket; owner addendum 70).
+1079936	Drone View's disc and right-thumb buttons against Grid Explorer's joystick, in headless Chromium at 390x844 with real
+1079937	touch: every gesture is CDP Input.dispatchTouchEvent (hit-tested, pointerType touch, several fingers at once), never a
+1079938	synthetic DOM event, except one window 'blur' event (a lost window, which has no touch equivalent).
+1079939	Each scenario starts from a hover (Drone View: PILOT.flyTo instant to 53.72, -1.06 at 320 m above ground, heading 242,
+1079940	the owner's screenshot pose near the Drax to Eggborough line; Grid Explorer: its Drone mode, 60 m/s, at the same point
+1079941	and heading). The thumb goes down at the centre of the disc, slides to p x the full travel, holds, and lifts. Every
+1079942	animation frame records time, speed and heading (Drone View: PILOT.cam.speed, PILOT.camLL().hdg and the core's own dt;
+1079943	Grid Explorer: the map centre and bearing its tick sets, speed from the centre's motion over the dt its tick used).
+1079944	  python3 joy_measure.py --out OUT.json [--dv LABEL=THEME ...] [--ge LABEL=OVERLAY_DIR ...] [--after]
+1079945	--after adds the accelerator scenarios (hold 3 s, release; with the stick steering; touchcancel; a lost window).
+1079946	Writes OUT.json after every scenario (a crash keeps what ran) and prints one summary line per scenario.
+1079947	Exit 0 when every page opened and every scenario ran (assertions are not made here; this is a measurement).
+1079948	import argparse, functools, http.server, importlib.util, json, math, os, shutil, socketserver, sys, tempfile, threading, time, traceback
+1079949	POSE = {'lat': 53.72, 'lon': -1.06, 'agl': 320, 'hdg': 242}
+1079950	STUB_JS = r"""
+1079951	  // JOY-1 stand-in for MapLibre GL 4.7.1: only what overlay.html's flight code calls. The camera state is recorded,
+1079952	  // nothing is drawn. jumpTo/easeTo apply at once (easeTo's 900 ms easing only changes the pitch and zoom).
+1079953	  function Evt() { this._h = {}; }
+1079954	  Evt.prototype.on = function (t, f) { (this._h[t] = this._h[t] || []).push(f); return this; };
+1079955	  Evt.prototype.once = Evt.prototype.on;
+1079956	  Evt.prototype.off = function () { return this; };
+1079957	  Evt.prototype.fire = function (t) { (this._h[t] || []).slice().forEach(function (f) { try { f({ type: t }); } catch (e) {} }); };
+1079958	  function Map(o) {
+1079959	    Evt.call(this);
+1079960	    var c = o.center || [0, 0];
+1079961	    this._c = { lng: +c[0], lat: +c[1] }; this._z = o.zoom || 0; this._p = o.pitch || 0; this._b = o.bearing || 0;
+1079962	    var host = typeof o.container === 'string' ? document.getElementById(o.container) : o.container;
+1079963	    this._canvas = document.createElement('canvas'); this._canvas.style.cssText = 'position:absolute;inset:0;width:100%;height:100%';
+1079964	    if (host) host.appendChild(this._canvas);
+1079965	    this.transform = { elevation: 0, cameraToCenterDistance: 1000, tileZoom: 15 };
+1079966	    this.jumps = 0;
+1079967	    window.__geMap = this;
+1079968	  Map.prototype = Object.create(Evt.prototype);
+1079969	  Map.prototype.addControl = function () { return this; };
+1079970	  Map.prototype.getCenter = function () { return { lng: this._c.lng, lat: this._c.lat }; };
+1079971	  Map.prototype.getBearing = function () { return this._b; };
+1079972	  Map.prototype.getPitch = function () { return this._p; };
+1079973	  Map.prototype.getZoom = function () { return this._z; };
+1079974	  Map.prototype.jumpTo = function (o) {
+1079975	    if (o.center) { var c = Array.isArray(o.center) ? { lng: o.center[0], lat: o.center[1] } : o.center; this._c = { lng: +c.lng, lat: +c.lat }; }
+1079976	    if (o.bearing != null) this._b = +o.bearing; if (o.pitch != null) this._p = +o.pitch; if (o.zoom != null) this._z = +o.zoom;
+1079977	    this.jumps++; return this;
+1079978	  Map.prototype.easeTo = Map.prototype.jumpTo; Map.prototype.flyTo = Map.prototype.jumpTo;
+1079979	  Map.prototype.getBounds = function () { var c = this._c; return { getSouth: function () { return c.lat - 0.01; }, getWest: function () { return c.lng - 0.01; },
+1079980	    getNorth: function () { return c.lat + 0.01; }, getEast: function () { return c.lng + 0.01; }, contains: function () { return true; } }; };
+1079981	  ['triggerRepaint', 'setStyle', 'addSource', 'addLayer', 'setTerrain', 'setMaxZoom', 'removeLayer', 'removeSource'].forEach(function (k) { Map.prototype[k] = function () { return this; }; });
+1079982	  Map.prototype.getSource = function () { return null; }; Map.prototype.getLayer = function () { return null; };
+1079983	  Map.prototype.queryTerrainElevation = function () { return 0; }; Map.prototype.getCanvas = function () { return this._canvas; };
+1079984	  Map.prototype.getMaxZoom = function () { return 22; }; Map.prototype.querySourceFeatures = function () { return []; };
+1079985	  Map.prototype.isSourceLoaded = function () { return true; }; Map.prototype.getTerrain = function () { return null; };
+1079986	  window.maplibregl = { Map: Map, NavigationControl: function () {}, LngLat: function (a, b) { this.lng = a; this.lat = b; } };
+1079987	DV_RECORDER = r"""() => {
+1079988	  const P = window.PILOT;
+1079989	  if (window.__recInstalled) return true;
+1079990	  window.__recInstalled = true; window.__rec = []; window.__recOn = false; window.__t0 = performance.now(); window.__sim = 0;
+1079991	  const spd = document.getElementById('h-spd');
+1079993	    if (!window.__recOn) return;
+1079994	    window.__sim += dt;
+1079995	    const c = P.camLL(), st = P.feel && P.feel.state ? P.feel.state() : {}, ax = P.stick ? P.stick.axes() : {}, se = P.stick && P.stick.sent ? P.stick.sent() : {};
+1079996	    let acc = null; try { acc = P.stick && typeof P.stick.accel === 'function' ? P.stick.accel() : null; } catch (e) { acc = null; }
+1079997	    window.__rec.push({ t: +(performance.now() - window.__t0).toFixed(1), sim: +window.__sim.toFixed(4), v: +P.cam.speed.toFixed(3), hdg: +c.hdg.toFixed(3),
+1079998	      agl: +c.agl.toFixed(2), thr: +(ax.thr || 0).toFixed(4), yaw: +(ax.yaw || 0).toFixed(4), sthr: +(se.thr || 0).toFixed(4), syaw: +(se.yaw || 0).toFixed(4),
+1079999	      boost: P.boost ? (P.boost() ? 1 : 0) : -1, strip: spd ? spd.textContent : '', settling: st.settling ? 1 : 0, lat: c.lat, lon: c.lon,
+1080000	      acc: acc ? (acc.on ? 1 : 0) : null, accd: acc && acc.demand != null ? +acc.demand.toFixed(4) : null });
+1080003	GE_RECORDER = r"""() => {
+1080004	  window.__recInstalled = true; window.__rec = []; window.__recOn = false; window.__t0 = performance.now();
+1080005	  const m = window.__geMap, knob = document.getElementById('knob');
+1080006	  function loop(t) {
+1080007	    if (window.__recOn && m) { const c = m.getCenter();
+1080008	      window.__rec.push({ t: +(performance.now() - window.__t0).toFixed(1), raf: t, lat: c.lat, lon: c.lng, hdg: ((m.getBearing() % 360) + 360) % 360,
+1080009	        kx: knob ? parseFloat(knob.style.left || '40') : null, ky: knob ? parseFloat(knob.style.top || '40') : null,
+1080010	        spd: (document.getElementById('spd') || {}).textContent || '' }); }
+1080012	  requestAnimationFrame(loop);
+1080017	def serve(directory: Path):
+1080018	    h = functools.partial(Quiet, directory=str(directory))
+1080019	    srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), h)
+1080020	    return srv, f'http://127.0.0.1:{srv.server_address[1]}'
+1080021	def publish_dv(theme: Path, root: Path) -> Path:
+1080022	    spec = importlib.util.spec_from_file_location('inject_' + root.name.replace('-', '_'), theme / 'inject.py')
+1080027	    (site / 'theme').mkdir(parents=True, exist_ok=True)
+1080030	class Touch:
+1080031	    """Fingers on the touch screen, through CDP (hit-tested like a real touch; one event per changed finger)."""
+1080032	    def __init__(self, cdp):
+1080033	        self.cdp, self.pts = cdp, {}
+1080034	    def _send(self, typ):
+1080035	        pts = [{'x': float(x), 'y': float(y), 'id': i, 'radiusX': 4, 'radiusY': 4, 'force': 1} for i, (x, y) in self.pts.items()]
+1080036	        self.cdp.send('Input.dispatchTouchEvent', {'type': typ, 'touchPoints': pts if typ in ('touchStart', 'touchMove') else []})
+1080037	    def down(self, i, x, y):
+1080038	        self.pts[i] = (x, y); self._send('touchStart')
+1080039	    def move(self, i, x, y):
+1080040	        self.pts[i] = (x, y); self._send('touchMove')
+1080041	    def lift_all(self):
+1080042	        self.pts = {}; self._send('touchEnd')
+1080043	    def cancel_all(self):
+1080044	        self.pts = {}; self._send('touchCancel')
+1080045	    def lift(self, i):   # one finger of several: Chromium releases a finger missing from the next list
+1080046	        self.pts.pop(i, None)
+1080047	        self._send('touchMove' if self.pts else 'touchEnd')
+1080048	def slide(pg, touch, i, x0, y0, x1, y1, steps=4):
+1080049	    for k in range(1, steps + 1):
+1080050	        touch.move(i, x0 + (x1 - x0) * k / steps, y0 + (y1 - y0) * k / steps)
+1080051	        pg.wait_for_timeout(16)
+1080052	def now(pg):
+1080053	    return pg.evaluate('performance.now() - window.__t0')
+1080054	# ------------------------------------------------------------------ analysis
+1080055	def dist_m(a, b):
+1080056	    la = math.radians((a['lat'] + b['lat']) / 2)
+1080057	    return math.hypot((b['lat'] - a['lat']) * 111320.0, (b['lon'] - a['lon']) * 111320.0 * math.cos(la))
+1080058	def ge_speeds(rec):
+1080059	    for k in range(1, len(rec)):
+1080060	        dt = min(0.1, max(0.0, (rec[k]['raf'] - rec[k - 1]['raf']) / 1000.0))
+1080061	        d = dist_m(rec[k - 1], rec[k])
+1080062	        out.append({'t': rec[k]['t'], 'v': (d / dt) if dt > 0 else 0.0, 'hdg': rec[k]['hdg'], 'kx': rec[k]['kx'], 'ky': rec[k]['ky']})
+1080063	def dh(a, b):
+1080065	def summarise(kind, rec, marks):
+1080066	    """kind 'dv' or 'ge'; rec: samples with t, v, hdg; marks: {'press': ms, 'release': ms}."""
+1080067	    if kind == 'ge':
+1080068	        rec = ge_speeds(rec)
+1080069	    if not rec:
+1080070	        return {'samples': 0}
+1080071	    p, r = marks.get('press', 0), marks.get('release', 1e12)
+1080072	    held = [s for s in rec if p <= s['t'] <= r]
+1080073	    after = [s for s in rec if s['t'] > r]
+1080074	    at = lambda T: min(held, key=lambda s: abs(s['t'] - (p + T)))['v'] if held else None
+1080075	    out = {'samples': len(rec), 'hold_s': round((r - p) / 1000, 2) if r < 1e12 else None}
+1080076	    if held:
+1080077	        out['v_0.5s'] = round(at(500), 2); out['v_1s'] = round(at(1000), 2); out['v_end_hold'] = round(held[-1]['v'], 2)
+1080078	        out['v_max_hold'] = round(max(s['v'] for s in held), 2)
+1080079	        out['v_2s'] = round(at(2000), 2) if (r - p) >= 1900 else None
+1080080	        out['v_3s'] = round(at(3000), 2) if (r - p) >= 2900 else None
+1080081	        # heading rate over the last second of the hold (deg/s)
+1080082	        last = [s for s in held if s['t'] >= held[-1]['t'] - 1000]
+1080083	        if len(last) > 2 and last[-1]['t'] > last[0]['t']:
+1080084	            sw = sum(dh(last[k - 1]['hdg'], last[k]['hdg']) for k in range(1, len(last)))
+1080085	            out['turn_dps_last1s'] = round(sw / ((last[-1]['t'] - last[0]['t']) / 1000), 2)
+1080086	        sw = sum(dh(held[k - 1]['hdg'], held[k]['hdg']) for k in range(1, len(held)))
+1080087	        out['turned_deg_hold'] = round(sw, 2)
+1080088	        # monotonic rise check for the accelerator (fraction of frames where speed did not fall)
+1080089	        dec = sum(1 for k in range(1, len(held)) if held[k]['v'] < held[k - 1]['v'] - 1e-6)
+1080090	        out['frames_speed_fell_in_hold'] = dec
+1080091	    if after and r < 1e12:
+1080092	        stop = next((s for s in after if s['v'] <= 0.05), None)
+1080093	        out['release_to_stop_s'] = round((stop['t'] - r) / 1000, 3) if stop else None
+1080094	        out['v_0.5s_after'] = round(min(after, key=lambda s: abs(s['t'] - (r + 500)))['v'], 2)
+1080095	        out['v_1s_after'] = round(min(after, key=lambda s: abs(s['t'] - (r + 1000)))['v'], 2)
+1080096	        out['v_end'] = round(after[-1]['v'], 3)
+1080097	        sw = sum(dh(after[k - 1]['hdg'], after[k]['hdg']) for k in range(1, len(after)))
+1080098	        out['turned_deg_after_release'] = round(sw, 2)
+1080099	        if kind == 'dv':
+1080100	            hv = next((s for s in after if s.get('strip') == 'HOVER'), None)
+1080101	            out['release_to_HOVER_strip_s'] = round((hv['t'] - r) / 1000, 3) if hv else None
+1080102	            out['strip_end'] = after[-1].get('strip')
+1080103	    if kind == 'dv' and held:
+1080104	        out['strip_end_hold'] = held[-1].get('strip'); out['thr_end_hold'] = held[-1].get('thr'); out['sent_thr_end_hold'] = held[-1].get('sthr')
+1080105	        out['yaw_end_hold'] = held[-1].get('yaw'); out['boost_end_hold'] = held[-1].get('boost')
+1080106	        out['agl_start'] = rec[0].get('agl'); out['agl_end'] = rec[-1].get('agl')
+1080107	        if held[-1].get('accd') is not None:
+1080108	            out['acc_demand_end_hold'] = held[-1].get('accd')
+1080109	        sims = [s['sim'] for s in rec if 'sim' in s]
+1080110	        if len(sims) > 1 and rec[-1]['t'] > rec[0]['t']:
+1080111	            out['sim_per_wall'] = round((sims[-1] - sims[0]) / ((rec[-1]['t'] - rec[0]['t']) / 1000), 3)
+1080112	    if kind == 'ge' and held:
+1080113	        out['knob_end_hold'] = [held[-1]['kx'], held[-1]['ky']]
+1080114	    # a thin time series for the report: every 100 ms
+1080115	    series, nxt = [], 0
+1080116	    for s in rec:
+1080117	        if s['t'] >= nxt:
+1080118	            series.append([round(s['t']), round(s['v'], 2), round(s['hdg'], 2)] + ([s.get('strip')] if kind == 'dv' else []))
+1080119	            nxt = s['t'] + 100
+1080120	    out['series_100ms'] = series
+1080121	# ------------------------------------------------------------------ Drone View
+1080122	def dv_open(browser, url):
+1080127	    pg.goto(url + '/pilot/index.html?offline=1', wait_until='load')
+1080128	    pg.wait_for_function('window.PILOT && PILOT.debug && PILOT.debug().ready && PILOT.stick', timeout=30000)
+1080130	    t = Touch(cdp)
+1080131	    # automated browsers get the plain start, no opening (pilot-opening.js:29-31); record that it is so
+1080132	    pg.evaluate(DV_RECORDER)
+1080133	    return ctx, pg, cdp, t, errs
+1080134	def dv_pose(pg):
+1080135	    pg.evaluate('''p => { if (PILOT.stick && PILOT.stick.release) PILOT.stick.release(); if (PILOT.boost) PILOT.boost(false); PILOT.stop();
+1080136	      PILOT.flyTo(p.lat, p.lon, { instant: true, alt: p.agl, dist: 0, hdg: p.hdg, pitch: -0.3, beacon: false, label: 'JOY-1 pose', source: 'test' }).catch(function () {}); return true; }''', POSE)
+1080137	    return pg.evaluate('({ v: PILOT.cam.speed, agl: PILOT.camLL().agl, hdg: PILOT.camLL().hdg, strip: document.getElementById("h-spd").textContent })')
+1080138	def dv_geom(pg):
+1080139	    return pg.evaluate('''() => { const d = document.querySelector('#joy .p-stick-disc').getBoundingClientRect(), k = document.getElementById('knob');
+1080140	      const box = s => { const e = document.querySelector(s); if (!e) return null; const r = e.getBoundingClientRect(); return r.width ? { x: r.left + r.width / 2, y: r.top + r.height / 2, w: r.width, h: r.height } : null; };
+1080141	      return { x: d.left + d.width / 2, y: d.top + d.height / 2, w: d.width, h: d.height, kw: k ? k.offsetWidth : 0, fast: box('#p-fast'), fwd: box('#p-stick-fwd'), back: box('#p-stick-back'), rail: box('#joy-rail'),
+1080142	               fastText: (document.getElementById('p-fast') || {}).textContent, fastAfter: (() => { const e = document.getElementById('p-fast'); return e ? getComputedStyle(e, '::after').content : null; })(),
+1080143	               fastLabel: (document.getElementById('p-fast') || { getAttribute: () => null }).getAttribute('aria-label') }; }''')
+1080144	def dv_run(pg, t, name, gesture, after_ms, results, out_path, label):
+1080145	        start = dv_pose(pg)
+1080146	        pg.evaluate('window.__rec = []; window.__sim = 0; window.__t0 = performance.now(); window.__recOn = true;')
+1080148	        marks = gesture()
+1080149	        pg.wait_for_timeout(after_ms)
+1080150	        rec = pg.evaluate('window.__recOn = false; window.__rec')
+1080151	        res = summarise('dv', rec, marks); res['start'] = start; res['marks'] = marks
+1080152	        res['note'] = pg.evaluate('(() => { const n = document.getElementById("note"); return n && !n.hidden ? n.textContent : ""; })()')
+1080153	        results[f'{label}/{name}'] = res
+1080154	        print(f"{label}/{name}: " + json.dumps({k: v for k, v in res.items() if k not in ('series_100ms', 'start', 'marks')}), flush=True)
+1080156	        results[f'{label}/{name}'] = {'error': repr(e), 'trace': traceback.format_exc()[-1500:]}
+1080157	        print(f'{label}/{name}: ERROR {e!r}', flush=True)
+1080158	            t.cancel_all()
+1080159	    Path(out_path).write_text(json.dumps(results, indent=1))
+1080160	def dv_scenarios(browser, label, url, after, results, out_path):
+1080161	    ctx, pg, cdp, t, errs = dv_open(browser, url)
+1080162	    g = dv_geom(pg)
+1080163	    travel = g['w'] / 2 - 10 if after else max(1, g['w'] / 2 - g['kw'] / 4)
+1080164	    results[f'{label}/geometry'] = dict(g, travel_px=travel)
+1080165	    print(f'{label}/geometry: ' + json.dumps(results[f'{label}/geometry']), flush=True)
+1080166	    cx, cy = g['x'], g['y']
+1080167	    def push(fx, fy, hold, cancel=False, blur=False):
+1080168	        def go():
+1080169	            t.down(1, cx, cy); m = {'press': now(pg)}
+1080170	            slide(pg, t, 1, cx, cy, cx + fx * travel, cy + fy * travel)
+1080171	            pg.wait_for_timeout(hold)
+1080172	            m['axes_held'] = pg.evaluate('PILOT.stick.axes()')
+1080173	            if blur:
+1080174	                pg.evaluate("window.dispatchEvent(new Event('blur'))"); m['release'] = now(pg); m['how'] = 'window blur, finger still down'
+1080175	                pg.wait_for_timeout(1500); t.lift_all()
+1080176	            elif cancel:
+1080177	                t.cancel_all(); m['release'] = now(pg); m['how'] = 'touchcancel'
+1080178	                t.lift_all(); m['release'] = now(pg); m['how'] = 'touchend'
+1080179	            return m
+1080180	        return go
+1080181	    for p in (0.25, 0.5, 1.0):
+1080182	        dv_run(pg, t, f'forward-{int(p * 100)}', push(0, -p, 2000), 2500, results, out_path, label)
+1080183	        dv_run(pg, t, f'turn-right-{int(p * 100)}', push(p, 0, 2000), 1200, results, out_path, label)
+1080184	    dv_run(pg, t, 'forward-100-touchcancel', push(0, -1.0, 2000, cancel=True), 2500, results, out_path, label)
+1080185	    dv_run(pg, t, 'forward-100-window-blur', push(0, -1.0, 2000, blur=True), 1000, results, out_path, label)
+1080186	    fb = g.get('fast')
+1080187	    if fb:
+1080188	        def fast_alone(hold):
+1080189	            def go():
+1080190	                t.down(2, fb['x'], fb['y']); m = {'press': now(pg)}
+1080191	                pg.wait_for_timeout(hold)
+1080192	                m['axes_held'] = pg.evaluate('PILOT.stick.axes()'); m['boost_held'] = pg.evaluate('PILOT.boost ? PILOT.boost() : null')
+1080193	                m['pressed_attr'] = pg.evaluate("document.getElementById('p-fast').getAttribute('aria-pressed')")
+1080195	            return go
+1080196	        def fast_with_stick(fx, fy, hold, release='all'):
+1080197	                t.down(1, cx, cy); m = {'press': now(pg)}
+1080198	                slide(pg, t, 1, cx, cy, cx + fx * travel, cy + fy * travel)
+1080199	                t.down(2, fb['x'], fb['y'])   # second finger: the right thumb on FAST while the left holds the disc
+1080200	                m['fingers'] = 2
+1080201	                if release == 'fast-first':
+1080202	                    t.lift(2); m['release'] = now(pg); m['how'] = 'FAST finger lifted, disc finger still down'
+1080203	                    pg.wait_for_timeout(2000)
+1080204	                    m['axes_after_fast_lift'] = pg.evaluate('PILOT.stick.axes()'); m['boost_after_fast_lift'] = pg.evaluate('PILOT.boost ? PILOT.boost() : null')
+1080205	                    t.lift_all(); m['disc_release'] = now(pg)
+1080206	                    t.lift_all(); m['release'] = now(pg); m['how'] = 'both fingers lifted'
+1080207	        hold_fast = 3000 if after else 2000
+1080208	        dv_run(pg, t, f'fast-alone-{hold_fast // 1000}s', fast_alone(hold_fast), 2500, results, out_path, label)
+1080209	        dv_run(pg, t, 'fast-with-stick-forward-50', fast_with_stick(0, -0.5, 2000), 2500, results, out_path, label)
+1080210	        if after:
+1080211	            dv_run(pg, t, 'accelerator-with-stick-steering-right-50', fast_with_stick(0.5, 0, 3000), 2500, results, out_path, label)
+1080212	            dv_run(pg, t, 'accelerator-lifted-first-steering-held', fast_with_stick(0.5, 0, 3000, release='fast-first'), 500, results, out_path, label)
+1080213	            def fast_cancel():
+1080214	                def go():
+1080215	                    t.down(2, fb['x'], fb['y']); m = {'press': now(pg)}
+1080216	                    pg.wait_for_timeout(3000); t.cancel_all(); m['release'] = now(pg); m['how'] = 'touchcancel'
+1080217	                    return m
+1080218	                return go
+1080219	            dv_run(pg, t, 'accelerator-3s-touchcancel', fast_cancel(), 2500, results, out_path, label)
+1080220	    results[f'{label}/page_errors'] = errs[:20]
+1080221	# ------------------------------------------------------------------ Grid Explorer
+1080222	def ge_open(browser, url):
+1080225	        if 'maplibre-gl' in u and u.endswith('.js'):
+1080226	            return r.fulfill(body=STUB_JS, headers={'content-type': 'text/javascript'})
+1080227	        if 'maplibre-gl' in u and u.endswith('.css'):
+1080228	            return r.fulfill(body='', headers={'content-type': 'text/css'})
+1080229	        if u.startswith('http://127.0.0.1') and u.split('?')[0].endswith('/mod/index.json'):
+1080230	            return r.fulfill(body='[]', headers={'content-type': 'application/json'})   # the overlay alone: its own joystick
+1080234	    pg.route('**/*', route)
+1080235	    q = f"?lon={POSE['lon']}&lat={POSE['lat']}&bearing={POSE['hdg']}"
+1080236	    pg.goto(url + '/overlay.html' + q, wait_until='load')
+1080237	    pg.wait_for_function('window.__geMap && document.getElementById("joy")', timeout=30000)
+1080238	    pg.evaluate("document.getElementById('drone').click()")   # Drone mode: 60 m/s (overlay.html:116)
+1080240	    pg.evaluate(GE_RECORDER)
+1080241	    return ctx, pg, cdp, Touch(cdp), errs
+1080242	def ge_scenarios(browser, label, url, results, out_path, only_cancel=False):
+1080243	    ctx, pg, cdp, t, errs = ge_open(browser, url)
+1080244	    g = pg.evaluate('''() => { const r = document.getElementById('joy').getBoundingClientRect(), k = document.getElementById('knob');
+1080245	      return { x: r.left + r.width / 2, y: r.top + r.height / 2, w: r.width, h: r.height, kw: k.offsetWidth, mode: document.getElementById('spd').textContent }; }''')
+1080246	    travel = g['w'] / 2 - 10
+1080247	    def reset():
+1080248	        pg.evaluate('''p => { const m = window.__geMap; m.jumpTo({ center: [p.lon, p.lat], bearing: p.hdg }); return true; }''', POSE)
+1080250	    def run(name, fx, fy, hold, after_ms, cancel=False):
+1080251	            reset()
+1080252	            pg.evaluate('window.__rec = []; window.__t0 = performance.now(); window.__recOn = true;')
+1080253	            pg.wait_for_timeout(150)
+1080254	            if cancel:
+1080255	                t.cancel_all(); m['how'] = 'touchcancel'
+1080256	                t.lift_all(); m['how'] = 'touchend'
+1080257	            m['release'] = now(pg)
+1080258	            pg.wait_for_timeout(after_ms)
+1080259	            rec = pg.evaluate('window.__recOn = false; window.__rec')
+1080260	            res = summarise('ge', rec, m); res['marks'] = m
+1080261	            results[f'{label}/{name}'] = res
+1080262	            print(f"{label}/{name}: " + json.dumps({k: v for k, v in res.items() if k not in ('series_100ms', 'marks')}), flush=True)
+1080263	            results[f'{label}/{name}'] = {'error': repr(e), 'trace': traceback.format_exc()[-1500:]}
+1080264	            print(f'{label}/{name}: ERROR {e!r}', flush=True)
+1080265	                t.cancel_all()
+1080267	        Path(out_path).write_text(json.dumps(results, indent=1))
+1080268	    if not only_cancel:
+1080269	        for p in (0.25, 0.5, 1.0):
+1080270	            run(f'forward-{int(p * 100)}', 0, -p, 2000, 1500)
+1080271	            run(f'turn-right-{int(p * 100)}', p, 0, 2000, 1000)
+1080272	    run('forward-100-touchcancel', 0, -1.0, 2000, 1500, cancel=True)
+1080276	    ap.add_argument('--dv', action='append', default=[], help='LABEL=THEME_DIR (a Drone View theme folder)')
+1080277	    ap.add_argument('--ge', action='append', default=[], help='LABEL=DIR (a Grid Explorer build folder holding overlay.html)')
+1080278	    ap.add_argument('--ge-cancel-only', action='append', default=[], help='LABEL=DIR: only the touchcancel scenario')
+1080279	    ap.add_argument('--after', action='store_true')
+1080282	    results = {'meta': {'pose': POSE, 'utc': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'chromium': ch, 'viewport': '390x844 dpr 3, touch',
+1080283	                        'load1': os.getloadavg()[0], 'dv': a.dv, 'ge': a.ge, 'after': a.after}}
+1080284	    tmp = Path(tempfile.mkdtemp(prefix='joy1-measure-'))
+1080285	    servers, failed = [], 0
+1080287	            b = p.chromium.launch(**({'executable_path': ch} if ch else {}))
+1080288	            for spec in a.dv:
+1080289	                label, theme = spec.split('=', 1)
+1080290	                    site = publish_dv(Path(theme), tmp / label)
+1080291	                    srv, url = serve(site); servers.append(srv)
+1080292	                    dv_scenarios(b, label, url, a.after, results, a.out)
+1080293	                    failed += 1; results[f'{label}/open'] = {'error': repr(e), 'trace': traceback.format_exc()[-2000:]}
+1080294	                    print(f'{label}: COULD NOT RUN {e!r}', flush=True)
+1080295	            for spec, only in [(s, False) for s in a.ge] + [(s, True) for s in a.ge_cancel_only]:
+1080296	                label, d = spec.split('=', 1)
+1080297	                    srv, url = serve(Path(d)); servers.append(srv)
+1080298	                    ge_scenarios(b, label, url, results, a.out, only_cancel=only)
+1080301	        for s in servers:
+1080302	            s.shutdown()
+1080304	        results['meta']['load1_end'] = os.getloadavg()[0]
+1080305	        Path(a.out).write_text(json.dumps(results, indent=1))
+1080306	    errors = [k for k, v in results.items() if isinstance(v, dict) and 'error' in v]
+1080307	    print(f'joy_measure: {len(results) - 1} entries, {len(errors)} errors: {errors}; out {a.out}', flush=True)
+1080308	    return 1 if failed or errors else 0
+1080309	// V2-D picture check for owner addendum 68, item 5 ("Don't connected unrelated paths"), after TF8's dark_exact_headless.mjs.
+1080310	// At TF8's 20 sites, the owner's pose (233 m, tilt 12, each site's heading), A2's harness records every drawing call of
+1080311	// tree A (train/dv5b-pre d027a44) and tree B (pkg/V2-D) and they are compared call for call. Only the joining lines may
+1080312	// differ: every call outside the dark effects' line layer must be identical, path points included; inside it the same
+1080313	// calls in the same order, and every edge B no longer draws must be a straight line from one separate segment to another.
+1080314	// Settings:
+1080315	//   tf8   TF8's own: the default view with imagery refused (the stylised grid), the governor held at quality 1
+1080316	//   nav   VIEW's "Dark navigator" (imagery off), the same pose
+1080317	//   hwy1  the Grid Highway (the dark effects on), darkfx quality locked at 1 (3,000 points projected)
+1080318	//   hwy2  the same at darkfx quality 2 (6,000 points), the quality of IG4's look record
+1080319	// Run: node dark_joins_20.mjs <themeA> <themeB> <out-dir> [setting ...]
+1080321	const [THEME_A, THEME_B, OUT, ...ONLY] = process.argv.slice(2);
+1080322	const HARNESS = process.env.PILOT_HEADLESS || path.join(THEME_B, 'headless');
+1080323	const { openPage, gaData, GA_REL } = await import(pathToFileURL(path.join(HARNESS, 'pilot-headless.mjs')).href);
+1080325	const SITES = JSON.parse(fs.readFileSync('/tmp/vk/build/TF8/vr/manifest.json', 'utf8')).poses.sites;   // name: [lat, lon, heading]
+1080326	const AGL = 233, TILT = 12;
+1080327	const LP = process.env.LINE_POINTS || '/tmp/vk/build/I3/lp/data/line-points/202612061900';
+1080328	const FP = process.env.PYLONS_FP || '/home/claude/src/globalgrid2050/energy-transition-simulator/202609282123/mod/substations-footprints.odbl.json';
+1080329	const routes = [{ url: '/data/line-points/202612061900/', dir: LP }, { url: 'substations-footprints.odbl.json', file: FP }];
+1080330	const SETTINGS = { tf8: { storage: {}, q: null }, nav: { storage: { 'pilot.view': 'nav' }, q: null }, hwy1: { storage: { 'pilot.view': 'highway' }, q: 1 }, hwy2: { storage: { 'pilot.view': 'highway' }, q: 2 } };
+1080332	const PATHKEYS = new Set(['i', 'n', 'line', 'pieces', 'on', 'len', 'box', 'pts']);
+1080333	function record(theme, set) {
+1080334	  const page = openPage({ theme, reducedMotion: true, mirror: GA_ROOT, routes, storage: { 'p-grid-on': { 400: true, 275: true, 132: true, 66: true, subs: true }, ...set.storage } });
+1080335	  page.keepPoints(true);
+1080336	  page.until(() => window.PILOT && PILOT.debug().ready && !PILOT.debug().flight, { what: 'ready', timeout: 60000 });
+1080337	  page.until(() => { const a = PILOT.layer('grid') && PILOT.layer('grid')._api; return a && ['400', '275', '132', '66', 'subs'].every(k => a.state[k].state === 'ready'); }, { frames: 3600, idle: 20, what: 'the five GRID files' });
+1080338	  for (const [name, [lat, lon, hdg]] of Object.entries(SITES)) {
+1080339	    const sd = AGL / Math.tan(TILT * Math.PI / 180);
+1080340	    page.eval(a => { PILOT.flyTo(a[0], a[1], { alt: a[2], dist: a[3], hdg: a[4], instant: true, source: 'test', beacon: false }); return 1; }, [lat, lon, AGL, sd, hdg]);
+1080341	    page.eval(() => { const B = PILOT.budget; if (B && B.quality) { B.quality(2); B.quality(1); } return 1; });
+1080342	    page.run(1500);
+1080343	    if (set.q != null) page.eval(q => { const s = PILOT.darkfx && PILOT.darkfx._test && PILOT.darkfx._test.state; if (s) { s.lockQ = true; s.quality = q; s.bloomKey = ''; } return 1; }, set.q);
+1080345	    const focus = page.eval(() => {
+1080346	      const s = PILOT.darkfx && PILOT.darkfx._test && PILOT.darkfx._test.state, f = s && s.focus, pr = s && s.proj;
+1080347	      if (!f || !pr || !PILOT.darkfx.status().active) return null;
+1080348	      return { lines: f.lines.map(L => ({ id: L.id, cls: L.cls, n: L.n, v0: L.v0, ll: Array.from(L.ll) })), x: Array.from(pr.x), y: Array.from(pr.y), ok: Array.from(pr.ok) };
+1080349	    if (set.q != null) page.eval(() => { const s = PILOT.darkfx && PILOT.darkfx._test && PILOT.darkfx._test.state; if (s) s.lockQ = false; return 1; });
+1080350	    out[name] = { calls: shot.calls.filter(c => c.canvas === 'pv'), focus, darkfxActive: page.eval(() => !!(PILOT.darkfx && PILOT.darkfx.status().active)) };
+1080351	  if (page.close) page.close();
+1080352	// The data's own vertex pairs (to tell a line the data does not have from a real segment drawn twice)
+1080353	const EDGES = new Set();
+1080354	for (const f of ['grid_400kv.geojson', 'grid_275kv.geojson', 'grid_132kv.geojson', 'grid_66kv.geojson']) {
+1080355	  for (const ft of JSON.parse(fs.readFileSync(path.join(GA, f), 'utf8')).features || []) {
+1080356	    const g = ft && ft.geometry; if (!g) continue;
+1080357	    const parts = g.type === 'LineString' ? [g.coordinates] : g.type === 'MultiLineString' ? g.coordinates : [];
+1080358	    for (const c of parts) for (let i = 1; i < (c || []).length; i++) { const a = c[i - 1][1] + ',' + c[i - 1][0], b = c[i][1] + ',' + c[i][0]; EDGES.add(a + '|' + b); EDGES.add(b + '|' + a); }
+1080359	const CLS = { '64,128,255': 400, '255,77,77': 275, '51,230,102': 132, '255,171,46': 66, '217,217,217': 33 };
+1080360	function index(F) {
+1080361	  const at = new Map(), lineOf = [];
+1080362	  for (const L of F.lines) {
+1080363	    L.brk = new Int32Array(L.n); L.fake = new Int32Array(L.n);   // prefix counts: steps into a separate segment; steps not in the data
+1080364	    for (let k = 0; k < L.n; k++) {
+1080365	      const j = L.v0 + k; lineOf[j] = L;
+1080366	      if (k) {
+1080367	        const a = L.ll[2 * k - 2] + ',' + L.ll[2 * k - 1], b = L.ll[2 * k] + ',' + L.ll[2 * k + 1];
+1080368	        L.brk[k] = L.brk[k - 1] + (!(k & 1) && a !== b ? 1 : 0);
+1080369	        L.fake[k] = L.fake[k - 1] + (a === b || EDGES.has(a + '|' + b) ? 0 : 1);
+1080370	      if (!F.ok[j]) continue;
+1080371	      const key = r2(F.x[j]) + ',' + r2(F.y[j]); if (!at.has(key)) at.set(key, []); at.get(key).push(j);
+1080372	  return { at, lineOf };
+1080373	// how an edge of class cls sits in the focus list: 'segment' (no step into a separate segment), 'join-fake' (crosses one,
+1080374	// and a step the data does not have), 'join-dup' (crosses one, but every step is a real segment drawn elsewhere too)
+1080375	function kind(F, I, cls, p, q) {
+1080376	  const A = I.at.get(p), B = I.at.get(q); if (!A || !B) return 'unmatched';
+1080378	  for (const a of A) for (const b of B) {
+1080379	    const L = I.lineOf[a]; if (L !== I.lineOf[b] || L.cls !== cls) continue;
+1080380	    const lo = Math.min(a, b) - L.v0, hi = Math.max(a, b) - L.v0, br = L.brk[hi] - L.brk[lo], fk = L.fake[hi] - L.fake[lo];
+1080381	    const s = br ? (fk ? 2 : 1) : 0; if (best == null || s < best) best = s;
+1080382	  return best == null ? 'unmatched' : ['segment', 'join-dup', 'join-fake'][best];
+1080383	const edgeSet = c => { const s = new Map(); for (const sub of c.pts || []) for (let i = 2; i < sub.length; i += 2) { const p = sub[i - 2] + ',' + sub[i - 1], q = sub[i] + ',' + sub[i + 1]; s.set(p < q ? p + '|' + q : q + '|' + p, [p, q]); } return s; };
+1080384	const strip = c => JSON.stringify(Object.fromEntries(Object.entries(c).filter(([k]) => !PATHKEYS.has(k))));
+1080385	function compareSite(a, b) {
+1080386	  const v = { identicalOutsideDarkfx: true, darkfxSameCalls: true, removed: { 'join-fake': 0, 'join-dup': 0, segment: 0, unmatched: 0 }, added: 0, addedNearGap: 0, bFakeJoins: 0, darkfx: a.darkfxActive || b.darkfxActive, problems: [], removedEdges: [], addedEdges: [] };
+1080387	  const oa = a.calls.filter(c => c.layer !== 'darkfx'), ob = b.calls.filter(c => c.layer !== 'darkfx');
+1080388	  const da = a.calls.filter(c => c.layer === 'darkfx'), db = b.calls.filter(c => c.layer === 'darkfx');
+1080389	  const ja = oa.map(c => JSON.stringify({ ...c, i: 0 })), jb = ob.map(c => JSON.stringify({ ...c, i: 0 }));
+1080390	  if (ja.length !== jb.length || ja.some((x, i) => x !== jb[i])) { v.identicalOutsideDarkfx = false; const i = ja.findIndex((x, k) => x !== jb[k]); v.problems.push(`outside darkfx: ${ja.length} vs ${jb.length} calls, first difference at ${i}: ${(ja[i] || '').slice(0, 160)} | ${(jb[i] || '').slice(0, 160)}`); }
+1080391	  if (da.length !== db.length || da.some((c, i) => strip(c) !== strip(db[i]))) { v.darkfxSameCalls = false; v.problems.push(`darkfx calls: ${da.length} vs ${db.length}`); }
+1080392	  if (!v.darkfx || !v.darkfxSameCalls) return v;
+1080393	  const IA = a.focus && index(a.focus), IB = b.focus && index(b.focus);
+1080394	  if (!IA || !IB) { v.problems.push('no focus record'); return v; }
+1080395	  if (JSON.stringify(a.focus.lines.map(L => [L.id, L.n, L.v0, L.ll.length])) !== JSON.stringify(b.focus.lines.map(L => [L.id, L.n, L.v0, L.ll.length]))) v.problems.push('the focus lists differ');
+1080396	  da.forEach((ca, i) => {
+1080397	    if (ca.op !== 'stroke') return;
+1080398	    const cls = CLS[(ca.rgb || []).slice(0, 3).join(',')]; if (cls == null) return;
+1080399	    const ea = edgeSet(ca), eb = edgeSet(db[i]);
+1080400	    for (const [k, [p, q]] of ea) if (!eb.has(k)) { const t = kind(a.focus, IA, cls, p, q); v.removed[t]++; v.removedEdges.push([p, q, ca.lw, t]); }
+1080401	    for (const [k, [p, q]] of eb) {
+1080402	      const t = kind(b.focus, IB, cls, p, q); if (t === 'join-fake') v.bFakeJoins++;
+1080403	      if (!ea.has(k)) {
+1080404	        v.added++; v.addedEdges.push([p, q, db[i].lw, t]);
+1080405	        // a run restarted at a gap: one end is the first point of a separate segment (where B lifts the pen)
+1080406	        const starts = pt => (IB.at.get(pt) || []).some(j => { const L = IB.lineOf[j], kk = j - L.v0; return kk > 0 && !(kk & 1) && L.brk[kk] !== L.brk[kk - 1]; });
+1080407	        if (starts(p) || starts(q)) v.addedNearGap++;
+1080409	const summary = { a: THEME_A, b: THEME_B, pose: { agl: AGL, tilt: TILT }, harness: HARNESS, settings: {} };
+1080410	for (const [sname, set] of Object.entries(SETTINGS)) {
+1080411	  if (ONLY.length && !ONLY.includes(sname)) continue;
+1080412	  const t0 = Date.now(), A = record(THEME_A, set), B = record(THEME_B, set), res = {};
+1080413	  let exact = 0, onlyJoins = 0, withDarkfx = 0;
+1080414	  for (const name of Object.keys(SITES)) {
+1080415	    const a = A[name], b = B[name], same = JSON.stringify(a.calls.map(c => ({ ...c, i: 0 }))) === JSON.stringify(b.calls.map(c => ({ ...c, i: 0 })));
+1080416	    const v = compareSite(a, b); v.exact = same; exact += same; withDarkfx += v.darkfx ? 1 : 0;
+1080417	    v.ok = v.identicalOutsideDarkfx && v.darkfxSameCalls && v.removed.segment === 0 && v.removed.unmatched === 0 && v.bFakeJoins === 0 && v.added === v.addedNearGap && !v.problems.length;
+1080418	    onlyJoins += v.ok ? 1 : 0;
+1080419	    res[name] = v;
+1080420	    fs.writeFileSync(path.join(OUT, `${sname}-${name}.json`), JSON.stringify({ site: name, setting: sname, a: a.calls, b: b.calls, fa: a.focus, fb: b.focus, removed: v.removedEdges, added: v.addedEdges }));
+1080421	    const r = v.removed;
+1080422	    console.log(`${sname} ${name}: ${same ? 'EXACT' : 'differs'}; darkfx ${v.darkfx ? 'on' : 'off'}; outside darkfx ${v.identicalOutsideDarkfx ? 'identical' : 'DIFFERENT'}; removed ${r['join-fake'] + r['join-dup'] + r.segment + r.unmatched} (lines the data lacks ${r['join-fake']}, real segment drawn elsewhere ${r['join-dup']}, other ${r.segment + r.unmatched}); added ${v.added} (at a gap ${v.addedNearGap}); joins left in B ${v.bFakeJoins}; ${v.ok ? 'ONLY JOINING LINES DIFFER' : 'PROBLEM ' + v.problems.join(' / ')}`);
+1080423	  summary.settings[sname] = { exact, onlyJoins, withDarkfx, of: Object.keys(SITES).length, seconds: (Date.now() - t0) / 1000,
+1080424	    sites: Object.fromEntries(Object.entries(res).map(([k, v]) => [k, { exact: v.exact, ok: v.ok, darkfx: v.darkfx, identicalOutsideDarkfx: v.identicalOutsideDarkfx, removed: v.removed, added: v.added, addedNearGap: v.addedNearGap, bFakeJoins: v.bFakeJoins, problems: v.problems }])) };
+1080425	  console.log(`== ${sname}: ${exact} of ${Object.keys(SITES).length} sites exact; dark effects drawn at ${withDarkfx}; only joining lines differ at ${onlyJoins} of ${Object.keys(SITES).length}`);
+1080426	fs.writeFileSync(path.join(OUT, 'summary.json'), JSON.stringify(summary, null, 1));
+1080427	"""V2-D pixel check, light version: only the dark effects' calls are rendered (every other call is identical in A and B,
+1080428	proven call for call by dark_joins_20.mjs), at 2x, each edge rasterised on its own (no joins: a split path loses only a join within half a line width of the split, inside the round ends), and every pixel where A and B differ must lie within the stroke of an
+1080429	edge A drew and B does not, or B drew and A did not, with round ends (radius half the line width + pad).
+1080430	Run: python3 -I pixel_check_darkfx.py <dir> <setting> [pad px]"""
+1080433	DIR, SETTING = sys.argv[1], sys.argv[2]; PAD = float(sys.argv[3]) if len(sys.argv) > 3 else 1.0
+1080434	W, H, S = 390, 844, 2
+1080435	def strokes(calls):
+1080436	    return [c for c in calls if c.get('layer') == 'darkfx' and c['op'] == 'stroke' and c.get('canvas') == 'pv' and not c.get('covered')]
+1080437	def render(calls):
+1080438	    img = np.zeros((H * S, W * S, 3), float)
+1080439	    for c in strokes(calls):
+1080440	        m = Image.new('L', (W * S, H * S), 0); d = ImageDraw.Draw(m); w = max(1, int(round(c.get('lw', 1) * S)))
+1080441	        for sub in c.get('pts') or []:   # each edge on its own: the same edge rasterises the same in A and B
+1080442	            pts = [(sub[i] * S, sub[i + 1] * S) for i in range(0, len(sub), 2)]
+1080443	            for i in range(1, len(pts)): d.line(sorted([pts[i - 1], pts[i]]), fill=255, width=w)   # one direction: PIL's wide lines are not symmetric, a canvas stroke is
+1080444	        k = (np.asarray(m, float) / 255 * float(c.get('a', 1)))[..., None]
+1080445	        img = np.minimum(255, img + np.array(c['rgb'][:3], float) * k)   # the dark effects draw with 'lighter'
+1080446	    return np.clip(img, 0, 255).astype(np.uint8)
+1080447	def edges(calls):
+1080448	        for sub in c.get('pts') or []:
+1080449	            for i in range(2, len(sub), 2):
+1080450	                p, q = (sub[i - 2], sub[i - 1]), (sub[i], sub[i + 1]); out[(min(p, q), max(p, q), c.get('lw', 1))] = (p, q, c.get('lw', 1))
+1080451	res, bad = {}, []
+1080452	for f in sorted(x for x in os.listdir(DIR) if x.startswith(SETTING + '-') and x.endswith('.json')):
+1080453	    d = json.load(open(os.path.join(DIR, f))); site = d['site']
+1080454	    A, B = render(d['a']), render(d['b']); diff = np.any(A != B, axis=2)
+1080455	    ea, eb = edges(d['a']), edges(d['b'])
+1080456	    m = Image.new('L', (W * S, H * S), 0); dr = ImageDraw.Draw(m)
+1080457	    for k in [k for k in ea if k not in eb] + [k for k in eb if k not in ea]:
+1080458	        p, q, lw = ea.get(k) or eb.get(k); r = (lw / 2 + PAD) * S
+1080459	        dr.line([(p[0] * S, p[1] * S), (q[0] * S, q[1] * S)], fill=255, width=max(1, int(round(2 * r))))
+1080460	        for x, y in (p, q): dr.ellipse([x * S - r, y * S - r, x * S + r, y * S + r], fill=255)
+1080461	    un = int((diff & ~(np.asarray(m) > 0)).sum()); res[site] = {'differ': int(diff.sum()), 'unexplained': un}
+1080462	    if un: bad.append(site)
+1080463	    print(f'{SETTING} {site}: {int(diff.sum())} px differ (2x); outside the strokes of the edges gone or new: {un}')
+1080464	json.dump(res, open(os.path.join(DIR, f'pixel-check-{SETTING}.json'), 'w'), indent=1)
+1080465	print(f'== {SETTING}: every differing pixel lies on an edge gone or new at {len(res) - len(bad)} of {len(res)} sites' + (f'; not at {bad}' if bad else ''))
+1080466	// V2-D: re-cut IG4's owner-approved dark view look reference for ONE ruled change (owner addendum 68, item 5).
+1080467	// Only poses.<pose>.layers.darkfx is replaced, by the record of the fixed tree; everything else stays as IG4 measured it
+1080468	// on live cosmic 05bac4e. Refuses unless: (1) the base tree's darkfx equals the reference's (the reference held on the
+1080469	// base), (2) every other layer and every label is identical on the base and the fixed tree (the fix changed nothing
+1080470	// else), (3) darkfx keeps the same colours and calls (only line segment counts change).
+1080471	// Run: node recut_look.mjs <ig4-ref.json> <base-print.json> <fix-print.json> <fix-commit> <fix-theme-tree> <out.json>
+1080472	const [REF, BASE, FIX, COMMIT, TREE, OUT] = process.argv.slice(2);
+1080473	const ref = JSON.parse(fs.readFileSync(REF, 'utf8')), base = JSON.parse(fs.readFileSync(BASE, 'utf8')), fix = JSON.parse(fs.readFileSync(FIX, 'utf8'));
+1080474	const S = JSON.stringify, die = m => { console.error('recut_look: REFUSED: ' + m); process.exit(1); };
+1080475	const before = {}, after = {};
+1080476	for (const [name, r] of Object.entries(ref.poses)) {
+1080477	  const b = base.poses[name], f = fix.poses[name];
+1080478	  if (!b || !f) die(`pose ${name} not measured`);
+1080479	  if (!b.stable || !f.stable) die(`pose ${name} did not settle`);
+1080480	  if (S(b.layers.darkfx) !== S(r.layers.darkfx)) die(`pose ${name}: the base's darkfx is not the reference's`);
+1080481	  for (const L of new Set([...Object.keys(b.layers), ...Object.keys(f.layers)])) if (L !== 'darkfx' && S(b.layers[L]) !== S(f.layers[L])) die(`pose ${name}: layer ${L} changed with the fix`);
+1080482	  if (S(b.labels) !== S(f.labels)) die(`pose ${name}: labels changed with the fix`);
+1080483	  const kb = Object.keys(b.layers.darkfx), kf = Object.keys(f.layers.darkfx);
+1080484	  if (S(kb) !== S(kf)) die(`pose ${name}: darkfx colours changed: ${S(kb)} -> ${S(kf)}`);
+1080485	  for (const k of kb) if (b.layers.darkfx[k].calls !== f.layers.darkfx[k].calls) die(`pose ${name}: darkfx ${k} calls changed`);
+1080486	  before[name] = Object.fromEntries(kb.map(k => [k, b.layers.darkfx[k].segs]));
+1080487	  after[name] = Object.fromEntries(kb.map(k => [k, f.layers.darkfx[k].segs]));
+1080488	const poses = {};
+1080489	for (const [name, r] of Object.entries(ref.poses)) poses[name] = { ...r, layers: { ...r.layers, darkfx: fix.poses[name].layers.darkfx } };
+1080491	  schema: ref.schema,
+1080492	  owner: ref.owner + '. Re-recorded once under owner addendum 68, item 5 (09:28, 7 December 2026, verbatim "Don\'t connected unrelated paths"): the dark effects draw no straight line between line segments that do not touch',
+1080493	  rulings: [
+1080494	    { addendum: 61, what: 'the dark view navigator look the owner approved; the whole record measured on live cosmic 05bac4e (measured_on)' },
+1080495	    { addendum: 68, item: 5, words: 'Don\'t connected unrelated paths', at: '2026-12-07T09:28Z',
+1080496	      what: 'pilot-darkfx.js no longer joins separate segments with straight lines (D7\'s gap fix only; the colours stay, 66 kV keeps stroke:255,171,46). Only poses.*.layers.darkfx was re-measured, and in it only the line segment counts changed (the joining lines gone); every colour, call, other layer and label is as approved under addendum 61.',
+1080497	      measured_on: { commit: COMMIT, theme_tree: TREE, harness: ref.measured_on.harness, by: 'V2-D, /tmp/vk/build/V2-D/scripts/recut_look.mjs' },
+1080498	      darkfx_segments_before: before, darkfx_segments_after: after }
+1080500	  measured_on: ref.measured_on,
+1080501	  rule: ref.rule,
+1080502	  look_layers: ref.look_layers,
+1080503	  compare: ref.compare,
+1080504	  poses
+1080505	const extra = Object.keys(ref).filter(k => !(k in doc));
+1080506	if (extra.length) die('reference fields not carried: ' + extra.join(', '));
+1080507	fs.writeFileSync(OUT, JSON.stringify(doc, null, 1) + '\n');
+1080508	console.log(`recut_look: wrote ${OUT}; darkfx segments before ${S(before)}; after ${S(after)}`);
+1080509	"""V2-D: pictures drawn from A2's harness records (no browser): for each site, tree A (d027a44) | tree B (pkg/V2-D) | the
+1080510	difference (B dimmed, every pixel that differs in magenta), and a pixel check: every differing pixel must lie within the
+1080511	stroke of an edge A drew and B does not (or B drew and A did not). These are renderings of the recorded canvas calls,
+1080512	not screenshots: no antialiasing, sprites drawn as soft discs, compositing approximated (source-over, 'lighter' additive).
+1080513	Run: python3 render_records.py <dir with <setting>-<site>.json> <setting> <out dir>
+1080514	import json, os, re, sys
+1080516	DIR, SETTING, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
+1080519	    FONT = {}
+1080520	    def font(px):
+1080521	        px = max(6, int(round(px * S)))
+1080522	        if px not in FONT: FONT[px] = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf', px)
+1080523	        return FONT[px]
+1080524	    font(10)
+1080526	    def font(px): return ImageFont.load_default()
+1080527	def colour(c):
+1080528	    if c.get('rgb'): return np.array(c['rgb'][:3], float), float(c.get('a', 1))
+1080529	    stops = c.get('stops') or []
+1080530	    if stops:
+1080531	        s = stops[len(stops) // 2]
+1080532	        m = re.match(r'#([0-9a-f]{6})', s)
+1080533	        if m: return np.array([int(m.group(1)[i:i + 2], 16) for i in (0, 2, 4)], float), float(c.get('a', 1))
+1080534	        m = re.match(r'rgba?\(([^)]*)\)', s)
+1080535	            p = [float(x) for x in re.split(r'[\s,/]+', m.group(1).strip()) if x]
+1080536	            return np.array(p[:3], float), float(c.get('a', 1)) * (p[3] if len(p) > 3 else 1)
+1080537	    return np.array([128, 128, 128], float), 0.3
+1080538	def mask_of(c):
+1080539	    m = Image.new('L', (W * S, H * S), 0); d = ImageDraw.Draw(m); op = c['op']
+1080540	    if op == 'stroke':
+1080541	        w = max(1, int(round(c.get('lw', 1) * S)))
+1080542	            if len(pts) >= 2: d.line(pts, fill=255, width=w, joint='curve')
+1080543	    elif op == 'fill':
+1080544	            if len(pts) >= 3: d.polygon(pts, fill=255)
+1080545	    elif op in ('fillRect', 'clearRect', 'strokeRect'):
+1080546	        b = c.get('box')
+1080548	            if op == 'strokeRect': d.rectangle([b[0] * S, b[1] * S, b[2] * S, b[3] * S], outline=255, width=max(1, int(round(c.get('lw', 1) * S))))
+1080549	            else: d.rectangle([b[0] * S, b[1] * S, b[2] * S, b[3] * S], fill=255)
+1080550	    elif op == 'drawImage':
+1080551	        x, y, w, h = c.get('x', 0), c.get('y', 0), c.get('w', 0), c.get('h', 0)
+1080552	        r = max(1.0, min(w, h) / 2) * S; cx, cy = (x + w / 2) * S, (y + h / 2) * S
+1080553	        if w * h < 0.5 * W * H: d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=110)
+1080554	    elif op == 'fillText':
+1080555	        f = font(float((re.search(r'(\d+(?:\.\d+)?)px', c.get('font', '')) or [None, '11'])[1]))
+1080556	        x, y = c.get('x', 0) * S, c.get('y', 0) * S
+1080557	        tw = d.textlength(c.get('text', ''), font=f)
+1080558	        if c.get('align') in ('center',): x -= tw / 2
+1080559	        elif c.get('align') in ('right', 'end'): x -= tw
+1080560	        d.text((x, y), c.get('text', ''), font=f, fill=255, anchor='ls' if c.get('baseline', 'alphabetic') == 'alphabetic' else 'lm' if c.get('baseline') == 'middle' else 'lt')
+1080561	    return np.asarray(m, float) / 255.0
+1080562	    for c in calls:
+1080563	        if c.get('canvas') != 'pv' or c.get('covered') or c['op'] in ('clip', 'strokeText'): continue
+1080564	        m = mask_of(c)
+1080565	        if not m.any(): continue
+1080566	        if c['op'] == 'clearRect': img *= (1 - m[..., None]); continue
+1080567	        col, a = colour(c)
+1080568	        if c['op'] == 'drawImage': col, a = np.array([235, 245, 255], float), 0.35 * float(c.get('a', 1))
+1080569	        k = (a * m)[..., None]
+1080570	        if c.get('comp') == 'lighter': img = np.minimum(255, img + col * k)
+1080571	        else: img = img * (1 - k) + col * k
+1080572	def edges_mask(edges, pad):
+1080573	    m = Image.new('L', (W * S, H * S), 0); d = ImageDraw.Draw(m)
+1080574	    for p, q, lw, *_ in edges:
+1080575	        (x1, y1), (x2, y2) = [tuple(float(v) * S for v in s.split(',')) for s in (p, q)]
+1080576	        d.line([(x1, y1), (x2, y2)], fill=255, width=max(1, int(round((lw + 2 * pad) * S))))
+1080577	    return np.asarray(m) > 0
+1080578	def edge_set(calls):
+1080579	        if c.get('layer') != 'darkfx' or c['op'] != 'stroke': continue
+1080580	                p, q = f'{sub[i - 2]},{sub[i - 1]}', f'{sub[i]},{sub[i + 1]}'
+1080581	                out[(min(p, q), max(p, q), c.get('lw', 1))] = (p, q, c.get('lw', 1))
+1080582	rows, verdicts = [], {}
+1080583	files = sorted(f for f in os.listdir(DIR) if f.startswith(SETTING + '-') and f.endswith('.json'))
+1080585	    A, B = render(d['a']), render(d['b'])
+1080586	    diff = np.any(A != B, axis=2)
+1080587	    ea, eb = edge_set(d['a']), edge_set(d['b'])
+1080588	    gone = [ea[k] for k in ea if k not in eb]; new = [eb[k] for k in eb if k not in ea]
+1080589	    explained = edges_mask(gone + new, 2.0)
+1080590	    unexplained = int((diff & ~explained).sum())
+1080591	    verdicts[site] = {'pixels_differ': int(diff.sum()), 'unexplained': unexplained, 'edges_gone': len(gone), 'edges_new': len(new)}
+1080592	    D = (B.astype(float) * 0.45).astype(np.uint8); D[diff] = [255, 40, 220]
+1080593	    panel = Image.new('RGB', (W * 3 + 8, H + 26), (20, 20, 24))
+1080594	    for i, im in enumerate([A, B, D]): panel.paste(Image.fromarray(im).resize((W, H), Image.LANCZOS), (i * (W + 4), 26))
+1080595	    dr = ImageDraw.Draw(panel)
+1080596	    dr.text((6, 6), f'{site} {SETTING}: before d027a44 | after pkg/V2-D | difference (magenta: {int(diff.sum())} px at 2x; unexplained {unexplained})', fill=(230, 230, 230), font=font(5.5))
+1080597	    panel.save(os.path.join(OUT, f'{SETTING}-{site}.png'))
+1080598	    rows.append(panel)
+1080599	    print(f'{SETTING} {site}: {int(diff.sum())} px differ at 2x; {len(gone)} edges gone, {len(new)} new; unexplained {unexplained}')
+1080600	# contact sheets: 5 sites each, half size
+1080601	for n in range(0, len(rows), 5):
+1080602	    part = rows[n:n + 5]; w, h = part[0].size
+1080603	    sheet = Image.new('RGB', (w // 2, (h // 2) * len(part) + 40), (12, 12, 14)); dr = ImageDraw.Draw(sheet)
+1080604	    dr.text((6, 6), "V2-D owner addendum 68 item 5: drawn from A2's harness records, not screenshots (no browser).", fill=(255, 200, 60), font=font(6))
+1080605	    dr.text((6, 22), 'Grid Highway, the owner\'s pose 233 m tilt 12, TF8\'s sites; magenta = pixels that differ (the joining lines).', fill=(255, 200, 60), font=font(6))
+1080606	    for i, p in enumerate(part): sheet.paste(p.resize((w // 2, h // 2), Image.LANCZOS), (0, 40 + i * (h // 2)))
+1080607	    sheet.save(os.path.join(OUT, f'sheet-{SETTING}-{n // 5 + 1}.png'))
+1080608	json.dump(verdicts, open(os.path.join(OUT, f'pixels-{SETTING}.json'), 'w'), indent=1)
+1080609	bad = [s for s, v in verdicts.items() if v['unexplained']]
+1080610	print(f'== {SETTING}: {len(verdicts)} sites; pixels differ at {sum(1 for v in verdicts.values() if v["pixels_differ"])}; every differing pixel on an edge gone or new: {len(verdicts) - len(bad)} of {len(verdicts)}' + (f'; NOT at {bad}' if bad else ''))
+1080611	// V2-D: exact classification of every dark-effects line edge at the 20 sites. pilot-darkfx.js's own addLinePath is replayed
+1080612	// on the recorded focus list and projection: OLD = d027a44 (one pen over the whole list), NEW = pkg/V2-D (the pen lifts
+1080613	// where a segment does not start at the last one's end). The replay must give the recorded paths point for point (A
+1080614	// against OLD, B against NEW), so each edge's list indices are known. Then: every edge A draws and B does not must cross a
+1080615	// step into a separate segment (a joining line); B must draw every edge of A that crosses none; B's other edges must start
+1080616	// at a lifted pen. Run: node replay_paths.mjs <dir with <setting>-<site>.json> <setting ...>
+1080617	const [DIR, ...SETS] = process.argv.slice(2);
+1080618	const GA = '/home/claude/gridatlas/atlas/releases/202608300453-atlas-v9/data';
+1080619	for (const f of ['grid_400kv.geojson', 'grid_275kv.geojson', 'grid_132kv.geojson', 'grid_66kv.geojson']) for (const ft of JSON.parse(fs.readFileSync(path.join(GA, f), 'utf8')).features || []) {
+1080620	  const g = ft && ft.geometry; if (!g) continue;
+1080621	  for (const c of g.type === 'LineString' ? [g.coordinates] : g.type === 'MultiLineString' ? g.coordinates : []) for (let i = 1; i < (c || []).length; i++) { const a = c[i - 1][1] + ',' + c[i - 1][0], b = c[i][1] + ',' + c[i][0]; EDGES.add(a + '|' + b); EDGES.add(b + '|' + a); }
+1080622	const f32 = Math.fround;
+1080623	function replay(F, cls, lift, W, H) {   // -> { subs: [[j, j, ...]], edges: [[j1, j2]] } as addLinePath(path, L, w, h, 1.5) builds them
+1080624	  const subs = [], edges = []; let cur = null;
+1080625	  const vis = (x1, y1, x2, y2) => !((x1 < -40 && x2 < -40) || (y1 < -40 && y2 < -40) || (x1 > W + 40 && x2 > W + 40) || (y1 > H + 40 && y2 > H + 40));
+1080626	  const move = j => { cur = [j]; subs.push(cur); };
+1080627	    if (L.cls !== cls) continue;
+1080628	    let pen = false, lx = 0, ly = 0, lj = -1; const m2 = 1.5 * 1.5, last = L.v0 + L.n - 1;
+1080629	      const j = L.v0 + k;
+1080630	      if (lift && L.gap[k]) pen = false;
+1080631	      if (!F.ok[j]) { pen = false; continue; }
+1080632	      const x = F.x[j], y = F.y[j];
+1080634	        const dx = x - lx, dy = y - ly;
+1080636	        if (vis(lx, ly, x, y)) { cur.push(j); edges.push([lj, j, L]); } else move(j);
+1080637	      } else move(j);
+1080638	      pen = true; lx = x; ly = y; lj = j;
+1080639	  return { subs: subs.filter(s => s.length >= 2), edges };
+1080640	function prep(F) {
+1080641	    L.gap = new Uint8Array(L.n); L.fake = new Uint8Array(L.n);
+1080642	    for (let k = 1; k < L.n; k++) {
+1080643	      const a = L.ll[2 * k - 2] + ',' + L.ll[2 * k - 1], b = L.ll[2 * k] + ',' + L.ll[2 * k + 1];
+1080644	      if (!(k & 1) && a !== b) L.gap[k] = 1;                       // a step into a separate segment
+1080645	      if (a !== b && !EDGES.has(a + '|' + b)) L.fake[k] = 1;       // a step the GridAtlas file does not have
+1080646	  F.x = F.x.map(f32); F.y = F.y.map(f32);
+1080647	const crosses = (L, j1, j2, arr) => { for (let k = j1 - L.v0 + 1; k <= j2 - L.v0; k++) if (arr[k]) return true; return false; };
+1080648	const asPts = (F, sub) => sub.flatMap(j => [r2(F.x[j]), r2(F.y[j])]);
+1080649	const total = {};
+1080650	for (const S of SETS) {
+1080651	  const t = total[S] = { sites: 0, replayExact: 0, ok: 0, joinsRemoved: 0, fake: 0, dup: 0, realKept: 0, realLost: 0, restart: 0, other: 0 };
+1080652	  for (const f of fs.readdirSync(DIR).filter(f => f.startsWith(S + '-') && f.endsWith('.json')).sort()) {
+1080653	    const d = JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')); if (!d.fa || !d.fb) { console.log(`${f}: no focus (dark effects off)`); continue; }
+1080654	    t.sites++; prep(d.fa); prep(d.fb);
+1080655	    const W = 390, H = 844; let exact = true; const v = { joins: 0, fake: 0, dup: 0, realKept: 0, realLost: 0, restart: 0, other: 0 };
+1080656	    const da = d.a.filter(c => c.layer === 'darkfx' && c.op === 'stroke'), db = d.b.filter(c => c.layer === 'darkfx' && c.op === 'stroke');
+1080657	    da.forEach((ca, i) => {
+1080658	      const cls = CLS[(ca.rgb || []).slice(0, 3).join(',')]; if (cls == null) return;
+1080659	      const RA = replay(d.fa, cls, false, W, H), RB = replay(d.fb, cls, true, W, H);
+1080660	      const sa = JSON.stringify(RA.subs.map(s => asPts(d.fa, s))), sb = JSON.stringify(RB.subs.map(s => asPts(d.fb, s)));
+1080661	      if (sa !== JSON.stringify(ca.pts || []) || sb !== JSON.stringify(db[i].pts || [])) { exact = false; return; }
+1080662	      const kb = new Set(RB.edges.map(([a, b]) => a + '-' + b));
+1080663	      const ka = new Set(RA.edges.map(([a, b]) => a + '-' + b));
+1080664	      for (const [a, b, L] of RA.edges) {
+1080665	        const join = crosses(L, a, b, L.gap);
+1080666	        if (join) { if (kb.has(a + '-' + b)) v.other++; else { v.joins++; if (crosses(L, a, b, L.fake)) v.fake++; else v.dup++; } }
+1080667	        else if (kb.has(a + '-' + b)) v.realKept++; else v.realLost++;
+1080668	      for (const [a, b, L] of RB.edges) if (!ka.has(a + '-' + b)) { if (L.gap[a - L.v0]) v.restart++; else v.other++; }   // a new edge must start at a lifted pen
+1080669	      for (const [a, b, L] of RB.edges) if (crosses(L, a, b, L.gap)) v.other++;
+1080670	    const ok = exact && v.realLost === 0 && v.other === 0;
+1080671	    t.replayExact += exact; t.ok += ok; t.joinsRemoved += v.joins; t.fake += v.fake; t.dup += v.dup; t.realKept += v.realKept; t.realLost += v.realLost; t.restart += v.restart; t.other += v.other;
+1080672	    console.log(`${f.replace('.json', '')}: replay ${exact ? 'matches the record' : 'DOES NOT MATCH'}; joining lines gone ${v.joins} (not in the data ${v.fake}, a real segment drawn elsewhere too ${v.dup}); real edges kept ${v.realKept}, lost ${v.realLost}; new edges at a lifted pen ${v.restart}; other ${v.other} -> ${ok ? 'ONLY JOINING LINES DIFFER' : 'PROBLEM'}`);
+1080673	  console.log(`== ${S}: ${t.sites} sites with the dark effects; replay matches the record at ${t.replayExact}; only joining lines differ at ${t.ok}; joining lines gone ${t.joinsRemoved} (not in the data ${t.fake}, real segment drawn elsewhere ${t.dup}); real edges kept ${t.realKept}, lost ${t.realLost}; new edges where the pen lifts ${t.restart}; other ${t.other}`);
+1080674	fs.writeFileSync(path.join(DIR, 'replay-summary.json'), JSON.stringify(total, null, 1));
+1080675	// V2-D: the owner's screenshot pose (owner-dark-view-0051.png): the page's own start in the Grid Highway, as IG4's look test
+1080676	// takes it (storage pilot.view = highway, settled until two records match), for tree A and tree B; same file format as
+1080677	// dark_joins_20.mjs so render_records.py and pixel_check_darkfx.py read it. Run: node start_pose.mjs <themeA> <themeB> <out-dir>
+1080678	const [THEME_A, THEME_B, OUT] = process.argv.slice(2);
+1080679	const { openPage, gaData, GA_REL } = await import(pathToFileURL(path.join(THEME_B, 'headless', 'pilot-headless.mjs')).href);
+1080680	function rec(theme) {
+1080681	  const page = openPage({ theme, reducedMotion: true, mirror: GA_ROOT, storage: { 'pilot.view': 'highway' } });
+1080682	  let last = null, shot = null;
+1080683	  for (let i = 0; i < 8; i++) { page.run(2500); shot = page.frames(2).shot(); const s = JSON.stringify(shot.calls.map(c => [c.layer, c.op, c.n])); if (s === last) break; last = s; }
+1080684	  const focus = page.eval(() => { const s = PILOT.darkfx._test.state, f = s.focus, pr = s.proj; return f ? { lines: f.lines.map(L => ({ id: L.id, cls: L.cls, n: L.n, v0: L.v0, ll: Array.from(L.ll) })), x: Array.from(pr.x), y: Array.from(pr.y), ok: Array.from(pr.ok) } : null; });
+1080685	  return { calls: shot.calls.filter(c => c.canvas === 'pv'), focus, cam: shot.cam, q: page.eval(() => PILOT.darkfx._test.state.quality) };
+1080686	const A = rec(THEME_A), B = rec(THEME_B);
+1080687	fs.writeFileSync(path.join(OUT, 'start-london.json'), JSON.stringify({ site: 'london', setting: 'start', a: A.calls, b: B.calls, fa: A.focus, fb: B.focus }));
+1080688	const nonfx = c => c.filter(x => x.layer !== 'darkfx').map(x => JSON.stringify({ ...x, i: 0 }));
+1080689	console.log('cam', JSON.stringify(A.cam && { lat: A.cam.lat, lon: A.cam.lon, agl: A.cam.agl, hdg: A.cam.hdg }), 'darkfx quality', A.q, B.q, '; outside darkfx identical:', JSON.stringify(nonfx(A.calls)) === JSON.stringify(nonfx(B.calls)));
+1080690	"""Per-feature pixel extent and area of the flood-zone GeoJSON on the box grid. Usage: python3 -I fz.py SITE_DIR"""
+1080692	sd = sys.argv[1]
+1080693	m = json.load(open(sd + '/manifest.json'))
+1080694	g = json.load(open(sd + '/flood/flood-zones.geojson'))
+1080695	poly = m['box']['polygon_wgs84']
+1080696	src = np.array([[x, y, 1.0] for x, y in poly[:4]]); dst = np.array([[0, 500], [500, 500], [500, 0], [0, 0]], float)
+1080697	coef, *_ = np.linalg.lstsq(src, dst, rcond=None)
+1080698	def area(ring):
+1080699	    p = np.array([np.array([x, y, 1.0]) @ coef for x, y in ring])
+1080700	    return 0.5 * abs(np.dot(p[:, 0], np.roll(p[:, 1], 1)) - np.dot(p[:, 1], np.roll(p[:, 0], 1))), p
+1080702	for i, f in enumerate(g['features']):
+1080703	    geom = f['geometry']; pr = f.get('properties') or {}
+1080704	    parts = geom.get('geometries') if geom['type'] == 'GeometryCollection' else [geom]
+1080705	    polys = [p['coordinates'] for p in parts if p['type'] == 'Polygon'] + [q for p in parts if p['type'] == 'MultiPolygon' for q in p['coordinates']]
+1080706	    a_out = a_hole = 0; xs = []; ys = []; nr = 0
+1080707	    for pg in polys:
+1080708	        for k, ring in enumerate(pg):
+1080709	            a, p = area(ring); nr += 1
+1080710	            xs += list(p[:, 0]); ys += list(p[:, 1])
+1080711	            if k == 0: a_out += a
+1080712	            else: a_hole += a
+1080713	    net_ha = (a_out - a_hole) * 100 / 10000   # 1 px = 100 m2
+1080714	    tot[pr.get('flood_zone')] = tot.get(pr.get('flood_zone'), 0) + net_ha
+1080715	    if i < 12 or net_ha > 20:
+1080716	        print(i, geom['type'], pr.get('flood_zone'), pr.get('flood_source'), pr.get('origin'), 'rings', nr, 'bbox px', [round(min(xs)), round(min(ys)), round(max(xs)), round(max(ys))], 'net ha', round(net_ha, 1))
+1080717	print('total ha by zone (net, inside box)', {k: round(v, 1) for k, v in tot.items()}, 'box = 2500 ha')
+1080718	print('collections', set((f.get('properties') or {}).get('collection') for f in g['features']))
+1080719	"""Measure and compose the site-imagery pictures for a by-eye check (V2-S1). Reads only; writes to OUT.
+1080720	Usage: python3 -I look.py GEN_DIR OUT_DIR
+1080722	GEN, OUT = sys.argv[1], sys.argv[2]
+1080723	FONT = ImageFont.load_default()
+1080725	    return np.asarray(Image.open(p).convert('RGBA')).astype(np.int32)
+1080726	def affine_from_corners(poly, size):
+1080727	    # corners SW, SE, NE, NW (siteimg/geo.py site_box) -> pixel (0,size),(size,size),(size,0),(0,0)
+1080728	    src = np.array([[x, y, 1.0] for x, y in poly[:4]])
+1080729	    dst = np.array([[0, size], [size, size], [size, 0], [0, 0]], dtype=float)
+1080730	    coef, *_ = np.linalg.lstsq(src, dst, rcond=None)
+1080731	    resid = np.abs(src @ coef - dst).max()
+1080732	    return coef, resid
+1080733	def to_px(coef, lon, lat):
+1080734	    v = np.array([lon, lat, 1.0]) @ coef
+1080735	    return float(v[0]), float(v[1])
+1080736	def grid(draw, size, step=100, colour=(255, 255, 255, 90)):
+1080737	    for k in range(step, size, step):
+1080738	        draw.line([(k, 0), (k, size)], fill=colour, width=1)
+1080739	        draw.line([(0, k), (size, k)], fill=colour, width=1)
+1080740	def label(img, text):
+1080741	    d = ImageDraw.Draw(img)
+1080742	    d.rectangle([0, 0, img.width, 14], fill=(0, 0, 0, 200))
+1080743	    d.text((3, 2), text, fill=(255, 255, 255, 255), font=FONT)
+1080745	def over(base, top):
+1080746	    b = Image.fromarray(base.astype(np.uint8), 'RGBA')
+1080747	    t = Image.fromarray(top.astype(np.uint8), 'RGBA')
+1080748	    return Image.alpha_composite(b, t)
+1080749	def merc(lon, lat, z):
+1080750	    x = (lon + 180) / 360 * n
+1080751	    y = (1 - math.asinh(math.tan(math.radians(lat))) / math.pi) / 2 * n
+1080752	report = {}
+1080753	for sid in sorted(d for d in os.listdir(GEN) if os.path.isfile(os.path.join(GEN, d, 'manifest.json'))):
+1080754	    sd = os.path.join(GEN, sid)
+1080755	    m = json.load(open(os.path.join(sd, 'manifest.json')))
+1080756	    box = m['box']
+1080757	    size = round((box['bounds_bng'][2] - box['bounds_bng'][0]) / 10)
+1080758	    coef, resid = affine_from_corners(box['polygon_wgs84'], size)
+1080759	    r = report.setdefault(sid, {'affine_resid_px': round(float(resid), 4), 'pngs': {}})
+1080760	    views = {v['id']: v for v in m['views']}
+1080761	    # 1. statistics of every box picture
+1080762	    for rel in sorted(m['files']):
+1080763	        if not rel.endswith('.png') or rel.startswith('tiles/'):
+1080764	        a = load(os.path.join(sd, rel))
+1080765	        alpha = a[..., 3]
+1080766	        valid = alpha > 0
+1080767	        rgb = a[..., :3][valid]
+1080768	        st = {'shape': list(a.shape[:2]), 'alpha0_share': round(float((~valid).mean()), 4)}
+1080769	        if rel.startswith('s2/s2-') or rel.startswith('s1/radar'):
+1080770	            st['mean_rgb'] = [round(float(x), 1) for x in rgb.mean(axis=0)] if rgb.size else None
+1080771	            st['p2_p98'] = [int(np.percentile(rgb, 2)), int(np.percentile(rgb, 98))] if rgb.size else None
+1080772	            st['sat255_share'] = round(float((rgb >= 255).any(axis=1).mean()), 4) if rgb.size else None
+1080773	            st['black_share'] = round(float((rgb <= 5).all(axis=1).mean()), 4) if rgb.size else None
+1080774	            # bright and neutral (a cloud or haze test by eye's proxy): all channels > 170 and spread < 30
+1080775	            br = (rgb.min(axis=1) > 170) & (rgb.max(axis=1) - rgb.min(axis=1) < 30)
+1080776	            st['bright_neutral_share'] = round(float(br.mean()), 4) if rgb.size else None
+1080777	        if rel.startswith('s2/change-'):
+1080778	            orange = valid & (a[..., 0] == 230) & (a[..., 1] == 97) & (a[..., 2] == 1)
+1080779	            green = valid & (a[..., 0] == 26) & (a[..., 1] == 152) & (a[..., 2] == 80)
+1080780	            stats = m['sentinel2'].get('change') or {}
+1080781	            n = stats.get('valid_cells') or 0
+1080782	            st.update({'orange_px': int(orange.sum()), 'orange_strong_px': int((orange & (alpha >= 146)).sum()),
+1080783	                       'green_px': int(green.sum()), 'green_strong_px': int((green & (alpha >= 146)).sum()),
+1080784	                       'other_px': int((valid & ~orange & ~green).sum()), 'valid_cells_recorded': n,
+1080785	                       'fell_strongly_measured': round(int((orange & (alpha >= 146)).sum()) / n, 4) if n else None,
+1080786	                       'fell_strongly_recorded': stats.get('share_fell_strongly'),
+1080787	                       'rose_strongly_measured': round(int((green & (alpha >= 146)).sum()) / n, 4) if n else None,
+1080788	                       'rose_strongly_recorded': stats.get('share_rose_strongly')})
+1080789	        if rel.startswith('s1/water'):
+1080790	            blue = valid & (a[..., 0] == 40) & (a[..., 1] == 140) & (a[..., 2] == 255)
+1080791	            w = (m.get('sentinel1') or {}).get('water') or {}
+1080792	            st.update({'blue_px': int(blue.sum()), 'valid_cells_recorded': w.get('valid_cells'),
+1080793	                       'dark_measured': round(int(blue.sum()) / w['valid_cells'], 4) if w.get('valid_cells') else None,
+1080794	                       'dark_recorded': w.get('share_radar_dark')})
+1080795	        r['pngs'][rel] = st
+1080796	    # 2. compositions
+1080797	    s2s = sorted(rel for rel in m['files'] if rel.startswith('s2/s2-'))
+1080798	    anchors = [(a['easting'], a['northing'], a['role']) for a in box.get('anchors', [])]
+1080799	    def mark(img):
+1080800	        d = ImageDraw.Draw(img)
+1080801	        grid(d, size)
+1080802	        for e, n, role in anchors:
+1080803	            x, y = (e - box['bounds_bng'][0]) / 10, (box['bounds_bng'][3] - n) / 10
+1080804	            d.ellipse([x - 4, y - 4, x + 4, y + 4], outline=(255, 0, 255, 255), width=2)
+1080805	        return img
+1080807	    for rel in s2s:
+1080808	        im = mark(Image.open(os.path.join(sd, rel)).convert('RGBA'))
+1080809	        date = rel[6:14]
+1080810	        tiles.append(label(im, '%s %s  1 km grid; magenta = anchors' % (sid, date)))
+1080811	    W = len(tiles) * (size + 4)
+1080812	    sheet = Image.new('RGBA', (W, size), (40, 40, 40, 255))
+1080813	    for i, t in enumerate(tiles):
+1080814	        sheet.paste(t, (i * (size + 4), 0))
+1080815	    sheet.save(os.path.join(OUT, '%s-truecolour.png' % sid))
+1080816	    ch = [rel for rel in m['files'] if rel.startswith('s2/change-')]
+1080817	    if ch:
+1080818	        rel = ch[0]
+1080819	        new = 's2/s2-%s.png' % rel.split('-')[2][:8]
+1080820	        old = 's2/s2-%s.png' % rel.split('-')[1]
+1080821	        cimg = load(os.path.join(sd, rel))
+1080822	        base = load(os.path.join(sd, new))
+1080823	        a = label(mark(over(base, cimg)), '%s change %s over newest' % (sid, rel[10:27]))
+1080824	        b = label(mark(Image.fromarray(np.where(cimg[..., 3:4] > 0, cimg, np.array([255, 255, 255, 255])).astype(np.uint8), 'RGBA')),
+1080825	                  'change alone on white (orange fell, green rose)')
+1080826	        c = label(mark(Image.open(os.path.join(sd, old)).convert('RGBA')), 'earlier %s' % old[6:14])
+1080827	        sh = Image.new('RGBA', (3 * size + 8, size), (40, 40, 40, 255))
+1080828	        for i, t in enumerate((c, a, b)):
+1080829	            sh.paste(t, (i * (size + 4), 0))
+1080830	        sh.save(os.path.join(OUT, '%s-change.png' % sid))
+1080831	    rad = [rel for rel in m['files'] if rel.startswith('s1/radar-')]
+1080832	    wat = [rel for rel in m['files'] if rel.startswith('s1/water-')]
+1080833	    if rad and wat:
+1080834	        rimg = load(os.path.join(sd, rad[0]))
+1080835	        wimg = load(os.path.join(sd, wat[0]))
+1080836	        a = label(mark(Image.fromarray(rimg.astype(np.uint8), 'RGBA')), '%s radar VV %s' % (sid, rad[0][9:17]))
+1080837	        b = label(mark(over(rimg, wimg)), 'water estimate (blue) over radar')
+1080838	        nb = load(os.path.join(sd, s2s[-1] if False else 's2/s2-%s.png' % sorted(x[6:14] for x in s2s)[-1]))
+1080839	        c = label(mark(over(nb, wimg)), 'water estimate over newest true colour')
+1080840	        for i, t in enumerate((a, b, c)):
+1080841	        sh.save(os.path.join(OUT, '%s-radar.png' % sid))
+1080842	    fz = os.path.join(sd, 'flood', 'flood-zones.geojson')
+1080843	    if os.path.exists(fz):
+1080844	        g = json.load(open(fz))
+1080845	        newest = 's2/s2-%s.png' % sorted(x[6:14] for x in s2s)[-1]
+1080846	        base = Image.open(os.path.join(sd, newest)).convert('RGBA')
+1080847	        layer = Image.new('RGBA', base.size, (0, 0, 0, 0))
+1080848	        d = ImageDraw.Draw(layer)
+1080849	        zones, out_of_box = {}, 0
+1080850	        allx, ally = [], []
+1080851	        for f in g['features']:
+1080852	            props = f.get('properties') or {}
+1080853	            z = str(props.get('flood_zone') or props.get('flood_zone_type') or props.get('type') or props.get('layer') or '?')
+1080854	            zones[z] = zones.get(z, 0) + 1
+1080855	            geom = f.get('geometry') or {}
+1080856	            parts = geom.get('geometries') if geom.get('type') == 'GeometryCollection' else [geom]
+1080857	            polys = [p['coordinates'] for p in parts if p.get('type') == 'Polygon'] + [q for p in parts if p.get('type') == 'MultiPolygon' for q in p['coordinates']]
+1080858	            colour = (0, 120, 255, 90) if '3' in z else (0, 220, 255, 70)
+1080859	            for poly in polys:
+1080860	                for k, ring in enumerate(poly):
+1080861	                    pts = [to_px(coef, x, y) for x, y in ring]
+1080862	                    allx += [p[0] for p in pts]; ally += [p[1] for p in pts]
+1080863	                    if k == 0:
+1080864	                        d.polygon(pts, fill=colour, outline=(255, 255, 255, 200))
+1080866	                        d.polygon(pts, fill=(0, 0, 0, 0), outline=(255, 255, 0, 200))
+1080867	        r['flood'] = {'features': len(g['features']), 'zones': zones,
+1080868	                      'px_extent': [round(min(allx), 1), round(min(ally), 1), round(max(allx), 1), round(max(ally), 1)] if allx else None,
+1080869	                      'property_keys': sorted({k for f in g['features'] for k in (f.get('properties') or {})})[:20]}
+1080870	        img = label(mark(Image.alpha_composite(base, layer)), '%s EA flood zones over %s' % (sid, newest[6:14]))
+1080871	        img.save(os.path.join(OUT, '%s-flood.png' % sid))
+1080872	    # 3. tile mosaic of the newest scene at z13 and z14 with the box outline
+1080873	    for zz in ('13', '14'):
+1080874	        tdirs = sorted({rel.split('/')[1] for rel in m['files'] if rel.startswith('tiles/')})
+1080875	        for td in tdirs:
+1080876	            ts = [rel for rel in m['files'] if rel.startswith('tiles/%s/%s/' % (td, zz))]
+1080877	            if not ts:
+1080878	            xy = [tuple(int(k) for k in rel[:-4].split('/')[-2:]) for rel in ts]
+1080879	            x0, x1 = min(p[0] for p in xy), max(p[0] for p in xy)
+1080880	            y0, y1 = min(p[1] for p in xy), max(p[1] for p in xy)
+1080881	            mos = Image.new('RGBA', ((x1 - x0 + 1) * 256, (y1 - y0 + 1) * 256), (60, 0, 60, 255))
+1080882	            for rel, (x, y) in zip(ts, xy):
+1080883	                mos.alpha_composite(Image.open(os.path.join(sd, rel)).convert('RGBA'), ((x - x0) * 256, (y - y0) * 256))
+1080884	            d = ImageDraw.Draw(mos)
+1080885	            pts = [((merc(lon, lat, int(zz))[0] - x0) * 256, (merc(lon, lat, int(zz))[1] - y0) * 256) for lon, lat in box['polygon_wgs84']]
+1080886	            d.line(pts, fill=(255, 0, 255, 255), width=2)
+1080887	            for x in range(x1 - x0 + 2):
+1080888	                d.line([(x * 256, 0), (x * 256, mos.height)], fill=(255, 255, 0, 120))
+1080889	            for y in range(y1 - y0 + 2):
+1080890	                d.line([(0, y * 256), (mos.width, y * 256)], fill=(255, 255, 0, 120))
+1080891	            if mos.width > 1100:
+1080892	                mos = mos.resize((mos.width // 2, mos.height // 2))
+1080893	            label(mos, '%s %s z%s tiles (%d), magenta = box, yellow = tile edges, purple = no tile' % (sid, td, zz, len(ts))).save(
+1080894	                os.path.join(OUT, '%s-tiles-%s-z%s.png' % (sid, td, zz)))
+1080895	            r.setdefault('tiles', {})['%s z%s' % (td, zz)] = len(ts)
+1080896	    r['tile_counts'] = {}
+1080897	    for rel in m['files']:
+1080898	        if rel.startswith('tiles/'):
+1080899	            k = '/'.join(rel.split('/')[1:3])
+1080900	            r['tile_counts'][k] = r['tile_counts'].get(k, 0) + 1
+1080901	print(json.dumps(report, indent=1))
+1080902	"""Split strong-fall pixels by connected component and region; split radar-dark pixels by region. Usage: python3 -I split.py SITE_DIR CHANGE WATER"""
+1080905	sd, cp, wp = sys.argv[1:4]
+1080906	L = lambda p: np.asarray(Image.open(sd + '/' + p).convert('RGBA')).astype(int)
+1080907	c, w = L(cp), L(wp)
+1080908	n = m['sentinel2']['change']['valid_cells']
+1080909	fall = (c[..., 0] == 230) & (c[..., 1] == 97) & (c[..., 2] == 1) & (c[..., 3] >= 146)
+1080910	lab = np.zeros(fall.shape, int); sizes = {}; k = 0
+1080911	H, W = fall.shape
+1080912	for y0 in range(H):
+1080913	    for x0 in range(W):
+1080914	        if fall[y0, x0] and not lab[y0, x0]:
+1080915	            k += 1; q = deque([(y0, x0)]); lab[y0, x0] = k; s = 0
+1080916	            while q:
+1080917	                y, x = q.popleft(); s += 1
+1080918	                for dy in (-1, 0, 1):
+1080919	                    for dx in (-1, 0, 1):
+1080920	                        yy, xx = y + dy, x + dx
+1080921	                        if 0 <= yy < H and 0 <= xx < W and fall[yy, xx] and not lab[yy, xx]:
+1080922	                            lab[yy, xx] = k; q.append((yy, xx))
+1080923	            sizes[k] = s
+1080924	big = sorted(sizes.items(), key=lambda t: -t[1])[:3]
+1080925	out = {'strong_fall_px': int(fall.sum()), 'valid_cells': n, 'largest_components_share_of_valid': [round(s / n, 4) for _, s in big]}
+1080926	for kk, s in big[:1]:
+1080927	    ys, xs = np.nonzero(lab == kk)
+1080928	    out['largest_bbox_px'] = [int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())]
+1080929	regions = json.loads(sys.argv[4]) if len(sys.argv) > 4 else {}
+1080930	yy, xx = np.mgrid[0:H, 0:W]
+1080931	blue = (w[..., 3] > 0)
+1080932	for name, (x0, y0, x1, y1) in regions.items():
+1080933	    r = (xx >= x0) & (xx < x1) & (yy >= y0) & (yy < y1)
+1080934	    out[name] = {'strong_fall_share_of_box_valid': round(int((fall & r).sum()) / n, 4), 'strong_fall_share_of_region': round(int((fall & r).sum()) / int(r.sum()), 4),
+1080935	                 'radar_dark_px': int((blue & r).sum()), 'radar_dark_share_of_region': round(int((blue & r).sum()) / int(r.sum()), 4)}
+1080936	out['radar_dark_total_px'] = int(blue.sum())
+1080937	print(json.dumps(out, indent=1))
+1080938	"""Crop and enlarge regions of box pictures; count strong-fall pixels inside a pixel rectangle. Usage: python3 -I zoom.py ..."""
+1080939	cmd = sys.argv[1]
+1080940	if cmd == 'crop':          # crop SRC x0 y0 x1 y1 scale OUT
+1080941	    src, x0, y0, x1, y1, sc, out = sys.argv[2], *map(int, sys.argv[3:8]), sys.argv[8]
+1080942	    im = Image.open(src).convert('RGBA').crop((x0, y0, x1, y1))
+1080943	    im.resize((im.width * sc, im.height * sc), Image.NEAREST).save(out)
+1080944	elif cmd == 'inside':      # inside CHANGE_PNG MANIFEST x0 y0 x1 y1
+1080945	    a = np.asarray(Image.open(sys.argv[2]).convert('RGBA')).astype(int)
+1080946	    m = json.load(open(sys.argv[3]))
+1080947	    x0, y0, x1, y1 = map(float, sys.argv[4:8])
+1080948	    n = m['sentinel2']['change']['valid_cells']
+1080949	    orange = (a[..., 0] == 230) & (a[..., 1] == 97) & (a[..., 2] == 1) & (a[..., 3] >= 146)
+1080950	    green = (a[..., 0] == 26) & (a[..., 1] == 152) & (a[..., 2] == 80) & (a[..., 3] >= 146)
+1080951	    yy, xx = np.mgrid[0:a.shape[0], 0:a.shape[1]]
+1080952	    ins = (xx >= x0) & (xx < x1) & (yy >= y0) & (yy < y1)
+1080953	    print(json.dumps({'strong_fall_total_px': int(orange.sum()), 'inside_px': int((orange & ins).sum()), 'outside_px': int((orange & ~ins).sum()),
+1080954	                      'inside_share_of_box_valid': round(int((orange & ins).sum()) / n, 4), 'outside_share_of_box_valid': round(int((orange & ~ins).sum()) / n, 4),
+1080955	                      'rect_px': int(ins.sum()), 'strong_rise_inside_px': int((green & ins).sum()),
+1080956	                      'strong_fall_share_of_rect': round(int((orange & ins).sum()) / int(ins.sum()), 4)}))
+1080957	"""V2-S3 by-eye sheets: radar water estimate and EA flood zones over the same box's Sentinel-2 true colour (500 x 500, BNG
+1080958	10 m grid), with a 1 km grid. Zones go from WGS84 to BNG with pyproj's best available operation (as the build does)."""
+1080961	D, OUT = sys.argv[1], sys.argv[2]
+1080962	g = TransformerGroup('EPSG:4326', 'EPSG:27700', always_xy=True)
+1080963	to_bng = next(t for t in g.transformers if all(math.isfinite(v) for v in t.transform(-0.1, 51.5)))
+1080964	def polys_of(geom):
+1080965	    t = geom.get('type')
+1080966	    if t == 'Polygon': return [geom['coordinates']]
+1080967	    if t == 'MultiPolygon': return list(geom['coordinates'])
+1080968	    if t == 'GeometryCollection': return [p for gg in geom.get('geometries', []) for p in polys_of(gg)]
+1080970	for site, s2name in (('repd-6502', 's2-20261123.png'), ('repd-6557', 's2-20261203.png')):
+1080971	    m = json.load(open(os.path.join(D, site, 'manifest.json')))
+1080972	    b = m['box']['bounds_bng']
+1080973	    s2 = Image.open(os.path.join(D, site, 's2', s2name)).convert('RGBA')
+1080974	    wat = Image.open(os.path.join(D, site, 's1', 'water-estimate-20261206.png')).convert('RGBA')
+1080975	    wa = np.array(wat); wet = wa[:, :, 3] > 0
+1080976	    # brighten the dark December true colour for the eye only
+1080977	    base = np.array(s2).astype(float); base[:, :, :3] = np.clip(base[:, :, :3] * 1.8, 0, 255); base = Image.fromarray(base.astype('uint8'))
+1080978	    def grid(img):
+1080979	        for k in range(0, 501, 100):
+1080980	            d.line([(k, 0), (k, 500)], fill=(255, 255, 255, 90)); d.line([(0, k), (500, k)], fill=(255, 255, 255, 90))
+1080981	    # 1. water over true colour
+1080982	    w = base.copy(); ov = Image.new('RGBA', (500, 500), (0, 0, 0, 0)); ov.paste(Image.new('RGBA', (500, 500), (40, 140, 255, 200)), mask=Image.fromarray((wet * 255).astype('uint8')))
+1080983	    w = Image.alpha_composite(w, ov); grid(w)
+1080984	    # 2. zones over true colour: fill only (the EA's grid chunks), zone 2 then zone 3
+1080985	    fc = json.load(open(os.path.join(D, site, 'flood', 'flood-zones.geojson')))
+1080986	    za = np.zeros((500, 500), 'uint8')
+1080987	    for z, val in (('FZ2', 120), ('FZ3', 250)):   # each polygon on its own mask (exterior minus its holes), laid over what is there: a hole never erases another feature
+1080988	        for f in fc['features']:
+1080989	            if (f.get('properties') or {}).get('flood_zone') != z: continue
+1080990	            ps = polys_of(f['geometry']); counts[z] = counts.get(z, 0) + 1
+1080991	            for poly in ps:
+1080992	                mk = Image.new('L', (500, 500), 0); dm = ImageDraw.Draw(mk)
+1080993	                for i, ring in enumerate(poly):
+1080994	                    pts = []
+1080995	                    for lon, lat in ring:
+1080996	                        e, n = to_bng.transform(lon, lat); pts.append(((e - b[0]) / 10.0, (b[3] - n) / 10.0))
+1080997	                    if len(pts) >= 3: dm.polygon(pts, fill=(255 if i == 0 else 0))
+1080998	                za = np.where(np.array(mk) > 0, val, za).astype('uint8')
+1080999	    zov = np.zeros((500, 500, 4), 'uint8'); zov[za == 250] = (47, 111, 214, 140); zov[za == 120] = (156, 200, 240, 120)
+1081000	    zimg = Image.alpha_composite(base.copy(), Image.fromarray(zov)); grid(zimg)
+1081001	    sheet = Image.new('RGBA', (1510, 500), (0, 0, 0, 255)); sheet.paste(grid(base.copy()), (0, 0)); sheet.paste(w, (505, 0)); sheet.paste(zimg, (1010, 0))
+1081002	    sheet.convert('RGB').save(os.path.join(OUT, site + '-sheet.png'))
+1081003	    report[site] = {'wet_cells': int(wet.sum()), 'wet_share': round(float(wet.mean()), 4), 'manifest_share': m['sentinel1']['water']['share_radar_dark'],
+1081004	                    'fz3_ha': round(float((za == 250).sum()) * 0.01, 1), 'fz2_ha': round(float((za == 120).sum()) * 0.01, 1), 'features_by_zone': counts,
+1081005	                    'geometry_types': sorted({f['geometry']['type'] for f in fc['features']})}
+1081006	"""V2-S3: how much of Cleve Hill's radar water estimate falls on the solar panel blocks. Panel blocks are taken from the
+1081007	same box's Sentinel-2 true colour (23 Nov 2026): dark, grey-blue pixels (blue >= green, brightness low) inside the farm's
+1081008	extent on the picture; ponds (wet in both radar and optical, near-black) are reported apart."""
+1081009	import json, sys, os
+1081010	s2 = np.array(Image.open(os.path.join(D, 'repd-6502', 's2', 's2-20261123.png')).convert('RGBA')).astype(int)
+1081011	wet = np.array(Image.open(os.path.join(D, 'repd-6502', 's1', 'water-estimate-20261206.png')).convert('RGBA'))[:, :, 3] > 0
+1081012	r, g, b = s2[:, :, 0], s2[:, :, 1], s2[:, :, 2]
+1081013	br = (r + g + b) / 3.0
+1081014	farm = np.zeros_like(wet); farm[185:335, 125:475] = True            # the farm's extent on the 500 px box picture (by eye, from the sheet)
+1081015	panel = farm & (b >= g - 2) & (br < np.percentile(br[farm], 60)) & (np.abs(r - g) < 25)
+1081016	out = {'farm_extent_cells': int(farm.sum()), 'panel_like_cells': int(panel.sum()), 'panel_like_ha': round(panel.sum() * 0.01, 1),
+1081017	       'wet_in_farm_extent': int((wet & farm).sum()), 'wet_on_panel_like': int((wet & panel).sum()), 'wet_on_panel_like_ha': round((wet & panel).sum() * 0.01, 1),
+1081018	       'wet_total': int(wet.sum()), 'wet_north_of_row_185': int(wet[:185].sum()), 'share_of_wet_north_of_row_185': round(float(wet[:185].sum()) / wet.sum(), 3)}
+1081019	viz = np.zeros((500, 500, 3), 'uint8'); viz[panel] = (90, 90, 140); viz[wet] = (40, 140, 255); viz[wet & panel] = (255, 210, 0)
+1081020	Image.fromarray(viz).save(os.path.join(OUT, 'repd-6502-panels-vs-water.png'))
+1081044	TRAILER = ('\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n'
+1081231	    s = sub.add_parser('append'); s.add_argument('dest'); s.add_argument('text', nargs='*'); s.add_argument('--file'); s.add_argument('-m', '--message')
+1081261	        elif a.cmd == 'append':
+1081262	            # append-only files (HANDOVER-STATUS, RELAY-TO-OLD-CHAT, LIVE-LOG, PUSH-LOG): read and extend under the lock,
+1081263	            # after the pull, so two writers never overwrite each other (put --replace of a stale copy can).
+1081264	                die('refusing dest %s: dest is relative to the swarm folder (vaccine dest-relative-to-swarm)' % a.dest)
+1081265	            if a.file:
+1081266	                with open(a.file, 'rb') as f:
+1081267	                    add = f.read()
+1081268	                add = ' '.join(a.text).encode('utf-8')
+1081269	            if not add.strip():
+1081270	                die('nothing to append')
+1081271	            pa = swpath(os.path.normpath(a.dest))
+1081272	            old = open(pa, 'rb').read() if os.path.exists(pa) else b''
+1081273	            if old and not old.endswith(b'\n'):
+1081274	                old += b'\n'
+1081275	            if not add.endswith(b'\n'):
+1081276	                add += b'\n'
+1081277	            paths.append(write(a.dest, screen_bytes(old + add, a.dest)))
+1081278	            msg = a.message or ('Swarm: append to ' + a.dest)
+1081344	"""Drone View CI: every check that needs no browser, in one command (lane L01). Run through ci.sh, not directly.
+1081345	    tools/explore/theme/ci.sh [TREE]        TREE: a cosmic tree (default: the tree ci.sh lives in)
+1081346	What runs (each a job; jobs run in parallel, CI_JOBS at a time, default the number of cores):
+1081347	  syntax         node --check on every .js/.mjs and a compile of every .py under tools/explore/{theme,live}
+1081348	  gate           B10's release gate as it stands in TREE (tools/explore/live/pilot_gate.sh): node --check, the shared
+1081349	                 navigate core, the shared pins, and the static suites (test_pilot_static.py, test_theme.py, ...)
+1081350	  rules          A8's owner rules that run in node (H22 onward), from TREE when it has them, else from branch pkg/A8
+1081351	                 (CI_A8_REF) run against TREE. Skipped when the gate already lists test_highway_rules.py.
+1081352	  headless:<f>   A2's headless harness, one job per test file, from TREE when it has headless/, else /tmp/vk/build/A2/headless
+1081353	  journey:<f>    every headless/journeys/*.mjs in TREE (the navigation lanes' journeys as they land), plus CI_JOURNEYS dirs
+1081354	  four-views     A7's four-view lines check, TREE as its "after" tree (/tmp/vk/build/A7 when present)
+1081355	A lane copy that is not on this machine (a GitHub runner) is reported as "not run", never as a pass.
+1081356	Result: one line per failure (test, file:line, owning lane from the `owns` fields of the swarm's runs/index.json, else
+1081357	"unowned"); expected failures (a check whose package has not landed, A8's distinction) are listed apart and do not
+1081358	fail the run unless QA_STRICT=1. Exit 0 only when nothing is broken. 1 = red. 2 = could not run.
+1081359	No browser: a watcher scans every process carrying this run's token for a browser (chrome, chromium, headless_shell,
+1081360	firefox, webkit, msedge) and kills it and turns the run red; browser names on PATH are shims that record the attempt;
+1081361	Playwright's import is stubbed and its browser path points nowhere. `ci.sh --self-test` proves the watcher trips.
+1081362	import concurrent.futures as cf, json, os, re, secrets, shutil, signal, subprocess, sys, tempfile, threading, time
+1081364	SW = Path(os.environ.get('CI_SWARM', '/home/claude/neural-link-between-agents/SESSIONS/2026-12-05-EXPLORE-CODE-20/SWARM-20261206'))
+1081365	RUNS_INDEX = Path(os.environ.get('CI_RUNS_INDEX', str(SW / 'runs/index.json')))
+1081366	A2_DIR = Path(os.environ.get('CI_A2_DIR', '/tmp/vk/build/A2/headless'))
+1081367	A7_TEST = Path(os.environ.get('CI_A7_TEST', '/tmp/vk/build/A7/headless/test_lines_four_views.mjs'))
+1081368	A7_THEMES = Path(os.environ.get('CI_A7_THEMES', '/tmp/vk/build/A7/themes'))
+1081369	A8_REF = os.environ.get('CI_A8_REF', 'pkg/A8')
+1081371	BROWSER_RE = re.compile(r'^(chrome|chromium|chromium-browser|google-chrome\S*|chrome-headless-shell|headless_shell|'
+1081372	                        r'firefox|firefox-bin|webkit\S*|MiniBrowser|msedge|microsoft-edge\S*)$', re.I)
+1081373	SHIMS = ['chrome', 'chromium', 'chromium-browser', 'google-chrome', 'google-chrome-stable', 'chrome-headless-shell',
+1081374	         'headless_shell', 'firefox', 'msedge', 'microsoft-edge']
+1081375	# Hot files only WP01 edits (/tmp/vk/build/RULES.md); used when no run's `owns` names the file.
+1081376	HOT = {'pilot.html', 'inject.py', 'pilot.js', 'test_pilot_static.py', 'LICENSE-MANIFEST.md', 'NAVIGATE-CONTRACT.md'}
+1081377	# ---------------------------------------------------------------- owners
+1081378	_owns = None
+1081379	def owner(path):
+1081380	    """The lane(s) whose `owns` field names this file (basename, path suffix, or a folder ending in /)."""
+1081381	    global _owns
+1081382	    if _owns is None:
+1081383	        _owns = []
+1081384	            for r in json.loads(RUNS_INDEX.read_text()).get('runs', []):
+1081385	                for e in re.split(r'[,\s]+', str(r.get('owns') or '')):
+1081386	                    if e: _owns.append((r['id'], e.strip()))
+1081387	    p = str(path).split(':', 1)[-1] if re.match(r'^[\w./-]+:', str(path)) and not str(path).startswith('/') else str(path)
+1081388	    base, ids = os.path.basename(p), []
+1081389	    for rid, e in _owns:
+1081390	        if e.endswith('/'):
+1081391	            hit = ('/' + e) in ('/' + os.path.dirname(p) + '/')
+1081392	        elif '/' in e:
+1081393	            hit = p.endswith(e) or p.endswith(e.split('/', 1)[-1]) and os.path.basename(e) == base
+1081394	            hit = base == e
+1081395	        if hit and rid not in ids: ids.append(rid)
+1081396	    if ids: return ','.join(ids)
+1081397	    if base in HOT: return 'WP01 (hot file)'
+1081398	    return 'unowned'
+1081399	# ---------------------------------------------------------------- results
+1081400	class Job:
+1081401	    def __init__(self, name, cmd, cwd, env=None, parse=None, source=None, timeout=300, note=None):
+1081402	        self.name, self.cmd, self.cwd, self.env, self.parse, self.source = name, cmd, cwd, env or {}, parse, source
+1081403	        self.timeout, self.note = timeout, note
+1081404	        self.rc, self.out, self.secs, self.broken, self.expected, self.summary, self.notrun = None, '', 0.0, [], [], '', None
+1081405	    def fail(self, test, where, msg, own=None):
+1081406	        self.broken.append((test, where, own or owner(where.rsplit(':', 1)[0] if re.search(r':\d+$|:\?$', where) else where), oneline(msg)))
+1081407	    def xfail(self, test, where, msg, own=None):
+1081408	        self.expected.append((test, where, own or owner(where.rsplit(':', 1)[0] if re.search(r':\d+$|:\?$', where) else where), oneline(msg)))
+1081409	def oneline(s, n=220):
+1081410	    s = re.sub(r'\s+', ' ', str(s or '')).strip()
+1081411	    return s if len(s) <= n else s[:n - 3] + '...'
+1081412	def rel(tree, p):
+1081413	    p = str(p)
+1081414	    return p[len(str(tree)) + 1:] if p.startswith(str(tree) + '/') else p
+1081415	def junit(job, xml, tree, shown=None):
+1081416	    """pytest's JUnit file -> failures (with the failing line of the test file) and expected failures."""
+1081417	        root = ET.parse(xml).getroot()
+1081418	    for tc in root.iter('testcase'):
+1081419	        cls, name, f = tc.get('classname', ''), tc.get('name', ''), tc.get('file')
+1081421	            modfile = os.path.basename(f); dotted = f[:-3].replace('/', '.')
+1081422	            inner = cls[len(dotted) + 1:] if cls.startswith(dotted + '.') else ''
+1081423	            parts = cls.split('.'); k = next((i for i, x in enumerate(parts) if x.startswith('test_')), len(parts) - 1)
+1081424	            modfile, inner = parts[k] + '.py', '.'.join(parts[k + 1:])
+1081425	        test = f"{modfile}::{inner.replace('.', '::') + '::' if inner else ''}{name}"
+1081426	        where = (shown or {}).get(modfile) or find_file(tree, modfile)
+1081427	        defline = str(int(tc.get('line')) + 1) if tc.get('line') else '?'
+1081428	        for kind in ('failure', 'error'):
+1081429	            for el in tc.findall(kind):
+1081430	                text = (el.text or '') + '\n' + (el.get('message') or '')
+1081431	                line = None
+1081432	                for m in re.finditer(r'^(\S*?' + re.escape(modfile) + r'):(\d+):', text, re.M): line = m.group(2)
+1081433	                own = None
+1081434	                if 'BROKEN' in text:   # A8's form: the failing checks carry the package that builds them
+1081435	                    pk = list(dict.fromkeys(re.findall(r'"ok": false, "pkg": "([\w ,()]+)"', text)))
+1081436	                    if pk: own = f'{owner(where)} (test); built by {",".join(pk)}'
+1081437	                job.fail(test + (' [setup/teardown error]' if kind == 'error' else ''), f'{where}:{line or defline}', el.get('message') or text, own=own)
+1081438	        for el in tc.findall('skipped'):
+1081439	            msg = el.get('message') or ''
+1081440	            if el.get('type') == 'pytest.xfail' or msg.lower().startswith('xfail') or 'EXPECTED' in msg:
+1081441	                pk = waits_for(msg)
+1081442	                job.xfail(test, f'{where}:{defline}', msg, own=('waits for ' + pk) if pk else None)
+1081444	PKG = r'(?:pkg/)?[A-Z]{1,3}\d{1,3}[A-Z]?\b'
+1081445	def waits_for(msg):
+1081446	    """The package(s) a waiting check names: 'waiting for WP28', 'not built yet: WP06', 'not fixed in this tree: ... pkg/WP15'."""
+1081447	    m = re.search(r'(?:waiting for|not built yet:?|not committed yet:?|not fixed in this tree:?|needs)\s*(.{0,160})', msg)
+1081449	    ids = re.findall(PKG, m.group(1))
+1081450	    return ','.join(dict.fromkeys(i.replace('pkg/', '') for i in ids)) or None
+1081451	def find_file(tree, name):
+1081452	    for d in ('tools/explore/theme', 'tools/explore/live', 'tools/explore/theme/headless'):
+1081453	        if (Path(tree) / d / name).exists(): return f'{d}/{name}'
+1081455	def node_where(text, fname, path_shown):
+1081456	    """First stack line in text that points into fname -> 'path_shown:line'."""
+1081457	    m = re.search(re.escape(fname) + r':(\d+)(?::\d+)?', text)
+1081458	    return f'{path_shown}:{m.group(1) if m else "?"}'
+1081459	def check_line(path, what):
+1081460	    """The line of a headless check by its name (t.ok('what', ...)), for a check that reports no stack."""
+1081461	        lines = Path(path).read_text().splitlines()
+1081462	        return '?'
+1081463	    key = what.split(':')[0].strip() if not what.startswith('budget') else what.strip()
+1081464	    key = re.split(r'\d[\d/,.]*', key)[0].strip() or key           # numbers in a message come from template strings
+1081465	    code = [(i, l) for i, l in enumerate(lines, 1) if not l.lstrip().startswith(('//', '#', '*'))]
+1081466	    for pool in ([(i, l) for i, l in code if re.search(r'\b(ok|say|check|xfail)\(', l)], code):
+1081467	        for probe in (key[:60], key[:30], key[:15]):
+1081468	            if not probe: continue
+1081469	            for i, l in pool:
+1081470	                if probe in l: return str(i)
+1081471	    return '?'
+1081472	# ---------------------------------------------------------------- parsers
+1081473	def parse_gate(job, tree):
+1081474	    ok = junit(job, job.xml, tree)
+1081475	    for m in re.finditer(r'::error::pilot gate: (.+)', job.out):
+1081476	        msg = m.group(1).strip()
+1081477	        if msg == 'theme tests' and ok: continue           # its failures are listed one by one from the JUnit file
+1081478	        f = re.search(r'(tools/explore/\S+|test_\w+\.(?:mjs|py)|shared_pins\.json)', msg)
+1081479	        path = f.group(1) if f else 'tools/explore/live/pilot_gate.sh'
+1081480	        if '/' not in path: path = find_file(tree, path)
+1081481	        line = '?'
+1081482	        if path.endswith(('.js', '.mjs')):
+1081483	            m2 = re.search(re.escape(path) + r':(\d+)', job.out)
+1081484	            if m2: line = m2.group(1)
+1081485	        job.fail('pilot gate: ' + msg, f'{path}:{line}', msg)
+1081486	    if job.rc not in (0, None) and not job.broken:
+1081487	        job.fail('pilot gate', 'tools/explore/live/pilot_gate.sh:?', 'the gate exited ' + str(job.rc) + ' without naming a failure: ' + job.out[-300:])
+1081488	    m = re.search(r'^(\d+ passed.*?) in [\d.]+s', job.out, re.M)
+1081489	    job.summary = (m.group(1) if m else '') + ('; ' + 'GREEN' if 'PILOT GATE GREEN' in job.out else '; RED' if 'PILOT GATE RED' in job.out else '')
+1081490	def parse_pytest(job, tree):
+1081491	    ok = junit(job, job.xml, tree, shown=job.shown)
+1081492	    if not ok and job.rc not in (0, 5):
+1081493	        job.fail(job.name, (job.shown or {}).get('?', job.name) + ':?', 'pytest exited ' + str(job.rc) + ': ' + job.out[-400:])
+1081494	    m = re.search(r'^=*\s*(\d+ (?:passed|failed|xfailed).*?) in [\d.]+s', job.out, re.M)
+1081495	    job.summary = m.group(1) if m else job.out.strip().splitlines()[-1:][0] if job.out.strip() else ''
+1081496	def parse_headless(job, tree):
+1081497	    """A2's check.mjs form: '  xfail what (why): detail', '  FAIL what' (then a thrown stack), last line 'headless ...'."""
+1081498	    path, shown = job.testpath, job.shown_path
+1081499	    for line in job.out.splitlines():
+1081500	        m = re.match(r'^(?:\S+\.mjs:)?\s+xfail (.+?) \((not (?:built|fixed)[^)]*|[^)]*pkg/[^)]*)\): (.*)$', line)
+1081501	            pk = waits_for(m.group(2)) or ','.join(dict.fromkeys(x.replace('pkg/', '') for x in re.findall(PKG, m.group(2))))
+1081502	            job.xfail(f'{job.fname} :: {m.group(1)}', f'{shown}:{check_line(path, m.group(1))}', m.group(2) + ': ' + m.group(3),
+1081503	                      own=('waits for ' + pk) if pk else None)
+1081504	    fails = re.findall(r'^(?:\S+\.mjs:)?\s+FAIL (.+)$', job.out, re.M)
+1081505	    if job.rc != 0:
+1081506	        err = job.out
+1081507	        what = fails[0] if fails else (re.search(r'^(\w*Error.*)$', err, re.M).group(1) if re.search(r'^(\w*Error.*)$', err, re.M) else 'exited ' + str(job.rc))
+1081508	        where = node_where(err, job.fname, shown)
+1081509	        if where.endswith(':?') and fails: where = f'{shown}:{check_line(path, fails[0])}'
+1081510	        msg = re.search(r'^(AssertionError.*|\w*Error: .*)$', err, re.M)
+1081511	        job.fail(f'{job.fname} :: {what}', where, (msg.group(1) if msg else what) + (f' (theme {rel(tree, job.theme)})' if False else ''))
+1081512	    elif fails and STRICT:
+1081513	        for f in fails: job.fail(f'{job.fname} :: {f}', f'{shown}:{check_line(path, f)}', f)
+1081514	    if job.rc == 0 and not re.search(r'\b[1-9]\d* checks? passed', job.out):
+1081515	        job.fail(f'{job.fname} :: no check ran', f'{shown}:?', 'exited 0 without "N checks passed": nothing was tested (V4 review)')
+1081516	    last = [l for l in job.out.splitlines() if l.startswith('headless ') or re.match(r'^test_\S+\.mjs\s+(ok|FAILED)', l)]
+1081517	    job.summary = re.sub(r'^test_\S+\.mjs\s+', '', last[-1]) if last else ''
+1081518	def parse_four_views(job, tree):
+1081519	    law_in_tree = job.law_in_tree
+1081520	    lines = job.out.splitlines()
+1081522	        if line.startswith('FAIL '):
+1081523	            what = line[5:]
+1081524	            view = next((l for l in reversed(lines[:i]) if re.match(r'^\S.*\(segments stroked', l)), '')
+1081525	            test = f'test_lines_four_views.mjs :: {view.split(" (")[0] + ": " if view else ""}{what}'
+1081526	            where = f'{job.shown_path}:{check_line(job.testpath, what[:40])}'
+1081527	            if not law_in_tree and not what.startswith('after: no page error') and 'no voltage below train 3' not in what:
+1081528	                job.xfail(test, where, 'the level-of-detail law (pkg/A7) with B11 complete (RELAY-1939 ruling 4) is not in this tree: ' + what, own='waits for A7,B11')
+1081529	            elif 'no voltage below train 3' in what and not law_in_tree:
+1081530	                # the tree under test against train 3 (RELAY-1935): a regression of the tree, never "waiting" (V4 review, P4)
+1081531	                job.fail(test, where, what, own='the tree under test (draws less than train 3)')
+1081532	                job.fail(test, where, what, own='A7')
+1081533	    if job.rc not in (0, 1) or (job.rc == 1 and not job.broken and not job.expected):
+1081534	        job.fail('test_lines_four_views.mjs', node_where(job.out, 'test_lines_four_views.mjs', job.shown_path), 'exited ' + str(job.rc) + ': ' + job.out[-300:], own='A7')
+1081535	    job.summary = ('law in tree' if law_in_tree else 'law not in tree') + '; ' + (lines[-1] if lines else '')
+1081536	def parse_syntax(job, tree):
+1081537	    for m in re.finditer(r'^SYNTAX (\S+?):(\d+|\?) (.*)$', job.out, re.M):
+1081538	        job.fail('syntax ' + m.group(1), f'{m.group(1)}:{m.group(2)}', m.group(3))
+1081539	    m = re.search(r'^checked (.*)$', job.out, re.M)
+1081540	    job.summary = m.group(1) if m else ''
+1081541	    if job.rc not in (0, 1): job.fail('syntax', 'tools/explore/theme/ci_lib.py:?', job.out[-300:], own='L01')
+1081542	BASELINE = Path(os.environ.get('CI_BASELINE', str(HERE / 'ci_baseline.txt')))
+1081543	_baseline = None
+1081545	    """{nodeid: kind}, or raises ValueError naming the first malformed line: a baseline is never half read."""
+1081546	    global _baseline
+1081547	    if _baseline is None:
+1081548	        lines = BASELINE.read_text().splitlines() if BASELINE.exists() else []
+1081549	        if not lines or lines[0].strip() != '# ci.sh baseline v1':
+1081550	            raise ValueError(f'{BASELINE}:1 must read "# ci.sh baseline v1"')
+1081551	        b = {}
+1081552	        for i, l in enumerate(lines[1:], 2):
+1081553	            if not l.strip() or l.startswith('#'): continue
+1081554	            m = re.match(r'^(FAILED|ERROR) (tools/explore/[\w./-]+\.py::\S+?)(?:  #.*)?$', l)
+1081555	            if not m: raise ValueError(f'{BASELINE}:{i} is not "FAILED|ERROR tools/explore/...py::test": {l[:80]!r}')
+1081556	            b[m.group(2)] = m.group(1)
+1081557	        _baseline = b
+1081558	    return _baseline
+1081559	def parse_sweep(job, tree):
+1081560	        base = baseline()
+1081561	        job.fail('sweep baseline format', str(e).split(' ')[0], str(e), own='L01'); base = {}
+1081562	        root = ET.parse(job.xml).getroot()
+1081563	        job.fail(job.name, '?', f'pytest left no result (rc {job.rc}): ' + job.out[-300:]); return
+1081564	        f, cls, name = tc.get('file') or '?', tc.get('classname', ''), tc.get('name', '')
+1081565	        dotted = f[:-3].replace('/', '.'); inner = cls[len(dotted) + 1:] if cls.startswith(dotted + '.') else ''
+1081566	        nodeid = f + '::' + (inner.replace('.', '::') + '::' if inner else '') + name
+1081567	        for kind, el in [('FAILED', x) for x in tc.findall('failure')] + [('ERROR', x) for x in tc.findall('error')]:
+1081568	            text = (el.text or '') + '\n' + (el.get('message') or '')
+1081569	            line = None
+1081570	            for m in re.finditer(r'^(\S*?' + re.escape(os.path.basename(f)) + r'):(\d+):', text, re.M): line = m.group(2)
+1081571	            where = f'{f}:{line or (int(tc.get("line")) + 1 if tc.get("line") else "?")}'
+1081572	            seen.add(nodeid)
+1081573	            if nodeid in base:
+1081574	                job.xfail(nodeid, where, f'KNOWN red on base/3 ({BASELINE.name}): {kind} ' + (el.get('message') or ''), own=f'{owner(f)} (known)')
+1081575	                job.fail(nodeid + ('' if kind == 'FAILED' else ' [error]'), where, el.get('message') or text)
+1081576	            if el.get('type') == 'pytest.xfail':
+1081577	                pk = waits_for(el.get('message') or '')
+1081578	                job.xfail(nodeid, f'{f}:?', el.get('message') or '', own=('waits for ' + pk) if pk else None)
+1081579	    stop = re.search(r'^!+ (stopping after \d+ failures?|Interrupted: .*?) !+$', job.out, re.M)
+1081580	    if stop:   # -x or --maxfail from anywhere (an ini file, a conftest): the rest of the sweep never ran (V4 review, P5)
+1081581	        job.fail(job.name + ' :: stopped early', '?', f'pytest {stop.group(1)}: the tests after it were not run, so this sweep proves nothing past that point', own='L01')
+1081582	    files = {Path(a).name for a in job.cmd if a.endswith('.py') and '/' in a}
+1081583	    job.fixed = [] if stop else [n for n in base if Path(n.split('::')[0]).name in files and n not in seen]
+1081584	    m = re.search(r'^=*\s*(\d+ (?:passed|failed|skipped).*?) in [\d.]+s', job.out, re.M)
+1081585	    job.summary = (m.group(1) if m else '') + (f'; fixed since the baseline: {len(job.fixed)}' if job.fixed else '')
+1081586	def parse_drill(job, tree):
+1081587	    job.summary = 'tripwire drill: ' + os.environ.get('CI_TRIPWIRE_DRILL', '')
+1081588	# ---------------------------------------------------------------- the syntax job (runs in a child process)
+1081589	def syntax_main(tree):
+1081590	    tree, bad, n = Path(tree), 0, {'js': 0, 'py': 0}
+1081591	    for d in ('tools/explore/theme', 'tools/explore/live'):
+1081592	        for p in sorted((tree / d).rglob('*')):
+1081593	            if 'node_modules' in p.parts or '__pycache__' in p.parts or not p.is_file(): continue
+1081594	            if p.suffix in ('.js', '.mjs', '.py'): files.append(p)
+1081595	    js = [p for p in files if p.suffix in ('.js', '.mjs')]
+1081596	    # node --check one file per process is slow; one node process compiles them all (scripts as scripts, .mjs as modules)
+1081597	    checker = r'''
+1081598	const fs=require('fs'),vm=require('vm');let bad=0;
+1081599	for(const f of process.argv.slice(1)){const src=fs.readFileSync(f,'utf8');
+1081600	 try{ if(f.endsWith('.mjs')||/^\s*(import|export)\s/m.test(src)&&!/^\s*(const|let|var)\s+\w+\s*=\s*require\(/m.test(src)){
+1081601	   if(vm.SourceTextModule) new vm.SourceTextModule(src,{identifier:f}); else { require('child_process').execFileSync(process.execPath,['--check',f],{stdio:'pipe'}); }
+1081602	 } else { try { new vm.Script(src.replace(/^#!.*/,''),{filename:f}); }
+1081603	   catch(e1){ require('child_process').execFileSync(process.execPath,['--check',f],{stdio:'pipe'}); } } }   // CommonJS wraps a file in a function (a top-level return is legal): node --check decides
+1081604	 catch(e){ let line='?'; const s=String(e.stderr||e.stack||''); const m=s.match(new RegExp(f.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+':(\\d+)')); if(m) line=m[1];
+1081605	   else if(e.stack){const m2=e.stack.match(/:(\d+)\n/); if(m2) line=m2[1];}
+1081606	   if(String(e.stderr||'').includes('SyntaxError')||e instanceof SyntaxError||/SyntaxError/.test(s)){bad++;console.log('SYNTAX '+f+':'+line+' '+(String(e.message).split('\n').find(l=>/SyntaxError/.test(l))||String(e.message).split('\n')[0]));} }
+1081607	process.exit(bad?1:0);'''
+1081608	    r = subprocess.run(['node', '--experimental-vm-modules', '--no-warnings', '-e', checker] + [str(p) for p in js], capture_output=True, text=True)
+1081609	    out = r.stdout.replace(str(tree) + '/', '')
+1081610	    sys.stdout.write(out); bad += r.returncode != 0
+1081611	    if r.returncode not in (0, 1): sys.stdout.write(r.stderr[-500:])
+1081613	        if p.suffix != '.py': continue
+1081614	        n['py'] += 1
+1081615	            compile(p.read_bytes(), str(p), 'exec', dont_inherit=True)
+1081616	        except SyntaxError as e:
+1081617	            bad += 1; print(f'SYNTAX {rel(tree, p)}:{e.lineno or "?"} SyntaxError: {e.msg}')
+1081618	    print(f"checked {len(js)} .js/.mjs and {n['py']} .py files")
+1081619	# ---------------------------------------------------------------- browser watcher
+1081620	class Watcher(threading.Thread):
+1081621	    def __init__(self, token, out):
+1081622	        super().__init__(daemon=True)
+1081623	        self.token, self.out, self.stop, self.seen = token.encode(), out, threading.Event(), []
+1081624	    def scan(self):
+1081625	        me = os.getpid()
+1081626	        for d in os.listdir('/proc'):
+1081627	            if not d.isdigit() or int(d) == me: continue
+1081628	                env = open(f'/proc/{d}/environ', 'rb').read()
+1081629	                if b'CI_RUN_TOKEN=' + self.token not in env: continue
+1081630	                argv = open(f'/proc/{d}/cmdline', 'rb').read().split(b'\0')
+1081631	                names = {os.path.basename(argv[0].decode(errors='replace'))}
+1081632	                try: names.add(os.path.basename(os.readlink(f'/proc/{d}/exe')))
+1081633	                except OSError: pass
+1081634	                names.add(open(f'/proc/{d}/comm').read().strip())
+1081635	                if any(BROWSER_RE.match(x) for x in names if x):
+1081636	                    cmd = b' '.join(argv).decode(errors='replace')[:200]
+1081637	                    if not any(s[0] == d for s in self.seen): self.seen.append((d, cmd))
+1081638	                    try: os.kill(int(d), signal.SIGKILL)
+1081639	                    except OSError: pass
+1081640	            except (OSError, IndexError):
+1081643	            self.scan(); self.stop.wait(0.1)
+1081644	        self.scan()
+1081645	def make_shims(out, token):
+1081646	    sh = out / 'shims'; sh.mkdir(parents=True, exist_ok=True)
+1081647	    for n in SHIMS:
+1081648	        p = sh / n
+1081649	        p.write_text(f'#!/bin/sh\necho "$0 $*" >> "{out}/browser-attempts"\necho "ci.sh: no browser in this run ($0 refused)" >&2\nexit 97\n')
+1081650	        p.chmod(0o755)
+1081651	    stub = out / 'nopw' / 'playwright'; stub.mkdir(parents=True, exist_ok=True)
+1081652	    (stub / '__init__.py').write_text('raise ImportError("no browser in ci.sh")\n')
+1081653	    return sh, out / 'nopw'
+1081654	# ---------------------------------------------------------------- jobs
+1081655	def has(tree, rel_):
+1081656	    return (Path(tree) / rel_).exists()
+1081657	def git(*a, cwd=None):
+1081658	    return subprocess.run(['git', *a], cwd=cwd, capture_output=True, text=True)
+1081659	def plan(tree, out):
+1081660	    tree, th, jobs = Path(tree), Path(tree) / 'tools/explore/theme', []
+1081662	    jobs.append(Job('syntax', [py, '-I', str(HERE / 'ci_lib.py'), '--syntax', str(tree)], tree, parse=parse_syntax, source='tree'))
+1081663	    gate = tree / 'tools/explore/live/pilot_gate.sh'
+1081664	    gate_lists_rules = gate.exists() and re.search(r'OPTIONAL_TESTS=.*test_highway_rules\.py', gate.read_text())
+1081665	    if gate.exists():
+1081666	        j = Job('gate', ['bash', str(gate)], tree, parse=parse_gate, source='tree', timeout=400)
+1081667	        j.xml = out / 'gate.xml'
+1081668	        j.env = {'PYTEST_ADDOPTS': f'--junitxml={j.xml} -o junit_family=xunit1'}
+1081669	        if gate_lists_rules and os.environ.get('CI_RULES_IN_GATE') != '1':
+1081670	            # the gate would run A8's rules after its own tests, on one core; the rules job runs them beside it instead
+1081671	            j.env['PYTEST_ADDOPTS'] += ' --deselect tools/explore/theme/test_highway_rules.py'
+1081672	        if STRICT: j.env['RELEASE_STRICT'] = '1'
+1081673	        jobs.append(j)
+1081674	        # the gate's slowest tests run as jobs of their own beside it (same tests, same stub, deselected from the gate)
+1081675	        for nid in [x for x in os.environ.get('CI_GATE_SPLIT', 'tools/explore/theme/test_pilot_graph.py::test_names_match_the_way_people_type').split(',') if x]:
+1081676	            f = nid.split('::')[0]
+1081677	            if not (tree / f).exists() or nid.split('::')[-1] not in (tree / f).read_text(): continue
+1081678	            if not re.search(re.escape(os.path.basename(f)), gate.read_text()): continue
+1081679	            j.env['PYTEST_ADDOPTS'] += f' --deselect {nid}'
+1081680	            js = Job('gate:' + nid.split('::')[-1][:40], None, tree, parse=parse_pytest, source='tree', timeout=400)
+1081681	            js.xml = out / ('gate_' + re.sub(r'\W', '_', nid.split('::')[-1]) + '.xml')
+1081682	            js.cmd = [py, '-m', 'pytest', '-q', '-p', 'no:cacheprovider', '-rfEx', f'--junitxml={js.xml}', '-o', 'junit_family=xunit1', nid]
+1081683	            js.env = {'PILOT_GATE': '1'}; js.shown = None
+1081684	            jobs.append(js)
+1081685	        j = Job('gate', None, tree, source='tree'); j.notrun = 'tools/explore/live/pilot_gate.sh is not in this tree'; j.required = True; jobs.append(j)
+1081686	    # the stubbed sweep (I1): every other theme test_*.py with Playwright blocked, against ci_baseline.txt
+1081687	    gate_files = set(re.findall(r'test_\w+\.py', ' '.join(re.findall(r'(?:REQUIRED|OPTIONAL)_TESTS="([^"]*)"', gate.read_text())))) if gate.exists() else set()
+1081688	    rest = sorted(p.name for p in th.glob('test_*.py') if p.name not in gate_files and p.name != 'test_highway_rules.py')
+1081689	    # One See Through test (not Drone View) reads a whole built site for 36 s; it is left out unless CI_FULL=1 and
+1081690	    # reported as not run, never as a pass.
+1081691	    slow = [] if os.environ.get('CI_FULL') == '1' else [x for x in os.environ.get('CI_SWEEP_DESELECT',
+1081692	            'tools/explore/theme/test_seethrough.py::IndexEvidence::test_every_match_is_on_its_line').split(',') if x and (tree / x.split('::')[0]).exists()]
+1081693	    for x in slow:
+1081694	        jn = Job('sweep (left out)', None, tree); jn.notrun = f'{x}: 36 s alone, See Through not Drone View; CI_FULL=1 runs it'; jobs.append(jn)
+1081695	    alone = [x for x in os.environ.get('CI_SWEEP_ALONE', '' if slow else 'test_seethrough.py').split(',') if x in rest]
+1081696	    groups = [[a] for a in alone] + [[x for x in rest if x not in alone]]
+1081697	    for g in [g for g in groups if g]:
+1081698	        nm = 'sweep:' + (g[0].replace('test_', '').replace('.py', '') if len(g) == 1 else f'{len(g)} files')
+1081699	        j = Job(nm, None, tree, parse=parse_sweep, source='tree', timeout=400)
+1081700	        j.xml = out / (re.sub(r'[^\w]', '_', nm) + '.xml')
+1081701	        j.cmd = [py, '-m', 'pytest', '-q', '-p', 'no:cacheprovider', '-rfE', f'--junitxml={j.xml}', '-o', 'junit_family=xunit1',
+1081702	                 *[a for x in slow for a in ('--deselect', x)], *['tools/explore/theme/' + x for x in g]]
+1081703	    # A8's owner rules in node
+1081704	    j = Job('rules', None, tree, parse=parse_pytest, timeout=400); j.xml = out / 'rules.xml'
+1081705	    rules_src = None
+1081706	    if gate_lists_rules and os.environ.get('CI_RULES_IN_GATE') == '1':
+1081707	        j.notrun = 'counted in the gate (pilot_gate.sh lists test_highway_rules.py; CI_RULES_IN_GATE=1)'
+1081708	    elif has(tree, 'tools/explore/theme/_rules_page.mjs') and has(tree, 'tools/explore/theme/test_highway_rules.py'):
+1081709	        rules_src, j.source, shown = th, 'tree', 'tools/explore/theme/test_highway_rules.py'
+1081710	        repo = os.environ.get('CI_REPO') or git('rev-parse', '--show-toplevel', cwd=str(HERE)).stdout.strip() or str(tree)
+1081711	        ref = next((r for r in (A8_REF, 'origin/' + A8_REF) if git('rev-parse', '--verify', '-q', r + '^{commit}', cwd=repo).returncode == 0), None)
+1081713	            A8 = ref
+1081714	            rules_src = out / 'lane-a8'; rules_src.mkdir(parents=True, exist_ok=True)
+1081715	            sha = git('rev-parse', '--short', A8, cwd=repo).stdout.strip()
+1081716	            for f in ('test_highway_rules.py', '_rules_page.mjs', '_v2rules.py'):
+1081717	                r = subprocess.run(['git', 'show', f'{A8}:tools/explore/theme/{f}'], cwd=repo, capture_output=True)
+1081718	                (rules_src / f).write_bytes(r.stdout)
+1081719	            if (th / '_v2rules.py').exists(): shutil.copy(th / '_v2rules.py', rules_src / '_v2rules.py')
+1081720	            j.source, shown = f'lane copy {A8}@{sha}', f'{A8}@{sha}:tools/explore/theme/test_highway_rules.py'
+1081721	            j.notrun = f'A8\'s no-browser rules are neither in this tree nor on branch {A8_REF} here'
+1081722	    if rules_src:
+1081723	        names = subprocess.run([py, str(rules_src / 'test_highway_rules.py'), 'nobrowser'], capture_output=True, text=True, cwd=str(rules_src),
+1081724	                               env={**os.environ, 'COSMIC': str(tree)}).stdout.split()
+1081725	        if not names:
+1081726	            j.notrun = 'test_highway_rules.py nobrowser listed no rule'
+1081727	            j.cmd = [py, '-m', 'pytest', '-q', '-p', 'no:cacheprovider', '-rfEx', f'--junitxml={j.xml}', '-o', 'junit_family=xunit1', *names]
+1081728	            j.cwd = rules_src
+1081729	            j.env = {'COSMIC': str(tree), 'RULES_NO_BROWSER': '1', 'PILOT_GATE': '1'}
+1081730	            j.shown = {'test_highway_rules.py': shown, '?': shown}
+1081731	    jobs.append(j)
+1081732	    # A2's headless harness, one job per file
+1081733	    hd, src = (th / 'headless', 'tree') if (th / 'headless/run.mjs').exists() else (A2_DIR, 'lane copy ' + str(A2_DIR))
+1081734	    if (hd / 'run.mjs').exists():
+1081735	        for f in sorted(p.name for p in hd.glob('test_*.mjs')):
+1081736	            j = Job('headless:' + f.replace('test_', '').replace('.mjs', ''), ['node', str(hd / 'run.mjs')] + (['--strict'] if STRICT else []) + [f],
+1081737	                    tree, parse=parse_headless, source=src, timeout=240)
+1081738	            j.env = {'PILOT_THEME': str(th), 'HEADLESS_QUIET': '1', 'HEADLESS_NOSKIP': os.environ.get('CI_HEADLESS_NOSKIP', '1')}
+1081739	            j.fname, j.testpath, j.theme = f, hd / f, th
+1081740	            j.shown_path = f'tools/explore/theme/headless/{f}' if src == 'tree' else str(hd / f)
+1081741	            jobs.append(j)
+1081742	        j = Job('headless', None, tree, source='lane'); j.notrun = f'A2\'s harness is neither in this tree nor at {A2_DIR}'; jobs.append(j)
+1081743	    # journeys (navigation lanes), in the tree and in CI_JOURNEYS folders
+1081744	    # and the reviewers' checks under headless/reviews/ (REVIEW-5: V1 to V5), run the same way
+1081745	    jdirs = [th / 'headless/journeys', th / 'headless/reviews'] + [Path(d) for d in os.environ.get('CI_JOURNEYS', '').split(':') if d]
+1081746	    for d in jdirs:
+1081747	        for p in sorted(d.glob('*.mjs')) if d.is_dir() else []:
+1081748	            if p.name.startswith('_') or not re.search(r'(suite\(|process\.exit)', p.read_text(errors='replace')): continue
+1081749	            j = Job('journey:' + p.stem, ['node', str(p)] + (['--strict'] if STRICT else []), tree, parse=parse_headless,
+1081750	                    source='tree' if d in jdirs[:2] else 'lane copy ' + str(d), timeout=240)
+1081751	            j.env = {'PILOT_THEME': str(th), 'HEADLESS_QUIET': '1', **({'HEADLESS_STRICT': '1'} if STRICT else {})}
+1081752	            j.fname, j.testpath, j.theme = p.name, p, th
+1081753	            j.shown_path = rel(tree, p)
+1081754	    # A7's four views
+1081755	    if A7_TEST.exists() and (A7_THEMES / 'before').exists() and (A7_THEMES / 'b11alone').exists():
+1081756	        root = out / 'a7themes'; root.mkdir(parents=True, exist_ok=True)
+1081757	        for n, target in (('before', A7_THEMES / 'before'), ('b11alone', A7_THEMES / 'b11alone'), ('after', tree)):
+1081758	            if (root / n).is_symlink() or (root / n).exists(): (root / n).unlink()
+1081759	            (root / n).symlink_to(target)
+1081760	        j = Job('four-views', ['node', str(A7_TEST), str(root)], tree, parse=parse_four_views, source='lane copy ' + str(A7_TEST.parent), timeout=240)
+1081761	        budget = th / 'pilot-budget.js'
+1081762	        j.law_in_tree = budget.exists() and 'seenSegLL' in budget.read_text()
+1081763	        j.testpath, j.shown_path = A7_TEST, str(A7_TEST)
+1081764	        j = Job('four-views', None, tree, source='lane'); j.notrun = f'A7\'s check or its reference trees are not at {A7_TEST.parent}'; jobs.append(j)
+1081765	    drill = os.environ.get('CI_TRIPWIRE_DRILL')
+1081766	    if drill:
+1081767	        fake = out / ('chrome-headless-shell' if drill == 'proc' else 'sleep-not-a-browser')
+1081768	        cmd = {'proc': f'cp "$(command -v sleep)" "{fake}" && "{fake}" 2; true',
+1081769	               'none': f'cp "$(command -v sleep)" "{fake}" && "{fake}" 1',
+1081770	               'path': 'chromium --headless --version; true'}[drill]
+1081771	        jobs.append(Job('drill', ['sh', '-c', cmd], tree, parse=parse_drill, source='drill'))
+1081772	    only = [x for x in os.environ.get('CI_ONLY', '').split(',') if x]
+1081773	    if only: jobs = [j for j in jobs if any(j.name == o or j.name.startswith(o + ':') or j.name.startswith(o) for o in only)]
+1081774	    return jobs
+1081775	def run_job(j, base_env, out):
+1081776	    if j.cmd is None: return j
+1081777	    log = out / (re.sub(r'[^\w.-]', '_', j.name) + '.log')
+1081778	    t0 = time.monotonic()
+1081779	        nice = os.environ.get('CI_NICE', '10')   # RULES.md: no-browser checks run under nice (the browser slot comes first)
+1081780	        cmd = (['nice', '-n', nice] if nice not in ('', '0') and shutil.which('nice') else []) + j.cmd
+1081781	        r = subprocess.run(cmd, cwd=str(j.cwd), env={**base_env, **j.env}, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+1081782	                           text=True, timeout=j.timeout, start_new_session=False)
+1081783	        j.rc, j.out = r.returncode, r.stdout
+1081784	    except subprocess.TimeoutExpired as e:
+1081785	        j.rc, j.out = 124, (e.stdout.decode(errors='replace') if isinstance(e.stdout, bytes) else (e.stdout or '')) + f'\nTIMEOUT after {j.timeout} s'
+1081786	    j.secs = time.monotonic() - t0
+1081787	    log.write_text(j.out)
+1081790	    if argv[:1] == ['--syntax']: return syntax_main(argv[1])
+1081791	    if argv[:1] == ['--owner']:
+1081792	        for p in argv[1:]: print(p, owner(p))
+1081793	    tree = Path(argv[0] if argv else HERE.parents[2]).resolve()
+1081794	    if not (tree / 'tools/explore/theme').is_dir():
+1081795	        print(f'ci.sh: {tree} is not a cosmic tree (no tools/explore/theme)'); return 2
+1081796	    for tool in ('node', 'git'):
+1081797	        if not shutil.which(tool): print(f'ci.sh: {tool} is not installed'); return 2
+1081798	    sha = git('rev-parse', '--short', 'HEAD', cwd=str(tree)).stdout.strip() or 'no git'
+1081799	    fullsha = git('rev-parse', 'HEAD', cwd=str(tree)).stdout.strip() or 'no git'
+1081800	    started = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())
+1081801	    dirty = bool(git('status', '--porcelain', '--', 'tools/explore', cwd=str(tree)).stdout.strip()) if sha != 'no git' else None
+1081802	    out = Path(os.environ.get('CI_OUT') or tempfile.mkdtemp(prefix=f'ci-{sha}-'))
+1081803	    token = secrets.token_hex(8)
+1081804	    shims, nopw = make_shims(out, token)
+1081805	    inherited = os.environ.get('PYTEST_ADDOPTS')
+1081806	    if inherited: print(f'ci.sh: PYTEST_ADDOPTS={inherited!r} from the caller is ignored (with -x the sweep stops at the first known red and goes green; V4 review)', flush=True)
+1081807	    base_env = {**{k: v for k, v in os.environ.items() if k not in ('PYTEST_ADDOPTS', 'HEADLESS_STRICT')}, 'CI_RUN_TOKEN': token, 'PATH': f'{shims}:{os.environ.get("PATH", "")}',
+1081808	                'PYTHONPATH': f'{nopw}' + (':' + os.environ['PYTHONPATH'] if os.environ.get('PYTHONPATH') else ''),
+1081809	                'PLAYWRIGHT_BROWSERS_PATH': str(out / 'no-browsers-here'), 'PYTHONDONTWRITEBYTECODE': '1',
+1081810	                'RULES_NO_BROWSER': '1', 'PILOT_GATE': '1'}
+1081811	    jobs = plan(tree, out)
+1081812	    n = int(os.environ.get('CI_JOBS') or os.cpu_count() or 2)
+1081813	    print(f'ci.sh {started} sha {fullsha}', flush=True)
+1081814	    print(f'ci.sh: tree {tree} at {sha}{" (with uncommitted changes)" if dirty else ""}; {len([j for j in jobs if j.cmd])} jobs, {n} at a time; '
+1081815	          f'{"QA_STRICT=1: expected failures fail" if STRICT else "expected failures listed apart"}; logs {out}', flush=True)
+1081816	    w = Watcher(token, out); w.start()
+1081817	    # longest first, so two cores finish together; output order stays the plan's
+1081818	    weight = {'gate': 0, 'sweep:seethrough': 0, 'rules': 1, 'four-views': 2}
+1081820	        if j.name.startswith('gate:'): weight[j.name] = 0
+1081821	    order = sorted([j for j in jobs if j.cmd], key=lambda j: (weight.get(j.name, 3), j.name))
+1081822	    with cf.ThreadPoolExecutor(max_workers=n) as ex:
+1081823	        futs = [ex.submit(run_job, j, base_env, out) for j in order]
+1081824	        for f in cf.as_completed(futs):
+1081825	            j = f.result(); print(f'  done {j.name} in {j.secs:.1f} s (rc {j.rc})', flush=True)
+1081826	    w.stop.set(); w.join(2)
+1081827	        if j.cmd is None:
+1081828	            if getattr(j, 'required', False): j.fail(j.name, 'tools/explore/live/pilot_gate.sh:?', j.notrun)
+1081829	            j.parse(j, tree) if j.parse else None
+1081830	        except Exception as e:   # a parser bug must not turn a red into green
+1081831	            j.fail(j.name, 'tools/explore/theme/ci_lib.py:?', f'ci.sh could not read this job\'s output ({e!r}); rc {j.rc}; log {out}', own='L01')
+1081832	        named = (j.name == 'four-views' and j.expected and j.rc == 1) or (j.name.startswith('sweep') and j.rc == 1 and j.expected)
+1081833	        if j.rc not in (0, None) and not j.broken and not named:
+1081834	            logname = re.sub(r'[^\w.-]', '_', j.name) + '.log'
+1081835	            j.fail(j.name, '?', f'exited {j.rc} without a failure ci.sh could name; log {out}/{logname}', own=owner(getattr(j, 'shown_path', j.name)))
+1081836	    attempts = (out / 'browser-attempts').read_text().splitlines() if (out / 'browser-attempts').exists() else []
+1081837	    browser = [f'process {pid}: {cmd}' for pid, cmd in w.seen] + [f'browser asked for on PATH: {a}' for a in attempts]
+1081838	    # ---- report, fixed order
+1081839	    print('\n== jobs (fixed order)')
+1081840	        state = 'NOT RUN' if j.cmd is None else ('RED' if j.broken else 'green')
+1081841	        extra = f'  [{j.source}]' if j.source and j.source not in ('tree', 'drill') else ''
+1081842	        print(f'{state:8} {j.name:28} {j.secs:6.1f} s  {oneline(j.notrun or j.summary, 110)}{extra}')
+1081843	    broken = [(j.name, *b) for j in jobs for b in j.broken]
+1081844	    expected = [(j.name, *e) for j in jobs for e in j.expected]
+1081846	        broken += [(jn, t, wh, own, 'EXPECTED, failing under QA_STRICT=1: ' + m) for jn, t, wh, own, m in expected]
+1081847	    for b in browser:
+1081848	        broken.append(('no-browser', 'a browser process appeared during the run', 'tools/explore/theme/ci_lib.py:?', 'L01', b))
+1081849	    print(f'\n== broken ({len(broken)}): one line each: job | test | file:line | owner | what')
+1081850	    for jn, t, wh, own, m in broken: print(f'BROKEN  {jn} | {t} | {wh} | {own} | {m}')
+1081851	    print(f'\n== expected ({len(expected)}): a check whose package has not landed; {"they FAIL this run (QA_STRICT=1)" if STRICT else "they do not fail the run (QA_STRICT=1 makes them fail)"}')
+1081852	    for jn, t, wh, own, m in expected: print(f'EXPECTED  {jn} | {t} | {wh} | {own} | {m}')
+1081853	    fixed = [n for j in jobs for n in getattr(j, 'fixed', [])]
+1081855	        print(f'\n== fixed since the baseline ({len(fixed)}): delete these lines from {BASELINE}')
+1081856	        for n in fixed: print(f'FIXED  {n}')
+1081857	    notrun = [j for j in jobs if j.cmd is None and not getattr(j, 'required', False)]
+1081858	    if notrun:
+1081859	        print(f'\n== not run ({len(notrun)}): never counted as a pass')
+1081860	        for j in notrun: print(f'NOT RUN  {j.name} | {j.notrun}')
+1081861	    secs = time.monotonic() - t0
+1081862	    with open(out / 'result.tsv', 'w') as f:
+1081863	        f.write(f'#tree\t{tree}\t{fullsha}\tstarted={started}\tdirty={dirty}\tseconds={secs:.1f}\tstrict={STRICT}\n')
+1081864	        for jn, t, wh, own, m in broken: f.write(f'BROKEN\t{jn}\t{t}\t{wh}\t{own}\t{m}\n')
+1081865	        for jn, t, wh, own, m in expected: f.write(f'EXPECTED\t{jn}\t{t}\t{wh}\t{own}\t{m}\n')
+1081866	        for j in notrun: f.write(f'NOTRUN\t{j.name}\t\t\t\t{j.notrun}\n')
+1081867	    verdict = 'RED' if broken else 'GREEN'
+1081868	    print(f'\nci.sh {verdict}: {len(broken)} broken, {len(expected)} expected, {len(notrun)} not run; '
+1081869	          f'{"no browser process seen" if not browser else "A BROWSER WAS STARTED"}; {secs:.1f} s; tree {fullsha}{" (with uncommitted changes)" if dirty else ""}; started {started}; logs {out}')
+1081870	    return 1 if broken else 0
+1081872	"""ST-3 renders (one browser run): Drone View at the owner's pose over Thorpe Marsh (53.57809, -1.08390, 68 m, heading 300),
+1081873	phone profile 390x844 at 2x with touch, Chromium. Four pages: the base slice d027a44 (before), the ST-3 tree with the
+1081874	Substation detail layer in WebGL (with build-up frames), the same with ?subgl=0 (the 2D fallback), and the layer switched
+1081875	off. Data from local copies (GridAtlas clone, the line-points release, the outline file, See Through's saved detail);
+1081876	every other host is aborted, so the ground is the dark view navigator (imagery refused). Prints one JSON line per page:
+1081877	WebGL available and its renderer, the layer's state, frame intervals, page errors. Lane ST-3. Apache-2.0."""
+1081878	import hashlib, http.server, importlib.util, json, os, shutil, socketserver, statistics, tempfile, threading, time
+1081879	POSE = '#at=53.57809,-1.08390,68,300'
+1081880	OUT = Path('/tmp/vk/build/ST-3/shots')
+1081881	GA = Path('/home/claude/gridatlas')
+1081882	LP = Path(os.environ.get('LINE_POINTS', '/tmp/vk/build/I3/lp/data/line-points/202612061900'))
+1081883	FP = Path(os.environ.get('PYLONS_FP', '/home/claude/src/globalgrid2050/energy-transition-simulator/202609282123/mod/substations-footprints.odbl.json'))
+1081884	OSM = Path('/tmp/vk/build/ST-3/fixtures/osm')
+1081885	TREES = {'base': Path('/tmp/vk/build/wt/I5-dv5b/tools/explore/theme'), 'st3': Path('/tmp/vk/build/wt/ST-3-ci/tools/explore/theme')}
+1081886	def build(theme: Path) -> Path:
+1081887	    site = Path(tempfile.mkdtemp(prefix='st3-site-'))
+1081888	    (site / 'index.html').write_text('<!doctype html><title>Explore Code</title>')
+1081890	    m.run(site, quiet=True)
+1081893	        def __init__(self, *a, **k): super().__init__(*a, directory=str(site), **k)
+1081895	    srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), H); srv.daemon_threads = True
+1081897	def local_for(url: str):
+1081898	    u = url.split('?')[0].split('#')[0]
+1081899	    for pre in ('https://gridatlas.globalgrid2050.com/', 'https://ventusltd.github.io/gridatlas/'):
+1081900	        if u.startswith(pre):
+1081901	            rest = u[len(pre):]
+1081902	            if rest.startswith('data/line-points/202612061900/'): return LP / rest.split('/')[-1]
+1081903	            return GA / rest
+1081904	    if u.startswith('https://raw.githubusercontent.com/Ventusltd/gridatlas/'):
+1081905	        rest = u.split('/', 6)[6]
+1081906	        if rest.startswith('data/line-points/202612061900/'): return LP / rest.split('/')[-1]
+1081907	        return GA / rest
+1081908	    if u.endswith('/mod/substations-footprints.odbl.json') and 'globalgrid2050' in u: return FP
+1081909	    if u.startswith('https://ventusltd.github.io/kuiper-belt/see-through/202611020012/data/osm/'): return OSM / u.split('/')[-1]
+1081910	def test_renders():
+1081912	    sites = {k: build(t) for k, t in TREES.items()}
+1081913	    srvs = {k: serve(s) for k, s in sites.items()}
+1081916	        br = pw.chromium.launch(args=['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'])
+1081917	        def page_for(tree, query='', storage=None, pose=POSE, reduced=False):
+1081918	            ctx = br.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, is_mobile=True, has_touch=True, reduced_motion='reduce' if reduced else 'no-preference')
+1081919	            if storage:
+1081920	                ctx.add_init_script('(function(){' + ''.join(f'localStorage.setItem({json.dumps(k)},{json.dumps(v)});' for k, v in storage.items()) + '})();')
+1081921	            asked = []
+1081922	            def route(r):
+1081923	                url = r.request.url
+1081924	                if url.startswith('http://127.0.0.1'): return r.continue_()
+1081925	                f = local_for(url)
+1081926	                if f is not None and Path(f).is_file():
+1081927	                    asked.append(url.split('?')[0]); return r.fulfill(path=str(f), headers={'access-control-allow-origin': '*', 'content-type': 'application/json'})
+1081928	                return r.abort()
+1081929	            ctx.route('**/*', route)
+1081931	            pg.on('pageerror', lambda e: errs.append('pageerror: ' + str(e)[:300]))
+1081932	            pg.on('console', lambda m: errs.append('console.' + m.type + ': ' + m.text[:300]) if m.type == 'error' else None)
+1081933	            pg.on('response', lambda r: errs.append('http ' + str(r.status) + ': ' + r.url.split('?')[0][-120:]) if r.status >= 400 else None)
+1081934	            port = srvs[tree].server_address[1]
+1081935	            pg.goto(f'http://127.0.0.1:{port}/pilot/index.html{query}{pose}', wait_until='load')
+1081936	            return ctx, pg, errs, asked
+1081938	            p = OUT / name; pg.screenshot(path=str(p)); h = hashlib.sha256(p.read_bytes()).hexdigest(); return {'file': str(p), 'sha256': h}
+1081939	        def frames(pg):
+1081940	            iv = pg.evaluate('''() => new Promise(res => { const t = []; let last = 0, n = 0; function f(now) { if (last) t.push(now - last); last = now; if (++n < 120) requestAnimationFrame(f); else res(t); } requestAnimationFrame(f); })''')
+1081941	            iv = sorted(iv); return {'frames': len(iv), 'p50_ms': round(statistics.median(iv), 1), 'p90_ms': round(iv[int(len(iv) * 0.9) - 1], 1)} if iv else {}
+1081942	        gl_info = '''() => { const c = document.createElement('canvas'), g = c.getContext('webgl'); if (!g) return { webgl: false };
+1081943	            const d = g.getExtension('WEBGL_debug_renderer_info'); return { webgl: true, renderer: d ? g.getParameter(d.UNMASKED_RENDERER_WEBGL) : g.getParameter(g.RENDERER) }; }'''
+1081944	        ready = '''() => { const a = PILOT.layer('grid') && PILOT.layer('grid')._api; return !!(a && a.state.subs.state === 'ready' && a.state['400'].state === 'ready'); }'''
+1081945	        # 1. base slice (before)
+1081946	        ctx, pg, errs, asked = page_for('base')
+1081947	        pg.wait_for_function(ready, timeout=60000); pg.wait_for_timeout(9000)
+1081948	        r = {'page': 'base d027a44 (before)', 'gl': pg.evaluate(gl_info), 'shot': shot(pg, 'st3-base-thorpe.png'), 'time': frames(pg), 'errors': errs[:8]}
+1081949	        report.append(r); ctx.close()
+1081950	        # 2. ST-3, WebGL, with build-up frames
+1081951	        ctx, pg, errs, asked = page_for('st3')
+1081952	        pg.wait_for_function(ready, timeout=60000)
+1081953	        pg.wait_for_function('() => PILOT.subdetail && PILOT.subdetail.stats().standing.some(s => s.phase !== "loading")', timeout=60000)
+1081954	        anim = []
+1081955	        for want in (1.6, 2.6, 3.8, 5.0):
+1081956	            pg.wait_for_function(f'() => Math.max(...PILOT.subdetail.stats().standing.map(s => s.t)) >= {want}', timeout=30000)
+1081957	            a = shot(pg, f'st3-webgl-anim-{want:.1f}s.png'); a['t_after_shot'] = round(pg.evaluate('() => Math.max(...PILOT.subdetail.stats().standing.map(s => s.t))'), 2); a['t'] = want; anim.append(a)
+1081958	        pg.wait_for_timeout(8000)
+1081959	        st = pg.evaluate('() => PILOT.subdetail.stats()')
+1081960	        r = {'page': 'ST-3 WebGL', 'gl': pg.evaluate(gl_info), 'mode': st['mode'], 'sites': st['sites'], 'refused': st['refused'],
+1081961	             'standing': [{k: s[k] for k in ('i', 'name', 'kv', 'fence', 'busbars', 'transformers', 'bays', 'towers', 'towersInfill', 'osm', 'phase', 'segs')} for s in st['standing']],
+1081962	             'cablesOut': st.get('cablesOut'), 'row': pg.evaluate('() => PILOT.subdetail.row()'),
+1081963	             'canvas': pg.evaluate('() => { const c = document.querySelector("canvas.p-subdetail-gl"); return c ? { w: c.width, h: c.height, display: c.style.display, prev: c.previousElementSibling && c.previousElementSibling.id } : null; }'),
+1081964	             'shot': shot(pg, 'st3-webgl-thorpe.png'), 'anim': anim, 'time': frames(pg), 'errors': errs[:8], 'asked': sorted(set(a for a in asked if 'kuiper-belt' in a or 'footprints' in a))}
+1081965	        # 3. ST-3, the 2D fallback
+1081966	        ctx, pg, errs, asked = page_for('st3', '?subgl=0')
+1081967	        pg.wait_for_function('() => PILOT.subdetail && PILOT.subdetail.stats().standing.some(s => s.phase === "orbit")', timeout=60000); pg.wait_for_timeout(1500)
+1081968	        r = {'page': 'ST-3 2D fallback (?subgl=0)', 'mode': st['mode'], 'frame': st['frame'], 'shot': shot(pg, 'st3-2d-thorpe.png'), 'time': frames(pg), 'errors': errs[:8]}
+1081969	        # 3b. ST-3, reduced motion: every model standing at once
+1081970	        ctx, pg, errs, asked = page_for('st3', '', None, POSE, True)
+1081971	        pg.wait_for_function('() => PILOT.subdetail && PILOT.subdetail.stats().standing.length >= 3 && PILOT.subdetail.stats().standing.every(s => s.phase !== "loading")', timeout=60000); pg.wait_for_timeout(600)
+1081972	        r = {'page': 'ST-3 WebGL, reduced motion', 'reduced': st['reduced'], 'phases': [[s['i'], s['phase'], round(s['t'], 2), s['end']] for s in st['standing']], 'shot': shot(pg, 'st3-webgl-reduced.png'), 'errors': errs[:8]}
+1081973	        # 3c. ST-3, turned to heading 232: row 530 (Thorpe Marsh Substation, 400 kV) and row 3459 in view
+1081974	        ctx, pg, errs, asked = page_for('st3', '', None, '#at=53.57809,-1.08390,68,232')
+1081975	        pg.wait_for_function('() => PILOT.subdetail && PILOT.subdetail.stats().standing.some(s => s.i === 530 && s.phase === "orbit")', timeout=90000); pg.wait_for_timeout(1000)
+1081976	        r = {'page': 'ST-3 WebGL, heading 232', 'sites': st['sites'], 'standing': [[s['i'], s['name'], s['bays'], s['towers'], s['busbars']] for s in st['standing']], 'shot': shot(pg, 'st3-webgl-thorpe-hdg232.png'), 'time': frames(pg), 'errors': errs[:8]}
+1081977	        # 4. ST-3, the layer switched off (the look as before)
+1081978	        ctx, pg, errs, asked = page_for('st3', '', {'p-subdetail-on': '0'})
+1081979	        r = {'page': 'ST-3 layer off', 'row': pg.evaluate('() => PILOT.subdetail ? PILOT.subdetail.row() : null'), 'shot': shot(pg, 'st3-off-thorpe.png'), 'time': frames(pg), 'errors': errs[:8]}
+1081981	    for s in srvs.values(): s.shutdown()
+1081982	    for s in sites.values(): shutil.rmtree(s, ignore_errors=True)
+1081983	    (OUT / 'report.json').write_text(json.dumps(report, indent=1))
+1081984	    for r in report: print(json.dumps(r)[:1500])
+1081985	    assert report[1]['mode'] in ('webgl', '2d') and report[1]['standing'], report[1]
+1081986	/* ST-4 (SEE-1) measurement, read only, Node, no browser, no network.
+1081987	   Runs See Through's SeeModel.substation (kuiper-belt see-through/202611020012/model.js, unmodified, blob f4f93e96)
+1081988	   for GridAtlas atlas-v9 rows given by index, with the inputs see3d.js gives it: the outline from the edition's
+1081989	   footprints file, the atlas-v9 line files, others within 6 km, and osm = null (none of these rows has a saved
+1081990	   Overpass answer, so this is what the model draws when the live Overpass call returns nothing).
+1081991	   Prints, per row: stats, the by-rule transformers and gantries with their positions in metres on the anchor's
+1081992	   tangent plane (x east, y north) and their heights, and the frame. Adapted from ST-1's /tmp/st1/scripts/site.cjs.
+1081993	   Usage: node byrule.cjs ST_DIR V9_DATA_DIR ROW [ROW...]  */
+1081996	const [stDir, gaData, ...rows] = process.argv.slice(2);
+1081998	const sub = JSON.parse(fs.readFileSync(path.join(gaData, 'grid_substations.geojson'))).features;
+1081999	const fpj = JSON.parse(fs.readFileSync(path.join(stDir, 'data/substations-footprints.odbl.json')));
+1082001	(fpj.f || []).forEach(r => { const ring = r[2]; let w = 180, s = 90, e = -180, nn = -90;
+1082002	  ring.forEach(p => { w = Math.min(w, p[0]); e = Math.max(e, p[0]); s = Math.min(s, p[1]); nn = Math.max(nn, p[1]); });
+1082004	const lines = {};
+1082005	for (const kv of ['400', '275', '220', '132', '66']) {
+1082007	  (JSON.parse(fs.readFileSync(path.join(gaData, 'grid_' + kv + 'kv.geojson'))).features || []).forEach(f => {
+1082008	    const g = f.geometry; if (!g) return;
+1082010	      let w = 180, s = 90, e = -180, nn = -90;
+1082011	      c.forEach(p => { w = Math.min(w, p[0]); e = Math.max(e, p[0]); s = Math.min(s, p[1]); nn = Math.max(nn, p[1]); });
+1082014	const others = (la, lo, km) => { const dla = km / 110.574, dn = km / (111.32 * Math.cos(la * Math.PI / 180));
+1082015	  return all.filter(o => o.bbox[2] > lo - dn && o.bbox[0] < lo + dn && o.bbox[3] > la - dla && o.bbox[1] < la + dla); };
+1082017	for (const r of rows.map(Number)) {
+1082018	  const f = sub[r], p = f.properties || {}, c = f.geometry.coordinates;
+1082019	  const rec = { i: r, name: p.name || '', lat: c[1], lon: c[0], volt: p.voltage || '' };
+1082020	  const ring = byI[r] ? byI[r].ring : null;
+1082021	  const m = SeeModel.substation(rec, { footprint: ring, lines, others: others(rec.lat, rec.lon, 6), osm: null });
+1082022	  // heights of the tallest vertex in each group kind (metres above that vertex's ground)
+1082023	  const top = {};
+1082024	  m.groups.forEach(g => { let hmax = 0;
+1082025	    for (let k = g.start; k < g.start + g.count; k++) { const o = k * 14; hmax = Math.max(hmax, m.v[o + 2], m.v[o + 9]); }
+1082026	    top[g.kind] = Math.max(top[g.kind] || 0, hmax); });
+1082027	  const counts = {}; m.groups.forEach(g => { counts[g.kind] = (counts[g.kind] || 0) + 1; });
+1082028	  out.push({ row: r, name: rec.name, volt: rec.volt, footprint: ring ? 'mapped, ' + ring.length + ' points' : 'none (estimated square)',
+1082029	    frame: { hw: +m.frame.hw.toFixed(1), hd: +m.frame.hd.toFixed(1), area_m2: Math.round(m.frame.area) },
+1082030	    stats: { fence: m.stats.fence, busbars: m.stats.busbars, transformers: m.stats.transformers, buildings: m.stats.buildings,
+1082031	      gantries: m.stats.gantries, bays: m.stats.bays, towers: m.stats.towers },
+1082032	    group_counts: counts, max_height_m_by_kind: Object.fromEntries(Object.entries(top).map(([k, v]) => [k, +v.toFixed(1)])),
+1082033	    end_s: +m.end.toFixed(2), check_ok: SeeModel.check(m).ok });
+1082035	# ST-4 (SEE-1): bearings and distances from the owner's Drone View pose to GridAtlas atlas-v9 substation rows, and their OS 5 km tiles.
+1082036	# WGS84 -> OSGB36 by the OS 7-parameter Helmert, then the OS Transverse Mercator: good to a few metres (row 530 lands 2 m from the manifest origin).
+1082037	# Usage: python3 -I rows.py <atlas-v9 grid_substations.geojson> ROW [ROW...]
+1082040	F = d['features']
+1082041	# OS GB: approximate WGS84 -> OSGB36 Helmert + TM projection (good to ~5 m; enough for 5 km tile membership)
+1082042	def wgs84_to_bng(lat, lon):
+1082043	    a,b = 6378137.0, 6356752.3142
+1082044	    e2 = 1-(b*b)/(a*a)
+1082045	    phi, lam = math.radians(lat), math.radians(lon)
+1082046	    nu = a/math.sqrt(1-e2*math.sin(phi)**2)
+1082047	    x = nu*math.cos(phi)*math.cos(lam); y = nu*math.cos(phi)*math.sin(lam); z = (1-e2)*nu*math.sin(phi)
+1082048	    tx,ty,tz = -446.448,125.157,-542.060; s=20.4894e-6
+1082049	    rx,ry,rz = [math.radians(v/3600) for v in (-0.1502,-0.2470,-0.8421)]
+1082050	    x2 = tx + (1+s)*x + (-rz)*y + (ry)*z
+1082051	    y2 = ty + (rz)*x + (1+s)*y + (-rx)*z
+1082052	    z2 = tz + (-ry)*x + (rx)*y + (1+s)*z
+1082053	    a,b = 6377563.396, 6356256.909
+1082054	    p = math.hypot(x2,y2); phi = math.atan2(z2, p*(1-e2))
+1082056	        nu = a/math.sqrt(1-e2*math.sin(phi)**2); phi = math.atan2(z2+e2*nu*math.sin(phi), p)
+1082057	    lam = math.atan2(y2,x2)
+1082058	    F0=0.9996012717; phi0=math.radians(49); lam0=math.radians(-2); N0=-100000; E0=400000
+1082059	    n=(a-b)/(a+b); nu=a*F0/math.sqrt(1-e2*math.sin(phi)**2); rho=a*F0*(1-e2)/(1-e2*math.sin(phi)**2)**1.5; eta2=nu/rho-1
+1082060	    M=b*F0*((1+n+1.25*n*n+1.25*n**3)*(phi-phi0)-(3*n+3*n*n+21/8*n**3)*math.sin(phi-phi0)*math.cos(phi+phi0)+(15/8*n*n+15/8*n**3)*math.sin(2*(phi-phi0))*math.cos(2*(phi+phi0))-35/24*n**3*math.sin(3*(phi-phi0))*math.cos(3*(phi+phi0)))
+1082061	    I=M+N0; II=nu/2*math.sin(phi)*math.cos(phi); III=nu/24*math.sin(phi)*math.cos(phi)**3*(5-math.tan(phi)**2+9*eta2); IIIA=nu/720*math.sin(phi)*math.cos(phi)**5*(61-58*math.tan(phi)**2+math.tan(phi)**4)
+1082062	    IV=nu*math.cos(phi); V=nu/6*math.cos(phi)**3*(nu/rho-math.tan(phi)**2); VI=nu/120*math.cos(phi)**5*(5-18*math.tan(phi)**2+math.tan(phi)**4+14*eta2-58*math.tan(phi)**2*eta2)
+1082063	    dl=lam-lam0
+1082064	    N=I+II*dl**2+III*dl**4+IIIA*dl**6; E=E0+IV*dl+V*dl**3+VI*dl**5
+1082065	    return E,N
+1082066	def tile5(E,N):
+1082067	    e100,n100=int(E//100000),int(N//100000)
+1082068	    # 100 km square letters (OS National Grid, A-Z without I)
+1082069	    l1i = (19 - n100) // 5 * 5 + (e100 + 10) // 5
+1082070	    l2i = (19 - n100) * 5 % 25 + e100 % 5
+1082071	    L='ABCDEFGHJKLMNOPQRSTUVWXYZ'
+1082072	    sq=L[l1i]+L[l2i]
+1082073	    ek=int(E%100000//10000); nk=int(N%100000//10000)
+1082074	    q=('n' if N%10000>=5000 else 's')+('e' if E%10000>=5000 else 'w')
+1082075	    return f"{sq}{ek}{nk}{q}"
+1082076	cam=(53.57809,-1.08390)
+1082077	cE,cN=wgs84_to_bng(*cam)
+1082078	print('camera', round(cE),round(cN), tile5(cE,cN))
+1082079	for i in map(int, sys.argv[2:]):
+1082080	    f=F[i]; lon,lat=f['geometry']['coordinates'][:2]; p=f['properties']
+1082081	    E,N=wgs84_to_bng(lat,lon)
+1082082	    dx,dy=E-cE,N-cN; brg=(math.degrees(math.atan2(dx,dy))+360)%360; dist=math.hypot(dx,dy)
+1082083	    print(i, round(lat,6), round(lon,6), round(E),round(N), tile5(E,N), {k:p.get(k) for k in ('name','voltage','operator')}, 'from camera: %.0f m bearing %.0f' % (dist,brg))
+1082084	"""V2-G: prove that a Grid Explorer build differs from its parent by words only (the bar's Walk labelled Glide).
+1082085	python3 -I check_words_only.py <parent folder> <child folder>
+1082086	Every file must be byte-identical, except four. In those four, undoing an explicit list of replacements (each must
+1082087	occur exactly once in the child) must give back the parent's bytes exactly. So the diff is those replacements and
+1082088	nothing else: label strings, comments, and the one #spd expression that prints 'glide' for the mode key 'walk'.
+1082089	Prints one line per file checked and a summary line; exit 0 only if every check passes.
+1082090	import hashlib, pathlib, sys
+1082091	C = "// Build 202612070939 (the owner, 7 December 2026): the first of these is labelled \"Glide\", because it is a 10 m/s glide;\n" \
+1082092	    "// \"walk\" now means only first person (View > First person, or V; Drone View's Walk here). Only the words change: its id\n" \
+1082093	    "// and mode key stay 'walk', with the same speed, camera and key 1, so every module and test that finds it works as before.\n"
+1082094	UNDO = {
+1082095	    'overlay.html': [
+1082096	        ('<button id="walk">Glide</button>', '<button id="walk">Walk</button>'),
+1082097	        ('<div id="info">Glide (1), Drone (2), Map (3).', '<div id="info">Walk (1), Drone (2), Map (3).'),
+1082098	        (C, ''),
+1082099	        ("${mode === 'walk' ? 'glide' : mode} · ", "${mode} · "),
+1082100	        ('Glide (1) to glide between them.', 'Walk (1) to walk between them.'),
+1082102	    'mod/menu-bar.js': [
+1082103	        ('with Glide (id walk), Drone\n// and Map at the right end.', 'with Walk, Drone and\n// Map at the right end.'),
+1082104	        ("{ make: 'Glide (1)', proxy: 'walk' }],   // the bar's 10 m/s glide (id walk); \"Walk (1)\" before 202612070939\n",
+1082105	         "{ make: 'Walk (1)', proxy: 'walk' }],\n"),
+1082106	        ('plus Walk (labelled Glide from 202612070939), Drone and Map', 'plus Walk, Drone and Map'),
+1082107	    'mod/walk-fps.js': [
+1082108	        ("// Build 202612070939 (dated child of 202612070220, which is unchanged): words only. The bar's 10 m/s view is labelled\n"
+1082109	         "// \"Glide\" (its id stays walk), so the help below names it so; first person itself is unchanged.\n", ''),
+1082110	        ('V, or Glide, Drone or Map, to leave.', 'V, or Walk, Drone or Map, to leave.'),
+1082111	    'mod/lidar-stream.js': [
+1082112	        ("and the Glide (id walk; \"Walk\" before build\n    // 202612070939), Drone and Build here buttons. The second word is only what the arrival line says.\n",
+1082113	         "and the Walk, Drone and Build here buttons.\n"),
+1082114	        ("[['walk', 'Glide'],", "[['walk', 'Walk'],"),
+1082115	def files(root):
+1082116	    return {p.relative_to(root).as_posix(): p for p in root.rglob('*') if p.is_file()}
+1082117	    old, new = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
+1082118	    fo, fn = files(old), files(new)
+1082120	    if set(fo) != set(fn):
+1082121	        print('FAIL file lists differ: only in parent', sorted(set(fo) - set(fn)), 'only in child', sorted(set(fn) - set(fo)))
+1082123	    same = 0
+1082124	    for rel in sorted(set(fo) & set(fn)):
+1082125	        a, b = fo[rel].read_bytes(), fn[rel].read_bytes()
+1082126	        if rel not in UNDO:
+1082128	                same += 1
+1082129	                print('FAIL differs but is not one of the four:', rel); ok = False
+1082130	        text = b.decode('utf-8')
+1082131	        for new_s, old_s in UNDO[rel]:
+1082132	            n = text.count(new_s)
+1082133	            if n != 1:
+1082134	                print(f'FAIL {rel}: expected the replacement exactly once, found {n}: {new_s[:60]!r}'); ok = False
+1082135	            text = text.replace(new_s, old_s, 1)
+1082136	        back = text.encode('utf-8')
+1082137	        good = back == a
+1082138	        print(('PASS ' if good else 'FAIL ') + f'{rel}: undoing {len(UNDO[rel])} replacements gives the parent byte for byte'
+1082139	              + f' (parent sha256 {hashlib.sha256(a).hexdigest()[:12]}, child {hashlib.sha256(b).hexdigest()[:12]})')
+1082141	    print(f'PASS {same} other files byte-identical' if ok else f'{same} other files byte-identical')
+1082142	    print(f'words-only check: {"PASSED" if ok else "FAILED"} ({len(fo)} files in the parent, {len(fn)} in the child)')
+1082145	"""No browser: checks test_glide.py before a browser run is spent. (1) Every JavaScript snippet parses (node --check).
+1082146	(2) evaluate() passes on a synthetic good record and fails on each of a set of broken ones (each break must turn
+1082147	exactly the expected checks red). python3 -I selftest_glide_eval.py"""
+1082148	import copy, json, pathlib, subprocess, sys, tempfile
+1082149	sys.path.insert(0, '/tmp/vk/build/V2-G')
+1082150	import test_glide as T
+1082151	d = pathlib.Path(tempfile.mkdtemp(prefix='v2g-js-'))
+1082153	for name in ('WORDS', 'LAYOUT', 'STATE', 'ALT', 'ARRIVED', 'REC_START', 'REC_END'):
+1082154	    f = d / f'{name}.js'; f.write_text('const f = ' + getattr(T, name) + ';\n')
+1082155	    r = subprocess.run(['node', '--check', str(f)], capture_output=True, text=True)
+1082156	    print(('ok   ' if r.returncode == 0 else 'FAIL ') + f'js parses: {name}' + ('' if r.returncode == 0 else ' ' + r.stderr[:300]))
+1082157	    bad += r.returncode != 0
+1082158	lay = lambda w, h: {'w': w, 'h': h, 'views': [], 'about_right': 230.0, 'first_view_left': 260.0, 'last_view_right': w - 2.0, 'nav_scroll': w, 'nav_client': w, 'texts_fit': True}
+1082159	G = lambda: {'pitch': 80, 'zoom': 18.5, 'lit': ['walk'], 'spd': 'glide · 10 m/s · 36 km/h', 'fps_on': False}
+1082161	    n = {
+1082162	        'words': {'bar': 'Glide', 'bar_title': None, 'bar_aria': None, 'in_views': True, 'views': ['Glide', 'Drone', 'Map'],
+1082163	                  'view_items': ['Glide (1)', 'Drone (2)', 'Map (3)'], 'fps_item': 'First person', 'fps_title': 'First-person walk, eye at 1.7 m (V)',
+1082164	                  'help_served': 'Glide (1), Drone (2), Map (3). W A S D ...', 'help_live': 'x', 'spd': 'map · 300 m/s · 1080 km/h'},
+1082165	        'layout': {'sizes': {k: lay(*map(int, k.split('x'))) for k in ('390x844', '360x800', '430x932', '844x390')}},
+1082166	        'glide tapped': {**G(), 'arrived': ['Arrived (Glide): measured ground for tile ...']},
+1082167	        'glide speed (W held 3 s)': {'frames': 7, 'moving_frames': 6, 'median_mps': 10.0, 'min_mps': 10.0, 'max_mps': 10.0, 'total_m': 6.0},
+1082168	        'key 3 then 1': {'after3': {'pitch': 0, 'zoom': 14, 'lit': ['map2d'], 'spd': 'map · 300 m/s · 1080 km/h', 'fps_on': False}, 'after1': G()},
+1082169	        'key 2 then View > Glide (1)': {'after2': {'pitch': 60, 'zoom': 16.5, 'lit': ['drone'], 'spd': 'drone · 60 m/s · 216 km/h', 'fps_on': False}, 'after_item': G(), 'menu_open': '', 'opened_by_tap': 'View'},
+1082170	        'controls help': {'opened': 'Help', 'text': 'ControlsGlide (1), Drone (2), Map (3). W A S D ...'},
+1082171	        'View > First person': {'on': True, 'yaw': -20, 'eye': 1.701, 'ground': 50, 'pitch': 82, 'info': 'First-person walk. Eye 1.7 m ... V, or Glide, Drone or Map, to leave. ...', 'state': {}, 'opened_by_tap': 'View'},
+1082172	        'Glide tapped while walking': G(),
+1082173	        'L page errors': {'errors': []},
+1082174	        'Walk here (walk=1)': {'on': True, 'yaw': 90.0, 'eye': 1.7, 'pitch': 82, 'state': {'pitch': 82, 'zoom': 22.3, 'lit': ['walk-fps'], 'spd': 'map · 300 m/s · 1080 km/h', 'fps_on': True},
+1082175	                               'started': True, 'bar': 'Glide', 'back_text': '‹ Back to Drone View', 'errors': []},
+1082176	    o = copy.deepcopy(n)
+1082177	    o['words'].update(bar='Walk', views=['Walk', 'Drone', 'Map'], view_items=['Walk (1)', 'Drone (2)', 'Map (3)'], help_served='Walk (1), Drone (2), Map (3). W A S D ...')
+1082178	    o['glide tapped'].update(spd='walk · 10 m/s · 36 km/h', arrived=['Arrived (Walk): measured ground for tile ...'])
+1082179	    o['Walk here (walk=1)'].update(bar='Walk')
+1082180	    return {T.NEW: n, T.OLD: o}
+1082181	res = T.evaluate(good())
+1082182	red = [l for l, g in res if not g]
+1082183	print(('ok   ' if not red else 'FAIL ') + f'synthetic good record: {len(res) - len(red)} of {len(res)} checks pass' + ('' if not red else ' ' + json.dumps(red)))
+1082184	bad += bool(red)
+1082185	def breaks():
+1082186	    def b(fn, expect):
+1082187	        R = good(); fn(R); return R, expect
+1082188	    N, O = T.NEW, T.OLD
+1082189	    yield b(lambda R: R[N]['words'].update(bar='Walk', views=['Walk', 'Drone', 'Map']), 'L the bar reads')
+1082190	    yield b(lambda R: R[N]['words'].update(bar_title='Walk over the map'), 'L no tooltip')
+1082191	    yield b(lambda R: R[N]['words'].update(view_items=['Walk (1)', 'Drone (2)', 'Map (3)']), 'L View menu')
+1082192	    yield b(lambda R: R[N]['controls help'].update(text='ControlsWalk (1), Drone (2), Map (3).'), 'L Controls help')
+1082193	    yield b(lambda R: R[N]['layout']['sizes']['360x800'].update(last_view_right=371.0), 'L the bar fits')
+1082194	    yield b(lambda R: R[N]['glide tapped'].update(spd='walk · 10 m/s · 36 km/h'), 'L Glide tapped: pitch')
+1082195	    yield b(lambda R: R[O]['glide tapped'].update(pitch=70), "L Glide tapped: the same camera")
+1082196	    yield b(lambda R: R[N]['glide speed (W held 3 s)'].update(median_mps=0.0), 'L glide speed')
+1082197	    yield b(lambda R: R[N]['glide tapped'].update(arrived=['Arrived (Walk): x']), 'L the LiDAR arrival')
+1082198	    yield b(lambda R: R[N]['key 3 then 1'].update(after1=None), 'L key 1')
+1082199	    yield b(lambda R: R[N]['key 2 then View > Glide (1)'].update(menu_open='View'), 'L a touch tap on "View"')
+1082200	    yield b(lambda R: R[N]['View > First person'].update(eye=0.0), 'L View > First person')
+1082201	    yield b(lambda R: R[N]['View > First person'].update(info='First-person walk. ... V, or Walk, Drone or Map, to leave.'), "L first person's help")
+1082202	    yield b(lambda R: R[N]['Glide tapped while walking'].update(fps_on=True), 'L Glide tapped while walking')
+1082203	    yield b(lambda R: R[N]['Walk here (walk=1)'].update(yaw=0.0), 'H Walk here (walk=1)')
+1082204	    yield b(lambda R: R[N]['Walk here (walk=1)']['state'].update(lit=['walk', 'walk-fps']), 'H Walk here lands')
+1082205	    yield b(lambda R: R[N]['Walk here (walk=1)'].update(back_text=None), 'H Walk here: the same')
+1082206	    yield b(lambda R: R[N]['L page errors'].update(errors=['TypeError: x']), 'no page errors')
+1082207	    yield b(lambda R: R[N]['key 2 then View > Glide (1)'].update(opened_by_tap='File'), 'L a touch tap on "View"')
+1082208	    yield b(lambda R: R[N]['View > First person'].update(opened_by_tap='File'), 'L View > First person')
+1082209	    yield b(lambda R: R[N]['controls help'].update(opened=''), 'L Controls help')
+1082210	    yield b(lambda R: R[N]['View > First person'].update(on=False), 'L Glide tapped while walking')
+1082211	    yield b(lambda R: R[N].update({'L ERROR': {'error': 'Timeout'}}), 'no page errors')
+1082212	    yield b(lambda R: R[N].pop('glide speed (W held 3 s)'), 'L glide speed')
+1082213	for R, expect in breaks():
+1082214	    res = T.evaluate(R)
+1082215	    red = [l for l, g in res if not g]
+1082216	    good_break = len(red) >= 1 and any(l.startswith(expect) for l in red)
+1082217	    print(('ok   ' if good_break else 'FAIL ') + f'break "{expect}" turns red: {[l[:40] for l in red]}')
+1082218	    bad += not good_break
+1082219	print(f'selftest: {"PASSED" if not bad else "FAILED"} ({bad} problems)')
+1082221	"""V2-G browser probes: Grid Explorer 202612070939 (the bar's Walk labelled "Glide", words only) against its parent
+1082222	202612070220 (the control). Headless Chromium, 390x844 (the bar also at 360x800, 430x932 and 844x390), touch
+1082223	(is_mobile, has_touch; taps are touch taps). Network routed locally as in GE1's /tmp/vk/build/GE1/test_walk.py: both
+1082224	builds from a read-only snapshot of the branch head's committed bytes (git archive), MapLibre 4.7.1 from npm, GridAtlas
+1082225	data from the gridatlas clone, the Terrarium DEM from GE1's synthetic sloped tile; everything else refused (imagery,
+1082226	EA WCS, Overpass).
+1082227	Probes, on each build:
+1082228	  L  words and layout, then the glide: the bar's view buttons, the View menu, the Controls help, first person's button;
+1082229	     the bar at four sizes; Glide tapped (camera, lit button, speed line, the LiDAR arrival line); the glide's speed with
+1082230	     W held (each frame's move over its capped frame time); key 3 then 1; key 2 then View > Glide (1); View > First
+1082231	     person (first person on, eye height, its help); Glide tapped while walking.
+1082232	  H  Drone View's Walk here: walk=1, bearing 90 and a back address: first person, facing 90, eye 1.7 m; the glide not
+1082233	     lit and the page still in its map view (speed line "map ·"); the back link.
+1082234	Prints one JSON line per probe, then PASS/FAIL lines and "N passed, M failed". Exit 0 only if every check passes.
+1082235	Lesson kept (WALK-2): a measured 0.0 is a result; missing values are tested with `is None`, never with `or`.
+1082236	import hashlib, json, pathlib, sys, time
+1082239	SNAP = pathlib.Path('/tmp/vk/build/V2-G/snap')
+1082243	OLD, NEW = '202612070220', '202612070939'
+1082244	OUT = pathlib.Path('/tmp/vk/build/V2-G/shots')
+1082248	T0 = time.time()
+1082259	        return serve(route, SNAP / u[len('https://globalgrid2050.com/'):])
+1082268	    def __init__(self, b, build, q='', walking=False):
+1082273	        self.p.route('**/*', router)
+1082276	        # a page that starts walking (walk=1) moves the camera every frame, so the map never reports loaded(): wait for the walk
+1082278	        # Headless Chromium keeps an emulated mouse pointer at (0, 0), over the menu bar's "File" title (run 1's picture shows
+1082279	        # File in its hover look before any tap). After a touch tap opened View, a fake mouse move from that pointer
+1082280	        # "entered" File, and the menu's desktop hover-to-switch opened File instead (run 1, in both builds). A phone has
+1082281	        # no resting pointer: park it over the map, clear of every control, before anything is tapped.
+1082282	        self.p.mouse.move(195, 420)
+1082288	    def tap(self, sel):
+1082289	        self.p.tap(sel, timeout=15000)
+1082292	    print(json.dumps({'build': build, 'probe': name, 't': round(time.time() - T0), **kw}), flush=True)
+1082293	WORDS = """async () => {
+1082294	  const t = e => e ? e.textContent.trim() : null, w = document.getElementById('walk'), fps = document.getElementById('walk-fps');
+1082295	  const item = k => t(SIM.menu.element(k));
+1082296	  const html = await (await fetch('overlay.html')).text(), m = html.match(/<div id="info">([^<]*)</);
+1082297	  return { bar: t(w), bar_title: w.getAttribute('title'), bar_aria: w.getAttribute('aria-label'), in_views: !!w.closest('#sim-menu .gm-views'),
+1082298	    views: [...document.querySelectorAll('#sim-menu .gm-views button')].map(t),
+1082299	    view_items: [item('walk-item'), item('drone-item'), item('map-item')], fps_item: t(fps), fps_title: fps ? fps.getAttribute('title') : null,
+1082300	    help_served: m ? m[1] : null, help_live: t(document.getElementById('info')), spd: t(document.getElementById('spd')) };
+1082301	LAYOUT = """() => {
+1082302	  const r = e => { const b = e.getBoundingClientRect(); return [+b.left.toFixed(1), +b.top.toFixed(1), +b.right.toFixed(1), +b.bottom.toFixed(1)]; };
+1082303	  const nav = document.getElementById('sim-menu'), titles = [...nav.querySelectorAll('.gm-title')], views = [...nav.querySelectorAll('.gm-views button')];
+1082304	  return { w: innerWidth, h: innerHeight, views: views.map(b => [b.textContent.trim(), r(b)]), about_right: r(titles[titles.length - 1])[2],
+1082305	    first_view_left: r(views[0])[0], last_view_right: r(views[views.length - 1])[2], nav_scroll: nav.scrollWidth, nav_client: nav.clientWidth,
+1082306	    texts_fit: views.every(b => b.scrollWidth <= b.clientWidth + 0.5) };
+1082307	STATE = """() => { const m = SIM.map, lit = id => { const e = document.getElementById(id); return !!(e && e.classList.contains('on')); };
+1082308	  return { pitch: +m.getPitch().toFixed(2), zoom: +m.getZoom().toFixed(3), lit: ['walk', 'drone', 'map2d', 'walk-fps'].filter(lit),
+1082309	    spd: document.getElementById('spd').textContent, fps_on: walkFps.state().on }; }"""
+1082310	ALT = """() => { const m = SIM.map, cp = m.transform.getCameraPosition(), s = walkFps.state();
+1082311	  return { on: s.on, yaw: s.yaw, eye: s.ground == null ? null : +(cp.altitude - s.ground).toFixed(3), ground: s.ground, pitch: +m.getPitch().toFixed(2),
+1082312	    info: document.getElementById('info').textContent.slice(0, 400) }; }"""
+1082313	ARRIVED = "() => window.__lidarStream ? [...window.__lidarStream.tiles.values()].map(t => t.arrived || null).filter(v => v !== null) : null"
+1082314	REC_START = """() => { const rec = []; let stop = false;
+1082315	  const f = t => { const c = SIM.map.getCenter(); rec.push([t, c.lng, c.lat]); if (!stop) requestAnimationFrame(f); };
+1082316	  requestAnimationFrame(f); window.__v2g = { rec, end() { stop = true; } }; }"""
+1082317	REC_END = """() => { const r = __v2g.rec; __v2g.end(); const v = []; let total = 0;
+1082318	  for (let i = 1; i < r.length; i++) {
+1082319	    const k = 111320 * Math.cos(r[i - 1][2] * Math.PI / 180), d = Math.hypot((r[i][1] - r[i - 1][1]) * k, (r[i][2] - r[i - 1][2]) * 111320);
+1082320	    const dt = Math.min(0.1, (r[i][0] - r[i - 1][0]) / 1000); total += d; if (d > 1e-6 && dt > 0) v.push(d / dt); }
+1082321	  v.sort((a, b) => a - b);
+1082322	  return { frames: r.length, moving_frames: v.length, median_mps: v.length ? +v[v.length >> 1].toFixed(3) : null,
+1082323	    min_mps: v.length ? +v[0].toFixed(3) : null, max_mps: v.length ? +v[v.length - 1].toFixed(3) : null, total_m: +total.toFixed(2) }; }"""
+1082325	    if time.time() - T0 > 470:   # brun stops a run at 600 s (a failure, not a retry): keep time to print the summary
+1082326	        say(build, name + ' ERROR', error='not run: time budget (470 s) spent')
+1082329	        say(build, name + ' ERROR', error=str(e)[:400])
+1082330	def probe_L(b, build):
+1082331	    shot = build == NEW
+1082332	    def L():
+1082334	            P.p.wait_for_function('window.__lidarStream', timeout=20000)
+1082335	        say(build, 'words', **P.ev(WORDS))
+1082336	        sizes = {}
+1082337	        for w, h in ((390, 844), (360, 800), (430, 932), (844, 390)):
+1082338	            P.p.set_viewport_size({'width': w, 'height': h}); P.wait(400)
+1082339	            sizes[f'{w}x{h}'] = P.ev(LAYOUT)
+1082340	        P.p.set_viewport_size({'width': 390, 'height': 844}); P.wait(600)
+1082341	        say(build, 'layout', sizes=sizes)
+1082342	        P.p.screenshot(path=str(OUT / f'{build}-bar.png'), clip={'x': 0, 'y': 0, 'width': 390, 'height': 64})
+1082343	        P.tap('#walk'); P.wait(2600)
+1082344	        st = P.ev(STATE)
+1082345	        say(build, 'glide tapped', **st, arrived=P.ev(ARRIVED))
+1082346	        P.ev(REC_START); P.p.keyboard.down('w'); P.wait(3000); P.p.keyboard.up('w'); P.wait(700)
+1082347	        say(build, 'glide speed (W held 3 s)', **P.ev(REC_END))
+1082348	        P.p.keyboard.press('3'); P.wait(2600); s3 = P.ev(STATE)
+1082349	        P.p.keyboard.press('1'); P.wait(2600)
+1082350	        say(build, 'key 3 then 1', after3=s3, after1=P.ev(STATE))
+1082351	        # From here each step is guarded on its own (run 1: one failed tap stopped every later step, in both builds).
+1082352	        def open_view(tag):
+1082353	            # the person's way: a touch tap on the "View" title; what it opened is recorded. If it opened anything else,
+1082354	            # the menu's own hook opens View so that the steps after it still run (the check reads opened_by_tap).
+1082355	            P.tap('#sim-menu .gm-title[data-menu="View"]'); P.wait(600)
+1082356	            got = P.ev('SIM.menu.openName()')
+1082357	            if got != 'View':
+1082358	                P.ev("SIM.menu.open('View')"); P.wait(400)
+1082359	            return got
+1082360	        def view_item():
+1082361	            P.p.keyboard.press('2'); P.wait(2600); s2 = P.ev(STATE)
+1082362	            opened = open_view('item')
+1082363	            if shot:
+1082364	                P.p.screenshot(path=str(OUT / f'{build}-view-menu.png'))
+1082365	            P.tap('.gm-panel[data-menu="View"] button[data-key="walk-item"]'); P.wait(2600)
+1082366	            say(build, 'key 2 then View > Glide (1)', after2=s2, opened_by_tap=opened, after_item=P.ev(STATE), menu_open=P.ev('SIM.menu.openName()'))
+1082367	        guard(build, 'L view item', view_item)
+1082368	        P.ev('SIM.menu.close()'); P.wait(300)
+1082369	        def controls():
+1082370	            P.tap('#help-toggle'); P.wait(600)
+1082371	            help_text = P.ev("document.getElementById('help').textContent")
+1082372	            opened = P.ev('SIM.menu.openName()')
+1082373	                P.p.screenshot(path=str(OUT / f'{build}-controls-help.png'))
+1082374	            say(build, 'controls help', opened=opened, text=help_text[:300])
+1082375	        guard(build, 'L controls', controls)
+1082376	        def first_person():
+1082377	            opened = open_view('fps')
+1082378	            P.tap('.gm-panel[data-menu="View"] #walk-fps'); P.wait(3000)
+1082379	            a = P.ev(ALT); P.ev('SIM.menu.close()'); P.wait(300)
+1082380	            say(build, 'View > First person', **a, opened_by_tap=opened, state=P.ev(STATE))
+1082381	                P.p.screenshot(path=str(OUT / f'{build}-first-person.png'))
+1082382	        guard(build, 'L first person', first_person)
+1082383	        def glide_while_walking():
+1082384	            if not P.ev('walkFps.state().on'):      # only if first person could not be entered above; the check reads that step
+1082385	                P.ev('walkFps.enter()'); P.wait(3000)
+1082386	            P.tap('#walk'); P.wait(2600)
+1082387	            say(build, 'Glide tapped while walking', **P.ev(STATE))
+1082388	        guard(build, 'L glide while walking', glide_while_walking)
+1082389	        say(build, 'L page errors', errors=P.errs[:3])
+1082391	    guard(build, 'L', L)
+1082392	def probe_H(b, build):
+1082395	        P = Page(b, build, q=f'?lon=-1.7611949&lat=51.1871717&bearing=90&walk=1&back={quote(back, safe="")}', walking=True)
+1082396	        P.wait(1500)
+1082397	        a = P.ev(ALT)
+1082398	        say(build, 'Walk here (walk=1)', on=a['on'], yaw=None if a['yaw'] is None else round(a['yaw'], 2), eye=a['eye'], pitch=a['pitch'],
+1082399	            state=P.ev(STATE), started=P.ev('SIM.walkHere.started'), bar=P.ev("document.getElementById('walk').textContent"),
+1082401	        if build == NEW:
+1082402	            P.p.screenshot(path=str(OUT / f'{build}-walk-here.png'))
+1082403	    guard(build, 'H', H)
+1082404	    files = {f: hashlib.sha256((SNAP / 'energy-transition-simulator' / NEW / f).read_bytes()).hexdigest()[:16]
+1082405	             for f in ('overlay.html', 'mod/menu-bar.js', 'mod/walk-fps.js', 'mod/lidar-stream.js')}
+1082406	    print(json.dumps({'snapshot': str(SNAP), 'child_sha256_16': files}), flush=True)
+1082408	        for build in (NEW, OLD):
+1082409	            probe_L(b, build)
+1082410	            probe_H(b, build)
+1082411	    checks = evaluate(R)
+1082412	    passed = sum(1 for _, good in checks if good)
+1082415	    print(f'# {round(time.time() - T0)} s; {passed} passed, {len(checks) - passed} failed', flush=True)
+1082416	    (OUT / 'results.json').write_text(json.dumps(R, indent=1))
+1082417	    sys.exit(0 if passed == len(checks) else 1)
+1082418	def evaluate(R):
+1082420	    g = lambda d, probe, key: (d.get(probe) or {}).get(key)
+1082421	    near = lambda v, x, tol: v is not None and abs(v - x) <= tol
+1082422	    W, Wo = n.get('words') or {}, o.get('words') or {}
+1082423	    lay = (n.get('layout') or {}).get('sizes') or {}
+1082424	    gt, gto = n.get('glide tapped') or {}, o.get('glide tapped') or {}
+1082425	    sp, spo = n.get('glide speed (W held 3 s)') or {}, o.get('glide speed (W held 3 s)') or {}
+1082426	    k31, k2 = n.get('key 3 then 1') or {}, n.get('key 2 then View > Glide (1)') or {}
+1082427	    fp, gw = n.get('View > First person') or {}, n.get('Glide tapped while walking') or {}
+1082428	    h, ho = n.get('Walk here (walk=1)') or {}, o.get('Walk here (walk=1)') or {}
+1082429	    glide = lambda s: bool(s) and near(s.get('pitch'), 80, 0.5) and near(s.get('zoom'), 18.5, 0.05) and s.get('lit') == ['walk'] and s.get('spd') == 'glide · 10 m/s · 36 km/h'
+1082430	    lay_ok = lambda L: bool(L) and L['last_view_right'] <= L['w'] + 0.5 and L['about_right'] <= L['first_view_left'] + 0.5 and L['nav_scroll'] <= L['nav_client'] + 1 and L['texts_fit']
+1082431	    arrived = gt.get('arrived')
+1082432	    help_panel = g(n, 'controls help', 'text')
+1082433	    print(json.dumps({'note': 'Controls panel shows the default help', 'value': help_panel is not None and 'Glide (1), Drone (2), Map (3).' in help_panel}), flush=True)
+1082435	        ('L the bar reads Glide, Drone, Map (control: Walk, Drone, Map), in the menu bar\'s view group',
+1082436	         W.get('bar') == 'Glide' and W.get('views') == ['Glide', 'Drone', 'Map'] and W.get('in_views') is True and Wo.get('views') == ['Walk', 'Drone', 'Map']),
+1082437	        ('L no tooltip or label on the button still says Walk', all(v is None or ('Walk' not in v) for v in (W.get('bar_title'), W.get('bar_aria')))),
+1082438	        ('L View menu: "Glide (1)", "Drone (2)", "Map (3)"; first person keeps "First person" and its tooltip',
+1082439	         W.get('view_items') == ['Glide (1)', 'Drone (2)', 'Map (3)'] and W.get('fps_item') == 'First person' and W.get('fps_title') == 'First-person walk, eye at 1.7 m (V)'),
+1082440	        ('L Controls help: "Glide (1), Drone (2), Map (3)." as served (control: "Walk (1), ..."); the Controls panel shows no "Walk (1)"',
+1082441	         (W.get('help_served') or '').startswith('Glide (1), Drone (2), Map (3).') and (Wo.get('help_served') or '').startswith('Walk (1), Drone (2), Map (3).')
+1082442	         and help_panel is not None and 'Walk (1)' not in help_panel and g(n, 'controls help', 'opened') == 'Help'),
+1082443	        ('L the bar fits at 390x844, 360x800, 430x932 and 844x390 (inside the screen, after About, no overflow, text not clipped)',
+1082444	         len(lay) == 4 and all(lay_ok(L) for L in lay.values())),
+1082445	        ('L Glide tapped: pitch 80, zoom 18.5, Glide lit, "glide · 10 m/s · 36 km/h"', glide(gt)),
+1082446	        ('L Glide tapped: the same camera as the control\'s Walk (control said "walk · 10 m/s · 36 km/h")',
+1082447	         near(gt.get('pitch'), gto.get('pitch') if gto.get('pitch') is not None else -99, 0.5) and near(gt.get('zoom'), gto.get('zoom') if gto.get('zoom') is not None else -99, 0.05)
+1082448	         and gto.get('spd') == 'walk · 10 m/s · 36 km/h'),
+1082449	        ('L glide speed with W: 10 m/s a frame (median), the same as the control', near(sp.get('median_mps'), 10, 0.2) and near(spo.get('median_mps'), sp.get('median_mps') if sp.get('median_mps') is not None else -99, 0.2)),
+1082450	        ('L the LiDAR arrival line says "Arrived (Glide)" (control: "Arrived (Walk)")',
+1082451	         arrived is not None and any(a.startswith('Arrived (Glide)') for a in arrived) and not any(a.startswith('Arrived (Walk)') for a in arrived)
+1082452	         and gto.get('arrived') is not None and any(a.startswith('Arrived (Walk)') for a in gto.get('arrived'))),
+1082453	        ('L key 1 is the glide (after key 3: map)', glide(k31.get('after1')) and (k31.get('after3') or {}).get('lit') == ['map2d']),
+1082454	        ('L a touch tap on "View" opens View; its "Glide (1)" is the glide (after key 2: drone); the menu closes',
+1082455	         k2.get('opened_by_tap') == 'View' and glide(k2.get('after_item')) and (k2.get('after2') or {}).get('lit') == ['drone'] and k2.get('menu_open') == ''),
+1082456	        ('L View > First person (touch taps): first person on, eye 1.70 m (within 0.15)', fp.get('opened_by_tap') == 'View' and fp.get('on') is True and near(fp.get('eye'), 1.7, 0.15)),
+1082457	        ('L first person\'s help: "First-person walk", "V, or Glide, Drone or Map, to leave"',
+1082458	         (fp.get('info') or '').startswith('First-person walk.') and 'V, or Glide, Drone or Map, to leave' in (fp.get('info') or '')),
+1082459	        ('L Glide tapped while walking (entered from View > First person): first person off, the glide on (as before)',
+1082460	         fp.get('on') is True and gw.get('fps_on') is False and glide(gw)),
+1082461	        ('H Walk here (walk=1): first person on, facing 90, eye 1.70 m (within 0.15)', h.get('on') is True and near(h.get('yaw'), 90, 1) and near(h.get('eye'), 1.7, 0.15) and h.get('started') is True),
+1082462	        ('H Walk here lands in first person, not the glide: Glide not lit, the page in its map view ("map ·")',
+1082463	         'walk' not in ((h.get('state') or {}).get('lit') or ['walk']) and 'walk-fps' in ((h.get('state') or {}).get('lit') or []) and ((h.get('state') or {}).get('spd') or '').startswith('map ·') and h.get('bar') == 'Glide'),
+1082464	        ('H Walk here: the same as the control (on, facing, lit, view) and the back link', ho.get('on') is True and ho.get('yaw') == h.get('yaw')
+1082465	         and (ho.get('state') or {}).get('lit') == (h.get('state') or {}).get('lit') and ((ho.get('state') or {}).get('spd') or '').startswith('map ·')
+1082466	         and (h.get('back_text') or '').endswith('Back to Drone View')),
+1082467	        ('no page errors and no probe errors in the candidate', not any(v.get('errors') for v in n.values() if isinstance(v, dict)) and not any(k.endswith('ERROR') for k in n)),
+1082468	    return [(label, bool(good)) for label, good in checks]
+1082469	// V2-G: the bar's Walk labelled "Glide" changes words only. Node, no browser: TF7's harness (tf7harness.mjs, WALK-2's copy
+1082470	// with once('moveend')) runs each build's own overlay.html movement block and mod/walk-fps.js against a stand-in map.
+1082471	//   node test_glide_twin.mjs <parent build folder> <child build folder> [fps]
+1082472	// One scripted session is played on both builds, frame for frame: the bar's button, keys W and Shift, keys 1 2 3, the
+1082473	// joystick with a cancelled touch, first person (its button), walking, then the bar's button pressed while walking.
+1082474	// After every step it records the mode, the lit buttons, the camera (centre, zoom, pitch, bearing), first person's state
+1082475	// and the words in #spd and #info. Every number must be identical in the two builds; every word must be identical except
+1082476	// the expected renames. Then the absolute values: the glide is pitch 80, zoom 18.5, 10 m/s (30 with Shift).
+1082477	// Last line: "glide twin: N passed, M failed". Exit 1 on any failure.
+1082479	import fsMod from 'node:fs';
+1082480	import vmMod from 'node:vm';
+1082481	const [OLD, NEW] = [process.argv[2], process.argv[3]], FPS = Number(process.argv[4] || 60);
+1082482	let pass = 0, fail = 0; const ok = (what, cond, got) => { if (cond) pass++; else fail++; console.log(`${cond ? '  ok  ' : '  FAIL'} ${what}${got === undefined ? '' : ': ' + got}`); };
+1082483	function session(dir) {
+1082484	  const p = openBuild(dir, { center: [-1.78, 51.215], zoom: 15, pitch: 55, bearing: -20, maxZoom: 20 });
+1082485	  const snaps = [];
+1082486	  const snap = name => {
+1082487	    const s = p.st, w = p.walk();
+1082488	    snaps.push({ name, mode: p.pageMode(), lit: p.lit().join(','), lng: s.center.lng, lat: s.center.lat, zoom: s.zoom, pitch: s.pitch, bearing: s.bearing,
+1082489	      fps: { on: w.on, lon: w.lon, lat: w.lat, yaw: w.yaw, pitch: w.pitch, eyeZ: w.eyeZ, loop: w.loop },
+1082490	      spd: p.byId.spd.textContent, info: p.byId.info.textContent, camLog: p.log.length });
+1082491	  const run = ms => p.run(ms, FPS);
+1082492	  run(500); snap('start');
+1082493	  p.click('walk'); run(1000); snap('bar button pressed');
+1082494	  const a = [p.st.center.lng, p.st.center.lat];
+1082495	  p.key('w', 'down'); run(2000); p.key('w', 'up'); run(300); snap('2 s of W');
+1082496	  const d1 = p.dist(a, [p.st.center.lng, p.st.center.lat]);
+1082497	  const b = [p.st.center.lng, p.st.center.lat];
+1082498	  p.key('Shift', 'down'); p.key('w', 'down'); run(1000); snap('W with Shift'); p.key('w', 'up'); p.key('Shift', 'up'); run(300); snap('Shift released');
+1082499	  const d2 = p.dist(b, [p.st.center.lng, p.st.center.lat]);
+1082500	  const j = p.byId.joy.rect, jx = j.left + j.width / 2, jy = j.top + j.height * 0.08;
+1082501	  p.pointer('joy', 'pointerdown', jx, jy); p.pointer('joy', 'pointermove', jx, jy); run(1000); snap('joystick pushed');
+1082502	  p.pointer('joy', 'pointercancel', jx, jy); const c = [p.st.center.lng, p.st.center.lat]; run(1500); snap('touch cancelled');
+1082503	  const d3 = p.dist(c, [p.st.center.lng, p.st.center.lat]);
+1082504	  p.key('2'); run(1000); snap('key 2'); p.key('1'); run(1000); snap('key 1'); p.key('3'); run(1000); snap('key 3'); p.key('1'); run(1000); snap('key 1 again');
+1082505	  p.click('walk-fps'); run(1500); snap('first person on');
+1082506	  p.key('w', 'down'); run(2000); p.key('w', 'up'); run(1500); snap('first person: 2 s of W');
+1082507	  p.click('walk'); run(1500); snap('bar button pressed while walking');
+1082508	  p.click('walk-fps'); run(1500); p.key('v'); run(1500); snap('first person, then V');
+1082509	  return { snaps, d1, d2, d3 };
+1082510	const o = session(OLD), n = session(NEW);
+1082511	const NUM = ['mode', 'lit', 'lng', 'lat', 'zoom', 'pitch', 'bearing', 'camLog'];
+1082512	const RENAMES = [['walk · ', 'glide · '], ['V, or Walk, Drone or Map, to leave', 'V, or Glide, Drone or Map, to leave']];
+1082513	const renamed = t => RENAMES.reduce((s, [a, b]) => s.split(a).join(b), t);
+1082514	ok('the same steps were played on both', o.snaps.length === n.snaps.length && o.snaps.length > 10, `${o.snaps.length} and ${n.snaps.length}`);
+1082515	let numDiff = [], wordDiff = [];
+1082516	o.snaps.forEach((s, i) => {
+1082517	  const t = n.snaps[i];
+1082518	  for (const k of NUM) if (s[k] !== t[k]) numDiff.push(`${s.name}: ${k} ${s[k]} vs ${t[k]}`);
+1082519	  if (JSON.stringify(s.fps) !== JSON.stringify(t.fps)) numDiff.push(`${s.name}: first person ${JSON.stringify(s.fps)} vs ${JSON.stringify(t.fps)}`);
+1082520	  for (const k of ['spd', 'info']) if (renamed(s[k]) !== t[k]) wordDiff.push(`${s.name}: ${k} ${JSON.stringify(s[k].slice(0, 80))} vs ${JSON.stringify(t[k].slice(0, 80))}`);
+1082521	ok('every mode, lit button, camera number and first-person state identical at every step', numDiff.length === 0, numDiff.slice(0, 3).join(' | ') || `${o.snaps.length} steps`);
+1082522	ok('every word identical except the renames', wordDiff.length === 0, wordDiff.slice(0, 3).join(' | ') || 'walk · -> glide ·; V, or Walk -> V, or Glide');
+1082523	const N = name => n.snaps.find(s => s.name === name), O = name => o.snaps.find(s => s.name === name);
+1082524	ok('child: the bar button glides at pitch 80, zoom 18.5, button lit', N('bar button pressed').pitch === 80 && N('bar button pressed').zoom === 18.5 && N('bar button pressed').lit === 'walk', `${N('bar button pressed').pitch}, ${N('bar button pressed').zoom}, lit ${N('bar button pressed').lit}`);
+1082525	ok('child: #spd reads "glide · 10 m/s · 36 km/h"', N('bar button pressed').spd === 'glide · 10 m/s · 36 km/h', N('bar button pressed').spd);
+1082526	ok('parent (control): #spd read "walk · 10 m/s · 36 km/h"', O('bar button pressed').spd === 'walk · 10 m/s · 36 km/h', O('bar button pressed').spd);
+1082527	const exp1 = FPS >= 10 ? 20 : 2 * FPS * 1.0, exp2 = FPS >= 10 ? 30 : 1 * FPS * 3.0;
+1082528	ok(`glide speed: 2 s of W moves ${exp1} m in both`, Math.abs(n.d1 - exp1) < 0.6 && n.d1 === o.d1, `${n.d1.toFixed(2)} m and ${o.d1.toFixed(2)} m`);
+1082529	ok(`with Shift: 1 s moves ${exp2} m in both; #spd says 30 m/s`, Math.abs(n.d2 - exp2) < 0.9 && n.d2 === o.d2 && N('W with Shift').spd === 'glide · 30 m/s · 108 km/h', `${n.d2.toFixed(2)} m and ${o.d2.toFixed(2)} m; ${N('W with Shift').spd}`);
+1082530	ok('joystick lets go after a cancelled touch, both', n.d3 === 0 && o.d3 === 0, `${n.d3} m and ${o.d3} m`);
+1082531	ok('key 1 is the glide again (pitch 80, zoom 18.5, "glide ·")', N('key 1').pitch === 80 && N('key 1').zoom === 18.5 && N('key 1').spd.startsWith('glide · 10 m/s'), `${N('key 1').pitch}, ${N('key 1').zoom}, ${N('key 1').spd}`);
+1082532	ok('keys 2 and 3 unchanged (drone 60 / 16.5, map 0 / 14)', N('key 2').pitch === 60 && N('key 2').zoom === 16.5 && N('key 3').pitch === 0 && N('key 3').zoom === 14 && N('key 2').spd.startsWith('drone ·') && N('key 3').spd.startsWith('map ·'), `${N('key 2').spd}; ${N('key 3').spd}`);
+1082533	const f = N('first person: 2 s of W');
+1082534	ok('first person (its own button) still walks, entered here from the glide (whose button stays lit, as in the parent)', f.fps.on === true && f.lit.split(',').includes('walk-fps') && f.lit === O('first person: 2 s of W').lit, `on ${f.fps.on}, lit ${f.lit}`);
+1082535	ok("first person's words: still \"First-person walk\", and now \"V, or Glide, Drone or Map, to leave\"", f.info.startsWith('First-person walk.') && f.info.includes('V, or Glide, Drone or Map, to leave'), f.info.slice(0, 60) + ' ...');
+1082536	const g = N('bar button pressed while walking');
+1082537	ok('the bar button pressed while walking leaves first person and glides (as before)', g.fps.on === false && g.lit === 'walk' && g.mode === 'walk' && g.pitch === 80, `on ${g.fps.on}, lit ${g.lit}, pitch ${g.pitch}`);
+1082538	// Drone View's "Walk here": overlay.html?lon&lat&bearing&walk=1 runs mod/walk-here.js, which calls walkFps.enter() once the map
+1082539	// has loaded. The page opens in its map view (mode 'map'), so the walk must be first person, never the bar's glide.
+1082540	function walkHereRun(dir) {
+1082541	  const p = openBuild(dir, { center: [-1.7611949, 51.1871717], zoom: 15, pitch: 55, bearing: 90, maxZoom: 20 });
+1082542	  Object.assign(p.ctx, { URL, URLSearchParams, location: { search: '?lon=-1.7611949&lat=51.1871717&bearing=90&walk=1' } });
+1082543	  p.map.areTilesLoaded = () => true;
+1082544	  vmMod.runInContext(fsMod.readFileSync(dir + '/mod/walk-here.js', 'utf8'), p.ctx);
+1082545	  p.run(3000, FPS);
+1082546	  const w = p.walk();
+1082547	  return { on: w.on, yaw: w.yaw, mode: p.pageMode(), lit: p.lit().join(','), pitch: p.st.pitch, zoom: p.st.zoom, started: vmMod.runInContext('SIM.walkHere && SIM.walkHere.started', p.ctx), spd: p.byId.spd.textContent };
+1082548	const ho = walkHereRun(OLD), hn = walkHereRun(NEW);
+1082549	ok('walk=1 (walk-here.js): first person on, facing the bearing 90, in both', hn.on === true && hn.started === true && Math.abs(hn.yaw - 90) < 1e-9 && ho.on === true && ho.yaw === hn.yaw, `child on ${hn.on} yaw ${hn.yaw}; parent on ${ho.on} yaw ${ho.yaw}`);
+1082550	ok('walk=1 lands in first person, not the glide: the page stays in its map view, the Glide button not lit', hn.mode === 'map' && !hn.lit.split(',').includes('walk') && hn.lit.split(',').includes('walk-fps') && hn.spd.startsWith('map ·'), `mode ${hn.mode}, lit ${hn.lit}, #spd ${hn.spd}`);
+1082551	ok('walk=1: the same in parent and child (mode, lit, camera)', JSON.stringify({ ...ho, spd: 0 }) === JSON.stringify({ ...hn, spd: 0 }), JSON.stringify(ho));
+1082552	console.log(`glide twin (${FPS} fps): ${pass} passed, ${fail} failed`);
+1082554	// Drone View joystick / FAST bug test: real touch through Chromium's input pipeline (CDP), phone viewport 390x844.
+1082555	// usage: node joytest.mjs <site dir> <label> [out.json]
+1082558	const [siteDir, label, outFile] = process.argv.slice(2);
+1082559	const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json',
+1082560	  '.png': 'image/png', '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml' };
+1082563	    const srv = http.createServer((req, rsp) => {
+1082564	      let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+1082565	      let f = path.join(root, p); if (!f.startsWith(path.resolve(root))) { rsp.writeHead(403); return rsp.end(); }
+1082566	      if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
+1082567	      if (!fs.existsSync(f)) { rsp.writeHead(404); return rsp.end(); }
+1082568	      rsp.writeHead(200, { 'content-type': TYPES[path.extname(f)] || 'application/octet-stream', 'cache-control': 'no-store' });
+1082569	      fs.createReadStream(f).pipe(rsp);
+1082570	    }).listen(0, '127.0.0.1', () => res(srv.address().port));
+1082571	const LAT = 53.71, LON = -1.13, AGL = 320, HDG = 242;   // the owner's 09:37 screenshot: near Eggborough, heading 242, 320 m
+1082572	const port = await serve(path.resolve(siteDir));
+1082573	const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome', headless: true });
+1082574	const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true,
+1082575	  reducedMotion: 'no-preference', serviceWorkers: 'block',
+1082576	  userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1' });
+1082577	await ctx.route(url => !/^https?:\/\/127\.0\.0\.1[:/]/.test(url.toString()), r => r.abort());
+1082579	const errors = [], warns = [];
+1082580	page.on('pageerror', e => errors.push(String(e).slice(0, 300)));
+1082581	page.on('console', m => { const t = m.text(); if (m.type() === 'error' && !/Failed to load resource|net::ERR/.test(t)) errors.push(t.slice(0, 300)); if (/^PILOT /.test(t)) warns.push(t.slice(0, 300)); });
+1082582	await page.goto(`http://127.0.0.1:${port}/pilot/index.html#at=${LAT},${LON},${AGL},${HDG}`);
+1082583	await page.waitForFunction(() => window.PILOT && PILOT.stick && PILOT.cam && PILOT.camLL, null, { timeout: 60000 });
+1082584	await page.waitForTimeout(2500);
+1082585	// sampler: one row per animation frame while recording
+1082586	await page.evaluate(() => {
+1082587	  window.__S = []; window.__rec = false;
+1082588	  (function loop() {
+1082589	    if (window.__rec) {
+1082590	      const c = PILOT.camLL();
+1082591	      __S.push({ t: performance.now(), v: PILOT.cam.speed, yaw: PILOT.cam.yaw, z: PILOT.cam.z, lat: c.lat, lon: c.lon, agl: c.agl,
+1082592	        hud: (document.getElementById('h-spd') || {}).textContent, boost: PILOT.boost ? PILOT.boost() : null,
+1082593	        ax: PILOT.stick.axes(), sent: PILOT.stick.sent(), hover: PILOT.hovering ? PILOT.hovering() : null,
+1082594	        note: (document.getElementById('note') || {}).hidden ? '' : (document.getElementById('note') || {}).textContent });
+1082595	const geo = await page.evaluate(() => {
+1082596	  const box = s => { const n = document.querySelector(s); if (!n) return null; const r = n.getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height, cx: r.left + r.width / 2, cy: r.top + r.height / 2 }; };
+1082597	  const disc = document.querySelector('#p-bl .p-stick-disc'), knob = document.getElementById('knob');
+1082598	  return { disc: box('#p-bl .p-stick-disc'), fast: box('#p-fast'), fwd: box('#p-stick-fwd'), back: box('#p-stick-back'), rail: box('#joy-rail'),
+1082599	    R: Math.max(1, disc.getBoundingClientRect().width / 2 - knob.offsetWidth / 4), fastText: getComputedStyle(document.getElementById('p-fast'), '::after').content,
+1082600	    fastLabel: document.getElementById('p-fast').getAttribute('aria-label'), module: PILOT.stick.version, law: PILOT.law ? { K: PILOT.law.K, V_MAX: PILOT.law.V_MAX, BOOST: PILOT.law.BOOST, CURVE: PILOT.law.CURVE, TURN_LOCK: PILOT.law.TURN_LOCK, TAU_UP: PILOT.law.TAU_UP, STOP_S: PILOT.law.STOP_S } : null,
+1082601	    feel: PILOT.feel ? PILOT.feel.state().auto : null };
+1082602	const cdp = await ctx.newCDPSession(page);
+1082603	const active = new Map();
+1082604	async function sendTouch(kind) {
+1082605	  const pts = [...active].map(([id, p]) => ({ x: p.x, y: p.y, id, radiusX: 8, radiusY: 8, force: 1 }));
+1082606	  if (!pts.length) return cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+1082607	  return cdp.send('Input.dispatchTouchEvent', { type: kind, touchPoints: pts });
+1082608	const down = (id, x, y) => { active.set(id, { x, y }); return sendTouch('touchStart'); };
+1082609	const move = (id, x, y) => { active.set(id, { x, y }); return sendTouch('touchMove'); };
+1082610	// Chrome's CDP releases the points a touchEnd lists (a touchMove that leaves a point out does not release it)
+1082611	const up = id => { const p = active.get(id); active.delete(id); return cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: p ? [{ x: p.x, y: p.y, id, radiusX: 8, radiusY: 8, force: 1 }] : [] }); };
+1082612	async function drag(id, x0, y0, x1, y1, ms = 120, steps = 6) {
+1082613	  for (let i = 1; i <= steps; i++) { await move(id, x0 + (x1 - x0) * i / steps, y0 + (y1 - y0) * i / steps); await page.waitForTimeout(ms / steps); }
+1082614	const wait = ms => page.waitForTimeout(ms);
+1082615	async function rec(on) { if (on) await page.evaluate(() => { __S = []; __rec = true; }); else return page.evaluate(() => { __rec = false; return __S; }); }
+1082616	async function reset() {
+1082617	  active.clear(); await sendTouch('touchEnd').catch(() => {});
+1082618	  await page.evaluate(({ LAT, LON, AGL, HDG }) => { PILOT.stick.release(); PILOT.stop(); if (PILOT.boost) PILOT.boost(false);
+1082619	    return PILOT.flyTo(LAT, LON, { alt: AGL, dist: 0, hdg: HDG, pitch: -0.3, instant: true, source: 'test', beacon: false }).catch(() => 0); }, { LAT, LON, AGL, HDG });
+1082620	  await wait(600);
+1082621	  await page.waitForFunction(() => PILOT.hovering(), null, { timeout: 8000 }).catch(() => {});
+1082622	// summaries of a recording
+1082623	function stats(S, t0 = -Infinity, t1 = Infinity) {
+1082624	  const s = S.filter(r => r.t >= t0 && r.t <= t1); if (s.length < 2) return null;
+1082625	  const T = s[s.length - 1].t - s[0].t;
+1082626	  let dist = 0, turn = 0; for (let i = 1; i < s.length; i++) {
+1082627	    const dN = (s[i].lat - s[i - 1].lat) * 111320, dE = (s[i].lon - s[i - 1].lon) * 111320 * Math.cos(s[i].lat * Math.PI / 180);
+1082628	    dist += Math.hypot(dN, dE); let d = s[i].yaw - s[i - 1].yaw; turn += d; }
+1082629	  const gaps = s.slice(1).map((r, i) => r.t - s[i].t).sort((a, b) => a - b);
+1082630	  const vmean = s.reduce((a, r) => a + r.v, 0) / s.length;
+1082631	  return { ms: Math.round(T), vMean: +vmean.toFixed(2), vMax: +Math.max(...s.map(r => r.v)).toFixed(2), kmhMean: Math.round(vmean * 3.6),
+1082632	    groundMps: +(dist / (T / 1000)).toFixed(2), ratio: vmean > 0.5 ? +((dist / (T / 1000)) / vmean).toFixed(3) : null,
+1082633	    turnDegS: +((turn * 180 / Math.PI) / (T / 1000)).toFixed(1), fps: +(1000 / (gaps[Math.floor(gaps.length / 2)] || 16.7)).toFixed(1),
+1082634	    gapP90: +(gaps[Math.floor(gaps.length * 0.9)] || 0).toFixed(1), agl: Math.round(s[s.length - 1].agl), hud: [...new Set(s.map(r => r.hud))].slice(0, 6) };
+1082635	function timeTo(S, t0, frac, target) { const r = S.find(x => x.t >= t0 && x.v >= frac * target); return r ? Math.round(r.t - t0) : null; }
+1082637	R.geometry = geo;
+1082638	const D = geo.disc, Rpx = geo.R;
+1082639	// T1: FAST alone, from a hover
+1082640	await reset(); await rec(true);
+1082641	let tA = await page.evaluate(() => performance.now());
+1082642	await down(2, geo.fast.cx, geo.fast.cy); await wait(3000); await up(2); await wait(800);
+1082643	let S = await rec(false);
+1082644	R.T1_fast_alone = { held_ms: 3000, ...stats(S), boostSeen: S.some(r => r.boost), notes: [...new Set(S.map(r => r.note).filter(Boolean))] };
+1082645	// T2: stick full forward, then FAST added with a second finger, then FAST let go, then stick let go
+1082646	await down(1, D.cx, D.cy); tA = await page.evaluate(() => performance.now());
+1082647	await drag(1, D.cx, D.cy, D.cx, D.cy - (Rpx + 12));
+1082648	await wait(4000);
+1082649	const tB = await page.evaluate(() => performance.now());
+1082650	await down(2, geo.fast.cx, geo.fast.cy); await wait(4000);
+1082651	const tC = await page.evaluate(() => performance.now());
+1082652	await up(2); await wait(3000);
+1082653	const tD = await page.evaluate(() => performance.now());
+1082654	await up(1); await wait(2500);
+1082655	const tE = await page.evaluate(() => performance.now());
+1082656	S = await rec(false);
+1082657	const vStick = stats(S, tB - 1000, tB), vBoost = stats(S, tC - 1000, tC), vAfter = stats(S, tD - 1000, tD);
+1082658	const hoverAt = S.find(r => r.t > tD && r.hover);
+1082659	R.T2_stick_then_fast = { stickOnly_last1s: vStick, withFast_last1s: vBoost, fastLetGo_last1s: vAfter,
+1082660	  ms_to_first_motion: (() => { const r = S.find(x => x.t >= tA && x.v > 1); return r ? Math.round(r.t - tA) : null; })(), ms_to_50pct: timeTo(S, tA, 0.5, vStick.vMean), ms_to_90pct: timeTo(S, tA, 0.9, vStick.vMean),
+1082661	  fast_ms_to_90pct_of_gain: (() => { const g = vStick.vMean + 0.9 * (vBoost.vMean - vStick.vMean); const r = S.find(x => x.t >= tB && x.v >= g); return r ? Math.round(r.t - tB) : null; })(),
+1082662	  release_ms_to_hover: hoverAt ? Math.round(hoverAt.t - tD) : null, whole: stats(S, tA, tD) };
+1082663	// T3: response curve, straight up, deflection as a share of the stick radius
+1082664	R.T3_curve = [];
+1082665	for (const f of [0.15, 0.25, 0.35, 0.5, 0.65, 0.8, 1.0]) {
+1082666	  await reset(); await rec(true);
+1082667	  await down(1, D.cx, D.cy); const t0 = await page.evaluate(() => performance.now());
+1082668	  await drag(1, D.cx, D.cy, D.cx, D.cy - f * Rpx); await wait(2600);
+1082669	  const ax1 = await page.evaluate(() => ({ stick: PILOT.stick.axes(), sent: PILOT.stick.sent() }));
+1082670	  const t1 = await page.evaluate(() => performance.now()); await up(1); await wait(200);
+1082671	  S = await rec(false); const st = stats(S, t1 - 600, t1);
+1082672	  R.T3_curve.push({ deflection: f, px: Math.round(f * Rpx), axes: ax1.stick, steadyKmh: st && st.kmhMean, steadyMps: st && st.vMean,
+1082673	    ms_to_90pct: st && st.vMean > 0.2 ? timeTo(S, t0, 0.9, st.vMean) : null });
+1082674	// T3b: full push with the thumb off the vertical (thumbs arc): 20 and 45 degrees to the right
+1082675	R.T3b_offaxis = [];
+1082676	for (const deg of [0, 20, 45]) {
+1082677	  const a = deg * Math.PI / 180, dx = Math.sin(a) * (Rpx + 12), dy = -Math.cos(a) * (Rpx + 12);
+1082678	  await down(1, D.cx, D.cy); await drag(1, D.cx, D.cy, D.cx + dx, D.cy + dy); await wait(2600);
+1082679	  const ax1 = await page.evaluate(() => PILOT.stick.axes());
+1082680	  R.T3b_offaxis.push({ degFromVertical: deg, steadyKmh: st.kmhMean, turnDegS: st.turnDegS, axes: ax1 });
+1082681	// T4: turning on the spot, sideways deflection
+1082682	R.T4_turn = [];
+1082683	for (const f of [0.35, 0.5, 0.75, 1.0]) {
+1082684	  await down(1, D.cx, D.cy); await drag(1, D.cx, D.cy, D.cx + f * Rpx, D.cy); await wait(2000);
+1082685	  S = await rec(false); const st = stats(S, t1 - 1000, t1);
+1082686	  R.T4_turn.push({ deflection: f, turnDegS: st.turnDegS, kmh: st.kmhMean });
+1082687	// T5: thumb put down on the upper edge of the ring (on the "up" chevron) and held still, then slid up 15 px
+1082688	await down(1, D.cx, D.y + 12); await wait(1500);
+1082689	let knob1 = await page.evaluate(() => document.getElementById('knob').style.transform);
+1082690	const t5a = await page.evaluate(() => performance.now());
+1082691	await drag(1, D.cx, D.y + 12, D.cx, D.y - 3); await wait(2000);
+1082692	let knob2 = await page.evaluate(() => document.getElementById('knob').style.transform);
+1082693	const t5b = await page.evaluate(() => performance.now()); await up(1); await wait(300);
+1082694	R.T5_touch_on_rim = { heldStill: { knob: knob1, ...stats(S, t5a - 800, t5a) }, slidUp15px: { knob: knob2, ...stats(S, t5b - 600, t5b) } };
+1082695	// T6: the forward arrow button alone, then FAST with a second finger
+1082696	await down(1, geo.fwd.cx, geo.fwd.cy); await wait(3000);
+1082697	const t6a = await page.evaluate(() => performance.now());
+1082698	await down(2, geo.fast.cx, geo.fast.cy); await wait(3000);
+1082699	const t6b = await page.evaluate(() => performance.now());
+1082700	await up(2); await up(1); await wait(300);
+1082701	R.T6_forward_button = { fwdOnly: stats(S, t6a - 800, t6a), fwdPlusFast: stats(S, t6b - 800, t6b),
+1082702	  gap_fwd_to_fast_px: Math.round(geo.fast.y - (geo.fwd.y + geo.fwd.h)) };
+1082703	// T7: slow frames: the same full push with the processor slowed (phone-like frame times)
+1082704	R.T7_slow_frames = [];
+1082705	for (const rate of [1, 4, 8]) {
+1082706	  await reset();
+1082707	  await cdp.send('Emulation.setCPUThrottlingRate', { rate });
+1082708	  await rec(true);
+1082709	  await down(1, D.cx, D.cy); await drag(1, D.cx, D.cy, D.cx, D.cy - (Rpx + 12)); await wait(3500);
+1082710	  const t1 = await page.evaluate(() => performance.now()); await up(1); await wait(300);
+1082711	  S = await rec(false);
+1082712	  await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 });
+1082713	  const st = stats(S, t1 - 1500, t1);
+1082714	  R.T7_slow_frames.push({ cpuSlowdown: rate, fps: st.fps, frameGapP90ms: st.gapP90, hudKmh: st.kmhMean, trueGroundKmh: Math.round(st.groundMps * 3.6), ratio: st.ratio });
+1082715	R.T9_heights = [];
+1082716	for (const h of [40, 100, 320, 1000]) {
+1082717	  await page.evaluate(({ LAT, LON, h, HDG }) => { PILOT.stick.release(); PILOT.stop(); return PILOT.flyTo(LAT, LON, { alt: h, dist: 0, hdg: HDG, pitch: -0.3, instant: true, source: 'test', beacon: false }).catch(() => 0); }, { LAT, LON, h, HDG });
+1082718	  await wait(700); await rec(true);
+1082719	  await down(1, D.cx, D.cy); await drag(1, D.cx, D.cy, D.cx, D.cy - (Rpx + 12)); await wait(2500);
+1082720	  const ta = await page.evaluate(() => performance.now());
+1082721	  await down(2, geo.fast.cx, geo.fast.cy); await wait(2500);
+1082722	  const tb = await page.evaluate(() => performance.now()); await up(2); await up(1); await wait(300);
+1082723	  S = await rec(false); const a = stats(S, ta - 600, ta), b = stats(S, tb - 600, tb);
+1082724	  R.T9_heights.push({ agl: h, fullStickKmh: a.kmhMean, withFastKmh: b.kmhMean, aglAfter: b.agl });
+1082725	R.errors = errors.slice(0, 10); R.coreWarnings = warns.slice(0, 10);
+1082726	R.label = label;
+1082727	const out = JSON.stringify(R, null, 1);
+1082728	if (outFile) fs.writeFileSync(outFile, out);
+1082731	process.exit(0);
+1082732	// FLY-1 (owner addendum 77, 7 Dec 2026 10:39): "The map is glitchy with black marks in satellite view at times use a mjs file
+1082733	// to study ways in which the flight in satellite drone view can be smoother if necessary use more of the grid explorer style
+1082734	// for flying and populating detail only when hovering".
+1082735	// What this is: a Node module that replays Drone View flights through Drone View's OWN imagery code, read from pilot.js at
+1082736	// cosmic 25f97a2 with `git show` (never checked out) and run in a vm sandbox: tileXY, tileLL, srcOpen, retryAt, tileDone,
+1082737	// tileImg, tileAbandon, tileGeo, geoOf, tileAncestor, tileOrder, zFine, tileWindow, tileLevels, pumpPrefetch, tileSweep,
+1082738	// pruneTiles, setBasis, projV, drawTriV, drawLevel and drawSat, imported by name; the report prints each one's line range.
+1082739	// Only the browser around them is simulated: the clock, the Image element (a tile answers after a latency drawn from a
+1082740	// profile, inside the page's own in-flight cap), and a canvas that records each imagery triangle drawSat draws (clip, then
+1082741	// drawImage). A grid of screen points then says, frame by frame, what each point of the ground shows: imagery and at which
+1082742	// zoom, or nothing (the ground colour #020507 under the stylised wire: a black mark).
+1082743	// The strategies are written as patches to those same functions (text replacements that must match exactly once, plus a
+1082744	// few helpers), so the one that wins is already the shape of the change to pilot.js:
+1082745	//   (a) today; (b) the nearest loaded parent tile scaled up instead of black (and the parents asked for first);
+1082746	//   (c) coarser detail while moving fast, full detail when hovering; (d) prefetch along the heading;
+1082747	//   (e) priority by screen area, and what has left the screen cancelled; (f) Grid Explorer's way (MapLibre GL 4.7.1, the
+1082748	//   library its overlay.html loads: quadtree cover of the view with coarser tiles far away, the nearest loaded parent up to
+1082749	//   10 levels, 16 requests in parallel, requests that leave the view aborted); and three more the replays found:
+1082750	//   (w) the fine window reaches the bottom of the screen (the low band), (n) a mesh quad crossing the near plane is cut,
+1082751	//   not dropped, and a coarse floor out to the horizon (the far ground, ST-2's near-black at 2,500 m); and combinations.
+1082752	// --sheet tests ST-2's reading of the live sheet (8 to 14 % near-black at 2,500 m, tilt 35, no tile failed) against the code.
+1082753	// Run:   node flight-tiles.mjs                     every flight x strategy x latency profile; tables on stdout
+1082754	//        node flight-tiles.mjs --quick             fewer flights (a smoke run)
+1082755	//        node flight-tiles.mjs --json out.json     the numbers as JSON too;  --only a,b,bc  a subset of strategies
+1082756	//        node flight-tiles.mjs --sheet             only the satellite-sheet check (ST-2's near-black share at 2,500 m)
+1082757	//        PILOT_JS=<pkg>/pilot.js node pkgrun.mjs out-pkg.json   the package itself through every flight (the study's pkg column);
+1082758	//        node summarise.mjs <out.json> a w b ...   the tables of FLY-1-STUDY.md
+1082759	// Env:   COSMIC=/home/claude/cosmic REF=25f97a2    where pilot.js is read from (git show REF:tools/explore/theme/pilot.js)
+1082760	//        PILOT_JS=<file>                           read this pilot.js instead (a package's: the same flights through the fix)
+1082761	// Honest scope: flat ground (relief is ignored for coverage), no decode or raster time, no failed tiles (the live checks had
+1082762	// none), HTTP/2 assumed (the page's own cap of 12 in flight is the only concurrency limit; --net-cap 6 tries HTTP/1.1's six).
+1082763	// Latency profiles come from the live imagery checks (IG5's and V2-QA's run logs), stated in LATENCY below. Lane FLY-1. Apache-2.0.
+1082764	const ARGS = process.argv.slice(2);
+1082765	const arg = (k, d) => { const i = ARGS.indexOf(k); return i >= 0 ? ARGS[i + 1] : d; };
+1082766	const has = k => ARGS.includes(k);
+1082767	const COSMIC = process.env.COSMIC || '/home/claude/cosmic', REF = process.env.REF || '25f97a2';
+1082768	const SRC = process.env.PILOT_JS ? fs.readFileSync(process.env.PILOT_JS, 'utf8')
+1082769	  : execFileSync('git', ['-C', COSMIC, 'show', `${REF}:tools/explore/theme/pilot.js`], { encoding: 'utf8', maxBuffer: 64 << 20 });
+1082770	const SRC_NAME = process.env.PILOT_JS ? process.env.PILOT_JS : `cosmic ${REF}:tools/explore/theme/pilot.js`;
+1082771	// ------------------------------------------------------------------------------------------------ 1. import by name
+1082772	const LINES = SRC.split('\n');
+1082773	const lineStart = []; { let o = 0; for (const l of LINES) { lineStart.push(o); o += l.length + 1; } }
+1082774	const lineOf = off => { let lo = 0, hi = lineStart.length - 1; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (lineStart[m] <= off) lo = m; else hi = m - 1; } return lo + 1; };
+1082775	function braceEnd(src, from) {   // index after the brace that closes the first '{' at or after from (strings and comments skipped)
+1082776	  let i = src.indexOf('{', from), depth = 0, st = null;
+1082777	  for (; i < src.length; i++) {
+1082778	    const c = src[i], n = src[i + 1];
+1082779	    if (st === '//') { if (c === '\n') st = null; continue; }
+1082780	    if (st === '/*') { if (c === '*' && n === '/') { st = null; i++; } continue; }
+1082781	    if (st) { if (c === '\\') { i++; continue; } if (c === st) st = null; continue; }
+1082782	    if (c === '/' && n === '/') { st = '//'; i++; continue; }
+1082783	    if (c === '/' && n === '*') { st = '/*'; i++; continue; }
+1082784	    if (c === "'" || c === '"' || c === '`') { st = c; continue; }
+1082785	    if (c === '{') depth++; else if (c === '}' && --depth === 0) return i + 1;
+1082786	  throw new Error('unbalanced braces after ' + from);
+1082787	const IMPORTED = {};
+1082788	function fn(name) {
+1082789	  const m = new RegExp('^[ \\t]*function ' + name + '\\s*\\(', 'm').exec(SRC);
+1082790	  if (!m) throw new Error(`${SRC_NAME} has no function ${name}`);
+1082791	  const a = m.index + m[0].indexOf('function'), b = braceEnd(SRC, a);
+1082792	  IMPORTED[name] = [lineOf(a), lineOf(b - 1)];
+1082793	  return SRC.slice(a, b);
+1082794	function varLine(name) {   // a one-line `var NAME ...;` statement, as written
+1082795	  const m = new RegExp('^[ \\t]*var ' + name + '\\b[^\\n]*', 'm').exec(SRC);
+1082796	  if (!m) throw new Error(`${SRC_NAME} has no var ${name}`);
+1082797	  IMPORTED['var ' + name] = [lineOf(m.index), lineOf(m.index)];
+1082798	  return m[0].trim();
+1082799	const VARS = ['SAT', 'cam', 'flight', 'satFails', 'tiles', 'lat0', 'imgPause', 'TILE_RETRY', 'RAD', 'TILE_MAX', 'GEO', 'ancK', 'orderCache', 'ZFINE', 'Wd', 'NEAR',
+1082800	  'lastMissing', 'VX', 'gstat', 'levelGot'];
+1082801	const FNS = ['clamp', 'toLocal', 'toLL', 'tileXY', 'tileLL', 'retryAt', 'srcOpen', 'tileWake', 'tileDone', 'tileImg', 'tileAbandon', 'tileGeo', 'geoOf',
+1082802	  'tileAncestor', 'tileOrder', 'zFine', 'tileWindow', 'tileLevels', 'prefetchArrival', 'preDrop', 'pumpPrefetch', 'tileSweep', 'pruneTiles',
+1082803	  'ground', 'setBasis', 'projV', 'drawTriV', 'drawLevel', 'drawSat'];
+1082804	// a package's pilot.js (PILOT_JS) may carry more: imported when present, so the same flights replay through the fix
+1082805	const VARS_OPT = ['turn', 'MOVE_T', 'CLIP', 'floorLast'], FNS_OPT = ['askBase', 'motionK', 'floorWindow', 'clipQuad'];
+1082806	const hasVar = n => new RegExp('^[ \\t]*var ' + n + '\\b', 'm').test(SRC), hasFn = n => new RegExp('^[ \\t]*function ' + n + '\\s*\\(', 'm').test(SRC);
+1082807	const BASE = { vars: VARS.concat(VARS_OPT.filter(hasVar)).map(varLine), fns: Object.fromEntries(FNS.concat(FNS_OPT.filter(hasFn)).map(n => [n, fn(n)])) };
+1082808	// ------------------------------------------------------------------------------------------------ 2. the browser around it
+1082809	// Latency profiles (seconds; a tile's latency is median x e^(sigma N(0,1)), seeded). From the live imagery checks:
+1082810	//   runner: the satellite sheet on GitHub's runners (V2-QA logs sheet-dv6-*.log, r47791886427-sheet-*.log; IG5-SHEET lines):
+1082811	//           34 to 43 tiles per cell, cells 3.4 to 3.7 s apart of which at least 1.5 s is the "no new tile" settle, so <= ~2.1 s
+1082812	//           for 3 to 4 rounds of 12: <= ~0.6 s a tile, in Chromium and WebKit alike. Median 0.45 s, sigma 0.35.
+1082813	//   slow:   the slowest live check (IG5-LIVE webkit, 2026-12-07T09:49:44Z: 43 tiles, "seconds": 8.0 including the boot and the
+1082814	//           1.5 s settle): read as the worst case, about 4 rounds in ~6.5 s, so ~1.6 s a round. Median 1.2 s, sigma 0.6
+1082815	//           (a phone on a weak signal is in this range; an assumption, not a measurement of a phone).
+1082816	const LATENCY = { runner: { med: 0.45, sigma: 0.35 }, slow: { med: 1.2, sigma: 0.6 } };
+1082817	function rng(seed) { let s = seed >>> 0; return () => { s = (s + 0x6D2B79F5) >>> 0; let t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+1082818	function gauss(r) { let u = 0, v = 0; while (u === 0) u = r(); while (v === 0) v = r(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }
+1082819	const W = 390, H = 844, STEP = 6, FPS = 30, MEASURE_EVERY = 2;              // phone screen (CSS px) and the sample grid's spacing
+1082820	const NX = Math.floor(W / STEP), NY = Math.floor(H / STEP);
+1082821	const EQ = 40075016.686;
+1082822	function makeWorld(strat, prof, seed, netCap) {
+1082823	  const clock = { t: 0 };
+1082824	  const R = rng(seed);
+1082825	  const net = { pending: new Set(), n: 0, aborted: 0, loaded: 0, wasted: 0, active: 0, cap: netCap || Infinity, queue: [] };
+1082826	  const stats = { gridDrawn: 0 };
+1082827	  const rec = { tris: [], path: [], clip: null };
+1082828	  class SimImage {
+1082829	    constructor() { this._src = ''; this.onload = this.onerror = null; this.crossOrigin = null; }
+1082830	    get src() { return this._src; }
+1082831	    set src(v) {
+1082832	      v = String(v || ''); this._src = v;
+1082833	      if (!v) { if (net.pending.delete(this)) { net.aborted++; net.active--; } else { const qi = net.queue.indexOf(this); if (qi >= 0) { net.queue.splice(qi, 1); net.aborted++; } } return; }
+1082834	      const m = /\/tile\/(\d+)\/(\d+)\/(\d+)/.exec(v); this._z = +m[1]; this._y = +m[2]; this._x = +m[3]; this._drawn = false; this._t0 = clock.t;
+1082835	      this._lat = prof.med * Math.exp(prof.sigma * gauss(R)); net.n++;
+1082836	      if (net.active < net.cap) { net.active++; this._due = clock.t + this._lat; net.pending.add(this); } else net.queue.push(this);
+1082837	  const cxRec = {
+1082838	    save() {}, restore() { rec.clip = null; }, beginPath() { rec.path.length = 0; }, moveTo(x, y) { rec.path.push(x, y); }, lineTo(x, y) { rec.path.push(x, y); },
+1082839	    closePath() {}, clip() { rec.clip = rec.path.slice(0, 6); }, setTransform() {}, fillRect() {}, stroke() {}, fill() {},
+1082840	    drawImage(im) { if (rec.clip) { rec.tris.push(rec.clip, im); im._drawn = true; } }
+1082841	  const ctx = vm.createContext({ Math, Float32Array, Object, Array, JSON, Infinity, NaN, isFinite, console, Number, String });
+1082842	  ctx.performance = { now: () => clock.t * 1000 };
+1082843	  vm.runInContext(BASE.vars.join('\n'), ctx, { filename: 'pilot.js (vars)' });
+1082844	  const fns = { ...BASE.fns };
+1082845	  for (const [name, from, to] of strat.patches || []) {
+1082846	    if (!(name in fns)) throw new Error('patch on unknown function ' + name);
+1082847	    const n = fns[name].split(from).length - 1;
+1082848	    if (n !== 1) throw new Error(`strategy ${strat.id}: patch on ${name} matches ${n} times: ${from}`);
+1082849	    fns[name] = fns[name].replace(from, () => to);
+1082850	  vm.runInContext(Object.values(fns).join('\n'), ctx, { filename: 'pilot.js (functions, ' + strat.id + ')' });
+1082851	  Object.assign(ctx, { Image: SimImage, PILOT: {}, credits() {}, NO_NET: false, imgOff: false, mode: 'sat', cv: { width: W }, cx: cxRec, demOK: false, gsrc: null,
+1082852	    drawGrid() { stats.gridDrawn++; } });
+1082853	  ctx.Wd = W; ctx.Ht = H; ctx.Fbase = Math.max(W, H) * 0.62; ctx.F = ctx.Fbase;   // pilot.js:1038 resize()
+1082854	  if (strat.extra) vm.runInContext(strat.extra, ctx, { filename: 'strategy ' + strat.id });
+1082855	  if (strat.init) strat.init(ctx);
+1082856	  return { ctx, clock, net, stats, rec };
+1082857	// the floating origin (pilot.js:156-159, setOrigin, without the layers it also moves)
+1082858	function setOrigin(ctx, lat, lon) {
+1082859	  const c = ctx.toLL(ctx.cam.x, ctx.cam.y);
+1082860	  ctx.lat0 = lat; ctx.lon0 = lon; ctx.kx = 111320 * Math.cos(lat * Math.PI / 180); ctx.originVer++;
+1082861	  const q = ctx.toLocal(c[0], c[1]); ctx.cam.x = q[0]; ctx.cam.y = q[1];
+1082862	// ------------------------------------------------------------------------------------------------ 3. what the screen shows
+1082863	// For each sample point below the horizon: the ground point (flat ground at 0), and which imagery triangle drawn last covers it.
+1082864	function groundPoint(ctx, sx, sy) {
+1082865	  const b = ctx.basis, a = (sx - W / 2) / ctx.F, c = (H / 2 - sy) / ctx.F;
+1082866	  const dx = b.r[0] * a + b.up[0] * c + b.fw[0], dy = b.r[1] * a + b.up[1] * c + b.fw[1], dz = b.up[2] * c + b.fw[2];
+1082867	  if (dz >= -1e-6) return null;
+1082868	  const t = -ctx.cam.z / dz;
+1082869	  return [ctx.cam.x + dx * t, ctx.cam.y + dy * t, t * Math.hypot(dx, dy, dz)];
+1082870	const COV = new Int8Array(NX * NY);
+1082871	function rasterise(T) {   // painter's order: the last imagery triangle over a sample point is what it shows (its image's zoom)
+1082872	  COV.fill(-1);
+1082873	  for (let i = 0; i < T.length; i += 2) {
+1082874	    const p = T[i], z = T[i + 1]._z;
+1082875	    const x0 = p[0], y0 = p[1], x1 = p[2], y1 = p[3], x2 = p[4], y2 = p[5];
+1082876	    const bx0 = Math.max(0, Math.ceil(Math.min(x0, x1, x2) / STEP - 0.5)), bx1 = Math.min(NX - 1, Math.floor(Math.max(x0, x1, x2) / STEP - 0.5));
+1082877	    const by0 = Math.max(0, Math.ceil(Math.min(y0, y1, y2) / STEP - 0.5)), by1 = Math.min(NY - 1, Math.floor(Math.max(y0, y1, y2) / STEP - 0.5));
+1082878	    if (bx1 < bx0 || by1 < by0) continue;
+1082879	    const d = (y1 - y2) * (x0 - x2) + (x2 - x1) * (y0 - y2); if (!d) continue;
+1082880	    for (let gy = by0; gy <= by1; gy++) {
+1082881	      const py = (gy + 0.5) * STEP;
+1082882	      for (let gx = bx0; gx <= bx1; gx++) {
+1082883	        const px = (gx + 0.5) * STEP;
+1082884	        const l0 = ((y1 - y2) * (px - x2) + (x2 - x1) * (py - y2)) / d, l1 = ((y2 - y0) * (px - x2) + (x0 - x2) * (py - y2)) / d;
+1082885	        if (l0 >= -1e-6 && l1 >= -1e-6 && l0 + l1 <= 1 + 1e-6) COV[gy * NX + gx] = z;
+1082886	// sets: per level drawn, a Set of 'x/y' at its zoom (what the strategy wants); zs: their zooms
+1082887	function measureFrame(w, info) {
+1082888	  const { ctx, rec } = w; rasterise(rec.tris);
+1082889	  const cam = ctx.cam, b = ctx.basis, F = ctx.F;
+1082890	  const hy = H / 2 + Math.tan(cam.pitch) * F;   // pilot.js:1073 drawSky
+1082891	  const lat0 = ctx.lat0, lon0 = ctx.lon0, kx = ctx.kx;
+1082892	  const cosl = Math.cos((lat0 + cam.y / 111320) * Math.PI / 180), K = Math.log2(EQ * cosl * F / 256);
+1082893	  let ground = 0, black = 0, blackIn = 0, sharp = 0, lagSum = 0, lagN = 0;
+1082894	  const zf = info.zFull, sets = info.sets, zs = info.zs;
+1082895	  for (let gy = 0; gy < NY; gy++) {
+1082896	    const py = (gy + 0.5) * STEP; if (py <= hy + 2) continue;
+1082897	    const c = (H / 2 - py) / F, dz = b.up[2] * c + b.fw[2]; if (dz >= -1e-6) continue;
+1082898	    const t = -cam.z / dz, ux = b.up[0] * c + b.fw[0], uy = b.up[1] * c + b.fw[1];
+1082899	    for (let gx = 0; gx < NX; gx++) {
+1082900	      const a = ((gx + 0.5) * STEP - W / 2) / F, dx = b.r[0] * a + ux, dy = b.r[1] * a + uy;
+1082901	      ground++;
+1082902	      const z = COV[gy * NX + gx];
+1082903	      if (z < 0) {
+1082904	        black++;
+1082905	        if (sets) {   // inside what the strategy wants (one of the levels it drew)?
+1082906	          const lat = lat0 + (cam.y + dy * t) / 111320, lon = lon0 + (cam.x + dx * t) / kx, r = lat * Math.PI / 180;
+1082907	          const fx = (lon + 180) / 360, fy = (1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2;
+1082908	          for (let i = 0; i < zs.length; i++) { const n = 2 ** zs[i]; if (sets[i].has(Math.floor(fx * n) * 4194304 + Math.floor(fy * n))) { blackIn++; break; } }
+1082910	      const s = t * Math.sqrt(dx * dx + dy * dy + dz * dz), zref = Math.min(18, Math.floor(K - Math.log2(s)));
+1082911	      if (gx >= NX * 0.2 && gx < NX * 0.8) { lagSum += Math.max(0, zref - z); lagN++; }
+1082912	      if (z >= Math.min(zf, zref)) sharp++;
+1082913	  return { ground, black, blackIn, sharp, lag: lagN ? lagSum / lagN : 0, tris: rec.tris.length / 2 };
+1082914	// ------------------------------------------------------------------------------------------------ 4. the strategies
+1082915	// Each is a set of patches on the imported functions (each must match exactly once) and helpers run in the same sandbox.
+1082916	const H_MOTION = `
+1082917	// (c) populating detail only when hovering: while the fine window moves faster than one fine tile in MOVE_T seconds, the
+1082918	// fine tiles are not asked for; the motion level zM (the zoom whose tile the window takes MOVE_T s to cross, at most three
+1082919	// levels coarser) is asked for in their place, and drawLevel shows it as the fine cells' nearest loaded parent. Hovering or
+1082920	// slow, the fine tiles are asked for as today. vEff is the ground speed of the window centre: the camera's speed plus the
+1082921	// turn's sweep of the point ahead; it rises at once and falls with a 0.4 s time constant (no flicker between zooms).
+1082922	var MOVE_T = 4, vEff = 0, lastYaw = null, lastT = 0, zMot = 99;
+1082923	function motionStep(agl) {
+1082924	  var t = performance.now() / 1000, dt = Math.max(1e-3, t - lastT), d = lastYaw == null ? 0 : (cam.yaw - lastYaw) % (2 * Math.PI);
+1082925	  if (d > Math.PI) d -= 2 * Math.PI; else if (d < -Math.PI) d += 2 * Math.PI;
+1082926	  lastYaw = cam.yaw; lastT = t;
+1082927	  var ahead = clamp(agl / Math.tan(Math.max(0.12, -cam.pitch)), 300, Math.max(30000, agl * 1.5)) * 0.6;
+1082928	  var v = Math.abs(cam.speed) + Math.abs(d) / dt * ahead;
+1082929	  vEff = v >= vEff ? v : vEff + (v - vEff) * Math.min(1, dt / 0.4);
+1082930	  var lat = toLL(cam.x, cam.y)[0];
+1082931	  zMot = vEff < 0.5 ? 99 : Math.floor(Math.log(40075016.686 * Math.cos(lat * RAD) / (vEff * MOVE_T)) / Math.LN2);
+1082932	function askFine(w) {   // the fine window's request: its own tiles when slow, else its cells' parents at the motion level
+1082933	  var k = clamp(w.z - zMot, 0, 3), seen = {}, got = levelGot[0];
+1082934	  for (var n = 0; n < w.list.length; n++) {
+1082935	    var x = w.list[n][0], y = w.list[n][1], tl;
+1082936	    if (!k) tl = tileImg(x, y, w.z);
+1082937	    else { tl = tiles[w.z + '/' + x + '/' + y] || null; var key = (x >> k) + '/' + (y >> k); if (!seen[key]) { seen[key] = 1; var p = tileImg(x >> k, y >> k, w.z - k); if (p) p.used = frameNo; } }
+1082938	    got[n] = tl; if (tl) tl.used = frameNo;
+1082940	const P_MOTION = [
+1082941	  ['drawSat', 'var cl = toLL(cam.x, cam.y), lv', 'motionStep(agl); var cl = toLL(cam.x, cam.y), lv'],
+1082942	  ['drawSat', 'ask = q === 0 || !flight; got.length = li.length;', 'ask = q === 0 || !flight; got.length = li.length; if (q === 0 && !flight) { askFine(lv[0]); continue; }']
+1082944	const H_BOTTOM = `
+1082945	// (w) the fine window reaches the bottom of the screen: its centre is brought back so that, wherever the tile grid falls, the
+1082946	// window's near edge (R tiles before the centre's tile) is behind the ground point at the screen's bottom edge. Low down (z18,
+1082947	// under ~80 m) the window centred 0.6 x ahead began up to 90 m in front of that point, and the coarser levels cannot fill
+1082948	// the gap: drawLevel skips every mesh quad with a corner behind the near plane (pilot.js:1150), and the quad under the
+1082949	// camera of a z15 or z13 tile is 181 m or 724 m across.
+1082950	function bottomAhead(agl, pitch, z, R, lat) {
+1082951	  var below = -pitch + Math.atan((Ht / 2) / F), d = below >= 1.5 ? 0 : agl / Math.tan(below);
+1082952	  return d + R * 40075016.686 * Math.cos(lat * RAD) / Math.pow(2, z) * 0.9;
+1082953	const P_BOTTOM = [['tileWindow', "la = lat + Math.cos(yaw) * ahead / 111320;", "ahead = Math.min(ahead, bottomAhead(agl, pitch, z, Wd < 600 ? (z < 15 ? 2 : 1) : 2, lat)); la = lat + Math.cos(yaw) * ahead / 111320;"]];
+1082954	const H_PARENT = `
+1082955	// (b) the nearest loaded parent, scaled up, instead of black: the ancestor search goes up to ANC_UP levels (MapLibre's
+1082956	// maxOverzooming is 10), and the 1 to 4 parents three levels up that cover the fine window are asked for first, every frame,
+1082957	// so a parent is there to draw (as the arrival prefetch already does: coarse first, K08).
+1082958	var ANC_UP = 10;
+1082959	function requestBase(lv) {
+1082960	  var w = lv[0], k = Math.min(3, w.z - 5), seen = {};
+1082961	  if (k < 1) return;
+1082962	    var px = w.list[n][0] >> k, py = w.list[n][1] >> k, key = px + '/' + py;
+1082963	    if (seen[key]) continue; seen[key] = 1;
+1082964	    var t = tileImg(px, py, w.z - k); if (t) t.used = frameNo;
+1082965	const P_PARENT = [
+1082966	  ['tileAncestor', 'k <= 3 && z - k >= 0', 'k <= ANC_UP && z - k >= 0'],
+1082967	  ['drawSat', 'if (flight) pumpPrefetch();', 'if (flight) pumpPrefetch(); requestBase(lv);']
+1082968	const H_AHEAD = `
+1082969	// (d) prefetch along the heading: once the view's own tiles are asked for, the fine window LEAD_S seconds ahead (turn
+1082970	// included) is asked for with whatever slots are left.
+1082971	var LEAD_S = 3, lastYawD = null, lastTD = 0, yawRateD = 0;
+1082972	function prefetchAhead(agl) {
+1082973	  var t = performance.now() / 1000, dt = Math.max(1e-3, t - lastTD);
+1082974	  if (lastYawD != null) yawRateD = yawRateD * 0.8 + 0.2 * ((((cam.yaw - lastYawD) % (2 * Math.PI)) + 3 * Math.PI) % (2 * Math.PI) - Math.PI) / dt;
+1082975	  lastYawD = cam.yaw; lastTD = t;
+1082976	  var d = Math.abs(cam.speed) * LEAD_S; if (d < 30 && Math.abs(yawRateD) < 0.05) return;
+1082977	  var yaw = cam.yaw + yawRateD * LEAD_S, ll = toLL(cam.x + Math.sin(cam.yaw) * d, cam.y + Math.cos(cam.yaw) * d);
+1082978	  var w = tileWindow(ll[0], ll[1], agl, yaw, cam.pitch);
+1082979	  for (var n = 0; n < w.list.length; n++) { var tl = tileImg(w.list[n][0], w.list[n][1], w.z); if (tl) tl.used = frameNo; }
+1082980	const P_AHEAD = [['drawSat', 'for (q = lv.length - 1; q >= 0; q--)', 'prefetchAhead(agl); for (q = lv.length - 1; q >= 0; q--)']];
+1082981	const H_AREA = `
+1082982	// (e) priority by screen area: every tile of every level is looked up (no request) and measured on screen (its corners
+1082983	// projected, the box clipped to the canvas); the ones with screen area are asked for largest first; a tile with none is not
+1082984	// asked for at all. Cancelling: every 5 frames a tile still loading whose box has left the canvas is abandoned.
+1082985	function screenArea(x, y, z) {
+1082986	  var G = geoOf(x, y, z), nx = G.nw[0], ny = G.nw[1], w0 = G.se[0] - nx, h0 = G.se[1] - ny, bx0 = 1e9, by0 = 1e9, bx1 = -1e9, by1 = -1e9, front = 0;
+1082987	  for (var c = 0; c < 4; c++) { projV(nx + w0 * (c & 1), ny + h0 * (c >> 1), 0, 60 + c); if (VZ[60 + c] > NEAR * 4) { front++; bx0 = Math.min(bx0, VX[60 + c]); bx1 = Math.max(bx1, VX[60 + c]); by0 = Math.min(by0, VY[60 + c]); by1 = Math.max(by1, VY[60 + c]); } }
+1082988	  if (!front) return 0;
+1082989	  if (front < 4) { by1 = Ht; bx0 = Math.min(bx0, 0); bx1 = Math.max(bx1, Wd); }   // reaches under the camera: open towards the bottom
+1082990	  var ax0 = Math.max(0, bx0), ax1 = Math.min(Wd, bx1), ay0 = Math.max(0, by0), ay1 = Math.min(Ht, by1);
+1082991	  return ax1 > ax0 && ay1 > ay0 ? (ax1 - ax0) * (ay1 - ay0) : 0;
+1082992	var AREA_Q = [], AREA_FROM = 0;   // AREA_FROM 1: the fine level is asked for by (c)'s askFine, the rest by area
+1082993	function requestByArea(lv) {
+1082994	  AREA_Q.length = 0;
+1082995	  if (AREA_FROM) askFine(lv[0]);
+1082996	  for (var q = AREA_FROM; q < lv.length; q++) {
+1082997	    var got = levelGot[q], li = lv[q].list, zq = lv[q].z; got.length = li.length;
+1082998	    for (var n = 0; n < li.length; n++) {
+1082999	      var tl = got[n] = tiles[zq + '/' + li[n][0] + '/' + li[n][1]] || null; if (tl) tl.used = frameNo;
+1083000	      if (tl && (tl.ok || tl.loading)) continue;
+1083001	      var a = screenArea(li[n][0], li[n][1], zq); if (a > 0) AREA_Q.push([a, q, n]);
+1083002	  AREA_Q.sort(function (p, r) { return r[0] - p[0] || p[1] - r[1]; });
+1083003	  for (var i = 0; i < AREA_Q.length; i++) { var e = AREA_Q[i], L = lv[e[1]], c = L.list[e[2]], t = tileImg(c[0], c[1], L.z); if (t) { t.used = frameNo; levelGot[e[1]][e[2]] = t; } }
+1083004	function sweepOffscreen() { for (var i = pend.length - 1; i >= 0; i--) { var t = pend[i]; if (t.used !== frameNo && !(pre && t.pre === pre.id) && screenArea(t.x, t.y, t.z) <= 0) tileAbandon(t); } }
+1083005	const REQ_LOOP = `for (var q = 0; q < lv.length; q++) {
+1083006	    }`;
+1083007	const P_AREA = [
+1083008	  ['drawSat', REQ_LOOP, 'requestByArea(lv);'],
+1083009	  ['drawSat', 'if (frameNo % 15 === 0) tileSweep(lv);', 'if (frameNo % 5 === 0) sweepOffscreen();']
+1083010	// (f) Grid Explorer: MapLibre GL 4.7.1 (overlay.html:4-5 loads it; maplibre-gl-dev.js lines cited) applied to Drone View's camera.
+1083011	//   coveringTiles (50100-50190): a quadtree from z0, nodes that touch the view kept; a node is split while its distance from
+1083012	//     the reference point (the camera, as with terrain on: Grid Explorer calls setTerrain, overlay.html:302) is within
+1083013	//     radius + 2^(maxZ - z) - 2 tiles of maxZ (radius 2/256*512 = 4 with terrain, line 50120), so far ground is coarser;
+1083014	//     the view reaches 85 % of the way to the horizon (getHorizon, 50383-50385; farZ 50560-50571);
+1083015	//   maxZ: coveringZoomLevel = round(zoom + 1) for 256 px raster tiles, the source's maxzoom 17 (overlay.html:43) over-zoomed;
+1083016	//   order: by distance from the centre in maxZ units with each tile's own x, y (line 50176, as written);
+1083017	//   requests: at most MAX_PARALLEL_IMAGE_REQUESTS 16 (1521; 8 only while isMoving(), which jumpTo, Grid Explorer's flight,
+1083018	//     does not hold: overlay.html:147); a tile that leaves the wanted set is removed and its request aborted (41463, 36650);
+1083019	//   missing tiles: the nearest loaded parent up to maxOverzooming 10 levels (41614, 41328-41348) drawn scaled.
+1083020	const H_GE = `
+1083021	var ANC_UP = 10, GE_LIST = [];
+1083022	function geCover(lat, lon, agl, yaw, pitch) {
+1083023	  // the view on flat ground: rays through the screen corners, the far edge at 85 % of the way to the horizon row
+1083024	  var hy = Ht / 2 + Math.tan(pitch) * F, top = Math.max(0, Ht / 2 - 0.85 * (Ht / 2 - hy)), poly = [];
+1083025	  [[0, Ht], [Wd, Ht], [Wd, top], [0, top]].forEach(function (s) {
+1083026	    var b = basis, a = (s[0] - Wd / 2) / F, c = (Ht / 2 - s[1]) / F, dx = b.r[0] * a + b.up[0] * c + b.fw[0], dy = b.r[1] * a + b.up[1] * c + b.fw[1], dz = b.up[2] * c + b.fw[2];
+1083027	    var t = dz < -1e-4 ? cam.z / -dz : 1e7; poly.push([cam.x + dx * t, cam.y + dy * t]);
+1083028	  // maxZ: MapLibre's zoom for this camera = the scale at the screen centre (m per px), + 1 for 256 px tiles, rounded, <= 17
+1083029	  var c0 = poly.length ? null : null, b = basis, cd = -b.fw[2], dist = cd > 1e-3 ? cam.z / cd : 1e7;
+1083030	  var cosl = Math.cos(lat * RAD), zMap = Math.log(40075016.686 * cosl / (512 * dist / F)) / Math.LN2, maxZ = Math.max(5, Math.min(17, Math.round(zMap + 1)));
+1083031	  var n = Math.pow(2, maxZ), cp = tileXY(lat, lon, maxZ), cl = toLL(cam.x + b.fw[0] * dist, cam.y + b.fw[1] * dist), cc = tileXY(cl[0], cl[1], maxZ);
+1083032	  var out = [], stack = [[0, 0, 0]], R = 4;
+1083033	  while (stack.length) {
+1083034	    var it = stack.pop(), z = it[2], x = it[0], y = it[1];
+1083035	    if (!touches(poly, x, y, z)) continue;
+1083036	    var s = Math.pow(2, maxZ - z), dx = Math.max(x * s - cp[0], 0, cp[0] - (x + 1) * s), dy = Math.max(y * s - cp[1], 0, cp[1] - (y + 1) * s);
+1083037	    if (z === maxZ || (Math.max(dx, dy) > R + s - 2 && z >= 0)) { out.push([x, y, z, (cc[0] - 0.5 - x) * (cc[0] - 0.5 - x) + (cc[1] - 0.5 - y) * (cc[1] - 0.5 - y)]); continue; }
+1083038	    for (var i = 0; i < 4; i++) stack.push([2 * x + (i % 2), 2 * y + (i >> 1), z + 1]);
+1083039	  out.sort(function (p, q) { return p[3] - q[3]; });
+1083040	  GE_LIST = out;
+1083041	  var by = {}; out.forEach(function (t) { (by[t[2]] = by[t[2]] || []).push([t[0], t[1]]); });
+1083042	  var zs = Object.keys(by).map(Number).sort(function (a, b) { return b - a; });
+1083043	  return zs.map(function (z) { var tc = tileXY(lat, lon, z); return { z: z, R: 0, fx: tc[0], fy: tc[1], list: by[z] }; });
+1083044	var RECTS = {}, RECTS_OV = -1, RECTS_N = 0;
+1083045	function touches(poly, x, y, z) {   // the tile's ground rectangle against the view's ground quadrilateral (separating axes)
+1083046	  if (RECTS_OV !== originVer || RECTS_N > 20000) { RECTS = {}; RECTS_OV = originVer; RECTS_N = 0; }
+1083047	  var key = z + '/' + x + '/' + y, rr = RECTS[key];
+1083048	  if (!rr) { var a = tileLL(x, y, z), b2 = tileLL(x + 1, y + 1, z), p = toLocal(a[0], a[1]), q = toLocal(b2[0], b2[1]); rr = RECTS[key] = [Math.min(p[0], q[0]), Math.max(p[0], q[0]), Math.min(p[1], q[1]), Math.max(p[1], q[1])]; RECTS_N++; }
+1083049	  var rx0 = rr[0], rx1 = rr[1], ry0 = rr[2], ry1 = rr[3];
+1083050	  var px0 = 1e18, px1 = -1e18, py0 = 1e18, py1 = -1e18;
+1083051	  for (var i = 0; i < 4; i++) { px0 = Math.min(px0, poly[i][0]); px1 = Math.max(px1, poly[i][0]); py0 = Math.min(py0, poly[i][1]); py1 = Math.max(py1, poly[i][1]); }
+1083052	  if (px1 < rx0 || px0 > rx1 || py1 < ry0 || py0 > ry1) return false;
+1083053	  var R4 = [[rx0, ry0], [rx1, ry0], [rx1, ry1], [rx0, ry1]];
+1083054	  for (i = 0; i < 4; i++) {
+1083055	    var e0 = poly[i], e1 = poly[(i + 1) % 4], nx = e1[1] - e0[1], ny = e0[0] - e1[0], mn = 1e30, mx = -1e30, pmn = 1e30, pmx = -1e30;
+1083056	    for (var k = 0; k < 4; k++) { var d = R4[k][0] * nx + R4[k][1] * ny; mn = Math.min(mn, d); mx = Math.max(mx, d); var e = poly[k][0] * nx + poly[k][1] * ny; pmn = Math.min(pmn, e); pmx = Math.max(pmx, e); }
+1083057	    if (mx < pmn || mn > pmx) return false;
+1083058	function geRequest(lv) {
+1083059	  var want = {};
+1083060	  for (var q = 0; q < lv.length; q++) { var got = levelGot[q] || (levelGot[q] = []), li = lv[q].list, zq = lv[q].z; got.length = li.length;
+1083061	    for (var n = 0; n < li.length; n++) { want[zq + '/' + li[n][0] + '/' + li[n][1]] = 1; var tl = got[n] = tiles[zq + '/' + li[n][0] + '/' + li[n][1]] || null; if (tl) tl.used = frameNo; } }
+1083062	  for (var i = 0; i < GE_LIST.length; i++) { var c = GE_LIST[i], t = tileImg(c[0], c[1], c[2]); if (t) t.used = frameNo; }
+1083063	  for (q = 0; q < lv.length; q++) for (n = 0; n < lv[q].list.length; n++) levelGot[q][n] = tiles[lv[q].z + '/' + lv[q].list[n][0] + '/' + lv[q].list[n][1]] || null;
+1083064	  for (i = pend.length - 1; i >= 0; i--) if (!want[pend[i].z + '/' + pend[i].x + '/' + pend[i].y]) tileAbandon(pend[i]);   // removed: aborted
+1083065	const P_GE = [
+1083066	  ['drawSat', 'lv = tileLevels(cl[0], cl[1], agl, cam.yaw, cam.pitch)', 'lv = geCover(cl[0], cl[1], agl, cam.yaw, cam.pitch)'],
+1083067	  ['drawSat', REQ_LOOP, 'geRequest(lv);'],
+1083068	  ['drawSat', 'if (frameNo % 15 === 0) tileSweep(lv);', ''],
+1083069	  ['tileImg', 'inflight >= TILE_MAX', 'inflight >= 16']
+1083070	// a coarse floor to the horizon (for the dark edge, ST-2): a camera-centred ring at the zoom where 5 tiles span the view's
+1083071	// ground out to 85 % of the horizon row, asked for first and drawn under everything (like the z13 cover, at any height).
+1083072	const H_NEAR = `
+1083073	// (n) a mesh quad that crosses the near plane is clipped to it, not skipped (pilot.js:1150 skipped it), so a coarse level
+1083074	// draws up to the camera: the z15 / z13 quads under a low camera, and every big tile of a coarse floor.
+1083075	var CX = new Float32Array(64), CY = new Float32Array(64), QP = [];
+1083076	function clipQuad(im, dpr, o0, o1, o2, o3, ua, ub, va, vb, near) {
+1083077	  var src = [[o0, ua, va], [o1, ub, va], [o2, ub, vb], [o3, ua, vb]], out = [], i;
+1083078	    var A = src[i], B = src[(i + 1) % 4], za = VZ[A[0]], zb = VZ[B[0]];
+1083079	    if (za >= near) out.push([CX[A[0]], CY[A[0]], za, A[1], A[2]]);
+1083080	    if ((za >= near) !== (zb >= near)) { var t = (near - za) / (zb - za);
+1083081	      out.push([CX[A[0]] + (CX[B[0]] - CX[A[0]]) * t, CY[A[0]] + (CY[B[0]] - CY[A[0]]) * t, near, A[1] + (B[1] - A[1]) * t, A[2] + (B[2] - A[2]) * t]); }
+1083082	  if (out.length < 3) return false;
+1083083	  var x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+1083084	  for (i = 0; i < out.length; i++) { var o = 50 + i; VX[o] = Wd / 2 + out[i][0] * F / out[i][2]; VY[o] = Ht / 2 - out[i][1] * F / out[i][2]; VZ[o] = out[i][2];
+1083085	    x0 = Math.min(x0, VX[o]); x1 = Math.max(x1, VX[o]); y0 = Math.min(y0, VY[o]); y1 = Math.max(y1, VY[o]); }
+1083086	  if (x1 < 0 || x0 > Wd || y1 < 0 || y0 > Ht) return false;
+1083087	  for (i = 1; i + 1 < out.length; i++) drawTriV(im, dpr, 50, 50 + i, 51 + i, out[0][3], out[0][4], out[i][3], out[i][4], out[i + 1][3], out[i + 1][4]);
+1083088	const P_NEAR = [
+1083089	  ['projV', 'VZ[o] = d;', 'VZ[o] = d; CX[o] = x; CY[o] = y;'],
+1083090	  ['drawLevel', 'if (VZ[o0] < near || VZ[o1] < near || VZ[o2] < near || VZ[o3] < near) continue;',
+1083091	   'if (VZ[o0] < near || VZ[o1] < near || VZ[o2] < near || VZ[o3] < near) { if (clipQuad(im, dpr, o0, o1, o2, o3, ox + s * i / N, ox + s * (i + 1) / N, oy + s * j / N, oy + s * (j + 1) / N, near)) { st.quads++; drew = true; } continue; }']
+1083092	const H_FLOOR = `
+1083093	// the far ground (ST-2's near-black at 2,500 m): a camera-centred 3 x 3 floor at the zoom whose tile is at least two thirds
+1083094	// of the way to the geometric horizon (sqrt(2 R h), as pilot-horizon.js's limb), so it reaches the horizon; asked for after
+1083095	// the view's own tiles and drawn under everything with a 2 x 2 mesh (it shows only far away). Needs (n): its big tiles cross
+1083096	// the near plane.
+1083097	function floorLevel(lat, lon, agl) {
+1083098	  var reach = Math.min(Math.sqrt(2 * 6378137 * Math.max(15, agl)), 400000);
+1083099	  var z = clamp(Math.floor(Math.log(40075016.686 * Math.cos(lat * RAD) * 1.5 / reach) / Math.LN2), 3, 12), t = tileXY(lat, lon, z);
+1083100	  return { z: z, R: 1, fx: t[0], fy: t[1], list: tileOrder(t[0], t[1], 1), floor: true };
+1083101	const P_FLOOR = [
+1083102	  ['drawSat', 'w = lv[0];', 'w = lv[0]; var fl = floorLevel(cl[0], cl[1], agl); if (fl.z < lv[lv.length - 1].z) { lv.push(fl); levelGot[lv.length - 1] = levelGot[lv.length - 1] || []; }'],
+1083103	  ['drawSat', 'var m = drawLevel(lv[q], levelGot[q], q === 0, L, flat, NM, dpr);', 'var m = drawLevel(lv[q], levelGot[q], q === 0, L, flat, lv[q].floor ? 2 : NM, dpr);']
+1083104	function strat(id, name, parts) {
+1083105	  const s = { id, name, patches: [], extra: 'var LAST_LV = null;\n' };
+1083106	  for (const p of parts) { s.patches.push(...p.patches); s.extra += p.extra || ''; }
+1083107	  s.patches.push(['drawSat', 'st.missing = missing;', 'st.missing = missing; LAST_LV = lv;']);   // the study reads the levels drawn (no behaviour change)
+1083108	const PARENT = { patches: P_PARENT, extra: H_PARENT }, MOTION = { patches: P_MOTION, extra: H_MOTION }, AHEAD = { patches: P_AHEAD, extra: H_AHEAD },
+1083109	  AREA = { patches: P_AREA, extra: H_AREA }, GE = { patches: P_GE, extra: H_GE }, FLOOR = { patches: P_FLOOR, extra: H_FLOOR }, NEARC = { patches: P_NEAR, extra: H_NEAR }, BOTTOM = { patches: P_BOTTOM, extra: H_BOTTOM };
+1083110	const STRATS = [
+1083111	  strat('a', '(a) today', []),
+1083112	  strat('b', '(b) nearest parent', [PARENT]),
+1083113	  strat('c', '(c) detail when hovering', [MOTION]),
+1083114	  strat('d', '(d) prefetch ahead', [AHEAD]),
+1083115	  strat('e', '(e) screen-area priority', [AREA]),
+1083116	  strat('f', '(f) Grid Explorer', [GE]),
+1083117	  strat('w', '(w) window to the screen bottom', [BOTTOM]),
+1083118	  strat('bw', '(b)+(w)', [PARENT, BOTTOM]),
+1083119	  strat('bcw', '(b)+(c)+(w)', [PARENT, MOTION, BOTTOM]),
+1083120	  Object.assign(strat('bcwe', '(b)+(c)+(w)+(e)', [PARENT, { patches: [P_MOTION[0]], extra: H_MOTION }, BOTTOM, AREA]), { init: c => { c.AREA_FROM = 1; } }),
+1083121	  strat('n', '(n) near-plane clip', [NEARC]),
+1083122	  strat('bcwn', '(b)+(c)+(w)+(n)', [PARENT, MOTION, BOTTOM, NEARC]),
+1083123	  strat('bcwnF', '(b)+(c)+(w)+(n)+floor', [PARENT, MOTION, BOTTOM, NEARC, FLOOR]),
+1083124	  Object.assign(strat('bcwenF', '(b)+(c)+(w)+(e)+(n)+floor', [PARENT, { patches: [P_MOTION[0]], extra: H_MOTION }, BOTTOM, AREA, NEARC, FLOOR]), { init: c => { c.AREA_FROM = 1; } })
+1083125	// ------------------------------------------------------------------------------------------------ 5. flights
+1083126	// The camera is moved as the core moves it (pilot.js:1396-1404: yaw, then position along the heading; 1424: the field of view
+1083127	// narrows with speed); the pitch is the core's default -0.32 rad (pilot.js:139). Speeds the stick or JOY-1's accelerator can
+1083128	// reach: the law's FAST top is 34 m/s at 68 m, 160 m/s at 320 m, 342 m/s at 900 m (pilot.js:1347-1352 LAW.cap with boost),
+1083129	// so 77 and 136 m/s at 68 m are reachable only by a module's cruise (PILOT.setSpeed); they are flown anyway and marked.
+1083130	const START = { lat: 53.72, lon: -1.06, hdg: 242 };   // the owner's screenshot pose (JOY-1-COMPARE.md)
+1083131	function lawFastTop(agl) { const h = Math.max(15, agl), v = Math.max(Math.min(0.25 * h, 250), 0.05 * h); return Math.max(10, Math.min(2 * v, Math.max(160, 0.38 * h))); }
+1083132	function flights(quick) {
+1083133	  const F = [];
+1083134	  for (const h of [68, 320, 900]) F.push({ id: `hover-${h}`, kind: 'hover', agl: h, warm: 0, seg: [{ t: 12, v: 0, yr: 0 }] });
+1083135	  for (const h of [68, 320, 900]) for (const v of [10, 30, 77, 136]) {
+1083136	    if (quick && !(v === 30 || v === 136)) continue;
+1083137	    F.push({ id: `fly-${v}-at-${h}`, kind: 'straight', agl: h, v, warm: 6, reach: v <= lawFastTop(h), seg: [{ t: 20, v, yr: 0 }, { t: 10, v: 0, yr: 0 }] });
+1083138	  for (const h of [320, 900]) F.push({ id: `turn-30-at-${h}`, kind: 'turn', agl: h, warm: 6, seg: [{ t: 7, v: 30, yr: 0.9 }, { t: 7, v: 30, yr: -0.9 }, { t: 8, v: 0, yr: 0 }] });
+1083139	  F.push({ id: 'spin-at-320', kind: 'turn', agl: 320, warm: 6, seg: [{ t: 7, v: 0, yr: 0.9 }, { t: 8, v: 0, yr: 0 }] });
+1083140	  F.push({ id: 'climb-68-to-900', kind: 'climb', agl: 68, warm: 6, seg: [{ t: 7, v: 0, yr: 0, lift: 1 }, { t: 8, v: 0, yr: 0 }] });
+1083141	  if (!quick) F.push({ id: 'national-1000-at-10km', kind: 'straight', agl: 10000, v: 1000, warm: 6, reach: true, extra: 'VEH-1', seg: [{ t: 20, v: 1000, yr: 0 }, { t: 10, v: 0, yr: 0 }] });
+1083142	  return F;
+1083143	// ------------------------------------------------------------------------------------------------ 6. one run
+1083144	function run(S, flight, profName, seed, netCap) {
+1083145	  const prof = LATENCY[profName];
+1083146	  const w = makeWorld(S, prof, seed, netCap), { ctx, clock, net } = w;
+1083147	  setOrigin(ctx, START.lat, START.lon);
+1083148	  ctx.cam.x = 0; ctx.cam.y = 0; ctx.cam.z = flight.agl; ctx.cam.yaw = START.hdg * Math.PI / 180; ctx.cam.pitch = -0.32; ctx.cam.speed = 0;
+1083149	  const dt = 1 / FPS, rows = [];
+1083150	  let segs = [], t0 = 0;
+1083151	  if (flight.warm) segs.push({ t: flight.warm, v: 0, yr: 0, warm: true });
+1083152	  segs = segs.concat(flight.seg);
+1083153	  const total = segs.reduce((s, x) => s + x.t, 0);
+1083154	  let si = 0, segT = 0, frame = 0, fovK = 1, hoverStart = null;
+1083155	  const loadedAt = new Map();
+1083156	  while (clock.t < total - 1e-9) {
+1083157	    const seg = segs[si];
+1083158	    // network: deliver what has arrived (onload runs between frames)
+1083159	    for (const im of [...net.pending].sort((a, b) => a._due - b._due)) {
+1083160	      if (im._due > clock.t) continue;
+1083161	      net.pending.delete(im); net.active--; net.loaded++; loadedAt.set(im, clock.t);
+1083162	      if (im.onload) im.onload();
+1083163	      if (net.queue.length) { const nx = net.queue.shift(); net.active++; nx._due = clock.t + nx._lat; net.pending.add(nx); }
+1083164	    // the camera (pilot.js:1396-1408, 1424)
+1083165	    const c = ctx.cam;
+1083166	    c.yaw += seg.yr * dt; c.speed = seg.v;
+1083167	    c.x += Math.sin(c.yaw) * c.speed * dt; c.y += Math.cos(c.yaw) * c.speed * dt;
+1083168	    if (seg.lift) { const a = Math.max(0, c.z); c.z += dt * (a < 600 ? 40 + a * 0.3 : 40 + 600 * 0.3 + (a - 600) * 0.6); c.z = Math.min(c.z, 900); }
+1083169	    if (Math.hypot(c.x, c.y) > Math.max(20000, c.z * 0.05)) { const ll = ctx.toLL(c.x, c.y); setOrigin(ctx, ll[0], ll[1]); }
+1083170	    const fk = 1 - 0.16 * Math.min(1, Math.sqrt(c.speed / 2500)); fovK += (fk - fovK) * Math.min(1, dt * 2); ctx.F = ctx.Fbase * fovK;
+1083171	    ctx.frameNo++; frame++;
+1083172	    ctx.setBasis();
+1083173	    w.rec.tris.length = 0;
+1083174	    ctx.drawSat(w.ctx.cx, { cam: { agl: c.z } });
+1083175	    if (frame % MEASURE_EVERY) { clock.t += dt; segT += dt; if (segT >= seg.t - 1e-9) { si++; segT = 0; } continue; }
+1083176	    // measure: "inside what the strategy wants" = inside one of the levels drawSat drew this frame (its windows, or its cover)
+1083177	    const lvD = ctx.LAST_LV || [], sets = lvD.map(L => new Set(L.list.map(q => q[0] * 4194304 + q[1]))), zs = lvD.map(L => L.z);
+1083178	    const zFull = ctx.zFine(c.z);
+1083179	    const m = measureFrame(w, { zFull, sets, zs });
+1083180	    // the fine window's tiles on screen: wanted, drawn exactly, from a parent, missing (pilot.js:1126-1127's rule)
+1083181	    const fineL = lvD[0] || null;
+1083182	    let wanted = 0, exact = 0, parent = 0, missing = 0;
+1083183	    if (fineL) for (const q of fineL.list) {
+1083184	      const t = ctx.tiles[fineL.z + '/' + q[0] + '/' + q[1]];
+1083185	      if (!onScreen(ctx, q[0], q[1], fineL.z)) continue;
+1083186	      wanted++;
+1083187	      if (t && t.ok) exact++; else if (ancestorAny(ctx, q[0], q[1], fineL.z, S.patches.some(p => p[2].includes('ANC_UP')) ? 10 : 3)) parent++; else missing++;
+1083188	    rows.push({ t: clock.t, seg: si, warm: !!seg.warm, hover: seg.v === 0 && seg.yr === 0 && !seg.lift, agl: c.z, speed: c.speed, ...m, wanted, exact, parent, missing,
+1083189	      req: net.n, aborted: net.aborted, inflight: ctx.inflight });
+1083190	    clock.t += dt; segT += dt;
+1083191	    if (segT >= seg.t - 1e-9) { si++; segT = 0; }
+1083192	  // wasted: aborted, or loaded and never drawn in any frame
+1083193	  let neverDrawn = 0; for (const im of loadedAt.keys()) if (!im._drawn) neverDrawn++;
+1083194	  return summarise(S, flight, profName, rows, net, neverDrawn, segs);
+1083195	function onScreen(ctx, x, y, z) {
+1083196	  const G = ctx.geoOf(x, y, z), nx = G.nw[0], ny = G.nw[1], w0 = G.se[0] - nx, h0 = G.se[1] - ny;
+1083197	  let bx0 = 1e9, by0 = 1e9, bx1 = -1e9, by1 = -1e9, front = 0;
+1083198	  for (let c = 0; c < 4; c++) { ctx.projV(nx + w0 * (c & 1), ny + h0 * (c >> 1), 0, 56 + c); if (ctx.VZ[56 + c] > ctx.NEAR * 4) { front++; bx0 = Math.min(bx0, ctx.VX[56 + c]); bx1 = Math.max(bx1, ctx.VX[56 + c]); by0 = Math.min(by0, ctx.VY[56 + c]); by1 = Math.max(by1, ctx.VY[56 + c]); } }
+1083199	  if (!front) return false;
+1083200	  if (front < 4) { by1 = H; bx0 = Math.min(bx0, 0); bx1 = Math.max(bx1, W); }
+1083201	  return bx1 > 0 && bx0 < W && by1 > 0 && by0 < H;
+1083202	function ancestorAny(ctx, x, y, z, up) { for (let k = 1; k <= up && z - k >= 0; k++) { const a = ctx.tiles[(z - k) + '/' + (x >> k) + '/' + (y >> k)]; if (a && a.ok) return true; } return false; }
+1083203	function summarise(S, flight, prof, rows, net, neverDrawn, segs) {
+1083204	  const fly = rows.filter(r => !r.warm);
+1083205	  const moving = fly.filter(r => !r.hover), hov = fly.filter(r => r.hover);
+1083206	  const mean = (a, f) => a.length ? a.reduce((s, r) => s + f(r), 0) / a.length : 0;
+1083207	  const share = r => r.ground ? r.black / r.ground : 0, shareIn = r => r.ground ? r.blackIn / r.ground : 0, sharp = r => r.ground ? r.sharp / r.ground : 0;
+1083208	  const tFly = fly.length * MEASURE_EVERY / FPS;
+1083209	  const reqFly = fly.length ? fly[fly.length - 1].req - (rows[rows.length - fly.length - 1] || { req: 0 }).req : 0;
+1083210	  const abFly = fly.length ? fly[fly.length - 1].aborted - (rows[rows.length - fly.length - 1] || { aborted: 0 }).aborted : 0;
+1083211	  // time to full detail in the final hover: from the hover's first frame until the screen's sharp share reaches 98 % of its
+1083212	  // final value and the fine window has no tile drawn from a parent or missing
+1083213	  let tFull = null;
+1083214	  const lastSeg = rows.length ? rows[rows.length - 1].seg : 0, fin = rows.filter(r => r.seg === lastSeg && r.hover);
+1083215	  if (fin.length) {
+1083216	    const target = Math.max(...fin.map(sharp));
+1083217	    const i = fin.findIndex(r => sharp(r) >= 0.98 * target - 1e-9 && r.parent === 0 && r.missing === 0);
+1083218	    tFull = i >= 0 ? +(fin[i].t - fin[0].t).toFixed(2) : null;
+1083220	    strategy: S.id, name: S.name, flight: flight.id, reach: flight.reach !== false, profile: prof,
+1083221	    black: +(100 * mean(fly, share)).toFixed(2), blackMax: +(100 * Math.max(0, ...fly.map(share))).toFixed(1),
+1083222	    blackIn: +(100 * mean(fly, shareIn)).toFixed(2), blackInMax: +(100 * Math.max(0, ...fly.map(shareIn))).toFixed(1),
+1083223	    framesBlackIn: +(100 * fly.filter(r => r.blackIn > 0).length / Math.max(1, fly.length)).toFixed(1),
+1083224	    sharpMoving: +(100 * mean(moving, sharp)).toFixed(1), sharpHover: +(100 * mean(hov, sharp)).toFixed(1),
+1083225	    lagMoving: +mean(moving, r => r.lag).toFixed(2), lagHover: +mean(hov, r => r.lag).toFixed(2),
+1083226	    wanted: +mean(fly, r => r.wanted).toFixed(1), exact: +mean(fly, r => r.exact).toFixed(1), parent: +mean(fly, r => r.parent).toFixed(1), missing: +mean(fly, r => r.missing).toFixed(1),
+1083227	    reqPerS: +(reqFly / Math.max(1e-9, tFly)).toFixed(2), requests: net.n, aborted: net.aborted, neverDrawn,
+1083228	    wastedPct: +(100 * (net.aborted + neverDrawn) / Math.max(1, net.n)).toFixed(1),
+1083229	    tris: +mean(fly, r => r.tris).toFixed(0), trisMax: Math.max(0, ...fly.map(r => r.tris)), tFull
+1083230	// ------------------------------------------------------------------------------------------------ 7. the satellite sheet check
+1083231	// ST-2 (school/SEE-1-COMPARE.md): the live sheet run 47740773735 shows 8 to 14 % near-black (grey < 12) in the box
+1083232	// (20,150)-(370,650) of a 390 x 844 picture at 2,500 m, tilt 35, with 0 tiles failed. Here: the same poses, every tile loaded,
+1083233	// the share of that box that no imagery reaches (ground outside every window, drawn #020507 under the wire), and the share
+1083234	// darkened by pilot-horizon.js's feather (FEATHER [0.16, 0.34, 0.55, 0.78] over the outer EDGE_BAND 0.22 of the lit extent,
+1083235	// pilot-horizon.js:28-29, 168-199), and the sky rows under grey 12 (drawSky's gradient #000 -> #06202a, pilot.js:1074).
+1083236	function sheetCheck() {
+1083237	  const poses = [['Thorpe Marsh', 53.5755438, -1.0894264, 240]];
+1083238	  for (const [place, lat, lon, hdg] of poses) for (const [agl, tilt] of [[233, 12], [500, 35], [2500, 35]]) for (const sid of (process.env.PILOT_JS ? ['a'] : ['a', 'n', 'bcwnF'])) {
+1083239	    const S = STRATS.find(s => s.id === sid);
+1083240	    const w = makeWorld(S, { med: 0.05, sigma: 0 }, 7), { ctx, clock, net } = w;
+1083241	    setOrigin(ctx, lat, lon); Object.assign(ctx.cam, { x: 0, y: 0, z: agl, yaw: hdg * Math.PI / 180, pitch: -tilt * Math.PI / 180, speed: 0 });
+1083242	    for (let f = 0; f < 600; f++) {
+1083243	      for (const im of [...net.pending]) if (im._due <= clock.t) { net.pending.delete(im); net.active--; if (im.onload) im.onload(); }
+1083244	      ctx.frameNo++; ctx.setBasis(); w.rec.tris.length = 0; ctx.drawSat(ctx.cx, { cam: { agl } }); clock.t += 1 / 60;
+1083245	    // the box, at 2 px; for each pixel: sky (and its grey), imagery, or bare ground
+1083246	    const hy = H / 2 + Math.tan(ctx.cam.pitch) * ctx.F;
+1083247	    const T = w.rec.tris, lit = ctx.lit;
+1083248	    let n = 0, bare = 0, skyDark = 0, feather = 0;
+1083249	    for (let y = 151; y < 650; y += 2) for (let x = 21; x < 370; x += 2) {
+1083251	      if (y <= hy) { const g = Math.round(0.299 * 6 * (y / hy) + 0.587 * 32 * (y / hy) + 0.114 * 42 * (y / hy)); if (g < 12) skyDark++; continue; }
+1083253	      for (let i = 0; i < T.length && !hit; i += 2) { const p = T[i]; if (inTri(x, y, p)) hit = true; }
+1083254	      if (!hit) { bare++; continue; }
+1083255	      if (lit) { const g = groundPoint(ctx, x, y); if (g) { const band = 0.22 * Math.min(lit.x1 - lit.x0, lit.y1 - lit.y0) / 2, e = Math.min(g[0] - lit.x0, lit.x1 - g[0], g[1] - lit.y0, lit.y1 - g[1]); if (e < band * 0.5) feather++; } }
+1083256	    out.push({ place, agl, tilt, strategy: sid, zFine: ctx.zFine(agl), levels: ctx.tileLevels(lat, lon, agl, ctx.cam.yaw, ctx.cam.pitch).map(L => `z${L.z} ${2 * L.R + 1}x${2 * L.R + 1}`).join(' + '),
+1083257	      horizonY: +hy.toFixed(0), bare: +(bare / n).toFixed(3), skyDark: +(skyDark / n).toFixed(3), featherOuterHalf: +(feather / n).toFixed(3) });
+1083258	function inTri(px, py, p) {
+1083259	  const [x0, y0, x1, y1, x2, y2] = p, d = (y1 - y2) * (x0 - x2) + (x2 - x1) * (y0 - y2); if (!d) return false;
+1083260	  const l0 = ((y1 - y2) * (px - x2) + (x2 - x1) * (py - y2)) / d, l1 = ((y2 - y0) * (px - x2) + (x0 - x2) * (py - y2)) / d;
+1083261	  return l0 >= -1e-6 && l1 >= -1e-6 && l0 + l1 <= 1 + 1e-6;
+1083262	// ------------------------------------------------------------------------------------------------ 8. main
+1083263	export { STRATS, flights, run, sheetCheck, IMPORTED, LATENCY, makeWorld, measureFrame };
+1083264	const isMain = import.meta.url === `file://${process.argv[1]}`;
+1083265	if (isMain) {
+1083267	  console.log(`FLY-1 flight-tiles.mjs: Drone View's imagery code from ${SRC_NAME}`);
+1083268	  console.log('imported (pilot.js lines): ' + Object.entries(IMPORTED).map(([k, v]) => `${k} ${v[0]}${v[1] !== v[0] ? '-' + v[1] : ''}`).join(', '));
+1083269	  if (has('--sheet') || !has('--no-sheet')) {
+1083270	    const sc = sheetCheck();
+1083271	    console.log('\nSatellite sheet poses (ST-2): share of the box (20,150)-(370,650) with no imagery, sky under grey 12, and imagery in the outer half of the horizon feather');
+1083272	    for (const r of sc) console.log(`  ${r.place} ${r.agl} m tilt ${r.tilt} [${r.strategy}] zFine ${r.zFine}; levels ${r.levels}; horizon y ${r.horizonY}; bare ground ${r.bare}; dark sky ${r.skyDark}; feather ${r.featherOuterHalf}`);
+1083273	    if (has('--sheet')) process.exit(0);
+1083274	  const only = arg('--only', null), profiles = (arg('--profile', 'both') === 'both' ? ['runner', 'slow'] : [arg('--profile')]);
+1083275	  const netCap = +arg('--net-cap', 0) || 0;
+1083276	  const SS = only ? STRATS.filter(s => only.split(',').includes(s.id)) : STRATS;
+1083277	  const FL = flights(has('--quick'));
+1083279	  let k = 0; const N = profiles.length * FL.length * SS.length;
+1083280	  for (const prof of profiles) for (const fl of FL) for (const S of SS) { results.push(run(S, fl, prof, 1234 + FL.indexOf(fl), netCap)); if (++k % 20 === 0) process.stderr.write(`${k}/${N} runs, ${((Date.now() - t0) / 1000).toFixed(0)} s\n`); }
+1083281	  const cols = ['black', 'blackIn', 'blackInMax', 'framesBlackIn', 'sharpMoving', 'sharpHover', 'tFull', 'reqPerS', 'wastedPct', 'tris'];
+1083282	  for (const prof of profiles) {
+1083283	    console.log(`\n== latency profile ${prof} (median ${LATENCY[prof].med} s, sigma ${LATENCY[prof].sigma})${netCap ? ', network cap ' + netCap : ''}`);
+1083284	    console.log(['flight', 'strategy', ...cols].join('\t'));
+1083285	    for (const fl of FL) for (const S of SS) { const r = results.find(x => x.profile === prof && x.flight === fl.id && x.strategy === S.id); console.log([fl.id + (r.reach ? '' : '*'), S.id, ...cols.map(k => r[k])].join('\t')); }
+1083286	  if (arg('--json')) fs.writeFileSync(arg('--json'), JSON.stringify({ source: SRC_NAME, imported: IMPORTED, latency: LATENCY, results }, null, 1));
+1083287	  console.log(`\n${results.length} runs in ${((Date.now() - t0) / 1000).toFixed(1)} s. * = a speed the stick and accelerator cannot reach at that height (a module's cruise can).`);
+1083288	// the package's pilot.js (PILOT_JS) through every flight, both profiles: strategy (a) = the code as written
+1083289	import { STRATS, flights, run } from './flight-tiles.mjs';
+1083290	const F = flights(false), out = [];
+1083291	for (const prof of ['runner', 'slow']) for (const fl of F) { const r = run(STRATS[0], fl, prof, 1234 + F.indexOf(fl)); r.strategy = 'pkg'; r.name = 'pkg/FLY-1 (the package)'; out.push(r); }
+1083292	fs.writeFileSync(process.argv[2], JSON.stringify({ source: process.env.PILOT_JS, results: out }, null, 1));
+1083293	console.log('done', out.length);
+1083294	// FLY-1: tables for FLY-1-STUDY.md from flight-tiles.mjs --json output
+1083295	const [file, ...ids] = process.argv.slice(2);
+1083296	const J = JSON.parse(fs.readFileSync(file, 'utf8')), R = J.results;
+1083297	const S = ids.length ? ids : [...new Set(R.map(r => r.strategy))];
+1083298	const flights = [...new Set(R.map(r => r.flight))];
+1083299	const get = (f, s) => R.find(r => r.flight === f && r.strategy === s);
+1083300	const name = s => R.find(r => r.strategy === s).name;
+1083301	const pick = (k, fmt = x => x) => '| ' + ['flight', ...S].join(' | ') + ' |\n|' + ['---', ...S.map(() => '---:')].join('|') + '|\n' +
+1083302	  flights.map(f => '| ' + [f + (get(f, S[0]).reach ? '' : ' *'), ...S.map(s => { const r = get(f, s); return r ? fmt(r[k], r) : '-'; })].join(' | ') + ' |').join('\n');
+1083303	const avg = (k, filt = () => true) => S.map(s => { const a = R.filter(r => r.strategy === s && filt(r)); return a.length ? a.reduce((x, r) => x + (r[k] ?? 0), 0) / a.length : 0; });
+1083304	console.log(`### ${file}: strategies ${S.map(s => s + ' = ' + name(s)).join('; ')}\n`);
+1083305	const rows = [['black ground, mean % of the ground (all frames of the flight)', 'black', 2], ['black inside the wanted tiles (missing-tile marks), mean %', 'blackIn', 2],
+1083306	  ['frames with any missing-tile black, %', 'framesBlackIn', 1], ['worst frame, missing-tile black %', 'blackInMax', 1], ['sharp share of the ground while moving, %', 'sharpMoving', 1],
+1083307	  ['sharp share while hovering, %', 'sharpHover', 1], ['requests per second', 'reqPerS', 2], ['wasted requests (aborted or never drawn), %', 'wastedPct', 1], ['imagery triangles per frame', 'tris', 0]];
+1083308	const groups = [['the 18 flights with movement (straight, turns, spin, climb, national), warm start', r => !/^hover/.test(r.flight)], ['the 3 cold starts (hover at 68, 320, 900 m from an empty cache)', r => /^hover/.test(r.flight)]];
+1083309	for (const [gl, gf] of groups) {
+1083310	  console.log('\n| mean over ' + gl + ' | ' + S.join(' | ') + ' |\n|---|' + S.map(() => '---:').join('|') + '|');
+1083311	  for (const [label, k, d] of rows) console.log('| ' + label + ' | ' + avg(k, gf).map(x => x.toFixed(d)).join(' | ') + ' |');
+1083312	  const tf = S.map(s => { const a = R.filter(r => r.strategy === s && r.tFull != null && gf(r)); return a.length ? a.reduce((x, r) => x + r.tFull, 0) / a.length : NaN; });
+1083313	  console.log('| time to full detail in the final hover, mean s | ' + tf.map(x => x.toFixed(2)).join(' | ') + ' |');
+1083314	for (const k of ['black', 'framesBlackIn', 'blackInMax', 'tFull', 'reqPerS', 'wastedPct']) { console.log(`\n#### ${k}\n`); console.log(pick(k, (v) => v == null ? 'n/a' : v)); }
+1083315	// ST-1 probe: same inputs as site.cjs, for row indices; reports towers and gantries by line class, and the same run
+1083316	// with others = [] (to see the "line lands at another substation: stop" rule, model.js:186-187). model.js unmodified.
+1083318	const [stDir, gaData, ...idx] = process.argv.slice(2);
+1083319	const dj = fs.readFileSync(path.join(stDir, 'descent.js'), 'utf8');
+1083320	const SUB = JSON.parse(/\/\*DATA-BEGIN\*\/(\{[\s\S]*?\})\/\*DATA-END\*\//.exec(dj)[1]);
+1083323	const lon = [], lat = []; { let L = 0, A = 0; for (let i = 0; i < n; i++) { L += dl[i]; A += da[i]; lon[i] = L / 1e5; lat[i] = A / 1e5; } }
+1083324	const sb = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(stDir, 'grid-data.js'), 'utf8'), sb);
+1083325	const names = sb.window.KGGridData.substations.names;
+1083326	(fpj.f || []).forEach(r => { const ring = r[2]; let w = 180, s = 90, e = -180, nn = -90; ring.forEach(p => { w = Math.min(w, p[0]); e = Math.max(e, p[0]); s = Math.min(s, p[1]); nn = Math.max(nn, p[1]); });
+1083327	for (const kv of ['400', '275', '220', '132', '66']) { const L = []; (JSON.parse(fs.readFileSync(path.join(gaData, 'grid_' + kv + 'kv.geojson'))).features || []).forEach(f => { const g = f.geometry; if (!g) return;
+1083328	  (g.type === 'LineString' ? [g.coordinates] : g.type === 'MultiLineString' ? g.coordinates : []).forEach(c => { let w = 180, s = 90, e = -180, nn = -90; c.forEach(p => { w = Math.min(w, p[0]); e = Math.max(e, p[0]); s = Math.min(s, p[1]); nn = Math.max(nn, p[1]); }); L.push({ bbox: [w, s, e, nn], coords: c }); }); }); lines[kv] = L; }
+1083329	const others = (la, lo, km) => { const dla = km / 110.574, dn = km / (111.32 * Math.cos(la * Math.PI / 180)); return all.filter(o => o.bbox[2] > lo - dn && o.bbox[0] < lo + dn && o.bbox[3] > la - dla && o.bbox[1] < la + dla); };
+1083330	for (const s of idx) {
+1083331	  const i = +s, rec = { i, name: names[i], lat: lat[i], lon: lon[i], volt: SUB.vd[vi[i]] || '' }, ring = byI[i] ? byI[i].ring : null;
+1083332	  for (const mode of ['page', 'no-others']) {
+1083333	    const m = SeeModel.substation(rec, { footprint: ring, lines, others: mode === 'page' ? others(rec.lat, rec.lon, 6) : [], osm: null });
+1083334	    const by = {}; m.groups.forEach(g => { if (g.kind === 'tower' || g.kind === 'gantry') { const k = g.kind + ' ' + g.kv; by[k] = (by[k] || 0) + 1; } });
+1083335	    console.log(i, rec.name, rec.volt, mode, 'towers', m.stats.towers, 'bays', m.stats.bays, JSON.stringify(by), 'others', mode === 'page' ? others(rec.lat, rec.lon, 6).length : 0, 'end', m.end.toFixed(2));
+1083336	// ST-1: does See Through's row i equal GridAtlas atlas-v9 grid_substations.geojson feature i? And the footprint file's shape.
+1083337	const [stDir, gaData] = process.argv.slice(2);
+1083338	const g = JSON.parse(fs.readFileSync(path.join(gaData, 'grid_substations.geojson'))).features;
+1083339	let same = 0, worst = 0, voltSame = 0;
+1083340	for (let i = 0; i < n; i++) { const c = g[i].geometry.coordinates, d = Math.max(Math.abs(c[0] - lon[i]), Math.abs(c[1] - lat[i])); worst = Math.max(worst, d); if (d < 2e-5) same++;
+1083341	  if (String(g[i].properties.voltage || '') === String(SUB.vd[vi[i]] || '')) voltSame++; }
+1083342	console.log('rows', n, 'features', g.length, 'positions within 2e-5 deg', same, 'worst', worst.toFixed(6), 'voltage strings equal', voltSame);
+1083343	console.log('properties of feature 530:', JSON.stringify(g[530].properties));
+1083344	const fp = JSON.parse(fs.readFileSync(path.join(stDir, 'data/substations-footprints.odbl.json')));
+1083345	console.log('footprint keys', Object.keys(fp), 'f rows', fp.f.length, 'row 0', JSON.stringify(fp.f[0]).slice(0, 160));
+1083346	Object.keys(fp).filter(k => k !== 'f').forEach(k => console.log(' ', k, JSON.stringify(fp[k]).slice(0, 200)));
+1083347	/* ST-1 (SEE-1) measurement, read only, Node, no browser, no network.
+1083348	   Runs See Through's SeeModel.substation (kuiper-belt see-through/202611020012/model.js, unmodified) for named sites,
+1083349	   with the inputs see3d.js gives it (see3d.js:187-195): footprint, GridAtlas atlas-v9 lines, others within 6 km, and
+1083350	   the saved Overpass answer where data/osm/index.json lists the site (else osm = null; the page would ask Overpass live).
+1083351	   Prints what the model builds: stats, groups by kind (count, segments, t0 range, dur), end, extent, build time.
+1083352	   Usage: node site.cjs ST_DIR V9_DATA_DIR NAME [NAME...]  */
+1083354	const [stDir, gaData, ...want] = process.argv.slice(2);
+1083355	const blob = b => crypto.createHash('sha1').update('blob ' + b.length + '\0').update(b).digest('hex');
+1083356	const INPUTS = {};
+1083357	const rd = p => { const b = fs.readFileSync(p); INPUTS[p] = blob(b); return b; };
+1083358	rd(path.join(stDir, 'model.js')); rd(path.join(stDir, 'pf.js'));
+1083359	const dj = rd(path.join(stDir, 'descent.js')).toString('utf8');
+1083360	const sb = { window: {} }; vm.runInNewContext(rd(path.join(stDir, 'grid-data.js')).toString('utf8'), sb);
+1083362	const fpj = JSON.parse(rd(path.join(stDir, 'data/substations-footprints.odbl.json')));
+1083363	  const L = []; (JSON.parse(rd(path.join(gaData, 'grid_' + kv + 'kv.geojson'))).features || []).forEach(f => { const g = f.geometry; if (!g) return;
+1083364	      let w = 180, s = 90, e = -180, nn = -90; c.forEach(p => { w = Math.min(w, p[0]); e = Math.max(e, p[0]); s = Math.min(s, p[1]); nn = Math.max(nn, p[1]); });
+1083365	const osmIx = JSON.parse(rd(path.join(stDir, 'data/osm/index.json')));
+1083366	const out = { inputs: INPUTS, sites: [] };
+1083367	for (const w of want) {
+1083368	  const hits = []; for (let i = 0; i < n; i++) if ((names[i] || '').toLowerCase().indexOf(w.toLowerCase()) >= 0) hits.push(i);
+1083369	  for (const i of hits) {
+1083370	    const rec = { i, name: names[i] || '', lat: lat[i], lon: lon[i], volt: SUB.vd[vi[i]] || '' };
+1083371	    const ring = byI[i] ? byI[i].ring : null;
+1083372	    let osm = null, osmHow = 'none in the app: the page asks Overpass live (see3d.js:65-71); not asked here';
+1083373	    if (osmIx.indexOf(i) >= 0) { osm = SeeModel.osmParse(JSON.parse(rd(path.join(stDir, 'data/osm/' + i + '.json'))), ring); osmHow = 'saved'; }
+1083375	    const m = SeeModel.substation(rec, { footprint: ring, lines, others: others(rec.lat, rec.lon, 6), osm });
+1083376	    const ms = Number(process.hrtime.bigint() - t0) / 1e6;
+1083377	    const kinds = {};
+1083378	    m.groups.forEach(g => { const k = kinds[g.kind] || (kinds[g.kind] = { groups: 0, segs: 0, t0min: 1e9, t0max: -1e9, dur: new Set(), mode: g.mode, est: 0 });
+1083379	      k.groups++; k.segs += g.count; k.t0min = Math.min(k.t0min, g.t0); k.t0max = Math.max(k.t0max, g.t0); k.dur.add(g.dur); if (g.est) k.est++; });
+1083380	    Object.values(kinds).forEach(k => { k.dur = [...k.dur]; k.t0min = +k.t0min.toFixed(3); k.t0max = +k.t0max.toFixed(3); });
+1083381	    const segs = m.v.length / 14;
+1083382	    out.sites.push({ i, name: rec.name, lat: rec.lat, lon: rec.lon, volt: rec.volt, footprint: ring ? ring.length + ' points' : null, osm: osmHow,
+1083383	      stats: m.stats, frame: { hw: +m.frame.hw.toFixed(1), hd: +m.frame.hd.toFixed(1), area: Math.round(m.frame.area) }, extent: +m.extent.toFixed(1),
+1083384	      end: +m.end.toFixed(3), segs, vertices: segs * 2, posBytes: segs * 2 * 16, groundBytes: segs * 2 * 4, groups: m.groups.length, grounds: m.grounds.length,
+1083385	      buildMs: +ms.toFixed(1), check: SeeModel.check(m), kinds });
+1083386	// SS-2 harness: runs See Through's real descent.js (kuiper-belt@55cd1ee see-through/202611020012/) in Node under a
+1083387	// minimal fake DOM, with a fake clock that drives the page's own requestAnimationFrame loop, so readLink, linkKey,
+1083388	// flyTo, frame, arrive, writeLink and setView run unchanged. MapLibre and see3d are stubs that only record calls.
+1083389	// Usage: node harness.cjs <edition dir> <wafer-meta.json or "fail"> '<hash>' [mapReadyMs] [phone|desktop] [seconds]
+1083390	function makeRun(stDir, waferPath, hash, mapReadyMs, kind, simSeconds) {
+1083391	  let clock = 0; const timers = []; let rafCb = null; const log = [];
+1083392	  const W = kind === 'phone' ? 390 : 1280, H = kind === 'phone' ? 844 : 800;
+1083393	  const t = () => (clock / 1000).toFixed(2) + 's';
+1083394	  const ctx2d = new Proxy({}, { get: (o, k) => k === 'measureText' ? () => ({ width: 10 }) : /^create.*Gradient$/.test(String(k)) ? () => ({ addColorStop() {} }) : k === 'getImageData' ? () => ({ data: new Uint8ClampedArray(4) }) : (k in o ? o[k] : () => {}), set: (o, k, v) => { o[k] = v; return true; } });
+1083395	  class El {
+1083396	    constructor(tag) { this.tagName = String(tag).toUpperCase(); this.children = []; this.style = { setProperty() {}, removeProperty() {} }; this.dataset = {}; this.attrs = {}; this._text = '';
+1083397	      this.classList = { add() {}, remove() {}, toggle() {}, contains() { return false; } }; this.clientWidth = W; this.clientHeight = H; this.value = ''; this.parentNode = null; }
+1083398	    set textContent(v) { this._text = String(v); this.children = []; } get textContent() { return this._text + this.children.map(c => c.textContent).join(''); }
+1083399	    appendChild(c) { this.children.push(c); c.parentNode = this; if (c.tagName === 'SCRIPT' && c.onload) ctx.setTimeout(() => c.onerror && c.onerror(), 0); return c; }
+1083400	    insertBefore(c) { return this.appendChild(c); } removeChild(c) { this.children = this.children.filter(x => x !== c); return c; }
+1083401	    get firstChild() { return this.children[0] || null; } remove() {}
+1083402	    setAttribute(k, v) { this.attrs[k] = String(v); } getAttribute(k) { return k in this.attrs ? this.attrs[k] : null; } removeAttribute(k) { delete this.attrs[k]; }
+1083403	    addEventListener() {} removeEventListener() {} setPointerCapture() {} releasePointerCapture() {} focus() {} blur() {}
+1083404	    getBoundingClientRect() { return { left: 0, top: 0, right: W, bottom: H, width: W, height: H }; }
+1083405	    getContext() { return ctx2d; } querySelector() { return null; } querySelectorAll() { return []; }
+1083406	  const winListeners = {};
+1083407	  const location = { href: '', protocol: 'https:', host: 'ventusltd.github.io', origin: 'https://ventusltd.github.io', pathname: '/kuiper-belt/see-through/202611020012/', search: '', hash: hash };
+1083408	  const history = { length: 2, replaceState(s, ti, url) { const i = url.indexOf('#'); location.hash = i < 0 ? '' : url.slice(i); log.push([t(), 'history.replaceState', url]); },
+1083409	    pushState(s, ti, url) { log.push([t(), 'history.pushState', url]); }, back() { log.push([t(), 'history.back']); } };
+1083410	  const fakeMap = function (o) { const h = {}; this.on = (ev, fn) => { (h[ev] = h[ev] || []).push(fn); }; this.off = () => {}; this.jumpTo = () => {}; this.easeTo = () => {};
+1083411	    this.setLayoutProperty = (id, k, v) => log.push([t(), 'map.setLayoutProperty', id + ' ' + k + ' ' + v]); this.addSource = () => {}; this.addLayer = () => {}; this.getSource = () => null; this.getLayer = () => null;
+1083412	    this.resize = () => {}; this.remove = () => {}; this.loaded = () => true; this.areTilesLoaded = () => true; this.project = () => ({ x: 0, y: 0 }); this.getCanvas = () => new El('canvas');
+1083413	    this.setPaintProperty = () => {}; this.setFilter = () => {};
+1083414	    log.push([t(), 'maplibregl.Map created']);
+1083415	    if (mapReadyMs >= 0) ctx.setTimeout(() => { log.push([t(), 'map load fired']); (h.load || []).forEach(f => f()); }, Math.max(0, mapReadyMs - clock)); };
+1083416	  const ctx = { console, Math, JSON, Date, Promise, Object, Array, String, Number, Boolean, RegExp, Error, TypeError, parseInt, parseFloat, isFinite, isNaN, URL,
+1083417	    Int32Array, Int16Array, Uint8Array, Uint8ClampedArray, Float32Array, Float64Array, Map, Set, Symbol, encodeURIComponent, decodeURIComponent,
+1083418	    innerWidth: W, innerHeight: H, devicePixelRatio: kind === 'phone' ? 3 : 1, location, history,
+1083419	    navigator: { maxTouchPoints: kind === 'phone' ? 5 : 0, userAgent: 'node' }, matchMedia: () => ({ matches: kind === 'phone', addEventListener() {}, addListener() {} }),
+1083420	    performance: { now: () => clock }, requestAnimationFrame: cb => { rafCb = cb; return 1; }, cancelAnimationFrame: () => { rafCb = null; },
+1083421	    setTimeout: (fn, ms) => { timers.push({ at: clock + (ms || 0), fn }); return timers.length; }, clearTimeout: id => { if (timers[id - 1]) timers[id - 1].fn = null; },
+1083422	    setInterval: () => 0, clearInterval: () => {},
+1083423	    sessionStorage: { getItem: () => null, setItem() {} }, localStorage: { getItem: () => null, setItem() {} },
+1083424	    getComputedStyle: () => ({ display: 'block' }),
+1083425	    addEventListener: (ev, fn) => { (winListeners[ev] = winListeners[ev] || []).push(fn); }, removeEventListener() {},
+1083426	    maplibregl: { Map: fakeMap, LngLat: function () {} },
+1083427	    SeeThrough3D: { enter: (o) => log.push([t(), 'SeeThrough3D.enter', 'rec ' + JSON.stringify({ i: o.rec.i, name: o.rec.name, volt: o.rec.volt })]), exit: () => log.push([t(), 'SeeThrough3D.exit']) },
+1083428	    fetch: (u) => { log.push([t(), 'fetch', u]);
+1083429	      if (/wafer-meta\.json$/.test(u)) { if (waferPath === 'fail') return Promise.reject(new Error('offline')); if (waferPath === 'hang') return new Promise(() => {}); const j = JSON.parse(fs.readFileSync(waferPath, 'utf8')); return Promise.resolve({ ok: true, status: 200, json: () => Promise.resolve(j) }); }
+1083430	      return Promise.reject(new Error('not served')); }
+1083431	  const document = { currentScript: { src: 'https://ventusltd.github.io/kuiper-belt/see-through/202611020012/descent.js' }, createElement: tag => new El(tag), head: new El('head'), body: new El('body'),
+1083432	    documentElement: new El('html'), addEventListener() {}, removeEventListener() {}, referrer: '', visibilityState: 'visible', hidden: false, getElementById: () => null, fonts: { ready: Promise.resolve() } };
+1083433	  ctx.document = document; ctx.window = ctx; ctx.self = ctx; ctx.globalThis = ctx;
+1083435	  for (const f of ['kuiper-law.js', 'grid-data.js', 'descent.js']) {
+1083436	    if (f === 'descent.js') document.currentScript = { src: 'https://ventusltd.github.io/kuiper-belt/see-through/202611020012/descent.js' };
+1083437	    vm.runInContext(fs.readFileSync(path.join(stDir, f), 'utf8'), ctx, { filename: f });
+1083438	  const M = ctx.KGModules.filter(x => x.id === 'descent')[0]; M.standalone = true;
+1083439	  const host = new El('div');
+1083440	  M.open(host);
+1083441	  const api = ctx.__descent;
+1083442	  async function settle() { for (let k = 0; k < 5; k++) await new Promise(r => setImmediate(r)); }
+1083443	  let lastCap = '', lastNote = '', lastFlight = null, lastView = null, lastIn3d = false;
+1083444	  function watch() { const s = api.state(); if (!s) return;
+1083445	    if (s.note !== lastNote) { lastNote = s.note; log.push([t(), 'note', s.note]); }
+1083446	    if (s.cap !== lastCap) { lastCap = s.cap; log.push([t(), 'caption', s.cap]); }
+1083447	    if (s.flight !== lastFlight) { lastFlight = s.flight; log.push([t(), 'flight', String(s.flight) + ' T=' + s.T]); }
+1083448	    if (s.view !== lastView) { lastView = s.view; log.push([t(), 'view', s.view]); }
+1083449	    if (s.in3d !== lastIn3d) { lastIn3d = s.in3d; log.push([t(), 'in3d', String(s.in3d)]); } }
+1083450	  async function step(ms) {
+1083451	    const end = clock + ms;
+1083452	    while (clock < end) {
+1083453	      clock = Math.min(end, clock + 1000 / 60);
+1083454	      for (const tm of timers) if (tm.fn && tm.at <= clock) { const f = tm.fn; tm.fn = null; try { f(); } catch (e) { log.push([t(), 'timer error', String(e && e.message)]); } }
+1083455	      await settle();
+1083456	      if (rafCb) { const cb = rafCb; rafCb = null; try { cb(clock); } catch (e) { log.push([t(), 'frame error', String(e && e.message)]); } }
+1083457	      watch();
+1083458	  function fireHash(h) { location.hash = h; (winListeners.hashchange || []).forEach(f => f({})); }
+1083459	  return { api, step, settle, log, fireHash, location, ctx, input: () => api.state() && api.state().note };
+1083460	module.exports = { makeRun };
+1083461	if (require.main === module) {
+1083463	    const [stDir, waferPath, hash, mapReadyMs, kind, secs] = process.argv.slice(2);
+1083464	    const R = makeRun(stDir, waferPath, hash, mapReadyMs == null ? 3000 : +mapReadyMs, kind || 'phone', +(secs || 14));
+1083465	    await R.step(+(secs || 14) * 1000);
+1083466	    R.log.forEach(l => console.log(l.join('  ')));
+1083467	    const s = R.api.state();
+1083468	    console.log('FINAL', JSON.stringify({ T: s.T, name: s.name, view: s.view, in3d: s.in3d, space: s.space, spaceSource: s.spaceSource, link: s.link, hash: R.location.hash }));
+1083469	  })().catch(e => { console.error('ERR', e && e.stack); process.exit(1); });
+1083470	// SS-2: are See Through's names (grid-data.js) the same strings as GridAtlas atlas-v9 grid_substations.geojson names?
+1083472	const [gridData, geo] = process.argv.slice(2);
+1083473	const sb = {}; sb.window = sb; vm.runInNewContext(fs.readFileSync(gridData, 'utf8'), sb);
+1083474	const nm = sb.KGGridData.substations.names;
+1083475	const g = JSON.parse(fs.readFileSync(geo, 'utf8')).features;
+1083476	let same = 0, diff = []; const keys = {};
+1083477	for (let i = 0; i < 5800; i++) { const a = nm[i] || '', p = g[i].properties || {}; Object.keys(p).forEach(k => keys[k] = 1); const b = p.name == null ? '' : String(p.name);
+1083478	  if (a === b) same++; else if (diff.length < 6) diff.push([i, a, b]); }
+1083479	console.log('features', g.length, 'names identical', same, 'of 5800; first differences', JSON.stringify(diff));
+1083480	console.log('property keys', Object.keys(keys).join(','));
+1083481	// SS-2: every row j, linked by identity under one sky, lands on row j under the other sky (the real readLink/linkKey
+1083482	// remap, fired through the page's own hashchange listener; harness.cjs). Also: the same without &space.
+1083483	const { makeRun } = require('./harness.cjs');
+1083484	const key = (j, space) => Math.floor((j + 0.5) * space / 20000);
+1083486	  const [stDir, wafer] = process.argv.slice(2);
+1083487	  const FROZEN = 63340120796, LIVE = JSON.parse(require('fs').readFileSync(wafer, 'utf8')).address_space;
+1083488	  for (const [pageSky, linkSky, label] of [[wafer, FROZEN, 'live page, frozen-sky link'], ['fail', LIVE, 'frozen page, live-sky link'], [wafer, LIVE, 'live page, live-sky link'], ['fail', FROZEN, 'frozen page, frozen-sky link']]) {
+1083489	    for (const withSpace of [true, false]) {
+1083490	      const R = makeRun(stDir, pageSky, '', -1, 'phone', 1); await R.step(50);
+1083491	      let ok = 0, wrong = 0, none = 0; const bad = [];
+1083492	      for (let j = 0; j < 5800; j++) {
+1083493	        R.fireHash('#key=' + key(j, linkSky) + (withSpace ? '&space=' + linkSky : '') + '&sub=x');
+1083494	        const T = R.api.state().T;
+1083495	        if (T === j) ok++; else if (T >= 0) { wrong++; if (bad.length < 3) bad.push(j + '->' + T); } else { none++; if (bad.length < 3) bad.push(j + '->none'); }
+1083496	      console.log(label + (withSpace ? ' with &space' : ' without &space') + ': page sky ' + R.api.sky().space + ' | lands on its own row ' + ok + ', another row ' + wrong + ', no flight ' + none + (bad.length ? ' e.g. ' + bad.join(' ') : ''));
+1083497	})().catch(e => { console.error(e.stack); process.exit(1); });
+1083498	// SS-2: rows of interest and their star keys, from the real page (window.__descent) under both skies.
+1083499	  const live = makeRun(stDir, wafer, '', -1, 'phone', 1); await live.step(100);
+1083500	  const froz = makeRun(stDir, 'fail', '', -1, 'phone', 1); await froz.step(100);
+1083501	  const A = live.api, F = froz.api;
+1083502	  console.log('sky live', JSON.stringify(A.sky()), ' sky frozen', JSON.stringify(F.sky()));
+1083503	  const rows = [3446, 3458, 3459, 530, 3138, 1182, 1368];
+1083504	  const all = []; for (let i = 0; i < 5800; i++) all.push(A.sub(i));
+1083505	  const thorpe = all.map((s, i) => [i, s]).filter(([i, s]) => /thorpe marsh/i.test(s.name || ''));
+1083506	  const drax = all.map((s, i) => [i, s]).filter(([i, s]) => /^drax/i.test(s.name || ''));
+1083507	  const near = all.map((s, i) => [i, s]).filter(([i, s]) => Math.abs(s.lat - 53.578) < 0.03 && Math.abs(s.lon + 1.084) < 0.05);
+1083508	  const show = ([i, s]) => console.log(' row', i, JSON.stringify(s.name), s.volt, s.lat.toFixed(5), s.lon.toFixed(5), 'key(frozen)', F.subKey(i), 'key(live)', A.subKey(i));
+1083509	  console.log('named Thorpe Marsh:'); thorpe.forEach(show);
+1083510	  console.log('within ~3 km of the owner pose 53.57809,-1.08390:'); near.forEach(show);
+1083511	  console.log('Drax*:'); drax.forEach(show);
+1083512	  console.log('asked rows:'); rows.forEach(i => show([i, all[i]]));
+1083513	  console.log('find("thorpe marsh") =', A.find('thorpe marsh'), ' find("drax") =', A.find('drax'));
+1083514	  // repeated names and unnamed rows
+1083515	  const cnt = {}; all.forEach(s => { const k = (s.name || '').toLowerCase(); cnt[k] = (cnt[k] || 0) + 1; });
+1083516	  const unnamed = cnt[''] || 0; delete cnt[''];
+1083517	  const rep = Object.keys(cnt).filter(k => cnt[k] > 1);
+1083518	  console.log('unnamed rows', unnamed, ' names (lower-case) used more than once', rep.length, ' rows carrying such names', rep.reduce((a, k) => a + cnt[k], 0));
+1083519	  const longest = all.reduce((m, s) => Math.max(m, (s.name || '').length), 0);
+1083520	  console.log('longest name', longest, 'chars; names over 80 chars', all.filter(s => (s.name || '').length > 80).length);
+1083521	  const odd = all.filter(s => /[&#=+%]/.test(s.name || '')).map(s => s.name);
+1083522	  console.log('names with & # = + %:', odd.length, JSON.stringify(odd.slice(0, 8)));
+1083523	  const firstUnnamed = all.findIndex(s => !s.name); console.log('first unnamed row', firstUnnamed);
+1083524	  // formula check: keyOfSub(j) == Math.floor((j + 0.5) * SPACE / 20000) for every row, both skies
+1083525	  let ok = 0; for (let j = 0; j < 5800; j++) if (A.subKey(j) === Math.floor((j + 0.5) * A.sky().space / 20000) && F.subKey(j) === Math.floor((j + 0.5) * F.sky().space / 20000)) ok++;
+1083526	  console.log('rows where keyOfSub(j) === Math.floor((j + 0.5) * SPACE / 20000) under both skies:', ok, 'of 5800');
+1083527	  // desktop gives the same keys (particle j < 5800 carries key index j on every device)
+1083528	  const desk = makeRun(stDir, wafer, '', -1, 'desktop', 1); await desk.step(100);
+1083529	  let same = 0; for (let j = 0; j < 5800; j++) if (desk.api.subKey(j) === A.subKey(j)) same++;
+1083530	  console.log('desktop vs phone keys equal for', same, 'of 5800 rows; NP phone', A.state().NP, 'desktop', desk.api.state().NP);
+1083531	  const hits = []; if (/^#\d+$/.test(w)) hits.push(+w.slice(1)); else for (let i = 0; i < n; i++) if ((names[i] || '').toLowerCase().indexOf(w.toLowerCase()) >= 0) hits.push(i);
+1083532	// SS-2: test vectors and bad-link behaviour, each run in a fresh page (real descent.js, fake DOM and clock; harness.cjs).
+1083533	const FROZEN = 63340120796;                       // kuiper-law.js:40 constants.SPACE
+1083534	const key = (j, space) => Math.floor((j + 0.5) * space / 20000);   // descent.js cutStars, particle j < 5800
+1083535	const BASE = 'https://ventusltd.github.io/kuiper-belt/see-through/202611020012/';
+1083536	function link(j, name, space) {                   // what Drone View would write: identity, a non-empty sub, then view
+1083537	  const sub = name ? name : 'Substation ' + j;     // unnamed rows need a non-empty sub or See Through does not fly
+1083538	  return '#key=' + key(j, space) + '&space=' + space + '&sub=' + encodeURIComponent(sub) + '&view=3d';
+1083539	async function run(stDir, wafer, hash, opts) {
+1083541	  const R = makeRun(stDir, wafer, hash, opts.map == null ? 3000 : opts.map, opts.kind || 'phone', opts.secs || 12);
+1083542	  await R.step((opts.secs || 12) * 1000);
+1083543	  const s = R.api.state();
+1083544	  const ev = R.log.filter(l => /replaceState|SeeThrough3D.enter|^note$|flight|caption|in3d|view/.test(l[1]) && !/^map\./.test(l[1]));
+1083545	  return { s, ev, R };
+1083546	  const pose = { lat: 53.57809, lon: -1.08390, head: 300 };   // the owner's Drone View pose (#at=53.57809,-1.08390,68,300)
+1083547	  const probe = makeRun(stDir, wafer, '', -1, 'phone', 1); await probe.step(50);
+1083548	  const P = probe.api;
+1083549	  console.log('== distance and bearing from the owner pose (equirectangular, 111320 m/deg, as pilot.js toLocal)');
+1083550	  for (const j of [3458, 3446, 3459, 530, 3138]) { const s = P.sub(j), kx = 111320 * Math.cos(pose.lat * Math.PI / 180);
+1083551	    const dx = (s.lon - pose.lon) * kx, dy = (s.lat - pose.lat) * 111320, d = Math.hypot(dx, dy), b = (Math.atan2(dx, dy) * 180 / Math.PI + 360) % 360;
+1083552	    console.log(' row', j, JSON.stringify(s.name), s.volt, d.toFixed(0) + ' m', 'bearing ' + b.toFixed(1)); }
+1083553	  console.log('\n== five vectors: Drone View row -> link (frozen sky, kuiper-law.js SPACE); landing checked in the real page under the live sky and under the frozen sky');
+1083554	  const vec = [[3446, 'Thorpe Marsh'], [3458, ''], [3459, ''], [530, 'Thorpe Marsh Substation'], [1368, 'Drax'], [1182, 'Drax']];
+1083555	  for (const [j, nm] of vec) {
+1083556	    const h = link(j, nm, FROZEN);
+1083557	    const a = await run(stDir, wafer, h), b = await run(stDir, 'fail', h);
+1083558	    const enterA = a.ev.find(e => e[1] === 'SeeThrough3D.enter'), repA = a.ev.find(e => e[1] === 'history.replaceState');
+1083559	    console.log(' row ' + j + '  ' + BASE + h);
+1083560	    console.log('   live sky: lands T=' + a.s.T + ' in3d=' + a.s.in3d + ' 3D entered at ' + (enterA ? enterA[0] : 'never') + '; replaceState at ' + (repA ? repA[0] : 'never') + ' -> ' + (repA ? repA[2].replace(/^.*#/, '#') : ''));
+1083561	    console.log('   frozen sky (wafer-meta unreadable): lands T=' + b.s.T + ' in3d=' + b.s.in3d + ' link ' + b.s.link);
+1083562	  console.log('\n== the same rows linked under the live sky, as See Through writes them itself');
+1083563	  for (const [j, nm] of vec) { const a = await run(stDir, wafer, link(j, nm, 123012491777)); console.log(' row', j, 'T=' + a.s.T, 'in3d=' + a.s.in3d, link(j, nm, 123012491777)); }
+1083564	  console.log('\n== behaviours (each a fresh page)');
+1083566	    ['name only, exact', '#sub=Thorpe%20Marsh&view=3d'],
+1083567	    ['name only, repeated name', '#sub=Drax&view=3d'],
+1083568	    ['name only, contains', '#sub=thorpe&view=3d'],
+1083569	    ['identity with empty sub (unnamed row 3458, as See Through writes it)', '#key=' + key(3458, FROZEN) + '&space=' + FROZEN + '&sub=&view=3d'],
+1083570	    ['key only, named row 1368', '#key=' + key(1368, FROZEN) + '&space=' + FROZEN + '&view=3d'],
+1083571	    ['key, no space, frozen-sky key, live sky (wrong sky), sub=Drax', '#key=' + key(1368, FROZEN) + '&sub=Drax&view=3d'],
+1083572	    ['key not digits', '#key=abc&sub=Drax&view=3d'],
+1083573	    ['key negative', '#key=-5&space=' + FROZEN + '&view=3d'],
+1083574	    ['key beyond the sky', '#key=999999999999&space=' + FROZEN + '&view=3d'],
+1083575	    ['key a line of code, not a substation', '#key=12345&space=' + FROZEN + '&view=3d'],
+1083576	    ['space not digits', '#key=' + key(1368, FROZEN) + '&space=x&sub=Drax&view=3d'],
+1083577	    ['unknown name', '#sub=Nowhere%20At%20All&view=3d'],
+1083578	    ['empty hash', ''],
+1083579	    ['bad view', '#key=' + key(1368, FROZEN) + '&space=' + FROZEN + '&sub=Drax&view=vr'],
+1083580	    ['extra field from Drone View', '#key=' + key(1368, FROZEN) + '&space=' + FROZEN + '&sub=Drax&view=3d&from=drone'],
+1083581	    ['field name in capitals', '#Key=' + key(1368, FROZEN) + '&space=' + FROZEN + '&sub=Drax'],
+1083582	    ['view=sat (stop in 2D)', '#key=' + key(1368, FROZEN) + '&space=' + FROZEN + '&sub=Drax&view=sat'],
+1083583	    ['no view (auto 3D)', '#key=' + key(1368, FROZEN) + '&space=' + FROZEN + '&sub=Drax'],
+1083584	    ['map not ready until 12 s, view=3d', '#key=' + key(1368, FROZEN) + '&space=' + FROZEN + '&sub=Drax&view=3d', { map: 12000, secs: 16 }],
+1083585	    ['map never ready (offline), view=3d', '#key=' + key(1368, FROZEN) + '&space=' + FROZEN + '&sub=Drax&view=3d', { map: -1, secs: 14 }],
+1083586	    ['wafer-meta.json hangs (4 s timeout), view=3d', '#key=' + key(1368, FROZEN) + '&space=' + FROZEN + '&sub=Drax&view=3d', { secs: 16, wafer: 'hang' }],
+1083587	    ['ampersand name, row of Broadoak', null],
+1083588	  for (const [label, h0, o] of cases) {
+1083589	    let h = h0;
+1083590	    if (h === null) { let j = -1; for (let i = 0; i < 5800; i++) if (P.sub(i).name === 'Broadoak Primary & Switching Station') j = i; h = link(j, P.sub(j).name, FROZEN); }
+1083591	    const a = await run(stDir, (o && o.wafer) || wafer, h, o);
+1083592	    const notes = a.ev.filter(e => e[1] === 'note').map(e => e[0] + ' ' + JSON.stringify(e[2])).join(' | ');
+1083593	    const caps = a.ev.filter(e => e[1] === 'caption').map(e => e[0] + ' ' + e[2]).join(' | ');
+1083594	    const fl = a.ev.filter(e => e[1] === 'flight').map(e => e[0] + ' ' + e[2]).join(' | ');
+1083595	    const rep = a.ev.filter(e => e[1] === 'history.replaceState').map(e => e[0] + ' ' + e[2].replace(/^.*?(#|$)/, '$1')).join(' | ');
+1083596	    console.log(' * ' + label + '  [' + h + ']');
+1083597	    console.log('     final T=' + a.s.T + ' view=' + a.s.view + ' in3d=' + a.s.in3d + ' input=' + JSON.stringify(a.R.ctx.__descent && a.s.name) + ' hash=' + a.R.location.hash);
+1083598	    console.log('     notes: ' + (notes || '(none)'));
+1083599	    console.log('     flight: ' + (fl || '(none)') + '; replaceState: ' + (rep || '(none)'));
+1083600	    console.log('     captions: ' + caps.slice(0, 400));
+1083601	"""SS-3 part 3: aim distance raw against class-normalised, with the aim 0-50, 0-100, 0-150 m off the target.
+1083602	Runs rule.py (same args) for its functions, then tests both forms on 5,800 rows x 8 approach bearings."""
+1083603	import contextlib, io, math, random, runpy, sys
+1083604	buf = io.StringIO()
+1083605	with contextlib.redirect_stdout(buf):
+1083606	    sys.argv = sys.argv[1:]
+1083607	    g = runpy.run_path(sys.argv[0])
+1083608	n, cls, lat, lon, dest, hover = g['n'], g['cls'], g['lat'], g['lon'], g['dest'], g['hover']
+1083609	rule_aim, rule_nearest = g['rule_aim'], g['rule_nearest']
+1083610	for norm in (True, False):
+1083611	    rng = random.Random(20261207)
+1083612	    tot = {50: [0, 0], 100: [0, 0], 150: [0, 0]}
+1083614	        agl, sd = hover(cls[j])
+1083615	        for b in range(0, 360, 45):
+1083616	            pitch = -math.atan2(agl, sd)
+1083617	            for e in (50, 100, 150):
+1083618	                ang, dist = rng.uniform(0, 360), e * math.sqrt(rng.uniform(0, 1))
+1083619	                tla, tlo = dest(lat[j], lon[j], ang, dist)
+1083620	                cla, clo = dest(tla, tlo, b + 180, sd)
+1083621	                a = rule_aim(cla, clo, agl, b, pitch, norm=norm)
+1083622	                r = a if a >= 0 else rule_nearest(cla, clo)
+1083623	                tot[e][0] += 1; tot[e][1] += (r == j)
+1083624	    print('norm' if norm else 'raw ', {k: (v[1], v[0], round(100 * v[1] / v[0], 2)) for k, v in tot.items()})
+1083625	print('owner raw aim pick', rule_aim(53.57809, -1.08390, 68, 300, -0.32, norm=False), 'norm', rule_aim(53.57809, -1.08390, 68, 300, -0.32, norm=True))
+1083626	"""SS-3: Drone View substation records against See Through rows, by position, every row.
+1083627	Inputs (all read from git blobs; paths are arguments):
+1083628	  ga   GridAtlas atlas-v9 grid_substations.geojson (Drone View's source; blob 242a6346)
+1083629	  gg   globalgrid2050 grid_substations.geojson (See Through's stated source; blob 11c68163)
+1083630	  dj   kuiper-belt see-through/202611020012/descent.js (SUB table; blob 5a81bceb)
+1083631	  gd   grid-data.js parsed to JSON (substations.names, substations.xy)
+1083632	Writes a JSON of results to the out path.
+1083635	ga_p, gg_p, dj_p, gd_p, out_p = sys.argv[1:6]
+1083636	R = 6371008.8
+1083639	    p1, p2 = la1 * RAD, la2 * RAD
+1083640	    dp, dl = p2 - p1, (lo2 - lo1) * RAD
+1083642	    return 2 * R * math.asin(min(1, math.sqrt(a)))
+1083643	def brg(la1, lo1, la2, lo2):
+1083644	    y = math.sin((lo2 - lo1) * RAD) * math.cos(la2 * RAD)
+1083645	    x = math.cos(la1 * RAD) * math.sin(la2 * RAD) - math.sin(la1 * RAD) * math.cos(la2 * RAD) * math.cos((lo2 - lo1) * RAD)
+1083646	    return (math.atan2(y, x) / RAD + 360) % 360
+1083647	def volts(v):  # as pilot-grid.js voltages(): split on ; , :, parseFloat > 0
+1083648	    for t in re.split(r'[;,:]', '' if v is None else str(v)):
+1083649	        m = re.match(r'\s*([+-]?(\d+\.?\d*|\.\d+)([eE][+-]?\d+)?)', t)
+1083650	            x = float(m.group(1))
+1083651	            if x > 0:
+1083652	                out.append(x)
+1083653	def cls_of(v):  # pilot-grid.js clsOf on the highest voltage; 33 when none (drawn as unknown)
+1083654	    vs = volts(v)
+1083655	    if not vs:
+1083656	    mx = max(vs)
+1083658	# ---- Drone View records: GridAtlas atlas-v9, Point features in file order (pilot-grid.js packSubs)
+1083659	def geo(p):
+1083660	    d = json.load(open(p, encoding='utf-8'))
+1083661	    fs = [f for f in d['features'] if f.get('geometry') and f['geometry'].get('type') == 'Point']
+1083663	        pr = f.get('properties') or {}
+1083665	        rows.append({'lat': c[1], 'lon': c[0], 'name': pr.get('name') or '', 'op': pr.get('operator') or '',
+1083666	                     'volt': pr.get('voltage') or ''})
+1083667	    return rows, len(d['features'])
+1083668	DV, dv_all = geo(ga_p)
+1083669	GG, gg_all = geo(gg_p)
+1083670	# ---- See Through rows: descent.js SUB (lon/lat deltas, base 36, /1e5), names from grid-data.js
+1083671	src = open(dj_p, encoding='utf-8').read()
+1083672	m = re.search(r'/\*DATA-BEGIN\*/(.*?)/\*DATA-END\*/', src, re.S)
+1083673	SUB = json.loads(m.group(1))
+1083674	gd = json.load(open(gd_p, encoding='utf-8'))
+1083675	names = gd['substations']['names']
+1083676	def arr(s):
+1083677	    return [int(x, 36) for x in s.split(',')]
+1083678	dl, da, vv, oo = arr(SUB['lon']), arr(SUB['lat']), arr(SUB['v']), arr(SUB['o'])
+1083679	n = SUB['n']
+1083680	ST = []
+1083681	L = A = 0
+1083682	for i in range(n):
+1083683	    L += dl[i]
+1083684	    A += da[i]
+1083685	    ST.append({'lat': A / 1e5, 'lon': L / 1e5, 'name': names.get(str(i), ''), 'volt': SUB['vd'][vv[i]] or '',
+1083686	               'op': SUB['od'][oo[i]] or ''})
+1083687	# grid-data.js frame positions (the stars' landing places), for completeness
+1083688	f = [0.09964309, 0.31622146, 0.16536946, -9.15422211]
+1083689	xy = gd['substations']['xy']
+1083690	GDP = [((xy[2 * i + 1] / 1e4 - f[3]) / f[2], (xy[2 * i] / 1e4 - f[1]) / f[0]) for i in range(n)]
+1083691	res = {'counts': {'dv_features': dv_all, 'dv_points': len(DV), 'gg_features': gg_all, 'gg_points': len(GG),
+1083692	                  'st_rows': n, 'st_named': sum(1 for r in ST if r['name']), 'dv_named': sum(1 for r in DV if r['name'])}}
+1083693	# ---- 1. index-aligned comparison (Drone View i against See Through row i)
+1083694	TH = [1, 2, 5, 10, 50, 200, 1000]
+1083695	def aligned(A_, B_):
+1083696	    ds = [hav(a['lat'], a['lon'], b['lat'], b['lon']) for a, b in zip(A_, B_)]
+1083698	d_al = aligned(DV, ST)
+1083699	res['aligned_dv_st'] = {'max_m': max(d_al), 'within': {str(t): sum(1 for d in d_al if d <= t) for t in TH},
+1083700	                        'argmax': max(range(n), key=lambda i: d_al[i])}
+1083701	res['aligned_dv_gg'] = {'max_m': max(aligned(DV, GG))}
+1083702	d_gd = [hav(GDP[i][0], GDP[i][1], ST[i]['lat'], ST[i]['lon']) for i in range(n)]
+1083703	res['aligned_gridxy_st'] = {'max_m': max(d_gd), 'median_m': sorted(d_gd)[n // 2],
+1083704	                            'within': {str(t): sum(1 for d in d_gd if d <= t) for t in TH}}
+1083705	res['name_equal'] = sum(1 for a, b in zip(DV, ST) if a['name'] == b['name'])
+1083706	res['volt_equal'] = sum(1 for a, b in zip(DV, ST) if str(a['volt']) == str(b['volt']))
+1083707	res['op_equal'] = sum(1 for a, b in zip(DV, ST) if a['op'] == b['op'])
+1083708	res['name_diff_examples'] = [(i, DV[i]['name'], ST[i]['name']) for i in range(n) if DV[i]['name'] != ST[i]['name']][:10]
+1083709	res['volt_diff_examples'] = [(i, DV[i]['volt'], ST[i]['volt']) for i in range(n) if str(DV[i]['volt']) != str(ST[i]['volt'])][:10]
+1083710	res['op_diff_examples'] = [(i, DV[i]['op'], ST[i]['op']) for i in range(n) if DV[i]['op'] != ST[i]['op']][:10]
+1083711	# ---- spatial index on See Through rows (0.01 degree cells)
+1083712	CELL = 100
+1083713	grid = defaultdict(list)
+1083714	for j, r in enumerate(ST):
+1083715	    grid[(math.floor(r['lat'] * CELL), math.floor(r['lon'] * CELL))].append(j)
+1083716	def near(la, lo, rad_m):
+1083717	    """See Through rows within rad_m metres, sorted by distance."""
+1083718	    dla = rad_m / 111000 * CELL
+1083719	    dlo = rad_m / (111000 * max(0.2, math.cos(la * RAD))) * CELL
+1083720	    a0, a1 = math.floor(la * CELL - dla), math.floor(la * CELL + dla)
+1083721	    o0, o1 = math.floor(lo * CELL - dlo), math.floor(lo * CELL + dlo)
+1083722	    for a in range(a0, a1 + 1):
+1083723	        for o in range(o0, o1 + 1):
+1083724	            for j in grid.get((a, o), ()):
+1083725	                d = hav(la, lo, ST[j]['lat'], ST[j]['lon'])
+1083726	                if d <= rad_m:
+1083727	                    out.append((d, j))
+1083729	# ---- 2. every Drone View record matched by position alone (index ignored)
+1083730	pos = {'nearest_is_same_index': 0, 'within': {str(t): 0 for t in TH}, 'none_within_1000': [],
+1083731	       'nearest_other_index': [], 'ties_at_nearest': 0}
+1083732	for i, r in enumerate(DV):
+1083733	    cand = near(r['lat'], r['lon'], 1000)
+1083734	    for t in TH:
+1083735	        if cand and cand[0][0] <= t:
+1083736	            pos['within'][str(t)] += 1
+1083738	        pos['none_within_1000'].append(i)
+1083740	    best = cand[0]
+1083741	    tied = [j for d, j in cand if d - best[0] <= 0.01]
+1083742	    if len(tied) > 1:
+1083743	        pos['ties_at_nearest'] += 1
+1083744	    if i in tied:
+1083745	        pos['nearest_is_same_index'] += 1
+1083746	        pos['nearest_other_index'].append((i, best[1], round(best[0], 3)))
+1083747	res['by_position'] = pos
+1083748	# ---- 3. duplicates: rows at the same position, and rows close together
+1083749	exact = defaultdict(list)
+1083750	    exact[(round(r['lat'], 5), round(r['lon'], 5))].append(j)
+1083751	dup_groups = [g for g in exact.values() if len(g) > 1]
+1083752	res['exact_same_position'] = {'groups': len(dup_groups), 'rows': sum(len(g) for g in dup_groups),
+1083753	                              'examples': [[(j, ST[j]['name'], ST[j]['volt']) for j in g] for g in dup_groups[:12]]}
+1083754	# nearest other row for every row
+1083756	    c = [x for x in near(r['lat'], r['lon'], 5000) if x[1] != j]
+1083757	    nn.append(c[0] if c else (None, None))
+1083758	NT = [0.5, 5, 25, 50, 100, 200, 500, 1000]
+1083759	res['nearest_other_row'] = {'within': {str(t): sum(1 for d, _ in nn if d is not None and d <= t) for t in NT},
+1083760	                            'none_within_5km': sum(1 for d, _ in nn if d is None),
+1083761	                            'median_m': sorted(d for d, _ in nn if d is not None)[len([1 for d, _ in nn if d is not None]) // 2]}
+1083762	# pairs closer than 50 m: same name? same class?
+1083763	pairs = []
+1083764	    for d, k in near(r['lat'], r['lon'], 200):
+1083765	        if k > j:
+1083766	            pairs.append((d, j, k))
+1083767	pairs.sort()
+1083768	def pinfo(j):
+1083769	    return {'row': j, 'name': ST[j]['name'], 'volt': ST[j]['volt'], 'cls': cls_of(ST[j]['volt'])}
+1083770	res['pairs_under'] = {}
+1083771	for lim in (5, 25, 50, 100, 200):
+1083772	    ps = [p for p in pairs if p[0] <= lim]
+1083773	    res['pairs_under'][str(lim)] = {
+1083774	        'pairs': len(ps),
+1083775	        'same_name': sum(1 for d, j, k in ps if ST[j]['name'] and ST[j]['name'].lower() == ST[k]['name'].lower()),
+1083776	        'one_or_both_unnamed': sum(1 for d, j, k in ps if not ST[j]['name'] or not ST[k]['name']),
+1083777	        'same_class': sum(1 for d, j, k in ps if cls_of(ST[j]['volt']) == cls_of(ST[k]['volt'])),
+1083778	res['closest_pairs'] = [{'d': round(d, 2), 'a': pinfo(j), 'b': pinfo(k)} for d, j, k in pairs[:15]]
+1083779	# ---- 4. names that repeat (exact, case-insensitive), and how far apart the copies are
+1083780	by_name = defaultdict(list)
+1083781	    if r['name']:
+1083782	        by_name[r['name'].strip().lower()].append(j)
+1083783	rep = {k: v for k, v in by_name.items() if len(v) > 1}
+1083784	spread = []
+1083785	for k, v in rep.items():
+1083786	    mx = max(hav(ST[a]['lat'], ST[a]['lon'], ST[b]['lat'], ST[b]['lon']) for a in v for b in v if a < b)
+1083787	    spread.append((mx, k, v))
+1083788	spread.sort()
+1083789	res['repeated_names'] = {
+1083790	    'names': len(rep), 'rows': sum(len(v) for v in rep.values()),
+1083791	    'distinct_named': len(by_name),
+1083792	    'max_copies': max(len(v) for v in rep.values()),
+1083793	    'top': sorted(((len(v), k) for k, v in rep.items()), reverse=True)[:15],
+1083794	    'copies_all_within_1km': sum(1 for mx, k, v in spread if mx <= 1000),
+1083795	    'copies_over_10km_apart': sum(1 for mx, k, v in spread if mx > 10000),
+1083796	    'drax': [(j, ST[j]['name'], ST[j]['volt'], round(ST[j]['lat'], 5), round(ST[j]['lon'], 5)) for j in by_name.get('drax', [])],
+1083797	    'drax_apart_m': round(hav(ST[1182]['lat'], ST[1182]['lon'], ST[1368]['lat'], ST[1368]['lon']), 1),
+1083798	# a #sub=<name> search lands on the first exact (lower-case) match among the first cap contains-matches; how many
+1083799	# named rows can a name search never reach (another row with the same exact name comes first)?
+1083800	first_exact = {}
+1083801	        first_exact.setdefault(r['name'].lower(), j)
+1083802	res['search_unreachable_rows'] = sum(1 for j, r in enumerate(ST) if r['name'] and first_exact[r['name'].lower()] != j)
+1083803	res['unnamed_rows'] = sum(1 for r in ST if not r['name'])
+1083804	# ---- 5. sites: rows linked within 300 m (single linkage); multi-compound sites
+1083805	LINK = 300
+1083806	parent = list(range(n))
+1083807	def find(x):
+1083808	    while parent[x] != x:
+1083809	        parent[x] = parent[parent[x]]
+1083810	        x = parent[x]
+1083812	for d, j, k in pairs:
+1083813	    if d <= LINK:
+1083814	        parent[find(j)] = find(k)
+1083815	sites = defaultdict(list)
+1083816	for j in range(n):
+1083817	    sites[find(j)].append(j)
+1083818	multi = [sorted(v) for v in sites.values() if len(v) > 1]
+1083819	res['sites_300m'] = {'sites': len(sites), 'multi_sites': len(multi), 'rows_in_multi': sum(len(v) for v in multi),
+1083820	                     'size_hist': dict(Counter(len(v) for v in multi)),
+1083821	                     'multi_class_sites': sum(1 for v in multi if len(set(cls_of(ST[j]['volt']) for j in v)) > 1)}
+1083822	# Thorpe Marsh and named examples
+1083823	def rows_named(sub):
+1083824	    return [j for j, r in enumerate(ST) if sub in r['name'].lower()]
+1083825	tm = rows_named('thorpe marsh')
+1083826	tmc = (ST[530]['lat'], ST[530]['lon'])
+1083827	around = near(tmc[0], tmc[1], 1500)
+1083828	res['thorpe_marsh'] = {'named_rows': [pinfo(j) | {'lat': round(ST[j]['lat'], 5), 'lon': round(ST[j]['lon'], 5)} for j in tm],
+1083829	                       'within_1500m_of_530': [(round(d), j, ST[j]['name'], ST[j]['volt']) for d, j in around]}
+1083830	for j in (3446, 3458, 3459, 530, 3138):
+1083831	    res.setdefault('rows', {})[str(j)] = pinfo(j) | {'lat': ST[j]['lat'], 'lon': ST[j]['lon'], 'site': sorted(sites[find(j)])}
+1083832	# ---- 6. the owner's pose: #at=53.57809,-1.08390,68,300
+1083833	la0, lo0, hdg0 = 53.57809, -1.08390, 300
+1083834	op = []
+1083835	for d, j in near(la0, lo0, 3000)[:12]:
+1083836	    b = brg(la0, lo0, ST[j]['lat'], ST[j]['lon'])
+1083837	    off = (b - hdg0 + 540) % 360 - 180
+1083838	    op.append({'row': j, 'name': ST[j]['name'], 'volt': ST[j]['volt'], 'd': round(d, 1), 'brg': round(b, 1), 'off': round(off, 1)})
+1083839	res['owner_pose'] = op
+1083840	json.dump(res, open(out_p, 'w'), indent=1, default=str)
+1083841	print(json.dumps({k: res[k] for k in ('counts', 'aligned_dv_st', 'aligned_dv_gg', 'aligned_gridxy_st', 'name_equal',
+1083842	                                      'volt_equal', 'op_equal')}, indent=1, default=str))
+1083843	"""SS-3 part 2: link identity and the pick rule, tested on every row.
+1083844	Args: ga.geojson descent.js grid-data.json footprints.json out.json"""
+1083846	ga_p, dj_p, gd_p, fp_p, out_p = sys.argv[1:6]
+1083847	    a = math.sin((p2 - p1) / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin((lo2 - lo1) * RAD / 2) ** 2
+1083848	def dest(la, lo, b, d):
+1083849	    p1, l1, t, dr = la * RAD, lo * RAD, b * RAD, d / R
+1083850	    p2 = math.asin(math.sin(p1) * math.cos(dr) + math.cos(p1) * math.sin(dr) * math.cos(t))
+1083851	    l2 = l1 + math.atan2(math.sin(t) * math.sin(dr) * math.cos(p1), math.cos(dr) - math.sin(p1) * math.sin(p2))
+1083852	    return p2 / RAD, l2 / RAD
+1083853	def volts(v):
+1083854	        if m and float(m.group(1)) > 0:
+1083855	            out.append(float(m.group(1)))
+1083857	        return 33          # pilot-grid.js ranks "no voltage" with 33 for level of detail
+1083858	gj = json.load(open(ga_p, encoding='utf-8'))
+1083859	DV = [f for f in gj['features'] if f['geometry']['type'] == 'Point']
+1083860	SUB = json.loads(re.search(r'/\*DATA-BEGIN\*/(.*?)/\*DATA-END\*/', src, re.S).group(1))
+1083861	names = json.load(open(gd_p, encoding='utf-8'))['substations']['names']
+1083864	LI, AI = [], []
+1083865	    LI.append(L)
+1083866	    AI.append(A)
+1083867	lat = [a / 1e5 for a in AI]
+1083868	lon = [o / 1e5 for o in LI]
+1083869	name = [names.get(str(i), '') for i in range(n)]
+1083870	vv = [int(x, 36) for x in SUB['v'].split(',')]
+1083871	volt = [SUB['vd'][vv[i]] or '' for i in range(n)]
+1083872	cls = [cls_of(volt[i]) for i in range(n)]
+1083874	# ---- rounding identity: does Drone View's full-precision point round to See Through's stored integer?
+1083875	def r5(x):
+1083876	    return math.floor(x * 1e5 + 0.5)
+1083877	res['round_half_up_equal'] = sum(1 for i in range(n) if r5(DV[i]['geometry']['coordinates'][1]) == AI[i]
+1083878	                                 and r5(DV[i]['geometry']['coordinates'][0]) == LI[i])
+1083879	res['round_half_even_equal'] = sum(1 for i in range(n) if round(DV[i]['geometry']['coordinates'][1] * 1e5) == AI[i]
+1083880	                                   and round(DV[i]['geometry']['coordinates'][0] * 1e5) == LI[i])
+1083881	bad = [i for i in range(n) if not (r5(DV[i]['geometry']['coordinates'][1]) == AI[i] and r5(DV[i]['geometry']['coordinates'][0]) == LI[i])]
+1083882	res['round_mismatch_examples'] = [(i, DV[i]['geometry']['coordinates'], LI[i], AI[i]) for i in bad[:5]]
+1083883	# FNV-1a 32 over (lat5, lon5) int32 pairs, as JS would compute with Math.imul
+1083884	def fnv(seq):
+1083886	    for x in seq:
+1083887	        x &= 0xffffffff
+1083888	        for k in range(4):
+1083889	            h ^= (x >> (8 * k)) & 0xff
+1083890	            h = (h * 0x01000193) & 0xffffffff
+1083892	res['fnv_st'] = '%08x' % fnv(v for i in range(n) for v in (AI[i], LI[i]))
+1083893	res['fnv_dv_round_half_up'] = '%08x' % fnv(v for f in DV for v in (r5(f['geometry']['coordinates'][1]), r5(f['geometry']['coordinates'][0])))
+1083894	# ---- keys: floor((j + 0.5) * SPACE / 20000), JS double arithmetic (Python floats are the same IEEE doubles)
+1083895	NR = 20000
+1083896	FROZEN, LIVE = 63340120796, 123012491777
+1083897	def key(j, sp):
+1083898	    return math.floor((j + 0.5) * sp / NR)
+1083899	def link_key(k, sv, SPACE, subkey):    # descent.js linkKey, the remap branch included
+1083900	    if sv != SPACE and sv > 0:
+1083901	        j = math.floor(k * NR / sv)
+1083902	        hit = -1
+1083903	        for d in (-1, 0, 1):
+1083904	            if 0 <= j + d < NR and math.floor((j + d + 0.5) * sv / NR) == k:
+1083905	                hit = j + d
+1083906	        if hit >= 0:
+1083907	            k = math.floor((hit + 0.5) * SPACE / NR)
+1083908	    if k >= SPACE:
+1083910	    return subkey.get(k, -1)
+1083911	res['keys'] = {}
+1083912	for nm_, sp_page in (('page_frozen', FROZEN), ('page_live', LIVE)):
+1083913	    subkey = {}
+1083914	        subkey[key(j, sp_page)] = j
+1083915	    ok = sum(1 for j in range(n) if link_key(key(j, FROZEN), FROZEN, sp_page, subkey) == j)
+1083916	    res['keys'][nm_] = {'distinct': len(subkey), 'link_space_frozen_lands_right': ok}
+1083917	res['key_examples'] = {str(j): {'frozen': key(j, FROZEN), 'live': key(j, LIVE)} for j in (530, 3138, 3446, 3458, 3459, 1182, 1368)}
+1083918	# ---- link strategies against See Through's readLink (search: contains, cap 200, first exact else first lit)
+1083919	low = [s.lower() for s in name]
+1083920	def search(q):
+1083921	    q = q[:80].strip().lower()
+1083922	    if not q:
+1083923	    lit = []
+1083925	        if low[i] and q in low[i]:
+1083926	            if len(lit) < 200:
+1083927	                lit.append(i)
+1083928	    if not lit:
+1083929	    for i in lit:
+1083930	        if low[i] == q:
+1083931	    return lit[0]
+1083932	PH = 'Substation (unnamed in OSM)'
+1083933	A_ok = B_ok = C_ok = 0
+1083934	A_wrong, A_none = [], 0
+1083935	    # A: #sub=<name> alone
+1083936	    t = search(name[j]) if name[j] else -1
+1083937	    if t == j:
+1083938	        A_ok += 1
+1083939	    elif t < 0:
+1083940	        A_none += 1
+1083941	        A_wrong.append(j)
+1083942	    # B: #key&space&sub=<name> (empty for unnamed: f.sub falsy, no flight)
+1083943	    if name[j]:
+1083944	        B_ok += 1
+1083945	    # C: #key&space&sub=<name or placeholder>: f.sub truthy and linkSub = j, so flyTo(j)
+1083946	    C_ok += 1
+1083947	res['links'] = {'A_sub_only': {'right': A_ok, 'wrong_row': len(A_wrong), 'no_flight': A_none, 'wrong_examples': [(j, name[j], search(name[j])) for j in A_wrong[:8]]},
+1083948	                'B_key_name_maybe_empty': {'right': B_ok, 'no_flight_unnamed': n - B_ok},
+1083949	                'C_key_name_or_placeholder': {'right': C_ok},
+1083950	                'placeholder_matches_a_name': search(PH) >= 0}
+1083951	# ---- footprint radius by class (max distance from the row point to its ring's vertices)
+1083952	fp = json.load(open(fp_p, encoding='utf-8'))['f']
+1083953	rad_by = defaultdict(list)
+1083954	has_fp = set()
+1083955	for idx, kind, ring in fp:
+1083956	    has_fp.add(idx)
+1083957	    rmax = max(hav(lat[idx], lon[idx], p[1], p[0]) for p in ring)
+1083958	    rad_by[cls[idx]].append(rmax)
+1083959	def pct(a, q):
+1083961	    return round(a[min(len(a) - 1, int(q * len(a)))])
+1083962	res['footprint_radius_m'] = {str(c): {'n': len(v), 'p50': pct(v, 0.5), 'p90': pct(v, 0.9), 'p99': pct(v, 0.99), 'max': round(max(v))}
+1083963	                             for c, v in sorted(rad_by.items(), reverse=True)}
+1083964	res['rows_with_footprint'] = len(has_fp)
+1083965	# ---- spatial index
+1083966	    grid[(math.floor(lat[j] * CELL), math.floor(lon[j] * CELL))].append(j)
+1083967	def near(la, lo, rm):
+1083968	    dla = rm / 111000 * CELL
+1083969	    dlo = rm / (111000 * max(0.2, math.cos(la * RAD))) * CELL
+1083970	    for a in range(math.floor(la * CELL - dla), math.floor(la * CELL + dla) + 1):
+1083971	        for o in range(math.floor(lo * CELL - dlo), math.floor(lo * CELL + dlo) + 1):
+1083972	                d = hav(la, lo, lat[j], lon[j])
+1083973	                if d <= rm:
+1083974	RA = {400: 300, 275: 300, 132: 200, 66: 150, 33: 100}   # aim radius by class (see footprint percentiles)
+1083975	RN = 1000                                                 # nearest-to-camera fallback radius
+1083976	HFOV = 20                                                 # portrait phone half-angle (F = 0.62 max(W, H)); landscape is 39
+1083977	def tiekey(d, j):            # smaller is better: distance, then higher class, then named, then lower index
+1083978	    return (round(d), -cls[j], 0 if name[j] else 1, j)
+1083979	def rule_nearest(cla, clo):
+1083980	    c = near(cla, clo, RN)
+1083981	    return min(c, key=lambda x: tiekey(*x))[1] if c else -1
+1083982	def rule_aim(cla, clo, agl, hdg, pitch, norm=False):   # raw aim distance is the recommended form (jitter.py)
+1083983	    if pitch >= -0.02:
+1083984	    da_ = agl / math.tan(-pitch)
+1083985	    if da_ > 2000:
+1083986	    ala, alo = dest(cla, clo, hdg, da_)
+1083988	    for d, j in near(ala, alo, 300):
+1083989	        if d > RA[cls[j]]:
+1083990	        off = (brg(cla, clo, lat[j], lon[j]) - hdg + 540) % 360 - 180
+1083991	        if hav(cla, clo, lat[j], lon[j]) > 30 and abs(off) > HFOV:
+1083992	        c.append((d / RA[cls[j]] if norm else d, d, j))
+1083993	    return min(c, key=lambda x: (round(x[0], 3), -cls[x[2]], 0 if name[x[2]] else 1, x[2]))[2]
+1083994	def rule(cla, clo, agl, hdg, pitch):
+1083995	    a = rule_aim(cla, clo, agl, hdg, pitch)
+1083996	    return a if a >= 0 else rule_nearest(cla, clo)
+1083997	def hover(c):
+1083998	    return (320, 900) if c >= 275 else (240, 700) if c >= 132 else (160, 450)
+1083999	sim = {'poses': 0, 'nearest_right': 0, 'aim_norm_right': 0, 'aim_raw_right': 0, 'combined_right': 0, 'aim_none': 0}
+1084000	miss_n = defaultdict(int)
+1084001	rng = random.Random(20261207)
+1084002	jit = {'50': [0, 0], '100': [0, 0]}
+1084003	    agl, sd = hover(cls[j])
+1084004	    for b in range(0, 360, 45):
+1084005	        cla, clo = dest(lat[j], lon[j], b + 180, sd)
+1084006	        pitch = -math.atan2(agl, sd)
+1084007	        sim['poses'] += 1
+1084008	        rn = rule_nearest(cla, clo)
+1084009	        ra = rule_aim(cla, clo, agl, b, pitch, norm=True)
+1084010	        rr = rule_aim(cla, clo, agl, b, pitch, norm=False)
+1084011	        rc = rr if rr >= 0 else rn
+1084012	        sim['nearest_right'] += rn == j
+1084013	        sim['aim_norm_right'] += ra == j
+1084014	        sim['aim_raw_right'] += rr == j
+1084015	        sim['combined_right'] += rc == j
+1084016	        sim['aim_none'] += rr < 0
+1084017	        if rn != j:
+1084018	            miss_n[j] += 1
+1084019	        # the aim off the target by a random error (the visitor is not exactly centred)
+1084020	        for e in (50, 100):
+1084021	            ang, dist = rng.uniform(0, 360), e * math.sqrt(rng.uniform(0, 1))
+1084022	            tla, tlo = dest(lat[j], lon[j], ang, dist)
+1084023	            cla2, clo2 = dest(tla, tlo, b + 180, sd)
+1084024	            r2 = rule(cla2, clo2, agl, b, pitch)
+1084025	            jit[str(e)][0] += 1
+1084026	            jit[str(e)][1] += r2 == j
+1084027	sim['rows_where_nearest_ever_wrong'] = len(miss_n)
+1084028	sim['aim_jitter'] = {k: {'poses': v[0], 'right': v[1]} for k, v in jit.items()}
+1084029	res['flyhere_sim'] = sim
+1084030	# owner's pose: #at=53.57809,-1.08390,68,300; pitch restored as cam.pitch -0.32
+1084031	la0, lo0, agl0, h0, p0 = 53.57809, -1.08390, 68, 300, -0.32
+1084032	aimd = agl0 / math.tan(-p0)
+1084033	ala, alo = dest(la0, lo0, h0, aimd)
+1084034	res['owner'] = {'aim_m_ahead': round(aimd, 1), 'aim': [round(ala, 6), round(alo, 6)],
+1084035	                'rows_near_aim': sorted((round(d, 1), j, name[j], volt[j]) for d, j in near(ala, alo, 400)),
+1084036	                'nearest_pick': rule_nearest(la0, lo0), 'aim_pick': rule_aim(la0, lo0, agl0, h0, p0), 'rule_pick': rule(la0, lo0, agl0, h0, p0)}
+1084037	print(json.dumps(res, indent=1, default=str)[:6000])
+1084038	"""SS-4 back probe (study only, SEE-3). Drone View from a local build of cosmic 25f97a2 -> a local stand-in See Through
+1084039	page in the same tab -> back. Reads the pose and state before and after, in Chromium with the back-forward cache off
+1084040	(Playwright's default, --disable-back-forward-cache: the "page was evicted" case) and on (that flag removed), then tries
+1084041	WebKit. Writes one JSON file. Usage: back_probe.py <theme dir> <out.json>"""
+1084042	import functools, http.server, importlib.util, json, math, shutil, socketserver, sys, tempfile, threading, time, traceback
+1084043	THEME = Path(sys.argv[1]).resolve()
+1084044	OUT = Path(sys.argv[2])
+1084046	def build_site():
+1084047	    spec = importlib.util.spec_from_file_location('inject_ss4', THEME / 'inject.py')
+1084048	    tmp = Path(tempfile.mkdtemp(prefix='ss4-site-'))
+1084050	    st = Path(tempfile.mkdtemp(prefix='ss4-st-'))
+1084051	    d = st / 'kuiper-belt' / 'see-through'; d.mkdir(parents=True)
+1084052	    # stand-in: like See Through's link reader, it settles the address with replaceState (no new entry of its own)
+1084053	    (d / 'index.html').write_text(
+1084054	        '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">'
+1084055	        '<title>See Through (stand-in)</title><h1>See Through stand-in</h1><p id="h"></p>'
+1084056	        '<script>document.getElementById("h").textContent = location.hash;'
+1084057	        'setTimeout(function () { history.replaceState(null, "", location.pathname + location.hash); }, 300);</script>')
+1084058	    (st / 'favicon.ico').write_bytes(b'')
+1084059	    return tmp, st
+1084063	    srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=str(root)))
+1084064	LIFE = '''(() => { const L = (window.__life = []);
+1084065	  addEventListener('pageshow', e => L.push(['pageshow', e.persisted, Math.round(performance.now())]));
+1084066	  addEventListener('pagehide', e => L.push(['pagehide', e.persisted, Math.round(performance.now())]));
+1084067	  document.addEventListener('visibilitychange', () => L.push(['vis', document.visibilityState, Math.round(performance.now())]));
+1084069	STATE = '''(() => { const c = PILOT.camLL(), lp = PILOT.layersPanel, cat = lp ? lp.catalogue() : null, st = {};
+1084070	  if (cat) { (cat.grounds || []).forEach(e => st['g:' + e.id] = e.state); (cat.layers || []).forEach(e => st[e.id] = e.state); }
+1084071	  const ls = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (/^(p-|pilot\\.)/.test(k)) ls[k] = localStorage.getItem(k); }
+1084072	  const nav = performance.getEntriesByType('navigation')[0] || {};
+1084073	  let nrr = null; try { nrr = nav.notRestoredReasons ? JSON.parse(JSON.stringify(nav.notRestoredReasons)) : null; } catch (e) { nrr = String(e); }
+1084074	  return { lat: c.lat, lon: c.lon, agl: c.agl, hdg: c.hdg, pitch: c.pitch, speed: c.speed, href: location.href,
+1084075	    hlen: history.length, hstate: history.state, panel: PILOT.openPanelName ? PILOT.openPanelName() : null,
+1084076	    hudx: document.body.classList.contains('p-hudx'), cardOff: document.body.classList.contains('p-card-off'),
+1084077	    posHist: PILOT.posHistory ? PILOT.posHistory.list().length : null, backState: PILOT.posHistory ? PILOT.posHistory._state() : null,
+1084078	    canBack: PILOT.posHistory ? PILOT.posHistory.canBack() : null, view: PILOT.hash ? PILOT.hash('view') : null,
+1084079	    layers: st, ls: ls, mark: window.__ss4mark || null, life: window.__life || null,
+1084080	    after: sessionStorage.getItem('ss4-after'), navType: nav.type || null, nrr: nrr, ready: !!PILOT.debug().ready }; })()'''
+1084081	def m_between(a, b):
+1084083	    return round(math.hypot(x, (b['lat'] - a['lat']) * 111320), 1)
+1084084	def ang(a, b):
+1084085	    return round(abs((a - b + 540) % 360 - 180), 2)
+1084086	def scenario(p, label, base, st_url, bfcache, host_rules):
+1084087	    r = {'label': label, 'bfcache_flag_removed': bfcache, 'steps': []}
+1084088	    kw = {'executable_path': CH} if CH else {}
+1084089	    kw['args'] = [host_rules]
+1084090	    if bfcache:
+1084091	        kw['ignore_default_args'] = ['--disable-back-forward-cache']
+1084092	    b = p.chromium.launch(**kw)
+1084093	    r['browser'] = b.version
+1084094	        ctx = b.new_context(viewport={'width': 390, 'height': 844}, has_touch=True, is_mobile=True, device_scale_factor=1)
+1084095	        ctx.add_init_script(LIFE)
+1084097	        cdp_events = []
+1084098	            cdp = ctx.new_cdp_session(pg); cdp.send('Page.enable')
+1084099	            cdp.on('Page.backForwardCacheNotUsed', lambda e: cdp_events.append(e))
+1084100	            r['cdp_error'] = str(e)[:300]
+1084101	        start = base + '?offline=1#at=51.44470,0.70900,180,75'
+1084102	        pg.goto(start)
+1084103	        pg.wait_for_function('window.PILOT && PILOT.debug && PILOT.debug().ready && !PILOT.debug().flight', timeout=30000)
+1084104	        pg.wait_for_function('!!(window.PILOT && PILOT.layersPanel && PILOT.posHistory && PILOT.sheet)', timeout=20000)
+1084106	        r['steps'].append(['loaded', pg.evaluate(STATE)])
+1084107	        pg.keyboard.press('Shift')                    # a keydown: pilot-back's "acted"
+1084108	        pg.evaluate('PILOT.flyTo(51.4600, 0.7300, { alt: 300, dist: 0, hdg: 40, pitch: -0.5, instant: true, beacon: false, source: "test" })')
+1084109	        pg.wait_for_timeout(1600)                     # still for more than 1 s: the pose is written
+1084110	        pg.evaluate('PILOT.sheet.open("grid")')       # the GRID sheet, where TF15's rows (and STV-1's switch row) live
+1084111	        flips = pg.evaluate('''(() => { const lp = PILOT.layersPanel, cat = lp.catalogue(), done = {};
+1084112	          (cat.layers || []).forEach(e => { if (e.state === 'on' || e.state === 'off') { try { done[e.id] = [e.state, lp.set(e.id, e.state !== 'on')]; } catch (x) { done[e.id] = [e.state, 'error ' + x]; } } });
+1084113	          const g = (cat.grounds || []).find(e => e.id === 'slate'); if (g && g.state === 'off') { try { done['g:slate'] = ['off', lp.set('slate', true)]; } catch (x) { done['g:slate'] = ['off', 'error ' + x]; } }
+1084114	          return done; })()''')
+1084115	        r['flips'] = flips
+1084117	        # the last move less than 1 s before leaving: only the pagehide / hidden write can carry it
+1084118	        pg.evaluate('PILOT.flyTo(51.4620, 0.7330, { alt: 420, dist: 0, hdg: 200, pitch: -0.95, instant: true, beacon: false, source: "test" })')
+1084120	        before = pg.evaluate(STATE)
+1084121	        r['steps'].append(['before', before])
+1084122	        pg.evaluate('''window.__ss4mark = 'same-document';
+1084123	          addEventListener('pagehide', e => { try { sessionStorage.setItem('ss4-after', JSON.stringify({ href: location.href, persisted: e.persisted, hlen: history.length })); } catch (x) {} });''')
+1084124	        pg.evaluate('(u) => { const a = document.createElement("a"); a.id = "ss4go"; a.href = u; a.textContent = "ST"; a.style.cssText = "position:fixed;z-index:2147483647;left:0;top:300px;width:80px;height:60px;background:#c00;color:#fff"; document.body.appendChild(a); }', st_url)
+1084125	        pg.click('#ss4go')
+1084126	        pg.wait_for_url('**/see-through/**', timeout=15000)
+1084128	        r['steps'].append(['seethrough', pg.evaluate('({ href: location.href, hlen: history.length, life: window.__life, ref: document.referrer })')])
+1084130	        pg.go_back(wait_until='commit', timeout=20000)
+1084131	        pg.wait_for_function('window.PILOT && PILOT.debug && PILOT.debug().ready', timeout=30000)
+1084132	        r['back_commit_to_ready_s'] = round(time.time() - t0, 2)
+1084133	        pg.wait_for_function('!!(PILOT.layersPanel && PILOT.posHistory)', timeout=20000)
+1084135	        after = pg.evaluate(STATE)
+1084136	        r['steps'].append(['after', after])
+1084137	        r['diff'] = {'restored_from_bfcache': after['mark'] == 'same-document',
+1084138	                     'metres': m_between(before, after), 'heading_deg': ang(before['hdg'], after['hdg']),
+1084139	                     'height_m': round(after['agl'] - before['agl'], 1), 'pitch_before': round(before['pitch'], 3), 'pitch_after': round(after['pitch'], 3),
+1084140	                     'view_before': before['view'], 'view_after': after['view'],
+1084141	                     'layers_changed': {k: [before['layers'].get(k), after['layers'].get(k)] for k in set(before['layers']) | set(after['layers']) if before['layers'].get(k) != after['layers'].get(k)},
+1084142	                     'panel': [before['panel'], after['panel']], 'posHist': [before['posHist'], after['posHist']],
+1084143	                     'hstate': [before['hstate'], after['hstate']], 'backState': [before['backState'], after['backState']],
+1084144	                     'href': [before['href'], after['href']]}
+1084145	        # one more back press: where does it go?
+1084146	        u0 = pg.url
+1084147	            pg.go_back(wait_until='commit', timeout=6000)
+1084148	            r['second_back_error'] = str(e).splitlines()[0][:300]
+1084150	            r['second_back'] = pg.evaluate('''(() => { const P = window.PILOT; if (!P || !P.camLL) return { href: location.href, pilot: false };
+1084151	              const c = P.camLL(); return { href: location.href, pilot: true, mark: window.__ss4mark || null, hlen: history.length, hstate: history.state,
+1084152	              lat: c.lat, lon: c.lon, agl: c.agl, hdg: c.hdg, panel: P.openPanelName ? P.openPanelName() : null, backState: P.posHistory ? P.posHistory._state() : null }; })()''')
+1084153	            r['second_back']['url_changed'] = r['second_back']['href'] != u0
+1084154	            if r['second_back'].get('pilot'):
+1084155	                r['second_back']['moved_m'] = m_between(after, r['second_back'])
+1084156	            r['second_back_eval_error'] = str(e).splitlines()[0][:300]
+1084157	        r['cdp_bfcache_not_used'] = cdp_events
+1084158	        r['page_errors'] = errs[:8]
+1084159	        r['error'] = traceback.format_exc()[-1500:]
+1084160	    site, st = build_site()
+1084161	    s1, s2 = serve(site), serve(st)
+1084162	    base = 'http://127.0.0.1:%d/pilot/index.html' % s1.server_address[1]
+1084163	    # localhost vs 127.0.0.1: two sites, as Drone View's host and github.io are
+1084164	    st_url = 'http://localhost:%d/kuiper-belt/see-through/#key=k1&space=s1&sub=Grain&view=3d' % s2.server_address[1]
+1084165	    host_rules = '--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1, EXCLUDE localhost'
+1084166	    res = {'chromium': CH, 'base': base, 'st_url': st_url, 'runs': []}
+1084167	        res['runs'].append(scenario(p, 'chromium, back-forward cache off (Playwright default)', base, st_url, False, host_rules))
+1084168	        res['runs'].append(scenario(p, 'chromium, back-forward cache on (flag removed)', base, st_url, True, host_rules))
+1084169	            wb = p.webkit.launch(); res['webkit'] = 'launched ' + wb.version; wb.close()
+1084170	            res['webkit'] = str(e)[:900]
+1084171	    s1.shutdown(); s2.shutdown()
+1084172	    shutil.rmtree(site, ignore_errors=True); shutil.rmtree(st, ignore_errors=True)
+1084174	    OUT.write_text(json.dumps(res, indent=1, default=str))
+1084175	    for run in res['runs']:
+1084176	        print(run['label'], '|', json.dumps(run.get('diff'), default=str)[:1500], '| err:', (run.get('error') or '')[-400:])
+1084177	        print('  second back:', json.dumps(run.get('second_back'), default=str)[:600], run.get('second_back_error', ''))
+1084178	        print('  cdp:', json.dumps(run.get('cdp_bfcache_not_used'), default=str)[:900])
+1084179	    print('webkit:', res['webkit'])
+1084180	THEME = Path(sys.argv[1]).resolve()        # unpatched theme (cosmic 25f97a2)
+1084181	FIX = Path(sys.argv[3]).resolve()          # scratch copy with SS-4's candidate fixes
+1084182	def build_site(theme):
+1084183	    spec = importlib.util.spec_from_file_location('inject_ss4_' + theme.parent.parent.parent.name, theme / 'inject.py')
+1084184	def scenario(p, label, base, st_url, bfcache, host_rules, sheet=True, fly=True, flipit=True):
+1084185	    r = {'label': label, 'bfcache_flag_removed': bfcache, 'sheet': sheet, 'fly': fly, 'flips_on': flipit, 'steps': []}
+1084186	        pg.goto(base.replace('/pilot/index.html', '/index.html'))   # a page before Drone View: where leaving goes
+1084187	        if fly:
+1084188	            pg.evaluate('PILOT.flyTo(51.4600, 0.7300, { alt: 300, dist: 0, hdg: 40, pitch: -0.5, instant: true, beacon: false, source: "test" })')
+1084189	        if sheet:
+1084190	            pg.evaluate('PILOT.sheet.open("grid")')   # the GRID sheet, where TF15's rows (and STV-1's switch row) live
+1084191	        flips = {} if not flipit else pg.evaluate('''(() => { const lp = PILOT.layersPanel, cat = lp.catalogue(), done = {};
+1084192	            pg.evaluate('PILOT.flyTo(51.4620, 0.7330, { alt: 420, dist: 0, hdg: 200, pitch: -0.95, instant: true, beacon: false, source: "test" })')
+1084193	        else:   # look around without a flight (no position history step): turn and tilt only
+1084194	            pg.evaluate('PILOT.cam.yaw = 200 * Math.PI / 180; PILOT.cam.pitch = -0.95')
+1084195	        u1 = pg.url
+1084196	            r['third_back_error'] = str(e).splitlines()[0][:300]
+1084197	        r['third_back'] = {'href': pg.url, 'url_changed': pg.url != u1}
+1084198	    site, st = build_site(THEME)
+1084199	    fsite, _st2 = build_site(FIX)
+1084200	    s1, s2, s3 = serve(site), serve(st), serve(fsite)
+1084201	    fbase = 'http://127.0.0.1:%d/pilot/index.html' % s3.server_address[1]
+1084202	        res['runs'].append(scenario(p, 'A main, cache off, button path: flown, sheet closed, no switches', base, st_url, False, host_rules, sheet=False, fly=True, flipit=False))
+1084203	        res['runs'].append(scenario(p, 'B main, cache off, fresh arrival: no flight, sheet closed, look around only', base, st_url, False, host_rules, sheet=False, fly=False, flipit=False))
+1084204	        res['runs'].append(scenario(p, 'C fixes, cache off, as run 1: flown, sheet open, switches flipped', fbase, st_url, False, host_rules))
+1084205	        res['runs'].append(scenario(p, 'D fixes, cache on, as run 1', fbase, st_url, True, host_rules))
+1084206	        res['webkit'] = 'not tried again (run 1 recorded the refusal)'
+1084207	    s1.shutdown(); s2.shutdown(); s3.shutdown()
+1084208	    for d in (site, st, fsite, _st2): shutil.rmtree(d, ignore_errors=True)
+1084209	        print('  third back:', json.dumps(run.get('third_back'), default=str), run.get('third_back_error', ''))
 ```
