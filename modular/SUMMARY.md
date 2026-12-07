@@ -1,6 +1,6 @@
 # The Modular star
 
-Updated 2026-12-06 22:02 UTC by GitHub Actions. It reads the current code of 97 Ventusltd repositories.
+Updated 2026-12-07 03:46 UTC by GitHub Actions. It reads the current code of 98 Ventusltd repositories.
 
 Every unique line of code has a permanent number. Each file version is stored as its list of line numbers. Functions and classes are numbered as **elements**, and elements with the same logic, ignoring layout and comments, share a numbered **family**. Numbers never change, so a link to line, element or family #N stays valid.
 
@@ -8,17 +8,17 @@ Every unique line of code has a permanent number. Each file version is stored as
 
 | | count |
 |---|---|
-| Unique lines | 576,546 |
-| File versions | 11,452 |
-| Elements (functions and classes) | 42,115 |
-| Families (same logic) | 40,902 |
-| Families written in two or more different files (duplicate work) | 12,076 |
-| Families only copied between versions of one file | 3,034 |
+| Unique lines | 603,760 |
+| File versions | 11,712 |
+| Elements (functions and classes) | 44,323 |
+| Families (same logic) | 43,107 |
+| Families written in two or more different files (duplicate work) | 12,071 |
+| Families only copied between versions of one file | 3,052 |
 | Self-contained functions compiled into the library | 876 |
 
 Check: 300 randomly chosen files were rebuilt from their numbered lines, and all matched GitHub byte for byte.
 
-History walked: 9,371 of 9,371 commits across 97 repositories (97 complete). Each run continues where the last one stopped.
+History walked: 9,387 of 9,387 commits across 98 repositories (98 complete). Each run continues where the last one stopped.
 
 ## Work already done more than once
 
@@ -28,12 +28,12 @@ The same logic written in two or more different files. Copies of one file in tim
 |---|---|---|---|---|---|---|---|
 | #8770 | `initialBearingDeg` | 22 | 272 | 8 | no | 2026-08-31 | [grid-distance-maths/src/geodesy.mjs](https://github.com/Ventusltd/grid-distance-maths/blob/8e91b07d8312acca5bcaef43e839f06a3b1d642a/src/geodesy.mjs#L132-L138) |
 | #511 | `distanceKm` | 22 | 265 | 8 | no | 2026-09-01 | [claude/sessions/202609031559-skin-architecture/prototype/engine.js](https://github.com/Ventusltd/claude/blob/df9da02425fdf0c65d11a84f32cd9b3ef927b309/sessions/202609031559-skin-architecture/prototype/engine.js#L35-L41) |
-| #1586 | `invariant` | 59 | 552 | 7 | yes | 2026-08-28 | [testcode/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js#L58-L60) |
+| #1586 | `invariant` | 59 | 558 | 7 | yes | 2026-08-28 | [testcode/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js#L58-L60) |
 | #8767 | `representativePoint` | 20 | 266 | 7 | yes | 2026-09-01 | [testcode/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js#L1557-L1575) |
 | #8768 | `voltagesKv` | 20 | 266 | 7 | yes | 2026-09-01 | [testcode/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js#L1583-L1601) |
 | #8769 | `destinationPoint` | 20 | 262 | 7 | no | 2026-09-01 | [testcode/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js#L1615-L1625) |
 | #8946 | `normalise` | 17 | 186 | 7 | no | 2026-09-01 | [testcode/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js#L6622-L6626) |
-| #8285 | `sha256Hex` | 45 | 396 | 6 | no | 2026-08-29 | [testcode/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js#L124-L127) |
+| #8285 | `sha256Hex` | 45 | 402 | 6 | no | 2026-08-29 | [testcode/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js#L124-L127) |
 | #8782 | `(anonymous)` | 14 | 365 | 6 | no | 2026-09-01 | [testcode/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js#L1965-L1969) |
 | #8401 | `layerIdForBucket` | 14 | 132 | 6 | no | 2026-09-04 | [testcode/sandbox/202609051152/atlas/cartridges/202609050354-sld-sandbox-v9-8.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609050354-sld-sandbox-v9-8.js#L1785-L1789) |
 | #8772 | `voltageOf` | 13 | 189 | 6 | yes | 2026-09-01 | [testcode/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js#L1723-L1727) |
@@ -49,7 +49,7 @@ The same logic written in two or more different files. Copies of one file in tim
 | #8784 | `index` | 12 | 178 | 6 | no | 2026-09-03 | [testcode/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js#L1803-L2020) |
 | #591 | `require` | 12 | 12 | 6 | no | 2026-08-29 | [code-generator/apps/substation-finder/Dt/202608291410-verify-repd-routing-release.py](https://github.com/Ventusltd/code-generator/blob/3897d83efcd0259d21dce87704b0c33118fe2c2e/apps/substation-finder/Dt/202608291410-verify-repd-routing-release.py#L22-L24) |
 | #144051 | `require` | 9 | 9 | 6 | no | 2026-09-25 | [globalgrid2050-ip-and-mac-addresses/registry.py](https://github.com/Ventusltd/globalgrid2050-ip-and-mac-addresses/blob/2ba77a48351e70648ab8d122c187a87c47d0f6fc/registry.py#L19-L21) |
-| #975 | `sha256` | 67 | 366 | 5 | no | 2026-08-22 | [data-grid-gb/chatgpt/ingest_etys.py](https://github.com/Ventusltd/data-grid-gb/blob/4a9cef6c7c791f76d416c8b2fbafac8265f7a263/chatgpt/ingest_etys.py#L43-L48) |
+| #975 | `sha256` | 67 | 366 | 5 | no | 2026-08-22 | [data-gridatlas/atman/202608291237-verify-live-data-release.py](https://github.com/Ventusltd/data-gridatlas/blob/203f9dc3764c05153c2b95f8ace88eb543f26c1e/atman/202608291237-verify-live-data-release.py#L27-L32) |
 | #5168 | `escapeHTML` | 26 | 199 | 5 | yes | 2026-04-03 | [testcode/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js#L18-L22) |
 | #8299 | `rowObject` | 26 | 174 | 5 | yes | 2026-08-29 | [testcode/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js#L277-L279) |
 | #5609 | `(anonymous)` | 22 | 195 | 5 | no | 2026-04-07 | [testcode/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js#L127-L132) |
@@ -63,31 +63,31 @@ These names mean different things in different repositories, so check which vers
 
 | Name | Different versions | Repositories |
 |---|---|---|
-| `__init__` | 99 | 26 |
-| `build` | 162 | 24 |
-| `load` | 88 | 24 |
-| `check` | 87 | 23 |
+| `__init__` | 110 | 26 |
+| `build` | 167 | 24 |
+| `load` | 92 | 24 |
+| `check` | 92 | 23 |
 | `setUp` | 78 | 21 |
 | `fetch` | 52 | 21 |
-| `draw` | 178 | 19 |
-| `verify` | 24 | 19 |
+| `verify` | 27 | 20 |
+| `draw` | 186 | 19 |
 | `validate` | 38 | 17 |
-| `classify` | 28 | 17 |
+| `classify` | 30 | 17 |
 | `require` | 20 | 17 |
 | `close` | 42 | 15 |
-| `measure` | 35 | 15 |
+| `walk` | 39 | 15 |
+| `measure` | 38 | 15 |
 | `normalise` | 17 | 15 |
-| `start` | 102 | 14 |
-| `write` | 35 | 14 |
-| `walk` | 30 | 14 |
+| `start` | 107 | 14 |
+| `write` | 38 | 14 |
 | `write_json` | 24 | 14 |
-| `step` | 55 | 13 |
-| `refresh` | 54 | 13 |
-| `sha256` | 28 | 13 |
-| `open` | 63 | 12 |
-| `collect` | 27 | 12 |
-| `record` | 27 | 12 |
-| `describe` | 24 | 12 |
+| `index` | 21 | 14 |
+| `step` | 57 | 13 |
+| `refresh` | 55 | 13 |
+| `sha256` | 29 | 13 |
+| `sha256_file` | 23 | 13 |
+| `open` | 73 | 12 |
+| `record` | 28 | 12 |
 
 ## How to check for earlier work before writing code
 

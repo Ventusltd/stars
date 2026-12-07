@@ -1,9 +1,9 @@
 # Structure of globalgrid2050 architecture development
 
-Updated 2026-12-06 22:05 UTC by GitHub Actions. Top-down: globalgrid2050 architecture development, its repositories, the categories of the periodic table, the named blocks with their interdependencies, and the canonical modules of the engine in the engine graph's own order.
-The same structure, card by card, is `structure/graph.json` (130 KB, 141 cards, 460 links), registered for the Spider dashboard as **Structure of globalgrid2050 architecture development**. Amber is a block whose value is not yet settled; grey has no function inside yet.
+Updated 2026-12-07 03:48 UTC by GitHub Actions. Top-down: globalgrid2050 architecture development, its repositories, the categories of the periodic table, the named blocks with their interdependencies, and the canonical modules of the engine in the engine graph's own order.
+The same structure, card by card, is `structure/graph.json` (131 KB, 142 cards, 461 links), registered for the Spider dashboard as **Structure of globalgrid2050 architecture development**. Amber is a block whose value is not yet settled; grey has no function inside yet.
 
-## Repositories (46)
+## Repositories (47)
 
 ```mermaid
 flowchart TD
@@ -69,6 +69,8 @@ flowchart TD
   estate --> n_Ventusltd_data_federation_map_for_globalgrid2050_all_repos
   n_Ventusltd_data_interconnectors["data-interconnectors · 1 blocks"]:::ok
   estate --> n_Ventusltd_data_interconnectors
+  n_Ventusltd_drone_view["drone-view · 1 blocks"]:::ok
+  estate --> n_Ventusltd_drone_view
   n_Ventusltd_energy_transition_simulator["energy-transition-simulator · 1 blocks"]:::ok
   estate --> n_Ventusltd_energy_transition_simulator
   n_Ventusltd_faraday["faraday · 1 blocks"]:::ok
@@ -348,9 +350,8 @@ flowchart LR
   n_block_Em --> n_block_Tp
   n_block_Em --> n_block_Gn
   n_block_Em --> n_block_Dc
-  n_block_Pr --> n_block_Tp
-  n_block_Pr --> n_block_St
   n_block_Pr --> n_block_Dc
+  n_block_Pr --> n_block_St
   n_block_Pr --> n_block_D
   n_block_Pr --> n_block_Dt
   n_block_Pr --> n_block_Pn
