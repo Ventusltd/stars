@@ -1,6 +1,6 @@
 # Every unique line of code — Ventusltd public repositories
 
-614,143 unique lines, numbered 1 to 1,089,032. Generated 2026-12-08T05:26:00.405Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
+614,514 unique lines, numbered 1 to 1,089,468. Generated 2026-12-08T17:09:44.575Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
 
 ```text
 1	function byId(id) { return document.getElementById(id); }
@@ -614146,4 +614146,375 @@
 1089028	                "python":sorted(py_cells), "js":sorted(js_cells)
 1089031	        "directional_cases": len(inputs), "failures":0,
 1089032	        "roads":ROADS,"atlas":ATLAS,"scope":"projected-lattice-only"
+1089036	"""Build deterministic source-study Parquet from a verified SatNav checkout."""
+1089045	PIN = "aa7ab06627b7d9b87ffe4268a5ad2d10a98a8074"
+1089046	TARGET = 1_000_000
+1089047	RAW_BUDGET = 700_000
+1089048	EXPECTED = 77
+1089049	SCHEMA = """project VARCHAR, upstream_repo VARCHAR, upstream_commit VARCHAR,
+1089050	source_path VARCHAR, git_blob_sha VARCHAR, sha256 VARCHAR, byte_count BIGINT,
+1089051	kind VARCHAR, source_text VARCHAR"""
+1089054	def blob(raw):
+1089056	def collect(root):
+1089057	    rows = defaultdict(list)
+1089059	    for m in sorted(root.glob("*/*MANIFEST.json")):
+1089060	        project = m.parent.name
+1089061	        if not re.fullmatch(r"[a-z0-9-]+", project):
+1089062	            raise ValueError(project)
+1089063	        doc = json.loads(m.read_text())
+1089064	        if doc["errors"]:
+1089065	            raise ValueError("Upstream acquisition errors")
+1089066	        for f in doc["files"]:
+1089067	            path = m.parent / f["path"]
+1089068	            if not path.resolve().is_relative_to(m.parent.resolve()) or path.is_symlink():
+1089069	                raise ValueError("Unsafe source path")
+1089070	            key = (project, f["path"])
+1089072	                raise ValueError("Duplicate source identity")
+1089075	            if blob(raw) != f["sha"]:
+1089076	                raise ValueError("Source blob mismatch: " + str(path))
+1089077	            name = path.name.upper()
+1089078	            kind = ("licence" if name.startswith(("LICENSE", "COPYING", "GPL-", "LGPL-", "NOTICE", "AUTHORS")) or "LICENSES/" in f["path"] or name == "DEP5"
+1089079	                    else "test" if "test" in f["path"].lower() else
+1089080	                    "documentation" if path.suffix.lower() == ".md" else "source")
+1089081	            rows[project].append((project,doc["upstream"],doc["commit"],f["path"],f["sha"],digest(raw),len(raw),kind,raw.decode("utf-8", errors="strict")))
+1089082	    if sum(map(len, rows.values())) != EXPECTED:
+1089083	        raise ValueError("Unexpected corpus count")
+1089085	def sqlpath(p):
+1089086	    return "'" + str(p).replace("'", "''") + "'"
+1089087	def pack(root, out):
+1089089	        raise ValueError("Use a new output directory")
+1089091	    groups = collect(root)
+1089093	    con.execute("SET threads=1")
+1089094	    con.execute("SET memory_limit='256MB'")
+1089095	    con.execute("CREATE TABLE shard ("+SCHEMA+")")
+1089096	    manifest = {"schema":"satnav-source-study.v1","source_repo":"Ventusltd/satnav","source_commit":PIN,
+1089097	                "duckdb_version":duckdb.__version__,"max_shard_bytes":TARGET,"partitions":[]}
+1089098	    for project, records in sorted(groups.items()):
+1089099	        batches = []
+1089100	        batch = []
+1089102	        for row in sorted(records, key=lambda r:r[3]):
+1089103	            if batch and size + row[6] > RAW_BUDGET:
+1089104	                batches.append(batch)
+1089105	                batch, size = [], 0
+1089106	            batch.append(row)
+1089107	            size += row[6]
+1089108	        if batch:
+1089109	            batches.append(batch)
+1089110	        folder = out / ("project=" + project)
+1089112	        index = 0
+1089113	        while batches:
+1089114	            batch = batches.pop(0)
+1089115	            path = folder / f"part-{index:04d}.parquet"
+1089116	            con.execute("DELETE FROM shard")
+1089117	            con.executemany("INSERT INTO shard VALUES (?,?,?,?,?,?,?,?,?)",batch)
+1089118	            con.execute("COPY (SELECT * FROM shard ORDER BY source_path) TO "+sqlpath(path)+" (FORMAT PARQUET, COMPRESSION ZSTD, ROW_GROUP_SIZE 2048)")
+1089119	            if path.stat().st_size > TARGET:
+1089121	                if len(batch)==1:
+1089122	                    raise ValueError("Single source exceeds shard cap; review a lossless chunk schema")
+1089123	                mid = len(batch)//2
+1089124	                batches = [batch[:mid],batch[mid:]]+batches
+1089126	            got = con.execute("SELECT * FROM read_parquet("+sqlpath(path)+", hive_partitioning=false) ORDER BY source_path").fetchall()
+1089127	            if got != batch:
+1089128	                raise ValueError("Parquet readback mismatch")
+1089129	            for row in got:
+1089130	                raw=row[8].encode("utf-8")
+1089131	                if (blob(raw),digest(raw),len(raw)) != (row[4],row[5],row[6]):
+1089132	                    raise ValueError("Readback byte mismatch")
+1089133	            manifest["partitions"].append({"project":project,"path":path.relative_to(out).as_posix(),"rows":len(got),
+1089134	                "bytes":path.stat().st_size,"sha256":digest(path.read_bytes()),
+1089135	                "source_bytes":sum(row[6] for row in got)})
+1089137	    manifest["rows"]=sum(p["rows"] for p in manifest["partitions"])
+1089138	    manifest["bytes"]=sum(p["bytes"] for p in manifest["partitions"])
+1089139	    manifest["source_bytes"]=sum(p["source_bytes"] for p in manifest["partitions"])
+1089140	    (out/"manifest.json").write_text(json.dumps(manifest,indent=2,sort_keys=True)+"\n")
+1089142	    print(json.dumps(manifest,indent=2))
+1089145	    p.add_argument("source",type=Path)
+1089146	    p.add_argument("output",type=Path)
+1089148	    pack(a.source,a.output)
+1089149	"""Independent manifest, schema, count, identity and exact byte readback."""
+1089151	from build import collect, blob, digest, EXPECTED, TARGET
+1089152	src, out = map(Path, sys.argv[1:3])
+1089153	expected = {(r[0],r[3]):r for rows in collect(src).values() for r in rows}
+1089154	m=json.loads((out/"manifest.json").read_text())
+1089155	assert m["schema"]=="satnav-source-study.v1"
+1089156	assert m["rows"]==EXPECTED and m["max_shard_bytes"]==TARGET
+1089157	assert m["bytes"]==sum(p["bytes"] for p in m["partitions"])
+1089158	assert m["source_bytes"]==sum(p["source_bytes"] for p in m["partitions"])
+1089159	assert {p.relative_to(out).as_posix() for p in out.rglob("*.parquet")} == {p["path"] for p in m["partitions"]}
+1089160	con=duckdb.connect()
+1089162	for p in m["partitions"]:
+1089163	    path=out/p["path"]
+1089164	    assert path.resolve().is_relative_to(out.resolve())
+1089165	    raw=path.read_bytes()
+1089166	    assert len(raw)==p["bytes"]<=TARGET and digest(raw)==p["sha256"]
+1089167	    rows=con.execute("SELECT * FROM read_parquet(?, hive_partitioning=false)",[str(path)]).fetchall()
+1089168	    assert len(rows)==p["rows"] and sum(r[6] for r in rows)==p["source_bytes"]
+1089170	        key=(r[0],r[3])
+1089171	        assert r[0]==p["project"] and key not in seen and expected[key]==r
+1089173	        assert blob(r[8].encode())==r[4] and digest(r[8].encode())==r[5]
+1089174	assert seen==set(expected)
+1089175	print(f"PASS: {len(seen)} exact source identities, {len(m['partitions'])} shards, {m['bytes']} bytes")
+1089176	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kuiper modular agent start</title><meta name="description" content="Canonical public engineering source keys for Gemini, Claude and ChatGPT"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/agents/"><style>body{background:#000;color:#fff;font:16px/1.6 monospace;max-width:960px;margin:32px auto;padding:0 20px}a{color:#66ccff}code{overflow-wrap:anywhere}section{border-top:1px solid #333}li{margin:12px 0}h2{font-size:18px}</style></head><body><header><p style="color:#66ccff">GLOBALGRID2050 / KUIPER</p><h1>Modular agent start</h1><p>One source directory for Gemini, Claude and ChatGPT. Default-branch observations, not production acceptance. Pages may lag; use raw text for the most recent committed index.</p><p><a href="../">Kuiper</a> · <a href="START.json">JSON</a> · <a href="START.md">Markdown</a> · <a href="https://raw.githubusercontent.com/Ventusltd/kuiper-belt/main/agents/START.md">Latest raw text</a></p><p>SHA-256: <code>47c0515895a773f7d3e8d28c66553d03fa886d2bc774c80117213bf9e925e5bb</code></p></header><main><section><h2>Ventusltd/gemini</h2><p>Branch: main · Commit time: 2026-12-05T10:34:18Z</p><p>Commit <code>bf5d9f7de72c07ce57ec64864ac5181cc46c8381</code><br>Tree <code>57033045ea7a6f3f46b9c73d81f7116d7a088472</code></p><ul><li><a href="https://github.com/Ventusltd/gemini/blob/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">context/ACTIVE_TASKS.md</a><br>Blob <code>ad4a941ce40f1feae6e8ec5881040cdf9e82ebc7</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md</code></li></ul></section><section><h2>Ventusltd/globalgrid2050</h2><p>Branch: main · Commit time: 2026-12-07T10:14:37Z</p><p>Commit <code>0ccf568cba309c175fd329c7c377a83ffc50baef</code><br>Tree <code>77e62bd6f2c0d53bff48fdb4f21fa26a63c61b5b</code></p><ul><li><a href="https://github.com/Ventusltd/globalgrid2050/blob/0ccf568cba309c175fd329c7c377a83ffc50baef/index.html">index.html</a><br>Blob <code>cf1910cfb53034687a6679cf8ffbcc16d5a76f68</code><br><a href="https://raw.githubusercontent.com/Ventusltd/globalgrid2050/0ccf568cba309c175fd329c7c377a83ffc50baef/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/globalgrid2050/0ccf568cba309c175fd329c7c377a83ffc50baef/index.html</code></li></ul></section><section><h2>Ventusltd/gridatlas</h2><p>Branch: main · Commit time: 2026-12-07T20:09:37Z</p><p>Commit <code>6b9a336e832034781ac4593e4f368c4e603db7ec</code><br>Tree <code>cccd84f73c46d65b5c07d2624058f2e4667bac9b</code></p><ul><li><a href="https://github.com/Ventusltd/gridatlas/blob/6b9a336e832034781ac4593e4f368c4e603db7ec/tools/satnav/track/recorder.mjs">tools/satnav/track/recorder.mjs</a><br>Blob <code>e276d7ee32243b731eb4db1cdaf2f720da4c9dbc</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/6b9a336e832034781ac4593e4f368c4e603db7ec/tools/satnav/track/recorder.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/6b9a336e832034781ac4593e4f368c4e603db7ec/tools/satnav/track/recorder.mjs</code></li><li><a href="https://github.com/Ventusltd/gridatlas/blob/6b9a336e832034781ac4593e4f368c4e603db7ec/tools/satnav/walk/gate/handoff.mjs">tools/satnav/walk/gate/handoff.mjs</a><br>Blob <code>d10d92161c141e360eccf25e3d3221c476fb9503</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/6b9a336e832034781ac4593e4f368c4e603db7ec/tools/satnav/walk/gate/handoff.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/6b9a336e832034781ac4593e4f368c4e603db7ec/tools/satnav/walk/gate/handoff.mjs</code></li></ul></section><section><h2>Ventusltd/neural-link-between-agents</h2><p>Branch: main · Commit time: 2026-12-08T10:27:00Z</p><p>Commit <code>c93e5708ae3bfd1373623b6d9b64dd8975cc59e6</code><br>Tree <code>3be977fb6fd47c7cdbb296be616e6ff0b5d8d1aa</code></p><ul><li><a href="https://github.com/Ventusltd/neural-link-between-agents/blob/c93e5708ae3bfd1373623b6d9b64dd8975cc59e6/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</a><br>Blob <code>be7343585fa34776159aa278af804edfa1284794</code><br><a href="https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/c93e5708ae3bfd1373623b6d9b64dd8975cc59e6/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/c93e5708ae3bfd1373623b6d9b64dd8975cc59e6/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</code></li></ul></section><section><h2>Ventusltd/registry_of_all_content_in_repos_and_dependencies</h2><p>Branch: main · Commit time: 2026-12-05T10:34:38Z</p><p>Commit <code>2205a7abf98723f320f00aa4a0f6b648cf7109df</code><br>Tree <code>38ac9020e4d8ac1e15ed2626410c972bb09ea0af</code></p><ul><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">registry/kernel.json</a><br>Blob <code>de03a566ecea0b3cba39c81b077ee20f3b240917</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json</code></li><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">registry/graph_latest.json</a><br>Blob <code>6e9f5754fe6a08aa5b6415c33e7dfc2c073a17f1</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json</code></li></ul></section><section><h2>Ventusltd/satnav</h2><p>Branch: main · Commit time: 2026-11-29T20:06:53Z</p><p>Commit <code>ea69138ca5d5a9632233220e5cbe1cd3f1c83432</code><br>Tree <code>399a9ad60329a9ad8ad9e7f52ff27e378e064356</code></p><ul><li><a href="https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">scope/index.html</a><br>Blob <code>2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff</code><br><a href="https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html</code></li></ul></section><section><h2>Ventusltd/spiders</h2><p>Branch: main · Commit time: 2026-12-08T04:17:27Z</p><p>Commit <code>50d269c03c66b28de6c60ee9dda196f4d63a1545</code><br>Tree <code>f4f5d94b9f8b15f0491974ca7da10299b04a711e</code></p><ul><li><a href="https://github.com/Ventusltd/spiders/blob/50d269c03c66b28de6c60ee9dda196f4d63a1545/AI_NEW_REPO_MEMORY_LOADER.md">AI_NEW_REPO_MEMORY_LOADER.md</a><br>Blob <code>4c62805c441f6aab92015abb154a814f4b742735</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/50d269c03c66b28de6c60ee9dda196f4d63a1545/AI_NEW_REPO_MEMORY_LOADER.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/50d269c03c66b28de6c60ee9dda196f4d63a1545/AI_NEW_REPO_MEMORY_LOADER.md</code></li><li><a href="https://github.com/Ventusltd/spiders/blob/50d269c03c66b28de6c60ee9dda196f4d63a1545/species/genome-spider/receipts/LATEST.json">species/genome-spider/receipts/LATEST.json</a><br>Blob <code>a92448e75a6a0832291a0ec32450b776034ce439</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/50d269c03c66b28de6c60ee9dda196f4d63a1545/species/genome-spider/receipts/LATEST.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/50d269c03c66b28de6c60ee9dda196f4d63a1545/species/genome-spider/receipts/LATEST.json</code></li></ul></section><section><h2>Ventusltd/vedic-</h2><p>Branch: main · Commit time: 2026-12-05T17:25:23Z</p><p>Commit <code>1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0</code><br>Tree <code>6f0e28a8786a096833e930ba8b5fb0b125facf42</code></p><ul><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">data/satnav-source-contracts.json</a><br>Blob <code>14f9e6991c887b970849085eba2f006041f73217</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json</code></li><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">docs/PAGED-COMMAND-REUSE.md</a><br>Blob <code>7b100d3edcaae9c7895abb17ebbb7dec742b5eab</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md</code></li></ul></section><section><h2>Ventusltd/ventus-grid-engine</h2><p>Branch: main · Commit time: 2026-11-29T15:10:36Z</p><p>Commit <code>ad566356a44e006682e956483d569f31ddbb9630</code><br>Tree <code>518d1e81b8807f4103896468f6a8296d256a4756</code></p><ul><li><a href="https://github.com/Ventusltd/ventus-grid-engine/blob/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">deeplink/contract.js</a><br>Blob <code>c0c9103f9198d2e8c76221fdc5138ad1e1f1da73</code><br><a href="https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js</code></li></ul></section></main></body></html>
+1089177	import hashlib,json,resource,tempfile,time
+1089179	from bounded_owner_audit import audit_rows
+1089180	N=300000
+1089182	def source():
+1089183	    for w in range(N):
+1089185	            yield (k%2,k*11-w%31,w%1000-k,('nodes','ways','relations')[w%3],9007199254740993+w//3,k%3==0 and w%7!=0)
+1089186	def actual():
+1089187	    for idx,r in enumerate(source()):
+1089188	        yield (*r,idx%4==0)
+1089189	with tempfile.TemporaryDirectory() as t:
+1089190	    start=time.monotonic();before=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+1089191	    result=audit_rows(source(),actual(),Path(t)/'audit.sqlite',floor=0)
+1089192	    result.update(seconds=time.monotonic()-start,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,initial_peak_rss_kib=before,fixture_ways=N)
+1089193	    assert (result['rows'],result['owners'])==(N*4,N)
+1089194	    print(json.dumps(result,sort_keys=True))
+1089195	"""Independent bounded PR13 ownership audit; no DuckDB ordering or window."""
+1089201	from itertools import zip_longest
+1089202	KEY = 'kind,id,crs,i,j'
+1089203	FIELDS = 'crs,i,j,kind,id,geometric'
+1089204	KINDS = ('nodes', 'ways', 'relations')
+1089205	def _valid(row, candidate):
+1089206	    if len(row) != 6 + candidate:
+1089207	        raise ValueError('row width')
+1089208	    crs, i, j, kind, ident, geo = row[:6]
+1089209	    if (type(crs) is not int or crs not in (0, 1) or
+1089210	            any(type(v) is not int or not -2**31 <= v < 2**31 for v in (i, j)) or
+1089211	            kind not in KINDS or type(ident) is not int or not 0 < ident < 2**63 or
+1089212	            type(geo) is not bool or (candidate and type(row[6]) is not bool)):
+1089213	        raise ValueError('invalid typed membership')
+1089214	    return (kind, ident, crs, i, j, int(geo), *([int(row[6])] if candidate else []))
+1089215	def audit_rows(source, candidate, scratch, *, block=8192, floor=5*1024**3):
+1089216	    """Unordered DB-API iterables -> independent on-disk exact reconciliation.
+1089217	    Scratch must not exist. Failure preserves scratch as non-admissible evidence.
+1089218	    Inputs must be stable snapshots of membership and owned, respectively.
+1089220	    scratch = Path(scratch)
+1089221	    if not 0 < block <= 8192 or floor < 0:
+1089222	        raise ValueError('resource bounds')
+1089223	    def space():
+1089224	        if shutil.disk_usage(scratch.parent).free <= floor:
+1089225	            raise ValueError('audit disk headroom')
+1089226	    space()
+1089227	    # Exclusive creation: do not reopen or reuse a partial audit.
+1089228	    with scratch.open('xb'):
+1089230	    with closing(sqlite3.connect(scratch)) as db:
+1089231	        db.executescript('''PRAGMA journal_mode=DELETE; PRAGMA synchronous=FULL;
+1089232	            PRAGMA temp_store=FILE; PRAGMA cache_size=-8192;
+1089233	            CREATE TABLE expected(kind TEXT,id INTEGER,crs INTEGER,i INTEGER,j INTEGER,
+1089234	                geometric INTEGER NOT NULL,PRIMARY KEY(kind,id,crs,i,j)) WITHOUT ROWID;
+1089235	            CREATE TABLE actual(kind TEXT,id INTEGER,crs INTEGER,i INTEGER,j INTEGER,
+1089236	                geometric INTEGER NOT NULL,owner INTEGER NOT NULL,
+1089237	                PRIMARY KEY(kind,id,crs,i,j)) WITHOUT ROWID;''')
+1089238	        for table, rows, actual in (('expected', source, False), ('actual', candidate, True)):
+1089239	            pending = []
+1089240	            sql = f'INSERT INTO {table} VALUES (' + ','.join('?' for _ in range(6+actual)) + ')'
+1089241	            def flush():
+1089242	                if pending:
+1089243	                    space()
+1089244	                    with db:
+1089245	                        db.executemany(sql, pending)
+1089246	                    pending.clear()
+1089248	                pending.append(_valid(row, actual))
+1089249	                if len(pending) == block:
+1089250	                    flush()
+1089252	        for table in ('expected', 'actual'):
+1089253	            plan = db.execute(f'EXPLAIN QUERY PLAN SELECT * FROM {table} ORDER BY {KEY}').fetchall()
+1089254	            if any('TEMP B-TREE' in str(p).upper() for p in plan):
+1089255	                raise ValueError('unexpected sort')
+1089256	        n = owners = 0
+1089257	        previous = best = marked = None
+1089258	        marks = 0
+1089260	        def finish():
+1089261	            if previous is not None and (marks != 1 or best != marked):
+1089262	                raise ValueError(f'wrong primary ownership: {previous}')
+1089263	        left = db.execute(f'SELECT * FROM expected ORDER BY {KEY}')
+1089264	        right = db.execute(f'SELECT * FROM actual ORDER BY {KEY}')
+1089265	        for a, b in zip_longest(left, right):
+1089266	            if a is None or b is None or a != b[:6]:
+1089267	                raise ValueError('membership identity or geometry mismatch')
+1089268	            kind, ident, crs, i, j, geo, owner = b
+1089269	            key = (kind, ident)
+1089270	            if key != previous:
+1089271	                finish()
+1089272	                previous, best, marked, marks = key, None, None, 0
+1089273	            rank = (not geo, crs, i, j)
+1089274	            if best is None or rank < best:
+1089275	                best = rank
+1089276	            if owner:
+1089277	                marks += 1
+1089278	                marked = rank
+1089280	            owners += owner
+1089281	            row = (crs, i, j, kind, ident, bool(geo), bool(owner))
+1089282	            h.update((json.dumps(row, separators=(',', ':'))+'\n').encode())
+1089283	        finish()
+1089285	            raise ValueError('empty membership')
+1089286	    return dict(rows=n, owners=owners, sha256=h.hexdigest(), scratch_bytes=scratch.stat().st_size)
+1089287	def audit_owned(db, scratch, **kwargs):
+1089288	    """PR13 actual table adapter; sequential scans avoid global SQL sorts."""
+1089289	    def scan(sql):
+1089290	        cur = db.execute(sql)
+1089292	            rows = cur.fetchmany(kwargs.get('block', 8192))
+1089295	            yield from rows
+1089296	    return audit_rows(scan(f'SELECT {FIELDS} FROM membership'),
+1089297	                      scan(f'SELECT {FIELDS},primary_owner FROM owned'), scratch, **kwargs)
+1089298	"""Actual Parquet stage/readback fixture; requires pinned PR13 dependencies."""
+1089304	from shapely.geometry import box
+1089305	from assignment_checkpoint import seal_verified, readback_verified
+1089306	from memory_lab import checkpoint
+1089307	from national_node_index import project_batch, transforms, digest
+1089308	from national_topology import CODES, assignment
+1089309	class ActualCheckpoint(unittest.TestCase):
+1089310	    def test_interrupted_seal_and_independent_readback(self):
+1089312	            source, staged = Path(tmp)/'source', Path(tmp)/'staged'
+1089313	            source.mkdir(); staged.mkdir()
+1089314	            geoms = dict(zip(CODES,[box(-2,50,2,54),box(-5,54,-2,59),
+1089315	                box(-5,50,-2,54),box(-8,54,-5.5,56)]))
+1089316	            raw = pa.record_batch([pa.array([1,2,3],type=pa.int64()),
+1089317	                pa.array([-1000000,-59290000,100000000],type=pa.int32()),
+1089318	                pa.array([515000000,546000000,515000000],type=pa.int32())],
+1089319	                names=['id','lon_e7','lat_e7'])
+1089320	            original = project_batch(raw,transforms())
+1089321	            good = assignment(original,geoms)
+1089322	            self.assertEqual(good.num_rows,3)
+1089323	            self.assertEqual(good.column(good.schema.get_field_index('crs_mask')).to_pylist()[-1],0)
+1089324	            name='nodes-000.parquet'
+1089325	            pq.write_table(pa.Table.from_batches([original]),source/name,compression='zstd')
+1089326	            pq.write_table(pa.Table.from_batches([good]),staged/name,compression='zstd')
+1089327	            receipt={'files':[{'path':name,'sha256':digest(source/name),'rows':3}],
+1089328	                     'verified_nodes':3}
+1089329	            contract=dict(canonical_sha256='a'*64,node_index_sha256='b'*64,
+1089330	                boundary_sha256='c'*64,producer_commit='d'*40,schema='assigned.v1',
+1089331	                stage='polygon_assignment',expected_rows=3,
+1089332	                expected_schema=str(pq.ParquetFile(staged/name).schema_arrow))
+1089333	            resources=dict(seconds=1,peak_rss_kib=1,sampled_spill_bytes=0)
+1089334	            with patch.object(checkpoint.os,'replace',side_effect=OSError('interrupted')):
+1089335	                with self.assertRaisesRegex(OSError,'interrupted'):
+1089336	                    seal_verified(source,staged,receipt,geoms,contract,resources)
+1089337	            partial=staged/'checkpoint.json.partial'
+1089338	            self.assertTrue(partial.exists())
+1089339	            self.assertFalse((staged/'checkpoint.json').exists())
+1089340	            with self.assertRaisesRegex(ValueError,'manifest missing or untrusted'):
+1089341	                readback_verified(source,staged,receipt,geoms,contract,digest(partial))
+1089342	            partial.unlink()
+1089343	            key=seal_verified(source,staged,receipt,geoms,contract,resources)
+1089344	            self.assertEqual(readback_verified(source,staged,receipt,geoms,contract,key)['rows'],3)
+1089345	            wrong=dict(contract,producer_commit='e'*40)
+1089346	            with self.assertRaisesRegex(ValueError,'incompatible'):
+1089347	                readback_verified(source,staged,receipt,geoms,wrong,key)
+1089348	            i=good.schema.get_field_index('id')
+1089349	            bad=good.set_column(i,'id',pa.array([2,1,3],type=good.schema.field(i).type))
+1089350	            pq.write_table(pa.Table.from_batches([bad]),staged/name,compression='zstd')
+1089351	            # Even with equal row count, a modified candidate cannot pass trusted readback.
+1089352	            with self.assertRaisesRegex(ValueError,'content/count mismatch'):
+1089353	                readback_verified(source,staged,receipt,geoms,contract,key)
+1089354	from bounded_owner_audit import audit_rows, audit_owned
+1089355	ID = 9007199254740997
+1089356	ROWS = [(0,-8,0,'ways',ID,False,False), (1,-5,0,'ways',ID,True,False),
+1089357	        (0,9,-3,'ways',ID,True,True), (0,9,-2,'ways',ID,True,False),
+1089358	        (0,-9,0,'nodes',ID,False,True), (1,-9,0,'nodes',ID,False,False)]
+1089359	class Audit(unittest.TestCase):
+1089360	    def run_audit(self, candidate, source=None):
+1089361	        with tempfile.TemporaryDirectory() as t:
+1089362	            return audit_rows((r[:6] for r in ROWS) if source is None else source,
+1089363	                              iter(candidate), Path(t)/'audit.sqlite', block=2, floor=0)
+1089364	    def test_exact_unordered(self):
+1089365	        receipt = self.run_audit(reversed(ROWS))
+1089366	        canonical = sorted(ROWS, key=lambda r:(r[3],r[4],*r[:3]))
+1089367	        digest = hashlib.sha256(''.join(json.dumps(r,separators=(',',':'))+'\n' for r in canonical).encode()).hexdigest()
+1089368	        self.assertEqual((receipt['rows'],receipt['owners'],receipt['sha256']), (6,2,digest))
+1089369	    def test_geometry_first_and_tie_break(self):
+1089370	        for wrong in (0,1,3):
+1089371	            bad = ROWS.copy();bad[2]=(*bad[2][:-1],False);bad[wrong]=(*bad[wrong][:-1],True)
+1089372	            with self.subTest(wrong=wrong), self.assertRaisesRegex(ValueError,'wrong primary'):
+1089373	                self.run_audit(bad)
+1089374	    def test_same_count_dependency_alias(self):
+1089375	        bad=ROWS.copy();bad[1]=(*bad[1][:4],ID+1,*bad[1][5:])
+1089376	        with self.assertRaisesRegex(ValueError,'membership identity'):
+1089377	            self.run_audit(bad)
+1089378	    def test_same_count_changed_geometry(self):
+1089379	        bad=ROWS.copy();bad[0]=(*bad[0][:5],True,False)
+1089381	            self.run_audit(ROWS[:-1])
+1089383	        with self.assertRaises(sqlite3.IntegrityError):
+1089384	            self.run_audit(ROWS+[ROWS[0]])
+1089386	            self.run_audit(ROWS,[r[:6] for r in ROWS+[ROWS[0]]])
+1089387	    def test_wrong_type(self):
+1089388	        bad=ROWS.copy();bad[0]=(*bad[0][:4],float(ID),*bad[0][5:])
+1089389	        with self.assertRaisesRegex(ValueError,'invalid typed'):
+1089390	    def test_low_disk_before_iteration(self):
+1089391	        def forbidden():
+1089392	            raise AssertionError('source consumed');yield
+1089393	            p=Path(t)/'audit.sqlite'
+1089394	            with self.assertRaisesRegex(ValueError,'disk headroom'):
+1089395	                audit_rows(forbidden(), forbidden(), p, floor=10**30)
+1089396	            self.assertFalse(p.exists())
+1089397	    def test_existing_scratch_not_reused(self):
+1089398	            p=Path(t)/'audit.sqlite';p.write_bytes(b'old')
+1089400	                audit_rows([],[],p,floor=0)
+1089401	            self.assertEqual(p.read_bytes(),b'old')
+1089402	    def test_actual_reducer(self):
+1089404	            import duckdb
+1089405	            from indexed_ownership import reduce_owners
+1089406	        except ModuleNotFoundError as exc:
+1089407	            self.skipTest(f'pinned dependency unavailable: {exc.name}')
+1089408	        with tempfile.TemporaryDirectory() as t, duckdb.connect() as d:
+1089409	            p=Path(t)
+1089410	            d.execute('CREATE TABLE membership(crs UTINYINT,i INTEGER,j INTEGER,kind VARCHAR,id BIGINT,geometric BOOLEAN)')
+1089411	            d.executemany('INSERT INTO membership VALUES (?,?,?,?,?,?)',[r[:6] for r in ROWS])
+1089412	            reduce_owners(d,p/'stage',block=2,floor=0)
+1089413	            self.assertEqual(audit_owned(d,p/'ok.sqlite',block=2,floor=0)['owners'],2)
+1089414	            d.execute("UPDATE owned SET primary_owner=NOT primary_owner WHERE kind='ways' AND crs=0 AND i=9")
+1089415	            with self.assertRaisesRegex(ValueError,'wrong primary'):
+1089416	                audit_owned(d,p/'bad.sqlite',block=2,floor=0)
+1089417	"""C10-07 replacement: actual complete native ways across physical shards."""
+1089419	from partition_export import records, write_part
+1089420	class PhysicalWayAudit(unittest.TestCase):
+1089421	    def test_two_shards_preserve_complete_ordered_references(self):
+1089422	        with tempfile.TemporaryDirectory() as tmp, duckdb.connect() as db:
+1089423	            out=Path(tmp)
+1089424	            db.execute("""CREATE SCHEMA src;
+1089425	                CREATE TABLE src.nodes(id BIGINT,lat_e7 INTEGER,lon_e7 INTEGER,tags VARCHAR);
+1089426	                CREATE TABLE src.ways(id BIGINT,tags VARCHAR);
+1089427	                CREATE TABLE src.way_nodes(way_id BIGINT,ordinal INTEGER,node_id BIGINT);
+1089428	                CREATE TABLE src.relations(id BIGINT,tags VARCHAR);
+1089429	                CREATE TABLE src.relation_members(relation_id BIGINT,ordinal INTEGER,
+1089430	                    member_type VARCHAR,member_id BIGINT,role_json VARCHAR);
+1089431	                CREATE TABLE owned(crs UTINYINT,i INTEGER,j INTEGER,kind VARCHAR,id BIGINT,
+1089432	                    geometric BOOLEAN,primary_owner BOOLEAN);""")
+1089433	            a,b=9007199254740993,9007199254740994
+1089434	            db.executemany("INSERT INTO src.ways VALUES (?,'{}')",[(a,),(b,)])
+1089435	            db.executemany("INSERT INTO src.way_nodes VALUES (?,?,?)",
+1089436	                [(a,2,11),(b,1,22),(a,0,11),(b,0,21),(a,1,12)])
+1089437	            db.executemany("INSERT INTO owned VALUES (0,1,2,'ways',?,true,true)",[(b,),(a,)])
+1089438	            data=records(db).fetch_arrow_table()
+1089439	            self.assertEqual(data.num_rows,2)
+1089440	            inventory=out/'partition-inventory.jsonl'
+1089441	            with inventory.open('w') as f:
+1089442	                seq=write_part(data.slice(0,1),out,(0,1,2),0,f)
+1089443	                self.assertEqual(write_part(data.slice(1,1),out,(0,1,2),seq,f),2)
+1089444	            entries=[json.loads(line) for line in inventory.read_text().splitlines()]
+1089445	            self.assertEqual(len({e['tile_id'] for e in entries}),1)
+1089446	            self.assertEqual([e['part'] for e in entries],[0,1])
+1089447	            expected=[(str(a),0,['11','12','11']),(str(b),1,['21','22'])]
+1089448	            def decoded():
+1089449	                actual=[]
+1089450	                for e in entries:
+1089451	                    pf=pq.ParquetFile(out/e['path'])
+1089452	                    self.assertTrue(all(pf.metadata.row_group(i).column(j).compression=='ZSTD'
+1089453	                        for i in range(pf.metadata.num_row_groups) for j in range(pf.metadata.num_columns)))
+1089454	                    for row in pf.read().to_pylist():
+1089455	                        record=json.loads(row['record_json'])
+1089456	                        self.assertEqual(row['record_type'],'ways')
+1089457	                        self.assertEqual(record['id'],row['osm_id'])
+1089458	                        actual.append((row['osm_id'],row['source_ordinal'],record['nodes']))
+1089459	                return actual
+1089460	            self.assertEqual(decoded(),expected)
+1089461	            part=out/entries[0]['path']
+1089462	            table=pq.ParquetFile(part).read()
+1089463	            idx=table.schema.get_field_index('record_json')
+1089464	            altered=json.loads(table['record_json'][0].as_py());altered['nodes']=['11','13','11']
+1089465	            pq.write_table(table.set_column(idx,'record_json',pa.array([json.dumps(altered)])),
+1089466	                part,compression='zstd')
+1089467	            self.assertEqual(pq.ParquetFile(part).metadata.num_rows,1)
+1089468	            self.assertNotEqual(decoded(),expected)
 ```

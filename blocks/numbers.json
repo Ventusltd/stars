@@ -1,5 +1,5 @@
 {
- "next": 3245,
+ "next": 3250,
  "auto": {
   "chatgpt-audits:automation/{stamp}-five-hour-study/run_study.py": 64,
   "chatgpt-audits:automation/{stamp}-overnight-swarm/assemble_controller.py": 65,
@@ -3181,6 +3181,11 @@
   "gridatlas:atlas/satnav/releases/b258661c6bd2a6d08d56ee140bc1ca52f491dc71/satnav-wave20-a08/satellite-style.mjs": 3241,
   "gridatlas:atlas/satnav/releases/b258661c6bd2a6d08d56ee140bc1ca52f491dc71/satnav-wave20-a17/browser-gps.mjs": 3242,
   "gridatlas:atlas/satnav/releases/b258661c6bd2a6d08d56ee140bc1ca52f491dc71/satnav-wave20-a18/app.mjs": 3243,
-  "neural-link-between-agents:SESSIONS/2026-12-07-CC001-ROAD-SIX/SUPPORT-07-PROJECTION-PARITY.py": 3244
+  "neural-link-between-agents:SESSIONS/2026-12-07-CC001-ROAD-SIX/SUPPORT-07-PROJECTION-PARITY.py": 3244,
+  "neural-link-between-agents:SESSIONS/2026-12-07-CC001-ROAD-SIX/deep-integration-01/benchmark.py": 3245,
+  "neural-link-between-agents:SESSIONS/2026-12-07-CC001-ROAD-SIX/deep-integration-01/bounded_owner_audit.py": 3246,
+  "neural-link-between-agents:SESSIONS/2026-12-07-CC001-ROAD-SIX/deep-integration-01/test_actual_checkpoint.py": 3247,
+  "neural-link-between-agents:SESSIONS/2026-12-07-CC001-ROAD-SIX/deep-integration-01/test_bounded_owner_audit.py": 3248,
+  "neural-link-between-agents:SESSIONS/2026-12-07-CC001-ROAD-SIX/deep-integration-01/test_c10_07_physical_ways.py": 3249
  }
 }
