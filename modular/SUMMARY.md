@@ -1,6 +1,6 @@
 # The Modular star
 
-Updated 2026-12-07 16:10 UTC by GitHub Actions. It reads the current code of 98 Ventusltd repositories.
+Updated 2026-12-08 05:24 UTC by GitHub Actions. It reads the current code of 101 Ventusltd repositories.
 
 Every unique line of code has a permanent number. Each file version is stored as its list of line numbers. Functions and classes are numbered as **elements**, and elements with the same logic, ignoring layout and comments, share a numbered **family**. Numbers never change, so a link to line, element or family #N stays valid.
 
@@ -8,17 +8,17 @@ Every unique line of code has a permanent number. Each file version is stored as
 
 | | count |
 |---|---|
-| Unique lines | 609,672 |
-| File versions | 11,793 |
-| Elements (functions and classes) | 44,712 |
-| Families (same logic) | 43,495 |
+| Unique lines | 614,143 |
+| File versions | 11,868 |
+| Elements (functions and classes) | 45,147 |
+| Families (same logic) | 43,930 |
 | Families written in two or more different files (duplicate work) | 12,075 |
 | Families only copied between versions of one file | 3,069 |
 | Self-contained functions compiled into the library | 876 |
 
 Check: 300 randomly chosen files were rebuilt from their numbered lines, and all matched GitHub byte for byte.
 
-History walked: 9,387 of 9,387 commits across 98 repositories (98 complete). Each run continues where the last one stopped.
+History walked: 9,438 of 9,438 commits across 101 repositories (101 complete). Each run continues where the last one stopped.
 
 ## Work already done more than once
 
@@ -68,9 +68,9 @@ These names mean different things in different repositories, so check which vers
 | `load` | 92 | 24 |
 | `check` | 93 | 23 |
 | `setUp` | 79 | 22 |
-| `fetch` | 53 | 21 |
+| `fetch` | 54 | 22 |
 | `verify` | 28 | 20 |
-| `draw` | 187 | 19 |
+| `draw` | 188 | 19 |
 | `validate` | 38 | 17 |
 | `classify` | 30 | 17 |
 | `require` | 20 | 17 |
@@ -78,7 +78,7 @@ These names mean different things in different repositories, so check which vers
 | `walk` | 40 | 15 |
 | `measure` | 38 | 15 |
 | `normalise` | 17 | 15 |
-| `start` | 108 | 14 |
+| `start` | 110 | 14 |
 | `write` | 38 | 14 |
 | `write_json` | 24 | 14 |
 | `index` | 22 | 14 |

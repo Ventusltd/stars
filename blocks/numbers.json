@@ -1,5 +1,5 @@
 {
- "next": 3232,
+ "next": 3245,
  "auto": {
   "chatgpt-audits:automation/{stamp}-five-hour-study/run_study.py": 64,
   "chatgpt-audits:automation/{stamp}-overnight-swarm/assemble_controller.py": 65,
@@ -3168,6 +3168,19 @@
   "neural-link-between-agents:SESSIONS/2026-12-05-EXPLORE-CODE-20/SWARM-{stamp}/school/SEE-3-SS-3-work/match.py": 3228,
   "neural-link-between-agents:SESSIONS/2026-12-05-EXPLORE-CODE-20/SWARM-{stamp}/school/SEE-3-SS-3-work/rule.py": 3229,
   "neural-link-between-agents:SESSIONS/2026-12-05-EXPLORE-CODE-20/SWARM-{stamp}/school/SEE-3-SS-4-work/back_probe.py": 3230,
-  "neural-link-between-agents:SESSIONS/2026-12-05-EXPLORE-CODE-20/SWARM-{stamp}/school/SEE-3-SS-4-work/back_probe2.py": 3231
+  "neural-link-between-agents:SESSIONS/2026-12-05-EXPLORE-CODE-20/SWARM-{stamp}/school/SEE-3-SS-4-work/back_probe2.py": 3231,
+  "roads-local:columnar/pack_tile.py": 3232,
+  "roads-local:columnar/acquire_overpass.py": 3233,
+  "gridatlas:atlas/satnav/releases/b258661c6bd2a6d08d56ee140bc1ca52f491dc71/satnav-cc001-app/main.mjs": 3234,
+  "gridatlas:atlas/satnav/releases/b258661c6bd2a6d08d56ee140bc1ca52f491dc71/satnav-cc001-app/maplibre-gl.js": 3235,
+  "gridatlas:atlas/satnav/releases/b258661c6bd2a6d08d56ee140bc1ca52f491dc71/satnav-cc001-app/route-camera.mjs": 3236,
+  "gridatlas:atlas/satnav/releases/b258661c6bd2a6d08d56ee140bc1ca52f491dc71/satnav-composed-public-walk/chatgpt-junction-proof.mjs": 3237,
+  "gridatlas:atlas/satnav/releases/b258661c6bd2a6d08d56ee140bc1ca52f491dc71/satnav-composed-public-walk/compose.mjs": 3238,
+  "gridatlas:atlas/satnav/releases/b258661c6bd2a6d08d56ee140bc1ca52f491dc71/satnav-composed-public-walk/map-adapter.mjs": 3239,
+  "gridatlas:atlas/satnav/releases/b258661c6bd2a6d08d56ee140bc1ca52f491dc71/satnav-composed-public-walk/presentation.mjs": 3240,
+  "gridatlas:atlas/satnav/releases/b258661c6bd2a6d08d56ee140bc1ca52f491dc71/satnav-wave20-a08/satellite-style.mjs": 3241,
+  "gridatlas:atlas/satnav/releases/b258661c6bd2a6d08d56ee140bc1ca52f491dc71/satnav-wave20-a17/browser-gps.mjs": 3242,
+  "gridatlas:atlas/satnav/releases/b258661c6bd2a6d08d56ee140bc1ca52f491dc71/satnav-wave20-a18/app.mjs": 3243,
+  "neural-link-between-agents:SESSIONS/2026-12-07-CC001-ROAD-SIX/SUPPORT-07-PROJECTION-PARITY.py": 3244
  }
 }
