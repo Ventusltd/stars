@@ -1,37 +1,37 @@
 {
- "generated_utc": "2026-12-08T17:07:38.820Z",
+ "generated_utc": "2026-12-09T02:53:50.018Z",
  "note": "A family uses the families that define a name it needs; hubs are the most used.",
- "families_with_uses": 17710,
+ "families_with_uses": 17714,
  "hubs": [
   {
    "family": 172767,
    "name": "document",
-   "used_by": 3276
+   "used_by": 3280
   },
   {
    "family": 173796,
    "name": "document",
-   "used_by": 3276
+   "used_by": 3280
   },
   {
    "family": 176250,
    "name": "document",
-   "used_by": 3276
+   "used_by": 3280
   },
   {
    "family": 173891,
    "name": "window",
-   "used_by": 1743
+   "used_by": 1746
   },
   {
    "family": 191614,
    "name": "window",
-   "used_by": 1146
+   "used_by": 1149
   },
   {
    "family": 191678,
    "name": "window",
-   "used_by": 1146
+   "used_by": 1149
   },
   {
    "family": 70873,
@@ -106,7 +106,7 @@
   {
    "family": 70695,
    "name": "state",
-   "used_by": 361
+   "used_by": 363
   },
   {
    "family": 130547,
@@ -121,17 +121,17 @@
   {
    "family": 379,
    "name": "api",
-   "used_by": 302
+   "used_by": 303
   },
   {
    "family": 386,
    "name": "api",
-   "used_by": 302
+   "used_by": 303
   },
   {
    "family": 455,
    "name": "api",
-   "used_by": 302
+   "used_by": 303
   },
   {
    "family": 1317,
@@ -216,7 +216,7 @@
   {
    "family": 130262,
    "name": "card",
-   "used_by": 199
+   "used_by": 200
   },
   {
    "family": 1595,
