@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-09T02:53:50.018Z",
+  "generated_utc": "2026-12-09T17:18:48.794Z",
   "repositories": [
     {
       "repo": "Ventusltd/132kV",
@@ -35,6 +35,21 @@
       "repo": "Ventusltd/cable-trench-or-drill",
       "commit": "bf00f9503ff7a662933775a022557c4ca9d9880a",
       "code_files": 23
+    },
+    {
+      "repo": "Ventusltd/cc001-road-data-05",
+      "commit": "d510e99a5a6b0b09a46ef6cd9b8b79897e29682a",
+      "code_files": 0
+    },
+    {
+      "repo": "Ventusltd/cc001-road-data-06",
+      "commit": "49c0890c5fcc47bc30cf261ed087ab74a0edcc1b",
+      "code_files": 0
+    },
+    {
+      "repo": "Ventusltd/cc001-road-data-07",
+      "commit": "ce21a34b25565aafd9272f44cde1cde2f939c7b5",
+      "code_files": 0
     },
     {
       "repo": "Ventusltd/chatgpt-audits",
@@ -202,6 +217,11 @@
       "code_files": 1
     },
     {
+      "repo": "Ventusltd/grid-constraints",
+      "commit": "773ba0e75ebf269c39ad47e4f5eaeb1b2f2bdb0d",
+      "code_files": 1
+    },
+    {
       "repo": "Ventusltd/grid-dictionary",
       "commit": "21b73d7cd5a6171245e0b3d1b69b0ce4d6322a63",
       "code_files": 2
@@ -213,8 +233,8 @@
     },
     {
       "repo": "Ventusltd/gridatlas",
-      "commit": "b5c235a907e50459e8d250d159d6fb6c0a8de7eb",
-      "code_files": 1062
+      "commit": "164521d6d2767aed167f0311522b005c9ea1e445",
+      "code_files": 1067
     },
     {
       "repo": "Ventusltd/gridmachine1",
@@ -228,7 +248,7 @@
     },
     {
       "repo": "Ventusltd/kuiper-belt",
-      "commit": "47d22a069962a1f4633d08582592d934276f0138",
+      "commit": "00b183be22cb1dc26c504a81f6bb27985db48259",
       "code_files": 997
     },
     {
@@ -278,7 +298,7 @@
     },
     {
       "repo": "Ventusltd/neural-link-between-agents",
-      "commit": "c93e5708ae3bfd1373623b6d9b64dd8975cc59e6",
+      "commit": "96d66ad1274410db056909113053842f052f5d93",
       "code_files": 1216
     },
     {
@@ -288,7 +308,7 @@
     },
     {
       "repo": "Ventusltd/particle-physics-drawing-engine",
-      "commit": "6300c54a4af2e4c6ee2d7f8b83b8cd7d4b361a4d",
+      "commit": "6df6765affdae04dd68a215b01436fa37194a992",
       "code_files": 11
     },
     {
@@ -298,7 +318,7 @@
     },
     {
       "repo": "Ventusltd/pipelinenews",
-      "commit": "de7198ce5144e2c22aa8e843b828d2eaa3814c8f",
+      "commit": "307c60fe78a636c2f53f0a1130efc162478c90c2",
       "code_files": 1026
     },
     {
@@ -339,6 +359,21 @@
     {
       "repo": "Ventusltd/satnav-training-",
       "commit": "7b185d48300135dffb6f41fa86d3962bbb52fc9c",
+      "code_files": 0
+    },
+    {
+      "repo": "Ventusltd/satnav-training1",
+      "commit": "2ca31ab23b73c18d94d3aecc8e2b1299b3f945b2",
+      "code_files": 0
+    },
+    {
+      "repo": "Ventusltd/satnav-training2",
+      "commit": "530c6015b82b16f8059b577ad63ac2a8e9684217",
+      "code_files": 0
+    },
+    {
+      "repo": "Ventusltd/satnav-training3",
+      "commit": "f037c015b76ef6294dff27b9071c8d007a2fa482",
       "code_files": 0
     },
     {
@@ -388,7 +423,7 @@
     },
     {
       "repo": "Ventusltd/spiders",
-      "commit": "e02501ca800f5430d18c384928185af585134453",
+      "commit": "86a5da4519719d482f9006a464a1a4f4f5e29514",
       "code_files": 50
     },
     {
@@ -453,7 +488,7 @@
     },
     {
       "repo": "Ventusltd/time-stone",
-      "commit": "ebee067f8c61eab40b99239bb5f8bbf28d51d6d6",
+      "commit": "73fc97d610d87250bb7630d25f0cd1211e532b2a",
       "code_files": 1
     },
     {
@@ -512,5 +547,18 @@
       "code_files": 19
     }
   ],
-  "not_scanned": []
+  "not_scanned": [
+    {
+      "repo": "Ventusltd/cc001-road-data-08",
+      "reason": "Command failed: git -C /tmp/repos/Ventusltd__cc001-road-data-08 rev-parse HEAD"
+    },
+    {
+      "repo": "Ventusltd/cc001-road-data-09",
+      "reason": "Command failed: git -C /tmp/repos/Ventusltd__cc001-road-data-09 rev-parse HEAD"
+    },
+    {
+      "repo": "Ventusltd/cc001-road-data-10",
+      "reason": "Command failed: git -C /tmp/repos/Ventusltd__cc001-road-data-10 rev-parse HEAD"
+    }
+  ]
 }

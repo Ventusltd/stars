@@ -1,6 +1,6 @@
 # Every unique line of code — Ventusltd public repositories
 
-614,633 unique lines, numbered 1 to 1,090,184. Generated 2026-12-09T02:55:46.720Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
+615,499 unique lines, numbered 1 to 1,091,832. Generated 2026-12-09T17:21:36.228Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
 
 ```text
 1	function byId(id) { return document.getElementById(id); }
@@ -614636,4 +614636,870 @@
 1090106	    if(r.code!==0||!fs.existsSync(out)){R.fail(name,'circular steering rebuild failed: '+(r.stderr||r.stdout).trim().slice(0,220));continue;}
 1090107	    if(sha256(fs.readFileSync(out))!==c.sha256) R.fail(name+' pin','rebuilt compass SHA differs');
 1090184	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kuiper modular agent start</title><meta name="description" content="Canonical public engineering source keys for Gemini, Claude and ChatGPT"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/agents/"><style>body{background:#000;color:#fff;font:16px/1.6 monospace;max-width:960px;margin:32px auto;padding:0 20px}a{color:#66ccff}code{overflow-wrap:anywhere}section{border-top:1px solid #333}li{margin:12px 0}h2{font-size:18px}</style></head><body><header><p style="color:#66ccff">GLOBALGRID2050 / KUIPER</p><h1>Modular agent start</h1><p>One source directory for Gemini, Claude and ChatGPT. Default-branch observations, not production acceptance. Pages may lag; use raw text for the most recent committed index.</p><p><a href="../">Kuiper</a> · <a href="START.json">JSON</a> · <a href="START.md">Markdown</a> · <a href="https://raw.githubusercontent.com/Ventusltd/kuiper-belt/main/agents/START.md">Latest raw text</a></p><p>SHA-256: <code>6f2861606d009a0f33f57451c1ec799cc69fe73fa29948e84e02253a187bf3a4</code></p></header><main><section><h2>Ventusltd/gemini</h2><p>Branch: main · Commit time: 2026-12-05T10:34:18Z</p><p>Commit <code>bf5d9f7de72c07ce57ec64864ac5181cc46c8381</code><br>Tree <code>57033045ea7a6f3f46b9c73d81f7116d7a088472</code></p><ul><li><a href="https://github.com/Ventusltd/gemini/blob/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">context/ACTIVE_TASKS.md</a><br>Blob <code>ad4a941ce40f1feae6e8ec5881040cdf9e82ebc7</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md</code></li></ul></section><section><h2>Ventusltd/globalgrid2050</h2><p>Branch: main · Commit time: 2026-12-07T10:14:37Z</p><p>Commit <code>0ccf568cba309c175fd329c7c377a83ffc50baef</code><br>Tree <code>77e62bd6f2c0d53bff48fdb4f21fa26a63c61b5b</code></p><ul><li><a href="https://github.com/Ventusltd/globalgrid2050/blob/0ccf568cba309c175fd329c7c377a83ffc50baef/index.html">index.html</a><br>Blob <code>cf1910cfb53034687a6679cf8ffbcc16d5a76f68</code><br><a href="https://raw.githubusercontent.com/Ventusltd/globalgrid2050/0ccf568cba309c175fd329c7c377a83ffc50baef/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/globalgrid2050/0ccf568cba309c175fd329c7c377a83ffc50baef/index.html</code></li></ul></section><section><h2>Ventusltd/gridatlas</h2><p>Branch: main · Commit time: 2026-12-08T22:08:41Z</p><p>Commit <code>b5c235a907e50459e8d250d159d6fb6c0a8de7eb</code><br>Tree <code>5a57f5a06633360d5106c24cc5d1821313cd882f</code></p><ul><li><a href="https://github.com/Ventusltd/gridatlas/blob/b5c235a907e50459e8d250d159d6fb6c0a8de7eb/tools/satnav/track/recorder.mjs">tools/satnav/track/recorder.mjs</a><br>Blob <code>e276d7ee32243b731eb4db1cdaf2f720da4c9dbc</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/b5c235a907e50459e8d250d159d6fb6c0a8de7eb/tools/satnav/track/recorder.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/b5c235a907e50459e8d250d159d6fb6c0a8de7eb/tools/satnav/track/recorder.mjs</code></li><li><a href="https://github.com/Ventusltd/gridatlas/blob/b5c235a907e50459e8d250d159d6fb6c0a8de7eb/tools/satnav/walk/gate/handoff.mjs">tools/satnav/walk/gate/handoff.mjs</a><br>Blob <code>d10d92161c141e360eccf25e3d3221c476fb9503</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/b5c235a907e50459e8d250d159d6fb6c0a8de7eb/tools/satnav/walk/gate/handoff.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/b5c235a907e50459e8d250d159d6fb6c0a8de7eb/tools/satnav/walk/gate/handoff.mjs</code></li></ul></section><section><h2>Ventusltd/neural-link-between-agents</h2><p>Branch: main · Commit time: 2026-12-08T10:27:00Z</p><p>Commit <code>c93e5708ae3bfd1373623b6d9b64dd8975cc59e6</code><br>Tree <code>3be977fb6fd47c7cdbb296be616e6ff0b5d8d1aa</code></p><ul><li><a href="https://github.com/Ventusltd/neural-link-between-agents/blob/c93e5708ae3bfd1373623b6d9b64dd8975cc59e6/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</a><br>Blob <code>be7343585fa34776159aa278af804edfa1284794</code><br><a href="https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/c93e5708ae3bfd1373623b6d9b64dd8975cc59e6/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/c93e5708ae3bfd1373623b6d9b64dd8975cc59e6/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</code></li></ul></section><section><h2>Ventusltd/registry_of_all_content_in_repos_and_dependencies</h2><p>Branch: main · Commit time: 2026-12-05T10:34:38Z</p><p>Commit <code>2205a7abf98723f320f00aa4a0f6b648cf7109df</code><br>Tree <code>38ac9020e4d8ac1e15ed2626410c972bb09ea0af</code></p><ul><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">registry/kernel.json</a><br>Blob <code>de03a566ecea0b3cba39c81b077ee20f3b240917</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json</code></li><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">registry/graph_latest.json</a><br>Blob <code>6e9f5754fe6a08aa5b6415c33e7dfc2c073a17f1</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json</code></li></ul></section><section><h2>Ventusltd/satnav</h2><p>Branch: main · Commit time: 2026-11-29T20:06:53Z</p><p>Commit <code>ea69138ca5d5a9632233220e5cbe1cd3f1c83432</code><br>Tree <code>399a9ad60329a9ad8ad9e7f52ff27e378e064356</code></p><ul><li><a href="https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">scope/index.html</a><br>Blob <code>2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff</code><br><a href="https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html</code></li></ul></section><section><h2>Ventusltd/spiders</h2><p>Branch: main · Commit time: 2026-12-08T18:09:39Z</p><p>Commit <code>e02501ca800f5430d18c384928185af585134453</code><br>Tree <code>12fb34ae196dcdcfc2358acd73d8f43157860f69</code></p><ul><li><a href="https://github.com/Ventusltd/spiders/blob/e02501ca800f5430d18c384928185af585134453/AI_NEW_REPO_MEMORY_LOADER.md">AI_NEW_REPO_MEMORY_LOADER.md</a><br>Blob <code>4c62805c441f6aab92015abb154a814f4b742735</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/e02501ca800f5430d18c384928185af585134453/AI_NEW_REPO_MEMORY_LOADER.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/e02501ca800f5430d18c384928185af585134453/AI_NEW_REPO_MEMORY_LOADER.md</code></li><li><a href="https://github.com/Ventusltd/spiders/blob/e02501ca800f5430d18c384928185af585134453/species/genome-spider/receipts/LATEST.json">species/genome-spider/receipts/LATEST.json</a><br>Blob <code>a92448e75a6a0832291a0ec32450b776034ce439</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/e02501ca800f5430d18c384928185af585134453/species/genome-spider/receipts/LATEST.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/e02501ca800f5430d18c384928185af585134453/species/genome-spider/receipts/LATEST.json</code></li></ul></section><section><h2>Ventusltd/vedic-</h2><p>Branch: main · Commit time: 2026-12-05T17:25:23Z</p><p>Commit <code>1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0</code><br>Tree <code>6f0e28a8786a096833e930ba8b5fb0b125facf42</code></p><ul><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">data/satnav-source-contracts.json</a><br>Blob <code>14f9e6991c887b970849085eba2f006041f73217</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json</code></li><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">docs/PAGED-COMMAND-REUSE.md</a><br>Blob <code>7b100d3edcaae9c7895abb17ebbb7dec742b5eab</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md</code></li></ul></section><section><h2>Ventusltd/ventus-grid-engine</h2><p>Branch: main · Commit time: 2026-11-29T15:10:36Z</p><p>Commit <code>ad566356a44e006682e956483d569f31ddbb9630</code><br>Tree <code>518d1e81b8807f4103896468f6a8296d256a4756</code></p><ul><li><a href="https://github.com/Ventusltd/ventus-grid-engine/blob/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">deeplink/contract.js</a><br>Blob <code>c0c9103f9198d2e8c76221fdc5138ad1e1f1da73</code><br><a href="https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js</code></li></ul></section></main></body></html>
+1090185	"""Authenticated UKPN inventory and bounded export measurement.
+1090186	No response bodies, row values, secrets or restricted data are persisted.
+1090200	BASE = "https://ukpowernetworks.opendatasoft.com/api/explore/v2.1/catalog/datasets/"
+1090201	DATASETS = (
+1090202	    "ukpn-constraints-real-time-meter-readings",
+1090203	    "ukpn-constraint-breaches-history",
+1090204	    "ukpn-real-time-curtailment-data",
+1090205	    "ukpn-curtailment-events-site-specific",
+1090207	MAX_BYTES = 512 * 1024 * 1024
+1090208	KEY = os.environ.get("UKPN_API_KEY", "")
+1090212	OPENER = urllib.request.build_opener(NoRedirect())
+1090213	def open_source(path):
+1090216	            return OPENER.open(urllib.request.Request(BASE + path, headers={
+1090217	                "Authorization": "Apikey " + KEY, "Accept-Encoding": "identity",
+1090218	                "User-Agent": "GlobalGrid2050-GC50/1.0",
+1090219	            }), timeout=90)
+1090221	            if e.code not in (429, 500, 502, 503, 504) or attempt == 2:
+1090223	        except (OSError, TimeoutError):
+1090226	def get_json(path):
+1090227	    with open_source(path) as response:
+1090228	        raw = response.read(4 * 1024 * 1024 + 1)
+1090229	    if len(raw) > 4 * 1024 * 1024:
+1090230	        raise ValueError("metadata exceeded bound")
+1090232	def status(e):
+1090233	    return {"status": "http_error", "http_status": e.code} if isinstance(e, urllib.error.HTTPError) else {"status": type(e).__name__}
+1090234	def field_inventory(metadata):
+1090236	    for field in metadata.get("fields", []):
+1090237	        name, kind = field.get("name"), field.get("type")
+1090238	        if isinstance(name, str) and re.fullmatch(r"[A-Za-z0-9_]{1,100}", name):
+1090239	            result.append({"name": name, "type": kind if kind in ("text","int","double","date","datetime","boolean","geo_point_2d","geo_shape","decimal","integer") else "other"})
+1090241	def measure_export(dataset):
+1090242	    # Temporary file is never uploaded or printed; deleted when context exits.
+1090245	    with tempfile.TemporaryFile() as tmp:
+1090246	        with open_source(dataset + "/exports/csv") as response:
+1090247	            mime = response.headers.get_content_type()
+1090248	            if mime not in ("text/csv", "application/csv", "application/octet-stream", "text/plain"):
+1090249	                raise ValueError("unexpected export content type")
+1090251	                block = response.read(1024 * 1024)
+1090254	                size += len(block)
+1090255	                if size > MAX_BYTES:
+1090256	                    raise ValueError("export exceeded configured 512 MiB limit")
+1090257	                digest.update(block)
+1090258	                tmp.write(block)
+1090259	        tmp.seek(0)
+1090260	        with io.TextIOWrapper(tmp, encoding="utf-8-sig", newline="") as text:
+1090261	            sample = text.read(32768)
+1090262	            text.seek(0)
+1090264	                dialect = csv.Sniffer().sniff(sample, delimiters=",;\t")
+1090265	            except csv.Error:
+1090266	                dialect = csv.excel
+1090267	            rows = csv.reader(text, dialect)
+1090268	            header = next(rows, None)
+1090269	            if not header:
+1090270	                raise ValueError("empty export")
+1090271	            count = sum(1 for row in rows if row)
+1090272	    return {"status":"measured_not_published","csv_bytes":size,"csv_rows":count,"sha256":digest.hexdigest()}
+1090274	    if not KEY:
+1090275	        print("UKPN_API_KEY missing")
+1090277	    receipt = {"schema":"gc50.acquisition-receipt.v1","utc":dt.datetime.now(dt.timezone.utc).isoformat(),"datasets":[]}
+1090278	    for dataset in DATASETS:
+1090279	        entry = {"id":dataset}
+1090280	            metadata = get_json(dataset)
+1090281	            entry["metadata"] = {"status":"ok","fields":field_inventory(metadata)}
+1090283	            entry["metadata"] = status(e)
+1090284	            # limit=0 asks for a count, not customer records.
+1090285	            record = get_json(dataset + "/records?limit=0")
+1090286	            count = record.get("total_count")
+1090287	            entry["records"] = {"status":"ok","total_count":count if type(count) is int else None}
+1090288	            entry["records"] = status(e)
+1090289	        if dataset in DATASETS[:2] and entry["records"]["status"] == "ok":
+1090290	                entry["export"] = measure_export(dataset)
+1090292	                entry["export"] = status(e)
+1090294	            entry["export"] = {"status":"not_exported_pending_scope_review"}
+1090295	        receipt["datasets"].append(entry)
+1090296	        print(json.dumps(entry, separators=(",",":")), flush=True)
+1090297	    os.makedirs("receipts", exist_ok=True)
+1090298	    with open("receipts/ukpn-inventory.json","w",encoding="utf-8") as out:
+1090299	        json.dump(receipt,out,indent=2)
+1090300	        out.write("\n")
+1090301	    return 0 if all(e["records"]["status"]=="ok" for e in receipt["datasets"][:2]) else 1
+1090304	KEY = os.environ.get("UKPN_API_KEY", "").strip()
+1090305	def auth_diagnostic():
+1090306	    # Public catalogue control distinguishes invalid credentials from dataset access.
+1090307	    base = BASE.rstrip("/")
+1090308	    target = base + "?limit=1"
+1090309	    def probe(auth):
+1090310	        headers = {"Accept": "application/json", "User-Agent": "GlobalGrid2050-GC50/1.0"}
+1090311	        if auth:
+1090312	            headers["Authorization"] = "Apikey " + KEY
+1090313	            with OPENER.open(urllib.request.Request(target, headers=headers), timeout=30) as response:
+1090314	                return {"http_status": response.status}
+1090315	            return {"http_status": e.code}
+1090316	            return {"status": type(e).__name__}
+1090317	    return {"catalogue_anonymous": probe(False), "catalogue_authenticated": probe(True)}
+1090318	    receipt["authentication_control"] = auth_diagnostic()
+1090319	    print(json.dumps({"authentication_control": receipt["authentication_control"]}), flush=True)
+1090320	"""Store licensed, projected UKPN snapshots with exact row and byte receipts.
+1090321	Only explicitly allowlisted fields are persisted. No raw exports in git.
+1090326	import ukpn_inventory as api
+1090327	FIELDS = {
+1090328	    "ukpn-constraints-real-time-meter-readings": [
+1090329	        "timestamp", "constraint_id", "present_amps_value", "trim_amps",
+1090330	        "release_limit_amps", "breach_flag", "utilisation_percentage",
+1090332	    "ukpn-constraint-breaches-history": [
+1090333	        "start_time_utc", "end_time_utc", "duration_hours",
+1090334	        "total_der_access_reduction_kwh", "event_id", "constraint_id",
+1090335	        "constraint_voltage_kv",
+1090337	LICENCE = "https://creativecommons.org/licenses/by/4.0/"
+1090338	def snapshot(dataset, fields, dest):
+1090339	    metadata = api.get_json(dataset)
+1090340	    names = {field.get("name") for field in metadata.get("fields", [])}
+1090341	    if not set(fields) <= names:
+1090342	        raise ValueError("source schema changed")
+1090343	    before = api.get_json(dataset + "/records?limit=0").get("total_count")
+1090344	    if type(before) is not int or before <= 0:
+1090345	        raise ValueError("unverified source count")
+1090346	    # Only selected columns are requested from the publisher.
+1090347	    query = urllib.parse.urlencode({"select": ",".join(fields), "use_labels": "false"})
+1090348	    path = dataset + "/exports/csv?" + query
+1090349	    with api.open_source(path) as response:
+1090350	        if response.headers.get_content_type() not in (
+1090351	            "text/csv", "application/csv", "application/octet-stream", "text/plain"
+1090353	            raise ValueError("unexpected content type")
+1090354	        raw = response.read(api.MAX_BYTES + 1)
+1090355	    if len(raw) > api.MAX_BYTES:
+1090356	        raise ValueError("export exceeded bound")
+1090357	    content = raw.decode("utf-8-sig")
+1090358	    dialect = csv.Sniffer().sniff(content[:32768], delimiters=",;\t")
+1090359	    reader = csv.DictReader(io.StringIO(content, newline=""), dialect=dialect)
+1090360	    # Fail closed if the server ignored the projection or changed labels.
+1090361	    if set(reader.fieldnames or []) != set(fields) or len(reader.fieldnames or []) != len(fields):
+1090362	        raise ValueError("projected export header mismatch")
+1090364	    writer = csv.DictWriter(output, fieldnames=fields, lineterminator="\n")
+1090367	    for row in reader:
+1090368	        if None in row or any(row[f] is None for f in fields):
+1090369	            raise ValueError("malformed CSV")
+1090370	        writer.writerow({f: row[f] for f in fields})
+1090372	    after = api.get_json(dataset + "/records?limit=0").get("total_count")
+1090373	    if count <= 0 or count not in (before, after):
+1090374	        raise ValueError("source count mismatch")
+1090375	    encoded = output.getvalue().encode("utf-8")
+1090376	    packed = gzip.compress(encoded, compresslevel=9, mtime=0)
+1090377	    if len(packed) >= 90_000_000:
+1090378	        raise ValueError("partition exceeds 90 MB")
+1090379	    if gzip.decompress(packed) != encoded:
+1090380	        raise ValueError("round trip failure")
+1090381	    filename = dataset + ".csv.gz"
+1090382	    (dest / filename).write_bytes(packed)
+1090384	        "dataset": dataset, "source": "https://ukpowernetworks.opendatasoft.com/explore/assets/" + dataset + "/",
+1090385	        "attribution": "UK Power Networks, CC BY 4.0; field-projected CSV, compressed by GlobalGrid2050",
+1090386	        "licence": LICENCE, "fields": fields, "omitted_fields": sorted(names-set(fields)),
+1090387	        "rows": count, "source_count_before": before, "source_count_after": after,
+1090388	        "download_bytes": len(raw), "csv_bytes": len(encoded), "stored_bytes": len(packed),
+1090389	        "sha256": hashlib.sha256(packed).hexdigest(), "path": filename,
+1090391	    if not api.KEY:
+1090393	    dest = Path("data/ukpn/snapshots") / now.strftime("%Y%m%dT%H%M%SZ")
+1090394	    dest.mkdir(parents=True, exist_ok=False)
+1090396	    for dataset, fields in FIELDS.items():
+1090397	            result = snapshot(dataset, fields, dest)
+1090398	            print(json.dumps({"dataset":dataset, "failure":api.status(e)}), flush=True)
+1090401	        print(json.dumps(result, separators=(",",":")), flush=True)
+1090402	    receipt = {"schema":"gc50.projected-snapshot.v1","captured_utc":now.isoformat(),
+1090403	               "datasets":results,"rows":sum(r["rows"] for r in results),
+1090404	               "stored_bytes":sum(r["stored_bytes"] for r in results),
+1090405	               "notes":"Live feed is a snapshot, not an established minute-by-minute historical archive. Customer names and unreviewed free-text fields omitted. Site-specific data held pending public_flag semantics and redistribution review."}
+1090406	    (dest/"manifest.json").write_text(json.dumps(receipt,indent=2)+"\n",encoding="utf-8")
+1090407	    print("GC50_STORAGE_RECEIPT "+json.dumps(receipt,separators=(",",":")),flush=True)
+1090408	    # Measure site-specific export separately; never persist its raw records.
+1090410	        site = api.measure_export("ukpn-curtailment-events-site-specific")
+1090411	        print("GC50_SITE_MEASUREMENT "+json.dumps(site,separators=(",",":")),flush=True)
+1090413	        print("GC50_SITE_MEASUREMENT "+json.dumps(api.status(e)),flush=True)
+1090416	"""GC-50 Turn 05: reproducible, offline audit of the committed projected snapshot."""
+1090418	import decimal
+1090421	SNAP = ROOT / "data/ukpn/snapshots/20261209T132432Z"
+1090422	OUT = ROOT / "reports/ukpn/20261209T132432Z-profile.json"
+1090423	SPECS = {
+1090424	    "ukpn-constraints-real-time-meter-readings": {
+1090425	        "times": ["timestamp"],
+1090426	        "numeric": {"present_amps_value":"A", "trim_amps":"A", "release_limit_amps":"A", "utilisation_percentage":"percent"},
+1090427	        "keys": [["constraint_id"], ["constraint_id","timestamp"]],
+1090428	        "categories": ["breach_flag"]
+1090430	    "ukpn-constraint-breaches-history": {
+1090431	        "times": ["start_time_utc","end_time_utc"],
+1090432	        "numeric": {"duration_hours":"h", "total_der_access_reduction_kwh":"kWh", "constraint_voltage_kv":"kV"},
+1090433	        "keys": [["event_id"], ["constraint_id","start_time_utc","end_time_utc"], ["constraint_id","event_id"]],
+1090434	        "categories": ["constraint_voltage_kv"]
+1090436	    t = dt.datetime.fromisoformat(v.replace("Z","+00:00"))
+1090437	    if t.tzinfo is None:
+1090438	        raise ValueError("no timezone")
+1090439	    return t.astimezone(dt.timezone.utc)
+1090440	def percentile(values, p):
+1090441	    return values[(len(values)-1)*p//100] if values else None
+1090442	def number(v):
+1090443	    d = decimal.Decimal(v)
+1090444	    if not d.is_finite():
+1090445	        raise ValueError("not finite")
+1090447	def key_stats(rows, fields):
+1090448	    c = collections.Counter(tuple(r[f] for f in fields) for r in rows if all(r[f] != "" for f in fields))
+1090449	    return {"fields": fields, "distinct_complete_keys":len(c), "missing_key_rows":len(rows)-sum(c.values()),
+1090450	            "duplicate_key_rows":sum(n-1 for n in c.values()), "duplicate_key_groups":sum(n>1 for n in c.values())}
+1090451	def profile(entry):
+1090452	    dataset = entry["dataset"]
+1090453	    spec = SPECS[dataset]
+1090454	    packed = (SNAP / entry["path"]).read_bytes()
+1090455	    assert len(packed) == entry["stored_bytes"]
+1090456	    assert hashlib.sha256(packed).hexdigest() == entry["sha256"]
+1090457	    raw = gzip.decompress(packed)
+1090458	    assert len(raw) == entry["csv_bytes"]
+1090459	    reader = csv.DictReader(io.StringIO(raw.decode("utf-8"), newline=""))
+1090460	    assert reader.fieldnames == entry["fields"]
+1090462	    assert len(rows) == entry["rows"] and all(None not in r and all(v is not None for v in r.values()) for r in rows)
+1090463	    result = {"dataset":dataset,"rows":len(rows),"sha256":entry["sha256"],"stored_bytes":len(packed),
+1090464	              "fields":reader.fieldnames,
+1090465	              "null_or_empty":{f:sum(not r[f].strip() for r in rows) for f in reader.fieldnames},
+1090466	              "exact_duplicate_rows":len(rows)-len({tuple(r[f] for f in reader.fieldnames) for r in rows}),
+1090467	              "keys":[key_stats(rows,k) for k in spec["keys"]],
+1090468	              "distinct_constraint_ids":len({r["constraint_id"] for r in rows if r["constraint_id"]}),
+1090469	              "timestamps":{},"numeric":{},"categories":{}}
+1090470	    parsed = {}
+1090471	    for field in spec["times"]:
+1090472	        timestamps = []
+1090473	        invalid = 0
+1090475	                timestamps.append(parse_time(row[field]) if row[field] else None)
+1090476	            except (ValueError,OverflowError):
+1090477	                timestamps.append(None)
+1090478	                invalid += 1
+1090479	        parsed[field] = timestamps
+1090480	        present = sorted(t for t in timestamps if t is not None)
+1090481	        dates = collections.Counter(t.date().isoformat() for t in present)
+1090482	        months = collections.Counter(t.strftime("%Y-%m") for t in present)
+1090483	        result["timestamps"][field] = {"valid":len(present),"invalid_nonempty":invalid,
+1090484	            "min_utc":present[0].isoformat() if present else None,"max_utc":present[-1].isoformat() if present else None,
+1090485	            "distinct_timestamps":len(set(present)),"distinct_utc_days":len(dates),"monthly_rows":dict(sorted(months.items()))}
+1090486	    for field, unit in spec["numeric"].items():
+1090488	            if not row[field].strip():
+1090490	                values.append(number(row[field]))
+1090491	            except (decimal.InvalidOperation,ValueError):
+1090492	        values.sort()
+1090493	        result["numeric"][field] = {"unit":unit,"valid":len(values),"invalid_nonempty":invalid,
+1090494	            "negative":sum(v<0 for v in values),"zero":sum(v==0 for v in values),
+1090495	            "min":str(values[0]) if values else None,"max":str(values[-1]) if values else None,
+1090496	            "p50":str(percentile(values,50)) if values else None,
+1090497	            "p95":str(percentile(values,95)) if values else None}
+1090498	    for f in spec["categories"]:
+1090499	        result["categories"][f]=dict(sorted(collections.Counter(r[f] for r in rows).items()))
+1090500	    if dataset.endswith("breaches-history"):
+1090501	        comparable=negative=mismatch=0
+1090502	        for row, a,b in zip(rows,parsed["start_time_utc"],parsed["end_time_utc"]):
+1090503	            if a is None or b is None: continue
+1090504	            negative+=b<a
+1090505	            if not row["duration_hours"]: continue
+1090506	            try: expected=number(row["duration_hours"])
+1090507	            except (ValueError,decimal.InvalidOperation): continue
+1090508	            comparable+=1
+1090509	            mismatch+=abs(decimal.Decimal(str((b-a).total_seconds()))/3600-expected)>decimal.Decimal("0.01")
+1090510	        result["duration_audit"]={"comparable":comparable,"end_before_start":negative,
+1090511	                                  "difference_over_0_01h":mismatch}
+1090513	        by_id=collections.defaultdict(set)
+1090514	        for row,t in zip(rows,parsed["timestamp"]):
+1090515	            if t is not None and row["constraint_id"]: by_id[row["constraint_id"]].add(t)
+1090516	        gaps=[]
+1090517	        for times in by_id.values():
+1090518	            seq=sorted(times)
+1090519	            gaps.extend(int((b-a).total_seconds()) for a,b in zip(seq,seq[1:]))
+1090520	        result["within_constraint_timestamp_gaps"]={"pairs":len(gaps),"min_s":min(gaps,default=None),
+1090521	            "max_s":max(gaps,default=None),"exact_60s":sum(g==60 for g in gaps),
+1090522	            "warning":"Single snapshot cannot establish ongoing cadence or historical availability."}
+1090523	        result["utilisation_over_100_percent"]=sum(number(r["utilisation_percentage"])>100 for r in rows if r["utilisation_percentage"].strip())
+1090524	    manifest=json.loads((SNAP/"manifest.json").read_text())
+1090525	    profiles=[profile(e) for e in manifest["datasets"]]
+1090526	    assert sum(p["rows"] for p in profiles)==manifest["rows"]
+1090527	    assert sum(p["stored_bytes"] for p in profiles)==manifest["stored_bytes"]
+1090528	    report={"schema":"gc50.source-profile.v1","snapshot":SNAP.name,"snapshot_commit":"ad4064f3e110e55a73e6d2d335a88de1303ab5e9",
+1090529	            "capture_utc":manifest["captured_utc"],"rows":manifest["rows"],"stored_bytes":manifest["stored_bytes"],
+1090530	            "profiles":profiles,"method":"Read-only audit of immutable projected source CSVs; decimal stats, UTC timestamps, exact row and candidate-key duplicates. No imputation, deduplication, aggregation or inferred engineering limits.",
+1090531	            "gates":["Retain all source observations pending duplicate-key semantics review.",
+1090532	            "Do not treat sum of historic kWh as unique energy loss until event grain is established.",
+1090533	            "A real-time snapshot is not a continuous time series.",
+1090534	            "Site-specific dataset and fourth candidate endpoint remain unresolved; excluded."]}
+1090535	    output=json.dumps(report,indent=2,sort_keys=True)+"\n"
+1090536	    if "--check" in sys.argv:
+1090537	        assert OUT.read_text()==output,"report is not reproducible"
+1090538	        OUT.parent.mkdir(parents=True,exist_ok=True)
+1090539	        OUT.write_text(output)
+1090540	    print("GC50_PROFILE "+json.dumps(report,separators=(",",":")),flush=True)
+1090544	<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grid Constraints | GlobalGrid2050</title>
+1090546	:root{color-scheme:dark;--bg:#0b1017;--panel:#111b26;--ink:#e9f3f7;--muted:#a7bac7;--cyan:#44d9df;--line:#30434f}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:24px 18px 48px}a{color:var(--cyan)}header{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:20px}header a{font-size:.85rem}h1{font-size:clamp(1.8rem,5vw,3rem);margin:.35em 0;letter-spacing:-.04em}h2{font-size:1.25rem;margin:0 0 10px}p{margin:.4em 0;color:var(--muted)}.eyebrow{font:12px monospace;letter-spacing:.12em;color:var(--cyan);text-transform:uppercase}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px;margin:16px 0}.panel,.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;min-width:0}.stat b{display:block;font-size:clamp(1.5rem,4vw,2.25rem);font-variant-numeric:tabular-nums;color:var(--cyan)}.stat small{color:var(--muted)}.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}button,select{font:inherit;color:var(--ink);background:#172633;border:1px solid #567281;border-radius:5px;padding:8px 12px}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}section{margin:18px 0}.chart{display:block;width:100%;height:auto;min-height:200px}.axis{stroke:#415464;stroke-width:1}.bar{fill:#44d9df}.tick{fill:#a7bac7;font-size:12px}.missing{fill:#8b9aa4;font-size:11px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:7px 5px;border-bottom:1px solid var(--line)}td:last-child,th:last-child{text-align:right}.track{background:#273a46;height:9px;border-radius:3px;overflow:hidden}.fill{background:var(--cyan);height:100%}.notice{border-left:3px solid #d9b36d;padding:8px 12px;background:#1e1b17;color:#e6d7b8}.split{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:650px){main{padding:16px 12px}.split{grid-template-columns:1fr}.panel{padding:12px}}footer{border-top:1px solid var(--line);padding-top:12px;font-size:.85rem}
+1090547	</style></head><body><main><header><a href="https://globalgrid2050.com/">← GlobalGrid2050</a><div class="eyebrow">UK Power Networks · Grid intelligence</div><h1>Grid Constraints</h1><p>Historical constraint-breach records and the latest verified meter snapshot.</p></header>
+1090548	<section aria-label="Overview"><div class="grid"><div class="stat"><small>Historical constraint-level records</small><b id="history-count">—</b></div><div class="stat"><small>Distinct historical event IDs</small><b id="event-count">—</b></div><div class="stat"><small>Monitored constraints in snapshot</small><b id="meter-count">—</b></div><div class="stat"><small>Reported breach flags</small><b id="breach-count">—</b></div></div></section>
+1090549	<section class="panel" aria-labelledby="history-title"><h2 id="history-title">Historical constraint records</h2><p id="coverage"></p><div class="controls"><label for="period">Year</label><select id="period"><option value="all">All years</option></select><button id="annual" type="button">Annual totals</button><button id="monthly" type="button">Monthly records</button></div><svg id="history-chart" class="chart" viewBox="0 0 760 290" role="img" aria-label="Historical constraint-level record counts"></svg><p id="chart-note"></p><details><summary>View underlying counts</summary><table><thead><tr><th>Period</th><th>Recorded rows</th></tr></thead><tbody id="history-table"></tbody></table></details></section>
+1090550	<div class="split"><section class="panel"><h2>Records by voltage</h2><p>Historical dataset only; counts are not unique events.</p><div id="voltage"></div></section><section class="panel"><h2>Latest meter snapshot</h2><p id="meter-time"></p><table><tbody><tr><th>Source-reported breach flags</th><td id="meter-y"></td></tr><tr><th>Source-reported non-breach flags</th><td id="meter-n"></td></tr></tbody></table><p class="notice">This is a dated snapshot, not a continuous live connection or a forecast. Historical meter traces are not yet available.</p></section></div>
+1090551	<section class="panel"><h2>Data coverage and interpretation</h2><p>UKPN network only, not Great Britain as a whole. A constraint-level row can share an event ID with other rows. Missing months do not prove that no breaches occurred. Counts do not measure unique curtailment energy or available connection capacity.</p><p>Site-specific curtailment data is excluded pending permission review. Source records are not modified by this page.</p></section>
+1090552	<footer><p>Source: UK Power Networks, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Derived record-count dashboard, built from the pinned <a id="audit-link">source audit</a>. <a href="https://ukpowernetworks.opendatasoft.com/explore/assets/ukpn-constraints-real-time-meter-readings/">Meter source</a> · <a href="https://ukpowernetworks.opendatasoft.com/explore/assets/ukpn-constraint-breaches-history/">Breach history</a> · <a href="https://github.com/Ventusltd/grid-constraints">Repository</a>.</p></footer><noscript><p>JavaScript is required for the charts. The source audit is available in the repository.</p></noscript></main>
+1090553	<script type="application/json" id="source-data">{"source":"https://github.com/Ventusltd/grid-constraints/blob/09d938cce0ddfe2cbdd632b68f0a8cd054da15b5/reports/ukpn/20261209T132432Z-profile.json","captured":"2026-12-09T13:24:32.691941+00:00","meter":{"timestamp":"2026-12-09T13:23:00+00:00","rows":258,"breaches":1,"nonBreaches":257},"history":{"rows":41981,"events":32819,"months":{"2023-01":1892,"2023-02":27,"2023-03":161,"2023-04":237,"2023-05":103,"2023-06":384,"2023-07":1273,"2023-08":656,"2023-09":123,"2023-10":262,"2023-11":218,"2023-12":52,"2024-01":13,"2024-02":40,"2024-03":162,"2024-04":279,"2024-05":17,"2024-06":348,"2024-07":416,"2024-08":1236,"2024-09":118,"2024-10":10,"2024-11":9,"2024-12":8,"2025-02":37,"2025-03":640,"2025-04":936,"2025-05":1664,"2025-06":3441,"2025-07":1632,"2025-08":2203,"2025-09":3109,"2025-10":858,"2025-11":182,"2025-12":12,"2026-01":3,"2026-02":111,"2026-03":1020,"2026-04":1877,"2026-05":1112,"2026-06":3629,"2026-07":3762,"2026-08":2820,"2026-09":1730,"2026-10":2203,"2026-11":956},"start":"2023-01-01T01:11:01+00:00","end":"2026-11-30T14:46:44+00:00","voltage":{"11":85,"33":29225,"132":12671},"days":723}}</script>
+1090555	"use strict";const d=JSON.parse(document.getElementById("source-data").textContent),f=new Intl.NumberFormat("en-GB"),q=id=>document.getElementById(id),fmt=n=>f.format(n);function set(id,v){q(id).textContent=v}set("history-count",fmt(d.history.rows));set("event-count",fmt(d.history.events));set("meter-count",fmt(d.meter.rows));set("breach-count",fmt(d.meter.breaches));set("meter-y",fmt(d.meter.breaches));set("meter-n",fmt(d.meter.nonBreaches));set("coverage",d.history.start.slice(0,10)+" to "+d.history.end.slice(0,10)+" UTC · "+fmt(d.history.days)+" distinct UTC start dates");set("meter-time","Recorded "+d.meter.timestamp.replace("T"," ").slice(0,16)+" UTC");q("audit-link").href=d.source;
+1090556	const months=d.history.months,years=[...new Set(Object.keys(months).map(m=>m.slice(0,4)))].sort();for(const y of years){const o=document.createElement("option");o.value=y;o.textContent=y;q("period").append(o)}
+1090557	let mode="monthly";function rows(){const year=q("period").value;if(mode==="annual"){return years.filter(y=>year==="all"||year===y).map(y=>[y,Object.entries(months).filter(([m])=>m.startsWith(y)).reduce((s,[,n])=>s+n,0)])}const out=[];for(const y of years){if(year!=="all"&&year!==y)continue;for(let i=1;i<=12;i++){const key=y+"-"+String(i).padStart(2,"0");if(key>d.history.end.slice(0,7)||key<d.history.start.slice(0,7))continue;out.push([key,months[key]??null])}}return out}
+1090558	function el(tag,attrs,text){const n=document.createElementNS("http://www.w3.org/2000/svg",tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);if(text!=null)n.textContent=text;return n}
+1090559	function draw(){const data=rows(),svg=q("history-chart"),w=760,h=290,left=64,right=15,top=12,bottom=48,plot=h-top-bottom,step=(w-left-right)/Math.max(data.length,1),max=Math.max(1,...data.map(x=>x[1]||0)),scale=Math.ceil(max/4/Math.pow(10,Math.floor(Math.log10(max/4))))*Math.pow(10,Math.floor(Math.log10(max/4)))*4;svg.replaceChildren();for(let i=0;i<=4;i++){const y=top+plot*(1-i/4);svg.append(el("line",{x1:left,y1:y,x2:w-right,y2:y,class:"axis"}),el("text",{x:left-8,y:y+4,"text-anchor":"end",class:"tick"},fmt(Math.round(scale*i/4))))}data.forEach(([label,n],i)=>{const x=left+i*step;if(n!==null){const bh=n/scale*plot,b=el("rect",{x:x+step*.12,y:top+plot-bh,width:step*.76,height:bh,class:"bar"});b.append(el("title",{},label+": "+fmt(n)+" records"));svg.append(b)}else svg.append(el("text",{x:x+step/2,y:top+plot-5,class:"missing","text-anchor":"middle"},"?"));if(data.length<=12||i%6===0||i===data.length-1)svg.append(el("text",{x:x+step/2,y:h-22,class:"tick","text-anchor":"middle"},label));});q("history-table").replaceChildren();for(const [label,n] of data){const tr=document.createElement("tr"),a=document.createElement("th"),b=document.createElement("td");a.scope="row";a.textContent=label;b.textContent=n===null?"Unknown":fmt(n);tr.append(a,b);q("history-table").append(tr)}set("chart-note",mode==="annual"?"Annual totals cover available records only; 2026 ends in November.":"Monthly counts by UTC start date; ? indicates unknown coverage.");q("annual").setAttribute("aria-pressed",String(mode==="annual"));q("monthly").setAttribute("aria-pressed",String(mode==="monthly"))}
+1090560	q("period").addEventListener("change",draw);q("annual").onclick=()=>{mode="annual";draw()};q("monthly").onclick=()=>{mode="monthly";draw()};for(const [kv,n] of Object.entries(d.history.voltage).sort((a,b)=>b[1]-a[1])){const p=document.createElement("p");p.textContent=kv+" kV · "+fmt(n)+" ("+(100*n/d.history.rows).toFixed(1)+"%)";const t=document.createElement("div"),b=document.createElement("div");t.className="track";b.className="fill";b.style.width=100*n/d.history.rows+"%";t.append(b);q("voltage").append(p,t)}draw();
+1090562	"""GC-50 Turn 06: typed observations, immutable provenance, offline validation.
+1090563	No data publication or mutation. Candidate keys are not uniqueness constraints.
+1090568	METER = "ukpn-constraints-real-time-meter-readings"
+1090569	HISTORY = "ukpn-constraint-breaches-history"
+1090570	SCHEMA = json.loads((ROOT / "schemas/gc50-canonical-v1.json").read_text())
+1090572	class Provenance:
+1090573	    operator: str
+1090574	    dataset: str
+1090575	    snapshot_id: str
+1090576	    captured_utc: datetime
+1090577	    source_sha256: str
+1090578	    source_row_ordinal: int
+1090579	class MeterObservation:
+1090580	    provenance: Provenance
+1090581	    timestamp: datetime
+1090582	    constraint_id: str
+1090583	    present_amps_value: Decimal
+1090584	    trim_amps: Decimal
+1090585	    release_limit_amps: Decimal
+1090586	    breach_flag: str
+1090587	    utilisation_percentage: Decimal
+1090589	    def candidate_key(self):
+1090590	        return self.provenance.operator, self.constraint_id, self.timestamp
+1090591	class HistoricalBreach:
+1090592	    start_time_utc: datetime
+1090593	    end_time_utc: datetime
+1090594	    duration_hours: Decimal
+1090595	    total_der_access_reduction_kwh: Decimal
+1090596	    event_id: str
+1090597	    constraint_voltage_kv: Decimal
+1090598	        return self.provenance.operator, self.constraint_id, self.event_id
+1090599	def timestamp(raw):
+1090600	    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}:\d{2}(?:\.\d{1,6})?(?:Z|[+-]\d{2}:\d{2})", raw):
+1090601	        raise ValueError("invalid or timezone-naive timestamp")
+1090602	    return datetime.fromisoformat(raw.replace("Z", "+00:00")).astimezone(timezone.utc)
+1090603	def exact_decimal(raw):
+1090604	    if not re.fullmatch(r"[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?", raw):
+1090605	        raise ValueError("invalid decimal")
+1090606	        result = Decimal(raw)
+1090607	    except InvalidOperation as exc:
+1090608	        raise ValueError("invalid decimal") from exc
+1090609	    if not result.is_finite():
+1090610	        raise ValueError("nonfinite decimal")
+1090611	def identifier(raw):
+1090612	    if not raw or not raw.strip() or raw != raw.strip():
+1090613	        raise ValueError("blank or padded identifier")
+1090615	def parse_row(dataset, row, provenance):
+1090616	    spec = SCHEMA["datasets"][dataset]
+1090617	    names = [f[0] for f in spec["fields"]]
+1090618	    if provenance.dataset != dataset or provenance.operator != SCHEMA["operator"]:
+1090619	        raise ValueError("provenance mismatch")
+1090620	    if not re.fullmatch(r"[a-f0-9]{64}", provenance.source_sha256) or provenance.source_row_ordinal < 1:
+1090621	        raise ValueError("invalid provenance")
+1090622	    if set(row) != set(names) or any(not isinstance(row[n], str) or not row[n] for n in names):
+1090623	        raise ValueError("row schema mismatch")
+1090625	    for name, kind, unit in spec["fields"]:
+1090626	        value = row[name]
+1090627	        if kind == "timestamp[UTC]":
+1090628	            result[name] = timestamp(value)
+1090629	        elif kind == "decimal":
+1090630	            result[name] = exact_decimal(value)
+1090631	        elif kind == "string":
+1090632	            result[name] = identifier(value)
+1090633	            raise ValueError("unknown type")
+1090634	    # Enum policy is review-gated, not an assertion that only these values can exist.
+1090635	    for name, allowed in spec["observed_enums"].items():
+1090636	        if result[name] not in ([Decimal(v) for v in allowed] if isinstance(result[name], Decimal) else allowed):
+1090637	            raise ValueError("unreviewed enum")
+1090638	    if dataset == METER:
+1090639	        return MeterObservation(provenance, **result)
+1090640	    if result["end_time_utc"] < result["start_time_utc"] or result["duration_hours"] < 0:
+1090641	        raise ValueError("invalid historical duration")
+1090642	    return HistoricalBreach(provenance, **result)
+1090645	        raise ValueError(reason)
+1090646	def read_snapshot(path):
+1090647	    manifest = json.loads((path / "manifest.json").read_text())
+1090648	    require(manifest["schema"] == "gc50.projected-snapshot.v1", "unknown manifest schema")
+1090649	    require(len(manifest["datasets"]) == 2 and {e["dataset"] for e in manifest["datasets"]} == {METER, HISTORY}, "dataset set mismatch")
+1090650	    captured = timestamp(manifest["captured_utc"])
+1090652	    packed_total = 0
+1090653	    for entry in manifest["datasets"]:
+1090654	        dataset = entry["dataset"]
+1090655	        names = [f[0] for f in SCHEMA["datasets"][dataset]["fields"]]
+1090656	        require(entry["fields"] == names and entry["path"] == dataset + ".csv.gz", "manifest projection mismatch")
+1090657	        require(entry["licence"] == SCHEMA["licence_url"], "licence mismatch")
+1090658	        packed = (path / entry["path"]).read_bytes()
+1090659	        require(len(packed) == entry["stored_bytes"] and hashlib.sha256(packed).hexdigest() == entry["sha256"], "snapshot integrity mismatch")
+1090660	        raw = gzip.decompress(packed)
+1090661	        require(len(raw) == entry["csv_bytes"], "CSV size mismatch")
+1090662	        reader = csv.DictReader(io.StringIO(raw.decode("utf-8"), newline=""), strict=True)
+1090663	        require(reader.fieldnames == names, "CSV header mismatch")
+1090665	        for count, row in enumerate(reader, 1):
+1090666	            provenance = Provenance(SCHEMA["operator"], dataset, path.name, captured, entry["sha256"], count)
+1090667	                yield parse_row(dataset, row, provenance)
+1090668	            except (ValueError, OverflowError) as exc:
+1090669	                raise ValueError(f"{dataset}: row {count}: {exc}") from None
+1090670	        require(count == entry["rows"], "row count mismatch")
+1090671	        total += count
+1090672	        packed_total += len(packed)
+1090673	    require(total == manifest["rows"] and packed_total == manifest["stored_bytes"], "manifest totals mismatch")
+1090674	def audit(path=SNAP):
+1090676	    keys = {METER: set(), HISTORY: set()}
+1090677	    event_ids = set()
+1090678	    flags = collections.Counter()
+1090679	    years = collections.Counter()
+1090680	    voltages = collections.Counter()
+1090681	    negative_current = negative_release = over_100 = 0
+1090682	    for row in read_snapshot(path):
+1090683	        dataset = row.provenance.dataset
+1090684	        counts[dataset] += 1
+1090685	        keys[dataset].add(row.candidate_key)
+1090686	        if isinstance(row, MeterObservation):
+1090687	            flags[row.breach_flag] += 1
+1090688	            negative_current += row.present_amps_value < 0
+1090689	            negative_release += row.release_limit_amps < 0
+1090690	            over_100 += row.utilisation_percentage > 100
+1090691	            event_ids.add(row.event_id)
+1090692	            years[str(row.start_time_utc.year)] += 1
+1090693	            voltages[str(row.constraint_voltage_kv.normalize())] += 1
+1090694	    return {"schema":SCHEMA["schema"], "snapshot":path.name, "rows":dict(counts),
+1090695	            "distinct_candidate_keys":{k:len(v) for k,v in keys.items()},
+1090696	            "distinct_historical_events":len(event_ids), "flags":dict(flags),
+1090697	            "negative_current":negative_current,"negative_release":negative_release,
+1090698	            "utilisation_over_100":over_100,"historical_years":dict(years),"historical_voltages":dict(voltages)}
+1090699	    print(json.dumps(audit(), indent=2, sort_keys=True))
+1090703	sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+1090704	import ukpn_canonical as c
+1090705	def p(dataset=c.METER, ordinal=1):
+1090706	    return c.Provenance("UKPN",dataset,"test",c.timestamp("2026-12-09T13:24:00Z"),"a"*64,ordinal)
+1090707	def meter(**changes):
+1090708	    row = dict(timestamp="2026-12-09T13:23:00Z",constraint_id="0001",present_amps_value="-2711.32",trim_amps="100",release_limit_amps="-40.0",breach_flag="Y",utilisation_percentage="309.18")
+1090709	    return row | changes
+1090710	def history(**changes):
+1090711	    row = dict(start_time_utc="2023-01-01T00:00:00Z",end_time_utc="2023-01-01T00:01:00Z",duration_hours="0.016666666666666666",total_der_access_reduction_kwh="0.001294489024737958",event_id="0003",constraint_id="0001",constraint_voltage_kv="33")
+1090712	class CanonicalTests(unittest.TestCase):
+1090713	    def test_meter_signed_exact(self):
+1090714	        row=c.parse_row(c.METER,meter(),p())
+1090715	        self.assertEqual(row.present_amps_value,Decimal("-2711.32"))
+1090716	        self.assertEqual(row.release_limit_amps,Decimal("-40.0"))
+1090717	        self.assertEqual(row.utilisation_percentage,Decimal("309.18"))
+1090718	        self.assertEqual(row.constraint_id,"0001")
+1090719	    def test_timestamp_offset(self):
+1090720	        self.assertEqual(c.timestamp("2026-07-01T12:00:00+01:00"),c.timestamp("2026-07-01T11:00:00Z"))
+1090721	    def test_naive_invalid(self):
+1090722	        for value in ["2026-12-09T13:23:00","2026-12-09","2026-12-09T13:23:00.1234567Z"]:
+1090724	                c.timestamp(value)
+1090725	    def test_nonfinite_decimal(self):
+1090726	        for value in ["NaN","Infinity","1_000"," 3",""]:
+1090727	                c.exact_decimal(value)
+1090728	    def test_unknown_enum(self):
+1090730	            c.parse_row(c.METER,meter(breach_flag="unknown"),p())
+1090731	            c.parse_row(c.HISTORY,history(constraint_voltage_kv="66"),p(c.HISTORY))
+1090732	    def test_extra_field_rejected(self):
+1090733	            c.parse_row(c.METER,meter(extra="not allowed"),p())
+1090734	    def test_blank_id(self):
+1090735	            c.parse_row(c.METER,meter(constraint_id=" "),p())
+1090736	    def test_repeated_event_preserved(self):
+1090737	        a=c.parse_row(c.HISTORY,history(),p(c.HISTORY))
+1090738	        b=c.parse_row(c.HISTORY,history(constraint_id="0002"),p(c.HISTORY,2))
+1090739	        self.assertEqual(a.event_id,b.event_id)
+1090740	        self.assertNotEqual(a.candidate_key,b.candidate_key)
+1090741	        self.assertEqual(a.total_der_access_reduction_kwh,Decimal("0.001294489024737958"))
+1090742	    def test_revision_provenance(self):
+1090743	        a=c.parse_row(c.METER,meter(),p())
+1090744	        b=c.parse_row(c.METER,meter(present_amps_value="-4"),p(ordinal=2))
+1090745	        self.assertEqual(a.candidate_key,b.candidate_key)
+1090746	        self.assertNotEqual(a,b)
+1090747	    def test_invalid_end(self):
+1090748	            c.parse_row(c.HISTORY,history(end_time_utc="2022-12-31T00:00:00Z"),p(c.HISTORY))
+1090749	    def test_invalid_provenance(self):
+1090750	            c.parse_row(c.METER,meter(),dataclasses.replace(p(),source_sha256="wrong"))
+1090751	    def test_snapshot_oracle(self):
+1090752	        a=c.audit()
+1090753	        self.assertEqual(a["rows"],{c.METER:258,c.HISTORY:41981})
+1090754	        self.assertEqual(a["distinct_candidate_keys"],a["rows"])
+1090755	        self.assertEqual(a["distinct_historical_events"],32819)
+1090756	        self.assertEqual(a["flags"],{"N":257,"Y":1})
+1090757	        self.assertEqual((a["negative_current"],a["negative_release"],a["utilisation_over_100"]),(158,3,1))
+1090758	        self.assertEqual(a["historical_years"],{"2023":5388,"2024":2656,"2025":14714,"2026":19223})
+1090759	        self.assertEqual(a["historical_voltages"],{"11":85,"33":29225,"132":12671})
+1090761	"""GC-50 Turn 07: deterministic, conservative row reconciliation.
+1090762	Only reviewed projected inputs. Conflicting candidate keys never select a winner.
+1090763	Outputs are local staging data, not a public pointer or a new source snapshot.
+1090764	from dataclasses import fields, asdict
+1090768	VERSION = "gc50.normalised.v1"
+1090771	def decimal_text(value):
+1090772	    # Exact and context-independent; never round or expand a large exponent.
+1090773	    sign, digits, exponent = value.as_tuple()
+1090774	    if not any(digits):
+1090776	    while len(digits) > 1 and digits[-1] == 0:
+1090777	        digits, exponent = digits[:-1], exponent + 1
+1090778	    return str(Decimal((sign, digits, exponent)))
+1090780	    if isinstance(value, Decimal):
+1090781	        return decimal_text(value)
+1090784	    if isinstance(value, (tuple, list)):
+1090785	        return [encode(x) for x in value]
+1090787	        return {k: encode(v) for k,v in value.items()}
+1090789	def canonical_json(value):
+1090790	    return json.dumps(encode(value), sort_keys=True, ensure_ascii=True,
+1090792	def row_identity(provenance):
+1090793	    return canonical_json(asdict(provenance))
+1090794	def payload(row):
+1090795	    return {f.name: getattr(row, f.name) for f in fields(row) if f.name != "provenance"}
+1090796	def key_text(row):
+1090797	    # Dataset is part of the key namespace; observed candidate, not a proven universal identity.
+1090798	    return canonical_json([row.provenance.dataset, *row.candidate_key])
+1090799	def row_ref(provenance):
+1090800	    return encode(asdict(provenance))
+1090801	def safe_invalid_reason(error):
+1090802	    # Never copy input values, free text, or arbitrary exception strings into a receipt.
+1090803	    known = {"row schema mismatch", "invalid or timezone-naive timestamp",
+1090804	             "invalid decimal", "nonfinite decimal", "blank or padded identifier",
+1090805	             "unreviewed enum", "invalid historical duration", "invalid provenance",
+1090806	             "provenance mismatch", "unknown type"}
+1090807	    message = str(error)
+1090808	    return message if message in known else "typed_validation_failed"
+1090809	def read_projected(path):
+1090810	    """Yield each row with its provenance; integrity failures abort entire run.
+1090811	    Invalid typed rows are quarantinable. Structural source/manifest failures are not.
+1090813	    manifest = json.loads((path / "manifest.json").read_text(encoding="utf-8"))
+1090814	    c.require(manifest["schema"] == "gc50.projected-snapshot.v1", "unknown manifest schema")
+1090815	    entries = manifest["datasets"]
+1090816	    c.require(len(entries) == 2 and {e["dataset"] for e in entries} == {c.METER,c.HISTORY},
+1090817	              "dataset set mismatch")
+1090818	    captured = c.timestamp(manifest["captured_utc"])
+1090819	    total = packed_total = 0
+1090820	    for entry in sorted(entries, key=lambda e:e["dataset"]):
+1090821	        names = [f[0] for f in c.SCHEMA["datasets"][dataset]["fields"]]
+1090822	        c.require(entry["fields"] == names and entry["path"] == dataset + ".csv.gz",
+1090823	                  "manifest projection mismatch")
+1090824	        c.require(entry["licence"] == c.SCHEMA["licence_url"], "licence mismatch")
+1090825	        c.require(len(packed) == entry["stored_bytes"] and digest(packed) == entry["sha256"],
+1090826	                  "snapshot integrity mismatch")
+1090827	        c.require(len(raw) == entry["csv_bytes"], "CSV size mismatch")
+1090828	        c.require(reader.fieldnames == names, "CSV header mismatch")
+1090829	            p = c.Provenance(c.SCHEMA["operator"], dataset, path.name, captured, entry["sha256"], count)
+1090830	            # Shape failures can contain unintended extra fields: abort rather than stage.
+1090831	            c.require(None not in row and all(v is not None for v in row.values()), "malformed CSV row")
+1090832	            yield p, row
+1090833	        c.require(count == entry["rows"], "row count mismatch")
+1090834	    c.require(total == manifest["rows"] and packed_total == manifest["stored_bytes"],
+1090835	              "manifest totals mismatch")
+1090836	def reconcile(records):
+1090838	    ledger = []
+1090839	    accepted = []
+1090842	    for provenance, raw in records:
+1090843	        identity = row_identity(provenance)
+1090844	        c.require(identity not in seen, "duplicate source-row provenance")
+1090846	        counts[provenance.dataset] += 1
+1090847	            row = c.parse_row(provenance.dataset, raw, provenance)
+1090848	        except (ValueError, OverflowError) as error:
+1090849	            ledger.append({"source":row_ref(provenance), "disposition":"invalid",
+1090850	                           "reason":safe_invalid_reason(error)})
+1090852	        body = encode(payload(row))
+1090853	        key = key_text(row)
+1090854	        groups[key].append((identity, row_ref(provenance), body, digest(canonical_json(body).encode())))
+1090855	    for key in sorted(groups):
+1090856	        rows = sorted(groups[key], key=lambda r:r[0])
+1090857	        # Equality uses canonical payload itself, not solely a hash.
+1090858	        variants = {canonical_json(r[2]) for r in rows}
+1090859	        if len(variants) > 1:
+1090860	            for _, ref, _, payload_sha in rows:
+1090861	                ledger.append({"source":ref,"candidate_key":json.loads(key),
+1090862	                               "payload_sha256":payload_sha,"disposition":"conflict",
+1090863	                               "reason":"multiple_distinct_payloads_no_winner"})
+1090864	        _, representative, body, payload_sha = rows[0]
+1090865	        accepted.append({"source":representative,"candidate_key":json.loads(key),
+1090866	                         "payload":body,"payload_sha256":payload_sha})
+1090867	        for index, (_,ref,_,sha) in enumerate(rows):
+1090868	            entry = {"source":ref,"candidate_key":json.loads(key),"payload_sha256":sha,
+1090869	                     "disposition":"duplicate" if index else "accepted"}
+1090870	            if index:
+1090871	                entry["representative"] = representative
+1090872	            ledger.append(entry)
+1090873	    ledger.sort(key=lambda entry:canonical_json(entry["source"]))
+1090874	    dispositions = Counter(e["disposition"] for e in ledger)
+1090875	    c.require(len(ledger) == len(seen) == sum(counts.values()), "unreconciled source rows")
+1090876	    c.require(len(accepted) == dispositions["accepted"], "accepted count mismatch")
+1090877	    receipt = {"schema":VERSION,"source_rows":sum(counts.values()),
+1090878	               "source_rows_by_dataset":dict(sorted(counts.items())),
+1090879	               "dispositions":{k:dispositions[k] for k in ("accepted","duplicate","conflict","invalid")},
+1090880	               "policy":"equal typed payloads collapse with full provenance ledger; all differing candidate-key variants held; no winner; no imputation"}
+1090881	    return accepted, ledger, receipt
+1090882	def jsonl(records):
+1090883	    return "".join(canonical_json(record)+"\n" for record in records).encode("utf-8")
+1090884	def stage(paths, destination):
+1090885	    # All inputs consumed and reconciled before creating any output directory.
+1090886	    accepted, ledger, receipt = reconcile(
+1090887	        pair for path in sorted(paths, key=str) for pair in read_projected(path))
+1090888	    output = {"accepted.jsonl":jsonl(accepted),"dispositions.jsonl":jsonl(ledger)}
+1090889	    receipt["files"] = {name:{"bytes":len(data),"sha256":digest(data)}
+1090890	                        for name,data in sorted(output.items())}
+1090891	    output["receipt.json"] = (canonical_json(receipt)+"\n").encode("utf-8")
+1090892	    destination = Path(destination)
+1090894	        raise FileExistsError("staging destination already exists")
+1090895	    # Atomic directory rename on same filesystem; no latest pointer mutation.
+1090896	    with tempfile.TemporaryDirectory(dir=destination.parent) as temporary:
+1090897	        prepared = Path(temporary)/"prepared"
+1090898	        prepared.mkdir()
+1090899	        for name,data in output.items():
+1090900	            (prepared/name).write_bytes(data)
+1090901	        os.rename(prepared,destination)
+1090904	    parser.add_argument("--snapshot", action="append", type=Path)
+1090907	    print(canonical_json(stage(args.snapshot or [c.SNAP],args.out)))
+1090912	import ukpn_normalise as n
+1090913	from test_ukpn_canonical import meter, history, p
+1090914	class NormaliseTests(unittest.TestCase):
+1090915	    def test_exact_decimal_context(self):
+1090916	        with localcontext() as ctx:
+1090917	            ctx.prec=2
+1090918	            self.assertEqual(n.decimal_text(Decimal("12345.678900")), "12345.6789")
+1090919	            self.assertEqual(n.decimal_text(Decimal("-0.000")),"0")
+1090920	    def test_same_typed_payload(self):
+1090921	        records=[(p(ordinal=2),meter(present_amps_value="-2711.320")),
+1090922	                 (p(ordinal=1),meter())]
+1090923	        accepted,ledger,r=n.reconcile(records)
+1090924	        self.assertEqual(r["dispositions"],{"accepted":1,"duplicate":1,"conflict":0,"invalid":0})
+1090925	        self.assertEqual(accepted[0]["source"]["source_row_ordinal"],1)
+1090926	        duplicate=next(x for x in ledger if x["disposition"]=="duplicate")
+1090927	        self.assertEqual(duplicate["representative"],accepted[0]["source"])
+1090928	    def test_conflict_no_winner(self):
+1090929	        a,l,r=n.reconcile([(p(ordinal=1),meter()),(p(ordinal=2),meter()),
+1090930	                           (p(ordinal=3),meter(present_amps_value="-1"))])
+1090931	        self.assertEqual(a,[])
+1090932	        self.assertEqual(r["dispositions"]["conflict"],3)
+1090933	        self.assertEqual(len({e["payload_sha256"] for e in l}),2)
+1090934	    def test_repeated_event_different_constraints(self):
+1090935	        a,l,r=n.reconcile([(p(c.HISTORY,1),history()),
+1090936	                           (p(c.HISTORY,2),history(constraint_id="0002"))])
+1090937	        self.assertEqual(len(a),2)
+1090938	        self.assertEqual(r["dispositions"]["conflict"],0)
+1090939	    def test_invalid_safe(self):
+1090940	        secret="UNREVIEWED_TEST_STRING"
+1090941	        a,l,r=n.reconcile([(p(),meter(breach_flag=secret))])
+1090942	        self.assertEqual(r["dispositions"]["invalid"],1)
+1090943	        self.assertEqual(l[0]["reason"],"unreviewed enum")
+1090944	        self.assertNotIn(secret,n.canonical_json(l))
+1090945	    def test_permutations(self):
+1090946	        rows=[(p(ordinal=1),meter()),(p(ordinal=2),meter()),
+1090947	              (p(ordinal=3),meter(constraint_id="C2")),
+1090948	              (p(ordinal=4),meter(constraint_id="C2",trim_amps="21")),
+1090949	              (p(ordinal=5),meter(breach_flag="X"))]
+1090950	        baseline=n.reconcile(rows)
+1090951	        for seed in range(12):
+1090952	            shuffled=rows[:]
+1090954	            self.assertEqual(n.reconcile(shuffled),baseline)
+1090955	    def test_duplicate_provenance_fatal(self):
+1090956	        with self.assertRaisesRegex(ValueError,"duplicate source-row"):
+1090957	            n.reconcile([(p(),meter()),(p(),meter())])
+1090958	    def test_real_snapshot_determinism(self):
+1090960	            a,b=Path(d)/"first",Path(d)/"second"
+1090961	            r=n.stage([c.SNAP],a)
+1090962	            self.assertEqual(r,n.stage([c.SNAP],b))
+1090963	            self.assertEqual(r["source_rows"],42239)
+1090964	            self.assertEqual(r["dispositions"],{"accepted":42239,"duplicate":0,"conflict":0,"invalid":0})
+1090965	            for path in a.iterdir():
+1090966	                self.assertEqual(path.read_bytes(),(b/path.name).read_bytes())
+1090968	                n.stage([c.SNAP],a)
+1090969	    def test_integrity_failure_no_output(self):
+1090970	            d=Path(d)
+1090971	            bad=d/"bad";bad.mkdir()
+1090972	            manifest=json.loads((c.SNAP/"manifest.json").read_text())
+1090973	            for entry in manifest["datasets"]:
+1090974	                (bad/entry["path"]).write_bytes((c.SNAP/entry["path"]).read_bytes())
+1090975	            manifest["datasets"][0]["sha256"]="0"*64
+1090976	            (bad/"manifest.json").write_text(json.dumps(manifest))
+1090977	            dest=d/"output"
+1090978	            with self.assertRaisesRegex(ValueError,"snapshot integrity mismatch"):
+1090979	                n.stage([bad],dest)
+1090981	/* CC001-COMPASS-02: classic floating compass; ORIENT-17A mathematics unchanged.
+1090998	  const marks=Array.from({length:60},(_,i)=>'<line x1="60" y1="5" x2="60" y2="'+(i%5===0?12:8)+'" transform="rotate('+(i*6)+' 60 60)" stroke-width="'+(i%5===0?1.2:.6)+'"/>').join('');
+1090999	  card.innerHTML='<svg id="orient17a-dial" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="58.5" fill="#faf9f4" stroke="#676b70" stroke-width="1.5"/><circle cx="60" cy="60" r="54" fill="none" stroke="#a9a7a1" stroke-width=".5"/><g id="orient17a-rose" hidden stroke="#6a7074">'+marks+'<g stroke="none" fill="#303942" font-size="9" font-weight="bold" text-anchor="middle"><text x="60" y="24" fill="#b3262e">N</text><text x="99" y="63">E</text><text x="60" y="101">S</text><text x="21" y="63">W</text></g><path d="M60 5 55 15 60 13 65 15Z" fill="#b3262e" stroke="none"/></g><g id="orient17a-arrow" hidden><path d="M60 1 49 15 56 13 56 28 64 28 64 13 71 15Z" fill="#146aab" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></g><circle cx="60" cy="60" r="32" fill="#faf9f4" stroke="#d9d6ce" stroke-width=".5"/></svg><div class="cc001-compass-centre"><strong id="orient17a-label" role="status">Direction uncertain</strong><div id="orient17a-distance"></div><small class="cc001-access-note">Check access</small></div><small id="orient17a-reason" class="cc001-visually-hidden"></small><button id="cc001-compass-close" type="button" aria-label="Close compass"><span aria-hidden="true">×</span></button>';
+1091000	  const css=document.createElement('style');css.id='cc001-classic-compass-style';css.textContent=
+1091001	   '#field-compass .cc001-nav-selector{display:grid;grid-template-columns:1fr 1fr;gap:4px}'+
+1091002	   '#field-compass-reading{font-size:11px;overflow-wrap:anywhere}'+
+1091003	   '#orient17a-direction{position:fixed;z-index:10032;width:128px;height:128px;box-sizing:border-box;border:0;background:none;border-radius:50%;color:#252a30;pointer-events:none;font:12px/1.1 system-ui,sans-serif;text-align:center;isolation:isolate;filter:drop-shadow(0 2px 5px #0005)}'+
+1091004	   '#orient17a-direction[hidden],#orient17a-rose[hidden],#orient17a-arrow[hidden]{display:none!important}'+
+1091005	   '#orient17a-direction[data-layout-blocked]{visibility:hidden}'+
+1091006	   '#orient17a-dial{display:block;position:absolute;inset:0;width:100%;height:100%;overflow:visible}'+
+1091007	   '#orient17a-direction .cc001-compass-centre{position:absolute;inset:28%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;overflow:visible;pointer-events:none}'+
+1091008	   '#orient17a-label{font-size:clamp(9px,2.65vw,12px);font-weight:750;line-height:1.05;text-transform:uppercase;max-width:100%;overflow-wrap:normal}'+
+1091009	   '#orient17a-distance{font-size:12px;font-weight:700;white-space:nowrap;line-height:1}'+
+1091010	   '#orient17a-distance .cc001-distance-suffix{display:block;font-size:8px;font-weight:500;line-height:1.1}'+
+1091011	   '#orient17a-direction .cc001-access-note{font-size:8px;line-height:1;color:#5c5750;white-space:nowrap}'+
+1091012	   '#orient17a-direction .cc001-visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}'+
+1091013	   '#cc001-compass-close{position:absolute;left:-44px;top:0;pointer-events:auto;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;border:0;background:transparent;color:#20262d;display:grid;place-items:center;cursor:pointer;touch-action:manipulation}'+
+1091014	   '#cc001-compass-close span{display:grid;place-items:center;width:19px;height:19px;border:1px solid #777;border-radius:50%;background:#faf9f4;font:16px/1 system-ui}'+
+1091015	   '#cc001-compass-close:focus-visible{outline:2px solid #146aab;border-radius:50%}'+
+1091016	   'body:has(#gridatlas-menu-bar .gm-open) #orient17a-direction{visibility:hidden}'+
+1091017	   'html #satnav-compact{--g203-panel-top:max(8px,env(safe-area-inset-top,0px),var(--gridatlas-menu-bar-clear,8px),var(--satnav-measured-menu-bottom,8px),var(--cc001-address-bottom,8px))}';
+1091019	  const toggle=controls.querySelector('#field-compass-toggle'),reading=controls.querySelector('#field-compass-reading'),arrow=card.querySelector('#orient17a-arrow'),rose=card.querySelector('#orient17a-rose'),label=card.querySelector('#orient17a-label'),distance=card.querySelector('#orient17a-distance'),reason=card.querySelector('#orient17a-reason');
+1091025	  // Measure only existing UI; never alter its ownership or sensor/navigation state.
+1091026	  function visibleRect(el){
+1091027	   if(!el?.getClientRects().length||getComputedStyle(el).visibility==='hidden')return null;
+1091028	   const r=el.getBoundingClientRect();return r.width>0&&r.height>0?r:null;
+1091030	  const rects=selector=>Array.from(document.querySelectorAll(selector),visibleRect).filter(Boolean);
+1091031	  const overlaps=(a,b)=>a.x<b.right+8&&a.x+a.width>b.left-8&&a.y<b.bottom+8&&a.y+a.height>b.top-8;
+1091032	  function layout(){
+1091033	   const header=rects('#search-input,#search-btn,#gridatlas-menu-bar');
+1091034	   const top=Math.max(8,...header.map(r=>Math.ceil(r.bottom)+8));
+1091035	   const topValue=top+'px';
+1091036	   if(panel.style.getPropertyValue('--cc001-address-bottom')!==topValue)panel.style.setProperty('--cc001-address-bottom',topValue);
+1091037	   // The existing responsive panel stylesheet may mount later; an inline custom
+1091038	   // property is read by its top and max-height calculations on every render.
+1091039	   const panelTop='max(8px,env(safe-area-inset-top,0px),var(--gridatlas-menu-bar-clear,8px),var(--satnav-measured-menu-bottom,8px),var(--cc001-address-bottom,8px))';
+1091040	   if(panel.style.getPropertyValue('--g203-panel-top')!==panelTop)panel.style.setProperty('--g203-panel-top',panelTop);
+1091041	   if(card.hidden)return;
+1091042	   const vw=Math.min(innerWidth,window.visualViewport?.width??innerWidth),vh=Math.min(innerHeight,window.visualViewport?.height??innerHeight);
+1091043	   const mapRect=visibleRect(document.getElementById('map'));
+1091044	   const left=Math.max(8,mapRect?.left??0),right=Math.min(vw-8,mapRect?.right??vw-8);
+1091045	   const bottom=Math.min(vh-8,mapRect?.bottom??vh-8);
+1091046	   const obstacles=rects('#search-input,#search-btn,#search-results,#gridatlas-menu-bar,#g203-native-dock,#satnav-toggle,#satnav-compact,#satnav-access,.maplibregl-ctrl-top-right,.maplibregl-ctrl-top-left,.maplibregl-ctrl-bottom-right,.maplibregl-ctrl-bottom-left,.maplibregl-popup-content');
+1091047	   const sizes=vh<=440?[112,104,96]:vw<=350?[116,112,104]:[128,120,112,104];
+1091048	   let chosen=null;
+1091049	   for(const size of sizes){
+1091050	    const xs=[right-size,...obstacles.map(r=>Math.floor(r.left)-8-size)].filter(x=>x-44>=left&&x+size<=right);
+1091051	    const ys=[Math.max(top,mapRect?.top??0),...obstacles.map(r=>Math.ceil(r.bottom)+8)].filter(y=>y>=top&&y+size<=bottom).sort((a,b)=>a-b);
+1091052	    for(const y of ys){for(const x of xs.sort((a,b)=>b-a)){
+1091053	     const face={x,y,width:size,height:size},close={x:x-44,y,width:44,height:44};
+1091054	     if(!obstacles.some(r=>overlaps(face,r)||overlaps(close,r))){chosen={x,y,size};break;}
+1091055	    }if(chosen)break;}
+1091056	    if(chosen)break;
+1091058	   card.toggleAttribute('data-layout-blocked',!chosen);
+1091059	   if(chosen){const {x,y,size}=chosen;for(const [k,v] of Object.entries({left:x+'px',top:y+'px',width:size+'px',height:size+'px'}))if(card.style[k]!==v)card.style[k]=v;}
+1091066	   layout();
+1091081	   const formatted=Number.isFinite(guide.distanceM)?(guide.distanceM<1000?Math.round(guide.distanceM)+' m':(guide.distanceM/1000).toFixed(2)+' km'):'';
+1091082	   const distanceText=formatted?formatted+' straight line':'';
+1091083	   if(distance.textContent!==distanceText){
+1091084	    distance.replaceChildren();
+1091085	    if(formatted){const suffix=document.createElement('span');suffix.className='cc001-distance-suffix';suffix.textContent=' straight line';distance.append(formatted,suffix);}
+1091087	   card.title=reason.textContent+' · Straight-line guidance; check access';
+1091091	  function closeCompass(){expanded=false;stop();document.getElementById('satnav-toggle')?.focus({preventScroll:true});}
+1091097	   if(api.isPanelOpen())api.setPanelOpen(false);
+1091124	  window.addEventListener('resize',render);
+1091125	  window.visualViewport?.addEventListener('resize',render);
+1091155	const approved216=['202612062355','202612082107','202612082246'].includes(live.generation)&&['pipeline-vicinity-button','uk-offtakers-overlay'].every(id=>{
+1091213	const LATER = ['202612062355','202612082107','202612082246'].includes(live.generation);
+1091247	assert.equal(live.composition_version, live.generation === '202612082246' ? 'v9.216.2' : live.generation === '202612082107' ? 'v9.216.1' : LATER ? 'v9.216' : 'v9.197');
+1091368	} else if (live.generation === '202612082246') {
+1091369	  const original = json('atlas/manifests/202612062355-composition.json');
+1091370	  const prior = json('atlas/manifests/202612082107-composition.json');
+1091371	  assert.equal(live.previous_generation,'202612082107');assert.equal(prior.previous_generation,'202612062355');
+1091372	  assert.equal(original.promoted_from_preview,'./v/'+G+'/current.json');
+1091373	  assert.deepEqual(live.cartridge_order,pin.cartridge_order);
+1091374	  for(const c of pin.cartridges){const o=original.cartridges.find(x=>x.id===c.id);assert.equal(o.sha256,c.sha256,c.id);assert.equal(resolve('atlas',o.path),resolve(base,c.path),c.id);if(c.id!=='satnav-field-compass'){assert.deepEqual(prior.cartridges.find(x=>x.id===c.id),o,c.id);assert.deepEqual(live.cartridges.find(x=>x.id===c.id),o,c.id);}}
+1091375	  const p=prior.cartridges.find(x=>x.id==='satnav-field-compass');assert.equal(p.sha256,'6769255fdb00abb970cc69a1e1e292b4d95676f0af21108045e9d0e81ebece27');assert.equal(hash(read(resolve('atlas',p.path))),p.sha256);
+1091376	  const n=live.cartridges.find(x=>x.id==='satnav-field-compass');assert.equal(n.generation,'202612082246');assert.equal(n.sha256,'dffacb87e709d737fff84757be0d0f0297dc6789b1023a3353ad5d1c8f76f7f4');assert.equal(hash(read(resolve('atlas',n.path))),n.sha256);
+1091377	  assert.equal(read('atlas/current.json').toString(),deriveCurrent(read('atlas/manifests/202612082246-composition.json').toString()));
+1091402	else if(live.generation==='202612082246'){assert.equal(live.previous_generation,G);assert.deepEqual(live.cartridge_order,man.cartridge_order);for(const c of man.cartridges)if(c.id!=='satnav-field-compass')assert.deepEqual(live.cartridges.find(x=>x.id===c.id),c);const n=live.cartridges.find(x=>x.id==='satnav-field-compass');assert.equal(n.sha256,'dffacb87e709d737fff84757be0d0f0297dc6789b1023a3353ad5d1c8f76f7f4');assert.equal(sha(read(resolve('atlas',n.path))),n.sha256);}
+1091405	const G='202612082246',P='202612082107',read=p=>readFileSync(p),json=p=>JSON.parse(read(p)),sha=b=>createHash('sha256').update(b).digest('hex');
+1091406	assert.equal(pin.generation,G);assert.equal(man.previous_generation,P);assert.ok([P,G].includes(live.generation));
+1091407	assert.deepEqual(man.shell,old.shell);assert.deepEqual(man.runtime_dependency_pins,old.runtime_dependency_pins);assert.deepEqual(man.cartridge_order,old.cartridge_order);
+1091408	assert.equal(man.cartridges.find(c=>c.id==='satnav-field-compass').sha256,'dffacb87e709d737fff84757be0d0f0297dc6789b1023a3353ad5d1c8f76f7f4');
+1091409	console.log('PASS classic compass composition, predecessor/successor identity, inherited cartridge and runtime hashes');
+1091410	// CC001-COMPASS-02: run against the actual composed applications.
+1091411	// Only GPS and DeviceOrientation input boundaries are replaced.
+1091414	const engine=process.env.CC001_BROWSER||'chromium';
+1091415	const port=8873,server=spawn(process.execPath,['tools/satnav/serve.mjs',String(port)],{stdio:'inherit'});
+1091416	const versions={reference:'202612040127',regression:'202612082107',candidate:'202612082246'};
+1091417	// Run the requested focused mobile comparison first; all seven inherited viewports remain mandatory.
+1091418	const views=[[393,852],[320,568],[375,667],[430,932],[568,320],[852,393],[1440,900]];
+1091419	const at=[-.4,51.55], epoch=Date.UTC(2026,11,8,12);
+1091420	const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+1091421	const snapshot=(version)=>{
+1091422	 const p=document.querySelector('#satnav-compact'),api=p.satnavSurvey,q=id=>document.getElementById(id),a=q('orient17a-arrow'),r=q('orient17a-rose');
+1091423	 const svgTransform=a?.getAttribute('transform')??null,cssRotation=a?.style.transform??null,hiddenAttribute=a?.hasAttribute('hidden')??null;
+1091424	 const computedTransform=a?getComputedStyle(a).transform:null;
+1091425	 const parseRotation=value=>{const match=value?.match(/^rotate\(\s*([+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?)(?:deg|\s|\))/i);return match&&Number.isFinite(Number(match[1]))?Number(match[1]):null;};
+1091426	 const historical=version==='202612040127';
+1091427	 // Historical SVG root uses an expando .hidden property and CSS rotation.
+1091428	 // Read that calculation even when its original hidden attribute persists.
+1091429	 // All later cartridges must expose the real SVG rotation independently.
+1091430	 const angle=parseRotation(historical?cssRotation:svgTransform);
+1091431	 const pointer=a?.querySelector('path'),rect=pointer?.getBoundingClientRect();
+1091432	 // Verify the rendered path's rotation in its parent SVG coordinate system.
+1091433	 // WebKit correctly applies an SVG transform attribute without exposing it as CSS.
+1091434	 // The screen matrices cancel viewBox, page positioning and ancestor transforms.
+1091435	 const pathMatrix=pointer?.getScreenCTM?.(),parentMatrix=a?.parentElement?.getScreenCTM?.();
+1091436	 let renderedMatrix=null,renderedAngle=null;
+1091437	 if(pathMatrix&&parentMatrix){
+1091438	  const m=parentMatrix.inverse().multiply(pathMatrix);
+1091439	  renderedMatrix=[m.a,m.b,m.c,m.d,m.e,m.f];
+1091440	  if(renderedMatrix.every(Number.isFinite)&&Math.abs(m.a*m.d-m.b*m.c)>1e-9)renderedAngle=Math.atan2(m.b,m.a)*180/Math.PI;
+1091441	 const computedVisibility=a?getComputedStyle(a).visibility:null;
+1091442	 let visible=!!(pointer&&rect&&rect.width>0&&rect.height>0&&rect.right>0&&rect.bottom>0&&rect.left<innerWidth&&rect.top<innerHeight);
+1091443	 for(let node=pointer;visible&&node;node=node.parentElement){const style=getComputedStyle(node);if(style.display==='none'||style.visibility!=='visible'||Number(style.opacity)===0||node.hasAttribute('hidden'))visible=false;}
+1091444	 return {mode:q('satnav-walk-mode').value,tracking:api.isTracking(),stopHidden:q('satnav-walk-stop').hidden,panelOpen:api.isPanelOpen(),target:p.satnavOrientationTarget,pins:api.getPins(),endpoints:api.getEndpoints(),fix:api.getFix(),label:q('orient17a-label')?.textContent,distance:q('orient17a-distance')?.textContent,angle,svgTransform,cssRotation,hiddenAttribute,computedTransform,computedVisibility,visible,renderedAngle,renderedMatrix,rose:r?.getAttribute('transform'),reason:q('orient17a-reason')?.textContent,watches:window.__cc001Watches,guidance:q('satnav-walk-guidance')?.textContent,mapSame:window.__cc001Map===api.getMap()};
+1091446	function checkActive(s){assert.equal(s.mode,'direct');assert.equal(s.tracking,true);assert.equal(s.stopHidden,false);assert.ok(s.target,s.guidance);assert.equal(s.mapSame,true);assert.deepEqual(s.watches,{starts:[1],stops:[]});}
+1091447	function valid(s){return Number.isFinite(s.angle)&&['Ahead','Behind','Left','Right'].includes(s.label);}
+1091448	function delta(a,b){return Math.abs(((a-b+540)%360)-180);}
+1091449	async function hit(page,id){const box=await page.locator('#'+id).boundingBox();assert.ok(box,id);assert.ok(await page.locator('#'+id).evaluate(e=>{const r=e.getBoundingClientRect();return e.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2));}),id+' hit test');}
+1091450	async function measure(page){return page.evaluate(()=>{const ids=['search-input','search-btn','gridatlas-menu-bar','g203-native-dock','satnav-compact','orient17a-direction','cc001-compass-close'];const boxes={};for(const id of ids){const e=document.getElementById(id);if(!e||!e.getClientRects().length||getComputedStyle(e).visibility==='hidden')continue;const r=e.getBoundingClientRect();boxes[id]={x:r.x,y:r.y,right:r.right,bottom:r.bottom,width:r.width,height:r.height};}return {boxes,overflow:document.documentElement.scrollWidth>innerWidth,instances:document.querySelectorAll('#orient17a-direction').length};});}
+1091451	function clearance(m,which){const b=m.boxes[which];assert.ok(b,which+' visible');for(const key of ['search-input','search-btn','gridatlas-menu-bar']){const a=m.boxes[key];if(!a)continue;assert.ok(b.y>=a.bottom+7.99 || b.right<=a.x-8 || b.x>=a.right+8,JSON.stringify({which,key,b,a}));}assert.equal(m.overflow,false);assert.equal(m.instances,1);}
+1091452	async function scenario(browser,version,width,height,shared=null){
+1091453	 const context=await browser.newContext({viewport:{width,height},hasTouch:width<900,isMobile:width<900});
+1091454	 await context.addInitScript(()=>{let id=0;const watches=new Map();window.__cc001Watches={starts:[],stops:[]};Object.defineProperty(navigator,'geolocation',{configurable:true,value:{watchPosition(success){watches.set(++id,success);window.__cc001Watches.starts.push(id);return id;},clearWatch(i){watches.delete(i);window.__cc001Watches.stops.push(i);}}});window.DeviceOrientationEvent=class{static async requestPermission(){return 'granted';}};window.ccFix=(p,accuracy=4,age=0)=>{for(const f of watches.values())f({coords:{longitude:p[0],latitude:p[1],accuracy},timestamp:Date.now()-age});};window.ccHeading=(heading,accuracy=3)=>{const e=new Event('deviceorientation');for(const [k,v] of Object.entries({beta:0,gamma:0,webkitCompassHeading:heading,webkitCompassAccuracy:accuracy,timeStamp:Date.now()}))Object.defineProperty(e,k,{value:v});window.dispatchEvent(e);};});
+1091455	 const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(String(e)));
+1091457	  // Install before module imports: createEventClock captures Date.now at construction.
+1091458	  await page.clock.setFixedTime(new Date(epoch));
+1091459	  await page.goto('http://127.0.0.1:'+port+'/atlas/v/'+version+'/',{waitUntil:'domcontentloaded',timeout:90000});
+1091460	  await page.waitForFunction(()=>{const p=document.querySelector('#satnav-compact');return p?.satnavSurvey?.getMap()?.getLayer('l-sat')&&document.querySelector('#satnav-walk-start')&&document.querySelector('#field-compass-toggle');},{},{timeout:120000});
+1091461	  await page.evaluate(()=>{window.__cc001Map=document.querySelector('#satnav-compact').satnavSurvey.getMap();window.__cc001Map.jumpTo({center:[-.4,51.55],zoom:16,bearing:0,pitch:0});});
+1091462	  const toggle=page.locator('#satnav-toggle'),panel=page.locator('#satnav-compact');
+1091463	  if(!(await panel.isVisible()))await toggle.click();
+1091464	  await page.locator('#satnav-location').click();
+1091465	  await page.evaluate(p=>ccFix(p),at);
+1091466	  await page.locator('#satnav-to').click();
+1091467	  const point=await page.waitForFunction(()=>{const m=window.__cc001Map,c=m.getCanvas(),r=c.getBoundingClientRect();if(m.isMoving())return null;for(const x of [.8,.7,.6,.9])for(const y of [.48,.6,.7,.35]){const px=r.left+x*r.width,py=r.top+y*r.height;if(document.elementFromPoint(px,py)===c)return {x:px,y:py};}return null;},{},{timeout:20000});
+1091468	  const pos=shared?.pos??await point.jsonValue();assert.ok(await page.evaluate(({x,y})=>document.elementFromPoint(x,y)===window.__cc001Map.getCanvas(),pos),'identical destination tap must reach the map');if(width<900)await page.touchscreen.tap(pos.x,pos.y);else await page.mouse.click(pos.x,pos.y);
+1091469	  await page.waitForFunction(()=>!!document.querySelector('#satnav-compact').satnavSurvey.getEndpoints()[1]);
+1091470	  await page.locator('#satnav-walk-mode').selectOption('direct');
+1091471	  await page.locator('#satnav-walk-start').click();
+1091472	  await page.clock.setFixedTime(new Date(epoch+500));
+1091473	  // Construct identical geometry relative to the actual map-selected destination.
+1091474	  const target=await page.evaluate(()=>document.querySelector('#satnav-compact').satnavSurvey.getEndpoints()[1]);
+1091475	  if(shared)assert.deepEqual(target,shared.target,'identical destination coordinates');
+1091476	  const fix=shared?.fix??[target[0],target[1]-.00052];
+1091477	  await page.evaluate(p=>ccFix(p),fix);
+1091478	  await page.waitForFunction(()=>!!document.querySelector('#satnav-compact').satnavOrientationTarget);
+1091479	  const before=await page.evaluate(snapshot,version);checkActive(before);
+1091480	  if(version===versions.candidate){const m=await measure(page);clearance(m,'satnav-compact');}
+1091481	  await page.locator('#field-compass-toggle').click();
+1091482	  const collapsed=await page.evaluate(snapshot,version);console.log(JSON.stringify({engine,version,width,height,phase:'after-compass',before,collapsed}));
+1091483	  checkActive(collapsed);if(version!==versions.reference)assert.equal(collapsed.panelOpen,false);
+1091484	  const values=[];
+1091485	  for(const [i,heading] of [0,45,90,135,180,225,270,315,359,0,359,315,270,225,180,135,90,45,0].entries()){
+1091486	   // two observations settle abrupt changes using the real filter, not an injected heading.
+1091487	   for(let j=0;j<2;j++){await page.clock.setFixedTime(new Date(epoch+1000+i*1000+j*400));await page.evaluate(({fix,heading})=>{ccFix(fix);ccHeading(heading);},{fix,heading});await sleep(280);}
+1091488	   const s=await page.evaluate(snapshot,version);checkActive(s);values.push({heading,...s});
+1091489	  console.log(JSON.stringify({engine,version,width,height,phase:'direction-matrix',values:values.map(({heading,label,distance,angle,reason,svgTransform,cssRotation,hiddenAttribute,computedTransform,computedVisibility,visible,renderedAngle,renderedMatrix})=>({heading,label,distance,angle,reason,svgTransform,cssRotation,hiddenAttribute,computedTransform,computedVisibility,visible,renderedAngle,renderedMatrix}))}));
+1091490	  if(version===versions.reference){assert.ok(values.some(valid),'reference must produce valid guidance before candidate comparison');for(const label of ['Ahead','Behind','Left','Right'])assert.ok(values.some(s=>valid(s)&&s.label===label),'reference must produce '+label);console.log(JSON.stringify({phase:'reference-svg-diagnosis',engine,width,height,finiteAngles:values.filter(valid).length,hiddenAttributeWithFiniteCssAngle:values.filter(s=>valid(s)&&s.hiddenAttribute&&s.cssRotation&&!s.visible).length}));}
+1091491	  if(version===versions.candidate){assert.equal(await page.locator('.cc001-access-note').textContent(),'Check access');assert.ok((await page.locator('#orient17a-reason').textContent()).length>0);const m=await measure(page);console.log(JSON.stringify({phase:'layout',engine,width,height,m}));clearance(m,'orient17a-direction');clearance(m,'cc001-compass-close');await hit(page,'search-input');await hit(page,'search-btn');await hit(page,'cc001-compass-close');assert.ok(values.some(valid));for(const s of values){if(valid(s)){assert.equal(s.hiddenAttribute,false,JSON.stringify(s));assert.equal(s.visible,true,JSON.stringify(s));assert.ok(s.svgTransform&&Number.isFinite(s.renderedAngle)&&delta(s.renderedAngle,s.angle)<=.1,JSON.stringify(s));const t=s.angle*Math.PI/180,c=Math.cos(t),n=Math.sin(t),expected=[c,n,-n,c,60-60*c+60*n,60-60*n-60*c];assert.ok(s.renderedMatrix?.length===6&&s.renderedMatrix.every((v,i)=>Math.abs(v-expected[i])<=.01),JSON.stringify({expected,s}));}else assert.equal(s.visible,false,JSON.stringify(s));}}
+1091492	  await page.clock.setFixedTime(new Date(epoch+22000));await page.evaluate(p=>{ccFix(p);ccHeading(45,99);},fix);await sleep(300);const invalid=await page.evaluate(snapshot,version);assert.equal(invalid.angle,null);assert.equal(invalid.visible,false);if(version===versions.candidate)assert.equal(invalid.hiddenAttribute,true);
+1091493	  if(version===versions.candidate){await page.locator('#cc001-compass-close').click();assert.equal(await page.locator('#orient17a-direction').isVisible(),false);checkActive(await page.evaluate(snapshot,version));await toggle.click();await page.locator('#field-compass-toggle').click();checkActive(await page.evaluate(snapshot,version));await toggle.click();}
+1091494	  if(!(await panel.isVisible()))await toggle.click();await page.locator('#satnav-walk-stop').click();assert.equal((await page.evaluate(snapshot,version)).tracking,false);assert.equal((await page.evaluate(snapshot,version)).angle,null);
+1091495	  assert.deepEqual(errors,[]);return {values,pos,target,fix};
+1091496	 }finally{await context.close();}
+1091499	 for(let i=0;i<30;i++){try{if((await fetch('http://127.0.0.1:'+port+'/atlas/v/'+versions.reference+'/')).ok)break;}catch{}await sleep(1000);}
+1091500	 browser=await (engine==='webkit'?webkit:chromium).launch(engine==='chromium'?{args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']}:{});
+1091501	 const failures=[];
+1091502	 for(const [w,h] of views){try{
+1091503	  const reference=await scenario(browser,versions.reference,w,h);
+1091504	  // Expected regression is recorded separately from the candidate gate.
+1091505	  try{const broken=await scenario(browser,versions.regression,w,h,reference);console.log(JSON.stringify({phase:'baseline',w,h,mismatches:broken.values.filter((x,i)=>x.label!==reference.values[i].label).length}));}catch(e){console.log(JSON.stringify({phase:'baseline-failure',w,h,error:String(e)}));}
+1091506	  if(process.env.CC001_BASELINE_ONLY==='1')continue;
+1091507	  const candidate=await scenario(browser,versions.candidate,w,h,reference);
+1091508	  assert.equal(candidate.values.length,reference.values.length);
+1091509	  for(let i=0;i<reference.values.length;i++){const a=reference.values[i],b=candidate.values[i];assert.equal(b.label,a.label);assert.equal(b.distance,a.distance);assert.deepEqual(b.fix,a.fix);assert.deepEqual(b.target,a.target);if(a.angle===null){assert.equal(b.angle,null);assert.equal(b.visible,false);}else{assert.ok(Number.isFinite(b.angle)&&delta(a.angle,b.angle)<=.1,JSON.stringify({a,b}));assert.equal(b.visible,true,JSON.stringify({a,b}));}}
+1091510	  console.log('PASS '+engine+' '+w+'x'+h);
+1091511	 }catch(e){failures.push({w,h,error:String(e)});console.error(e);if(w===393&&h===852)break;}}
+1091512	 assert.deepEqual(failures,[]);
+1091513	}finally{await browser?.close();server.kill();}
+1091516	let s=readFileSync('atlas/modules/202612082107-circular-steering.js','utf8');
+1091517	assert.equal(sha(s),'6769255fdb00abb970cc69a1e1e292b4d95676f0af21108045e9d0e81ebece27');
+1091518	for(const {old,replacement} of JSON.parse(readFileSync('tools/satnav/steering/202612082246-edits.json','utf8'))){assert.equal(s.split(old).length,2);s=s.replace(old,()=>replacement);}
+1091519	assert.equal(sha(s),'dffacb87e709d737fff84757be0d0f0297dc6789b1023a3353ad5d1c8f76f7f4');
+1091520	if(process.argv[2])writeFileSync(process.argv[2],s,{flag:'wx'});
+1091521	else assert.equal(s,readFileSync('atlas/modules/202612082246-classic-compass.js','utf8'));
+1091522	console.log('PASS exact source reproduction');
+1091750	  } else if (c.id === 'satnav-field-compass' && G === '202612082246') {
+1091751	    const tree=path.join(work,'cc001-classic-compass-source');
+1091752	    for(const rel of ['atlas/modules/202612082107-circular-steering.js','tools/satnav/steering/202612082246-edits.json','tools/satnav/steering/202612082246-build.mjs']){
+1091753	    const r=run(['node',path.join(tree,'tools/satnav/steering/202612082246-build.mjs'),out],{cwd:tree});
+1091754	    if(r.code!==0||!fs.existsSync(out)){R.fail(name,'classic steering rebuild failed: '+(r.stderr||r.stdout).trim().slice(0,220));continue;}
+1091755	    if(sha256(fs.readFileSync(out))!==c.sha256) R.fail(name+' pin','rebuilt classic compass SHA differs');
+1091832	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kuiper modular agent start</title><meta name="description" content="Canonical public engineering source keys for Gemini, Claude and ChatGPT"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/agents/"><style>body{background:#000;color:#fff;font:16px/1.6 monospace;max-width:960px;margin:32px auto;padding:0 20px}a{color:#66ccff}code{overflow-wrap:anywhere}section{border-top:1px solid #333}li{margin:12px 0}h2{font-size:18px}</style></head><body><header><p style="color:#66ccff">GLOBALGRID2050 / KUIPER</p><h1>Modular agent start</h1><p>One source directory for Gemini, Claude and ChatGPT. Default-branch observations, not production acceptance. Pages may lag; use raw text for the most recent committed index.</p><p><a href="../">Kuiper</a> · <a href="START.json">JSON</a> · <a href="START.md">Markdown</a> · <a href="https://raw.githubusercontent.com/Ventusltd/kuiper-belt/main/agents/START.md">Latest raw text</a></p><p>SHA-256: <code>3ed60bfc1a0917796438083a98666f32cf150a362c8bae9f272c38612f721d94</code></p></header><main><section><h2>Ventusltd/gemini</h2><p>Branch: main · Commit time: 2026-12-05T10:34:18Z</p><p>Commit <code>bf5d9f7de72c07ce57ec64864ac5181cc46c8381</code><br>Tree <code>57033045ea7a6f3f46b9c73d81f7116d7a088472</code></p><ul><li><a href="https://github.com/Ventusltd/gemini/blob/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">context/ACTIVE_TASKS.md</a><br>Blob <code>ad4a941ce40f1feae6e8ec5881040cdf9e82ebc7</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md</code></li></ul></section><section><h2>Ventusltd/globalgrid2050</h2><p>Branch: main · Commit time: 2026-12-07T10:14:37Z</p><p>Commit <code>0ccf568cba309c175fd329c7c377a83ffc50baef</code><br>Tree <code>77e62bd6f2c0d53bff48fdb4f21fa26a63c61b5b</code></p><ul><li><a href="https://github.com/Ventusltd/globalgrid2050/blob/0ccf568cba309c175fd329c7c377a83ffc50baef/index.html">index.html</a><br>Blob <code>cf1910cfb53034687a6679cf8ffbcc16d5a76f68</code><br><a href="https://raw.githubusercontent.com/Ventusltd/globalgrid2050/0ccf568cba309c175fd329c7c377a83ffc50baef/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/globalgrid2050/0ccf568cba309c175fd329c7c377a83ffc50baef/index.html</code></li></ul></section><section><h2>Ventusltd/gridatlas</h2><p>Branch: main · Commit time: 2026-12-09T11:01:41Z</p><p>Commit <code>164521d6d2767aed167f0311522b005c9ea1e445</code><br>Tree <code>957b79b9c05e2fd6c66a04fe5ce9ad59c06b5250</code></p><ul><li><a href="https://github.com/Ventusltd/gridatlas/blob/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/track/recorder.mjs">tools/satnav/track/recorder.mjs</a><br>Blob <code>e276d7ee32243b731eb4db1cdaf2f720da4c9dbc</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/track/recorder.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/track/recorder.mjs</code></li><li><a href="https://github.com/Ventusltd/gridatlas/blob/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/walk/gate/handoff.mjs">tools/satnav/walk/gate/handoff.mjs</a><br>Blob <code>d10d92161c141e360eccf25e3d3221c476fb9503</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/walk/gate/handoff.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/walk/gate/handoff.mjs</code></li></ul></section><section><h2>Ventusltd/neural-link-between-agents</h2><p>Branch: main · Commit time: 2026-12-09T14:59:29Z</p><p>Commit <code>96d66ad1274410db056909113053842f052f5d93</code><br>Tree <code>9a8becd6755cc822c0a1998057baa752ed04f478</code></p><ul><li><a href="https://github.com/Ventusltd/neural-link-between-agents/blob/96d66ad1274410db056909113053842f052f5d93/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</a><br>Blob <code>be7343585fa34776159aa278af804edfa1284794</code><br><a href="https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/96d66ad1274410db056909113053842f052f5d93/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/96d66ad1274410db056909113053842f052f5d93/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</code></li></ul></section><section><h2>Ventusltd/registry_of_all_content_in_repos_and_dependencies</h2><p>Branch: main · Commit time: 2026-12-05T10:34:38Z</p><p>Commit <code>2205a7abf98723f320f00aa4a0f6b648cf7109df</code><br>Tree <code>38ac9020e4d8ac1e15ed2626410c972bb09ea0af</code></p><ul><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">registry/kernel.json</a><br>Blob <code>de03a566ecea0b3cba39c81b077ee20f3b240917</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json</code></li><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">registry/graph_latest.json</a><br>Blob <code>6e9f5754fe6a08aa5b6415c33e7dfc2c073a17f1</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json</code></li></ul></section><section><h2>Ventusltd/satnav</h2><p>Branch: main · Commit time: 2026-11-29T20:06:53Z</p><p>Commit <code>ea69138ca5d5a9632233220e5cbe1cd3f1c83432</code><br>Tree <code>399a9ad60329a9ad8ad9e7f52ff27e378e064356</code></p><ul><li><a href="https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">scope/index.html</a><br>Blob <code>2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff</code><br><a href="https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html</code></li></ul></section><section><h2>Ventusltd/spiders</h2><p>Branch: main · Commit time: 2026-12-09T05:38:40Z</p><p>Commit <code>86a5da4519719d482f9006a464a1a4f4f5e29514</code><br>Tree <code>fa0214a72d2359a3646434c0f939bf2e4e51e24a</code></p><ul><li><a href="https://github.com/Ventusltd/spiders/blob/86a5da4519719d482f9006a464a1a4f4f5e29514/AI_NEW_REPO_MEMORY_LOADER.md">AI_NEW_REPO_MEMORY_LOADER.md</a><br>Blob <code>4c62805c441f6aab92015abb154a814f4b742735</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/86a5da4519719d482f9006a464a1a4f4f5e29514/AI_NEW_REPO_MEMORY_LOADER.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/86a5da4519719d482f9006a464a1a4f4f5e29514/AI_NEW_REPO_MEMORY_LOADER.md</code></li><li><a href="https://github.com/Ventusltd/spiders/blob/86a5da4519719d482f9006a464a1a4f4f5e29514/species/genome-spider/receipts/LATEST.json">species/genome-spider/receipts/LATEST.json</a><br>Blob <code>a92448e75a6a0832291a0ec32450b776034ce439</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/86a5da4519719d482f9006a464a1a4f4f5e29514/species/genome-spider/receipts/LATEST.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/86a5da4519719d482f9006a464a1a4f4f5e29514/species/genome-spider/receipts/LATEST.json</code></li></ul></section><section><h2>Ventusltd/vedic-</h2><p>Branch: main · Commit time: 2026-12-05T17:25:23Z</p><p>Commit <code>1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0</code><br>Tree <code>6f0e28a8786a096833e930ba8b5fb0b125facf42</code></p><ul><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">data/satnav-source-contracts.json</a><br>Blob <code>14f9e6991c887b970849085eba2f006041f73217</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json</code></li><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">docs/PAGED-COMMAND-REUSE.md</a><br>Blob <code>7b100d3edcaae9c7895abb17ebbb7dec742b5eab</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md</code></li></ul></section><section><h2>Ventusltd/ventus-grid-engine</h2><p>Branch: main · Commit time: 2026-11-29T15:10:36Z</p><p>Commit <code>ad566356a44e006682e956483d569f31ddbb9630</code><br>Tree <code>518d1e81b8807f4103896468f6a8296d256a4756</code></p><ul><li><a href="https://github.com/Ventusltd/ventus-grid-engine/blob/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">deeplink/contract.js</a><br>Blob <code>c0c9103f9198d2e8c76221fdc5138ad1e1f1da73</code><br><a href="https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js</code></li></ul></section></main></body></html>
 ```

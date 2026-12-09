@@ -1,42 +1,42 @@
 {
- "generated_utc": "2026-12-09T02:53:50.018Z",
+ "generated_utc": "2026-12-09T17:18:48.794Z",
  "note": "A family uses the families that define a name it needs; hubs are the most used.",
- "families_with_uses": 17714,
+ "families_with_uses": 17721,
  "hubs": [
   {
    "family": 172767,
    "name": "document",
-   "used_by": 3280
+   "used_by": 3287
   },
   {
    "family": 173796,
    "name": "document",
-   "used_by": 3280
+   "used_by": 3287
   },
   {
    "family": 176250,
    "name": "document",
-   "used_by": 3280
+   "used_by": 3287
   },
   {
    "family": 173891,
    "name": "window",
-   "used_by": 1746
+   "used_by": 1752
   },
   {
    "family": 191614,
    "name": "window",
-   "used_by": 1149
+   "used_by": 1155
   },
   {
    "family": 191678,
    "name": "window",
-   "used_by": 1149
+   "used_by": 1155
   },
   {
    "family": 70873,
    "name": "assert",
-   "used_by": 1010
+   "used_by": 1011
   },
   {
    "family": 72282,
@@ -106,7 +106,7 @@
   {
    "family": 70695,
    "name": "state",
-   "used_by": 363
+   "used_by": 365
   },
   {
    "family": 130547,
@@ -121,17 +121,17 @@
   {
    "family": 379,
    "name": "api",
-   "used_by": 303
+   "used_by": 305
   },
   {
    "family": 386,
    "name": "api",
-   "used_by": 303
+   "used_by": 305
   },
   {
    "family": 455,
    "name": "api",
-   "used_by": 303
+   "used_by": 305
   },
   {
    "family": 1317,
@@ -199,6 +199,11 @@
    "used_by": 202
   },
   {
+   "family": 130262,
+   "name": "card",
+   "used_by": 202
+  },
+  {
    "family": 402,
    "name": "fetch",
    "used_by": 200
@@ -211,11 +216,6 @@
   {
    "family": 1085,
    "name": "fetch",
-   "used_by": 200
-  },
-  {
-   "family": 130262,
-   "name": "card",
    "used_by": 200
   },
   {

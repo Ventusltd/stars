@@ -1,5 +1,5 @@
 {
- "next": 3251,
+ "next": 3252,
  "auto": {
   "chatgpt-audits:automation/{stamp}-five-hour-study/run_study.py": 64,
   "chatgpt-audits:automation/{stamp}-overnight-swarm/assemble_controller.py": 65,
@@ -3187,6 +3187,7 @@
   "neural-link-between-agents:SESSIONS/2026-12-07-CC001-ROAD-SIX/deep-integration-01/test_actual_checkpoint.py": 3247,
   "neural-link-between-agents:SESSIONS/2026-12-07-CC001-ROAD-SIX/deep-integration-01/test_bounded_owner_audit.py": 3248,
   "neural-link-between-agents:SESSIONS/2026-12-07-CC001-ROAD-SIX/deep-integration-01/test_c10_07_physical_ways.py": 3249,
-  "gridatlas:atlas/modules/{stamp}-circular-steering.js": 3250
+  "gridatlas:atlas/modules/{stamp}-circular-steering.js": 3250,
+  "gridatlas:atlas/modules/{stamp}-classic-compass.js": 3251
  }
 }
