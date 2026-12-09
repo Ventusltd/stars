@@ -1,6 +1,6 @@
 # The Chemistry star — 4228 compounds from 4228 stars
 
-A compound is a composition of elements (cartridge versions by symbol and stamp; **Dt** = the deep-link contract; **Shell** = nothing bolted on). Stability = share of its stars that were GREEN. Decay = the exception the compound produces. Updated 2026-12-09T02:57:35.676Z. No model — arithmetic over the sky.
+A compound is a composition of elements (cartridge versions by symbol and stamp; **Dt** = the deep-link contract; **Shell** = nothing bolted on). Stability = share of its stars that were GREEN. Decay = the exception the compound produces. Updated 2026-12-09T17:04:34.907Z. No model — arithmetic over the sky.
 
 Symbols: **Sp** streaming-parquet-bridge · **Ug** uk-gazetteer-flyto · **Ss** sld-sandbox · **Si** substation-intelligence
 
