@@ -1,6 +1,6 @@
 # Every unique line of code — Ventusltd public repositories
 
-615,504 unique lines, numbered 1 to 1,092,040. Generated 2026-12-10T07:07:49.233Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
+615,696 unique lines, numbered 1 to 1,096,386. Generated 2026-12-11T00:38:34.865Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
 
 ```text
 1	function byId(id) { return document.getElementById(id); }
@@ -615507,4 +615507,196 @@
 1091931	        self.assertEqual(d["view"]["items"][14], {"entity_id": "grid-constraints", "open": False})
 1092011	        self.assertEqual(len(roots), 15)
 1092040	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kuiper modular agent start</title><meta name="description" content="Canonical public engineering source keys for Gemini, Claude and ChatGPT"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/agents/"><style>body{background:#000;color:#fff;font:16px/1.6 monospace;max-width:960px;margin:32px auto;padding:0 20px}a{color:#66ccff}code{overflow-wrap:anywhere}section{border-top:1px solid #333}li{margin:12px 0}h2{font-size:18px}</style></head><body><header><p style="color:#66ccff">GLOBALGRID2050 / KUIPER</p><h1>Modular agent start</h1><p>One source directory for Gemini, Claude and ChatGPT. Default-branch observations, not production acceptance. Pages may lag; use raw text for the most recent committed index.</p><p><a href="../">Kuiper</a> · <a href="START.json">JSON</a> · <a href="START.md">Markdown</a> · <a href="https://raw.githubusercontent.com/Ventusltd/kuiper-belt/main/agents/START.md">Latest raw text</a></p><p>SHA-256: <code>c2fc2902003bf04c6bc408a274435483fe7bf7968ddefe472497f0f754f353a9</code></p></header><main><section><h2>Ventusltd/gemini</h2><p>Branch: main · Commit time: 2026-12-05T10:34:18Z</p><p>Commit <code>bf5d9f7de72c07ce57ec64864ac5181cc46c8381</code><br>Tree <code>57033045ea7a6f3f46b9c73d81f7116d7a088472</code></p><ul><li><a href="https://github.com/Ventusltd/gemini/blob/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">context/ACTIVE_TASKS.md</a><br>Blob <code>ad4a941ce40f1feae6e8ec5881040cdf9e82ebc7</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md</code></li></ul></section><section><h2>Ventusltd/globalgrid2050</h2><p>Branch: main · Commit time: 2026-12-09T18:10:40Z</p><p>Commit <code>6fa82da0fe542fef7e79e339dc3ac7ed4628814b</code><br>Tree <code>34f56418564ba80f7d2d15a37e66407969d7f5d7</code></p><ul><li><a href="https://github.com/Ventusltd/globalgrid2050/blob/6fa82da0fe542fef7e79e339dc3ac7ed4628814b/index.html">index.html</a><br>Blob <code>cf1910cfb53034687a6679cf8ffbcc16d5a76f68</code><br><a href="https://raw.githubusercontent.com/Ventusltd/globalgrid2050/6fa82da0fe542fef7e79e339dc3ac7ed4628814b/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/globalgrid2050/6fa82da0fe542fef7e79e339dc3ac7ed4628814b/index.html</code></li></ul></section><section><h2>Ventusltd/gridatlas</h2><p>Branch: main · Commit time: 2026-12-09T11:01:41Z</p><p>Commit <code>164521d6d2767aed167f0311522b005c9ea1e445</code><br>Tree <code>957b79b9c05e2fd6c66a04fe5ce9ad59c06b5250</code></p><ul><li><a href="https://github.com/Ventusltd/gridatlas/blob/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/track/recorder.mjs">tools/satnav/track/recorder.mjs</a><br>Blob <code>e276d7ee32243b731eb4db1cdaf2f720da4c9dbc</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/track/recorder.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/track/recorder.mjs</code></li><li><a href="https://github.com/Ventusltd/gridatlas/blob/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/walk/gate/handoff.mjs">tools/satnav/walk/gate/handoff.mjs</a><br>Blob <code>d10d92161c141e360eccf25e3d3221c476fb9503</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/walk/gate/handoff.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/walk/gate/handoff.mjs</code></li></ul></section><section><h2>Ventusltd/neural-link-between-agents</h2><p>Branch: main · Commit time: 2026-12-09T14:59:29Z</p><p>Commit <code>96d66ad1274410db056909113053842f052f5d93</code><br>Tree <code>9a8becd6755cc822c0a1998057baa752ed04f478</code></p><ul><li><a href="https://github.com/Ventusltd/neural-link-between-agents/blob/96d66ad1274410db056909113053842f052f5d93/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</a><br>Blob <code>be7343585fa34776159aa278af804edfa1284794</code><br><a href="https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/96d66ad1274410db056909113053842f052f5d93/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/96d66ad1274410db056909113053842f052f5d93/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</code></li></ul></section><section><h2>Ventusltd/registry_of_all_content_in_repos_and_dependencies</h2><p>Branch: main · Commit time: 2026-12-05T10:34:38Z</p><p>Commit <code>2205a7abf98723f320f00aa4a0f6b648cf7109df</code><br>Tree <code>38ac9020e4d8ac1e15ed2626410c972bb09ea0af</code></p><ul><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">registry/kernel.json</a><br>Blob <code>de03a566ecea0b3cba39c81b077ee20f3b240917</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json</code></li><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">registry/graph_latest.json</a><br>Blob <code>6e9f5754fe6a08aa5b6415c33e7dfc2c073a17f1</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json</code></li></ul></section><section><h2>Ventusltd/satnav</h2><p>Branch: main · Commit time: 2026-11-29T20:06:53Z</p><p>Commit <code>ea69138ca5d5a9632233220e5cbe1cd3f1c83432</code><br>Tree <code>399a9ad60329a9ad8ad9e7f52ff27e378e064356</code></p><ul><li><a href="https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">scope/index.html</a><br>Blob <code>2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff</code><br><a href="https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html</code></li></ul></section><section><h2>Ventusltd/spiders</h2><p>Branch: main · Commit time: 2026-12-09T20:43:28Z</p><p>Commit <code>1738854e9edaa71c7022f140ce863d093ae7a1a7</code><br>Tree <code>aa2117bd28c8dbaa4185055ba440685dde6e9906</code></p><ul><li><a href="https://github.com/Ventusltd/spiders/blob/1738854e9edaa71c7022f140ce863d093ae7a1a7/AI_NEW_REPO_MEMORY_LOADER.md">AI_NEW_REPO_MEMORY_LOADER.md</a><br>Blob <code>4c62805c441f6aab92015abb154a814f4b742735</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/1738854e9edaa71c7022f140ce863d093ae7a1a7/AI_NEW_REPO_MEMORY_LOADER.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/1738854e9edaa71c7022f140ce863d093ae7a1a7/AI_NEW_REPO_MEMORY_LOADER.md</code></li><li><a href="https://github.com/Ventusltd/spiders/blob/1738854e9edaa71c7022f140ce863d093ae7a1a7/species/genome-spider/receipts/LATEST.json">species/genome-spider/receipts/LATEST.json</a><br>Blob <code>a92448e75a6a0832291a0ec32450b776034ce439</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/1738854e9edaa71c7022f140ce863d093ae7a1a7/species/genome-spider/receipts/LATEST.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/1738854e9edaa71c7022f140ce863d093ae7a1a7/species/genome-spider/receipts/LATEST.json</code></li></ul></section><section><h2>Ventusltd/vedic-</h2><p>Branch: main · Commit time: 2026-12-05T17:25:23Z</p><p>Commit <code>1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0</code><br>Tree <code>6f0e28a8786a096833e930ba8b5fb0b125facf42</code></p><ul><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">data/satnav-source-contracts.json</a><br>Blob <code>14f9e6991c887b970849085eba2f006041f73217</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json</code></li><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">docs/PAGED-COMMAND-REUSE.md</a><br>Blob <code>7b100d3edcaae9c7895abb17ebbb7dec742b5eab</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md</code></li></ul></section><section><h2>Ventusltd/ventus-grid-engine</h2><p>Branch: main · Commit time: 2026-11-29T15:10:36Z</p><p>Commit <code>ad566356a44e006682e956483d569f31ddbb9630</code><br>Tree <code>518d1e81b8807f4103896468f6a8296d256a4756</code></p><ul><li><a href="https://github.com/Ventusltd/ventus-grid-engine/blob/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">deeplink/contract.js</a><br>Blob <code>c0c9103f9198d2e8c76221fdc5138ad1e1f1da73</code><br><a href="https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js</code></li></ul></section></main></body></html>
+1092208	    if (P.travelDetailReady && !P.travelDetailReady()) return; // let existing requests finish; no new fine terrain while travelling
+1092228	    if (P.travelDetailReady && !P.travelDetailReady()) { want = []; queue = []; lastZ = 0; return; }
+1092340	    if (P.travelDetailReady && !P.travelDetailReady()) return;
+1092752	    var manual = P.law && P.law.manualKmh && P.law.manualKmh() !== null;
+1092753	    backB.setAttribute('data-hover', manual ? 'true' : 'false');
+1092754	    backB.setAttribute('aria-label', manual ? 'HOVER: stop and return to 1000 km/h local flight' : 'Brake: hold to slow down to a hover');
+1092755	    backB.title = manual ? 'Hover here and return to normal speed' : 'Hold to brake to a hover';
+1092756	    fastB.title = manual ? 'Select FAST: 20000 km/h; select again for 1000 km/h' : 'Hold while you fly to go faster';
+1092757	    fastB.setAttribute('aria-label', manual ? fastB.title : !holdFast ? (l ? 'Fast mode on, level ' + l + ' of 3. Tap for off' : 'Fast mode off. Tap for on')
+1092765	    else if (!(P.law && P.law.manualKmh && P.law.manualKmh() !== null) && !boostFlew && !busy() && P.note) P.note(FAST_HELP, 4500);
+1092770	    if (P.toggleTravelFast && P.law && P.law.manualKmh() !== null) P.toggleTravelFast();
+1092771	    else if (!holdFast && P.setFast) P.setFast(P.fast() > 0 ? 0 : 1);
+1092774	  P.on('airspeed:change', function () { syncFast(); });
+1092811	    grab(b, function () {
+1092812	      if (dir < 0 && P.hoverHere && P.law && P.law.manualKmh() !== null) { settleCancel('hover'); P.hoverHere(); return; }
+1092813	      btnThr = dir; mix();
+1092818	      e.preventDefault(); take(); used();
+1092819	      btnThr = dir; b.classList.add('p-stick-drag'); mix();
+1092891	    <details id="p-speedometer" aria-label="Airspeed selector">
+1092892	      <summary>SPD · Airspeed controls</summary>
+1092893	      <div class="p-speed-read"><span>AIRSPEED</span><strong id="p-speed-actual">0 km/h</strong></div>
+1092894	      <meter id="p-speed-meter" min="0" max="20000" value="0" aria-label="Current speed, kilometres per hour"></meter>
+1092895	      <div class="p-speed-read"><label for="p-speed-range">Full-stick speed</label><output id="p-speed-selected" for="p-speed-range">1000 km/h</output></div>
+1092896	      <input id="p-speed-range" type="range" min="1000" max="20000" step="5" value="1000" aria-label="Manual full-stick speed in kilometres per hour">
+1092897	      <div class="p-speed-read"><span>1000</span><span>20000 km/h</span></div>
+1092898	      <div class="p-speed-buttons"><button type="button" class="pbtn" id="p-speed-auto" aria-pressed="false">AUTO</button><button type="button" class="pbtn" id="p-speed-set" aria-pressed="true">MANUAL</button></div>
+1092899	      <p id="p-speed-mode">MANUAL · 1000 km/h</p>
+1093245	    if (travelQuality.active) {
+1093246	      var z = Math.min(zFine(agl), 13);
+1093247	      return [tileWindow(lat, lon, agl, yaw, pitch, z, true)]; // camera-centred broad cover, no fine requests in transit
+1093330	             lod: Math.max(lodOf(c.agl, cam.speed), travelQuality.active ? 2 : 0), reduced: REDUCED, mode: mode, project: vProject, projectXYZ: vProjectXYZ, line: vLine,
+1093454	  PILOT.setSpeed = function (mps) { cancelFlight('cancelled'); cruise = clamp(+mps || 0, 0, LAW.manualKmh() === null ? FASTV[fast] : LAW.cap(camLL().agl, false, REDUCED)); };
+1093462	  fb.setAttribute('aria-label', 'FAST: select 20000 km/h; select again for 1000 km/h');
+1093476	  fb.addEventListener('pointerdown', function (e) { if (LAW.manualKmh() !== null || e.button > 0) return; try { fb.setPointerCapture(e.pointerId); } catch (x) {} setBoost(true); });
+1093477	  ['pointerup', 'pointercancel', 'lostpointercapture', 'blur'].forEach(function (n) { fb.addEventListener(n, function () { if (LAW.manualKmh() === null) setBoost(false); }); });
+1093478	  fb.addEventListener('keydown', function (e) { if (LAW.manualKmh() === null && e.key === 'Enter' && !e.repeat) setBoost(true); });
+1093479	  fb.addEventListener('keyup', function (e) { if (LAW.manualKmh() === null && e.key === 'Enter') setBoost(false); });
+1093480	  PILOT.toggleTravelFast = function () { return PILOT.setManualSpeedKmh(boost ? 1000 : 20000); };
+1093481	  fb.addEventListener('click', function (e) { e.preventDefault(); if (LAW.manualKmh() !== null) PILOT.toggleTravelFast(); }); // manual FAST latches; AUTO stays hold-to-boost
+1093483	  W.addEventListener('blur', function () { if (LAW.manualKmh() === null) setBoost(false); });
+1093507	    var actualKmh = Math.round(cam.speed * 3.6);
+1093508	    $('h-spd').textContent = actualKmh + ' km/h';
+1093509	    $('p-speed-actual').textContent = actualKmh + ' km/h';
+1093510	    $('p-speed-meter').value = Math.min(20000, actualKmh);
+1094135	    // Optional pilot-selected manual airspeed, in km/h. Auto preserves the original survey law.
+1094136	    var manual = 1000; // normal full-stick speed; FAST unlocks long-distance 20000 km/h
+1094137	    L.manualKmh = function () { return manual; };
+1094138	    L.setManualKmh = function (v) {
+1094139	      if (v === null) { manual = null; return manual; }
+1094140	      if (typeof v !== 'number' || !Number.isFinite(v)) return manual;
+1094141	      manual = Math.max(1000, Math.min(20000, Math.round(v / 5) * 5)); return manual;
+1094144	      if (manual !== null) return manual / 3.6; // explicit pilot speed; visual reduced-motion effects remain reduced
+1094172	  // SPD selector: manual full-stick airspeed or original automatic survey speed. Changing the
+1094173	  // selection is not a throttle command; release still returns to hover. Programmed flights keep their own profile.
+1094174	  var speedRange = $('p-speed-range'), speedSet = $('p-speed-set'), speedAuto = $('p-speed-auto');
+1094175	  function syncSpeedSelector() {
+1094176	    var manual = LAW.manualKmh();
+1094177	    speedAuto.setAttribute('aria-pressed', manual === null ? 'true' : 'false');
+1094178	    speedSet.setAttribute('aria-pressed', manual === null ? 'false' : 'true');
+1094179	    $('p-speed-selected').textContent = speedRange.value + ' km/h';
+1094180	    $('p-speed-mode').textContent = manual === null ? 'AUTO · height-based' : 'MANUAL · ' + manual + ' km/h';
+1094181	  PILOT.setManualSpeedKmh = function (v) {
+1094182	    var manual = LAW.setManualKmh(v);
+1094183	    if (manual !== null) speedRange.value = String(manual);
+1094184	    setBoost(manual !== null && manual > 1000);
+1094185	    if (!flight && !steerFn) {
+1094186	      var cap = LAW.cap(camLL().agl, true, REDUCED);
+1094187	      cruise = Math.min(cruise, cap); cam.speed = Math.min(cam.speed, cap);
+1094188	    syncSpeedSelector(); PILOT.emit('airspeed:change', { kmh: manual }); return manual;
+1094189	  speedRange.addEventListener('input', function () { PILOT.setManualSpeedKmh(Number(speedRange.value)); });
+1094190	  speedSet.addEventListener('click', function () { PILOT.setManualSpeedKmh(Number(speedRange.value)); });
+1094191	  speedAuto.addEventListener('click', function () { PILOT.setManualSpeedKmh(null); });
+1094192	  syncSpeedSelector();
+1094198	  // Immediate local-survey stop, without moving or changing altitude. Reset input and leave normal speed armed.
+1094199	  PILOT.hoverHere = function () {
+1094200	    if (PILOT.stick && PILOT.stick.release) PILOT.stick.release();
+1094201	    Object.keys(kd).forEach(function (k) { kd[k] = false; });
+1094202	    stick.x = stick.thr = btnState.thr = btnState.lift = 0; applyKeys();
+1094203	    PILOT.stop(); zoomT = null; settle = false;
+1094204	    if (fast) { setFast(0); settle = false; }
+1094205	    PILOT.setManualSpeedKmh(1000);
+1094206	  // TRAVEL-LOD: enter at 100 km/h actual speed, keep coarse imagery through braking, and restore
+1094207	  // survey quality only after three continuous seconds hovering. Scripted flyTo retains its arrival prefetch contract.
+1094208	  var travelQuality = { active: false, still: null };
+1094209	  function travelQualityStep(s, now, speed, hover, scripted) {
+1094210	    if (scripted) { s.active = false; s.still = null; return; }
+1094211	    if (Math.abs(speed) >= 100 / 3.6) { s.active = true; s.still = null; return; }
+1094212	    if (!s.active) return;
+1094213	    if (!hover) { s.still = null; return; }
+1094214	    if (s.still === null) s.still = now;
+1094215	    else if (now - s.still >= 3000) { s.active = false; s.still = null; }
+1094216	  PILOT.travelDetailReady = function () { return !travelQuality.active; };
+1094217	  D.addEventListener('visibilitychange', function () { travelQuality.still = null; });
+1094246	      if (cam.speed > 160 && !steerFn && LAW.manualKmh() === null) { var floor = cam.speed * 2.5; if (agl < floor) cam.z += (g + floor - cam.z) * Math.min(1, dt * 0.8); settle = false; }   // FAST climbs so the ground stays readable
+1094255	    var wasTravel = travelQuality.active;
+1094256	    travelQualityStep(travelQuality, now, cam.speed, hovering(), !!flight);
+1094257	    if (travelQuality.active && !wasTravel) { // release fine requests, retain decoded tiles and coarse ancestors
+1094258	      for (var ti = pend.length - 1; ti >= 0; ti--) if (pend[ti].z > 13) tileAbandon(pend[ti]);
+1094361	  PILOT.key('f', 'fast (select in manual; hold in AUTO)', function (on) { if (LAW.manualKmh() === null) setBoost(on); else if (on) PILOT.setManualSpeedKmh(boost ? 1000 : 20000); }, { hold: true, el: '#p-fast', owner: 'core' });
+1094414	    var vm = fast && LAW.manualKmh() === null ? FASTV[fast] : LAW.cap(cam.z - ground(cam.x, cam.y), false, REDUCED);   // the same top speed as the stick
+1094479	             travel: { active: travelQuality.active, hoverSince: travelQuality.still, thresholdKmh: 100, settleMs: 3000 }, arrival: prefetchStats() };
+1094595	assert.equal(LAW.manualKmh(), 1000, 'fresh flight defaults to 1000 km/h');
+1094596	assert.ok(Math.abs(LAW.cap(153,false)*3.6-1000)<1e-8);
+1094597	LAW.setManualKmh(null); // inherited scenarios explicitly exercise original AUTO law
+1094810	// Owner 10 December: selectable 1000–20000 km/h manual mode, no throttle on selection.
+1094812	  assert.equal(LAW.manualKmh(), null);
+1094813	  const original = LAW.cap(153, false);
+1094814	  assert.equal(LAW.setManualKmh(1000), 1000);
+1094815	  near(kmh(LAW.cap(153, false)), 1000, 1e-9, 'manual at low altitude');
+1094816	  near(kmh(LAW.cap(50000, true)), 1000, 1e-9, 'manual ceiling even with FAST');
+1094817	  near(kmh(LAW.cap(153, true, true)), 1000, 1e-9, 'explicit speed independent of reduced visuals');
+1094818	  assert.equal(LAW.setManualKmh(22000), 20000);
+1094819	  near(kmh(LAW.cap(153,true)),20000,1e-9,'upper ceiling at low altitude');
+1094820	  assert.equal(LAW.setManualKmh(-20), 1000);
+1094821	  assert.equal(LAW.setManualKmh(NaN), 1000);
+1094822	  assert.equal(LAW.setManualKmh(20000), 20000);
+1094823	  let q = state(153);
+1094824	  LAW.step(q, {thr:0,yaw:0,agl:153,boost:false,reduced:false,steer:false,dt:1/60});
+1094825	  assert.equal(q.speed, 0);
+1094826	  for(let k=0;k<180;k++) LAW.step(q,{thr:1,yaw:0,agl:153,boost:false,reduced:false,steer:false,dt:1/60});
+1094827	  near(kmh(q.speed),20000,1e-9,'full stick reaches selected airspeed');
+1094828	  for(let k=0;k<60;k++) LAW.step(q,{thr:0,yaw:0,agl:153,boost:false,reduced:false,steer:false,dt:1/60});
+1094829	  assert.equal(q.speed,0,'release returns to hover');
+1094830	  assert.equal(LAW.setManualKmh(null),null);
+1094831	  assert.equal(LAW.cap(153,false),original);
+1094832	  console.log('Manual airspeed: ceiling, reduced motion, full stick, hover and AUTO restore PASS');
+1094907	    pg.evaluate(f"PILOT.setManualSpeedKmh(null); PILOT.stop(); void PILOT.flyTo({LONDON[0]}, {LONDON[1]}, {{ alt: {height}, instant: true, beacon: false }})")
+1095185	  P.setManualSpeedKmh(null); P.stop(); P.flyTo(51.5074, -0.1278, { alt, instant: true, beacon: false });
+1095391	def _open(browser, url, w=390, h=844, reduced=False, hint_seen=True, ctx=None, init=None, q='', feel=False, stop=True, auto=True):
+1095403	    if auto:
+1095404	        pg.evaluate('PILOT.setManualSpeedKmh(null)')  # inherited stick tests exercise AUTO explicitly
+1095914	def test_manual_airspeed_selector_and_release(scratch, browser):
+1095915	    ctx, pg, errs = _open(browser, scratch['integrated']['url'], auto=False)
+1095916	        pg.locator('#b-hudx').click()
+1095917	        assert pg.locator('#p-speedometer').is_visible()
+1095918	        pg.locator('#p-speedometer summary').click()
+1095919	        assert pg.locator('#p-speed-range').get_attribute('min') == '1000'
+1095920	        assert pg.locator('#p-speed-range').get_attribute('max') == '20000'
+1095921	        assert pg.evaluate('PILOT.law.manualKmh()') == 1000
+1095922	        pg.locator('#p-speed-set').click()
+1095923	        assert pg.evaluate('PILOT.cam.speed') < 1, 'selection does not fly the aircraft'
+1095924	        pg.locator('#p-speed-range').fill('1500')
+1095925	        assert pg.evaluate('PILOT.law.manualKmh()') == 1500
+1095926	        assert pg.locator('#p-speed-selected').inner_text() == '1500 km/h'
+1095927	        pg.locator('#p-fast').click()
+1095928	        assert pg.evaluate('PILOT.law.manualKmh()') == 20000
+1095929	        assert pg.locator('#p-fast').get_attribute('aria-pressed') == 'true'
+1095930	        pg.evaluate('PILOT.cam.z += 100; PILOT.stickInput({thr:1,yaw:0,lift:0,take:true})')
+1095931	        pg.wait_for_function('PILOT.cam.speed * 3.6 >= 19999', timeout=10000)
+1095932	        assert pg.evaluate('PILOT.cam.speed * 3.6') <= 20000.01
+1095933	        pg.locator('#p-stick-back').click()
+1095934	        pg.wait_for_function('PILOT.cam.speed < 1 && PILOT.law.manualKmh() === 1000', timeout=5000)
+1095935	        assert pg.locator('#p-fast').get_attribute('aria-pressed') == 'false'
+1095936	        pg.wait_for_function('PILOT.hovering() && PILOT.travelDetailReady()', timeout=8000)
+1095937	        if not pg.locator('#p-speed-auto').is_visible():
+1095938	            pg.locator('#p-speedometer summary').click()
+1095939	        pg.locator('#p-speed-auto').click()
+1095940	        assert pg.evaluate('PILOT.law.manualKmh()') is None
+1096350	# TRAVEL-LOD: exercise the actual shipped state machine, including interrupted hover.
+1096351	def test_travel_quality_gate(tmp_path):
+1096352	    js = _fn(CORE.read_text(), 'travelQualityStep') + """
+1096354	const s = {active:false,still:null};
+1096355	const step = (t,v,h,f=false) => travelQualityStep(s,t,v,h,f);
+1096356	step(0,0,true); assert.equal(s.active,false);
+1096357	step(100,100/3.6,false); assert.equal(s.active,true);
+1096358	step(200,277.777,false); assert.equal(s.active,true);
+1096359	step(300,1,false); assert.equal(s.still,null);
+1096360	step(400,0,true); step(3399,0,true); assert.equal(s.active,true);
+1096361	step(3400,0,true); assert.equal(s.active,false);
+1096362	step(3500,30,false); step(3600,0,true); step(5000,1,false);
+1096363	step(5100,0,true); step(8099,0,true); assert.equal(s.active,true);
+1096364	step(8100,0,true); assert.equal(s.active,false);
+1096365	step(8200,30,false); step(8300,30,false,true); assert.equal(s.active,false);
+1096366	    f = tmp_path / 'travel.js'; f.write_text(js)
+1096367	    subprocess.run([NODE, str(f)], check=True)
+1096368	def test_browser_travel_quality_hover():
+1096369	    tmp = Path(tempfile.mkdtemp(prefix='pilot-travel-'))
+1096371	            pg.evaluate("PILOT.flyTo(51.5072,-0.1276,{instant:true,alt:230,hdg:0,beacon:false})")
+1096373	            pg.wait_for_function("PILOT.debug().ground.z > 13")
+1096374	            pg.evaluate("PILOT.setManualSpeedKmh(1000); PILOT.setSpeed(1000/3.6)")
+1096375	            pg.wait_for_function("PILOT.debug().ground.travel.active && PILOT.debug().ground.z <= 13")
+1096376	            pg.evaluate("__tiles.log=[]")
+1096377	            pg.wait_for_function("PILOT.camLL().speed > 270")
+1096378	            pg.evaluate("PILOT.stop()")
+1096379	            pg.wait_for_function("PILOT.debug().ground.travel.hoverSince !== null")
+1096380	            pg.wait_for_timeout(1800)
+1096381	            assert pg.evaluate("PILOT.debug().ground.travel.active && PILOT.debug().ground.z <= 13")
+1096382	            assert pg.evaluate("__tiles.log.filter(e=>e.id.startsWith('sat:')).every(e=>Number(e.id.split(':')[1].split('/')[0])<=13)")
+1096383	            pg.wait_for_function("!PILOT.debug().ground.travel.active && PILOT.debug().ground.z > 13", timeout=6000)
+1096384	            ctx.close(); b.close()
+1096385	        if 'srv' in locals(): srv.shutdown(); srv.server_close()
+1096386	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kuiper modular agent start</title><meta name="description" content="Canonical public engineering source keys for Gemini, Claude and ChatGPT"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/agents/"><style>body{background:#000;color:#fff;font:16px/1.6 monospace;max-width:960px;margin:32px auto;padding:0 20px}a{color:#66ccff}code{overflow-wrap:anywhere}section{border-top:1px solid #333}li{margin:12px 0}h2{font-size:18px}</style></head><body><header><p style="color:#66ccff">GLOBALGRID2050 / KUIPER</p><h1>Modular agent start</h1><p>One source directory for Gemini, Claude and ChatGPT. Default-branch observations, not production acceptance. Pages may lag; use raw text for the most recent committed index.</p><p><a href="../">Kuiper</a> · <a href="START.json">JSON</a> · <a href="START.md">Markdown</a> · <a href="https://raw.githubusercontent.com/Ventusltd/kuiper-belt/main/agents/START.md">Latest raw text</a></p><p>SHA-256: <code>805c1c60a3a7347945c5936ad3105d3124a96943bb0a977fcde538d140f7520b</code></p></header><main><section><h2>Ventusltd/gemini</h2><p>Branch: main · Commit time: 2026-12-05T10:34:18Z</p><p>Commit <code>bf5d9f7de72c07ce57ec64864ac5181cc46c8381</code><br>Tree <code>57033045ea7a6f3f46b9c73d81f7116d7a088472</code></p><ul><li><a href="https://github.com/Ventusltd/gemini/blob/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">context/ACTIVE_TASKS.md</a><br>Blob <code>ad4a941ce40f1feae6e8ec5881040cdf9e82ebc7</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md</code></li></ul></section><section><h2>Ventusltd/globalgrid2050</h2><p>Branch: main · Commit time: 2026-12-09T18:10:40Z</p><p>Commit <code>6fa82da0fe542fef7e79e339dc3ac7ed4628814b</code><br>Tree <code>34f56418564ba80f7d2d15a37e66407969d7f5d7</code></p><ul><li><a href="https://github.com/Ventusltd/globalgrid2050/blob/6fa82da0fe542fef7e79e339dc3ac7ed4628814b/index.html">index.html</a><br>Blob <code>cf1910cfb53034687a6679cf8ffbcc16d5a76f68</code><br><a href="https://raw.githubusercontent.com/Ventusltd/globalgrid2050/6fa82da0fe542fef7e79e339dc3ac7ed4628814b/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/globalgrid2050/6fa82da0fe542fef7e79e339dc3ac7ed4628814b/index.html</code></li></ul></section><section><h2>Ventusltd/gridatlas</h2><p>Branch: main · Commit time: 2026-12-09T11:01:41Z</p><p>Commit <code>164521d6d2767aed167f0311522b005c9ea1e445</code><br>Tree <code>957b79b9c05e2fd6c66a04fe5ce9ad59c06b5250</code></p><ul><li><a href="https://github.com/Ventusltd/gridatlas/blob/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/track/recorder.mjs">tools/satnav/track/recorder.mjs</a><br>Blob <code>e276d7ee32243b731eb4db1cdaf2f720da4c9dbc</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/track/recorder.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/track/recorder.mjs</code></li><li><a href="https://github.com/Ventusltd/gridatlas/blob/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/walk/gate/handoff.mjs">tools/satnav/walk/gate/handoff.mjs</a><br>Blob <code>d10d92161c141e360eccf25e3d3221c476fb9503</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/walk/gate/handoff.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/walk/gate/handoff.mjs</code></li></ul></section><section><h2>Ventusltd/neural-link-between-agents</h2><p>Branch: main · Commit time: 2026-12-09T14:59:29Z</p><p>Commit <code>96d66ad1274410db056909113053842f052f5d93</code><br>Tree <code>9a8becd6755cc822c0a1998057baa752ed04f478</code></p><ul><li><a href="https://github.com/Ventusltd/neural-link-between-agents/blob/96d66ad1274410db056909113053842f052f5d93/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</a><br>Blob <code>be7343585fa34776159aa278af804edfa1284794</code><br><a href="https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/96d66ad1274410db056909113053842f052f5d93/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/96d66ad1274410db056909113053842f052f5d93/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</code></li></ul></section><section><h2>Ventusltd/registry_of_all_content_in_repos_and_dependencies</h2><p>Branch: main · Commit time: 2026-12-05T10:34:38Z</p><p>Commit <code>2205a7abf98723f320f00aa4a0f6b648cf7109df</code><br>Tree <code>38ac9020e4d8ac1e15ed2626410c972bb09ea0af</code></p><ul><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">registry/kernel.json</a><br>Blob <code>de03a566ecea0b3cba39c81b077ee20f3b240917</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json</code></li><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">registry/graph_latest.json</a><br>Blob <code>6e9f5754fe6a08aa5b6415c33e7dfc2c073a17f1</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json</code></li></ul></section><section><h2>Ventusltd/satnav</h2><p>Branch: main · Commit time: 2026-11-29T20:06:53Z</p><p>Commit <code>ea69138ca5d5a9632233220e5cbe1cd3f1c83432</code><br>Tree <code>399a9ad60329a9ad8ad9e7f52ff27e378e064356</code></p><ul><li><a href="https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">scope/index.html</a><br>Blob <code>2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff</code><br><a href="https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html</code></li></ul></section><section><h2>Ventusltd/spiders</h2><p>Branch: main · Commit time: 2026-12-10T09:29:39Z</p><p>Commit <code>98e941def5f54bd349ac04da193c69198fbea4f7</code><br>Tree <code>ae9c79619e799ca2c61c97a72f2aecd910611348</code></p><ul><li><a href="https://github.com/Ventusltd/spiders/blob/98e941def5f54bd349ac04da193c69198fbea4f7/AI_NEW_REPO_MEMORY_LOADER.md">AI_NEW_REPO_MEMORY_LOADER.md</a><br>Blob <code>4c62805c441f6aab92015abb154a814f4b742735</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/98e941def5f54bd349ac04da193c69198fbea4f7/AI_NEW_REPO_MEMORY_LOADER.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/98e941def5f54bd349ac04da193c69198fbea4f7/AI_NEW_REPO_MEMORY_LOADER.md</code></li><li><a href="https://github.com/Ventusltd/spiders/blob/98e941def5f54bd349ac04da193c69198fbea4f7/species/genome-spider/receipts/LATEST.json">species/genome-spider/receipts/LATEST.json</a><br>Blob <code>a92448e75a6a0832291a0ec32450b776034ce439</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/98e941def5f54bd349ac04da193c69198fbea4f7/species/genome-spider/receipts/LATEST.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/98e941def5f54bd349ac04da193c69198fbea4f7/species/genome-spider/receipts/LATEST.json</code></li></ul></section><section><h2>Ventusltd/vedic-</h2><p>Branch: main · Commit time: 2026-12-05T17:25:23Z</p><p>Commit <code>1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0</code><br>Tree <code>6f0e28a8786a096833e930ba8b5fb0b125facf42</code></p><ul><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">data/satnav-source-contracts.json</a><br>Blob <code>14f9e6991c887b970849085eba2f006041f73217</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json</code></li><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">docs/PAGED-COMMAND-REUSE.md</a><br>Blob <code>7b100d3edcaae9c7895abb17ebbb7dec742b5eab</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md</code></li></ul></section><section><h2>Ventusltd/ventus-grid-engine</h2><p>Branch: main · Commit time: 2026-11-29T15:10:36Z</p><p>Commit <code>ad566356a44e006682e956483d569f31ddbb9630</code><br>Tree <code>518d1e81b8807f4103896468f6a8296d256a4756</code></p><ul><li><a href="https://github.com/Ventusltd/ventus-grid-engine/blob/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">deeplink/contract.js</a><br>Blob <code>c0c9103f9198d2e8c76221fdc5138ad1e1f1da73</code><br><a href="https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js</code></li></ul></section></main></body></html>
 ```
