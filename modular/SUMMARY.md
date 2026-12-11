@@ -1,6 +1,6 @@
 # The Modular star
 
-Updated 2026-12-11 00:36 UTC by GitHub Actions. It reads the current code of 109 Ventusltd repositories.
+Updated 2026-12-11 15:43 UTC by GitHub Actions. It reads the current code of 109 Ventusltd repositories.
 
 Every unique line of code has a permanent number. Each file version is stored as its list of line numbers. Functions and classes are numbered as **elements**, and elements with the same logic, ignoring layout and comments, share a numbered **family**. Numbers never change, so a link to line, element or family #N stays valid.
 
@@ -8,8 +8,8 @@ Every unique line of code has a permanent number. Each file version is stored as
 
 | | count |
 |---|---|
-| Unique lines | 615,696 |
-| File versions | 11,920 |
+| Unique lines | 615,697 |
+| File versions | 11,921 |
 | Elements (functions and classes) | 45,288 |
 | Families (same logic) | 44,069 |
 | Families written in two or more different files (duplicate work) | 12,075 |
