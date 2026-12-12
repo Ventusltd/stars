@@ -1,6 +1,6 @@
 # Every unique line of code — Ventusltd public repositories
 
-615,697 unique lines, numbered 1 to 1,096,387. Generated 2026-12-11T15:45:46.091Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
+616,585 unique lines, numbered 1 to 1,098,707. Generated 2026-12-12T08:26:29.109Z by the modular star from the numbered database (modular.sqlite on the modular-star release). The number is the line's permanent key: it never changes and is never reused. Numbers missing from the sequence were never issued. Each row is `number<tab>code`; the code is shown exactly as written, with its line ending removed (the database keeps the ending). Where a line appears, and in which files: the tablet and occurrence tables of the same database.
 
 ```text
 1	function byId(id) { return document.getElementById(id); }
@@ -615700,4 +615700,892 @@
 1096385	        if 'srv' in locals(): srv.shutdown(); srv.server_close()
 1096386	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kuiper modular agent start</title><meta name="description" content="Canonical public engineering source keys for Gemini, Claude and ChatGPT"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/agents/"><style>body{background:#000;color:#fff;font:16px/1.6 monospace;max-width:960px;margin:32px auto;padding:0 20px}a{color:#66ccff}code{overflow-wrap:anywhere}section{border-top:1px solid #333}li{margin:12px 0}h2{font-size:18px}</style></head><body><header><p style="color:#66ccff">GLOBALGRID2050 / KUIPER</p><h1>Modular agent start</h1><p>One source directory for Gemini, Claude and ChatGPT. Default-branch observations, not production acceptance. Pages may lag; use raw text for the most recent committed index.</p><p><a href="../">Kuiper</a> · <a href="START.json">JSON</a> · <a href="START.md">Markdown</a> · <a href="https://raw.githubusercontent.com/Ventusltd/kuiper-belt/main/agents/START.md">Latest raw text</a></p><p>SHA-256: <code>805c1c60a3a7347945c5936ad3105d3124a96943bb0a977fcde538d140f7520b</code></p></header><main><section><h2>Ventusltd/gemini</h2><p>Branch: main · Commit time: 2026-12-05T10:34:18Z</p><p>Commit <code>bf5d9f7de72c07ce57ec64864ac5181cc46c8381</code><br>Tree <code>57033045ea7a6f3f46b9c73d81f7116d7a088472</code></p><ul><li><a href="https://github.com/Ventusltd/gemini/blob/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">context/ACTIVE_TASKS.md</a><br>Blob <code>ad4a941ce40f1feae6e8ec5881040cdf9e82ebc7</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md</code></li></ul></section><section><h2>Ventusltd/globalgrid2050</h2><p>Branch: main · Commit time: 2026-12-09T18:10:40Z</p><p>Commit <code>6fa82da0fe542fef7e79e339dc3ac7ed4628814b</code><br>Tree <code>34f56418564ba80f7d2d15a37e66407969d7f5d7</code></p><ul><li><a href="https://github.com/Ventusltd/globalgrid2050/blob/6fa82da0fe542fef7e79e339dc3ac7ed4628814b/index.html">index.html</a><br>Blob <code>cf1910cfb53034687a6679cf8ffbcc16d5a76f68</code><br><a href="https://raw.githubusercontent.com/Ventusltd/globalgrid2050/6fa82da0fe542fef7e79e339dc3ac7ed4628814b/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/globalgrid2050/6fa82da0fe542fef7e79e339dc3ac7ed4628814b/index.html</code></li></ul></section><section><h2>Ventusltd/gridatlas</h2><p>Branch: main · Commit time: 2026-12-09T11:01:41Z</p><p>Commit <code>164521d6d2767aed167f0311522b005c9ea1e445</code><br>Tree <code>957b79b9c05e2fd6c66a04fe5ce9ad59c06b5250</code></p><ul><li><a href="https://github.com/Ventusltd/gridatlas/blob/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/track/recorder.mjs">tools/satnav/track/recorder.mjs</a><br>Blob <code>e276d7ee32243b731eb4db1cdaf2f720da4c9dbc</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/track/recorder.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/track/recorder.mjs</code></li><li><a href="https://github.com/Ventusltd/gridatlas/blob/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/walk/gate/handoff.mjs">tools/satnav/walk/gate/handoff.mjs</a><br>Blob <code>d10d92161c141e360eccf25e3d3221c476fb9503</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/walk/gate/handoff.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/walk/gate/handoff.mjs</code></li></ul></section><section><h2>Ventusltd/neural-link-between-agents</h2><p>Branch: main · Commit time: 2026-12-09T14:59:29Z</p><p>Commit <code>96d66ad1274410db056909113053842f052f5d93</code><br>Tree <code>9a8becd6755cc822c0a1998057baa752ed04f478</code></p><ul><li><a href="https://github.com/Ventusltd/neural-link-between-agents/blob/96d66ad1274410db056909113053842f052f5d93/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</a><br>Blob <code>be7343585fa34776159aa278af804edfa1284794</code><br><a href="https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/96d66ad1274410db056909113053842f052f5d93/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/96d66ad1274410db056909113053842f052f5d93/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</code></li></ul></section><section><h2>Ventusltd/registry_of_all_content_in_repos_and_dependencies</h2><p>Branch: main · Commit time: 2026-12-05T10:34:38Z</p><p>Commit <code>2205a7abf98723f320f00aa4a0f6b648cf7109df</code><br>Tree <code>38ac9020e4d8ac1e15ed2626410c972bb09ea0af</code></p><ul><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">registry/kernel.json</a><br>Blob <code>de03a566ecea0b3cba39c81b077ee20f3b240917</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json</code></li><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">registry/graph_latest.json</a><br>Blob <code>6e9f5754fe6a08aa5b6415c33e7dfc2c073a17f1</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json</code></li></ul></section><section><h2>Ventusltd/satnav</h2><p>Branch: main · Commit time: 2026-11-29T20:06:53Z</p><p>Commit <code>ea69138ca5d5a9632233220e5cbe1cd3f1c83432</code><br>Tree <code>399a9ad60329a9ad8ad9e7f52ff27e378e064356</code></p><ul><li><a href="https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">scope/index.html</a><br>Blob <code>2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff</code><br><a href="https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html</code></li></ul></section><section><h2>Ventusltd/spiders</h2><p>Branch: main · Commit time: 2026-12-10T09:29:39Z</p><p>Commit <code>98e941def5f54bd349ac04da193c69198fbea4f7</code><br>Tree <code>ae9c79619e799ca2c61c97a72f2aecd910611348</code></p><ul><li><a href="https://github.com/Ventusltd/spiders/blob/98e941def5f54bd349ac04da193c69198fbea4f7/AI_NEW_REPO_MEMORY_LOADER.md">AI_NEW_REPO_MEMORY_LOADER.md</a><br>Blob <code>4c62805c441f6aab92015abb154a814f4b742735</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/98e941def5f54bd349ac04da193c69198fbea4f7/AI_NEW_REPO_MEMORY_LOADER.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/98e941def5f54bd349ac04da193c69198fbea4f7/AI_NEW_REPO_MEMORY_LOADER.md</code></li><li><a href="https://github.com/Ventusltd/spiders/blob/98e941def5f54bd349ac04da193c69198fbea4f7/species/genome-spider/receipts/LATEST.json">species/genome-spider/receipts/LATEST.json</a><br>Blob <code>a92448e75a6a0832291a0ec32450b776034ce439</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/98e941def5f54bd349ac04da193c69198fbea4f7/species/genome-spider/receipts/LATEST.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/98e941def5f54bd349ac04da193c69198fbea4f7/species/genome-spider/receipts/LATEST.json</code></li></ul></section><section><h2>Ventusltd/vedic-</h2><p>Branch: main · Commit time: 2026-12-05T17:25:23Z</p><p>Commit <code>1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0</code><br>Tree <code>6f0e28a8786a096833e930ba8b5fb0b125facf42</code></p><ul><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">data/satnav-source-contracts.json</a><br>Blob <code>14f9e6991c887b970849085eba2f006041f73217</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json</code></li><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">docs/PAGED-COMMAND-REUSE.md</a><br>Blob <code>7b100d3edcaae9c7895abb17ebbb7dec742b5eab</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md</code></li></ul></section><section><h2>Ventusltd/ventus-grid-engine</h2><p>Branch: main · Commit time: 2026-11-29T15:10:36Z</p><p>Commit <code>ad566356a44e006682e956483d569f31ddbb9630</code><br>Tree <code>518d1e81b8807f4103896468f6a8296d256a4756</code></p><ul><li><a href="https://github.com/Ventusltd/ventus-grid-engine/blob/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">deeplink/contract.js</a><br>Blob <code>c0c9103f9198d2e8c76221fdc5138ad1e1f1da73</code><br><a href="https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js</code></li></ul></section></main></body></html>
 1096387	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kuiper modular agent start</title><meta name="description" content="Canonical public engineering source keys for Gemini, Claude and ChatGPT"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/agents/"><style>body{background:#000;color:#fff;font:16px/1.6 monospace;max-width:960px;margin:32px auto;padding:0 20px}a{color:#66ccff}code{overflow-wrap:anywhere}section{border-top:1px solid #333}li{margin:12px 0}h2{font-size:18px}</style></head><body><header><p style="color:#66ccff">GLOBALGRID2050 / KUIPER</p><h1>Modular agent start</h1><p>One source directory for Gemini, Claude and ChatGPT. Default-branch observations, not production acceptance. Pages may lag; use raw text for the most recent committed index.</p><p><a href="../">Kuiper</a> · <a href="START.json">JSON</a> · <a href="START.md">Markdown</a> · <a href="https://raw.githubusercontent.com/Ventusltd/kuiper-belt/main/agents/START.md">Latest raw text</a></p><p>SHA-256: <code>9433b96338a17cc90ad602d7c0921be4c0386ef7107a9a49b7c3120fc49870bd</code></p></header><main><section><h2>Ventusltd/gemini</h2><p>Branch: main · Commit time: 2026-12-05T10:34:18Z</p><p>Commit <code>bf5d9f7de72c07ce57ec64864ac5181cc46c8381</code><br>Tree <code>57033045ea7a6f3f46b9c73d81f7116d7a088472</code></p><ul><li><a href="https://github.com/Ventusltd/gemini/blob/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">context/ACTIVE_TASKS.md</a><br>Blob <code>ad4a941ce40f1feae6e8ec5881040cdf9e82ebc7</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md</code></li></ul></section><section><h2>Ventusltd/globalgrid2050</h2><p>Branch: main · Commit time: 2026-12-09T18:10:40Z</p><p>Commit <code>6fa82da0fe542fef7e79e339dc3ac7ed4628814b</code><br>Tree <code>34f56418564ba80f7d2d15a37e66407969d7f5d7</code></p><ul><li><a href="https://github.com/Ventusltd/globalgrid2050/blob/6fa82da0fe542fef7e79e339dc3ac7ed4628814b/index.html">index.html</a><br>Blob <code>cf1910cfb53034687a6679cf8ffbcc16d5a76f68</code><br><a href="https://raw.githubusercontent.com/Ventusltd/globalgrid2050/6fa82da0fe542fef7e79e339dc3ac7ed4628814b/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/globalgrid2050/6fa82da0fe542fef7e79e339dc3ac7ed4628814b/index.html</code></li></ul></section><section><h2>Ventusltd/gridatlas</h2><p>Branch: main · Commit time: 2026-12-09T11:01:41Z</p><p>Commit <code>164521d6d2767aed167f0311522b005c9ea1e445</code><br>Tree <code>957b79b9c05e2fd6c66a04fe5ce9ad59c06b5250</code></p><ul><li><a href="https://github.com/Ventusltd/gridatlas/blob/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/track/recorder.mjs">tools/satnav/track/recorder.mjs</a><br>Blob <code>e276d7ee32243b731eb4db1cdaf2f720da4c9dbc</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/track/recorder.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/track/recorder.mjs</code></li><li><a href="https://github.com/Ventusltd/gridatlas/blob/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/walk/gate/handoff.mjs">tools/satnav/walk/gate/handoff.mjs</a><br>Blob <code>d10d92161c141e360eccf25e3d3221c476fb9503</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/walk/gate/handoff.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/walk/gate/handoff.mjs</code></li></ul></section><section><h2>Ventusltd/neural-link-between-agents</h2><p>Branch: main · Commit time: 2026-12-09T14:59:29Z</p><p>Commit <code>96d66ad1274410db056909113053842f052f5d93</code><br>Tree <code>9a8becd6755cc822c0a1998057baa752ed04f478</code></p><ul><li><a href="https://github.com/Ventusltd/neural-link-between-agents/blob/96d66ad1274410db056909113053842f052f5d93/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</a><br>Blob <code>be7343585fa34776159aa278af804edfa1284794</code><br><a href="https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/96d66ad1274410db056909113053842f052f5d93/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/96d66ad1274410db056909113053842f052f5d93/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</code></li></ul></section><section><h2>Ventusltd/registry_of_all_content_in_repos_and_dependencies</h2><p>Branch: main · Commit time: 2026-12-05T10:34:38Z</p><p>Commit <code>2205a7abf98723f320f00aa4a0f6b648cf7109df</code><br>Tree <code>38ac9020e4d8ac1e15ed2626410c972bb09ea0af</code></p><ul><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">registry/kernel.json</a><br>Blob <code>de03a566ecea0b3cba39c81b077ee20f3b240917</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json</code></li><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">registry/graph_latest.json</a><br>Blob <code>6e9f5754fe6a08aa5b6415c33e7dfc2c073a17f1</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json</code></li></ul></section><section><h2>Ventusltd/satnav</h2><p>Branch: main · Commit time: 2026-11-29T20:06:53Z</p><p>Commit <code>ea69138ca5d5a9632233220e5cbe1cd3f1c83432</code><br>Tree <code>399a9ad60329a9ad8ad9e7f52ff27e378e064356</code></p><ul><li><a href="https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">scope/index.html</a><br>Blob <code>2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff</code><br><a href="https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html</code></li></ul></section><section><h2>Ventusltd/spiders</h2><p>Branch: main · Commit time: 2026-12-11T05:48:14Z</p><p>Commit <code>9dd571c4d54f913921bcd6b535f324ce69d4ac39</code><br>Tree <code>0f12e06cad7228991d2ec0b02c0b58e190fa8515</code></p><ul><li><a href="https://github.com/Ventusltd/spiders/blob/9dd571c4d54f913921bcd6b535f324ce69d4ac39/AI_NEW_REPO_MEMORY_LOADER.md">AI_NEW_REPO_MEMORY_LOADER.md</a><br>Blob <code>4c62805c441f6aab92015abb154a814f4b742735</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/9dd571c4d54f913921bcd6b535f324ce69d4ac39/AI_NEW_REPO_MEMORY_LOADER.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/9dd571c4d54f913921bcd6b535f324ce69d4ac39/AI_NEW_REPO_MEMORY_LOADER.md</code></li><li><a href="https://github.com/Ventusltd/spiders/blob/9dd571c4d54f913921bcd6b535f324ce69d4ac39/species/genome-spider/receipts/LATEST.json">species/genome-spider/receipts/LATEST.json</a><br>Blob <code>a92448e75a6a0832291a0ec32450b776034ce439</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/9dd571c4d54f913921bcd6b535f324ce69d4ac39/species/genome-spider/receipts/LATEST.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/9dd571c4d54f913921bcd6b535f324ce69d4ac39/species/genome-spider/receipts/LATEST.json</code></li></ul></section><section><h2>Ventusltd/vedic-</h2><p>Branch: main · Commit time: 2026-12-05T17:25:23Z</p><p>Commit <code>1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0</code><br>Tree <code>6f0e28a8786a096833e930ba8b5fb0b125facf42</code></p><ul><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">data/satnav-source-contracts.json</a><br>Blob <code>14f9e6991c887b970849085eba2f006041f73217</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json</code></li><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">docs/PAGED-COMMAND-REUSE.md</a><br>Blob <code>7b100d3edcaae9c7895abb17ebbb7dec742b5eab</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md</code></li></ul></section><section><h2>Ventusltd/ventus-grid-engine</h2><p>Branch: main · Commit time: 2026-11-29T15:10:36Z</p><p>Commit <code>ad566356a44e006682e956483d569f31ddbb9630</code><br>Tree <code>518d1e81b8807f4103896468f6a8296d256a4756</code></p><ul><li><a href="https://github.com/Ventusltd/ventus-grid-engine/blob/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">deeplink/contract.js</a><br>Blob <code>c0c9103f9198d2e8c76221fdc5138ad1e1f1da73</code><br><a href="https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js</code></li></ul></section></main></body></html>
+1096397	    import(new URL('tools/satnav/line/orient16-recovery-safe-testcode03.mjs',root)),
+1096415	      #satnav-walk-actions select{min-height:44px;min-width:0;width:100%;border:1px solid #367078;border-radius:6px;background-color:#081820;color:#e4f7f7;font:inherit;color-scheme:dark;appearance:none;-webkit-appearance:none;padding-right:20px;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2710%27 height=%276%27%3E%3Cpath fill=%27%23e4f7f7%27 d=%27M0 0h10L5 6z%27/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 6px center}
+1096447	    const parameters = new URLSearchParams(location.search);
+1096448	    const pilot = parameters.get('routing-pilot');
+1096449	    const crs = parameters.get('cc001-crs') ?? 'EPSG:27700';
+1096450	    const national = pilot === 'cc001' && ['EPSG:27700', 'EPSG:2157'].includes(crs);
+1096451	    let cc001;
+1096452	    const provider = national ? async request => {
+1096453	      const {createCc001WalkingPilot} = await import(new URL('tools/satnav/regional/cc001-walking-pilot-testcode03.mjs',root));
+1096454	      request.signal?.throwIfAborted();
+1096455	      cc001 ??= createCc001WalkingPilot(crs);
+1096456	      return cc001(request);
+1096457	    } : pilot === 'oxford' ? createSnapshotProvider({maths:api.maths}) : null;
+1096458	    const unsupported = () => mode.value !== 'direct' && !(routed() && provider && (!national || mode.value === 'walking'));
+1096606	      const label=(mode.value==='walking'?'Walking · mapped distance':objective.value==='fastest'?'Driving · estimated time':'Driving · mapped distance')+(national ? ' · CC-001 walking pilot · OpenStreetMap contributors · ODbL 1.0 · coverage and access unverified' : ' · Oxford pilot · '+snapshot.attribution);
+1096613	          return (national&&snapshot.instruction.junction
+1096614	            ? 'Turn '+snapshot.instruction.junction.kind+' in '+Math.max(1,Math.round(snapshot.instruction.junction.distanceM))+' m · '
+1096615	            : '')+label+' · '+distance(snapshot.instruction.remainingM)+' remaining · snapshot only · check access · no live traffic';
+1097099	    if (!followCamera || panel.dataset.simulating === 'true') return; // A gesture may precede the first usable fix.
+1097119	        const next = Object.freeze({longitude,latitude,accuracyM,altitudeM:altitude,altitudeAccuracyM:altitudeAccuracy,timestampMs:position.timestamp, speed:Number.isFinite(speed)&&speed>=0?speed:null,
+1097330	void import(new URL('tools/satnav/regional/cc001-speedometer-units-testcode03u.mjs',new URL('../../../',location.href)));
+1097340	 const {createHeadingDisplay}=await import(new URL('tools/satnav/orientation/heading-display-testcode06h.mjs',root));
+1097364	  const toggle=controls.querySelector('#field-compass-toggle'),reading=controls.querySelector('#field-compass-reading'),arrow=card.querySelector('#orient17a-arrow'),rose=card.querySelector('#orient17a-rose'),label=card.querySelector('#orient17a-label'),distance=card.querySelector('#orient17a-distance'),reason=card.querySelector('small');
+1097366	  const filter=createHeadingFilter(),reference=createReference(),eventClock=createEventClock(),display=createHeadingDisplay();let priorLabel=null;
+1097384	   // Render the measured magnetic rose independently of the stricter true turn arrow.
+1097385	   const shown=display.read(now,screenAngle());
+1097386	   const hasHeading=Number.isFinite(shown);
+1097388	   if(hasHeading)rose.setAttribute('transform','rotate('+(-shown)+' 60 60)');else rose.removeAttribute('transform');
+1097396	  function invalidate(){display.reset();resetHeading();frame=screenAngle();eventClock.reset();render();}
+1097397	  function stop(status='stopped'){epoch++;if(handler){window.removeEventListener('deviceorientation',handler);window.removeEventListener('deviceorientationabsolute',handler);}handler=null;display.reset();resetHeading();state=status;toggle.setAttribute('aria-pressed','false');reading.textContent='Compass '+status;render();}
+1097420	     if(empty||event.webkitCompassHeading==null&&event.webkitCompassAccuracy==null){render();return;}
+1097424	     display.push(obs);
+1097442	void import(new URL('tools/satnav/regional/cc001-speedometer-controls-testcode05c.mjs',new URL('../../../',location.href)));
+1097443	    // Normal GridAtlas entry supports mapped walking on demand. Preserve explicit lab links.
+1097444	    const crs = pilot === 'cc001' ? (parameters.get('cc001-crs') ?? 'EPSG:27700') : 'EPSG:27700';
+1097445	    const national = (pilot === null || pilot === 'cc001') && ['EPSG:27700', 'EPSG:2157'].includes(crs);
+1097463	const approved216=['202612062355','202612082107','202612082246','202612120208'].includes(live.generation)&&['pipeline-vicinity-button','uk-offtakers-overlay'].every(id=>{
+1097521	const LATER = ['202612062355','202612082107','202612082246','202612120208'].includes(live.generation);
+1097555	assert.equal(live.composition_version, live.generation === '202612120208' ? 'v9.216.6' : live.generation === '202612082246' ? 'v9.216.2' : live.generation === '202612082107' ? 'v9.216.1' : LATER ? 'v9.216' : 'v9.197');
+1097686	} else if (live.generation === '202612120208') {
+1097687	  // This exact successor can replace three instrument cartridges only.
+1097688	  const candidate = read('atlas/manifests/202612120208-composition.json').toString();
+1097689	  const changed = {
+1097690	  "satnav-waypoint-map": "95c9f69e838de0add1874040796179c9d0ab27cb8bb77190e9637c765b09f80a",
+1097691	  "satnav-field-compass": "ca93707ffc4d7e96ddbf41540153c2bd85fb0b4e63351946048f6d0a366a2957",
+1097692	  "satnav-start-walk": "cb9b04dcda4f5a135ce73eefd7fef45fe59c5a4191318f7b4092381fddfb4dcd"
+1097694	  assert.equal(live.previous_generation, prior.generation);
+1097695	  assert.equal(read('atlas/current.json').toString(), deriveCurrent(candidate));
+1097696	  assert.deepEqual(live.cartridge_order, prior.cartridge_order);
+1097697	  assert.deepEqual(live.shell, prior.shell);
+1097698	  for (const before of prior.cartridges) {
+1097699	    const current = live.cartridges.find(x => x.id === before.id);
+1097700	    if (!Object.hasOwn(changed, before.id)) assert.deepEqual(current, before, before.id);
+1097702	      assert.equal(current.generation, live.generation, before.id);
+1097703	      assert.equal(current.sha256, changed[before.id], before.id);
+1097704	      assert.equal(current.path, './modules/' + live.generation + '-' + before.id + '.js');
+1097705	    const bytes = read(resolve('atlas', current.path));
+1097706	    assert.equal(hash(bytes), current.sha256, current.id);
+1097707	    assert.equal(bytes.length, current.bytes, current.id);
+1097708	  for (const p of prior.runtime_dependency_pins)
+1097709	    assert.deepEqual(live.runtime_dependency_pins.find(x => x.path === p.path), p);
+1097710	  for (const p of live.runtime_dependency_pins) {
+1097711	    const bytes = read(p.path);
+1097712	    assert.equal(hash(bytes), p.sha256, p.path);
+1097713	    assert.equal(bytes.length, p.bytes, p.path);
+1097727	const G='202612120039',P='202612082107',read=p=>readFileSync(p),json=p=>JSON.parse(read(p)),sha=b=>createHash('sha256').update(b).digest('hex');
+1097728	const raw=read('atlas/manifests/'+G+'-composition.json').toString(),m=JSON.parse(raw),base=json('atlas/manifests/'+P+'-composition.json');
+1097729	assert.equal(m.previous_generation,P);
+1097730	assert.equal(m.acceptance.full_application_copies_created,0);
+1097731	assert.equal(read('atlas/v/'+G+'/current.json').toString(),rerootForPreview(deriveCurrent(raw)));
+1097732	assert.deepEqual(read('atlas/v/'+G+'/index.html'),read('atlas/index.html'));
+1097733	assert.deepEqual(m.cartridge_order,base.cartridge_order);
+1097734	assert.deepEqual(m.shell,base.shell);
+1097735	for(const c of m.cartridges){const b=read('atlas/'+c.path);assert.equal(sha(b),c.sha256,c.id);assert.equal(b.length,c.bytes,c.id);if(!['satnav-waypoint-map','satnav-start-walk'].includes(c.id))assert.deepEqual(c,base.cartridges.find(x=>x.id===c.id),c.id);}
+1097736	for(const d of m.runtime_dependency_pins){const b=read(d.path);assert.equal(sha(b),d.sha256,d.path);assert.equal(b.length,d.bytes,d.path);}
+1097737	assert.equal(m.cartridges.find(c=>c.id==='satnav-start-walk').sha256,'be7f079d97f9dac96b97b4614eefa74aca4285fe1e31f3075a348be9d58e1891');
+1097738	console.log('PASS satnav-start-walk pinned preview; live shell, ordering and all other cartridges unchanged');
+1097739	assert.equal(m.cartridges.find(c=>c.id==='satnav-waypoint-map').sha256,'a84cb18ecf61ef203ca9ba00215c78de7f0a736f435019b7878ffe2c823f9d5c');
+1097740	console.log('PASS satnav-waypoint-map pinned preview; live shell, ordering and all other cartridges unchanged');
+1097741	const G='202612120102',P='202612082107',read=p=>readFileSync(p),json=p=>JSON.parse(read(p)),sha=b=>createHash('sha256').update(b).digest('hex');
+1097742	for(const c of m.cartridges){const b=read('atlas/'+c.path);assert.equal(sha(b),c.sha256,c.id);assert.equal(b.length,c.bytes,c.id);if(!['satnav-waypoint-map','satnav-start-walk','satnav-field-compass'].includes(c.id))assert.deepEqual(c,base.cartridges.find(x=>x.id===c.id),c.id);}
+1097743	assert.equal(m.cartridges.find(c=>c.id==='satnav-field-compass').sha256,'ca93707ffc4d7e96ddbf41540153c2bd85fb0b4e63351946048f6d0a366a2957');
+1097744	console.log('PASS satnav-field-compass pinned preview; live shell, ordering and all other cartridges unchanged');
+1097745	assert.equal(m.cartridges.find(c=>c.id==='satnav-waypoint-map').sha256,'95c9f69e838de0add1874040796179c9d0ab27cb8bb77190e9637c765b09f80a');
+1097746	const G='202612120203',P='202612082107',read=p=>readFileSync(p),json=p=>JSON.parse(read(p)),sha=b=>createHash('sha256').update(b).digest('hex');
+1097747	assert.equal(m.cartridges.find(c=>c.id==='satnav-start-walk').sha256,'cb9b04dcda4f5a135ce73eefd7fef45fe59c5a4191318f7b4092381fddfb4dcd');
+1097748	const G='202612120208',P='202612082107',read=p=>readFileSync(p),json=p=>JSON.parse(read(p)),sha=b=>createHash('sha256').update(b).digest('hex');
+1097809	    const maneuvers=Array.isArray(result.maneuvers)?result.maneuvers.filter(s=>['left','right'].includes(s.kind)&&
+1097810	      Number.isSafeInteger(s.offsetMm)&&s.offsetMm>0&&Number.isInteger(s.vertexIndex)&&s.vertexIndex>0&&s.vertexIndex<coords.length-1&&
+1097811	      point(s.coordinate)&&s.coordinate.every((n,i)=>n===coords[s.vertexIndex][i])):[];
+1097812	    route={geometry,locate,maneuvers,graphRevision:result.graphRevision};
+1097840	  const next=mode==='walking'&&route.maneuvers.find(s=>s.offsetMm/1000>p.progressM&&s.offsetMm/1000-p.progressM<=65);
+1097841	  const junction=next?{kind:next.kind,distanceM:next.offsetMm/1000-p.progressM}:null;
+1097842	  output={kind:'route',junction,remainingM:p.remainingM,segmentIndex:p.segmentIndex,next:route.geometry.coordinates[p.segmentIndex+1].slice(),graphRevision:route.graphRevision};
+1097857	// Decorative magnetic rose, separate from the stricter true turn/arrow calculation.
+1097858	const delta=(a,b)=>((a-b+180)%360+360)%360-180;
+1097859	export function createHeadingDisplay({tauMs=95,freshMs=900,maxStepDeg=24}={}){
+1097860	 let state=null;
+1097861	 function reset(){state=null;}
+1097863	  if(!o||o.reference!=='magnetic'||!Number.isFinite(o.degrees)||!Number.isFinite(o.timestampMs)
+1097864	    ||!Number.isFinite(o.accuracyDeg)||o.accuracyDeg<=0||o.accuracyDeg>25){reset();return;}
+1097865	  if(state&&o.timestampMs<=state.timestampMs)return;
+1097866	  const dt=state?o.timestampMs-state.timestampMs:Infinity;
+1097867	  if(!state||dt>freshMs||state.frame!==o.frame||state.provenance!==o.provenance)
+1097868	   state={...o,display:o.degrees};
+1097870	   const step=(1-Math.exp(-dt/tauMs))*delta(o.degrees,state.display);
+1097871	   state={...o,display:state.display+Math.max(-maxStepDeg,Math.min(maxStepDeg,step))};
+1097872	 function read(t,frame){
+1097873	  if(!state||state.frame!==frame||!Number.isFinite(t)||t<state.timestampMs||t-state.timestampMs>freshMs)return null;
+1097874	  return state.display;
+1097875	 return {reset,push,read};
+1097876	// Re-use actual native controls; no new route controller or sensor listener.
+1097877	export function mountControlsDock(){
+1097878	 const D=document,W=window,$=id=>D.getElementById(id);
+1097879	  const dock=$('g203-native-dock'), speedToggle=$('speed-toggle'), compassToggle=$('field-compass-toggle');
+1097880	  const speed=$('speed-card'),compass=$('orient17a-direction');
+1097881	  if(!dock||!speedToggle||!compassToggle||!speed||!compass)return false;
+1097882	  if($('cc001-controls-toggle'))return true;
+1097883	  const button=D.createElement('button');
+1097884	  button.id='cc001-controls-toggle';button.type='button';button.textContent='Controls';
+1097885	  button.setAttribute('aria-expanded','false');button.setAttribute('aria-controls',dock.id);
+1097886	  const launches=D.createElement('div');launches.id='cc001-instrument-launchers';
+1097887	  launches.setAttribute('role','group');launches.setAttribute('aria-label','Compass and speedometer');
+1097888	  D.body.append(button,launches);launches.append(compassToggle,speedToggle);
+1097889	  speedToggle.textContent='Speed';speedToggle.setAttribute('aria-label','Speedometer');
+1097890	  function menu(open,focus=false){
+1097891	   dock.dataset.controlsMenu=open?'open':'closed';dock.inert=!open;
+1097892	   button.setAttribute('aria-expanded',String(open));
+1097893	   if(focus)(open?$('satnav-toggle'):button)?.focus({preventScroll:true});
+1097894	  function place(){
+1097895	   const editing=D.activeElement===$('search-input');
+1097896	   launches.dataset.editing=String(editing);
+1097897	   speedToggle.hidden=!speed.hidden;
+1097898	   compassToggle.hidden=!compass.hidden;
+1097899	   launches.hidden=Boolean(speedToggle.hidden&&compassToggle.hidden);
+1097900	   const h=launches.hidden?0:launches.getBoundingClientRect().height+5;
+1097901	   const drawSpeed=!speed.hidden&&!speed.hasAttribute('data-expanded');
+1097902	   const drawCompass=!compass.hidden&&!compass.hasAttribute('data-expanded');
+1097903	   D.documentElement.style.setProperty('--cc001-instrument-bottom',Math.ceil(h)+'px');
+1097904	   D.documentElement.style.setProperty('--cc001-instrument-stack',drawSpeed?Math.ceil(speed.getBoundingClientRect().height+5)+'px':'0px');
+1097905	   D.documentElement.style.setProperty('--cc001-instrument-right',drawCompass?Math.ceil(compass.getBoundingClientRect().width+5)+'px':'0px');
+1097906	  let scheduled=0;
+1097907	  function queue(){if(!scheduled)scheduled=requestAnimationFrame(()=>{scheduled=0;place();});}
+1097908	  const mo=new MutationObserver(queue);
+1097909	  for(const el of [speed,compass])mo.observe(el,{attributes:true,attributeFilter:['hidden','data-expanded']});
+1097910	  const ro=new ResizeObserver(queue);
+1097911	  for(const el of [speed,compass,launches])ro.observe(el);
+1097912	  W.addEventListener('resize',queue,{passive:true});
+1097913	  W.visualViewport?.addEventListener('resize',queue,{passive:true});
+1097914	  $('search-input')?.addEventListener('focus',queue);
+1097915	  $('search-input')?.addEventListener('blur',queue);
+1097916	  button.addEventListener('click',()=>menu(dock.dataset.controlsMenu!=='open',true));
+1097917	  dock.addEventListener('click',e=>{
+1097918	   if(!e.target.closest('button'))return;
+1097919	   // The individual controls keep their own actions and may stop bubbling.
+1097920	   setTimeout(()=>menu(false,dock.contains(D.activeElement)),0);
+1097922	  D.addEventListener('keydown',e=>{if(e.key==='Escape'&&dock.dataset.controlsMenu==='open'){e.preventDefault();menu(false,true);}});
+1097923	  D.addEventListener('pointerdown',e=>{if(dock.dataset.controlsMenu==='open'&&!dock.contains(e.target)&&!button.contains(e.target))menu(false);});
+1097924	  function host(){
+1097925	   const at=D.fullscreenElement||D.webkitFullscreenElement||D.body;
+1097926	   if(button.parentElement!==at)at.append(button,launches);
+1097927	   menu(false);queue();
+1097928	  for(const name of ['fullscreenchange','webkitfullscreenchange'])D.addEventListener(name,host);
+1097929	  const style=D.createElement('style');style.textContent=`
+1097930	   :root{--cc001-controls-base:max(8px,env(safe-area-inset-bottom,0px));--cc001-controls-right:max(8px,env(safe-area-inset-right,0px));}
+1097931	   #cc001-controls-toggle,#cc001-instrument-launchers>button{box-sizing:border-box;min-height:44px;padding:0 8px;background:#081820ed;border:1px solid #367078;border-radius:8px;color:#e4f7f7;font:600 12px system-ui;pointer-events:auto;touch-action:manipulation}
+1097932	   #cc001-controls-toggle{position:fixed;left:max(8px,env(safe-area-inset-left,0px));bottom:var(--cc001-controls-base);z-index:10031}
+1097933	   #cc001-controls-toggle[aria-expanded="true"]{background:#123239;border-color:#70dadd}
+1097934	   #cc001-controls-toggle:focus-visible,#cc001-instrument-launchers>button:focus-visible{outline:2px solid white}
+1097935	   #g203-native-dock[data-controls-menu="closed"]{display:none!important}
+1097936	   #g203-native-dock[data-controls-menu="open"]{bottom:calc(var(--cc001-controls-base) + 49px)!important;width:min(210px,calc(100vw - 104px))!important}
+1097937	   #cc001-instrument-launchers{z-index:10031;position:fixed;right:var(--cc001-controls-right);bottom:var(--cc001-controls-base);display:grid;gap:4px;width:92px}
+1097938	   #cc001-instrument-launchers[hidden],#cc001-instrument-launchers>button[hidden],#cc001-instrument-launchers[data-editing="true"]{display:none!important}
+1097939	   #speed-card:not([data-expanded]),#orient17a-direction:not([data-expanded]){top:auto!important;right:var(--cc001-controls-right)!important}
+1097940	   #speed-card:not([data-expanded]){bottom:calc(var(--cc001-controls-base) + var(--cc001-instrument-bottom,0px))!important}
+1097941	   #orient17a-direction:not([data-expanded]){bottom:calc(var(--cc001-controls-base) + var(--cc001-instrument-bottom,0px) + var(--cc001-instrument-stack,0px))!important}
+1097942	   body:has(#search-input:focus) :is(#speed-card,#orient17a-direction):not([data-expanded]){visibility:hidden}
+1097943	   @media(orientation:landscape) and (max-height:480px){
+1097944	     #orient17a-direction:not([data-expanded]){bottom:calc(var(--cc001-controls-base) + var(--cc001-instrument-bottom,0px))!important}
+1097945	     #speed-card:not([data-expanded]){right:calc(var(--cc001-controls-right) + var(--cc001-instrument-right,0px))!important}
+1097946	  D.head.append(style);menu(false);place();return true;
+1097947	 if(!mount()){
+1097948	  const observer=new MutationObserver(()=>{if(mount())observer.disconnect();});
+1097949	  observer.observe(D.body,{childList:true,subtree:true});
+1097950	import { regionalWindow } from '../../vedic/regional-core.mjs';
+1097951	import { readVerifiedShard } from '../../vedic/regional-io.mjs';
+1097952	import { decodeCc001Parquet } from './cc001-parquet.mjs';
+1097954	const CRS = new Map([['EPSG:27700', { code: 0, folder: 'gb' }], ['EPSG:2157', { code: 1, folder: 'itm' }]]);
+1097955	const utf8 = new TextDecoder('utf-8', { fatal: true });
+1097956	const PITCH = 2048;
+1097957	const MAX_WINDOW_METRES = 30_000;
+1097958	const MAX_CELL_COUNT = 256;
+1097959	const MAX_PART_BYTES = 5_000_000;
+1097960	const MAX_COLUMN_BYTES = 2_000_000;
+1097961	const MAX_MANIFEST_BYTES = 2_000_000;
+1097962	const MAX_CELL_BYTES = 5_000_000;
+1097963	const MAX_CELL_ROWS = 100_000;
+1097964	const MAX_WINDOW_BYTES = 90_000_000;
+1097965	const CONCURRENT_SHARDS = 2;
+1097966	function need(condition, reason) {
+1097967	  if (!condition) throw new Error('CC-001 ' + reason);
+1097968	function storedEntry(entry, url, maxBytes) {
+1097969	  need(Number.isSafeInteger(entry?.bytes) && entry.bytes > 0 && entry.bytes <= maxBytes
+1097970	    && typeof entry.sha256 === 'string' && /^[a-f0-9]{64}$/.test(entry.sha256), 'invalid shard identity');
+1097971	  return Object.freeze({ url, bytes: entry.bytes, sha256: entry.sha256 });
+1097972	function exactManifestUrl(value) {
+1097974	  const unescapedEquals = value.replace(/%3d/gi, '=');
+1097975	  need(url.href === value && /^https:\/\/raw\.githubusercontent\.com\/[\w.-]+\/[\w.-]+\/[a-f0-9]{40}\/[\w.=/\-]+\/manifest\.json$/.test(unescapedEquals),
+1097976	    'manifest URL must pin a Git commit');
+1097978	function cellKey(i, j) {
+1097979	  return i + '/' + j;
+1097980	function parseManifest(manifest, url) {
+1097981	  need(manifest?.schema === 'cc001.roads.federation.v1' && /^[a-f0-9]{12}$/.test(manifest.generation)
+1097982	    && manifest.cell_size_m === PITCH && Array.isArray(manifest.origin_m) && manifest.origin_m.length === 2
+1097983	    && manifest.origin_m.every(value => value === 0), 'invalid generation or lattice');
+1097984	  need(url.pathname.replace(/%3d/gi, '=').endsWith('/generation=' + manifest.generation + '/manifest.json'), 'generation path mismatch');
+1097985	  need(Array.isArray(manifest.repositories) && manifest.repositories.length === 10, 'invalid federation repositories');
+1097986	  const repositories = new Map();
+1097987	  const prefix = 'data/cc001-road-federation/' + manifest.generation;
+1097988	  for (const repo of manifest.repositories) {
+1097989	    need(/^Ventusltd\/[\w.-]+$/.test(repo?.repository) && /^[a-f0-9]{40}$/.test(repo.commit)
+1097990	      && repo.prefix === prefix && !repositories.has(repo.repository.toLowerCase()), 'invalid or duplicate repository');
+1097991	    repositories.set(repo.repository.toLowerCase(), RAW + repo.repository + '/' + repo.commit + '/' + prefix + '/');
+1097992	  need(Array.isArray(manifest.columns) && manifest.columns.length > 0 && manifest.columns.length <= 2048,
+1097993	    'invalid federation column count');
+1097994	  const columns = new Map();
+1097995	  for (const column of manifest.columns) {
+1097996	    need(CRS.has(column?.crs) && Number.isSafeInteger(column.i)
+1097997	      && column.path === 'columns/' + column.crs.slice(5) + '/' + column.i + '.jsonl', 'invalid column identity');
+1097998	    const key = column.crs + '/' + column.i;
+1097999	    need(!columns.has(key), 'duplicate column');
+1098000	    columns.set(key, storedEntry(column, new URL(column.path, url).href, MAX_COLUMN_BYTES));
+1098001	  const knownCells = manifest.quarantine?.known_cell_keys;
+1098002	  need(Array.isArray(knownCells) && knownCells.length === manifest.quarantine.known_affected_cells,
+1098003	    'invalid quarantine inventory');
+1098004	  const quarantine = new Set();
+1098005	  for (const cell of knownCells) {
+1098006	    need(CRS.has(cell?.crs) && Number.isSafeInteger(cell.i) && Number.isSafeInteger(cell.j), 'invalid quarantine cell');
+1098007	    const key = cell.crs + '/' + cellKey(cell.i, cell.j);
+1098008	    need(!quarantine.has(key), 'duplicate quarantine cell');
+1098009	    quarantine.add(key);
+1098010	  return { repositories, columns, quarantine };
+1098011	function parseColumn(bytes, col, repositories) {
+1098013	  const { crs, i } = col;
+1098014	  const folder = CRS.get(crs).folder;
+1098015	  const lines = utf8.decode(bytes).split('\n');
+1098016	  if (lines.at(-1) === '') lines.pop();
+1098018	    const row = JSON.parse(line);
+1098019	    need(row?.crs === crs && row.i === i && Number.isSafeInteger(row.j) && !rows.has(row.j), 'wrong or duplicate cell in column');
+1098020	    const base = typeof row.repository === 'string' && repositories.get(row.repository.toLowerCase());
+1098021	    need(base && Array.isArray(row.parts) && row.parts.length, 'missing repository or cell parts');
+1098022	    const parts = row.parts.map((part, seq) => {
+1098023	      const path = folder + '/' + i + '/' + row.j + '/part-' + String(seq).padStart(5, '0') + '.parquet';
+1098024	      need(part?.path === path, 'cell part sequence or path mismatch');
+1098025	      return storedEntry(part, base + path, MAX_PART_BYTES);
+1098026	    const cellBytes = parts.reduce((sum, part) => sum + part.bytes, 0);
+1098027	    need(cellBytes <= MAX_CELL_BYTES, 'cell byte budget exceeded');
+1098028	    rows.set(row.j, Object.freeze({
+1098029	      crs, i, j: row.j, repository: row.repository, bytes: cellBytes, parts: Object.freeze(parts)
+1098032	async function readBatches(items, read, signal) {
+1098033	  signal?.throwIfAborted();
+1098035	  const activeSignal = signal ? AbortSignal.any([signal, controller.signal]) : controller.signal;
+1098038	    for (let i = 0; i < items.length; i += CONCURRENT_SHARDS) {
+1098039	      const batch = items.slice(i, i + CONCURRENT_SHARDS);
+1098040	      const settled = await Promise.allSettled(batch.map(async item => {
+1098042	          return await read(item, activeSignal);
+1098044	          controller.abort(error);
+1098045	          throw error;
+1098047	      if (controller.signal.aborted) throw controller.signal.reason;
+1098048	      activeSignal.throwIfAborted();
+1098049	      results.push(...settled.map(item => item.value));
+1098052	    controller.abort();
+1098053	function validateRecords(records, cell) {
+1098054	  need(records.length > 0 && records.length <= MAX_CELL_ROWS, 'cell row budget or empty cell');
+1098055	  const ordinal = new Map([['nodes', 0], ['ways', 0], ['relations', 0]]);
+1098058	    const kind = row?.record_type;
+1098059	    const key = kind + '/' + row?.osm_id;
+1098060	    const expected = ordinal.get(kind);
+1098061	    need(row?.crs === CRS.get(cell.crs).code && row.tile_i === cell.i && row.tile_j === cell.j
+1098062	      && expected !== undefined && (row.source_ordinal === expected || row.source_ordinal === BigInt(expected))
+1098063	      && typeof row.osm_id === 'string' && /^\d+$/.test(row.osm_id) && typeof row.record_json === 'string'
+1098064	      && typeof row.geometric === 'boolean' && typeof row.primary_owner === 'boolean'
+1098065	      && !ids.has(key), 'cell record identity, ownership or ordinal mismatch');
+1098066	    ids.add(key);
+1098067	    ordinal.set(kind, expected + 1);
+1098069	 * Open one immutable national generation. A window plan records every absent index cell.
+1098070	 * Read cells as an async iterator to avoid retaining an entire window of raw Parquet.
+1098072	export async function openCc001Federation({
+1098073	  manifest: manifestEntry, fetcher = globalThis.fetch, subtle = globalThis.crypto?.subtle,
+1098074	  signal, decodePart = decodeCc001Parquet
+1098076	  const url = exactManifestUrl(manifestEntry?.url);
+1098077	  const fetchShard = (entry, activeSignal) => readVerifiedShard(entry, {
+1098078	    signal: activeSignal, subtle,
+1098079	    fetcher: (address, options) => fetcher(address, { ...options, referrerPolicy: 'no-referrer' })
+1098080	  const manifestBytes = await fetchShard(storedEntry(manifestEntry, url.href, MAX_MANIFEST_BYTES), signal);
+1098081	  const manifest = JSON.parse(utf8.decode(manifestBytes));
+1098082	  const { repositories, columns, quarantine } = parseManifest(manifest, url);
+1098083	  const isQuarantinedCell = (crs, i, j) => quarantine.has(crs + '/' + cellKey(i, j));
+1098084	  const plans = new WeakSet();
+1098085	  async function planWindow({ crs, center, width = MAX_WINDOW_METRES, signal } = {}) {
+1098086	    signal?.throwIfAborted();
+1098087	    need(CRS.has(crs) && Number.isFinite(width) && width > 0 && width <= MAX_WINDOW_METRES, 'unsupported window');
+1098088	    const wanted = regionalWindow(center, { pitch: PITCH, width, maxTiles: MAX_CELL_COUNT });
+1098089	    const selectedColumns = [...new Set(wanted.map(tile => tile.i))].filter(i => columns.has(crs + '/' + i));
+1098090	    const loaded = new Map(await readBatches(selectedColumns, async (i, activeSignal) => {
+1098091	      const bytes = await fetchShard(columns.get(crs + '/' + i), activeSignal);
+1098092	      return [i, parseColumn(bytes, { crs, i }, repositories)];
+1098093	    }, signal));
+1098095	    const missingCells = [];
+1098096	    const affectedCells = [];
+1098097	    let bytes = 0;
+1098098	    let parts = 0;
+1098099	    for (const { i, j } of wanted) {
+1098100	      if (isQuarantinedCell(crs, i, j)) affectedCells.push(Object.freeze({ crs, i, j }));
+1098101	      const cell = loaded.get(i)?.get(j);
+1098102	      if (cell) {
+1098103	        cells.push(cell);
+1098104	        bytes += cell.bytes;
+1098105	        parts += cell.parts.length;
+1098106	        missingCells.push(Object.freeze({ crs, i, j }));
+1098107	    need(bytes <= MAX_WINDOW_BYTES, 'window transport exceeds budget');
+1098108	    const plan = Object.freeze({
+1098109	      generation: manifest.generation, crs, center: Object.freeze([...center]), width,
+1098110	      cells: Object.freeze(cells), missingCells: Object.freeze(missingCells),
+1098111	      affectedCells: Object.freeze(affectedCells), bytes, parts
+1098112	    plans.add(plan);
+1098113	    return plan;
+1098114	  async function* readCells(plan, { signal, order } = {}) {
+1098115	    need(plans.has(plan), 'foreign or invalid window plan');
+1098116	    const ordered = order ? order(plan.cells) : plan.cells;
+1098117	    need(Array.isArray(ordered) && ordered.length === plan.cells.length, 'cell order must preserve exact selection');
+1098118	    const allowed = new Map(plan.cells.map(cell => [cellKey(cell.i, cell.j), cell]));
+1098119	    const cells = ordered.map(cell => {
+1098120	      const key = cellKey(cell?.i, cell?.j);
+1098121	      const match = allowed.get(key);
+1098122	      need(match && match.crs === cell.crs, 'duplicate or foreign ordered cell');
+1098123	      allowed.delete(key);
+1098124	      return match;
+1098126	      signal?.throwIfAborted();
+1098127	      const records = (await readBatches(cell.parts, async (part, activeSignal) => {
+1098128	        const bytes = await fetchShard(part, activeSignal);
+1098129	        return decodePart(bytes, { signal: activeSignal });
+1098130	      }, signal)).flat();
+1098131	      validateRecords(records, cell);
+1098132	      yield { ...cell, records };
+1098134	    generation: manifest.generation, revision: manifestEntry.sha256, planWindow, readCells, isQuarantinedCell,
+1098135	    async *openWindow(options) {
+1098136	      yield* readCells(await planWindow(options), options);
+1098137	// One presentation controller for the existing two native instruments; no sensors/observer ownership.
+1098139	export function mountInstrumentPresentation(speed,compass,unit,readout){
+1098140	 if(speed.dataset.presentation==='mounted')return;
+1098141	 speed.dataset.presentation='mounted';
+1098142	 const root=document.documentElement;
+1098143	 const widgets=[speed,compass];
+1098144	 const targets=['search-input','search-btn','gridatlas-menu-bar'].map($).filter(Boolean);
+1098145	 const buttons=new Map();
+1098146	 const previousAttributes=new Map();
+1098147	 let active=null,invoker=null,queued=0;
+1098148	 const visible=e=>{const a=e.getBoundingClientRect(),c=getComputedStyle(e);return !e.hidden&&c.display!=='none'&&c.visibility!=='hidden'&&a.height>0;};
+1098149	 function layout(){
+1098150	  queued=0;
+1098151	  const top=Math.ceil(Math.max(0,...targets.filter(visible).map(e=>e.getBoundingClientRect().bottom)))+8;
+1098152	  root.style.setProperty('--cc001-instrument-top',top+'px');
+1098153	  const prior=visible(speed)&&!speed.dataset.expanded?speed.getBoundingClientRect().height+6:0;
+1098154	  root.style.setProperty('--cc001-compass-top',Math.ceil(top+prior)+'px');
+1098155	  const side=visible(compass)&&!compass.dataset.expanded?compass.getBoundingClientRect().width+6:0;
+1098156	  root.style.setProperty('--cc001-short-side',Math.ceil(side)+'px');
+1098157	 function queue(){if(!queued)queued=requestAnimationFrame(layout);}
+1098158	 const ro=new ResizeObserver(queue);
+1098159	 [...targets,speed,compass].forEach(x=>ro.observe(x));
+1098160	 addEventListener('resize',queue,{passive:true});
+1098161	 addEventListener('orientationchange',queue,{passive:true});
+1098162	 visualViewport?.addEventListener('resize',queue,{passive:true});
+1098163	 new MutationObserver(queue).observe(document.body,{attributes:true,attributeFilter:['class','style']});
+1098164	 function close({restore=true}={}){
+1098165	  if(!active)return;
+1098166	  const card=active;
+1098167	  active=null;root.removeAttribute('data-instrument-focus');
+1098168	  card.removeAttribute('data-expanded');card.removeAttribute('aria-modal');
+1098169	  const role=previousAttributes.get(card);
+1098170	  if(role===null)card.removeAttribute('role');else card.setAttribute('role',role);
+1098171	  const {tap,back}=buttons.get(card);
+1098172	  tap.setAttribute('aria-expanded','false');
+1098173	  back.hidden=true;
+1098174	  card.querySelector('.instrument-compact-close').hidden=false;
+1098175	  if(restore&&invoker?.isConnected&&!card.hidden)invoker.focus({preventScroll:true});
+1098176	  invoker=null;queue();
+1098177	 function open(card,tap){
+1098178	  if(card.hidden)return;
+1098179	  if(active===card){close();return;}
+1098180	  if(active)close({restore:false});
+1098181	  invoker=tap;
+1098182	  previousAttributes.set(card,card.getAttribute('role'));
+1098183	  active=card;card.dataset.expanded='true';
+1098184	  card.setAttribute('role','dialog');card.setAttribute('aria-modal','true');
+1098185	  root.dataset.instrumentFocus=card.id;
+1098186	  tap.setAttribute('aria-expanded','true');
+1098187	  card.querySelector('.instrument-compact-close').hidden=true;
+1098188	  const back=buttons.get(card).back;back.hidden=false;back.focus({preventScroll:true});
+1098189	 function add(card,tap,closer,name){
+1098190	  tap.setAttribute('aria-haspopup','dialog');tap.setAttribute('aria-expanded','false');
+1098191	  tap.addEventListener('click',()=>open(card,tap));
+1098192	  closer.classList.add('instrument-compact-close');
+1098193	  const back=document.createElement('button');back.type='button';back.className='instrument-back';
+1098194	  back.textContent='Back to map';back.hidden=true;back.addEventListener('click',()=>close());
+1098195	  card.append(back);buttons.set(card,{tap,back});
+1098196	  new MutationObserver(()=>{if(card===active&&card.hidden)close({restore:false});queue();}).observe(card,{attributes:true,attributeFilter:['hidden']});
+1098197	  tap.dataset.instrumentName=name;
+1098198	 const face=compass.querySelector('#orient17a-dial');
+1098199	 const wrapper=document.createElement('button');wrapper.type='button';wrapper.className='compass-dial-expand';
+1098200	 wrapper.setAttribute('aria-label','Expand compass');
+1098201	 face.before(wrapper);wrapper.append(face);
+1098202	 const reference=document.createElementNS('http://www.w3.org/2000/svg','g');
+1098203	 reference.id='compass-fixed-reference';
+1098204	 const ticks=compass.querySelector('#orient17a-rose');reference.innerHTML=ticks.innerHTML;
+1098205	 face.insertBefore(reference,ticks);
+1098206	 const headingState=document.createElement('small');headingState.id='compass-heading-state';
+1098207	 headingState.textContent='No heading';wrapper.after(headingState);
+1098208	 function sense(){headingState.hidden=!ticks.hasAttribute('hidden');}
+1098209	 new MutationObserver(sense).observe(ticks,{attributes:true,attributeFilter:['hidden']});sense();
+1098210	 add(speed,readout,speed.querySelector('#speed-close'),'speedometer');
+1098211	 add(compass,wrapper,compass.querySelector('#cc001-compass-close'),'compass');
+1098212	 document.addEventListener('keydown',e=>{
+1098213	  if(e.key==='Escape'){e.preventDefault();close();return;}
+1098214	  if(e.key!=='Tab')return;
+1098215	  const nodes=Array.from(active.querySelectorAll('button:not(:disabled)')).filter(visible);
+1098216	  if(!nodes.length)return;
+1098217	  const first=nodes[0],last=nodes.at(-1);
+1098218	  if(e.shiftKey&&(document.activeElement===first||!active.contains(document.activeElement))){e.preventDefault();last.focus();}
+1098219	  else if(!e.shiftKey&&(document.activeElement===last||!active.contains(document.activeElement))){e.preventDefault();first.focus();}
+1098221	 document.addEventListener('focusin',e=>{if(active&&!active.contains(e.target))buttons.get(active).back.focus();});
+1098222	 const css=document.createElement('style');css.textContent=`
+1098223	 #speed-card:not([data-expanded]),#orient17a-direction:not([data-expanded]){right:max(7px,env(safe-area-inset-right,0px))!important;width:92px!important;margin:0!important;padding:2px 4px 4px;background:#081820ca;border-radius:10px;gap:0}
+1098224	 #speed-card:not([data-expanded]){top:var(--cc001-instrument-top,115px)!important}
+1098225	 #orient17a-direction:not([data-expanded]){top:var(--cc001-compass-top,115px)!important}
+1098226	 @media(orientation:landscape) and (max-height:480px){
+1098227	  #speed-card:not([data-expanded]){right:calc(max(7px,env(safe-area-inset-right,0px)) + var(--cc001-short-side,0px))!important}
+1098228	  #orient17a-direction:not([data-expanded]){top:var(--cc001-instrument-top,115px)!important}
+1098229	 #speed-card:not([data-expanded]) #speed-value{font-size:21px}
+1098230	 #speed-card:not([data-expanded]) #speed-unit{font-size:9px}
+1098231	 #speed-card:not([data-expanded]) #speed-status,#orient17a-direction:not([data-expanded]) #orient17a-reason,#orient17a-direction:not([data-expanded]) #orient17a-distance,#orient17a-direction:not([data-expanded]) #orient17a-label{display:none}
+1098232	 #speed-card:not([data-expanded])>div,#orient17a-direction:not([data-expanded]) .cc001-compass-head{font-size:8px;min-height:20px}
+1098233	 #speed-card:not([data-expanded]) #speed-close,#orient17a-direction:not([data-expanded]) #cc001-compass-close{font-size:13px;min-width:25px;height:25px;min-height:25px;border:0}
+1098234	 #speed-card:not([data-expanded]) .instrument-unit{min-height:22px;font-size:9px}
+1098235	 @media(max-height:440px){#speed-card:not([data-expanded]),#orient17a-direction:not([data-expanded]){width:76px!important}#speed-card:not([data-expanded]) #speed-value{font-size:17px}}
+1098236	 .compass-dial-expand{pointer-events:auto;cursor:pointer;touch-action:manipulation;display:block;background:none;border:0;padding:0;width:100%;text-align:center;color:inherit}
+1098237	 .compass-dial-expand:focus-visible,.instrument-back:focus-visible{outline:2px solid white}
+1098238	 #compass-fixed-reference{stroke:#b6d4d6;opacity:.72}
+1098239	 #orient17a-dial:has(#orient17a-rose:not([hidden])) #compass-fixed-reference{display:none}
+1098240	 #compass-heading-state{font-size:10px;color:#b6d4d6}
+1098241	 #speed-card .instrument-unit{min-height:36px;margin:.1rem auto 0;border-bottom:1px solid #56868a;padding:0 .35rem}
+1098242	 #speed-card .instrument-back,#orient17a-direction .instrument-back{pointer-events:auto;cursor:pointer;touch-action:manipulation;color:#e4f7f7;border:1px solid #56868a;border-radius:8px;background:#123239;padding:.5rem .8rem;font:600 16px system-ui;min-height:44px;margin:12px auto 0}
+1098243	 #speed-card .instrument-back[hidden],#orient17a-direction .instrument-back[hidden],.instrument-compact-close[hidden]{display:none!important}
+1098244	 :root[data-instrument-focus="speed-card"] #orient17a-direction,:root[data-instrument-focus="orient17a-direction"] #speed-card{visibility:hidden!important}
+1098245	 #speed-card[data-expanded],#orient17a-direction[data-expanded]{position:fixed!important;inset:0!important;z-index:2147481000!important;width:100vw!important;max-width:none!important;height:100dvh!important;max-height:none!important;margin:0!important;border:0;border-radius:0;background:#081820;pointer-events:auto!important;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;padding:env(safe-area-inset-top,0px) 12px env(safe-area-inset-bottom,0px);overflow:auto}
+1098246	 #speed-card[data-expanded] #speed-face,#orient17a-direction[data-expanded] .compass-dial-expand{width:min(76vw,58dvh,420px)}
+1098247	 #orient17a-direction[data-expanded] #orient17a-dial{max-width:none;max-height:58dvh}
+1098248	 #orient17a-direction[data-expanded] .cc001-compass-head,#speed-card[data-expanded]>div{width:min(76vw,420px);font-size:20px;justify-content:center}
+1098249	 #speed-card[data-expanded] #speed-value{font-size:clamp(30px,13vmin,84px)}
+1098250	 #speed-card[data-expanded] #speed-unit{font-size:clamp(16px,4vmin,30px)}
+1098252	 document.head.append(css);layout();
+1098253	// No instruction for ordinary bends, uncertain positions or an unverified junction.
+1098254	// This consumes the same mode-filtered, restrictions-aware graph as routeCandidate.
+1098255	export function walkingJunctionInstructions(graph, path, {initialBearingDeg}) {
+1098256	  if(graph?.mode!=='walking'||graph.issues?.length||typeof graph.turnAllowed!=='function'
+1098257	      ||!Array.isArray(path)||path.length<2||typeof initialBearingDeg!=='function') return [];
+1098258	  const steps=[];
+1098259	  const pos=id=>{const p=graph.sourceVertices.get(id);return p&&Number.isFinite(p.lon)&&Number.isFinite(p.lat)?[p.lon,p.lat]:null;};
+1098260	  const edges=new Map(graph.edges.map(e=>[e.id,e]));
+1098261	  let distanceMm=0;
+1098262	  for(let i=0; i<path.length; i++){
+1098263	    const incoming=edges.get(path[i]);
+1098264	    if(!incoming||!Number.isSafeInteger(incoming.mm)||incoming.mm<=0)return [];
+1098265	    distanceMm+=incoming.mm;
+1098266	    if(!Number.isSafeInteger(distanceMm))return [];
+1098267	    if(i===path.length-1)break;
+1098268	    const outgoing=edges.get(path[i+1]);
+1098269	    if(!outgoing||outgoing.from!==incoming.to||!graph.turnAllowed(incoming.id,outgoing.id))return [];
+1098270	    const a=pos(incoming.from),b=pos(incoming.to),c=pos(outgoing.to);
+1098271	    if(!a||!b||!c)return [];
+1098272	    const hasChoice=(graph.adj.get(incoming.to)??[]).some(alt=>alt.to!==incoming.from&&alt.to!==outgoing.to&&graph.turnAllowed(incoming.id,alt.id));
+1098273	    if(!hasChoice||incoming.mm<3000||outgoing.mm<3000)continue;
+1098274	    const turn=((initialBearingDeg(...b,...c)-initialBearingDeg(...a,...b)+540)%360)-180;
+1098275	    if(Math.abs(turn)>=35&&Math.abs(turn)<=145)
+1098276	      steps.push({kind:turn<0?'left':'right',vertexIndex:i+1,offsetMm:distanceMm,coordinate:b});
+1098278	const rad=Math.PI/180;
+1098279	const freshness=5000;
+1098280	export function motionBetween(a,b){
+1098281	  const dy=(b.latitude-a.latitude)*rad;
+1098282	  const dx=((b.longitude-a.longitude+540)%360-180)*rad*Math.cos((a.latitude+b.latitude)*rad/2);
+1098283	  return {distance:6371008.8*Math.hypot(dx,dy),heading:(Math.atan2(dx,dy)/rad+360)%360};
+1098284	export function speedText(mps,unit){
+1098285	  if(!Number.isFinite(mps)||mps<0)return '—';
+1098286	  const n=mps*(unit==='mph'?3600/1609.344:3.6);
+1098287	  return n.toFixed(Math.round(n*10)<100?1:0);
+1098288	// Use an anchor across fixes so a walk can eventually clear the error envelope.
+1098289	// Keep a *separate* observer for the camera, with no GPS uncertainty.
+1098290	export function createMotion(camera=false){
+1098291	  let anchor,last,position,speed=null,heading=null,derivedAt=0;
+1098292	  function reset(){
+1098293	    anchor=last=position=null;
+1098294	    speed=heading=null;
+1098295	    derivedAt=0;
+1098296	  function read(now=Date.now()){
+1098297	    if(!last||now-last.timestampMs>freshness||now<last.timestampMs){reset();return null;}
+1098298	    return {...position,timestampMs:last.timestampMs,speed,heading};
+1098299	  function update(p,now=Date.now()){
+1098300	    if(!p||!Number.isFinite(p.timestampMs)||p.timestampMs>now||now-p.timestampMs>freshness||
+1098301	       !Number.isFinite(p.latitude)||!Number.isFinite(p.longitude)||Math.abs(p.latitude)>90||
+1098302	       Math.abs(p.longitude)>180||!Number.isFinite(p.accuracyM)||p.accuracyM<0||p.accuracyM>25){
+1098303	      reset();return null;
+1098304	    if(last&&p.timestampMs<=last.timestampMs)return read(now);
+1098305	    if(last&&p.timestampMs-last.timestampMs>freshness)reset();
+1098306	    const reported=!camera&&Number.isFinite(p.speed)&&p.speed>=0?p.speed:null;
+1098307	    const dt=anchor?(p.timestampMs-anchor.timestampMs)/1000:0;
+1098308	    const {distance,heading:bearing}=anchor?motionBetween(anchor,p):{};
+1098309	    const moved=anchor&&distance>(camera?0.02:Math.max(3,anchor.accuracyM+p.accuracyM));
+1098310	    if(reported!==null)speed=reported;
+1098311	    else if(moved){speed=distance/dt;derivedAt=p.timestampMs;}
+1098312	    else if(camera&&anchor||dt>=5)speed=0;
+1098313	    else if(!derivedAt||p.timestampMs-derivedAt>3000)speed=null;
+1098314	    if(!speed)heading=null;
+1098315	    else if(reported!==null&&Number.isFinite(p.heading)&&p.heading>=0&&p.heading<360)heading=p.heading;
+1098316	    else if(moved)heading=bearing;
+1098317	    if(!anchor||moved||camera)anchor=p;
+1098318	    if(!position||moved||camera||reported>0)position={longitude:p.longitude,latitude:p.latitude};
+1098319	    last=p;
+1098320	    return read(now);
+1098321	  return {update,read,reset};
+1098322	const COLUMNS = [
+1098323	  'crs', 'tile_i', 'tile_j', 'record_type', 'osm_id', 'source_ordinal',
+1098324	  'record_json', 'geometric', 'primary_owner'
+1098326	const MAX_ROWS = 100_000n;
+1098327	const MAX_EXPANDED_BYTES = 32 * 1024 * 1024;
+1098328	const PAR1 = 0x50415231;
+1098329	let dependencies;
+1098330	function loadDependencies() {
+1098331	  const node = typeof process !== 'undefined' && Boolean(process.versions?.node);
+1098332	  dependencies ??= Promise.all(node ? [
+1098333	    import('hyparquet'), import('fzstd')
+1098334	  ] : [
+1098335	    import('https://cdn.jsdelivr.net/npm/hyparquet@1.35.0/+esm'),
+1098336	    import('https://cdn.jsdelivr.net/npm/fzstd@0.1.1/esm/index.mjs')
+1098337	  ]).catch(error => {
+1098338	    dependencies = undefined;
+1098340	  return dependencies;
+1098341	export async function decodeCc001Parquet(bytes, { signal } = {}) {
+1098342	  if (!(bytes instanceof Uint8Array) || bytes.length < 12) throw new Error('CC-001 invalid Parquet bytes');
+1098344	  if (view.getUint32(0) !== PAR1 || view.getUint32(bytes.length - 4) !== PAR1) {
+1098345	    throw new Error('CC-001 invalid Parquet magic');
+1098346	  const [{ parquetMetadata, parquetReadObjects }, { decompress }] = await loadDependencies();
+1098347	  const file = bytes.byteOffset === 0 && bytes.byteLength === bytes.buffer.byteLength
+1098348	    ? bytes.buffer : bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength);
+1098349	  const metadata = parquetMetadata(file);
+1098350	  if (metadata.num_rows < 1n || metadata.num_rows > MAX_ROWS
+1098351	    || metadata.schema.length !== COLUMNS.length + 1
+1098352	    || !COLUMNS.every((name, index) => metadata.schema[index + 1].name === name)) {
+1098353	    throw new Error('CC-001 unexpected Parquet columns or row count');
+1098354	  let expanded = 0n;
+1098355	  for (const group of metadata.row_groups) {
+1098356	    for (const column of group.columns) {
+1098357	      const chunk = column.meta_data;
+1098358	      if (chunk?.codec !== 'ZSTD' || chunk.total_uncompressed_size <= 0n) {
+1098359	        throw new Error('CC-001 unexpected Parquet codec or chunk size');
+1098360	      expanded += chunk.total_uncompressed_size;
+1098361	  if (expanded > BigInt(MAX_EXPANDED_BYTES)) throw new Error('CC-001 Parquet expansion budget exceeded');
+1098362	  const records = await parquetReadObjects({
+1098363	    file, metadata, columns: COLUMNS, compressors: {
+1098364	      ZSTD(compressed, uncompressedSize) {
+1098365	        signal?.throwIfAborted();
+1098366	        if (!Number.isSafeInteger(uncompressedSize) || uncompressedSize < 1 || uncompressedSize > MAX_EXPANDED_BYTES) {
+1098367	          throw new Error('CC-001 invalid ZSTD decompression size');
+1098368	        return decompress(compressed, new Uint8Array(uncompressedSize));
+1098369	  if (BigInt(records.length) !== metadata.num_rows) throw new Error('CC-001 Parquet row count mismatch');
+1098371	const CRS = {
+1098372	  'EPSG:27700': '+proj=tmerc +lat_0=49 +lon_0=-2 +k=0.9996012717 +x_0=400000 +y_0=-100000 +ellps=airy +towgs84=446.448,-125.157,542.06,0.150,0.247,0.842,-20.489 +units=m',
+1098373	  'EPSG:2157': '+proj=tmerc +lat_0=53.5 +lon_0=-8 +k=0.99982 +x_0=600000 +y_0=750000 +ellps=GRS80 +units=m',
+1098374	// Matches the geometric definitions and offline datum operation used by the
+1098375	// national PyProj producer. GB uses the seven-parameter OSGB36 transform.
+1098376	export function createCc001Projector(proj4) {
+1098377	  if (typeof proj4 !== 'function') throw new TypeError('Proj4js is required');
+1098378	  const transform = new Map(Object.entries(CRS).map(([crs, definition]) => [
+1098379	    crs, proj4('EPSG:4326', definition),
+1098381	  return (crs, point) => transform.get(crs)?.forward(point);
+1098382	import {buildRoutingGraph, routeCandidate} from '../../vedic/snapshot-routing.mjs';
+1098383	import {walkingJunctionInstructions} from './cc001-junction-instruction-testcode03.mjs';
+1098384	import {initialBearingDeg} from '../vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/vendor/grid-distance-maths/src/geodesy.mjs';
+1098385	import {tileCover} from '../../vedic/regional-core.mjs';
+1098386	const LOCAL_PADDING = 128;
+1098387	const KINDS = ['nodes', 'ways', 'relations'];
+1098388	const MAX_RECORDS = 60000;
+1098389	const EXPANDABLE = new Set([
+1098390	  'unresolved-topology', 'ambiguous-or-identical-snap', 'no-connection-in-snapshot', 'route-exits-admitted-cells',
+1098392	const ATTRIBUTION = 'OpenStreetMap contributors · ODbL 1.0';
+1098393	const key = ({i, j}) => i + '/' + j;
+1098394	const metres = point => point.map(value => Math.round(value * 1000) / 1000);
+1098395	const validPoint = point => Array.isArray(point) && point.length === 2 && point.every(Number.isFinite);
+1098396	const validWgs84 = point => validPoint(point) && Math.abs(point[0]) <= 180 && Math.abs(point[1]) <= 90;
+1098397	export function kuiperFetchOrder(cells, center) {
+1098398	  // Kuiper's uint32 Fibonacci phase and Vogel radius order the exact VEDIC cell set.
+1098399	  // Source: Ventusltd/kuiper-belt index.html at b243e38d4964557458fcaf636fd8d49c799f91a6.
+1098400	  const candidates = [...cells].sort((a, b) => a.i - b.i || a.j - b.j);
+1098401	  const relative = cell => [(cell.i + 0.5) * PITCH - center[0], (cell.j + 0.5) * PITCH - center[1]];
+1098402	  const reach = Math.max(0, ...candidates.map(cell => Math.hypot(...relative(cell))));
+1098403	  const radiusScale = reach / Math.sqrt(candidates.length || 1);
+1098405	  while (candidates.length) {
+1098406	    const k = ordered.length;
+1098407	    const phase = Math.imul(k >>> 0, 2654435769) >>> 0;
+1098408	    const theta = 2 * Math.PI * phase / 4294967296;
+1098409	    const radius = k === 0 ? 0 : Math.sqrt(k + 0.5) * radiusScale;
+1098410	    const target = [Math.cos(theta) * radius, Math.sin(theta) * radius];
+1098411	    let closestIndex = 0;
+1098412	    let closestDistance = Infinity;
+1098413	    for (let i = 0; i < candidates.length; i++) {
+1098414	      const [x, y] = relative(candidates[i]);
+1098415	      const distance = (x - target[0]) ** 2 + (y - target[1]) ** 2;
+1098416	      if (distance < closestDistance) {
+1098417	        closestIndex = i;
+1098418	        closestDistance = distance;
+1098419	    ordered.push(candidates.splice(closestIndex, 1)[0]);
+1098420	  return ordered;
+1098421	function snap(graph, location, maths) {
+1098422	  let best;
+1098423	  let secondDistance = Infinity;
+1098424	  for (const id of graph.active) {
+1098425	    const node = graph.sourceVertices.get(id);
+1098426	    const point = [node.lon, node.lat];
+1098427	    const distance = maths.distanceKm(...location, ...point) * 1000;
+1098428	    if (!Number.isFinite(distance) || distance > 10) continue;
+1098429	    if (!best || distance < best.distance) {
+1098430	      secondDistance = best?.distance ?? Infinity;
+1098431	      best = {id, point, distance};
+1098432	      secondDistance = Math.min(secondDistance, distance);
+1098433	  return best && secondDistance - best.distance > 3 ? best : null;
+1098434	export function createCc001RouteProvider({federation, maths, project}) {
+1098435	  if (typeof federation?.planWindow !== 'function' || typeof federation?.readCells !== 'function' ||
+1098436	      typeof maths?.distanceKm !== 'function' || typeof project !== 'function') {
+1098437	    throw new TypeError('CC-001 requires a verified federation, geodesy and a projected CRS adapter');
+1098439	  return async function route(req) {
+1098440	    active?.abort();
+1098441	    const request = new AbortController();
+1098442	    active = request;
+1098443	    const signal = req.signal ? AbortSignal.any([req.signal, request.signal]) : request.signal;
+1098444	    const fail = reason => ({terminal: true, reason});
+1098445	    const {crs, mode, objective, origin, target, requestId, revision} = req;
+1098446	      if (signal.aborted) return fail('cancelled');
+1098447	      if (!['walking', 'driving'].includes(mode) || !['shortest', 'fastest'].includes(objective) ||
+1098448	          mode === 'walking' && objective !== 'shortest') return fail('unsupported-objective');
+1098449	      if (!['EPSG:27700', 'EPSG:2157'].includes(crs) || !validWgs84(origin) || !validWgs84(target)) {
+1098450	        return fail('unsupported-position');
+1098451	      const fromXY = project(crs, origin);
+1098452	      const toXY = project(crs, target);
+1098453	      if (!validPoint(fromXY) || !validPoint(toXY)) return fail('outside-projected-coverage');
+1098454	      const center = metres(fromXY.map((x, i) => (x + toXY[i]) / 2));
+1098455	      const span = Math.max(...fromXY.map((x, i) => Math.abs(x - toXY[i])));
+1098456	      const expandedWidth = Math.ceil(span + 2 * PITCH);
+1098457	      if (expandedWidth > 30000) return fail('route-window-budget');
+1098458	      const local = await routeWindow(Math.ceil(span + 2 * LOCAL_PADDING), center, fromXY, toXY);
+1098459	      return EXPANDABLE.has(local.reason) ? await routeWindow(expandedWidth, center, fromXY, toXY) : local;
+1098461	      if (signal.aborted || error?.name === 'AbortError') return fail('cancelled');
+1098464	      if (active === request) active = null;
+1098465	    async function routeWindow(width, center, fromXY, toXY) {
+1098466	      const plan = await federation.planWindow({crs, center, width, signal});
+1098467	      const records = Object.fromEntries(KINDS.map(kind => [kind, new Map()]));
+1098468	      const admitted = new Set();
+1098469	      let decoded = 0;
+1098470	      for await (const cell of federation.readCells(plan, {signal, order: cells => kuiperFetchOrder(cells, fromXY)})) {
+1098471	        if (signal.aborted) return fail('cancelled');
+1098472	        if (admitted.has(key(cell))) throw new Error('duplicate CC-001 cell');
+1098473	        admitted.add(key(cell));
+1098474	        for (const row of cell.records) {
+1098475	          if (++decoded > MAX_RECORDS) return fail('route-record-budget');
+1098476	          const population = records[row.record_type];
+1098477	          if (!population) throw new Error('unknown CC-001 record type');
+1098478	          const existing = population.get(row.osm_id);
+1098479	          if (existing !== undefined && existing !== row.record_json) throw new Error('conflicting CC-001 record bytes');
+1098480	          if (existing === undefined) population.set(row.osm_id, row.record_json);
+1098481	      if (!admitted.size) return fail('outside-indexed-coverage');
+1098482	      const endpoints = [fromXY, toXY].map(point => key({i: Math.floor(point[0] / PITCH), j: Math.floor(point[1] / PITCH)}));
+1098483	      if (endpoints.some(id => !admitted.has(id))) return fail('endpoint-cell-not-indexed');
+1098484	      const source = Object.fromEntries(KINDS.map(kind => [
+1098485	        kind, Array.from(records[kind], ([id, json]) => {
+1098486	          const record = JSON.parse(json);
+1098487	          if (record?.id !== id) throw new Error('CC-001 canonical record ID mismatch');
+1098488	          return record;
+1098491	      const graph = buildRoutingGraph(source, mode);
+1098492	      if (graph.issues.length) return fail('unresolved-topology');
+1098493	      const from = snap(graph, origin, maths);
+1098494	      const to = snap(graph, target, maths);
+1098495	      if (!from || !to || from.id === to.id) return fail('ambiguous-or-identical-snap');
+1098496	      const result = routeCandidate(graph, from.id, to.id, objective === 'fastest' ? 'estimated-fastest' : 'shortest', {maxStates: 20000});
+1098497	      if (result.status !== 'candidate' || !result.edges.length || result.edges.length > 2000) {
+1098498	        return fail(result.reason ?? 'route-segment-budget');
+1098499	      const edges = new Map(graph.edges.map(edge => [edge.id, edge]));
+1098500	      const coordinates = [from.point];
+1098501	      const half = width / 2;
+1098502	      const inWindow = point => validPoint(point) && point.every((value, i) => Math.abs(value - center[i]) <= half);
+1098503	      let prevXY = project(crs, from.point);
+1098504	      let at = from.id;
+1098505	      let last = null;
+1098506	      for (const id of result.edges) {
+1098507	        const edge = edges.get(id);
+1098508	        if (!edge || edge.from !== at || last !== null && !graph.turnAllowed(last, id)) {
+1098509	          return fail('invalid-route-chain');
+1098510	        const {lon, lat} = graph.sourceVertices.get(edge.to);
+1098511	        const point = [lon, lat];
+1098512	        const xy = project(crs, point);
+1098513	        if (!inWindow(prevXY) || !inWindow(xy)) return fail('route-exits-admitted-cells');
+1098514	        const crossed = tileCover([metres(prevXY), metres(xy)], {pitch: PITCH, maxTiles: 256});
+1098515	        if (crossed.some(cell => !admitted.has(key(cell)))) return fail('route-exits-admitted-cells');
+1098516	        if (crossed.some(({i, j}) => federation.isQuarantinedCell?.(crs, i, j))) return fail('known-quarantine');
+1098517	        coordinates.push(point);
+1098518	        prevXY = xy;
+1098519	        at = edge.to;
+1098520	        last = id;
+1098521	      if (at !== to.id || signal.aborted) return fail('stale-or-invalid-endpoint');
+1098523	        eligible: true, requestId, revision, graphRevision: federation.revision, generation: federation.generation, crs, mode, objective,
+1098524	        geometry: {type: 'LineString', coordinates}, distanceMm: result.distanceMm, estimatedMs: result.estimatedMs,
+1098525	        maneuvers: walkingJunctionInstructions(graph, result.edges, {initialBearingDeg}),
+1098526	        source: ATTRIBUTION, accessVerified: false, coverageVerified: false, objectiveVerified: false, liveTraffic: false,
+1098528	import {openCc001Federation} from './cc001-federation-provider.mjs';
+1098529	import {createCc001Projector} from './cc001-projector.mjs';
+1098530	import {createCc001RouteProvider} from './cc001-route-provider-testcode03.mjs';
+1098531	import {distanceKm} from '../vendor/9698781539e549deaa6ecaa4a2b34610c1f9fd29/vendor/grid-distance-maths/src/geodesy.mjs';
+1098532	// The caller supplies the Proj4js function and an immutable manifest descriptor.
+1098533	export async function openCc001Satnav({manifest, proj4, fetcher, signal} = {}) {
+1098534	  const project = createCc001Projector(proj4);
+1098535	  const federation = await openCc001Federation({manifest, fetcher, signal});
+1098536	  const route = createCc001RouteProvider({federation, maths: {distanceKm}, project});
+1098537	  return Object.freeze({federation, route});
+1098538	import {createMotion} from './cc001-motion.mjs';
+1098539	import {mountControlsDock} from './cc001-controls-dock-testcode05c.mjs';
+1098540	import {mountInstrumentPresentation} from './cc001-instrument-presentation-testcode04i.mjs';
+1098541	const gps=createMotion(),camera=createMotion(true);
+1098542	const preference='gridatlas.speed.unit';
+1098543	const units=['km/h','mph','m/s'];
+1098544	const factors={'km/h':3.6,mph:3600/1609.344,'m/s':1};
+1098545	let unit='km/h',preferred=null;
+1098546	try{const stored=localStorage.getItem(preference);if(units.includes(stored))preferred=stored;}catch{}
+1098547	const nextUnit=()=>units[(units.indexOf(unit)+1)%units.length];
+1098548	const icon=path=>'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+path+'</svg>';
+1098550	  const panel=$('satnav-compact'),api=panel?.satnavSurvey,mode=$('satnav-walk-mode');
+1098551	  const selector=panel?.querySelector('.cc001-nav-selector');
+1098552	  if(!api||!selector||!mode||!api.getMap())return false;
+1098553	  const map=api.getMap();
+1098554	  selector.insertAdjacentHTML('beforeend',`
+1098555	    <button id="speed-toggle" type="button" aria-controls="speed-card" aria-expanded="false">Speedometer</button>
+1098556	    <button type="button" id="speed-walking">${icon('<circle cx="14" cy="4" r="2"/><path d="M5 12l2-3 5-2 2 4 5 2M12 8l-2 6 5 3 2 5M10 14l-2 5-4 3"/>')}Walking</button>
+1098557	    <button type="button" id="speed-driving">${icon('<path d="M3 17V11L6 5h12l3 6v6ZM3 11h18M5 17v3h2v-3m10 0v3h2v-3M6 14h2m8 0h2"/>')}Driving</button>
+1098558	    <button type="button" id="speed-drone" aria-pressed="false">Drone · simulated</button>`);
+1098559	  const marks=Array.from({length:41},(_,i)=>
+1098560	    '<path transform="rotate('+(-125+6.25*i)+' 80 80)" d="M80 13V'+(i%5?18:23)+'" stroke-width="'+(i%5?1.4:2.6)+'" stroke="'+(i>=36?'#ff946b':i%5?'#79a8ad':'#eaffff')+'"/>').join('');
+1098561	  const card=document.createElement('section');
+1098562	  card.id='speed-card';card.hidden=true;card.setAttribute('aria-label','Speedometer');
+1098563	  card.innerHTML=`<div><strong>Speedometer</strong><button type="button" aria-label="Close speedometer" id="speed-close">×</button></div>
+1098564	    <button type="button" id="speed-face">
+1098565	      <svg viewBox="0 0 160 160" aria-hidden="true">
+1098566	        <defs><radialGradient id="speed-glass" cy=".35"><stop stop-color="#15363f"/><stop offset="1" stop-color="#061219"/></radialGradient></defs>
+1098567	        <circle cx="80" cy="80" r="77" fill="url(#speed-glass)" stroke="#51858d" stroke-width="2"/>
+1098568	        <circle cx="80" cy="80" r="71" fill="none" stroke="#183d46" stroke-width="2"/>
+1098569	        ${marks}
+1098570	        <g id="speed-needle"><path d="M80 9L86 46 80 53 74 46Z" fill="#ff8658"/><path d="M80 12V47" stroke="#ffe2c4" stroke-width="1.5"/></g>
+1098571	        <g text-anchor="middle" fill="#c6e4e6" font-size="11"><text x="34" y="126">0</text><text x="126" y="126" id="speed-max"></text></g>
+1098573	      <span id="speed-value">—</span><span id="speed-unit"></span>
+1098574	    </button><small id="speed-status"></small><button type="button" id="speed-unit-picker" class="instrument-unit" aria-label="Change speed units">Units</button>`;
+1098575	  document.body.append(card);
+1098576	  const css=document.createElement('style');
+1098577	  css.textContent=`
+1098578	    #satnav-compact .cc001-nav-selector{grid-template-columns:repeat(2,minmax(0,1fr))}
+1098579	    #satnav-compact .cc001-nav-selector button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;min-height:44px}
+1098580	    #speed-toggle,#speed-drone{grid-column:span 2}
+1098581	    #speed-card{position:fixed;z-index:10032;right:max(8px,env(safe-area-inset-right));width:min(152px,44vw);box-sizing:border-box;
+1098582	      background:#081820f5;border:1px solid #477881;border-radius:12px;padding:4px 6px 9px;
+1098583	      color:#e4f7f7;font:600 12px/1.2 system-ui,sans-serif;text-align:center;box-shadow:0 3px 14px #0005}
+1098584	    #speed-card>div{display:flex;align-items:center;justify-content:space-between;padding-left:4px}
+1098585	    #speed-card button{display:block;color:inherit;background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+1098586	    #speed-card button:focus-visible{outline:2px solid #65f8fc;border-radius:6px}
+1098587	    #speed-card #speed-close{font:22px system-ui;min-width:40px;height:42px}
+1098588	    #speed-face{position:relative;width:100%;aspect-ratio:1;font-family:inherit}
+1098589	    #speed-face svg{display:block;width:100%;height:auto}
+1098590	    #speed-needle{transform-origin:80px 80px;transition:transform .35s ease-out}
+1098591	    @media(prefers-reduced-motion:reduce){#speed-needle{transition:none}}
+1098592	    #speed-face span{position:absolute;left:0;width:100%;font-variant-numeric:tabular-nums}
+1098593	    #speed-value{top:36%;font-size:min(34px,9vw);line-height:1;font-weight:750;color:white;letter-spacing:-.04em}
+1098594	    #speed-unit{top:64%;font-size:14px;font-weight:650;color:#68edf1}
+1098595	    #speed-status{display:block;margin-top:3px;font-size:11px;color:#b9d8de}
+1098596	    #speed-unit-hint{display:block;color:#b9d8de;font-size:9px;margin-top:4px}
+1098597	    #speed-card[data-sim=true] small{color:#ffd39e}
+1098598	    body:has(#gridatlas-menu-bar .gm-open) #speed-card,body:has(#satnav-compact:not([hidden])) #speed-card,
+1098599	    body:has(.maplibregl-popup) #speed-card,body:has(.maplibregl-popup) #orient17a-direction{visibility:hidden}
+1098600	    @media(max-height:480px){#speed-card{width:120px;padding:2px}#speed-value{font-size:26px}#speed-card #speed-close{height:32px;min-width:28px}}
+1098601	  let drone=false,travel='walking',timer;
+1098602	  const toggle=$('speed-toggle'),face=$('speed-face');
+1098605	    if(card.parentElement!==host)host.append(card);
+1098606	    const compass=$('orient17a-direction');
+1098607	    const top=Math.max(8,...['search-input','search-btn','gridatlas-menu-bar'].map(id=>($(id)?.getBoundingClientRect().bottom||0)+8));
+1098608	    if(compass)compass.style.top=top+'px';
+1098609	    card.style.top=top+'px';
+1098610	    card.style.marginRight=(compass&&!compass.hidden?compass.offsetWidth+6:0)+'px';
+1098611	  function observation(){
+1098612	    const m=drone?camera.read():gps.read();
+1098613	    return m?{...m,mode:drone?'drone':travel}:null;
+1098615	    const speed=observation()?.speed??null;
+1098616	    unit=preferred??(drone?'km/h':mode.value==='walking'?'m/s':mode.value==='driving'?'mph':'km/h');
+1098617	    const displayed=speed===null?null:speed*factors[unit];
+1098618	    const value=displayed===null?'—':displayed.toFixed(Math.round(displayed*10)<100?1:0);
+1098619	    // The scale changes units, not physical range or needle angle.
+1098620	    const maxMps=!drone&&mode.value!=='driving'
+1098621	      ? ((speed??0)<=20/3.6?20:(speed??0)<=40/3.6?40:80)/3.6
+1098622	      : 400/3.6;
+1098623	    const max=maxMps*factors[unit];
+1098624	    $('speed-max').textContent=Math.abs(max-Math.round(max))<1e-8?String(Math.round(max)):max.toFixed(1);
+1098625	    $('speed-value').textContent=value;
+1098626	    $('speed-unit').textContent=unit;
+1098627	    $('speed-needle').style.visibility=speed===null?'hidden':'visible';
+1098628	    $('speed-needle').style.transform='rotate('+(-125+250*Math.min(1,(speed??0)/maxMps))+'deg)';
+1098629	    card.dataset.sim=String(drone);
+1098630	    const status=drone?'Drone · simulated':speed===null?'Waiting for GPS':speed===0?'Stationary':mode.value==='driving'?'Driving':mode.value==='walking'?'On foot':'GPS speed';
+1098631	    $('speed-status').textContent=status;
+1098632	    face.setAttribute('aria-label','Speedometer, '+status+', '+(speed===null?'unknown':value+' '+unit)+'. Expand speedometer');
+1098634	  function setDrone(enabled){
+1098635	    drone=enabled;camera.reset();
+1098636	    panel.dataset.simulating=String(enabled);
+1098637	    $('speed-drone').setAttribute('aria-pressed',String(enabled));
+1098638	    if(enabled)sampleCamera();
+1098641	    if(['walking','driving'].includes(mode.value))travel=mode.value;
+1098642	    for(const id of ['walking','driving'])$('speed-'+id).setAttribute('aria-pressed',String(!drone&&mode.value===id));
+1098644	  function sampleCamera(){
+1098645	    const p=map.getCenter();
+1098646	    camera.update({longitude:p.lng,latitude:p.lat,timestampMs:Date.now(),accuracyM:0});
+1098647	  function open(enabled){
+1098648	    card.hidden=!enabled;
+1098649	    toggle.setAttribute('aria-expanded',String(enabled));
+1098650	    if(enabled){
+1098651	      if(!drone&&!api.isTracking())$('satnav-location').click();
+1098652	      api.setPanelOpen(false);
+1098653	  for(const id of ['walking','driving'])$('speed-'+id).onclick=()=>{
+1098654	    if(drone)setDrone(false);
+1098655	    if(mode.value===id)return;
+1098656	    const active=!$('satnav-walk-stop').hidden;
+1098657	    mode.value=id;
+1098658	    mode.dispatchEvent(new Event('change',{bubbles:true}));
+1098659	    if(active&&!$('satnav-walk-start').disabled)$('satnav-walk-start').click();
+1098660	  mode.addEventListener('change',()=>setDrone(false));
+1098661	  $('speed-drone').onclick=()=>{setDrone(!drone);open(true);};
+1098662	  toggle.onclick=()=>open(card.hidden);
+1098663	  $('speed-close').onclick=()=>{open(false);$('satnav-toggle').focus({preventScroll:true});};
+1098664	  const unitPicker=$('speed-unit-picker');
+1098665	  unitPicker.onclick=()=>{preferred=nextUnit();try{localStorage.setItem(preference,preferred);}catch{}draw();};
+1098666	  mountInstrumentPresentation(card,$('orient17a-direction'),unitPicker,face);
+1098667	  mountControlsDock();
+1098668	  panel.addEventListener('satnav:fix',event=>{gps.update(event.detail);draw();});
+1098669	  panel.satnavMotion=Object.freeze({observation});
+1098670	  const observer=new MutationObserver(layout);
+1098671	  observer.observe($('orient17a-direction'),{attributes:true,attributeFilter:['hidden']});
+1098672	  window.addEventListener('resize',layout);
+1098673	  document.addEventListener('visibilitychange',()=>{camera.reset();gps.reset();draw();});
+1098676	    timer=setInterval(()=>{
+1098677	      if(document.hidden)return;
+1098678	      if(drone)sampleCamera();
+1098679	      if(!card.hidden)draw();
+1098680	    },500);
+1098681	  window.addEventListener('pagehide',()=>clearInterval(timer));
+1098682	  window.addEventListener('pageshow',start);
+1098683	  gps.update(api.getFix());sync();start();
+1098685	if(!mount()){const wait=setInterval(()=>{if(mount())clearInterval(wait);},150);}
+1098686	let unit='km/h';
+1098687	try{const stored=localStorage.getItem(preference);if(units.includes(stored))unit=stored;}catch{}
+1098688	    </button><small id="speed-status"></small><small id="speed-unit-hint">Tap dial to change units</small>`;
+1098689	    face.setAttribute('aria-label','Speedometer, '+status+', '+(speed===null?'unknown':value+' '+unit)+'. Switch to '+nextUnit());
+1098690	  face.onclick=()=>{unit=nextUnit();try{localStorage.setItem(preference,unit);}catch{}draw();};
+1098691	import {openCc001Satnav} from './cc001-satnav-testcode03.mjs';
+1098692	const MANIFEST = Object.freeze({
+1098693	  url: 'https://raw.githubusercontent.com/Ventusltd/data-federation-map-for-globalgrid2050-all-repos/71025d235b72c3382b08753cff373a7007263dc1/data/federation_map/datasets/cc001-roads/generation=a9e6816c7a20/manifest.json',
+1098694	  bytes: 65138,
+1098695	  sha256: 'f8f374d3c04bfa97b3b3f1c63522b36ea4579b08080da4ea920709d79c18b48e',
+1098696	export function createCc001WalkingPilot(crs) {
+1098697	  if (!['EPSG:27700', 'EPSG:2157'].includes(crs)) throw new RangeError('Unsupported CC-001 pilot CRS');
+1098698	  let engine;
+1098699	  return async request => {
+1098700	    if (request.mode !== 'walking' || request.objective !== 'shortest') {
+1098701	      return {terminal: true, reason: 'unsupported-objective'};
+1098702	    const {signal} = request;
+1098703	    if (!engine) {
+1098704	      const {default: proj4} = await import('https://cdn.jsdelivr.net/npm/proj4@2.23.0/+esm');
+1098705	      engine ??= await openCc001Satnav({manifest: MANIFEST, proj4, signal});
+1098706	    return engine.route({...request, crs});
+1098707	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kuiper modular agent start</title><meta name="description" content="Canonical public engineering source keys for Gemini, Claude and ChatGPT"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/agents/"><style>body{background:#000;color:#fff;font:16px/1.6 monospace;max-width:960px;margin:32px auto;padding:0 20px}a{color:#66ccff}code{overflow-wrap:anywhere}section{border-top:1px solid #333}li{margin:12px 0}h2{font-size:18px}</style></head><body><header><p style="color:#66ccff">GLOBALGRID2050 / KUIPER</p><h1>Modular agent start</h1><p>One source directory for Gemini, Claude and ChatGPT. Default-branch observations, not production acceptance. Pages may lag; use raw text for the most recent committed index.</p><p><a href="../">Kuiper</a> · <a href="START.json">JSON</a> · <a href="START.md">Markdown</a> · <a href="https://raw.githubusercontent.com/Ventusltd/kuiper-belt/main/agents/START.md">Latest raw text</a></p><p>SHA-256: <code>c06c7ff5ad7ca681a70febfcc1583dbab78ac049c3238d78c93f348a48ad1302</code></p></header><main><section><h2>Ventusltd/gemini</h2><p>Branch: main · Commit time: 2026-12-05T10:34:18Z</p><p>Commit <code>bf5d9f7de72c07ce57ec64864ac5181cc46c8381</code><br>Tree <code>57033045ea7a6f3f46b9c73d81f7116d7a088472</code></p><ul><li><a href="https://github.com/Ventusltd/gemini/blob/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">context/ACTIVE_TASKS.md</a><br>Blob <code>ad4a941ce40f1feae6e8ec5881040cdf9e82ebc7</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md</code></li></ul></section><section><h2>Ventusltd/globalgrid2050</h2><p>Branch: main · Commit time: 2026-12-09T18:10:40Z</p><p>Commit <code>6fa82da0fe542fef7e79e339dc3ac7ed4628814b</code><br>Tree <code>34f56418564ba80f7d2d15a37e66407969d7f5d7</code></p><ul><li><a href="https://github.com/Ventusltd/globalgrid2050/blob/6fa82da0fe542fef7e79e339dc3ac7ed4628814b/index.html">index.html</a><br>Blob <code>cf1910cfb53034687a6679cf8ffbcc16d5a76f68</code><br><a href="https://raw.githubusercontent.com/Ventusltd/globalgrid2050/6fa82da0fe542fef7e79e339dc3ac7ed4628814b/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/globalgrid2050/6fa82da0fe542fef7e79e339dc3ac7ed4628814b/index.html</code></li></ul></section><section><h2>Ventusltd/gridatlas</h2><p>Branch: main · Commit time: 2026-12-12T02:13:50Z</p><p>Commit <code>886769a2b7fab0763f48294193e78efad12c4353</code><br>Tree <code>17cb47da4df746852af058ad89bc3d5f948c1ed4</code></p><ul><li><a href="https://github.com/Ventusltd/gridatlas/blob/886769a2b7fab0763f48294193e78efad12c4353/tools/satnav/track/recorder.mjs">tools/satnav/track/recorder.mjs</a><br>Blob <code>e276d7ee32243b731eb4db1cdaf2f720da4c9dbc</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/886769a2b7fab0763f48294193e78efad12c4353/tools/satnav/track/recorder.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/886769a2b7fab0763f48294193e78efad12c4353/tools/satnav/track/recorder.mjs</code></li><li><a href="https://github.com/Ventusltd/gridatlas/blob/886769a2b7fab0763f48294193e78efad12c4353/tools/satnav/walk/gate/handoff.mjs">tools/satnav/walk/gate/handoff.mjs</a><br>Blob <code>d10d92161c141e360eccf25e3d3221c476fb9503</code><br><a href="https://raw.githubusercontent.com/Ventusltd/gridatlas/886769a2b7fab0763f48294193e78efad12c4353/tools/satnav/walk/gate/handoff.mjs">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/gridatlas/886769a2b7fab0763f48294193e78efad12c4353/tools/satnav/walk/gate/handoff.mjs</code></li></ul></section><section><h2>Ventusltd/neural-link-between-agents</h2><p>Branch: main · Commit time: 2026-12-11T16:08:18Z</p><p>Commit <code>95a34ae9698cd5f80df7a1e6673cb2119b23a23b</code><br>Tree <code>aa6e216f1c2f1b54cf04f389db6c52c39d4bd185</code></p><ul><li><a href="https://github.com/Ventusltd/neural-link-between-agents/blob/95a34ae9698cd5f80df7a1e6673cb2119b23a23b/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</a><br>Blob <code>be7343585fa34776159aa278af804edfa1284794</code><br><a href="https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/95a34ae9698cd5f80df7a1e6673cb2119b23a23b/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/95a34ae9698cd5f80df7a1e6673cb2119b23a23b/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json</code></li></ul></section><section><h2>Ventusltd/registry_of_all_content_in_repos_and_dependencies</h2><p>Branch: main · Commit time: 2026-12-05T10:34:38Z</p><p>Commit <code>2205a7abf98723f320f00aa4a0f6b648cf7109df</code><br>Tree <code>38ac9020e4d8ac1e15ed2626410c972bb09ea0af</code></p><ul><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">registry/kernel.json</a><br>Blob <code>de03a566ecea0b3cba39c81b077ee20f3b240917</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json</code></li><li><a href="https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">registry/graph_latest.json</a><br>Blob <code>6e9f5754fe6a08aa5b6415c33e7dfc2c073a17f1</code><br><a href="https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json</code></li></ul></section><section><h2>Ventusltd/satnav</h2><p>Branch: main · Commit time: 2026-11-29T20:06:53Z</p><p>Commit <code>ea69138ca5d5a9632233220e5cbe1cd3f1c83432</code><br>Tree <code>399a9ad60329a9ad8ad9e7f52ff27e378e064356</code></p><ul><li><a href="https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">scope/index.html</a><br>Blob <code>2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff</code><br><a href="https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html</code></li></ul></section><section><h2>Ventusltd/spiders</h2><p>Branch: main · Commit time: 2026-12-11T23:18:43Z</p><p>Commit <code>9d867bdc8c75cf7f9f2c300ce275ef03290df9b5</code><br>Tree <code>aa5f05ded7e29b194c83d456b1a0728fbd62ddcc</code></p><ul><li><a href="https://github.com/Ventusltd/spiders/blob/9d867bdc8c75cf7f9f2c300ce275ef03290df9b5/AI_NEW_REPO_MEMORY_LOADER.md">AI_NEW_REPO_MEMORY_LOADER.md</a><br>Blob <code>4c62805c441f6aab92015abb154a814f4b742735</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/9d867bdc8c75cf7f9f2c300ce275ef03290df9b5/AI_NEW_REPO_MEMORY_LOADER.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/9d867bdc8c75cf7f9f2c300ce275ef03290df9b5/AI_NEW_REPO_MEMORY_LOADER.md</code></li><li><a href="https://github.com/Ventusltd/spiders/blob/9d867bdc8c75cf7f9f2c300ce275ef03290df9b5/species/genome-spider/receipts/LATEST.json">species/genome-spider/receipts/LATEST.json</a><br>Blob <code>a92448e75a6a0832291a0ec32450b776034ce439</code><br><a href="https://raw.githubusercontent.com/Ventusltd/spiders/9d867bdc8c75cf7f9f2c300ce275ef03290df9b5/species/genome-spider/receipts/LATEST.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/spiders/9d867bdc8c75cf7f9f2c300ce275ef03290df9b5/species/genome-spider/receipts/LATEST.json</code></li></ul></section><section><h2>Ventusltd/vedic-</h2><p>Branch: main · Commit time: 2026-12-05T17:25:23Z</p><p>Commit <code>1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0</code><br>Tree <code>6f0e28a8786a096833e930ba8b5fb0b125facf42</code></p><ul><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">data/satnav-source-contracts.json</a><br>Blob <code>14f9e6991c887b970849085eba2f006041f73217</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/data/satnav-source-contracts.json</code></li><li><a href="https://github.com/Ventusltd/vedic-/blob/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">docs/PAGED-COMMAND-REUSE.md</a><br>Blob <code>7b100d3edcaae9c7895abb17ebbb7dec742b5eab</code><br><a href="https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/vedic-/1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0/docs/PAGED-COMMAND-REUSE.md</code></li></ul></section><section><h2>Ventusltd/ventus-grid-engine</h2><p>Branch: main · Commit time: 2026-11-29T15:10:36Z</p><p>Commit <code>ad566356a44e006682e956483d569f31ddbb9630</code><br>Tree <code>518d1e81b8807f4103896468f6a8296d256a4756</code></p><ul><li><a href="https://github.com/Ventusltd/ventus-grid-engine/blob/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">deeplink/contract.js</a><br>Blob <code>c0c9103f9198d2e8c76221fdc5138ad1e1f1da73</code><br><a href="https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js">Pinned raw source</a><br><code>https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js</code></li></ul></section></main></body></html>
 ```

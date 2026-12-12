@@ -1,5 +1,5 @@
 {
- "next": 3511,
+ "next": 3525,
  "auto": {
   "chatgpt-audits:automation/{stamp}-five-hour-study/run_study.py": 64,
   "chatgpt-audits:automation/{stamp}-overnight-swarm/assemble_controller.py": 65,
@@ -3447,6 +3447,20 @@
   "neural-link-between-agents:SESSIONS/2026-12-05-EXPLORE-CODE-20/HIGHWAY-CHECKPOINT-{stamp}/GRAPH/test_pilot_graph.py": 3507,
   "neural-link-between-agents:SESSIONS/2026-12-05-EXPLORE-CODE-20/HIGHWAY-CHECKPOINT-{stamp}/HORIZON/test_pilot_horizon.py": 3508,
   "neural-link-between-agents:SESSIONS/2026-12-05-EXPLORE-CODE-20/HIGHWAY-CHECKPOINT-{stamp}/OFFLINE/test_pilot_offline.py": 3509,
-  "neural-link-between-agents:SESSIONS/2026-12-05-EXPLORE-CODE-20/HIGHWAY-CHECKPOINT-{stamp}/ZOOMOUT/test_pilot_zoomout.py": 3510
+  "neural-link-between-agents:SESSIONS/2026-12-05-EXPLORE-CODE-20/HIGHWAY-CHECKPOINT-{stamp}/ZOOMOUT/test_pilot_zoomout.py": 3510,
+  "gridatlas:tools/satnav/line/orient16-recovery-safe-testcode03.mjs": 3511,
+  "gridatlas:tools/satnav/orientation/heading-display-testcode06h.mjs": 3512,
+  "gridatlas:tools/satnav/regional/cc001-controls-dock-testcode05c.mjs": 3513,
+  "gridatlas:tools/satnav/regional/cc001-federation-provider.mjs": 3514,
+  "gridatlas:tools/satnav/regional/cc001-instrument-presentation-testcode04i.mjs": 3515,
+  "gridatlas:tools/satnav/regional/cc001-junction-instruction-testcode03.mjs": 3516,
+  "gridatlas:tools/satnav/regional/cc001-motion.mjs": 3517,
+  "gridatlas:tools/satnav/regional/cc001-parquet.mjs": 3518,
+  "gridatlas:tools/satnav/regional/cc001-projector.mjs": 3519,
+  "gridatlas:tools/satnav/regional/cc001-route-provider-testcode03.mjs": 3520,
+  "gridatlas:tools/satnav/regional/cc001-satnav-testcode03.mjs": 3521,
+  "gridatlas:tools/satnav/regional/cc001-speedometer-controls-testcode05c.mjs": 3522,
+  "gridatlas:tools/satnav/regional/cc001-speedometer-units-testcode03u.mjs": 3523,
+  "gridatlas:tools/satnav/regional/cc001-walking-pilot-testcode03.mjs": 3524
  }
 }

@@ -1,6 +1,6 @@
 # The Modular star
 
-Updated 2026-12-11 15:43 UTC by GitHub Actions. It reads the current code of 109 Ventusltd repositories.
+Updated 2026-12-12 08:24 UTC by GitHub Actions. It reads the current code of 109 Ventusltd repositories.
 
 Every unique line of code has a permanent number. Each file version is stored as its list of line numbers. Functions and classes are numbered as **elements**, and elements with the same logic, ignoring layout and comments, share a numbered **family**. Numbers never change, so a link to line, element or family #N stays valid.
 
@@ -8,12 +8,12 @@ Every unique line of code has a permanent number. Each file version is stored as
 
 | | count |
 |---|---|
-| Unique lines | 615,697 |
-| File versions | 11,921 |
-| Elements (functions and classes) | 45,288 |
-| Families (same logic) | 44,069 |
-| Families written in two or more different files (duplicate work) | 12,075 |
-| Families only copied between versions of one file | 3,069 |
+| Unique lines | 616,585 |
+| File versions | 11,953 |
+| Elements (functions and classes) | 45,379 |
+| Families (same logic) | 44,159 |
+| Families written in two or more different files (duplicate work) | 12,086 |
+| Families only copied between versions of one file | 3,083 |
 | Self-contained functions compiled into the library | 876 |
 
 Check: 300 randomly chosen files were rebuilt from their numbered lines, and all matched GitHub byte for byte.
@@ -28,12 +28,12 @@ The same logic written in two or more different files. Copies of one file in tim
 |---|---|---|---|---|---|---|---|
 | #8770 | `initialBearingDeg` | 22 | 272 | 8 | no | 2026-08-31 | [grid-distance-maths/src/geodesy.mjs](https://github.com/Ventusltd/grid-distance-maths/blob/8e91b07d8312acca5bcaef43e839f06a3b1d642a/src/geodesy.mjs#L132-L138) |
 | #511 | `distanceKm` | 22 | 265 | 8 | no | 2026-09-01 | [claude/sessions/202609031559-skin-architecture/prototype/engine.js](https://github.com/Ventusltd/claude/blob/df9da02425fdf0c65d11a84f32cd9b3ef927b309/sessions/202609031559-skin-architecture/prototype/engine.js#L35-L41) |
-| #1586 | `invariant` | 59 | 560 | 7 | yes | 2026-08-28 | [testcode/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js#L58-L60) |
+| #1586 | `invariant` | 59 | 564 | 7 | yes | 2026-08-28 | [testcode/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js#L58-L60) |
 | #8767 | `representativePoint` | 20 | 266 | 7 | yes | 2026-09-01 | [testcode/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js#L1557-L1575) |
 | #8768 | `voltagesKv` | 20 | 266 | 7 | yes | 2026-09-01 | [testcode/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js#L1583-L1601) |
 | #8769 | `destinationPoint` | 20 | 262 | 7 | no | 2026-09-01 | [testcode/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js#L1615-L1625) |
 | #8946 | `normalise` | 17 | 186 | 7 | no | 2026-09-01 | [testcode/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js#L6622-L6626) |
-| #8285 | `sha256Hex` | 45 | 404 | 6 | no | 2026-08-29 | [testcode/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js#L124-L127) |
+| #8285 | `sha256Hex` | 45 | 408 | 6 | no | 2026-08-29 | [testcode/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js#L124-L127) |
 | #8782 | `(anonymous)` | 14 | 365 | 6 | no | 2026-09-01 | [testcode/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js#L1965-L1969) |
 | #8401 | `layerIdForBucket` | 14 | 132 | 6 | no | 2026-09-04 | [testcode/sandbox/202609051152/atlas/cartridges/202609050354-sld-sandbox-v9-8.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609050354-sld-sandbox-v9-8.js#L1785-L1789) |
 | #8772 | `voltageOf` | 13 | 189 | 6 | yes | 2026-09-01 | [testcode/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js](https://github.com/Ventusltd/testcode/blob/a8a215982b13d6e2f6019b40bf0bef5755719773/sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js#L1723-L1727) |
@@ -70,24 +70,24 @@ These names mean different things in different repositories, so check which vers
 | `setUp` | 79 | 22 |
 | `fetch` | 54 | 22 |
 | `verify` | 28 | 20 |
-| `draw` | 188 | 19 |
+| `draw` | 190 | 19 |
 | `validate` | 38 | 17 |
 | `classify` | 30 | 17 |
 | `require` | 20 | 17 |
-| `close` | 42 | 15 |
+| `close` | 43 | 15 |
 | `walk` | 40 | 15 |
 | `measure` | 38 | 15 |
 | `normalise` | 17 | 15 |
-| `start` | 110 | 14 |
+| `start` | 111 | 14 |
 | `write` | 38 | 14 |
 | `write_json` | 24 | 14 |
 | `index` | 22 | 14 |
-| `open` | 75 | 13 |
+| `open` | 77 | 13 |
 | `step` | 58 | 13 |
 | `refresh` | 55 | 13 |
 | `sha256` | 29 | 13 |
+| `read` | 27 | 13 |
 | `sha256_file` | 23 | 13 |
-| `record` | 29 | 12 |
 
 ## How to check for earlier work before writing code
 

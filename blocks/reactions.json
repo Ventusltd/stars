@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T15:45:22.766Z",
+ "generated_utc": "2026-12-12T08:26:08.624Z",
  "note": "Probability is evidence, not chance: composition tests where they exist, otherwise how often two blocks already live in the same app folder. Untested means untested.",
  "apps": [
   {
@@ -336,6 +336,18 @@
    "gh": "https://github.com/Ventusltd/ventus-grid-engine/tree/main/spider"
   },
   {
+   "folder": "cosmic/tools/explore/theme",
+   "title": "Theme",
+   "repo": "Ventusltd/cosmic",
+   "blocks": [
+    "Dt",
+    "Pr",
+    "Vn"
+   ],
+   "live": null,
+   "gh": "https://github.com/Ventusltd/cosmic/tree/main/tools/explore/theme"
+  },
+  {
    "folder": "neural-link-between-agents/SESSIONS/2026-12-05-EXPLORE-CODE-20/HIGHWAY-CHECKPOINT-{stamp}/JUMPUI/work/tools/explore/theme",
    "title": "Theme",
    "repo": "Ventusltd/neural-link-between-agents",
@@ -370,18 +382,6 @@
    ],
    "live": null,
    "gh": "https://github.com/Ventusltd/neural-link-between-agents/tree/main/SESSIONS/2026-12-05-EXPLORE-CODE-20/HIGHWAY-CHECKPOINT-20261206/QA/snap-c1/tools/explore/theme"
-  },
-  {
-   "folder": "cosmic/tools/explore/theme",
-   "title": "Theme",
-   "repo": "Ventusltd/cosmic",
-   "blocks": [
-    "Dt",
-    "Pr",
-    "Vn"
-   ],
-   "live": null,
-   "gh": "https://github.com/Ventusltd/cosmic/tree/main/tools/explore/theme"
   },
   {
    "folder": "globalgrid2050/testcode/{stamp}",
@@ -473,17 +473,6 @@
    "gh": "https://github.com/Ventusltd/data-gb-electricity/tree/main/pipelines"
   },
   {
-   "folder": "gridatlas/atman",
-   "title": "Atman",
-   "repo": "Ventusltd/gridatlas",
-   "blocks": [
-    "Dt",
-    "Pr"
-   ],
-   "live": "https://ventusltd.github.io/gridatlas/atman/",
-   "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atman"
-  },
-  {
    "folder": "globalgrid2050/uk_renewables_pipeline/{stamp}/scripts/data",
    "title": "Uk renewables pipeline",
    "repo": "Ventusltd/globalgrid2050",
@@ -570,6 +559,17 @@
    ],
    "live": null,
    "gh": "https://github.com/Ventusltd/teleprinter/tree/main/drivers/gridatlas"
+  },
+  {
+   "folder": "gridatlas/atman",
+   "title": "Atman",
+   "repo": "Ventusltd/gridatlas",
+   "blocks": [
+    "Dt",
+    "Pr"
+   ],
+   "live": "https://ventusltd.github.io/gridatlas/atman/",
+   "gh": "https://github.com/Ventusltd/gridatlas/tree/main/atman"
   },
   {
    "folder": "ventus-grid-engine/proofs",
@@ -1625,17 +1625,17 @@
     {
      "title": "Theme",
      "live": null,
+     "gh": "https://github.com/Ventusltd/cosmic/tree/main/tools/explore/theme"
+    },
+    {
+     "title": "Theme",
+     "live": null,
      "gh": "https://github.com/Ventusltd/neural-link-between-agents/tree/main/SESSIONS/2026-12-05-EXPLORE-CODE-20/HIGHWAY-CHECKPOINT-20261206/JUMPUI/work/tools/explore/theme"
     },
     {
      "title": "Theme",
      "live": null,
      "gh": "https://github.com/Ventusltd/neural-link-between-agents/tree/main/SESSIONS/2026-12-05-EXPLORE-CODE-20/HIGHWAY-CHECKPOINT-20261206/QA/snap-base/tools/explore/theme"
-    },
-    {
-     "title": "Theme",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/neural-link-between-agents/tree/main/SESSIONS/2026-12-05-EXPLORE-CODE-20/HIGHWAY-CHECKPOINT-20261206/QA/snap-c1/tools/explore/theme"
     }
    ],
    "tests": null,
@@ -1652,17 +1652,17 @@
     {
      "title": "Theme",
      "live": null,
+     "gh": "https://github.com/Ventusltd/cosmic/tree/main/tools/explore/theme"
+    },
+    {
+     "title": "Theme",
+     "live": null,
      "gh": "https://github.com/Ventusltd/neural-link-between-agents/tree/main/SESSIONS/2026-12-05-EXPLORE-CODE-20/HIGHWAY-CHECKPOINT-20261206/JUMPUI/work/tools/explore/theme"
     },
     {
      "title": "Theme",
      "live": null,
      "gh": "https://github.com/Ventusltd/neural-link-between-agents/tree/main/SESSIONS/2026-12-05-EXPLORE-CODE-20/HIGHWAY-CHECKPOINT-20261206/QA/snap-base/tools/explore/theme"
-    },
-    {
-     "title": "Theme",
-     "live": null,
-     "gh": "https://github.com/Ventusltd/neural-link-between-agents/tree/main/SESSIONS/2026-12-05-EXPLORE-CODE-20/HIGHWAY-CHECKPOINT-20261206/QA/snap-c1/tools/explore/theme"
     }
    ],
    "tests": null,
