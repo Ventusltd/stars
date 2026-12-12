@@ -1,8 +1,8 @@
 {
   "schema": "random-graph.v1",
   "label": "The Random star",
-  "seed": "2026-12-11",
-  "generated_utc": "2026-12-11T16:37:41.012Z",
+  "seed": "2026-12-12",
+  "generated_utc": "2026-12-12T08:28:19.980Z",
   "note": "Links chosen by probability alone. Not findings. Serendipity for Claude + VIK-AI.",
   "focus_default": "#3610 globalgrid2050/onChange",
   "nodes": [
@@ -10,36 +10,12 @@
       "label": "#3610 globalgrid2050/onChange",
       "type": "soul",
       "rag": "green",
-      "reason": "from the soul star · arrow · 16 lines · globalgrid2050/testcode/202609051300/atlas/cartridges/2026090",
-      "gh": "https://github.com/Ventusltd/globalgrid2050/blob/main/testcode/202609051300/atlas/cartridges/202609051300-sld-sandbox.js#L7381",
+      "reason": "from the soul star · arrow · 16 lines · globalgrid2050/testcode/202609051419/atlas/cartridges/2026090",
+      "gh": "https://github.com/Ventusltd/globalgrid2050/blob/main/testcode/202609051419/atlas/cartridges/202609051419-sld-sandbox.js#L7683",
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
     },
     {
-      "label": "#3610 gridatlas/onChange",
-      "type": "soul",
-      "rag": "green",
-      "reason": "from the soul star · arrow · 16 lines · gridatlas/atlas/cartridges/202609051540-sld-sandbox-v9-8.js:7",
-      "gh": "https://github.com/Ventusltd/gridatlas/blob/main/atlas/cartridges/202609051540-sld-sandbox-v9-8.js#L7353",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#3384 globalgrid2050/promise",
-      "type": "soul",
-      "rag": "green",
-      "reason": "from the soul star · arrow · 17 lines · globalgrid2050/testcode/202609051850/atlas/cartridges/2026090",
-      "gh": "https://github.com/Ventusltd/globalgrid2050/blob/main/testcode/202609051850/atlas/cartridges/202609051850-uk-gazetteer-flyto.js#L162",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#3384 testcode/promise",
-      "type": "soul",
-      "rag": "green",
-      "reason": "from the soul star · arrow · 17 lines · testcode/sandbox/202609051936/atlas/cartridges/202609051936-s",
-      "gh": "https://github.com/Ventusltd/testcode/blob/main/sandbox/202609051936/atlas/cartridges/202609051936-streaming-parquet-bridge.js#L147",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "Ss(202609051522)",
+      "label": "Ss(202609041244)",
       "type": "chemistry",
       "rag": "green",
       "reason": "from the chemistry star · 63 compounds · 31 red",
@@ -47,18 +23,530 @@
       "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
     },
     {
-      "label": "repo pipelinenews",
-      "type": "magnetar",
+      "label": "#3610 gridatlas/onChange",
+      "type": "soul",
       "rag": "green",
-      "reason": "from the magnetar star · mass 25 · field 102 · drawn toward globalgrid2050 · 44 starquakes in 60 days",
+      "reason": "from the soul star · arrow · 16 lines · gridatlas/atlas/cartridges/202609071232-sld-sandbox-v9-8.js:7",
+      "gh": "https://github.com/Ventusltd/gridatlas/blob/main/atlas/cartridges/202609071232-sld-sandbox-v9-8.js#L7389",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#2138 files",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · def · 4 lines · shells K2 L0 M6 · valence 4 · spin paired · homes globalgrid2050",
       "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
     },
     {
-      "label": "#1792 _zoneDrawCirclePoints",
+      "label": "#1468 renderRows",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#1524 globalgrid2050/promise",
+      "type": "soul",
+      "rag": "green",
+      "reason": "from the soul star · arrow · 11 lines · globalgrid2050/pipelinenews_intelligence/202608312202/assets/",
+      "gh": "https://github.com/Ventusltd/globalgrid2050/blob/main/pipelinenews_intelligence/202608312202/assets/202608291447-app.mjs#L369",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "repo youengineer-code-review",
       "type": "electron",
       "rag": "green",
-      "reason": "from the electron star · function · 12 lines · shells K10 L19 M20 · valence 1 · spin unpaired · homes glo",
+      "reason": "from the electron star · holds no copy of the souls it bonds with — every bond is a tunnel",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "Si(202609020006)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 67 compounds · 26 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
+    },
+    {
+      "label": "#3384 globalgrid2050/promise",
+      "type": "soul",
+      "rag": "green",
+      "reason": "from the soul star · arrow · 17 lines · globalgrid2050/testcode/202609051608/atlas/cartridges/2026090",
+      "gh": "https://github.com/Ventusltd/globalgrid2050/blob/main/testcode/202609051608/atlas/cartridges/202609051608-streaming-parquet-bridge.js#L147",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#4336 capacity",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Computation",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#3403 scope",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#1201 renderFinanceWarnings",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#14 renderIssues",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 16 lines · shells K29 L59 M61 · valence 0 · spin paired · homes cable",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#1686 carried",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · arrow · 37 lines · shells K54 L61 M61 · valence 0 · spin paired · homes globalgr",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "Si(202609051455)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 66 compounds · 0 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
+    },
+    {
+      "label": "repo teleprinter",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · holds no copy of the souls it bonds with — every bond is a tunnel",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#1676 writeDeepLink",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Movement",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#1524 pipelinenews/promise",
+      "type": "soul",
+      "rag": "green",
+      "reason": "from the soul star · arrow · 11 lines · pipelinenews/releases/202608300309-pipelinenews/assets/202608",
+      "gh": "https://github.com/Ventusltd/pipelinenews/blob/main/releases/202608300309-pipelinenews/assets/202608291447-app.mjs#L241",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#1205 pickProp",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 6 lines · shells K36 L61 M61 · valence 0 · spin paired · homes unname",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#6847 cell",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "Pf published-fault-level.js",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · element · Computation",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Pf"
+    },
+    {
+      "label": "#6974 log_message",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Movement",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#3404 survey",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 35 lines · shells K27 L60 M61 · valence 0 · spin paired · homes globa",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#3610 testcode/onChange",
+      "type": "soul",
+      "rag": "green",
+      "reason": "from the soul star · arrow · 16 lines · testcode/sandbox/202609051906/atlas/cartridges/202609051906-s",
+      "gh": "https://github.com/Ventusltd/testcode/blob/main/sandbox/202609051906/atlas/cartridges/202609051906-sld-sandbox.js#L7683",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#3813 signalForProjectV9_5_1",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#15 globalgrid2050/renderStats",
+      "type": "soul",
+      "rag": "green",
+      "reason": "from the soul star · function · 16 lines · globalgrid2050/testcode/202609052008/layer-apps/solar-bess",
+      "gh": "https://github.com/Ventusltd/globalgrid2050/blob/main/testcode/202609052008/layer-apps/solar-bess-topology-v7/cable-geometry-visualiser/rendering.js#L24",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#1220 initMap",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 22 lines · shells K32 L61 M61 · valence 0 · spin paired · homes unnam",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#15 testcode/renderStats",
+      "type": "soul",
+      "rag": "green",
+      "reason": "from the soul star · function · 16 lines · testcode/sandbox/202609052011/layer-apps/solar-bess-topolo",
+      "gh": "https://github.com/Ventusltd/testcode/blob/main/sandbox/202609052011/layer-apps/solar-bess-topology-v7/cable-geometry-visualiser/rendering.js#L24",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#4942 sourceId",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 3 lines · shells K0 L3 M1 · valence 1 · spin unpaired · homes gridatl",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#3265 addCableRouteWaypoint",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 7 lines · shells K0 L23 M20 · valence 2 · spin paired · homes globalg",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "repo grid-distance-maths",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · holds no copy of the souls it bonds with — every bond is a tunnel",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#3384 testcode/promise",
+      "type": "soul",
+      "rag": "green",
+      "reason": "from the soul star · arrow · 17 lines · testcode/sandbox/202609051441/atlas/cartridges/202609051441-s",
+      "gh": "https://github.com/Ventusltd/testcode/blob/main/sandbox/202609051441/atlas/cartridges/202609051441-streaming-parquet-bridge.js#L147",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#4340 passed",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · def · 4 lines · shells K0 L21 M23 · valence 1 · spin paired · homes globalgrid20",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#3821 loadNewsV9_5_1",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 12 lines · shells K30 L61 M60 · valence 0 · spin paired · homes globa",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "Si(202609051526)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 66 compounds · 66 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
+    },
+    {
+      "label": "#3817 validPayload",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 14 lines · shells K45 L61 M60 · valence 0 · spin paired · homes globa",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#4034 captureGeometry",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 6 lines · shells K31 L58 M61 · valence 0 · spin paired · homes global",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#8579 drawLegend",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 25 lines · shells K0 L0 M1 · valence 1 · spin unpaired · homes youeng",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "Si(202609040403)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 66 compounds · 0 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
+    },
+    {
+      "label": "#19 drawFormation",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 63 lines · shells K29 L59 M61 · valence 0 · spin paired · homes cable",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#1531 finiteInRange",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 9 lines · shells K52 L61 M60 · valence 0 · spin paired · homes global",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#5 normaliseIntegerFields",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "Dt deeplink (the MAP button)",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · element · Structure",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Dt"
+    },
+    {
+      "label": "#10 lookupOD",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 45 lines · shells K29 L59 M61 · valence 0 · spin paired · homes cable",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#9 buildReview",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 45 lines · shells K29 L59 M61 · valence 0 · spin paired · homes cable",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "repo v11",
+      "type": "magnetar",
+      "rag": "green",
+      "reason": "from the magnetar star · mass 0 · field 3.8 · drawn toward globalgrid2050 · 0 starquakes in 60 days",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#4282 assertContained",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 7 lines · shells K60 L61 M60 · valence 0 · spin paired · homes global",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#4305 readJson",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#20 drawTrench",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 87 lines · shells K29 L59 M61 · valence 0 · spin paired · homes cable",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#5324 element",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 14 lines · shells K0 L0 M60 · valence 1 · spin paired · homes gridatl",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "Gc geo-core.js",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · element · Computation",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Gc"
+    },
+    {
+      "label": "substation-intelligence: SyntaxError: Invalid or unexpected token",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 1 stars",
+      "gh": "https://github.com/Ventusltd/star-maker/blob/main/stars/00225794c628.json",
+      "ext": "https://github.com/Ventusltd/star-maker/blob/main/stars/00225794c628.json"
+    },
+    {
+      "label": "#3764 hasValidatedModel",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 9 lines · shells K30 L61 M60 · valence 0 · spin paired · homes global",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "Ss",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 73 compounds · 35 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
+    },
+    {
+      "label": "L LIMIT",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · element · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=L"
+    },
+    {
+      "label": "#352 sweep",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "repo data-federation-map-for-globalgrid2050-all-repos",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · holds no copy of the souls it bonds with — every bond is a tunnel",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#8391 buildNavigationRegistry",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 41 lines · shells K1 L1 M1 · valence 1 · spin paired · homes testcode",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#3406 provisional",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 21 lines · shells K27 L60 M61 · valence 0 · spin paired · homes globa",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#3811 canonicalItem",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "Si(202609040021)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 68 compounds · 26 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
+    },
+    {
+      "label": "#1222 showPopup",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 5 lines · shells K29 L61 M61 · valence 0 · spin paired · homes unname",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#4646 relation",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 4 lines · shells K5 L6 M4 · valence 1 · spin unpaired · homes gridatl",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#5246 finding",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#7846 cable",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 9 lines · shells K0 L0 M36 · valence 4 · spin paired · homes solar-el",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#3263 finishCableRouteMode",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 5 lines · shells K0 L23 M20 · valence 2 · spin paired · homes globalg",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "Si(202609031316)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 68 compounds · 26 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
+    },
+    {
+      "label": "#3734 fetchJson",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 25 lines · shells K30 L61 M60 · valence 0 · spin paired · homes globa",
       "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
     },
@@ -71,47 +559,15 @@
       "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
     },
     {
-      "label": "#30 globalgrid2050/debounce",
-      "type": "soul",
-      "rag": "green",
-      "reason": "from the soul star · function · 4 lines · globalgrid2050/solar-bess-topology-v6/cable-geometry-visual",
-      "gh": "https://github.com/Ventusltd/globalgrid2050/blob/main/solar-bess-topology-v6/cable-geometry-visualiser/ui.js#L304",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#5253 evidence",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "Ss(202609071232)",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 63 compounds · 31 red",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
-    },
-    {
-      "label": "#7050 clamp",
+      "label": "#4281 layoutSnapshot",
       "type": "electron",
       "rag": "green",
-      "reason": "from the electron star · arrow · 2 lines · shells K0 L1 M6 · valence 2 · spin unpaired · homes solar-elec",
+      "reason": "from the electron star · function · 20 lines · shells K60 L61 M60 · valence 0 · spin paired · homes globa",
       "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
     },
     {
-      "label": "#1206 setFetchStatus",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Flow",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#1200 renderFinance",
+      "label": "#1683 declineExport",
       "type": "vedic",
       "rag": "green",
       "reason": "from the vedic star · function · Data",
@@ -119,23 +575,7 @@
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
-      "label": "Ss(202609040021)",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 63 compounds · 4 red",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
-    },
-    {
-      "label": "#1201 renderFinanceWarnings",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 45 lines · shells K40 L61 M61 · valence 0 · spin paired · homes unnam",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#1222 showPopup",
+      "label": "#3411 consistency",
       "type": "vedic",
       "rag": "green",
       "reason": "from the vedic star · function · Data",
@@ -143,15 +583,7 @@
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
-      "label": "#1524 pipelinenews/promise",
-      "type": "soul",
-      "rag": "green",
-      "reason": "from the soul star · arrow · 11 lines · pipelinenews/releases/202609020552-pipelinenews/assets/202608",
-      "gh": "https://github.com/Ventusltd/pipelinenews/blob/main/releases/202609020552-pipelinenews/assets/202608291447-app.mjs#L371",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#8471 edit",
+      "label": "#4320 gitBlob",
       "type": "vedic",
       "rag": "green",
       "reason": "from the vedic star · function · Data",
@@ -159,239 +591,7 @@
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
-      "label": "#1524 globalgrid2050/promise",
-      "type": "soul",
-      "rag": "green",
-      "reason": "from the soul star · arrow · 11 lines · globalgrid2050/pipelinenews_intelligence/202609040144/assets/",
-      "gh": "https://github.com/Ventusltd/globalgrid2050/blob/main/pipelinenews_intelligence/202609040144/assets/202608291447-app.mjs#L389",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#15 globalgrid2050/renderStats",
-      "type": "soul",
-      "rag": "green",
-      "reason": "from the soul star · function · 16 lines · globalgrid2050/testcode/202609051906/layer-apps/solar-bess",
-      "gh": "https://github.com/Ventusltd/globalgrid2050/blob/main/testcode/202609051906/layer-apps/solar-bess-topology-v7/cable-geometry-visualiser/rendering.js#L24",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#3403 scope",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#8538 quote",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#3415 applyMountingBifacial",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "Pp power_plants",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · element · Computation",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Pp"
-    },
-    {
-      "label": "Ss(202609012345)",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 28 compounds · 0 red",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
-    },
-    {
-      "label": "#3833 regionalRows",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#1529 invariant",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 3 lines · shells K61 L61 M60 · valence 0 · spin unpaired · homes glob",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#3801 signalForProjectV9_2",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#3725 deepFreeze",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 5 lines · shells K38 L61 M60 · valence 0 · spin paired · homes global",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#3787 updateGaugesV9_1",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 12 lines · shells K30 L61 M60 · valence 0 · spin paired · homes globa",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "Ss(202609040047)",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 63 compounds · 4 red",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
-    },
-    {
-      "label": "#4340 passed",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#6743 cartridge",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · def · 14 lines · shells K0 L1 M3 · valence 2 · spin paired · homes pipelinenews",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#4316 readJson",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · arrow · 6 lines · shells K53 L61 M60 · valence 0 · spin paired · homes globalgri",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#3816 drawNewsV9_5_1",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "Si(202609041221)",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 67 compounds · 0 red",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
-    },
-    {
-      "label": "#4364 schedule",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#8579 drawLegend",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#4052 globalgrid2050/handle",
-      "type": "soul",
-      "rag": "green",
-      "reason": "from the soul star · arrow · 4 lines · globalgrid2050/testcode/202609051948/tool-layers/dismissal.js:",
-      "gh": "https://github.com/Ventusltd/globalgrid2050/blob/main/testcode/202609051948/tool-layers/dismissal.js#L3",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#1220 initMap",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 22 lines · shells K32 L61 M61 · valence 0 · spin paired · homes unnam",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "Ga geo-area.js",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · element · Computation",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Ga"
-    },
-    {
-      "label": "#19 drawFormation",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 63 lines · shells K29 L59 M61 · valence 0 · spin paired · homes cable",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#1483 displayDate",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#7335 child",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#3413 centralStats",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "Ri REPD_IDS",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · element · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Ri"
-    },
-    {
-      "label": "#8336 publishes",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#1231 renderBenchmark",
+      "label": "#3366 rowObject",
       "type": "vedic",
       "rag": "green",
       "reason": "from the vedic star · function · Data",
@@ -407,75 +607,11 @@
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
-      "label": "#13 renderStatus",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 5 lines · shells K29 L59 M61 · valence 0 · spin paired · homes cable-",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "repo gridmachine1",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · holds no copy of the souls it bonds with — every bond is a tunnel",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
       "label": "#30 cable-trench-or-drill/debounce",
       "type": "soul",
       "rag": "green",
       "reason": "from the soul star · function · 4 lines · cable-trench-or-drill/releases/202609052001/solar-bess-topo",
       "gh": "https://github.com/Ventusltd/cable-trench-or-drill/blob/main/releases/202609052001/solar-bess-topology-v7/cable-geometry-visualiser/ui.js#L304",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "Ss(202609070913)",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 63 compounds · 31 red",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
-    },
-    {
-      "label": "#3709 fetchRelease",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Flow",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "Si(202609051529)",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 66 compounds · 66 red",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
-    },
-    {
-      "label": "#3824 signalForProjectV9_5",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 13 lines · shells K30 L61 M60 · valence 0 · spin paired · homes globa",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "Ss",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 73 compounds · 35 red",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
-    },
-    {
-      "label": "#3754 createCanonicalProjectControls",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 19 lines · shells K30 L61 M60 · valence 0 · spin paired · homes globa",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
     },
     {
@@ -487,71 +623,7 @@
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
     },
     {
-      "label": "#3804 renderNews",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 11 lines · shells K45 L61 M60 · valence 0 · spin paired · homes globa",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#3610 testcode/onChange",
-      "type": "soul",
-      "rag": "green",
-      "reason": "from the soul star · arrow · 16 lines · testcode/sandbox/202609051300/atlas/cartridges/202609051300-s",
-      "gh": "https://github.com/Ventusltd/testcode/blob/main/sandbox/202609051300/atlas/cartridges/202609051300-sld-sandbox.js#L7381",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#8552 compute",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · arrow · 6 lines · shells K0 L0 M60 · valence 2 · spin paired · homes ventus-grid",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "repo youengineer-code-review",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · holds no copy of the souls it bonds with — every bond is a tunnel",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#1209 intVal",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#3827 renderNews",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 7 lines · shells K45 L61 M60 · valence 0 · spin paired · homes global",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#15 testcode/renderStats",
-      "type": "soul",
-      "rag": "green",
-      "reason": "from the soul star · function · 16 lines · testcode/sandbox/202609052028/layer-apps/solar-bess-topolo",
-      "gh": "https://github.com/Ventusltd/testcode/blob/main/sandbox/202609052028/layer-apps/solar-bess-topology-v7/cable-geometry-visualiser/rendering.js#L24",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#1724 centroid",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · def · 3 lines · shells K16 L16 M1 · valence 1 · spin unpaired · homes globalgrid",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "Si(202609062343)",
+      "label": "Si(202609041221)",
       "type": "chemistry",
       "rag": "green",
       "reason": "from the chemistry star · 67 compounds · 0 red",
@@ -559,23 +631,23 @@
       "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
     },
     {
-      "label": "repo layout-tool",
+      "label": "Ss(202609012211)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 63 compounds · 3 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
+    },
+    {
+      "label": "#1 clampInteger",
       "type": "electron",
       "rag": "green",
-      "reason": "from the electron star · holds no copy of the souls it bonds with — every bond is a tunnel",
+      "reason": "from the electron star · function · 5 lines · shells K29 L59 M61 · valence 0 · spin paired · homes cable-",
       "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
     },
     {
-      "label": "#5439 title",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · arrow · 31 lines · shells K0 L0 M1 · valence 1 · spin paired · homes gridatlas",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#20 drawTrench",
+      "label": "#1463 installStyles",
       "type": "vedic",
       "rag": "green",
       "reason": "from the vedic star · function · Data",
@@ -583,167 +655,39 @@
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
-      "label": "Re rating-envelope.js",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · element · Computation",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Re"
-    },
-    {
-      "label": "#8391 buildNavigationRegistry",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Structure",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "sld-sandbox: Error: sld-sandbox requires the sld-styles module",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 1 stars",
-      "gh": "https://github.com/Ventusltd/star-maker/blob/main/stars/002f40f18a49.json",
-      "ext": "https://github.com/Ventusltd/star-maker/blob/main/stars/002f40f18a49.json"
-    },
-    {
-      "label": "repo claude",
+      "label": "#6 getInputs",
       "type": "electron",
       "rag": "green",
-      "reason": "from the electron star · holds no copy of the souls it bonds with — every bond is a tunnel",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#3384 gridatlas/promise",
-      "type": "soul",
-      "rag": "green",
-      "reason": "from the soul star · arrow · 17 lines · gridatlas/atlas/cartridges/202609071213-place-global-search-v",
-      "gh": "https://github.com/Ventusltd/gridatlas/blob/main/atlas/cartridges/202609071213-place-global-search-v9-5.js#L162",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#5372 measured",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · arrow · 4 lines · shells K7 L0 M1 · valence 1 · spin paired · homes gridatlas · ",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#1465 validateAsset",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 6 lines · shells K50 L61 M60 · valence 0 · spin paired · homes global",
+      "reason": "from the electron star · function · 18 lines · shells K29 L59 M61 · valence 0 · spin paired · homes cable",
       "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
     },
     {
       "label": "#4843 envelope",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Computation",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#1230 renderTechSummary",
       "type": "electron",
       "rag": "green",
-      "reason": "from the electron star · function · 33 lines · shells K28 L61 M61 · valence 0 · spin paired · homes unnam",
+      "reason": "from the electron star · function · 19 lines · shells K0 L0 M1 · valence 1 · spin unpaired · homes gridat",
       "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
     },
     {
-      "label": "#3412 stringStats",
-      "type": "vedic",
+      "label": "repo cable-trench-or-drill",
+      "type": "magnetar",
       "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#3262 startCableRouteMode",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Movement",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#766 geometry",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 7 lines · shells K0 L0 M9 · valence 5 · spin paired · homes data-fede",
+      "reason": "from the magnetar star · mass 0 · field 102 · drawn toward globalgrid2050 · 0 starquakes in 60 days",
       "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
     },
     {
-      "label": "#1232 updateSelectedSubstationDisplay",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#5246 finding",
+      "label": "#3969 decodePngPixels",
       "type": "electron",
       "rag": "green",
-      "reason": "from the electron star · function · 3 lines · shells K1 L0 M5 · valence 4 · spin paired · homes gridatlas",
+      "reason": "from the electron star · function · 94 lines · shells K31 L58 M61 · valence 0 · spin paired · homes globa",
       "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
     },
     {
-      "label": "#21 drawBend",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 72 lines · shells K29 L59 M61 · valence 0 · spin paired · homes cable",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "L LIMIT",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · element · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=L"
-    },
-    {
-      "label": "Ug uk-gazetteer-flyto",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · element · Movement",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Ug"
-    },
-    {
-      "label": "#3360 sharedDuckDBRuntime",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 27 lines · shells K60 L61 M60 · valence 0 · spin paired · homes globa",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "Ss(202609031809)",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 63 compounds · 4 red",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
-    },
-    {
-      "label": "#4037 cloneVisiblePrinterUi",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "repo gb-electricity-ui",
+      "label": "repo gridmachine1",
       "type": "magnetar",
       "rag": "green",
       "reason": "from the magnetar star · mass 0 · field 12.8 · drawn toward globalgrid2050 · 0 starquakes in 60 days",
@@ -751,7 +695,47 @@
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
     },
     {
-      "label": "#5214 grab",
+      "label": "#3799 indexNewsItems",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 15 lines · shells K40 L61 M60 · valence 0 · spin paired · homes globa",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "Hr HIT_RADIUS_EDGE_PX",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · element · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Hr"
+    },
+    {
+      "label": "Ss(202609080846)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 63 compounds · 31 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
+    },
+    {
+      "label": "Ss(202609012155)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 63 compounds · 3 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
+    },
+    {
+      "label": "Si(202609031809)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 68 compounds · 26 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
+    },
+    {
+      "label": "#1175 getCentralInverterDcMwdc",
       "type": "vedic",
       "rag": "green",
       "reason": "from the vedic star · function · Data",
@@ -759,20 +743,12 @@
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
-      "label": "#1811 updateMeasureDisplay",
-      "type": "electron",
+      "label": "#4364 schedule",
+      "type": "vedic",
       "rag": "green",
-      "reason": "from the electron star · function · 47 lines · shells K10 L19 M20 · valence 1 · spin unpaired · homes glo",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#3800 signalLabel",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 10 lines · shells K60 L61 M60 · valence 0 · spin paired · homes globa",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
       "label": "#4076 reset",
@@ -783,15 +759,23 @@
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
-      "label": "#4674 encode",
+      "label": "#3571 network",
       "type": "electron",
       "rag": "green",
-      "reason": "from the electron star · function · 6 lines · shells K0 L2 M3 · valence 3 · spin paired · homes gridatlas",
+      "reason": "from the electron star · arrow · 4 lines · shells K0 L1 M3 · valence 2 · spin paired · homes globalgrid20",
       "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
     },
     {
-      "label": "#3805 validPayload",
+      "label": "#8445 distance",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Computation",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#4621 graph",
       "type": "vedic",
       "rag": "green",
       "reason": "from the vedic star · function · Data",
@@ -799,23 +783,71 @@
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
-      "label": "#411 cartridges",
+      "label": "#3845 signalForProject",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#5914 repoUrl",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#8336 publishes",
       "type": "electron",
       "rag": "green",
-      "reason": "from the electron star · def · 41 lines · shells K0 L0 M2 · valence 1 · spin paired · homes claude",
+      "reason": "from the electron star · arrow · 9 lines · shells K0 L0 M1 · valence 1 · spin paired · homes testcode · s",
       "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
     },
     {
-      "label": "El electrification-demand.js",
+      "label": "#1241 updateArrayRotationDisplay",
       "type": "vedic",
       "rag": "green",
-      "reason": "from the vedic star · element · Computation",
+      "reason": "from the vedic star · function · Data",
       "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=El"
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
-      "label": "Si(202609051526)",
+      "label": "#8297 header",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 3 lines · shells K0 L0 M60 · valence 3 · spin paired · homes teleprin",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#1469 select",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 23 lines · shells K42 L61 M60 · valence 0 · spin unpaired · homes glo",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#4052 globalgrid2050/handle",
+      "type": "soul",
+      "rag": "green",
+      "reason": "from the soul star · arrow · 4 lines · globalgrid2050/testcode/202609052008/tool-layers/dismissal.js:",
+      "gh": "https://github.com/Ventusltd/globalgrid2050/blob/main/testcode/202609052008/tool-layers/dismissal.js#L3",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#766 geometry",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 7 lines · shells K0 L0 M9 · valence 5 · spin paired · homes data-fede",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "Si(202609051529)",
       "type": "chemistry",
       "rag": "green",
       "reason": "from the chemistry star · 66 compounds · 66 red",
@@ -823,250 +855,10 @@
       "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
     },
     {
-      "label": "Ss(202609012110)",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 63 compounds · 3 red",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
-    },
-    {
-      "label": "#3838 queryMatches",
+      "label": "#4316 readJson",
       "type": "electron",
       "rag": "green",
-      "reason": "from the electron star · function · 8 lines · shells K30 L61 M60 · valence 0 · spin paired · homes global",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#4711 waitForResolvedIdentity",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#3579 ratings",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · arrow · 6 lines · shells K0 L1 M2 · valence 1 · spin paired · homes globalgrid20",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#2039 Number",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · def · 7 lines · shells K0 L40 M20 · valence 6 · spin unpaired · homes globalgrid",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#3829 fetchPayload",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 9 lines · shells K45 L61 M60 · valence 0 · spin paired · homes global",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "Ss(202609080000)",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 63 compounds · 31 red",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
-    },
-    {
-      "label": "#22 buildSnapshot",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#1467 loadPayload",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 9 lines · shells K50 L61 M60 · valence 0 · spin paired · homes global",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#6588 nearest_segment",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "Si(202609020006)",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 67 compounds · 26 red",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
-    },
-    {
-      "label": "Sm SOLAR_MIN_EXCLUSIVE",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · element · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Sm"
-    },
-    {
-      "label": "#346 fetcher",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Flow",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#1530 buildAtlasV9DeepLink",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Movement",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#6580 curvature",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · def · 7 lines · shells K0 L0 M1 · valence 1 · spin paired · homes pipelinenews ·",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "G4 grid_400kv",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · element · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=G4"
-    },
-    {
-      "label": "#4646 relation",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#3812 indexNewsItems",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#4305 readJson",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#3764 hasValidatedModel",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#4034 captureGeometry",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "repo unnamed-01",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · holds no copy of the souls it bonds with — every bond is a tunnel",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "repo gpu-drivers-for-global-grid",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · holds no copy of the souls it bonds with — every bond is a tunnel",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "Si(202609040058)",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 67 compounds · 27 red",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
-    },
-    {
-      "label": "#3818 payloadTime",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#4466 words",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#8492 isRetiredReceiver",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#3832 queryMatches",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 8 lines · shells K30 L61 M60 · valence 0 · spin paired · homes global",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "Ss(202609051540)",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 63 compounds · 31 red",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
-    },
-    {
-      "label": "#1567 select",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 17 lines · shells K39 L61 M60 · valence 0 · spin unpaired · homes glo",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#4 normaliseBurialDepthFieldOnBlur",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 9 lines · shells K29 L59 M61 · valence 0 · spin paired · homes cable-",
+      "reason": "from the electron star · arrow · 6 lines · shells K53 L61 M60 · valence 0 · spin paired · homes globalgri",
       "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
     },
@@ -1079,7 +871,119 @@
       "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
     },
     {
-      "label": "#3880 repdUpdatedTimestamp",
+      "label": "#401 head_sha",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#3738 classifyRegionalV9_7",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#1497 setButtonState",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "Vg v9-geodesy.js",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · element · Computation",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Vg"
+    },
+    {
+      "label": "#5490 pair",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#537 query",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "Ss(202609040337)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 63 compounds · 4 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
+    },
+    {
+      "label": "#2141 scripts",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · def · 4 lines · shells K2 L0 M1 · valence 1 · spin paired · homes globalgrid2050",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#8471 edit",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · def · 3 lines · shells K0 L0 M1 · valence 1 · spin paired · homes testcode",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#3822 bindNewspaperV9_5_1",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#8538 quote",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#1529 invariant",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 3 lines · shells K61 L61 M60 · valence 0 · spin unpaired · homes glob",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#1464 sha256Hex",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 4 lines · shells K46 L60 M60 · valence 0 · spin paired · homes global",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#3705 round2",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#1209 intVal",
       "type": "vedic",
       "rag": "green",
       "reason": "from the vedic star · function · Data",
@@ -1095,31 +999,7 @@
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
-      "label": "#1533 selfTest",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 57 lines · shells K52 L61 M60 · valence 0 · spin unpaired · homes glo",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "Ss(202609012211)",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 63 compounds · 3 red",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
-    },
-    {
-      "label": "Gs geo-shapes.js",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · element · Computation",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Gs"
-    },
-    {
-      "label": "#1687 visible",
+      "label": "#3818 payloadTime",
       "type": "vedic",
       "rag": "green",
       "reason": "from the vedic star · function · Data",
@@ -1127,23 +1007,31 @@
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
-      "label": "#5547 writeText",
+      "label": "Ss(202609071232)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 63 compounds · 31 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
+    },
+    {
+      "label": "#2055 union",
       "type": "electron",
       "rag": "green",
-      "reason": "from the electron star · function · 7 lines · shells K2 L0 M1 · valence 1 · spin paired · homes gridatlas",
+      "reason": "from the electron star · def · 17 lines · shells K0 L0 M7 · valence 1 · spin unpaired · homes globalgrid2",
       "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
     },
     {
-      "label": "#5403 nativeFetch",
-      "type": "vedic",
+      "label": "Si(202609032246)",
+      "type": "chemistry",
       "rag": "green",
-      "reason": "from the vedic star · function · Flow",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+      "reason": "from the chemistry star · 68 compounds · 26 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
     },
     {
-      "label": "#5885 groupFor",
+      "label": "#3812 indexNewsItems",
       "type": "vedic",
       "rag": "green",
       "reason": "from the vedic star · function · Data",
@@ -1151,28 +1039,84 @@
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
-      "label": "#3811 canonicalItem",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 7 lines · shells K30 L61 M60 · valence 0 · spin paired · homes global",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "Ss(202609040337)",
+      "label": "Ss(202609041957)",
       "type": "chemistry",
       "rag": "green",
-      "reason": "from the chemistry star · 63 compounds · 4 red",
+      "reason": "from the chemistry star · 63 compounds · 31 red",
       "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
       "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
     },
     {
-      "label": "#7851 available",
+      "label": "#1680 presentSummary",
       "type": "electron",
       "rag": "green",
-      "reason": "from the electron star · function · 7 lines · shells K0 L0 M1 · valence 1 · spin unpaired · homes solar-e",
+      "reason": "from the electron star · function · 21 lines · shells K39 L61 M60 · valence 0 · spin paired · homes globa",
       "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "Structure",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · what holds everything in place: shells, manifests, contracts, registries · 5 for",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#7050 clamp",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · arrow · 2 lines · shells K0 L1 M6 · valence 2 · spin unpaired · homes solar-elec",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#3839 regionalRows",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 8 lines · shells K30 L61 M60 · valence 0 · spin paired · homes global",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#3793 updateGaugesV9_2",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#3413 centralStats",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#4114 mountMapControlsLayout",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "S STATUSES",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · element · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=S"
+    },
+    {
+      "label": "Si(202609050249)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 66 compounds · 0 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
     },
     {
       "label": "#8209 body",
@@ -1183,7 +1127,15 @@
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
-      "label": "Ss(202609050354)",
+      "label": "#1231 renderBenchmark",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 5 lines · shells K32 L61 M61 · valence 0 · spin paired · homes unname",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "Ss(202609070913)",
       "type": "chemistry",
       "rag": "green",
       "reason": "from the chemistry star · 63 compounds · 31 red",
@@ -1191,23 +1143,7 @@
       "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
     },
     {
-      "label": "#4568 outcome",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 3 lines · shells K0 L24 M36 · valence 2 · spin paired · homes gridatl",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#15 cable-trench-or-drill/renderStats",
-      "type": "soul",
-      "rag": "green",
-      "reason": "from the soul star · function · 16 lines · cable-trench-or-drill/releases/202609052001/solar-bess-top",
-      "gh": "https://github.com/Ventusltd/cable-trench-or-drill/blob/main/releases/202609052001/solar-bess-topology-v7/cable-geometry-visualiser/rendering.js#L24",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "#3769 buildAtlasV8Url",
+      "label": "#4317 readText",
       "type": "vedic",
       "rag": "green",
       "reason": "from the vedic star · function · Data",
@@ -1215,7 +1151,7 @@
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
-      "label": "#4282 assertContained",
+      "label": "#4315 readText",
       "type": "vedic",
       "rag": "green",
       "reason": "from the vedic star · function · Data",
@@ -1223,23 +1159,15 @@
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
-      "label": "#3366 rowObject",
-      "type": "electron",
-      "rag": "green",
-      "reason": "from the electron star · function · 3 lines · shells K60 L61 M60 · valence 0 · spin paired · homes global",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
-    },
-    {
-      "label": "Data",
+      "label": "#13 renderStatus",
       "type": "vedic",
       "rag": "green",
-      "reason": "from the vedic star · data at rest: layers, files, substations, circuits · 443 forms",
+      "reason": "from the vedic star · function · Data",
       "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
-      "label": "Si(202609030234)",
+      "label": "Si(202609040046)",
       "type": "chemistry",
       "rag": "green",
       "reason": "from the chemistry star · 68 compounds · 26 red",
@@ -1247,23 +1175,7 @@
       "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
     },
     {
-      "label": "Ss(202609080030)",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 63 compounds · 31 red",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
-    },
-    {
-      "label": "Ss(202609050244)",
-      "type": "chemistry",
-      "rag": "green",
-      "reason": "from the chemistry star · 63 compounds · 31 red",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
-      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
-    },
-    {
-      "label": "#1468 renderRows",
+      "label": "#5885 groupFor",
       "type": "vedic",
       "rag": "green",
       "reason": "from the vedic star · function · Data",
@@ -1271,916 +1183,1066 @@
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
     },
     {
-      "label": "#1464 sha256Hex",
-      "type": "vedic",
-      "rag": "green",
-      "reason": "from the vedic star · function · Data",
-      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
-      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
-    },
-    {
-      "label": "#1218 toggleAtlasV8OperatingAssetLayer",
+      "label": "#5726 counts",
       "type": "electron",
       "rag": "green",
-      "reason": "from the electron star · function · 5 lines · shells K36 L61 M61 · valence 0 · spin paired · homes unname",
+      "reason": "from the electron star · arrow · 16 lines · shells K0 L0 M1 · valence 1 · spin unpaired · homes pipelinen",
       "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "Ss(202609031751)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 63 compounds · 4 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
+    },
+    {
+      "label": "Si(202609041957)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 67 compounds · 0 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
+    },
+    {
+      "label": "#1199 computeFinance",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Computation",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#3855 drawProjectTable",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 13 lines · shells K30 L61 M60 · valence 0 · spin paired · homes globa",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#3606 release",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#4 normaliseBurialDepthFieldOnBlur",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#7335 child",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#4272 preparePage",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 18 lines · shells K50 L61 M60 · valence 0 · spin paired · homes globa",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "Ss(202609040058)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 63 compounds · 4 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
+    },
+    {
+      "label": "#1535 invariant",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "Ss(202609050249)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 63 compounds · 31 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Ss"
+    },
+    {
+      "label": "#1793 _zoneDrawCalcArea",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Computation",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "Si(202609041330)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 67 compounds · 0 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
+    },
+    {
+      "label": "Po power-factor.js",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · element · Computation",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Po"
+    },
+    {
+      "label": "Si(202609032222)",
+      "type": "chemistry",
+      "rag": "green",
+      "reason": "from the chemistry star · 68 compounds · 26 red",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CHEMISTRY.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Si"
+    },
+    {
+      "label": "Gs geo-shapes.js",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · element · Computation",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://ventusltd.github.io/stars/table.html?block=Gs"
+    },
+    {
+      "label": "#7945 notify",
+      "type": "electron",
+      "rag": "green",
+      "reason": "from the electron star · function · 4 lines · shells K0 L0 M1 · valence 1 · spin paired · homes solar-ele",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
+    },
+    {
+      "label": "#3880 repdUpdatedTimestamp",
+      "type": "vedic",
+      "rag": "green",
+      "reason": "from the vedic star · function · Data",
+      "gh": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md",
+      "ext": "https://github.com/Ventusltd/stars/blob/main/reports/CLASSIFICATION.md"
+    },
+    {
+      "label": "#15 cable-trench-or-drill/renderStats",
+      "type": "soul",
+      "rag": "green",
+      "reason": "from the soul star · function · 16 lines · cable-trench-or-drill/releases/202609051921/solar-bess-top",
+      "gh": "https://github.com/Ventusltd/cable-trench-or-drill/blob/main/releases/202609051921/solar-bess-topology-v7/cable-geometry-visualiser/rendering.js#L24",
       "ext": "https://github.com/Ventusltd/stars/blob/main/reports/RANDOM.md"
     }
   ],
   "edges": [
     {
       "from": "#3610 globalgrid2050/onChange",
+      "to": "#3610 globalgrid2050/onChange",
+      "kind": "ENTANGLED_MAYBE",
+      "p": 0.167
+    },
+    {
+      "from": "Ss(202609041244)",
       "to": "#3610 gridatlas/onChange",
-      "kind": "REMINDS_OF",
-      "p": 0.977
-    },
-    {
-      "from": "#3384 globalgrid2050/promise",
-      "to": "#3384 testcode/promise",
-      "kind": "RHYMES_WITH",
-      "p": 0.441
-    },
-    {
-      "from": "Ss(202609051522)",
-      "to": "repo pipelinenews",
-      "kind": "COULD_REPLACE",
-      "p": 0.993
-    },
-    {
-      "from": "#1792 _zoneDrawCirclePoints",
-      "to": "Si(202609040047)",
-      "kind": "RHYMES_WITH",
-      "p": 0.591
-    },
-    {
-      "from": "#30 globalgrid2050/debounce",
-      "to": "#5253 evidence",
-      "kind": "WHAT_IF",
-      "p": 0.918
-    },
-    {
-      "from": "Ss(202609071232)",
-      "to": "#7050 clamp",
-      "kind": "REMINDS_OF",
-      "p": 0.765
-    },
-    {
-      "from": "#3610 globalgrid2050/onChange",
-      "to": "#1206 setFetchStatus",
-      "kind": "RHYMES_WITH",
-      "p": 0.389
-    },
-    {
-      "from": "#3384 globalgrid2050/promise",
-      "to": "#1200 renderFinance",
       "kind": "ENTANGLED_MAYBE",
-      "p": 0.689
+      "p": 0.681
     },
     {
-      "from": "Ss(202609040021)",
-      "to": "#1201 renderFinanceWarnings",
-      "kind": "COULD_REPLACE",
-      "p": 0.636
-    },
-    {
-      "from": "#1222 showPopup",
-      "to": "#1524 pipelinenews/promise",
-      "kind": "WHAT_IF",
-      "p": 0.644
-    },
-    {
-      "from": "#3610 gridatlas/onChange",
-      "to": "#8471 edit",
+      "from": "#2138 files",
+      "to": "#1468 renderRows",
       "kind": "MIGHT_TOUCH",
-      "p": 0.489
-    },
-    {
-      "from": "#1524 globalgrid2050/promise",
-      "to": "#15 globalgrid2050/renderStats",
-      "kind": "RHYMES_WITH",
-      "p": 0.225
-    },
-    {
-      "from": "#3384 globalgrid2050/promise",
-      "to": "#3403 scope",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.647
-    },
-    {
-      "from": "#8538 quote",
-      "to": "#3415 applyMountingBifacial",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.738
-    },
-    {
-      "from": "Pp power_plants",
-      "to": "Ss(202609012345)",
-      "kind": "RHYMES_WITH",
-      "p": 0.776
-    },
-    {
-      "from": "#3833 regionalRows",
-      "to": "#3415 applyMountingBifacial",
-      "kind": "REMINDS_OF",
-      "p": 0.536
-    },
-    {
-      "from": "#1529 invariant",
-      "to": "#3610 globalgrid2050/onChange",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.164
-    },
-    {
-      "from": "#3801 signalForProjectV9_2",
-      "to": "#3384 testcode/promise",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.357
-    },
-    {
-      "from": "#3725 deepFreeze",
-      "to": "#3787 updateGaugesV9_1",
-      "kind": "REMINDS_OF",
-      "p": 0.608
-    },
-    {
-      "from": "Ss(202609040047)",
-      "to": "#1222 showPopup",
-      "kind": "REMINDS_OF",
-      "p": 0.511
-    },
-    {
-      "from": "#4340 passed",
-      "to": "#6743 cartridge",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.24
-    },
-    {
-      "from": "#4316 readJson",
-      "to": "#3816 drawNewsV9_5_1",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.493
-    },
-    {
-      "from": "Si(202609041221)",
-      "to": "#4364 schedule",
-      "kind": "WHAT_IF",
-      "p": 0.65
-    },
-    {
-      "from": "#8579 drawLegend",
-      "to": "#3384 globalgrid2050/promise",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.947
-    },
-    {
-      "from": "#4052 globalgrid2050/handle",
-      "to": "#1524 globalgrid2050/promise",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.552
-    },
-    {
-      "from": "#1220 initMap",
-      "to": "Ga geo-area.js",
-      "kind": "RHYMES_WITH",
-      "p": 0.379
-    },
-    {
-      "from": "#3610 gridatlas/onChange",
-      "to": "#19 drawFormation",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.325
-    },
-    {
-      "from": "#1524 globalgrid2050/promise",
-      "to": "#1483 displayDate",
-      "kind": "COULD_REPLACE",
-      "p": 0.223
-    },
-    {
-      "from": "#7335 child",
-      "to": "#3413 centralStats",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.846
-    },
-    {
-      "from": "#1524 pipelinenews/promise",
-      "to": "Ri REPD_IDS",
-      "kind": "WHAT_IF",
-      "p": 0.983
-    },
-    {
-      "from": "#8336 publishes",
-      "to": "#1231 renderBenchmark",
-      "kind": "COULD_REPLACE",
-      "p": 0.706
-    },
-    {
-      "from": "#3384 globalgrid2050/promise",
-      "to": "#1524 globalgrid2050/promise",
-      "kind": "REMINDS_OF",
-      "p": 0.088
-    },
-    {
-      "from": "#3384 globalgrid2050/promise",
-      "to": "#4035 assertStableGeometry",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.359
-    },
-    {
-      "from": "#13 renderStatus",
-      "to": "#1524 pipelinenews/promise",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.615
-    },
-    {
-      "from": "repo gridmachine1",
-      "to": "#30 cable-trench-or-drill/debounce",
-      "kind": "COULD_REPLACE",
-      "p": 0.227
-    },
-    {
-      "from": "#3384 globalgrid2050/promise",
-      "to": "#3384 testcode/promise",
-      "kind": "COULD_REPLACE",
-      "p": 0.231
-    },
-    {
-      "from": "Ss(202609070913)",
-      "to": "#3709 fetchRelease",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.823
-    },
-    {
-      "from": "Si(202609051529)",
-      "to": "#3824 signalForProjectV9_5",
-      "kind": "WHAT_IF",
-      "p": 0.769
-    },
-    {
-      "from": "Ss",
-      "to": "#1524 globalgrid2050/promise",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.586
-    },
-    {
-      "from": "#3754 createCanonicalProjectControls",
-      "to": "#1524 pipelinenews/promise",
-      "kind": "RHYMES_WITH",
-      "p": 0.24
-    },
-    {
-      "from": "repo cvaa",
-      "to": "#1524 pipelinenews/promise",
-      "kind": "RHYMES_WITH",
-      "p": 0.044
-    },
-    {
-      "from": "#3804 renderNews",
-      "to": "#3384 globalgrid2050/promise",
-      "kind": "WHAT_IF",
-      "p": 0.079
-    },
-    {
-      "from": "#3610 testcode/onChange",
-      "to": "#8552 compute",
-      "kind": "WHAT_IF",
-      "p": 0.795
-    },
-    {
-      "from": "#3384 globalgrid2050/promise",
-      "to": "repo youengineer-code-review",
-      "kind": "WHAT_IF",
-      "p": 0.675
-    },
-    {
-      "from": "#1524 pipelinenews/promise",
-      "to": "#15 globalgrid2050/renderStats",
-      "kind": "WHAT_IF",
-      "p": 0.317
-    },
-    {
-      "from": "#1209 intVal",
-      "to": "#3827 renderNews",
-      "kind": "RHYMES_WITH",
-      "p": 0.092
-    },
-    {
-      "from": "#15 testcode/renderStats",
-      "to": "#1724 centroid",
-      "kind": "REMINDS_OF",
-      "p": 0.317
-    },
-    {
-      "from": "#3384 testcode/promise",
-      "to": "Si(202609062343)",
-      "kind": "REMINDS_OF",
-      "p": 0.33
-    },
-    {
-      "from": "repo layout-tool",
-      "to": "#5439 title",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.549
-    },
-    {
-      "from": "#20 drawTrench",
-      "to": "Re rating-envelope.js",
-      "kind": "REMINDS_OF",
-      "p": 0.985
-    },
-    {
-      "from": "#3610 testcode/onChange",
-      "to": "#8391 buildNavigationRegistry",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.39
-    },
-    {
-      "from": "sld-sandbox: Error: sld-sandbox requires the sld-styles module",
-      "to": "Ss(202609071232)",
-      "kind": "RHYMES_WITH",
-      "p": 0.555
-    },
-    {
-      "from": "repo claude",
-      "to": "#3384 testcode/promise",
-      "kind": "WHAT_IF",
-      "p": 0.964
-    },
-    {
-      "from": "#3384 gridatlas/promise",
-      "to": "#30 cable-trench-or-drill/debounce",
-      "kind": "RHYMES_WITH",
-      "p": 0.468
-    },
-    {
-      "from": "#3610 testcode/onChange",
-      "to": "#5372 measured",
-      "kind": "COULD_REPLACE",
-      "p": 0.683
-    },
-    {
-      "from": "#1465 validateAsset",
-      "to": "#4843 envelope",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.203
-    },
-    {
-      "from": "#1206 setFetchStatus",
-      "to": "#1230 renderTechSummary",
-      "kind": "WHAT_IF",
-      "p": 0.029
-    },
-    {
-      "from": "#3610 testcode/onChange",
-      "to": "#3412 stringStats",
-      "kind": "RHYMES_WITH",
-      "p": 0.381
-    },
-    {
-      "from": "#1524 globalgrid2050/promise",
-      "to": "#3610 testcode/onChange",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.747
-    },
-    {
-      "from": "#1524 pipelinenews/promise",
-      "to": "#3262 startCableRouteMode",
-      "kind": "RHYMES_WITH",
-      "p": 0.564
-    },
-    {
-      "from": "#766 geometry",
-      "to": "#1232 updateSelectedSubstationDisplay",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.56
-    },
-    {
-      "from": "#5246 finding",
-      "to": "#21 drawBend",
-      "kind": "COULD_REPLACE",
-      "p": 0.112
-    },
-    {
-      "from": "Ss(202609070913)",
-      "to": "#15 globalgrid2050/renderStats",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.12
-    },
-    {
-      "from": "#3384 testcode/promise",
-      "to": "L LIMIT",
-      "kind": "WHAT_IF",
-      "p": 0.081
-    },
-    {
-      "from": "Ug uk-gazetteer-flyto",
-      "to": "#3360 sharedDuckDBRuntime",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.908
-    },
-    {
-      "from": "#3610 testcode/onChange",
-      "to": "#19 drawFormation",
-      "kind": "COULD_REPLACE",
-      "p": 0.98
-    },
-    {
-      "from": "#3384 testcode/promise",
-      "to": "#1524 pipelinenews/promise",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.45
-    },
-    {
-      "from": "#3610 gridatlas/onChange",
-      "to": "#13 renderStatus",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.332
-    },
-    {
-      "from": "Ss(202609031809)",
-      "to": "#3610 globalgrid2050/onChange",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.368
-    },
-    {
-      "from": "#4037 cloneVisiblePrinterUi",
-      "to": "#1524 pipelinenews/promise",
-      "kind": "REMINDS_OF",
-      "p": 0.56
-    },
-    {
-      "from": "#1206 setFetchStatus",
-      "to": "#1524 pipelinenews/promise",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.517
-    },
-    {
-      "from": "#3384 globalgrid2050/promise",
-      "to": "#1524 globalgrid2050/promise",
-      "kind": "REMINDS_OF",
-      "p": 0.59
-    },
-    {
-      "from": "#3610 globalgrid2050/onChange",
-      "to": "repo gb-electricity-ui",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.382
-    },
-    {
-      "from": "#3384 globalgrid2050/promise",
-      "to": "#5214 grab",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.532
-    },
-    {
-      "from": "#1811 updateMeasureDisplay",
-      "to": "#3800 signalLabel",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.956
-    },
-    {
-      "from": "#4076 reset",
-      "to": "#4674 encode",
-      "kind": "REMINDS_OF",
-      "p": 0.675
-    },
-    {
-      "from": "#3805 validPayload",
-      "to": "#15 globalgrid2050/renderStats",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.297
-    },
-    {
-      "from": "#3384 globalgrid2050/promise",
-      "to": "#3787 updateGaugesV9_1",
-      "kind": "COULD_REPLACE",
-      "p": 0.621
-    },
-    {
-      "from": "#3384 testcode/promise",
-      "to": "#411 cartridges",
-      "kind": "WHAT_IF",
-      "p": 0.522
-    },
-    {
-      "from": "#3610 testcode/onChange",
-      "to": "El electrification-demand.js",
-      "kind": "REMINDS_OF",
-      "p": 0.768
-    },
-    {
-      "from": "#4037 cloneVisiblePrinterUi",
-      "to": "#1524 pipelinenews/promise",
-      "kind": "REMINDS_OF",
-      "p": 0.637
-    },
-    {
-      "from": "#3384 globalgrid2050/promise",
-      "to": "#3384 gridatlas/promise",
-      "kind": "WHAT_IF",
-      "p": 0.392
-    },
-    {
-      "from": "#3610 globalgrid2050/onChange",
-      "to": "#3610 testcode/onChange",
-      "kind": "RHYMES_WITH",
-      "p": 0.951
-    },
-    {
-      "from": "#3610 globalgrid2050/onChange",
-      "to": "Si(202609051526)",
-      "kind": "WHAT_IF",
-      "p": 0.795
-    },
-    {
-      "from": "#1524 pipelinenews/promise",
-      "to": "#3384 testcode/promise",
-      "kind": "COULD_REPLACE",
-      "p": 0.579
-    },
-    {
-      "from": "#8538 quote",
-      "to": "#4076 reset",
-      "kind": "REMINDS_OF",
-      "p": 0.17
-    },
-    {
-      "from": "#3384 testcode/promise",
-      "to": "Ss(202609012110)",
-      "kind": "COULD_REPLACE",
       "p": 0.923
     },
     {
-      "from": "#1524 pipelinenews/promise",
-      "to": "#3838 queryMatches",
-      "kind": "REMINDS_OF",
-      "p": 0.124
-    },
-    {
-      "from": "#1524 pipelinenews/promise",
-      "to": "#4711 waitForResolvedIdentity",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.892
-    },
-    {
-      "from": "#3579 ratings",
-      "to": "#3610 globalgrid2050/onChange",
-      "kind": "RHYMES_WITH",
-      "p": 0.556
-    },
-    {
-      "from": "#2039 Number",
-      "to": "#3829 fetchPayload",
-      "kind": "WHAT_IF",
-      "p": 0.471
-    },
-    {
-      "from": "Ss(202609080000)",
-      "to": "#1524 pipelinenews/promise",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.575
-    },
-    {
-      "from": "#1524 pipelinenews/promise",
-      "to": "#22 buildSnapshot",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.996
-    },
-    {
-      "from": "#1467 loadPayload",
-      "to": "#6588 nearest_segment",
-      "kind": "REMINDS_OF",
-      "p": 0.346
+      "from": "#1524 globalgrid2050/promise",
+      "to": "repo youengineer-code-review",
+      "kind": "COULD_REPLACE",
+      "p": 0.677
     },
     {
       "from": "Si(202609020006)",
       "to": "#3384 globalgrid2050/promise",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.625
-    },
-    {
-      "from": "#3384 testcode/promise",
-      "to": "Sm SOLAR_MIN_EXCLUSIVE",
-      "kind": "WHAT_IF",
-      "p": 0.547
-    },
-    {
-      "from": "Ss(202609070913)",
-      "to": "#3610 gridatlas/onChange",
-      "kind": "RHYMES_WITH",
-      "p": 0.193
-    },
-    {
-      "from": "#346 fetcher",
-      "to": "#1529 invariant",
       "kind": "REMINDS_OF",
-      "p": 0.821
+      "p": 0.534
     },
     {
-      "from": "#1530 buildAtlasV9DeepLink",
-      "to": "#3610 gridatlas/onChange",
+      "from": "#4336 capacity",
+      "to": "#3403 scope",
       "kind": "COULD_REPLACE",
-      "p": 0.316
+      "p": 0.615
     },
     {
-      "from": "#3384 testcode/promise",
-      "to": "#3610 globalgrid2050/onChange",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.521
-    },
-    {
-      "from": "#6580 curvature",
-      "to": "G4 grid_400kv",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.545
-    },
-    {
-      "from": "#15 testcode/renderStats",
-      "to": "#4646 relation",
+      "from": "#1201 renderFinanceWarnings",
+      "to": "#14 renderIssues",
       "kind": "RHYMES_WITH",
-      "p": 0.106
+      "p": 0.813
     },
     {
-      "from": "#1220 initMap",
-      "to": "#1524 pipelinenews/promise",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.416
-    },
-    {
-      "from": "#3812 indexNewsItems",
-      "to": "#4674 encode",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.693
-    },
-    {
-      "from": "Sm SOLAR_MIN_EXCLUSIVE",
-      "to": "#3610 testcode/onChange",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.428
-    },
-    {
-      "from": "#4305 readJson",
-      "to": "#3764 hasValidatedModel",
-      "kind": "COULD_REPLACE",
-      "p": 0.071
-    },
-    {
-      "from": "#4034 captureGeometry",
-      "to": "repo unnamed-01",
-      "kind": "RHYMES_WITH",
-      "p": 0.898
-    },
-    {
-      "from": "#3829 fetchPayload",
-      "to": "#1524 pipelinenews/promise",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.504
-    },
-    {
-      "from": "#13 renderStatus",
-      "to": "repo gpu-drivers-for-global-grid",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.779
-    },
-    {
-      "from": "Si(202609040058)",
-      "to": "#3384 globalgrid2050/promise",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.122
-    },
-    {
-      "from": "#3818 payloadTime",
-      "to": "#4466 words",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.312
-    },
-    {
-      "from": "#30 cable-trench-or-drill/debounce",
-      "to": "#8492 isRetiredReceiver",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.349
-    },
-    {
-      "from": "#3832 queryMatches",
-      "to": "#4052 globalgrid2050/handle",
-      "kind": "RHYMES_WITH",
-      "p": 0.237
-    },
-    {
-      "from": "#346 fetcher",
-      "to": "Ss(202609051540)",
-      "kind": "COULD_REPLACE",
-      "p": 0.34
-    },
-    {
-      "from": "#20 drawTrench",
-      "to": "#1567 select",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.077
-    },
-    {
-      "from": "#4 normaliseBurialDepthFieldOnBlur",
-      "to": "Ss(202609040219)",
+      "from": "#1686 carried",
+      "to": "Si(202609020006)",
       "kind": "WHAT_IF",
-      "p": 0.48
+      "p": 0.998
     },
     {
-      "from": "#3880 repdUpdatedTimestamp",
-      "to": "#3405 ready",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.15
-    },
-    {
-      "from": "#1533 selfTest",
-      "to": "#19 drawFormation",
-      "kind": "COULD_REPLACE",
-      "p": 0.4
-    },
-    {
-      "from": "#3804 renderNews",
-      "to": "#3610 gridatlas/onChange",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.139
-    },
-    {
-      "from": "Ss(202609012211)",
-      "to": "#3384 testcode/promise",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.96
-    },
-    {
-      "from": "#3754 createCanonicalProjectControls",
-      "to": "#3384 globalgrid2050/promise",
-      "kind": "RHYMES_WITH",
-      "p": 0.122
-    },
-    {
-      "from": "Gs geo-shapes.js",
-      "to": "#1687 visible",
+      "from": "#3610 globalgrid2050/onChange",
+      "to": "Si(202609051455)",
       "kind": "ENTANGLED_MAYBE",
-      "p": 0.442
+      "p": 0.671
+    },
+    {
+      "from": "repo teleprinter",
+      "to": "#1676 writeDeepLink",
+      "kind": "COULD_REPLACE",
+      "p": 0.746
     },
     {
       "from": "#1524 pipelinenews/promise",
-      "to": "#4052 globalgrid2050/handle",
+      "to": "#3610 globalgrid2050/onChange",
       "kind": "ENTANGLED_MAYBE",
-      "p": 0.227
+      "p": 0.175
     },
     {
-      "from": "#5547 writeText",
-      "to": "sld-sandbox: Error: sld-sandbox requires the sld-styles module",
-      "kind": "COULD_REPLACE",
-      "p": 0.792
-    },
-    {
-      "from": "#5403 nativeFetch",
-      "to": "#5885 groupFor",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.897
-    },
-    {
-      "from": "#7050 clamp",
-      "to": "#1524 globalgrid2050/promise",
+      "from": "#1205 pickProp",
+      "to": "#6847 cell",
       "kind": "ENTANGLED_MAYBE",
-      "p": 0.582
+      "p": 0.524
     },
     {
-      "from": "#1530 buildAtlasV9DeepLink",
-      "to": "#1687 visible",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.805
-    },
-    {
-      "from": "#3811 canonicalItem",
-      "to": "#3405 ready",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.937
-    },
-    {
-      "from": "Ss(202609040337)",
-      "to": "#1524 globalgrid2050/promise",
-      "kind": "WHAT_IF",
-      "p": 0.059
-    },
-    {
-      "from": "#7851 available",
-      "to": "#8209 body",
-      "kind": "RHYMES_WITH",
-      "p": 0.558
-    },
-    {
-      "from": "#3384 testcode/promise",
-      "to": "Ss(202609050354)",
-      "kind": "MIGHT_TOUCH",
-      "p": 0.389
-    },
-    {
-      "from": "#4568 outcome",
-      "to": "#15 cable-trench-or-drill/renderStats",
-      "kind": "RHYMES_WITH",
-      "p": 0.108
-    },
-    {
-      "from": "#15 globalgrid2050/renderStats",
-      "to": "#3769 buildAtlasV8Url",
+      "from": "Pf published-fault-level.js",
+      "to": "#6974 log_message",
       "kind": "COULD_REPLACE",
-      "p": 0.124
+      "p": 0.584
     },
     {
-      "from": "#3384 testcode/promise",
-      "to": "#3384 testcode/promise",
-      "kind": "COULD_REPLACE",
-      "p": 0.008
+      "from": "#3404 survey",
+      "to": "#3610 globalgrid2050/onChange",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.321
     },
     {
-      "from": "#4282 assertContained",
-      "to": "#1524 pipelinenews/promise",
-      "kind": "COULD_REPLACE",
-      "p": 0.633
-    },
-    {
-      "from": "#3787 updateGaugesV9_1",
-      "to": "#3366 rowObject",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.318
+      "from": "#3610 testcode/onChange",
+      "to": "#3813 signalForProjectV9_5_1",
+      "kind": "REMINDS_OF",
+      "p": 0.556
     },
     {
       "from": "#3610 testcode/onChange",
       "to": "#15 globalgrid2050/renderStats",
-      "kind": "RHYMES_WITH",
-      "p": 0.255
+      "kind": "REMINDS_OF",
+      "p": 0.964
     },
     {
-      "from": "Data",
-      "to": "Si(202609030234)",
-      "kind": "WHAT_IF",
-      "p": 0.601
+      "from": "#1220 initMap",
+      "to": "#15 testcode/renderStats",
+      "kind": "REMINDS_OF",
+      "p": 0.569
+    },
+    {
+      "from": "#4942 sourceId",
+      "to": "#3265 addCableRouteWaypoint",
+      "kind": "COULD_REPLACE",
+      "p": 0.194
     },
     {
       "from": "#3384 globalgrid2050/promise",
+      "to": "repo grid-distance-maths",
+      "kind": "RHYMES_WITH",
+      "p": 0.306
+    },
+    {
+      "from": "#1676 writeDeepLink",
+      "to": "#3384 testcode/promise",
+      "kind": "WHAT_IF",
+      "p": 0.138
+    },
+    {
+      "from": "#4340 passed",
+      "to": "#3610 gridatlas/onChange",
+      "kind": "REMINDS_OF",
+      "p": 0.473
+    },
+    {
+      "from": "#3821 loadNewsV9_5_1",
+      "to": "Si(202609051526)",
+      "kind": "COULD_REPLACE",
+      "p": 0.835
+    },
+    {
+      "from": "#3817 validPayload",
+      "to": "#4034 captureGeometry",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.682
+    },
+    {
+      "from": "#3384 testcode/promise",
+      "to": "#8579 drawLegend",
+      "kind": "COULD_REPLACE",
+      "p": 0.164
+    },
+    {
+      "from": "#1524 pipelinenews/promise",
+      "to": "Si(202609040403)",
+      "kind": "COULD_REPLACE",
+      "p": 0.849
+    },
+    {
+      "from": "#19 drawFormation",
+      "to": "#1531 finiteInRange",
+      "kind": "RHYMES_WITH",
+      "p": 0.334
+    },
+    {
+      "from": "#5 normaliseIntegerFields",
+      "to": "Dt deeplink (the MAP button)",
+      "kind": "COULD_REPLACE",
+      "p": 0.725
+    },
+    {
+      "from": "#10 lookupOD",
+      "to": "#9 buildReview",
+      "kind": "WHAT_IF",
+      "p": 0.337
+    },
+    {
+      "from": "#3384 testcode/promise",
+      "to": "repo v11",
+      "kind": "REMINDS_OF",
+      "p": 0.404
+    },
+    {
+      "from": "#4282 assertContained",
+      "to": "#4305 readJson",
+      "kind": "COULD_REPLACE",
+      "p": 0.723
+    },
+    {
+      "from": "#20 drawTrench",
+      "to": "#5324 element",
+      "kind": "WHAT_IF",
+      "p": 0.954
+    },
+    {
+      "from": "Gc geo-core.js",
+      "to": "substation-intelligence: SyntaxError: Invalid or unexpected token",
+      "kind": "ENTANGLED_MAYBE",
+      "p": 0.052
+    },
+    {
+      "from": "#3384 testcode/promise",
+      "to": "#3764 hasValidatedModel",
+      "kind": "RHYMES_WITH",
+      "p": 0.145
+    },
+    {
+      "from": "Ss",
+      "to": "L LIMIT",
+      "kind": "RHYMES_WITH",
+      "p": 0.06
+    },
+    {
+      "from": "#352 sweep",
+      "to": "#1524 pipelinenews/promise",
+      "kind": "COULD_REPLACE",
+      "p": 0.327
+    },
+    {
+      "from": "#3384 globalgrid2050/promise",
+      "to": "repo data-federation-map-for-globalgrid2050-all-repos",
+      "kind": "ENTANGLED_MAYBE",
+      "p": 0.072
+    },
+    {
+      "from": "#8391 buildNavigationRegistry",
+      "to": "#3406 provisional",
+      "kind": "ENTANGLED_MAYBE",
+      "p": 0.278
+    },
+    {
+      "from": "#3811 canonicalItem",
+      "to": "Si(202609040021)",
+      "kind": "REMINDS_OF",
+      "p": 0.742
+    },
+    {
+      "from": "#1222 showPopup",
+      "to": "#3384 testcode/promise",
+      "kind": "ENTANGLED_MAYBE",
+      "p": 0.208
+    },
+    {
+      "from": "#4646 relation",
+      "to": "#5246 finding",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.179
+    },
+    {
+      "from": "#7846 cable",
+      "to": "#3263 finishCableRouteMode",
+      "kind": "REMINDS_OF",
+      "p": 0.911
+    },
+    {
+      "from": "Si(202609031316)",
+      "to": "#3734 fetchJson",
+      "kind": "ENTANGLED_MAYBE",
+      "p": 0.846
+    },
+    {
+      "from": "#3384 testcode/promise",
       "to": "#3610 testcode/onChange",
       "kind": "RHYMES_WITH",
-      "p": 0.524
+      "p": 0.764
     },
     {
-      "from": "Ss(202609080030)",
-      "to": "Ss(202609050244)",
+      "from": "Si(202609040047)",
+      "to": "#4281 layoutSnapshot",
+      "kind": "COULD_REPLACE",
+      "p": 0.544
+    },
+    {
+      "from": "#3384 globalgrid2050/promise",
+      "to": "#1683 declineExport",
       "kind": "MIGHT_TOUCH",
-      "p": 0.71
+      "p": 0.825
     },
     {
-      "from": "#1468 renderRows",
+      "from": "#3384 globalgrid2050/promise",
+      "to": "repo youengineer-code-review",
+      "kind": "REMINDS_OF",
+      "p": 0.234
+    },
+    {
+      "from": "#1201 renderFinanceWarnings",
       "to": "#3384 testcode/promise",
       "kind": "REMINDS_OF",
-      "p": 0.978
+      "p": 0.654
     },
     {
-      "from": "repo claude",
-      "to": "#3384 testcode/promise",
+      "from": "#3411 consistency",
+      "to": "#3610 globalgrid2050/onChange",
+      "kind": "WHAT_IF",
+      "p": 0.416
+    },
+    {
+      "from": "#4320 gitBlob",
+      "to": "#3404 survey",
+      "kind": "RHYMES_WITH",
+      "p": 0.902
+    },
+    {
+      "from": "#3366 rowObject",
+      "to": "#15 testcode/renderStats",
+      "kind": "RHYMES_WITH",
+      "p": 0.92
+    },
+    {
+      "from": "#1524 pipelinenews/promise",
+      "to": "#4035 assertStableGeometry",
       "kind": "REMINDS_OF",
-      "p": 0.077
+      "p": 0.01
     },
     {
-      "from": "#1533 selfTest",
+      "from": "#30 cable-trench-or-drill/debounce",
+      "to": "repo cvaa",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.606
+    },
+    {
+      "from": "Si(202609041221)",
+      "to": "Ss(202609012211)",
+      "kind": "REMINDS_OF",
+      "p": 0.395
+    },
+    {
+      "from": "#1 clampInteger",
+      "to": "#3384 testcode/promise",
+      "kind": "ENTANGLED_MAYBE",
+      "p": 0.482
+    },
+    {
+      "from": "#1524 globalgrid2050/promise",
+      "to": "#3610 globalgrid2050/onChange",
+      "kind": "REMINDS_OF",
+      "p": 0.506
+    },
+    {
+      "from": "#1463 installStyles",
+      "to": "#3610 globalgrid2050/onChange",
+      "kind": "ENTANGLED_MAYBE",
+      "p": 0.333
+    },
+    {
+      "from": "#6 getInputs",
+      "to": "#3404 survey",
+      "kind": "RHYMES_WITH",
+      "p": 0.997
+    },
+    {
+      "from": "#3610 gridatlas/onChange",
+      "to": "#4646 relation",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.102
+    },
+    {
+      "from": "#4843 envelope",
+      "to": "repo cable-trench-or-drill",
+      "kind": "ENTANGLED_MAYBE",
+      "p": 0.351
+    },
+    {
+      "from": "#3969 decodePngPixels",
+      "to": "#3817 validPayload",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.128
+    },
+    {
+      "from": "#1686 carried",
+      "to": "repo gridmachine1",
+      "kind": "ENTANGLED_MAYBE",
+      "p": 0.534
+    },
+    {
+      "from": "#3799 indexNewsItems",
+      "to": "Hr HIT_RADIUS_EDGE_PX",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.359
+    },
+    {
+      "from": "#1531 finiteInRange",
+      "to": "Ss(202609080846)",
+      "kind": "ENTANGLED_MAYBE",
+      "p": 0.249
+    },
+    {
+      "from": "Ss(202609012155)",
+      "to": "#3610 gridatlas/onChange",
+      "kind": "RHYMES_WITH",
+      "p": 0.94
+    },
+    {
+      "from": "Si(202609031809)",
+      "to": "#1175 getCentralInverterDcMwdc",
+      "kind": "REMINDS_OF",
+      "p": 0.203
+    },
+    {
+      "from": "#4281 layoutSnapshot",
+      "to": "#3384 testcode/promise",
+      "kind": "WHAT_IF",
+      "p": 0.468
+    },
+    {
+      "from": "#4364 schedule",
+      "to": "repo teleprinter",
+      "kind": "WHAT_IF",
+      "p": 0.591
+    },
+    {
+      "from": "#4076 reset",
+      "to": "#3571 network",
+      "kind": "REMINDS_OF",
+      "p": 0.341
+    },
+    {
+      "from": "#8445 distance",
+      "to": "#4621 graph",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.43
+    },
+    {
+      "from": "#5246 finding",
+      "to": "#3845 signalForProject",
+      "kind": "WHAT_IF",
+      "p": 0.377
+    },
+    {
+      "from": "#1524 pipelinenews/promise",
+      "to": "#3610 testcode/onChange",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.617
+    },
+    {
+      "from": "#5914 repoUrl",
+      "to": "#8336 publishes",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.135
+    },
+    {
+      "from": "#3610 globalgrid2050/onChange",
       "to": "#3610 testcode/onChange",
       "kind": "REMINDS_OF",
-      "p": 0.745
+      "p": 0.349
     },
     {
-      "from": "#1464 sha256Hex",
-      "to": "#1218 toggleAtlasV8OperatingAssetLayer",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.114
+      "from": "#1241 updateArrayRotationDisplay",
+      "to": "#3610 globalgrid2050/onChange",
+      "kind": "RHYMES_WITH",
+      "p": 0.673
     },
     {
-      "from": "Re rating-envelope.js",
-      "to": "repo unnamed-01",
+      "from": "#8297 header",
+      "to": "#3610 gridatlas/onChange",
+      "kind": "RHYMES_WITH",
+      "p": 0.232
+    },
+    {
+      "from": "#1469 select",
+      "to": "#3384 globalgrid2050/promise",
       "kind": "REMINDS_OF",
-      "p": 0.662
+      "p": 0.296
+    },
+    {
+      "from": "#4052 globalgrid2050/handle",
+      "to": "#766 geometry",
+      "kind": "COULD_REPLACE",
+      "p": 0.351
+    },
+    {
+      "from": "#3610 globalgrid2050/onChange",
+      "to": "#3384 globalgrid2050/promise",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.143
+    },
+    {
+      "from": "Si(202609051529)",
+      "to": "#1524 globalgrid2050/promise",
+      "kind": "RHYMES_WITH",
+      "p": 0.459
+    },
+    {
+      "from": "#4034 captureGeometry",
+      "to": "#8391 buildNavigationRegistry",
+      "kind": "RHYMES_WITH",
+      "p": 0.424
+    },
+    {
+      "from": "#4316 readJson",
+      "to": "#1524 pipelinenews/promise",
+      "kind": "RHYMES_WITH",
+      "p": 0.102
+    },
+    {
+      "from": "#3384 globalgrid2050/promise",
+      "to": "Ss(202609040219)",
+      "kind": "RHYMES_WITH",
+      "p": 0.759
+    },
+    {
+      "from": "#3610 gridatlas/onChange",
+      "to": "#401 head_sha",
+      "kind": "WHAT_IF",
+      "p": 0.159
+    },
+    {
+      "from": "#3738 classifyRegionalV9_7",
+      "to": "#1497 setButtonState",
+      "kind": "WHAT_IF",
+      "p": 0.031
+    },
+    {
+      "from": "#3610 gridatlas/onChange",
+      "to": "Vg v9-geodesy.js",
+      "kind": "REMINDS_OF",
+      "p": 0.366
+    },
+    {
+      "from": "#3384 testcode/promise",
+      "to": "#3384 testcode/promise",
+      "kind": "REMINDS_OF",
+      "p": 0.948
+    },
+    {
+      "from": "#5490 pair",
+      "to": "#3610 testcode/onChange",
+      "kind": "WHAT_IF",
+      "p": 0.193
+    },
+    {
+      "from": "#3384 globalgrid2050/promise",
+      "to": "#3384 testcode/promise",
+      "kind": "WHAT_IF",
+      "p": 0.553
+    },
+    {
+      "from": "#537 query",
+      "to": "Ss(202609040337)",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.739
+    },
+    {
+      "from": "#2141 scripts",
+      "to": "#4320 gitBlob",
+      "kind": "WHAT_IF",
+      "p": 0.245
+    },
+    {
+      "from": "#4076 reset",
+      "to": "#8471 edit",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.949
+    },
+    {
+      "from": "#3822 bindNewspaperV9_5_1",
+      "to": "#8538 quote",
+      "kind": "RHYMES_WITH",
+      "p": 0.764
+    },
+    {
+      "from": "#3799 indexNewsItems",
+      "to": "#3384 globalgrid2050/promise",
+      "kind": "WHAT_IF",
+      "p": 0.769
+    },
+    {
+      "from": "#1524 globalgrid2050/promise",
+      "to": "#1529 invariant",
+      "kind": "RHYMES_WITH",
+      "p": 0.559
     },
     {
       "from": "#1524 pipelinenews/promise",
       "to": "#1524 globalgrid2050/promise",
-      "kind": "ENTANGLED_MAYBE",
-      "p": 0.73
+      "kind": "MIGHT_TOUCH",
+      "p": 0.506
     },
     {
-      "from": "#1524 globalgrid2050/promise",
+      "from": "#8336 publishes",
+      "to": "#1464 sha256Hex",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.263
+    },
+    {
+      "from": "#3705 round2",
+      "to": "#3384 testcode/promise",
+      "kind": "RHYMES_WITH",
+      "p": 0.308
+    },
+    {
+      "from": "#1209 intVal",
+      "to": "#1524 globalgrid2050/promise",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.457
+    },
+    {
+      "from": "#3384 globalgrid2050/promise",
+      "to": "#15 globalgrid2050/renderStats",
+      "kind": "ENTANGLED_MAYBE",
+      "p": 0.894
+    },
+    {
+      "from": "#3738 classifyRegionalV9_7",
+      "to": "#3610 gridatlas/onChange",
+      "kind": "RHYMES_WITH",
+      "p": 0.338
+    },
+    {
+      "from": "#15 testcode/renderStats",
+      "to": "#1524 globalgrid2050/promise",
+      "kind": "COULD_REPLACE",
+      "p": 0.904
+    },
+    {
+      "from": "#15 testcode/renderStats",
+      "to": "#3405 ready",
+      "kind": "WHAT_IF",
+      "p": 0.449
+    },
+    {
+      "from": "#3818 payloadTime",
+      "to": "Ss(202609071232)",
+      "kind": "RHYMES_WITH",
+      "p": 0.817
+    },
+    {
+      "from": "#2055 union",
+      "to": "Si(202609032246)",
+      "kind": "RHYMES_WITH",
+      "p": 0.525
+    },
+    {
+      "from": "#3812 indexNewsItems",
+      "to": "#3764 hasValidatedModel",
+      "kind": "ENTANGLED_MAYBE",
+      "p": 0.515
+    },
+    {
+      "from": "Ss(202609041957)",
+      "to": "#1680 presentSummary",
+      "kind": "RHYMES_WITH",
+      "p": 0.335
+    },
+    {
+      "from": "#15 globalgrid2050/renderStats",
+      "to": "Structure",
+      "kind": "RHYMES_WITH",
+      "p": 0.47
+    },
+    {
+      "from": "#3610 testcode/onChange",
+      "to": "#7050 clamp",
+      "kind": "RHYMES_WITH",
+      "p": 0.376
+    },
+    {
+      "from": "#7846 cable",
+      "to": "#3384 globalgrid2050/promise",
+      "kind": "REMINDS_OF",
+      "p": 0.063
+    },
+    {
+      "from": "#1524 pipelinenews/promise",
+      "to": "#3839 regionalRows",
+      "kind": "RHYMES_WITH",
+      "p": 0.362
+    },
+    {
+      "from": "#3793 updateGaugesV9_2",
+      "to": "#3610 globalgrid2050/onChange",
+      "kind": "RHYMES_WITH",
+      "p": 0.456
+    },
+    {
+      "from": "#1531 finiteInRange",
       "to": "#3384 testcode/promise",
       "kind": "ENTANGLED_MAYBE",
-      "p": 0.65
+      "p": 0.545
     },
     {
-      "from": "#2039 Number",
-      "to": "Ss(202609040047)",
+      "from": "#3610 gridatlas/onChange",
+      "to": "#1524 globalgrid2050/promise",
+      "kind": "RHYMES_WITH",
+      "p": 0.936
+    },
+    {
+      "from": "#3413 centralStats",
+      "to": "#15 testcode/renderStats",
+      "kind": "COULD_REPLACE",
+      "p": 0.771
+    },
+    {
+      "from": "#4114 mountMapControlsLayout",
+      "to": "#3610 gridatlas/onChange",
+      "kind": "COULD_REPLACE",
+      "p": 0.538
+    },
+    {
+      "from": "S STATUSES",
+      "to": "Si(202609050249)",
       "kind": "REMINDS_OF",
-      "p": 0.274
+      "p": 0.629
     },
     {
-      "from": "#2039 Number",
+      "from": "#3406 provisional",
+      "to": "#3404 survey",
+      "kind": "RHYMES_WITH",
+      "p": 0.664
+    },
+    {
+      "from": "#1524 pipelinenews/promise",
+      "to": "#8209 body",
+      "kind": "COULD_REPLACE",
+      "p": 0.605
+    },
+    {
+      "from": "#1683 declineExport",
+      "to": "#4646 relation",
+      "kind": "ENTANGLED_MAYBE",
+      "p": 0.163
+    },
+    {
+      "from": "#8297 header",
+      "to": "#3610 globalgrid2050/onChange",
+      "kind": "COULD_REPLACE",
+      "p": 0.01
+    },
+    {
+      "from": "#1231 renderBenchmark",
+      "to": "#1524 globalgrid2050/promise",
+      "kind": "REMINDS_OF",
+      "p": 0.588
+    },
+    {
+      "from": "S STATUSES",
       "to": "#1524 pipelinenews/promise",
+      "kind": "REMINDS_OF",
+      "p": 0.531
+    },
+    {
+      "from": "#5324 element",
+      "to": "#3384 testcode/promise",
+      "kind": "COULD_REPLACE",
+      "p": 0.247
+    },
+    {
+      "from": "Ss(202609070913)",
+      "to": "#4317 readText",
+      "kind": "ENTANGLED_MAYBE",
+      "p": 0.011
+    },
+    {
+      "from": "#4315 readText",
+      "to": "#13 renderStatus",
       "kind": "MIGHT_TOUCH",
-      "p": 0.346
+      "p": 0.908
+    },
+    {
+      "from": "#1497 setButtonState",
+      "to": "Si(202609040046)",
+      "kind": "RHYMES_WITH",
+      "p": 0.925
+    },
+    {
+      "from": "#5885 groupFor",
+      "to": "#5726 counts",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.691
+    },
+    {
+      "from": "Ss(202609031751)",
+      "to": "Si(202609041957)",
+      "kind": "WHAT_IF",
+      "p": 0.759
+    },
+    {
+      "from": "#8579 drawLegend",
+      "to": "#1199 computeFinance",
+      "kind": "RHYMES_WITH",
+      "p": 0.169
+    },
+    {
+      "from": "#3384 globalgrid2050/promise",
+      "to": "#3610 globalgrid2050/onChange",
+      "kind": "RHYMES_WITH",
+      "p": 0.327
+    },
+    {
+      "from": "#3610 globalgrid2050/onChange",
+      "to": "#1524 pipelinenews/promise",
+      "kind": "WHAT_IF",
+      "p": 0.686
+    },
+    {
+      "from": "#3855 drawProjectTable",
+      "to": "#7846 cable",
+      "kind": "COULD_REPLACE",
+      "p": 0.342
+    },
+    {
+      "from": "#3384 globalgrid2050/promise",
+      "to": "#3610 testcode/onChange",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.924
+    },
+    {
+      "from": "#3606 release",
+      "to": "#4 normaliseBurialDepthFieldOnBlur",
+      "kind": "RHYMES_WITH",
+      "p": 0.87
+    },
+    {
+      "from": "Ss(202609041244)",
+      "to": "#9 buildReview",
+      "kind": "WHAT_IF",
+      "p": 0.029
+    },
+    {
+      "from": "#3384 testcode/promise",
+      "to": "#3384 globalgrid2050/promise",
+      "kind": "WHAT_IF",
+      "p": 0.228
+    },
+    {
+      "from": "#7335 child",
+      "to": "#4272 preparePage",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.96
+    },
+    {
+      "from": "#3384 testcode/promise",
+      "to": "#3855 drawProjectTable",
+      "kind": "WHAT_IF",
+      "p": 0.019
+    },
+    {
+      "from": "Ss(202609040058)",
+      "to": "#1535 invariant",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.079
+    },
+    {
+      "from": "#5324 element",
+      "to": "#3610 gridatlas/onChange",
+      "kind": "ENTANGLED_MAYBE",
+      "p": 0.928
+    },
+    {
+      "from": "#1205 pickProp",
+      "to": "Ss(202609050249)",
+      "kind": "WHAT_IF",
+      "p": 0.135
+    },
+    {
+      "from": "#1793 _zoneDrawCalcArea",
+      "to": "Si(202609040021)",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.236
+    },
+    {
+      "from": "#3610 globalgrid2050/onChange",
+      "to": "#2055 union",
+      "kind": "REMINDS_OF",
+      "p": 0.236
+    },
+    {
+      "from": "#15 globalgrid2050/renderStats",
+      "to": "Si(202609041330)",
+      "kind": "REMINDS_OF",
+      "p": 0.598
+    },
+    {
+      "from": "Po power-factor.js",
+      "to": "Si(202609032222)",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.103
+    },
+    {
+      "from": "#3610 gridatlas/onChange",
+      "to": "#3403 scope",
+      "kind": "REMINDS_OF",
+      "p": 0.247
+    },
+    {
+      "from": "Gs geo-shapes.js",
+      "to": "#3384 globalgrid2050/promise",
+      "kind": "RHYMES_WITH",
+      "p": 0.182
+    },
+    {
+      "from": "#7945 notify",
+      "to": "#3880 repdUpdatedTimestamp",
+      "kind": "MIGHT_TOUCH",
+      "p": 0.596
+    },
+    {
+      "from": "#1524 pipelinenews/promise",
+      "to": "#8336 publishes",
+      "kind": "REMINDS_OF",
+      "p": 0.077
+    },
+    {
+      "from": "#3384 testcode/promise",
+      "to": "#15 cable-trench-or-drill/renderStats",
+      "kind": "REMINDS_OF",
+      "p": 0.674
     }
   ]
 }

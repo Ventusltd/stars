@@ -1,47 +1,47 @@
-# The Random star — 149 links by chance, seed `2026-12-11`
+# The Random star — 150 links by chance, seed `2026-12-12`
 
 No logic. Pairs drawn at random from every node the other stars drew (1129 in the pool), joined with a random kind and a random weight. None of it is a finding. It exists because a mind that only follows evidence never trips over anything, and sometimes tripping is how a wire is found. Regenerated with the same seed, it gives the same links; a new day, new chance.
 
-- #3610 globalgrid2050/onChange —REMINDS_OF (0.977)→ #3610 gridatlas/onChange
-- #3384 globalgrid2050/promise —RHYMES_WITH (0.441)→ #3384 testcode/promise
-- Ss(202609051522) —COULD_REPLACE (0.993)→ repo pipelinenews
-- #1792 _zoneDrawCirclePoints —RHYMES_WITH (0.591)→ Si(202609040047)
-- #30 globalgrid2050/debounce —WHAT_IF (0.918)→ #5253 evidence
-- Ss(202609071232) —REMINDS_OF (0.765)→ #7050 clamp
-- #3610 globalgrid2050/onChange —RHYMES_WITH (0.389)→ #1206 setFetchStatus
-- #3384 globalgrid2050/promise —ENTANGLED_MAYBE (0.689)→ #1200 renderFinance
-- Ss(202609040021) —COULD_REPLACE (0.636)→ #1201 renderFinanceWarnings
-- #1222 showPopup —WHAT_IF (0.644)→ #1524 pipelinenews/promise
-- #3610 gridatlas/onChange —MIGHT_TOUCH (0.489)→ #8471 edit
-- #1524 globalgrid2050/promise —RHYMES_WITH (0.225)→ #15 globalgrid2050/renderStats
-- #3384 globalgrid2050/promise —MIGHT_TOUCH (0.647)→ #3403 scope
-- #8538 quote —ENTANGLED_MAYBE (0.738)→ #3415 applyMountingBifacial
-- Pp power_plants —RHYMES_WITH (0.776)→ Ss(202609012345)
-- #3833 regionalRows —REMINDS_OF (0.536)→ #3415 applyMountingBifacial
-- #1529 invariant —MIGHT_TOUCH (0.164)→ #3610 globalgrid2050/onChange
-- #3801 signalForProjectV9_2 —ENTANGLED_MAYBE (0.357)→ #3384 testcode/promise
-- #3725 deepFreeze —REMINDS_OF (0.608)→ #3787 updateGaugesV9_1
-- Ss(202609040047) —REMINDS_OF (0.511)→ #1222 showPopup
-- #4340 passed —MIGHT_TOUCH (0.24)→ #6743 cartridge
-- #4316 readJson —ENTANGLED_MAYBE (0.493)→ #3816 drawNewsV9_5_1
-- Si(202609041221) —WHAT_IF (0.65)→ #4364 schedule
-- #8579 drawLegend —ENTANGLED_MAYBE (0.947)→ #3384 globalgrid2050/promise
-- #4052 globalgrid2050/handle —MIGHT_TOUCH (0.552)→ #1524 globalgrid2050/promise
-- #1220 initMap —RHYMES_WITH (0.379)→ Ga geo-area.js
-- #3610 gridatlas/onChange —ENTANGLED_MAYBE (0.325)→ #19 drawFormation
-- #1524 globalgrid2050/promise —COULD_REPLACE (0.223)→ #1483 displayDate
-- #7335 child —MIGHT_TOUCH (0.846)→ #3413 centralStats
-- #1524 pipelinenews/promise —WHAT_IF (0.983)→ Ri REPD_IDS
-- #8336 publishes —COULD_REPLACE (0.706)→ #1231 renderBenchmark
-- #3384 globalgrid2050/promise —REMINDS_OF (0.088)→ #1524 globalgrid2050/promise
-- #3384 globalgrid2050/promise —MIGHT_TOUCH (0.359)→ #4035 assertStableGeometry
-- #13 renderStatus —ENTANGLED_MAYBE (0.615)→ #1524 pipelinenews/promise
-- repo gridmachine1 —COULD_REPLACE (0.227)→ #30 cable-trench-or-drill/debounce
-- #3384 globalgrid2050/promise —COULD_REPLACE (0.231)→ #3384 testcode/promise
-- Ss(202609070913) —MIGHT_TOUCH (0.823)→ #3709 fetchRelease
-- Si(202609051529) —WHAT_IF (0.769)→ #3824 signalForProjectV9_5
-- Ss —ENTANGLED_MAYBE (0.586)→ #1524 globalgrid2050/promise
-- #3754 createCanonicalProjectControls —RHYMES_WITH (0.24)→ #1524 pipelinenews/promise
+- #3610 globalgrid2050/onChange —ENTANGLED_MAYBE (0.167)→ #3610 globalgrid2050/onChange
+- Ss(202609041244) —ENTANGLED_MAYBE (0.681)→ #3610 gridatlas/onChange
+- #2138 files —MIGHT_TOUCH (0.923)→ #1468 renderRows
+- #1524 globalgrid2050/promise —COULD_REPLACE (0.677)→ repo youengineer-code-review
+- Si(202609020006) —REMINDS_OF (0.534)→ #3384 globalgrid2050/promise
+- #4336 capacity —COULD_REPLACE (0.615)→ #3403 scope
+- #1201 renderFinanceWarnings —RHYMES_WITH (0.813)→ #14 renderIssues
+- #1686 carried —WHAT_IF (0.998)→ Si(202609020006)
+- #3610 globalgrid2050/onChange —ENTANGLED_MAYBE (0.671)→ Si(202609051455)
+- repo teleprinter —COULD_REPLACE (0.746)→ #1676 writeDeepLink
+- #1524 pipelinenews/promise —ENTANGLED_MAYBE (0.175)→ #3610 globalgrid2050/onChange
+- #1205 pickProp —ENTANGLED_MAYBE (0.524)→ #6847 cell
+- Pf published-fault-level.js —COULD_REPLACE (0.584)→ #6974 log_message
+- #3404 survey —MIGHT_TOUCH (0.321)→ #3610 globalgrid2050/onChange
+- #3610 testcode/onChange —REMINDS_OF (0.556)→ #3813 signalForProjectV9_5_1
+- #3610 testcode/onChange —REMINDS_OF (0.964)→ #15 globalgrid2050/renderStats
+- #1220 initMap —REMINDS_OF (0.569)→ #15 testcode/renderStats
+- #4942 sourceId —COULD_REPLACE (0.194)→ #3265 addCableRouteWaypoint
+- #3384 globalgrid2050/promise —RHYMES_WITH (0.306)→ repo grid-distance-maths
+- #1676 writeDeepLink —WHAT_IF (0.138)→ #3384 testcode/promise
+- #4340 passed —REMINDS_OF (0.473)→ #3610 gridatlas/onChange
+- #3821 loadNewsV9_5_1 —COULD_REPLACE (0.835)→ Si(202609051526)
+- #3817 validPayload —MIGHT_TOUCH (0.682)→ #4034 captureGeometry
+- #3384 testcode/promise —COULD_REPLACE (0.164)→ #8579 drawLegend
+- #1524 pipelinenews/promise —COULD_REPLACE (0.849)→ Si(202609040403)
+- #19 drawFormation —RHYMES_WITH (0.334)→ #1531 finiteInRange
+- #5 normaliseIntegerFields —COULD_REPLACE (0.725)→ Dt deeplink (the MAP button)
+- #10 lookupOD —WHAT_IF (0.337)→ #9 buildReview
+- #3384 testcode/promise —REMINDS_OF (0.404)→ repo v11
+- #4282 assertContained —COULD_REPLACE (0.723)→ #4305 readJson
+- #20 drawTrench —WHAT_IF (0.954)→ #5324 element
+- Gc geo-core.js —ENTANGLED_MAYBE (0.052)→ substation-intelligence: SyntaxError: Invalid or unexpected token
+- #3384 testcode/promise —RHYMES_WITH (0.145)→ #3764 hasValidatedModel
+- Ss —RHYMES_WITH (0.06)→ L LIMIT
+- #352 sweep —COULD_REPLACE (0.327)→ #1524 pipelinenews/promise
+- #3384 globalgrid2050/promise —ENTANGLED_MAYBE (0.072)→ repo data-federation-map-for-globalgrid2050-all-repos
+- #8391 buildNavigationRegistry —ENTANGLED_MAYBE (0.278)→ #3406 provisional
+- #3811 canonicalItem —REMINDS_OF (0.742)→ Si(202609040021)
+- #1222 showPopup —ENTANGLED_MAYBE (0.208)→ #3384 testcode/promise
+- #4646 relation —MIGHT_TOUCH (0.179)→ #5246 finding
 
 ## For the Spider
-`random/graph.json` — 160 nodes, 149 edges. Fly it when you want to get lost on purpose.
+`random/graph.json` — 167 nodes, 150 edges. Fly it when you want to get lost on purpose.
